@@ -1,0 +1,1966 @@
+{
+  "version": "115-1-exam3-study-group-v2",
+  "errorReasons": [
+    {
+      "id": "vocab",
+      "icon": "🔤",
+      "label": "單字／片語不熟"
+    },
+    {
+      "id": "grammar",
+      "icon": "🧩",
+      "label": "詞性／文法判錯"
+    },
+    {
+      "id": "context",
+      "icon": "🔗",
+      "label": "沒看懂前後文／證據句"
+    },
+    {
+      "id": "careless",
+      "icon": "👀",
+      "label": "粗心／踩進極端字眼陷阱"
+    }
+  ],
+  "takeawayPresets": [
+    "文意選填要先標詞性（n./v./adj./adv.），把 10 選 1 縮小成 3 選 1",
+    "閱讀測驗一定要回原文抓『證據句』，並留意換句話說（Paraphrase）",
+    "看到 all / never / only / completely 等極端字眼要先懷疑是誘答",
+    "把今天文章裡點開查的不熟字都收進錯題本了，考前要再刷一次！"
+  ],
+  "defaultRoster": {
+    "g1": [
+      {
+        "id": "g1-01",
+        "seat": "01",
+        "name": "高一學生 01",
+        "pin": "1001"
+      },
+      {
+        "id": "g1-02",
+        "seat": "02",
+        "name": "高一學生 02",
+        "pin": "1002"
+      },
+      {
+        "id": "g1-03",
+        "seat": "03",
+        "name": "高一學生 03",
+        "pin": "1003"
+      },
+      {
+        "id": "g1-04",
+        "seat": "04",
+        "name": "高一學生 04",
+        "pin": "1004"
+      },
+      {
+        "id": "g1-05",
+        "seat": "05",
+        "name": "高一學生 05",
+        "pin": "1005"
+      },
+      {
+        "id": "g1-06",
+        "seat": "06",
+        "name": "高一學生 06",
+        "pin": "1006"
+      },
+      {
+        "id": "g1-07",
+        "seat": "07",
+        "name": "高一學生 07",
+        "pin": "1007"
+      },
+      {
+        "id": "g1-08",
+        "seat": "08",
+        "name": "高一學生 08",
+        "pin": "1008"
+      },
+      {
+        "id": "g1-09",
+        "seat": "09",
+        "name": "高一學生 09",
+        "pin": "1009"
+      },
+      {
+        "id": "g1-10",
+        "seat": "10",
+        "name": "高一學生 10",
+        "pin": "1010"
+      },
+      {
+        "id": "g1-11",
+        "seat": "11",
+        "name": "高一學生 11",
+        "pin": "1011"
+      },
+      {
+        "id": "g1-12",
+        "seat": "12",
+        "name": "高一學生 12",
+        "pin": "1012"
+      },
+      {
+        "id": "g1-13",
+        "seat": "13",
+        "name": "高一學生 13",
+        "pin": "1013"
+      },
+      {
+        "id": "g1-14",
+        "seat": "14",
+        "name": "高一學生 14",
+        "pin": "1014"
+      }
+    ],
+    "g2": [
+      {
+        "id": "g2-01",
+        "seat": "01",
+        "name": "高二學生 01",
+        "pin": "2001"
+      },
+      {
+        "id": "g2-02",
+        "seat": "02",
+        "name": "高二學生 02",
+        "pin": "2002"
+      },
+      {
+        "id": "g2-03",
+        "seat": "03",
+        "name": "高二學生 03",
+        "pin": "2003"
+      },
+      {
+        "id": "g2-04",
+        "seat": "04",
+        "name": "高二學生 04",
+        "pin": "2004"
+      },
+      {
+        "id": "g2-05",
+        "seat": "05",
+        "name": "高二學生 05",
+        "pin": "2005"
+      },
+      {
+        "id": "g2-06",
+        "seat": "06",
+        "name": "高二學生 06",
+        "pin": "2006"
+      },
+      {
+        "id": "g2-07",
+        "seat": "07",
+        "name": "高二學生 07",
+        "pin": "2007"
+      },
+      {
+        "id": "g2-08",
+        "seat": "08",
+        "name": "高二學生 08",
+        "pin": "2008"
+      },
+      {
+        "id": "g2-09",
+        "seat": "09",
+        "name": "高二學生 09",
+        "pin": "2009"
+      },
+      {
+        "id": "g2-10",
+        "seat": "10",
+        "name": "高二學生 10",
+        "pin": "2010"
+      },
+      {
+        "id": "g2-11",
+        "seat": "11",
+        "name": "高二學生 11",
+        "pin": "2011"
+      },
+      {
+        "id": "g2-12",
+        "seat": "12",
+        "name": "高二學生 12",
+        "pin": "2012"
+      },
+      {
+        "id": "g2-13",
+        "seat": "13",
+        "name": "高二學生 13",
+        "pin": "2013"
+      },
+      {
+        "id": "g2-14",
+        "seat": "14",
+        "name": "高二學生 14",
+        "pin": "2014"
+      }
+    ]
+  },
+  "grades": {
+    "g1": {
+      "label": "高一額外學習組",
+      "shortLabel": "高一",
+      "examScope": "115-1 第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜每回：單字背誦 → 文意選填＋閱讀測驗 → 四維深度檢討",
+      "missions": [
+        {
+          "id": "G1-M01",
+          "num": 1,
+          "week": 1,
+          "dayTag": "永續生活 × 深海科普",
+          "title": "第 1 回｜環保夜市創新 × 深海生物超能力",
+          "scope": "第三次段考全範圍打散（B1 L7–L9・4U W1–W4・7000單 3+4・補充教材）｜段考範圍核心詞彙覆蓋率 100%",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": true,
+          "defaultRelease": {
+            "mode": "open",
+            "unlockAt": "2026-12-14 18:00"
+          },
+          "review": {
+            "durationMin": 20,
+            "goal": "先背熟接下來「環保夜市（文意選填）」與「深海生物（閱讀測驗）」會用到的 22 個段考範圍單字，通過 6 題快篩驗收（≥ 5 題）即可解鎖雙篇章實戰！",
+            "vocab": [
+              {
+                "w": "creative",
+                "pos": "adj.",
+                "zh": "有創意的，具創造力的",
+                "ex": "Young stall owners came up with a creative way to cut down on plastic waste.",
+                "src": "7000單 4-5",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "solution",
+                "pos": "n.",
+                "zh": "解決辦法，解答",
+                "ex": "Reusable lunchboxes offer a simple solution to single-use trash.",
+                "src": "B1L8 課本",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "wasteful",
+                "pos": "adj.",
+                "zh": "浪費的，揮霍的",
+                "ex": "Throwing away millions of plastic cups every weekend is extremely wasteful.",
+                "src": "B1L7 課本",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "participate",
+                "pos": "vi.",
+                "zh": "參與，參加（participate in）",
+                "ex": "More than forty food vendors decided to participate in the green night market.",
+                "src": "7000單 3-2",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "survive",
+                "pos": "v.",
+                "zh": "生存，存活下來",
+                "ex": "Small family businesses must adapt quickly to survive rising food costs.",
+                "src": "B1L8 課本",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "profit",
+                "pos": "n./v.",
+                "zh": "利潤，收益；獲益",
+                "ex": "At first, vendors worried that eco-friendly packaging would reduce their profit.",
+                "src": "B1L8 課本",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "regular",
+                "pos": "adj.",
+                "zh": "定期的，常態的；常客的",
+                "ex": "Discounts encouraged many students to become regular visitors at the eco-market.",
+                "src": "7000單 3-3",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "realize",
+                "pos": "vt.",
+                "zh": "了解，察覺，意識到",
+                "ex": "Customers soon began to realize how much trash one evening walk could produce.",
+                "src": "B1L9 / 3-3",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "advantage",
+                "pos": "n.",
+                "zh": "優勢，優點，好處",
+                "ex": "A major advantage of reusable bowls is that they keep hot soup warm longer.",
+                "src": "7000單 4-2",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "responsible",
+                "pos": "adj.",
+                "zh": "負責任的（be responsible for）",
+                "ex": "Every shopper can play a responsible role by bringing a reusable bag.",
+                "src": "B1L9 課本",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "creature",
+                "pos": "n.",
+                "zh": "生物，動物",
+                "ex": "Scientists are still discovering strange new creatures in the deep ocean.",
+                "src": "7000單 4-5 / 4U W3",
+                "part": "reading"
+              },
+              {
+                "w": "beneath",
+                "pos": "prep.",
+                "zh": "在……之下",
+                "ex": "Miles beneath the ocean surface, sunlight completely disappears.",
+                "src": "7000單 4-3",
+                "part": "reading"
+              },
+              {
+                "w": "surface",
+                "pos": "n.",
+                "zh": "表面，水面",
+                "ex": "Some deep-sea fish rise closer to the surface at night to look for food.",
+                "src": "7000單 3-5",
+                "part": "reading"
+              },
+              {
+                "w": "sensitive",
+                "pos": "adj.",
+                "zh": "敏感的，靈敏的（sensitive to）",
+                "ex": "Many marine animals have eyes that are highly sensitive to faint blue light.",
+                "src": "7000單 3-4",
+                "part": "reading"
+              },
+              {
+                "w": "rapid",
+                "pos": "adj.",
+                "zh": "迅速的，快速的",
+                "ex": "An octopus can make rapid changes to its skin color to escape danger.",
+                "src": "7000單 3-3",
+                "part": "reading"
+              },
+              {
+                "w": "pattern",
+                "pos": "n.",
+                "zh": "圖案，模式，規律",
+                "ex": "The glowing pattern on a squid's body helps it communicate in the dark.",
+                "src": "7000單 3-2",
+                "part": "reading"
+              },
+              {
+                "w": "achieve",
+                "pos": "vt.",
+                "zh": "達成，實現",
+                "ex": "Engineers study sea animals to achieve better designs for underwater robots.",
+                "src": "7000單 4-2 / B1L8",
+                "part": "reading"
+              },
+              {
+                "w": "suggest",
+                "pos": "vt.",
+                "zh": "顯示，暗示；建議",
+                "ex": "Recent findings suggest that deep-sea light is used for both hunting and defense.",
+                "src": "7000單 3-5 / 4U W1",
+                "part": "reading"
+              },
+              {
+                "w": "situation",
+                "pos": "n.",
+                "zh": "情況，處境",
+                "ex": "In a dangerous situation, the fish releases a bright cloud to confuse enemies.",
+                "src": "B1L8 課本",
+                "part": "reading"
+              },
+              {
+                "w": "threat",
+                "pos": "n.",
+                "zh": "威脅，危險（threaten v.）",
+                "ex": "Deep-sea mining could pose a serious threat to fragile underwater habitats.",
+                "src": "B1L9 課本",
+                "part": "reading"
+              },
+              {
+                "w": "rely on",
+                "pos": "phr.",
+                "zh": "依靠，依賴",
+                "ex": "Without sunlight, deep-sea animals rely on special chemical reactions to glow.",
+                "src": "4U W1 / W3",
+                "part": "reading"
+              },
+              {
+                "w": "in the long run",
+                "pos": "phr.",
+                "zh": "從長遠來看，終究",
+                "ex": "Protecting the deep ocean will benefit human science in the long run.",
+                "src": "B1L8 片語",
+                "part": "reading"
+              }
+            ],
+            "radars": [
+              {
+                "title": "技巧雷達 1｜文意選填 10 格「先切詞性，再看語意」",
+                "pattern": "看到 a/the + ___ + N → 找 adj. ｜ 看到 to + ___ / can + ___ → 找原形 v. ｜ 看到 their/a major + ___ → 找 n.",
+                "tip": "作答區上方有「詞性篩選按鈕」，先把 10 個選項按 n. / v. / adj. 縮小範圍，每格只要在 3 個字裡挑，速度跟準度直接翻倍！"
+              },
+              {
+                "title": "技巧雷達 2｜閱讀測驗「回文定位 ＋ 換句話說（Paraphrase）」",
+                "pattern": "大考正確選項幾乎不會照抄原文單字，而是換成同義說法（例：zero sunlight ↔ complete darkness）",
+                "tip": "寫錯時檢討關卡會請你回文章「點出證據句」，養成「每個答案都能在文章指出一句證據」的習慣！"
+              }
+            ]
+          },
+          "exam": {
+            "recommendedMin": 15,
+            "sections": [
+              {
+                "id": "S1",
+                "type": "banked_cloze",
+                "title": "一、文意選填（10 題，10 選 10）",
+                "topic": "永續生活｜環保夜市如何靠創意改寫台灣小吃文化",
+                "instruction": "請閱讀短文，先善用上方詞性篩選工具，再從 (A)–(J) 選出最適合填入各空格的單字（每個選項限用一次）。",
+                "passage": "Taiwan's night markets are famous for delicious street food, bright lights, and lively crowds. However, behind the joyful atmosphere lies a __(1)__ habit: millions of single-use plastic bags, bowls, and chopsticks are thrown away every month. In recent years, a group of young designers and community leaders set out to find a practical __(2)__ to this growing trash problem. Instead of banning popular snacks, they launched an eco-friendly night market and invited local food stalls to __(3)__ in a reusable container system. At first, many stall owners hesitated because they worried that renting and washing bowls would cut into their __(4)__. With food prices rising, small family stalls already have to work hard just to __(5)__. To support them, the organizers came up with a __(6)__ reward plan: shoppers who returned clean bowls received digital coupons for their next meal. Soon, vendors discovered an unexpected __(7)__: customers loved eating hot soup from sturdy reusable bowls rather than thin paper cups. Even better, the coupon system turned first-time tourists into __(8)__ visitors who came back every Friday night. Through this simple change, more people began to __(9)__ that enjoying street food does not have to harm the planet. When businesses and shoppers both make __(10)__ choices, traditional night markets can stay vibrant and clean for generations to come.",
+                "wordBank": [
+                  {
+                    "key": "A",
+                    "word": "creative",
+                    "pos": "adj."
+                  },
+                  {
+                    "key": "B",
+                    "word": "solution",
+                    "pos": "n."
+                  },
+                  {
+                    "key": "C",
+                    "word": "wasteful",
+                    "pos": "adj."
+                  },
+                  {
+                    "key": "D",
+                    "word": "participate",
+                    "pos": "v."
+                  },
+                  {
+                    "key": "E",
+                    "word": "survive",
+                    "pos": "v."
+                  },
+                  {
+                    "key": "F",
+                    "word": "profit",
+                    "pos": "n."
+                  },
+                  {
+                    "key": "G",
+                    "word": "regular",
+                    "pos": "adj."
+                  },
+                  {
+                    "key": "H",
+                    "word": "realize",
+                    "pos": "v."
+                  },
+                  {
+                    "key": "I",
+                    "word": "advantage",
+                    "pos": "n."
+                  },
+                  {
+                    "key": "J",
+                    "word": "responsible",
+                    "pos": "adj."
+                  }
+                ],
+                "questions": [
+                  {
+                    "id": "G1-M01-Q01",
+                    "blank": 1,
+                    "prompt": "第 (1) 格",
+                    "answer": "C",
+                    "xray": "[冠詞 a] ＋ [形容詞 ___] ＋ [名詞 habit]（後面冒號解釋：每月丟棄數百萬個免洗餐具）",
+                    "hint": "提示：空格在 a 和 habit 中間需要「形容詞」；冒號後面說每個月丟掉數百萬個免洗塑膠袋和碗，這是一種非常「怎樣」的習慣？",
+                    "clue": "a _____ habit: millions of single-use plastic bags ... are thrown away",
+                    "step": "篩出形容詞 (A)(C)(G)(J) → 丟棄大量免洗餐具屬於負面的「浪費的習慣」→ 選 (C) wasteful。",
+                    "trap": "注意開頭的 However 轉折，語氣從歡樂夜市轉向負面垃圾問題，所以不會選正向形容詞 creative 或 responsible。",
+                    "vocabTag": "wasteful"
+                  },
+                  {
+                    "id": "G1-M01-Q02",
+                    "blank": 2,
+                    "prompt": "第 (2) 格",
+                    "answer": "B",
+                    "xray": "[冠詞 a] ＋ [形容詞 practical] ＋ [單數名詞 ___] ＋ [介系詞 to this problem]",
+                    "hint": "提示：空格在 practical 後面需要「名詞」，且固定搭配介系詞 to（a _____ to a problem「問題的解決辦法」）！",
+                    "clue": "find a practical _____ to this growing trash problem",
+                    "step": "篩出名詞 (B)(F)(I) → 固定搭配 solution to + 問題 → 選 (B) solution。",
+                    "trap": "advantage（優點）通常配介系詞 of，profit（利潤）不搭配「to a problem」。",
+                    "vocabTag": "solution"
+                  },
+                  {
+                    "id": "G1-M01-Q03",
+                    "blank": 3,
+                    "prompt": "第 (3) 格",
+                    "answer": "D",
+                    "xray": "[invited + 受詞 + to] ＋ [原形動詞 ___] ＋ [介系詞 in + 制度]",
+                    "hint": "提示：to 後面接「原形動詞」，而且空格後面緊跟著介系詞 `in`（_____ in a system「參與某制度」）！",
+                    "clue": "invited local food stalls to _____ in a reusable container system",
+                    "step": "篩出原形動詞 (D)(E)(H) → 唯一固定接介系詞 in 表「參與」的是 participate in → 選 (D) participate。",
+                    "trap": "survive 和 realize 都是直接接受詞或子句，不會接介系詞 in。",
+                    "vocabTag": "participate"
+                  },
+                  {
+                    "id": "G1-M01-Q04",
+                    "blank": 4,
+                    "prompt": "第 (4) 格",
+                    "answer": "F",
+                    "xray": "[cut into（削減）] ＋ [所有格 their] ＋ [名詞 ___]",
+                    "hint": "提示：所有格 `their` 後面需要「名詞」；攤商擔心租碗和洗碗的成本會減少他們的「什麼」？",
+                    "clue": "worried that renting and washing bowls would cut into their _____",
+                    "step": "剩餘名詞為 (F) profit 與 (I) advantage → 租借與清洗成本會直接削減商家的「利潤」→ 選 (F) profit。",
+                    "trap": "cut into one's profit（侵蝕利潤）是商業經濟類文章極常見的搭配。",
+                    "vocabTag": "profit"
+                  },
+                  {
+                    "id": "G1-M01-Q05",
+                    "blank": 5,
+                    "prompt": "第 (5) 格",
+                    "answer": "E",
+                    "xray": "[work hard just to] ＋ [原形動詞 ___]（句尾無受詞 → 不及物動詞）",
+                    "hint": "提示：to 後面需要「原形動詞」且後面直接句點沒有受詞！食材漲價時，小攤販光是要「存活下去」就已經很辛苦了。",
+                    "clue": "With food prices rising, small family stalls already have to work hard just to _____.",
+                    "step": "剩餘動詞為 (E) survive 與 (H) realize → 句尾無受詞且語意為「存活、撐下去」→ 選 (E) survive。",
+                    "trap": "realize 後面通常須接受詞或 that 子句，無法單獨放在句尾。",
+                    "vocabTag": "survive"
+                  },
+                  {
+                    "id": "G1-M01-Q06",
+                    "blank": 6,
+                    "prompt": "第 (6) 格",
+                    "answer": "A",
+                    "xray": "[冠詞 a] ＋ [形容詞 ___] ＋ [名詞片語 reward plan]",
+                    "hint": "提示：空格在 a 和 reward plan 中間需要「形容詞」；主辦方想出一個「怎樣」的回饋方案（還碗送數位折價券）？",
+                    "clue": "came up with a _____ reward plan: shoppers ... received digital coupons",
+                    "step": "剩餘形容詞為 (A) creative、(G) regular、(J) responsible → 「想出一個有創意的獎勵計畫」最順 → 選 (A) creative。",
+                    "trap": "come up with（想出點子）常搭配 creative（有創意的）計畫或點子。",
+                    "vocabTag": "creative"
+                  },
+                  {
+                    "id": "G1-M01-Q07",
+                    "blank": 7,
+                    "prompt": "第 (7) 格",
+                    "answer": "I",
+                    "xray": "[不定冠詞 an] ＋ [形容詞 unexpected] ＋ [單數名詞 ___]",
+                    "hint": "提示：名詞選項只剩最後一個！後面冒號說「客人很喜歡用堅固環保碗喝熱湯勝過薄紙杯」，這是意想不到的「什麼」？",
+                    "clue": "discovered an unexpected _____: customers loved eating hot soup from sturdy reusable bowls",
+                    "step": "前面已用掉 (B) solution 與 (F) profit → 僅存名詞 (I) advantage（優點／優勢）→ 選 (I)。",
+                    "trap": "善用「已使用劃掉」功能，名詞填到最後一格時可直接秒殺確認！",
+                    "vocabTag": "advantage"
+                  },
+                  {
+                    "id": "G1-M01-Q08",
+                    "blank": 8,
+                    "prompt": "第 (8) 格",
+                    "answer": "G",
+                    "xray": "[turned first-time tourists into] ＋ [形容詞 ___] ＋ [複數名詞 visitors]",
+                    "hint": "提示：前面是 `first-time tourists`（第一次來的遊客），後面說「每個週五晚上都會回來」，所以變成「怎樣的」訪客？",
+                    "clue": "turned first-time tourists into _____ visitors who came back every Friday night",
+                    "step": "與 first-time 對比且「每週五都回來」→ 固定搭配 regular visitors（常客）→ 選 (G) regular。",
+                    "trap": "別選 (J) responsible，句子對比焦點是「一次客 vs. 常客」。",
+                    "vocabTag": "regular"
+                  },
+                  {
+                    "id": "G1-M01-Q09",
+                    "blank": 9,
+                    "prompt": "第 (9) 格",
+                    "answer": "H",
+                    "xray": "[began to] ＋ [原形動詞 ___] ＋ [that 名詞子句]",
+                    "hint": "提示：to 後需要原形動詞，而且後面緊接 `that` 子句（「開始『意識到』享受小吃不必傷害地球」）！",
+                    "clue": "more people began to _____ that enjoying street food does not have to harm the planet",
+                    "step": "動詞只剩 (H) realize，且 realize + that 子句為經典句型 → 選 (H) realize。",
+                    "trap": "看到「began to ___ that + 完整子句」直接鎖定認知動詞 realize。",
+                    "vocabTag": "realize"
+                  },
+                  {
+                    "id": "G1-M01-Q10",
+                    "blank": 10,
+                    "prompt": "第 (10) 格",
+                    "answer": "J",
+                    "xray": "[make] ＋ [形容詞 ___] ＋ [複數名詞 choices]",
+                    "hint": "提示：修飾名詞 `choices`，且讓夜市保持乾淨永續，商家與消費者都要做出「怎樣的」選擇？",
+                    "clue": "make _____ choices, traditional night markets can stay vibrant and clean",
+                    "step": "剩餘最後一個形容詞 (J) responsible → make responsible choices（做出負責任的選擇）→ 選 (J)。",
+                    "trap": "做完 10 格後記得快速回頭把句子通讀一遍，確認每格詞性與語氣全順！",
+                    "vocabTag": "responsible"
+                  }
+                ]
+              },
+              {
+                "id": "S2",
+                "type": "reading",
+                "title": "二、閱讀測驗（4 題）",
+                "topic": "深海科普｜漆黑海底的發光密碼與仿生科技",
+                "instruction": "請仔細閱讀短文，並選出第 (11)–(14) 題最適當的答案。",
+                "sentences": [
+                  {
+                    "id": "s1",
+                    "p": 1,
+                    "text": "More than a thousand meters beneath the ocean surface lies the midnight zone, a freezing world where sunlight never reaches."
+                  },
+                  {
+                    "id": "s2",
+                    "p": 1,
+                    "text": "For centuries, people assumed that very few living things could survive in such complete darkness."
+                  },
+                  {
+                    "id": "s3",
+                    "p": 1,
+                    "text": "Yet modern deep-sea missions have revealed a surprising truth: this dark zone is home to thousands of remarkable creatures that have developed amazing survival skills."
+                  },
+                  {
+                    "id": "s4",
+                    "p": 2,
+                    "text": "One of the most fascinating abilities in the deep sea is bioluminescence, the power to produce natural light through chemical reactions."
+                  },
+                  {
+                    "id": "s5",
+                    "p": 2,
+                    "text": "Because sunlight is absent, nearly eighty percent of deep-sea animals rely on their own glowing bodies to communicate, hunt, or stay safe."
+                  },
+                  {
+                    "id": "s6",
+                    "p": 2,
+                    "text": "For instance, certain squid flash a rapid pattern of blue light across their skin to confuse hunters in a dangerous situation."
+                  },
+                  {
+                    "id": "s7",
+                    "p": 2,
+                    "text": "Meanwhile, the anglerfish hangs a glowing light right in front of its mouth to attract curious prey."
+                  },
+                  {
+                    "id": "s8",
+                    "p": 2,
+                    "text": "Since blue light travels farthest underwater, many deep-sea species have grown extremely sensitive eyes designed specifically to catch even the faintest blue glow."
+                  },
+                  {
+                    "id": "s9",
+                    "p": 3,
+                    "text": "Interestingly, these underwater tricks are now inspiring human technology."
+                  },
+                  {
+                    "id": "s10",
+                    "p": 3,
+                    "text": "Marine biologists and engineers are studying how deep-sea animals produce light without creating heat, hoping to achieve far more energy-saving lamps and medical imaging tools."
+                  },
+                  {
+                    "id": "s11",
+                    "p": 3,
+                    "text": "However, scientists warn that deep-sea mining and ocean pollution pose a growing threat to these fragile habitats."
+                  },
+                  {
+                    "id": "s12",
+                    "p": 3,
+                    "text": "Recent studies suggest that disturbing the seafloor could wipe out species before humans even discover them."
+                  },
+                  {
+                    "id": "s13",
+                    "p": 3,
+                    "text": "Therefore, researchers urge governments to protect the deep ocean—not only to save rare marine life, but also to preserve a priceless source of scientific inspiration in the long run."
+                  }
+                ],
+                "questions": [
+                  {
+                    "id": "G1-M01-Q11",
+                    "prompt": "11.【主旨題】What is the main idea of this passage?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "Why human divers cannot stay underwater for more than an hour.",
+                        "trapType": "無中生有（原文未提及潛水員停留時間）"
+                      },
+                      {
+                        "key": "B",
+                        "text": "How deep-sea creatures use natural light to survive, inspire science, and why they need protection.",
+                        "trapType": ""
+                      },
+                      {
+                        "key": "C",
+                        "text": "Why the anglerfish is more dangerous than all other ocean animals.",
+                        "trapType": "以偏概全＋極端字眼（只抓單一例子且加上 all other）"
+                      },
+                      {
+                        "key": "D",
+                        "text": "How ocean pollution has already turned the entire midnight zone bright blue.",
+                        "trapType": "張冠李戴（把生物藍光與海洋汙染混為一談）"
+                      }
+                    ],
+                    "answer": "B",
+                    "evidenceSentenceId": "s3",
+                    "paraphrase": {
+                      "original": "amazing survival skills + inspiring human technology + protect the deep ocean",
+                      "option": "use natural light to survive, inspire science, and why they need protection"
+                    },
+                    "hint": "提示：主旨題看「三段各自的主題句」（s3、s9、s13），哪個選項完整涵蓋了「生存技巧＋啟發科技＋需要保護」三層重點？",
+                    "clue": "第一段深海生物生存力(s3) ＋ 第二段發光技巧(s4–s8) ＋ 第三段啟發科技與呼籲保育(s9–s13)",
+                    "step": "主旨必須涵蓋全文各段核心 → (B) 精準整合生存、科學啟發與保護三要素 → 選 (B)。",
+                    "trap": "(C) 只講到第 2 段的鮟鱇魚，是典型的「以偏概全」陷阱！",
+                    "vocabTag": "creature"
+                  },
+                  {
+                    "id": "G1-M01-Q12",
+                    "prompt": "12.【細節題】According to the passage, why have many deep-sea creatures developed eyes that are especially sensitive to blue light?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "Because blue light can reach the greatest distance underwater.",
+                        "trapType": ""
+                      },
+                      {
+                        "key": "B",
+                        "text": "Because blue light produces more heat than other colors.",
+                        "trapType": "與原文相反（原文 s10 明確說發光不產熱 without creating heat）"
+                      },
+                      {
+                        "key": "C",
+                        "text": "Because sunlight turns bright blue once it hits the seafloor.",
+                        "trapType": "與原文相反（原文 s1 說陽光根本照不到午夜層）"
+                      },
+                      {
+                        "key": "D",
+                        "text": "Because only squid are able to produce blue light in the ocean.",
+                        "trapType": "極端字眼（only squid 與原文 nearly 80% 矛盾）"
+                      }
+                    ],
+                    "answer": "A",
+                    "evidenceSentenceId": "s8",
+                    "paraphrase": {
+                      "original": "blue light travels farthest underwater",
+                      "option": "blue light can reach the greatest distance underwater"
+                    },
+                    "hint": "提示：回第二段找關鍵字 `sensitive eyes`，看看這句開頭的 `Since ...`（因為……）給出什麼原因！",
+                    "clue": "Since blue light travels farthest underwater, many deep-sea species have grown extremely sensitive eyes (s8)",
+                    "step": "原文 travels farthest（傳播最遠）＝ 選項 reach the greatest distance（到達最遠距離）→ 選 (A)。",
+                    "trap": "(B) 與 (C) 都是故意和原文事實顛倒的誘答選項！",
+                    "vocabTag": "sensitive"
+                  },
+                  {
+                    "id": "G1-M01-Q13",
+                    "prompt": "13.【細節與換句話說】How are engineers currently learning from bioluminescent sea creatures?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "By using squid to carry underwater cameras into mining sites.",
+                        "trapType": "無中生有（原文沒說用魷魚背相機）"
+                      },
+                      {
+                        "key": "B",
+                        "text": "By studying their heat-free light to design energy-efficient lighting and medical tools.",
+                        "trapType": ""
+                      },
+                      {
+                        "key": "C",
+                        "text": "By turning deep-sea fish into a new food source for coastal cities.",
+                        "trapType": "無中生有（原文完全未提食用）"
+                      },
+                      {
+                        "key": "D",
+                        "text": "By teaching marine animals to avoid polluted ocean zones.",
+                        "trapType": "無中生有"
+                      }
+                    ],
+                    "answer": "B",
+                    "evidenceSentenceId": "s10",
+                    "paraphrase": {
+                      "original": "produce light without creating heat, hoping to achieve far more energy-saving lamps and medical imaging tools",
+                      "option": "heat-free light to design energy-efficient lighting and medical tools"
+                    },
+                    "hint": "提示：回第三段找關鍵字 `engineers`（工程師），他們正在研究生物的哪種發光特性來設計什麼產品？",
+                    "clue": "produce light without creating heat, hoping to achieve far more energy-saving lamps and medical imaging tools (s10)",
+                    "step": "without creating heat → heat-free；energy-saving lamps → energy-efficient lighting → 完美同義替換，選 (B)。",
+                    "trap": "這題是標準的「Paraphrase 換句話說」考題，認出 energy-saving ＝ energy-efficient 就秒殺！",
+                    "vocabTag": "achieve"
+                  },
+                  {
+                    "id": "G1-M01-Q14",
+                    "prompt": "14.【推論題】What can be inferred from the final paragraph about deep-sea mining?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "It has already helped biologists discover most species on the seafloor.",
+                        "trapType": "因果倒置（採礦是可能滅絕尚未發現的物種，而非幫助發現）"
+                      },
+                      {
+                        "key": "B",
+                        "text": "It is completely harmless as long as it takes place below 1,000 meters.",
+                        "trapType": "與原文相反＋極端字眼（completely harmless）"
+                      },
+                      {
+                        "key": "C",
+                        "text": "It may cause humans to lose valuable future scientific discoveries.",
+                        "trapType": ""
+                      },
+                      {
+                        "key": "D",
+                        "text": "Governments have already banned all human activity in the deep ocean.",
+                        "trapType": "無中生有＋極端字眼（原文是「呼籲保護」，尚未全面禁止）"
+                      }
+                    ],
+                    "answer": "C",
+                    "evidenceSentenceId": "s12",
+                    "paraphrase": {
+                      "original": "wipe out species before humans even discover them + preserve a priceless source of scientific inspiration",
+                      "option": "may cause humans to lose valuable future scientific discoveries"
+                    },
+                    "hint": "提示：結合最後兩句（s12 & s13）：破壞海底會在人類發現前消滅物種，而這些生物正是科學靈感的寶庫，這代表什麼後果？",
+                    "clue": "disturbing the seafloor could wipe out species before humans even discover them (s12) ＋ priceless source of scientific inspiration (s13)",
+                    "step": "深海採礦會威脅並消滅尚未被發現的物種 → 連帶讓人類失去未來寶貴的科學啟發 → 選 (C)。",
+                    "trap": "(D) 常見陷阱：原文說 researchers urge governments（呼籲政府保護），不等於政府「已經全面禁止（already banned all）」！",
+                    "vocabTag": "threat"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "G1-M02",
+          "num": 2,
+          "week": 1,
+          "dayTag": "心理效應 × 飲食文化",
+          "title": "第 2 回｜曼德拉集體記憶 × 世界各地的早餐哲學",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-16 18:00"
+          }
+        },
+        {
+          "id": "G1-M03",
+          "num": 3,
+          "week": 1,
+          "dayTag": "公平貿易 × 數位資安",
+          "title": "第 3 回｜一杯咖啡背後的公平貿易 × 無密碼通行密鑰時代",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-18 18:00"
+          }
+        },
+        {
+          "id": "G1-M04",
+          "num": 4,
+          "week": 2,
+          "dayTag": "藝術美學 × 動物行為",
+          "title": "第 4 回｜日本花道的留白美學 × 牧羊犬的團隊智慧",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-21 18:00"
+          }
+        },
+        {
+          "id": "G1-M05",
+          "num": 5,
+          "week": 2,
+          "dayTag": "氣候科技 × 人際溝通",
+          "title": "第 5 回｜把廢塑膠變碳捕捉工具 × 道歉背後的心理學",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-23 18:00"
+          }
+        },
+        {
+          "id": "G1-M06",
+          "num": 6,
+          "week": 2,
+          "dayTag": "文學經典 × 歷史人道",
+          "title": "第 6 回｜從小氣財神看節慶精神 × 紅十字會的誕生故事",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-25 18:00"
+          }
+        },
+        {
+          "id": "G1-M07",
+          "num": 7,
+          "week": 3,
+          "dayTag": "跨文化節慶 × 語言起源",
+          "title": "第 7 回｜全球跨年祈福習俗 × 莎士比亞創造的日常片語",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-28 18:00"
+          }
+        },
+        {
+          "id": "G1-M08",
+          "num": 8,
+          "week": 3,
+          "dayTag": "城市政策 × 校園制度",
+          "title": "第 8 回｜阿姆斯特丹的高碳廣告禁令 × 各國開學日的秘密",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-30 18:00"
+          }
+        },
+        {
+          "id": "G1-M09",
+          "num": 9,
+          "week": 3,
+          "dayTag": "台灣走讀 × 藝術史",
+          "title": "第 9 回｜走進桃園茶鄉與老街 × 印象派如何改寫光影繪畫",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-01 18:00"
+          }
+        },
+        {
+          "id": "G1-M10",
+          "num": 10,
+          "week": 4,
+          "dayTag": "社群現象 × 自我成長",
+          "title": "第 10 回｜從連鎖信到社群標籤 × 擺脫過度自我批判",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-04 18:00"
+          }
+        },
+        {
+          "id": "G1-M11",
+          "num": 11,
+          "week": 4,
+          "dayTag": "科技倫理 × 冬季民俗",
+          "title": "第 11 回｜即時定位 App 的隱私兩難 × 穿越百年的雪人演變史",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-06 18:00"
+          }
+        },
+        {
+          "id": "G1-M12",
+          "num": 12,
+          "week": 4,
+          "dayTag": "綠色能源 × 休閒生活",
+          "title": "第 12 回｜北歐極寒之地的 AI 資料中心 × 培養嗜好的腦科學",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-08 18:00"
+          }
+        },
+        {
+          "id": "G1-M13",
+          "num": 13,
+          "week": 5,
+          "dayTag": "太空探索 × 聲音生態",
+          "title": "第 13 回｜軌道上的太空垃圾清理 × 海洋噪音對鯨魚的影響",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-11 18:00"
+          }
+        },
+        {
+          "id": "G1-M14",
+          "num": 14,
+          "week": 5,
+          "dayTag": "睡眠科學 × 行為經濟",
+          "title": "第 14 回｜青少年為何總是晚睡 × 商店定價的心理小機關",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-13 18:00"
+          }
+        },
+        {
+          "id": "G1-M15",
+          "num": 15,
+          "week": 5,
+          "dayTag": "未來工作 × 考前總驗收",
+          "title": "第 15 回｜AI 時代最珍貴的人類能力 × 高一三段高頻字終極挑戰",
+          "scope": "高一第三次段考全範圍打散（B1 L7–9・4U 12月・7000單 3+4・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-15 18:00"
+          }
+        }
+      ]
+    },
+    "g2": {
+      "label": "高二額外學習組",
+      "shortLabel": "高二",
+      "examScope": "115-1 第三次段考全範圍打散（B3 L7–9・解析英語 461・7000單 3+10・補充教材）｜每回：單字背誦 → 文意選填＋閱讀測驗 → 四維深度檢討",
+      "missions": [
+        {
+          "id": "G2-M01",
+          "num": 1,
+          "week": 1,
+          "dayTag": "數位心理 × 氣候建築",
+          "title": "第 1 回｜短影音注意力危機 × 3D 列印泥土建築",
+          "scope": "高二第三次段考全範圍打散（B3 L7–L9・IVY 461 W1–W4・7000單 3+10・補充教材）｜段考範圍核心詞彙覆蓋率 100%",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": true,
+          "defaultRelease": {
+            "mode": "open",
+            "unlockAt": "2026-12-14 18:00"
+          },
+          "review": {
+            "durationMin": 20,
+            "goal": "先背熟接下來「短影音注意力（文意選填）」與「3D 列印泥土屋（閱讀測驗）」會用到的 22 個高二段考範圍單字，通過 6 題快篩驗收（≥ 5 題）即可解鎖實戰！",
+            "vocab": [
+              {
+                "w": "addictive",
+                "pos": "adj.",
+                "zh": "使人上癮的，容易成癮的",
+                "ex": "Short-form video apps are engineered to be as addictive as possible.",
+                "src": "IVY W4",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "prolonged",
+                "pos": "adj.",
+                "zh": "長時間的，持續很久的",
+                "ex": "Prolonged exposure to rapid video feeds can leave the brain mentally tired.",
+                "src": "IVY W3",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "disrupt",
+                "pos": "vt.",
+                "zh": "打斷，干擾，使中斷",
+                "ex": "Constant notifications can easily disrupt deep studying and sleep cycles.",
+                "src": "IVY W3",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "tendency",
+                "pos": "n.",
+                "zh": "傾向，趨勢（have a tendency to V）",
+                "ex": "Many teenagers have a tendency to check their phones every few minutes.",
+                "src": "7000單 10-1",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "concentration",
+                "pos": "n.",
+                "zh": "專注力，集中注意力",
+                "ex": "Reading long essays requires steady concentration rather than quick scrolling.",
+                "src": "IVY W4",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "accelerate",
+                "pos": "v.",
+                "zh": "加速，加快",
+                "ex": "Algorithmic feeds accelerate the speed at which users jump between topics.",
+                "src": "7000單 10-2",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "regain",
+                "pos": "vt.",
+                "zh": "重新獲得，恢復",
+                "ex": "Setting screen-free hours helps students regain control over their attention.",
+                "src": "IVY W4",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "routine",
+                "pos": "n.",
+                "zh": "例行公事，日常作息",
+                "ex": "Building a quiet evening reading routine improves both focus and sleep.",
+                "src": "B3L8 課本",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "drastic",
+                "pos": "adj.",
+                "zh": "激烈的，大幅度的",
+                "ex": "You do not need drastic rules like throwing away your phone to improve focus.",
+                "src": "B3L7 課本",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "voluntarily",
+                "pos": "adv.",
+                "zh": "自願地，主動地",
+                "ex": "Several students voluntarily turned off social media alerts during exam week.",
+                "src": "IVY W3 / 10-1",
+                "part": "banked_cloze"
+              },
+              {
+                "w": "massive",
+                "pos": "adj.",
+                "zh": "巨大的，龐大的",
+                "ex": "A massive 3D printer can build the walls of an eco-home in just days.",
+                "src": "補充 G2-1",
+                "part": "reading"
+              },
+              {
+                "w": "construction",
+                "pos": "n.",
+                "zh": "建造，建築工程",
+                "ex": "Traditional concrete construction produces a huge amount of carbon emissions.",
+                "src": "補充 G2-1",
+                "part": "reading"
+              },
+              {
+                "w": "abundant",
+                "pos": "adj.",
+                "zh": "豐富的，充裕的",
+                "ex": "Raw clay and local soil are abundant resources in many dry regions.",
+                "src": "7000單 10-2",
+                "part": "reading"
+              },
+              {
+                "w": "vulnerable",
+                "pos": "adj.",
+                "zh": "脆弱的，易受傷害的（vulnerable to）",
+                "ex": "Low-income communities are often the most vulnerable to extreme heatwaves.",
+                "src": "IVY W1",
+                "part": "reading"
+              },
+              {
+                "w": "drought",
+                "pos": "n.",
+                "zh": "乾旱，旱災",
+                "ex": "Severe drought has forced architects to rethink how homes save water and energy.",
+                "src": "IVY W3",
+                "part": "reading"
+              },
+              {
+                "w": "innovation",
+                "pos": "n.",
+                "zh": "創新，革新",
+                "ex": "Combining ancient earth building with robotics is a remarkable innovation.",
+                "src": "補充 G2-5",
+                "part": "reading"
+              },
+              {
+                "w": "assess",
+                "pos": "vt.",
+                "zh": "評估，評定",
+                "ex": "Engineers carefully assess how printed clay walls handle heavy rain and earthquakes.",
+                "src": "7000單 10-3",
+                "part": "reading"
+              },
+              {
+                "w": "capability",
+                "pos": "n.",
+                "zh": "能力，性能",
+                "ex": "New printing nozzles have expanded the capability to create curved roofs.",
+                "src": "7000單 10-4",
+                "part": "reading"
+              },
+              {
+                "w": "compatible",
+                "pos": "adj.",
+                "zh": "相容的，契合的（compatible with）",
+                "ex": "Natural earth mixtures are far more compatible with local climates than steel.",
+                "src": "7000單 10-5",
+                "part": "reading"
+              },
+              {
+                "w": "outweigh",
+                "pos": "vt.",
+                "zh": "勝過，比……更重要",
+                "ex": "Supporters argue that long-term climate benefits outweigh initial equipment costs.",
+                "src": "IVY W4",
+                "part": "reading"
+              },
+              {
+                "w": "collapse",
+                "pos": "v./n.",
+                "zh": "倒塌，崩潰",
+                "ex": "Proper structural testing ensures the printed domes will not collapse under stress.",
+                "src": "B3L7 課本",
+                "part": "reading"
+              },
+              {
+                "w": "commitment",
+                "pos": "n.",
+                "zh": "承諾，投入（commitment to）",
+                "ex": "Scaling green housing requires long-term commitment from both cities and builders.",
+                "src": "7000單 10-5",
+                "part": "reading"
+              }
+            ],
+            "radars": [
+              {
+                "title": "學測雷達 1｜高二文意選填「詞性＋副詞位置」秒判",
+                "pattern": "adv. 常夾在「主詞＋___＋動詞」之間（如 students voluntarily turned off）；動詞看前面的 can / to / may；名詞看所有格／冠詞",
+                "tip": "先用詞性篩選鈕把 10 選項切開，通常 1 個副詞格 5 秒就能先拿分，剩下 n./v./adj. 各 3 選 1 壓力大減！"
+              },
+              {
+                "title": "學測雷達 2｜高二閱測「證據句定位 ＋ 換句話說 ＋ 剔除極端選項」",
+                "pattern": "原文：far more compatible with local climates ↔ 選項：better suited to regional weather conditions",
+                "tip": "選項出現 completely / solely / impossible / all 等絕對字眼時，90% 是過度推論陷阱，務必回原文核對語氣強度！"
+              }
+            ]
+          },
+          "exam": {
+            "recommendedMin": 16,
+            "sections": [
+              {
+                "id": "S1",
+                "type": "banked_cloze",
+                "title": "一、文意選填（10 題，10 選 10）",
+                "topic": "數位心理｜短影音時代，如何搶回被演算法切碎的專注力？",
+                "instruction": "請閱讀短文，先運用詞性篩選判斷空格詞性，再從 (A)–(J) 選出最適當的單字（每個選項限用一次）。",
+                "passage": "Open a short-video app for a quick five-minute break, and you may suddenly look up to find an entire hour gone. Because these platforms deliver endless novelty in fifteen-second bursts, their design is intentionally __(1)__. While watching a few funny clips seems harmless, psychologists warn that __(2)__ exposure to fast-paced feeds gradually reshapes how our brains process information. Over time, frequent screen switching can __(3)__ our natural ability to stay engaged with a single demanding task, such as reading a textbook chapter. Researchers observe that heavy users develop a strong __(4)__ to reach for their phones the moment they feel even slight boredom. Worse still, constant pop-up alerts __(5)__ mental fatigue, leaving students exhausted before they even begin their homework. As a result, many teens complain that their __(6)__ breaks down after just a few paragraphs of silent reading. Fortunately, cognitive scientists emphasize that the brain remains flexible and can __(7)__ its deep-focus muscles with steady practice. Improving attention does not require __(8)__ measures like deleting every app overnight. Instead, experts recommend starting small: building a phone-free evening __(9)__ of twenty minutes of uninterrupted reading. In a recent high school experiment, students who __(10)__ kept their devices in another room during study sessions reported sharper memory and far less anxiety within two weeks.",
+                "wordBank": [
+                  {
+                    "key": "A",
+                    "word": "addictive",
+                    "pos": "adj."
+                  },
+                  {
+                    "key": "B",
+                    "word": "prolonged",
+                    "pos": "adj."
+                  },
+                  {
+                    "key": "C",
+                    "word": "disrupt",
+                    "pos": "v."
+                  },
+                  {
+                    "key": "D",
+                    "word": "tendency",
+                    "pos": "n."
+                  },
+                  {
+                    "key": "E",
+                    "word": "concentration",
+                    "pos": "n."
+                  },
+                  {
+                    "key": "F",
+                    "word": "accelerate",
+                    "pos": "v."
+                  },
+                  {
+                    "key": "G",
+                    "word": "regain",
+                    "pos": "v."
+                  },
+                  {
+                    "key": "H",
+                    "word": "routine",
+                    "pos": "n."
+                  },
+                  {
+                    "key": "I",
+                    "word": "drastic",
+                    "pos": "adj."
+                  },
+                  {
+                    "key": "J",
+                    "word": "voluntarily",
+                    "pos": "adv."
+                  }
+                ],
+                "questions": [
+                  {
+                    "id": "G2-M01-Q01",
+                    "blank": 1,
+                    "prompt": "第 (1) 格",
+                    "answer": "A",
+                    "xray": "[be 動詞 is] ＋ [副詞 intentionally] ＋ [形容詞 ___]",
+                    "hint": "提示：be 動詞＋副詞後面需要「形容詞」；原本只想滑 5 分鐘結果滑掉 1 小時，因為平台設計刻意讓人「怎樣」？",
+                    "clue": "five-minute break ... entire hour gone ... design is intentionally _____",
+                    "step": "篩出形容詞 (A)(B)(I) → 讓人停不下來、不知不覺滑掉一小時 → 選 (A) addictive（令人上癮的）。",
+                    "trap": "別因前面有 intentionally（副詞）就誤填另一個副詞 (J) voluntarily！is + adv. + adj. 才是完整主詞補語。",
+                    "vocabTag": "addictive"
+                  },
+                  {
+                    "id": "G2-M01-Q02",
+                    "blank": 2,
+                    "prompt": "第 (2) 格",
+                    "answer": "B",
+                    "xray": "[名詞子句主詞：形容詞 ___] ＋ [不可數名詞 exposure（暴露／接觸）]",
+                    "hint": "提示：修飾名詞 `exposure` 需要「形容詞」，且與前句 `a few funny clips`（看幾支短片）對比，指「長時間的」接觸！",
+                    "clue": "While watching a few funny clips seems harmless, _____ exposure to fast-paced feeds",
+                    "step": "與「幾支短片」形成對比 → 「長時間的接觸（prolonged exposure）」為 IVY W3/W4 黃金搭配 → 選 (B) prolonged。",
+                    "trap": "drastic（激烈的）通常修飾 measures / changes，不會形容 exposure。",
+                    "vocabTag": "prolonged"
+                  },
+                  {
+                    "id": "G2-M01-Q03",
+                    "blank": 3,
+                    "prompt": "第 (3) 格",
+                    "answer": "C",
+                    "xray": "[助動詞 can] ＋ [原形及物動詞 ___] ＋ [受詞 our natural ability]",
+                    "hint": "提示：can 後面接原形動詞；頻繁切換螢幕會「干擾／中斷」我們專注處理單一任務的能力。",
+                    "clue": "frequent screen switching can _____ our natural ability to stay engaged",
+                    "step": "動詞選項 (C)(F)(G) → 切換螢幕對專注能力造成負面破壞 → 選 (C) disrupt（干擾／打斷）。",
+                    "trap": "(F) accelerate（加速）與 (G) regain（重獲）語意皆與負面干擾不合。",
+                    "vocabTag": "disrupt"
+                  },
+                  {
+                    "id": "G2-M01-Q04",
+                    "blank": 4,
+                    "prompt": "第 (4) 格",
+                    "answer": "D",
+                    "xray": "[develop a strong] ＋ [單數名詞 ___] ＋ [不定詞 to reach for]",
+                    "hint": "提示：看結構 `develop a strong _____ to V`，哪個名詞常接不定詞 `to V` 表「有做某事的傾向」？",
+                    "clue": "develop a strong _____ to reach for their phones（have/develop a tendency to V）",
+                    "step": "名詞選項 (D)(E)(H) → 唯一固定接 to V 表「傾向」的是 tendency → 選 (D) tendency。",
+                    "trap": "concentration（專注力）為不可數名詞，絕不會加冠詞 a！",
+                    "vocabTag": "tendency"
+                  },
+                  {
+                    "id": "G2-M01-Q05",
+                    "blank": 5,
+                    "prompt": "第 (5) 格",
+                    "answer": "F",
+                    "xray": "[複數主詞 constant pop-up alerts] ＋ [原形及物動詞 ___] ＋ [受詞 mental fatigue]",
+                    "hint": "提示：複數主詞後缺「原形動詞」；不斷跳出的通知會「加速」心智疲勞，還沒開始寫作業就累了。",
+                    "clue": "constant pop-up alerts _____ mental fatigue, leaving students exhausted",
+                    "step": "剩餘動詞 (F) accelerate 與 (G) regain → 讓疲勞來得更快＝「加速心智疲勞」→ 選 (F) accelerate。",
+                    "trap": "別被 exhausted 帶偏選錯詞性，這裡是「主詞(通知) + 動詞 + 受詞(心智疲勞)」完整骨架。",
+                    "vocabTag": "accelerate"
+                  },
+                  {
+                    "id": "G2-M01-Q06",
+                    "blank": 6,
+                    "prompt": "第 (6) 格",
+                    "answer": "E",
+                    "xray": "[所有格 their] ＋ [不可數單數名詞 ___] ＋ [三單動詞 breaks down]",
+                    "hint": "提示：後面動詞是三單 `breaks down`（瓦解／中斷），默讀幾段文字後就撐不住的是他們的「什麼」？",
+                    "clue": "their _____ breaks down after just a few paragraphs of silent reading",
+                    "step": "剩餘名詞 (E) concentration 與 (H) routine → 讀幾段就斷線的是「專注力」→ 選 (E) concentration。",
+                    "trap": "routine（例行作息）不會在「讀幾段文字後」瓦解。",
+                    "vocabTag": "concentration"
+                  },
+                  {
+                    "id": "G2-M01-Q07",
+                    "blank": 7,
+                    "prompt": "第 (7) 格",
+                    "answer": "G",
+                    "xray": "[助動詞 can] ＋ [原形及物動詞 ___] ＋ [受詞 its deep-focus muscles]",
+                    "hint": "提示：句首有 `Fortunately`（幸運的是），語氣翻正！大腦很有彈性，透過練習可以「重新找回」深度專注力。",
+                    "clue": "Fortunately, the brain remains flexible and can _____ its deep-focus muscles",
+                    "step": "動詞只剩最後一個 (G) regain（重獲／恢復），與 Fortunately 語氣完全呼應 → 選 (G)。",
+                    "trap": "Fortunately 是極強的轉折訊號詞，代表從前半段問題轉向後半段解方！",
+                    "vocabTag": "regain"
+                  },
+                  {
+                    "id": "G2-M01-Q08",
+                    "blank": 8,
+                    "prompt": "第 (8) 格",
+                    "answer": "I",
+                    "xray": "[does not require] ＋ [形容詞 ___] ＋ [複數名詞 measures]",
+                    "hint": "提示：後面緊跟著 `measures`（措施），並舉例「一夜之間刪光所有 App」，這屬於什麼樣的措施？",
+                    "clue": "does not require _____ measures like deleting every app overnight",
+                    "step": "形容詞僅剩 (I) drastic，且 drastic measures（激烈措施）為 B3L7 必考搭配 → 選 (I)。",
+                    "trap": "背下 drastic measures / drastic changes 這組搭配，學測看到直接秒選。",
+                    "vocabTag": "drastic"
+                  },
+                  {
+                    "id": "G2-M01-Q09",
+                    "blank": 9,
+                    "prompt": "第 (9) 格",
+                    "answer": "H",
+                    "xray": "[building a phone-free evening] ＋ [單數名詞 ___] ＋ [of twenty minutes]",
+                    "hint": "提示：名詞選項只剩最後一個！專家建議建立一個「每天傍晚不碰手機閱讀 20 分鐘的『例行作息』」。",
+                    "clue": "building a phone-free evening _____ of twenty minutes of uninterrupted reading",
+                    "step": "名詞只剩 (H) routine（例行作息），搭配 build a ... routine（建立作息）完全契合 → 選 (H)。",
+                    "trap": "B3L8 課本剛學過 workout routine，這裡換成 evening reading routine 就是跨單元活用！",
+                    "vocabTag": "routine"
+                  },
+                  {
+                    "id": "G2-M01-Q10",
+                    "blank": 10,
+                    "prompt": "第 (10) 格",
+                    "answer": "J",
+                    "xray": "[關代主詞 who] ＋ [副詞 ___] ＋ [過去式動詞 kept]",
+                    "hint": "提示：空格夾在主詞 `who` 和動詞 `kept` 中間，整個句子主詞動詞都齊全了，這裡只能放什麼詞性？",
+                    "clue": "students who _____ kept their devices in another room（S ＋ adv. ＋ V）",
+                    "step": "修飾動詞 kept 必須填副詞 → 全表唯一副詞 (J) voluntarily（自願地）→ 秒選 (J)。",
+                    "trap": "副詞插在「主詞與動詞之間」是學測文意選填最愛考的送分格！",
+                    "vocabTag": "voluntarily"
+                  }
+                ]
+              },
+              {
+                "id": "S2",
+                "type": "reading",
+                "title": "二、閱讀測驗（4 題）",
+                "topic": "氣候建築｜3D 列印泥土屋如何回應極端氣候與居住危機？",
+                "instruction": "請仔細閱讀短文，並選出第 (11)–(14) 題最適當的答案。",
+                "sentences": [
+                  {
+                    "id": "s1",
+                    "p": 1,
+                    "text": "Modern concrete has shaped almost every city skyline, yet its environmental cost is staggering."
+                  },
+                  {
+                    "id": "s2",
+                    "p": 1,
+                    "text": "Traditional cement production accounts for roughly eight percent of global carbon emissions, accelerating the very climate crisis that leaves millions of households vulnerable to extreme heat and prolonged drought."
+                  },
+                  {
+                    "id": "s3",
+                    "p": 1,
+                    "text": "In response, a growing movement of architects and engineers is turning to a surprising innovation: massive 3D printers that construct homes out of raw local soil and clay."
+                  },
+                  {
+                    "id": "s4",
+                    "p": 2,
+                    "text": "Instead of shipping heavy steel and concrete across long distances, these robotic arms squeeze carefully mixed layers of earth, water, and natural fibers into curved walls."
+                  },
+                  {
+                    "id": "s5",
+                    "p": 2,
+                    "text": "Because raw earth is an abundant resource in most regions, builders can dramatically cut transportation fuel and construction waste."
+                  },
+                  {
+                    "id": "s6",
+                    "p": 2,
+                    "text": "Equally important, thick clay walls are far more compatible with hot climates than thin concrete boxes: they naturally absorb daytime heat and release it slowly at night, reducing the need for air conditioning."
+                  },
+                  {
+                    "id": "s7",
+                    "p": 2,
+                    "text": "In recent demonstration projects in Italy and Texas, robotic printers completed entire house shells in under two hundred hours with minimal human labor."
+                  },
+                  {
+                    "id": "s8",
+                    "p": 3,
+                    "text": "Despite these exciting results, experts caution that earth-printed housing is not yet a miracle cure."
+                  },
+                  {
+                    "id": "s9",
+                    "p": 3,
+                    "text": "Local soil quality varies widely from site to site, so engineers must thoroughly assess each mixture to make sure the finished structures will not crack or collapse during heavy storms or earthquakes."
+                  },
+                  {
+                    "id": "s10",
+                    "p": 3,
+                    "text": "Moreover, current printing equipment remains expensive to transport, and strict municipal building codes often lack clear standards for earthen domes, slowing down official approval."
+                  },
+                  {
+                    "id": "s11",
+                    "p": 3,
+                    "text": "Still, many urban planners believe the long-term climate and housing benefits far outweigh these early obstacles."
+                  },
+                  {
+                    "id": "s12",
+                    "p": 3,
+                    "text": "With continued research to expand printing capability and stronger policy commitment from local governments, printed earth architecture could soon move from experimental prototypes into everyday neighborhoods."
+                  }
+                ],
+                "questions": [
+                  {
+                    "id": "G2-M01-Q11",
+                    "prompt": "11.【主旨與架構題】What is the primary purpose of this passage?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "To argue that all concrete buildings worldwide should be torn down immediately.",
+                        "trapType": "極端字眼＋過度推論（all / immediately 遠超原文語氣）"
+                      },
+                      {
+                        "key": "B",
+                        "text": "To introduce 3D-printed earth homes, explaining both their climate advantages and current challenges.",
+                        "trapType": ""
+                      },
+                      {
+                        "key": "C",
+                        "text": "To compare the housing markets of Italy and Texas in detail.",
+                        "trapType": "以偏概全（義大利與德州僅在第 2 段舉例一次）"
+                      },
+                      {
+                        "key": "D",
+                        "text": "To prove that ancient clay houses were stronger than modern steel skyscrapers.",
+                        "trapType": "無中生有（原文未比較古泥屋與摩天大樓強度）"
+                      }
+                    ],
+                    "answer": "B",
+                    "evidenceSentenceId": "s8",
+                    "paraphrase": {
+                      "original": "innovation: 3D printers + climate advantages (P2) + Despite these exciting results, experts caution... challenges (P3)",
+                      "option": "introduce 3D-printed earth homes, explaining both their climate advantages and current challenges"
+                    },
+                    "hint": "提示：看三段脈絡——第一段提水泥碳排問題與 3D 泥土屋登場、第二段講好處、第三段以 `Despite these exciting results` 轉折談限制與未來！",
+                    "clue": "第一段背景與創新(s3) ＋ 第二段優勢(s4–s7) ＋ 第三段 Despite 轉折挑戰與展望(s8–s12)",
+                    "step": "完整涵蓋「介紹創新工法＋環境優點＋目前面臨的限制」的只有 (B) → 選 (B)。",
+                    "trap": "(A) 的 all 與 immediately 屬於學測標準「極端語氣」誘答！",
+                    "vocabTag": "innovation"
+                  },
+                  {
+                    "id": "G2-M01-Q12",
+                    "prompt": "12.【細節與換句話說】Why do thick 3D-printed clay walls help lower electricity use in hot regions?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "They generate solar electricity directly from desert sunlight.",
+                        "trapType": "無中生有（原文未提太陽能發電）"
+                      },
+                      {
+                        "key": "B",
+                        "text": "They naturally regulate indoor temperatures, decreasing reliance on cooling systems.",
+                        "trapType": ""
+                      },
+                      {
+                        "key": "C",
+                        "text": "They block all water and air from entering the house.",
+                        "trapType": "無中生有＋極端字眼"
+                      },
+                      {
+                        "key": "D",
+                        "text": "They are painted with special reflective steel coatings.",
+                        "trapType": "張冠李戴（原文說少用鋼材，不是塗鋼漆）"
+                      }
+                    ],
+                    "answer": "B",
+                    "evidenceSentenceId": "s6",
+                    "paraphrase": {
+                      "original": "naturally absorb daytime heat and release it slowly at night, reducing the need for air conditioning",
+                      "option": "naturally regulate indoor temperatures, decreasing reliance on cooling systems"
+                    },
+                    "hint": "提示：回第二段找 `air conditioning`（冷氣）這一句，看看厚泥土牆白天和晚上對熱能做了什麼事！",
+                    "clue": "naturally absorb daytime heat and release it slowly at night, reducing the need for air conditioning (s6)",
+                    "step": "白天吸熱、夜間緩慢釋放 ＝ regulate indoor temperatures（調節室溫）；reducing the need for air conditioning ＝ decreasing reliance on cooling systems → 選 (B)。",
+                    "trap": "這題考的就是學測最愛的 Paraphrase：air conditioning → cooling systems！",
+                    "vocabTag": "compatible"
+                  },
+                  {
+                    "id": "G2-M01-Q13",
+                    "prompt": "13.【細節題】Which of the following is NOT mentioned as a current challenge for earth-printed housing in Paragraph 3?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "Differences in local soil quality require careful safety evaluation.",
+                        "trapType": "原文 s9 有明確提到"
+                      },
+                      {
+                        "key": "B",
+                        "text": "Moving large 3D-printing machines between sites is still costly.",
+                        "trapType": "原文 s10 有明確提到"
+                      },
+                      {
+                        "key": "C",
+                        "text": "Existing city regulations do not always provide clear guidelines for approval.",
+                        "trapType": "原文 s10 有明確提到"
+                      },
+                      {
+                        "key": "D",
+                        "text": "Homeowners refuse to live in curved buildings for cultural reasons.",
+                        "trapType": ""
+                      }
+                    ],
+                    "answer": "D",
+                    "evidenceSentenceId": "s10",
+                    "paraphrase": {
+                      "original": "soil varies (s9) + equipment expensive to transport (s10) + building codes lack clear standards (s10)",
+                      "option": "(D) cultural refusal is NEVER mentioned"
+                    },
+                    "hint": "提示：注意題幹大寫的 `NOT`！回到第三段（s9–s10）逐一核對：土壤品質、設備運送成本、建築法規標準都有提到，哪一項根本沒寫？",
+                    "clue": "s9 提 soil quality varies / assess safety；s10 提 equipment expensive to transport ＋ building codes lack clear standards",
+                    "step": "(A)(B)(C) 都能在 s9–s10 找到精準對應，唯獨 (D)「屋主因文化因素拒絕住曲面建築」完全無中生有 → 選 (D)。",
+                    "trap": "NOT 題最怕粗心沒看到 NOT 而急著選第一個對的敘述！先圈 NOT 再逐項打勾刪除。",
+                    "vocabTag": "assess"
+                  },
+                  {
+                    "id": "G2-M01-Q14",
+                    "prompt": "14.【作者態度與推論題】What is the author's overall attitude toward the future of 3D-printed earth homes?",
+                    "options": [
+                      {
+                        "key": "A",
+                        "text": "Cautiously optimistic—acknowledging present hurdles while seeing strong long-term potential.",
+                        "trapType": ""
+                      },
+                      {
+                        "key": "B",
+                        "text": "Completely doubtful—believing the technology will soon disappear due to high costs.",
+                        "trapType": "與原文相反＋極端字眼（Completely doubtful）"
+                      },
+                      {
+                        "key": "C",
+                        "text": "Entirely indifferent—suggesting housing materials make little difference to climate change.",
+                        "trapType": "與原文相反（第一段明確強調水泥占全球碳排 8%）"
+                      },
+                      {
+                        "key": "D",
+                        "text": "Overly enthusiastic—claiming no further testing or policy support is needed.",
+                        "trapType": "與原文相反（s12 明確說仍需要研究與政策承諾）"
+                      }
+                    ],
+                    "answer": "A",
+                    "evidenceSentenceId": "s11",
+                    "paraphrase": {
+                      "original": "experts caution ... Still, benefits far outweigh early obstacles ... could soon move into everyday neighborhoods",
+                      "option": "Cautiously optimistic—acknowledging present hurdles while seeing strong long-term potential"
+                    },
+                    "hint": "提示：同時看 s8（not yet a miracle cure）與 s11–s12（benefits far outweigh obstacles ... could soon move into everyday neighborhoods），作者態度是哪一種平衡立場？",
+                    "clue": "not yet a miracle cure (s8) ＋ Still, ... benefits far outweigh these early obstacles (s11) ＋ continued research & policy commitment (s12)",
+                    "step": "既點出目前限制（cautious），又肯定長期效益遠大於阻礙（optimistic）→ 學測最經典態度選項「審慎樂觀（Cautiously optimistic）」→ 選 (A)。",
+                    "trap": "學測科普文章的作者態度，凡出現 Completely / Entirely / Overly 等極端副詞幾乎都是錯的！",
+                    "vocabTag": "outweigh"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "G2-M02",
+          "num": 2,
+          "week": 1,
+          "dayTag": "生態入侵 × 運動復健",
+          "title": "第 2 回｜外來種鳥類如何改變城市生態 × 運動員的中西醫恢復術",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-16 18:00"
+          }
+        },
+        {
+          "id": "G2-M03",
+          "num": 3,
+          "week": 1,
+          "dayTag": "歷史瘟疫 × 商業設計",
+          "title": "第 3 回｜從黑死病看社會韌性 × IKEA 平板包裝的供應鏈革命",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-18 18:00"
+          }
+        },
+        {
+          "id": "G2-M04",
+          "num": 4,
+          "week": 2,
+          "dayTag": "科技安全 × 勞動經濟",
+          "title": "第 4 回｜鋰電池與 AI 假圖的雙重風險 × 現代職場性別結構轉變",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-21 18:00"
+          }
+        },
+        {
+          "id": "G2-M05",
+          "num": 5,
+          "week": 2,
+          "dayTag": "失敗心理 × 跨國追思",
+          "title": "第 5 回｜從失敗博物館看創新思維 × 菲律賓墓園裡的 Undas 團圓節",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-23 18:00"
+          }
+        },
+        {
+          "id": "G2-M06",
+          "num": 6,
+          "week": 2,
+          "dayTag": "電影配樂 × 物理遊戲",
+          "title": "第 6 回｜聲音與節奏如何操控銀幕情緒 × 疊疊樂背後的力學秘密",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-25 18:00"
+          }
+        },
+        {
+          "id": "G2-M07",
+          "num": 7,
+          "week": 3,
+          "dayTag": "交通政策 × 藝術工藝",
+          "title": "第 7 回｜高鐵與捷運如何重塑通勤文化 × 皇室彩蛋的極致工藝",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-28 18:00"
+          }
+        },
+        {
+          "id": "G2-M08",
+          "num": 8,
+          "week": 3,
+          "dayTag": "生物年齡 × 極端乾旱",
+          "title": "第 8 回｜身分證年齡不等於生理年齡 × 長期乾旱如何衝擊全球航運",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2026-12-30 18:00"
+          }
+        },
+        {
+          "id": "G2-M09",
+          "num": 9,
+          "week": 3,
+          "dayTag": "舞台焦慮 × 志工意義",
+          "title": "第 9 回｜專業演講者如何馴服恐懼荷爾蒙 × 退休後重尋人生價值",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-01 18:00"
+          }
+        },
+        {
+          "id": "G2-M10",
+          "num": 10,
+          "week": 4,
+          "dayTag": "神經科學 × 飲食永續",
+          "title": "第 10 回｜大腦如何儲存情緒記憶 × 實驗室培養肉的倫理與未來",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-04 18:00"
+          }
+        },
+        {
+          "id": "G2-M11",
+          "num": 11,
+          "week": 4,
+          "dayTag": "城市微氣候 × 媒體識讀",
+          "title": "第 11 回｜垂直森林能幫都市降溫嗎 × 假新聞為何比真相傳得更快",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-06 18:00"
+          }
+        },
+        {
+          "id": "G2-M12",
+          "num": 12,
+          "week": 4,
+          "dayTag": "語言演化 × 醫療科技",
+          "title": "第 12 回｜瀕危語言裡藏著哪些生態智慧 × 穿戴裝置如何提早預警疾病",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-08 18:00"
+          }
+        },
+        {
+          "id": "G2-M13",
+          "num": 13,
+          "week": 5,
+          "dayTag": "行為經濟 × 海洋能源",
+          "title": "第 13 回｜為何我們總為免費贈品多花錢 × 潮汐發電的機遇與瓶頸",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-11 18:00"
+          }
+        },
+        {
+          "id": "G2-M14",
+          "num": 14,
+          "week": 5,
+          "dayTag": "太空農業 × 建築聲學",
+          "title": "第 14 回｜在月球土壤裡種蔬菜的挑戰 × 音樂廳設計的聲波魔法",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-13 18:00"
+          }
+        },
+        {
+          "id": "G2-M15",
+          "num": 15,
+          "week": 5,
+          "dayTag": "全球公衛 × 考前總驗收",
+          "title": "第 15 回｜跨國合作如何防堵下一次危機 × 高二三段學測高頻字終極挑戰",
+          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "questionTypes": [
+            "讀前單字驗收",
+            "文意選填（10格）",
+            "閱讀測驗（4題）"
+          ],
+          "ready": false,
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": "2027-01-15 18:00"
+          }
+        }
+      ]
+    }
+  }
+}
