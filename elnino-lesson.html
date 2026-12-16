@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>聖嬰現象｜高中互動教材</title>
+<style>
+  :root {
+    --ink: #17324a;
+    --muted: #4d6474;
+    --line: #d3e0d8;
+    --paper: #fffdf8;
+    --teal: #0e6e68;
+    --teal-soft: #e6f4f0;
+    --warn: #9a3b28;
+    --warn-soft: #fdecea;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    color: var(--ink);
+    font-family: "PingFang TC", "Heiti TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    background-color: #eef3ee;
+    background-image:
+      linear-gradient(rgba(23, 50, 74, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(23, 50, 74, 0.045) 1px, transparent 1px);
+    background-size: 26px 26px;
+  }
+  button, input { font-family: inherit; }
+  .app { max-width: 1140px; margin: 0 auto; padding: 18px 22px 36px; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+  .eyebrow { margin: 0; color: var(--teal); font-size: 0.86rem; letter-spacing: 0.04em; }
+  h1 { margin: 0; font-size: 1.9rem; font-weight: 700; letter-spacing: 0.06em; }
+  h2 { margin: 0 0 8px; font-size: 1.35rem; font-weight: 700; }
+  .full {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid #b7c9bf;
+    border-radius: 999px;
+    padding: 8px 14px;
+    cursor: pointer;
+  }
+  .steps, .subs { display: flex; gap: 8px; }
+  .steps { margin: 14px 0 8px; }
+  .subs { margin: 0 0 14px; }
+  .step, .sub {
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  .step { flex: 1; font-size: 1rem; }
+  .sub { font-size: 0.92rem; }
+  .step.on, .sub.on { background: var(--ink); color: white; border-color: var(--ink); opacity: 1; }
+  .step:disabled:not(.on), .sub:disabled:not(.on) { opacity: 0.45; cursor: default; }
+  .main { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr); gap: 18px; align-items: start; }
+  .stage-teach .main { grid-template-columns: minmax(0, 640px); justify-content: center; }
+  .stage-data .main { grid-template-columns: 240px minmax(0, 1fr); }
+  .visuals { min-width: 0; }
+  .globe-wrap { position: relative; width: min(100%, 460px); margin: 0 auto; aspect-ratio: 1; }
+  .stage-teach .globe-wrap { width: min(100%, 420px); }
+  .stage-data .globe-wrap { width: 220px; }
+  .globe-wrap canvas { width: 100%; height: 100%; display: block; }
+  .tag {
+    position: absolute; left: 0; top: 0;
+    transform: translate(-50%, -50%);
+    background: var(--paper);
+    border: 1px solid #c5d5cc;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 13px;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+  .caption { display: none; }
+  .filmbar { display: flex; gap: 3px; margin: 14px 0 12px; }
+  .filmbar i { flex: 1; height: 5px; border-radius: 99px; background: #d5e0d8; }
+  .filmbar i.done { background: #8fbfb6; }
+  .filmbar i.on { background: #17324a; }
+  .panel.subtitle { display: flex; flex-direction: column; min-height: 340px; }
+  .chapter { margin: 0 0 8px; color: var(--teal); letter-spacing: 0.14em; font-size: 0.85rem; }
+  .line { margin: 0 0 14px; font-size: 1.5rem; line-height: 1.55; font-weight: 650; }
+  #note { margin: 0 0 10px; }
+  .transport { margin-top: auto; display: flex; align-items: center; gap: 12px; padding-top: 14px; }
+  .transport .primary, .transport .ghost { margin: 0; }
+  #count { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .board { background: rgba(255, 253, 248, 0.94); border: 1px solid var(--line); border-radius: 18px; padding: 14px 14px 8px; }
+  .main.show-board { grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.7fr); }
+  .section-card, .panel {
+    background: rgba(255, 253, 248, 0.94);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+  }
+  .section-card { margin-top: 10px; padding: 10px 12px 8px; }
+  .section-card h3 { margin: 0 4px 4px; font-size: 0.98rem; font-weight: 650; }
+  .section-card svg { width: 100%; height: auto; display: block; }
+  .legend { margin: 2px 4px 4px; color: var(--muted); font-size: 0.86rem; }
+  .swatch { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin: 0 4px 0 10px; vertical-align: -1px; }
+  .swatch.warm { background: #e37b45; }
+  .swatch.cold { background: #1d5f9e; }
+  .swatch.wind { background: #17324a; }
+  .panel { padding: 16px 18px 18px; }
+  .panel p { margin: 0 0 10px; }
+  .quiet { color: var(--muted); font-size: 0.98rem; }
+  .rule { background: var(--teal-soft); border-radius: 12px; padding: 10px 12px; margin: 0 0 12px; }
+  .choice {
+    display: block; width: 100%; text-align: left;
+    background: white; color: var(--ink);
+    border: 1px solid #c9d8d0; border-radius: 12px;
+    padding: 12px 14px; margin: 8px 0;
+    font-size: 1.02rem; cursor: pointer;
+  }
+  .choice:hover { border-color: var(--teal); }
+  .choice.correct { background: var(--teal-soft); border-color: var(--teal); }
+  .choice.wrong { background: var(--warn-soft); border-color: #d15a3a; }
+  .why { color: var(--warn); }
+  .note { color: var(--teal); }
+  .primary, .ghost {
+    border-radius: 999px; padding: 11px 18px; font-size: 1rem; cursor: pointer; margin: 8px 8px 0 0;
+  }
+  .primary { background: var(--teal); color: white; border: 0; }
+  .ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  .primary:disabled { opacity: 0.4; cursor: default; }
+  .slider-labels { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.92rem; }
+  input[type="range"] { width: 100%; accent-color: var(--teal); height: 28px; }
+  .checks { list-style: none; padding: 0; margin: 8px 0; }
+  .checks li { padding: 2px 0 2px 22px; position: relative; color: var(--muted); }
+  .checks li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 10px; height: 10px; border-radius: 50%; border: 2px solid #9aafa6; }
+  .checks li.ok { color: var(--teal); }
+  .checks li.ok::before { background: var(--teal); border-color: var(--teal); }
+  .oni-row { display: flex; gap: 6px; overflow-x: auto; padding: 4px 2px 10px; }
+  .chip {
+    min-width: 78px; border-radius: 12px; border: 2px solid transparent;
+    padding: 8px 4px; text-align: center; cursor: pointer; color: var(--ink);
+  }
+  .chip b { display: block; font-size: 1.05rem; }
+  .chip small { display: block; color: var(--muted); font-size: 0.75rem; }
+  .chip.selected { border-color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr.now { background: #fff3e4; }
+  .barwrap { background: #e4eeea; border-radius: 99px; height: 9px; min-width: 72px; }
+  .bar { display: block; height: 9px; border-radius: 99px; background: #e07a3d; }
+  tr.now .bar { background: #d64545; }
+  .scale { display: flex; gap: 6px; margin: 8px 0 12px; }
+  .scale div { flex: 1; border-radius: 8px; padding: 6px 4px; text-align: center; font-size: 0.78rem; color: #17324a; }
+  .boxes { display: grid; gap: 10px; }
+  .box { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .box span { display: block; color: var(--teal); font-size: 0.82rem; letter-spacing: 0.08em; margin-bottom: 4px; }
+  .quote { margin: 0 0 10px; padding-left: 12px; border-left: 3px solid var(--teal); }
+  footer { margin-top: 16px; color: var(--muted); font-size: 0.82rem; }
+  @media (max-width: 860px) {
+    .main, .stage-data .main, .stage-teach .main { grid-template-columns: 1fr; }
+    .stage-data .globe-wrap { width: min(70vw, 280px); }
+    h1 { font-size: 1.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tag { animation: none; }
+  }
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header>
+    <div>
+      <p class="eyebrow">高中地球科學 · 地理　一步一步播放</p>
+      <h1>聖嬰現象</h1>
+    </div>
+    <button class="full" id="fullBtn" type="button">全螢幕</button>
+  </header>
+  <div class="filmbar" id="filmbar" aria-hidden="true"></div>
+  <div class="main">
+    <div class="visuals">
+      <div class="globe-wrap">
+        <canvas id="globe" width="640" height="640"></canvas>
+        <div id="tags"></div>
+      </div>
+      <p class="caption" id="caption"></p>
+      <div class="section-card" id="sectionCard" hidden>
+        <h3>把赤道切開，看水面下</h3>
+        <svg id="section" viewBox="0 0 680 236" role="img" aria-label="赤道太平洋剖面，左邊西太平洋，右邊東太平洋"></svg>
+        <p class="legend"><i class="swatch warm"></i>暖海水<i class="swatch cold"></i>冷海水<i class="swatch wind"></i>信風（從東吹向西）</p>
+      </div>
+      <div class="board" id="board" hidden></div>
+    </div>
+    <aside class="panel subtitle" id="panel" aria-live="polite">
+      <p class="chapter" id="chapter"></p>
+      <p class="line" id="line"></p>
+      <p id="note" hidden></p>
+      <div id="extra"></div>
+      <div class="transport">
+        <button type="button" class="ghost" id="prevBtn">上一步</button>
+        <button type="button" class="ghost" id="playBtn">播放</button>
+        <span id="count"></span>
+        <button type="button" class="primary" id="nextBtn">下一步</button>
+      </div>
+    </aside>
+  </div>
+  <footer>資料來源：天氣風險管理開發、中央氣象署、日本氣象廳 JMA、美國大氣海洋署 NOAA。後面的海溫與臺灣預報，取自這份圖表，用來練習判讀。</footer>
+</div>
+<script>
+const STEPS = [
+  ["teach", "1 教學"],
+  ["guide", "2 引導"],
+  ["practice", "3 練習"],
+  ["interact", "4 互動"]
+];
+const SUBS = [
+  ["wind", "撥信風"],
+  ["oni", "判定"],
+  ["history", "比較"],
+  ["taiwan", "臺灣"],
+  ["done", "結論"]
+];
+const ONI = [
+  { id: "DJF", label: "12–2月", hint: "跨年", v: -0.4 },
+  { id: "JFM", label: "1–3月", hint: "2026", v: -0.2 },
+  { id: "FMA", label: "2–4月", hint: "2026", v: 0.1 },
+  { id: "MAM", label: "3–5月", hint: "2026", v: 0.5 },
+  { id: "AMJ", label: "4–6月", hint: "2026", v: 0.9 },
+  { id: "MJJ", label: "5–7月", hint: "2026", v: 1.4 },
+  { id: "JJA", label: "6–8月", hint: "2026", v: 1.8 },
+  { id: "JAS", label: "7–9月", hint: "2026", v: 2.2 },
+  { id: "ASO", label: "8–10月", hint: "2026", v: 2.5 }
+];
+const ONI_OK = ["MAM", "AMJ", "MJJ", "JJA", "JAS"];
+const HISTORY = [
+  { name: "1982–83", early: 1.0, late: 1.5, peak: "+2.1°C（11月–2月）" },
+  { name: "1997–98", early: 1.8, late: 2.0, peak: "+2.4°C（11–1月）" },
+  { name: "2015–16", early: 1.7, late: 2.0, peak: "+2.6°C（11–1月）" },
+  { name: "2023–24", early: 1.3, late: 1.5, peak: "+2.0°C（11–1月）" },
+  { name: "2026–27", early: 2.2, late: 2.5, peak: "迄今 +2.5°C", now: true }
+];
+const GUIDE = [
+  {
+    title: "平常的太平洋",
+    text: "先不要撥。左邊是臺灣這一側，右邊是秘魯。海面上的箭頭是信風，從東邊吹向西邊。",
+    wind: 1
+  },
+  {
+    title: "暖水被推到左邊",
+    text: "信風把表面的暖海水推向左邊，所以左邊比較暖，雨也下在左邊。右邊的暖水被吹走，下面比較冷的海水補上來，秘魯外海就比較涼、比較乾。",
+    wind: 1
+  },
+  {
+    title: "風一弱，就是聖嬰",
+    text: "看滑桿自己往左走。信風變弱，暖色的海水流回右邊。秘魯外海變暖，雨跟著過去。左邊就沒有平常那麼暖、那麼多雨。",
+    wind: 0
+  }
+];
+
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const app = document.getElementById("app");
+const stepsEl = document.getElementById("steps");
+const subsEl = document.getElementById("subs");
+const panel = document.getElementById("panel");
+const caption = document.getElementById("caption");
+const sectionCard = document.getElementById("sectionCard");
+const sectionSvg = document.getElementById("section");
+const canvas = document.getElementById("globe");
+const tagsEl = document.getElementById("tags");
+const globeWrap = canvas.parentElement;
+const ctx = canvas.getContext("2d", { alpha: true });
+
+const MAP_W = 720;
+const MAP_H = 360;
+const S = {
+  stage: "teach",
+  guide: 0,
+  practice: 0,
+  interact: "wind",
+  maxInteract: 0,
+  clon: 30,
+  wind: 1,
+  showAnomaly: false,
+  labels: false,
+  seenWeak: false,
+  returnedStrong: false,
+  oniOn: {},
+  oniDone: false,
+  oniHint: "",
+  histStep: 0,
+  twStep: 0
+};
+
+const LAND = [
+  [[70,-160],[65,-166],[60,-152],[55,-136],[48,-126],[40,-124],[34,-120],[32,-117],[26,-114],[22,-110],[16,-102],[13,-88],[18,-88],[22,-90],[25,-97],[29,-95],[30,-88],[29,-83],[25,-81],[30,-81],[35,-76],[40,-74],[43,-70],[47,-64],[50,-56],[55,-60],[60,-64],[66,-72],[70,-86],[73,-98],[72,-120],[70,-145],[70,-160]],
+  [[12,-72],[9,-77],[4,-78],[0,-80],[-6,-81],[-12,-77],[-18,-72],[-25,-70],[-33,-72],[-41,-74],[-50,-75],[-55,-68],[-52,-67],[-40,-62],[-28,-49],[-16,-39],[-8,-35],[0,-50],[5,-52],[8,-62],[10,-66],[12,-72]],
+  [[37,-10],[32,-9],[26,-16],[16,-17],[8,-13],[5,-5],[5,5],[4,9],[10,16],[5,12],[-4,12],[-18,14],[-33,18],[-35,20],[-34,27],[-26,33],[-12,40],[2,42],[12,43],[22,37],[31,32],[32,12],[35,-2],[37,-6],[37,-10]],
+  [[72,25],[63,8],[52,0],[43,-9],[36,-6],[36,3],[41,20],[46,40],[56,38],[64,28],[70,28],[72,25]],
+  [[70,66],[75,100],[73,140],[66,168],[52,158],[42,140],[34,128],[26,120],[18,108],[8,105],[1,103],[7,98],[16,98],[22,91],[16,80],[8,77],[18,73],[25,68],[28,58],[34,48],[42,52],[52,60],[62,66],[70,66]],
+  [[-12,131],[-16,124],[-22,114],[-32,115],[-35,117],[-35,137],[-38,146],[-37,150],[-31,153],[-22,150],[-14,142],[-11,136],[-12,131]],
+  [[83,-45],[76,-20],[70,-22],[66,-42],[70,-58],[78,-68],[82,-55],[83,-45]],
+  [[45,141],[43,145],[41,141],[35,136],[31,131],[33,131],[36,138],[41,140],[45,141]],
+  [[19,120],[14,123],[6,126],[6,120],[10,119],[14,121],[19,120]],
+  [[5,95],[4,98],[-1,102],[-5,105],[-6,104],[-2,100],[3,96],[5,95]],
+  [[7,109],[6,117],[1,118],[-3,112],[1,109],[7,109]],
+  [[-2,132],[-3,141],[-8,147],[-10,142],[-6,134],[-2,132]],
+  [[-35,173],[-41,175],[-46,167],[-41,172],[-35,174],[-35,173]]
+];
+
+let landMask, baseMap, colorMap, mapKey = "";
+let sectionNodes = {};
+let tagsKey = "";
+let spinToken = 0;
+let tweenToken = 0;
+
+function normLon(lon) {
+  return ((lon + 180) % 360 + 360) % 360 - 180;
+}
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+
+function buildMaps() {
+  const c = document.createElement("canvas");
+  c.width = MAP_W;
+  c.height = MAP_H;
+  const g = c.getContext("2d");
+  g.fillStyle = "#fff";
+  g.beginPath();
+  LAND.forEach((poly) => {
+    poly.forEach(([lat, lon], i) => {
+      const x = (lon + 180) / 360 * MAP_W;
+      const y = (90 - lat) / 180 * MAP_H;
+      if (i === 0) g.moveTo(x, y);
+      else g.lineTo(x, y);
+    });
+    g.closePath();
+  });
+  g.fill();
+  g.beginPath();
+  g.ellipse((121 + 180) / 360 * MAP_W, (90 - 23.6) / 180 * MAP_H, 2.2, 3.2, 0, 0, Math.PI * 2);
+  g.fill();
+  const img = g.getImageData(0, 0, MAP_W, MAP_H).data;
+  landMask = new Uint8Array(MAP_W * MAP_H);
+  baseMap = new Uint8ClampedArray(MAP_W * MAP_H * 3);
+  for (let y = 0; y < MAP_H; y++) {
+    const lat = 90 - (y + 0.5) * 180 / MAP_H;
+    for (let x = 0; x < MAP_W; x++) {
+      const i = y * MAP_W + x;
+      const land = img[i * 4] > 200;
+      landMask[i] = land ? 1 : 0;
+      let r, gc, b;
+      if (lat < -62) { r = 226; gc = 236; b = 240; }
+      else if (land) { r = 104; gc = 164; b = 112; }
+      else { r = 32; gc = 126; b = 174; }
+      baseMap[i * 3] = r;
+      baseMap[i * 3 + 1] = gc;
+      baseMap[i * 3 + 2] = b;
+    }
+  }
+  colorMap = new Uint8ClampedArray(baseMap);
+}
+
+function anomaly(lat, lon, w) {
+  if (Math.abs(lat) > 14) return 0;
+  const lonE = lon < 0 ? lon + 360 : lon;
+  if (lonE < 145 || lonE > 278) return 0;
+  const t = (lonE - 145) / (278 - 145);
+  const normal = 1.2 * (1 - t) - 1.05 * t;
+  const nino = 0.2 * (1 - t) + 1.35 * t;
+  const edge = Math.min(1, (lonE - 145) / 14, (278 - lonE) / 14);
+  return (w * normal + (1 - w) * nino) * Math.exp(-0.5 * (lat / 7) ** 2) * edge;
+}
+function mix(a, b, t) {
+  return [
+    Math.round(a[0] + (b[0] - a[0]) * t),
+    Math.round(a[1] + (b[1] - a[1]) * t),
+    Math.round(a[2] + (b[2] - a[2]) * t)
+  ];
+}
+function anoColor(a) {
+  const ocean = [32, 126, 174];
+  if (a >= 0) {
+    const hot = a > 0.65;
+    return mix(ocean, hot ? [214, 62, 46] : [242, 164, 64], Math.min(1, a / 1.15));
+  }
+  return mix(ocean, [26, 74, 170], Math.min(1, -a / 0.9));
+}
+function ensureColor() {
+  const key = S.showAnomaly ? S.wind.toFixed(2) : "off";
+  if (key === mapKey) return;
+  mapKey = key;
+  colorMap.set(baseMap);
+  if (!S.showAnomaly) return;
+  const yA = Math.floor((90 - 16) / 180 * MAP_H);
+  const yB = Math.floor((90 + 16) / 180 * MAP_H);
+  for (let y = yA; y <= yB; y++) {
+    const lat = 90 - (y + 0.5) * 180 / MAP_H;
+    for (let x = 0; x < MAP_W; x++) {
+      const i = y * MAP_W + x;
+      if (landMask[i]) continue;
+      const lon = -180 + (x + 0.5) * 360 / MAP_W;
+      const a = anomaly(lat, lon, S.wind);
+      if (Math.abs(a) < 0.04) continue;
+      const col = anoColor(a);
+      colorMap[i * 3] = col[0];
+      colorMap[i * 3 + 1] = col[1];
+      colorMap[i * 3 + 2] = col[2];
+    }
+  }
+}
+
+function project(lat, lon, R) {
+  const φ = lat * Math.PI / 180;
+  const λ = (lon - S.clon) * Math.PI / 180;
+  const cosφ = Math.cos(φ);
+  return {
+    x: cosφ * Math.sin(λ) * R,
+    y: Math.sin(φ) * R,
+    z: cosφ * Math.cos(λ)
+  };
+}
+
+function drawGlobe() {
+  const buf = canvas.width;
+  const R = buf * 0.44;
+  const cx = buf / 2;
+  const cy = buf / 2;
+  ensureColor();
+  const img = ctx.createImageData(buf, buf);
+  const data = img.data;
+  for (let py = 0; py < buf; py++) {
+    const yy = cy - (py + 0.5);
+    for (let px = 0; px < buf; px++) {
+      const x = px + 0.5 - cx;
+      const rr = x * x + yy * yy;
+      if (rr > R * R) continue;
+      const z = Math.sqrt(R * R - rr);
+      const nx = x / R;
+      const ny = yy / R;
+      const nz = z / R;
+      const lat = Math.asin(clamp(ny, -1, 1)) * 180 / Math.PI;
+      const lon = normLon(S.clon + Math.atan2(nx, nz) * 180 / Math.PI);
+      let mx = Math.floor((lon + 180) / 360 * MAP_W);
+      let my = Math.floor((90 - lat) / 180 * MAP_H);
+      mx = clamp(mx, 0, MAP_W - 1);
+      my = clamp(my, 0, MAP_H - 1);
+      const mi = (my * MAP_W + mx) * 3;
+      let r = colorMap[mi];
+      let g = colorMap[mi + 1];
+      let b = colorMap[mi + 2];
+      const shade = 0.64 + 0.36 * nz;
+      const spec = Math.pow(Math.max(0, nx * -0.42 + ny * 0.48 + nz * 0.76), 56);
+      r = Math.min(255, r * shade + spec * 120);
+      g = Math.min(255, g * shade + spec * 120);
+      b = Math.min(255, b * shade + spec * 110);
+      const di = (py * buf + px) * 4;
+      data[di] = r;
+      data[di + 1] = g;
+      data[di + 2] = b;
+      data[di + 3] = 255;
+    }
+  }
+  ctx.clearRect(0, 0, buf, buf);
+  ctx.putImageData(img, 0, 0);
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, R - 0.5, 0, Math.PI * 2);
+  ctx.clip();
+  drawGraticule(cx, cy, R);
+  if (S.showAnomaly) drawArrows(cx, cy, R);
+  if (S.showAnomaly) drawClouds(cx, cy, R);
+  drawPlaces(cx, cy, R);
+  ctx.restore();
+  ctx.beginPath();
+  ctx.arc(cx, cy, R, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(12, 42, 62, 0.55)";
+  ctx.lineWidth = Math.max(2, buf * 0.006);
+  ctx.stroke();
+  placeTags(cx, cy, R, buf);
+}
+
+function strokeVisible(points, style, width) {
+  ctx.beginPath();
+  let drawing = false;
+  points.forEach((p) => {
+    if (!p || p.z <= 0.03) { drawing = false; return; }
+    const x = p.sx;
+    const y = p.sy;
+    if (!drawing) { ctx.moveTo(x, y); drawing = true; }
+    else ctx.lineTo(x, y);
+  });
+  ctx.strokeStyle = style;
+  ctx.lineWidth = width;
+  ctx.stroke();
+}
+function drawGraticule(cx, cy, R) {
+  for (const lat of [-60, -30, 0, 30, 60]) {
+    const pts = [];
+    for (let lon = -180; lon <= 180; lon += 4) {
+      const p = project(lat, lon, R);
+      pts.push({ z: p.z, sx: cx + p.x, sy: cy - p.y });
+    }
+    const eq = lat === 0;
+    strokeVisible(pts, eq ? "rgba(255,255,255,0.9)" : "rgba(255,255,255,0.28)", eq ? Math.max(2, R * 0.008) : 1);
+  }
+  for (const lon of [-150, -120, -90, -60, 120, 150, 180]) {
+    const pts = [];
+    for (let lat = -80; lat <= 80; lat += 4) {
+      const p = project(lat, lon, R);
+      pts.push({ z: p.z, sx: cx + p.x, sy: cy - p.y });
+    }
+    strokeVisible(pts, "rgba(255,255,255,0.22)", 1);
+  }
+}
+function drawArrows(cx, cy, R) {
+  const U = R / 250;
+  [168, 192, 216, 238].forEach((lonE) => {
+    const lon = lonE > 180 ? lonE - 360 : lonE;
+    const a = project(0, lon, R);
+    const b = project(0, lon - 7, R);
+    if (a.z < 0.25 || b.z < 0.2) return;
+    const x1 = cx + a.x;
+    const y1 = cy - a.y;
+    let dx = (cx + b.x) - x1;
+    let dy = (cy - b.y) - y1;
+    const len = Math.hypot(dx, dy) || 1;
+    const want = (12 + 20 * S.wind) * U;
+    dx = dx / len * want;
+    dy = dy / len * want;
+    const x2 = x1 + dx;
+    const y2 = y1 + dy;
+    const ang = Math.atan2(dy, dx);
+    ctx.lineCap = "round";
+    ctx.lineWidth = 4.5 * U;
+    ctx.strokeStyle = "rgba(10, 36, 54, 0.35)";
+    ctx.beginPath();
+    ctx.moveTo(x1, y1);
+    ctx.lineTo(x2, y2);
+    ctx.stroke();
+    ctx.lineWidth = 2.4 * U;
+    ctx.strokeStyle = "rgba(255,255,255," + (0.35 + 0.6 * S.wind) + ")";
+    ctx.beginPath();
+    ctx.moveTo(x1, y1);
+    ctx.lineTo(x2, y2);
+    ctx.stroke();
+    const head = 7 * U;
+    ctx.beginPath();
+    ctx.moveTo(x2, y2);
+    ctx.lineTo(x2 - head * Math.cos(ang - 0.45), y2 - head * Math.sin(ang - 0.45));
+    ctx.moveTo(x2, y2);
+    ctx.lineTo(x2 - head * Math.cos(ang + 0.45), y2 - head * Math.sin(ang + 0.45));
+    ctx.stroke();
+  });
+}
+function drawClouds(cx, cy, R) {
+  const lonE = 150 * S.wind + 250 * (1 - S.wind);
+  const lon = lonE > 180 ? lonE - 360 : lonE;
+  const p = project(5, lon, R);
+  if (p.z < 0.2) return;
+  const U = R / 250;
+  const x = cx + p.x;
+  const y = cy - p.y - 8 * U;
+  ctx.fillStyle = "rgba(255,255,255,0.94)";
+  [[0, 0, 16], [14, 3, 12], [-13, 4, 11]].forEach(([dx, dy, rad]) => {
+    ctx.beginPath();
+    ctx.ellipse(x + dx * U, y + dy * U, rad * U, rad * 0.72 * U, 0, 0, Math.PI * 2);
+    ctx.fill();
+  });
+  ctx.strokeStyle = "rgba(36, 92, 140, 0.75)";
+  ctx.lineWidth = Math.max(1.5, 2 * U);
+  [-6, 2, 10].forEach((dx) => {
+    ctx.beginPath();
+    ctx.moveTo(x + dx * U, y + 12 * U);
+    ctx.lineTo(x + (dx - 3) * U, y + 24 * U);
+    ctx.stroke();
+  });
+}
+function activePlaces() {
+  const small = (globeWrap.clientWidth || 400) < 320;
+  const list = [
+    { name: "臺灣", lat: 23.6, lon: 121, dot: true, out: true, tag: !small },
+    { name: "秘魯", lat: -8, lon: -79, dot: true, out: true, tag: !small }
+  ];
+  if (small) return list;
+  if (S.stage === "teach") {
+    list.push({ name: "赤道", lat: -22, lon: normLon(S.clon), dot: false, out: false, tag: true });
+  } else {
+    list.push({ name: "西太平洋", lat: 28, lon: 158, dot: false, out: false, tag: true });
+    list.push({ name: "東太平洋", lat: 28, lon: -138, dot: false, out: false, tag: true });
+  }
+  return list;
+}
+function drawPlaces(cx, cy, R) {
+  if (!S.labels) return;
+  activePlaces().forEach((place) => {
+    if (!place.dot) return;
+    const p = project(place.lat, place.lon, R);
+    if (p.z < 0.08) return;
+    ctx.beginPath();
+    ctx.arc(cx + p.x, cy - p.y, Math.max(3.5, R * 0.016), 0, Math.PI * 2);
+    ctx.fillStyle = "#17324a";
+    ctx.fill();
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = "white";
+    ctx.stroke();
+  });
+}
+function placeTags(cx, cy, R, buf) {
+  if (!S.labels) {
+    tagsEl.innerHTML = "";
+    tagsKey = "";
+    return;
+  }
+  const cssW = canvas.clientWidth || buf;
+  const k = cssW / buf;
+  const items = [];
+  activePlaces().forEach((place) => {
+    if (!place.tag) return;
+    const p = project(place.lat, place.lon, R);
+    if (p.z < 0.06) return;
+    let x = p.x;
+    let y = p.y;
+    if (place.out || p.z < 0.38) {
+      const mag = Math.hypot(p.x, p.y) || 1;
+      const push = (R + buf * 0.055) / mag;
+      x = p.x * push;
+      y = p.y * push;
+    } else {
+      y += buf * 0.03;
+    }
+    items.push({
+      name: place.name,
+      x: (cx + x) * k,
+      y: (cy - y) * k
+    });
+  });
+  const key = items.map((t) => t.name).join("|");
+  if (key !== tagsKey) {
+    tagsKey = key;
+    tagsEl.innerHTML = "";
+    items.forEach((t) => {
+      const d = document.createElement("div");
+      d.className = "tag";
+      d.dataset.name = t.name;
+      d.textContent = t.name;
+      tagsEl.appendChild(d);
+    });
+  }
+  items.forEach((t) => {
+    const d = tagsEl.querySelector('[data-name="' + t.name + '"]');
+    if (d) d.style.transform = "translate(" + t.x + "px," + t.y + "px) translate(-50%,-50%)";
+  });
+}
+
+function initSection() {
+  sectionSvg.innerHTML = [
+    '<g id="windMark" fill="none" stroke="#17324a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">',
+    '<path d="M210 16 H150 l12 -8 M150 16 l12 8"/>',
+    '<path d="M360 16 H300 l12 -8 M300 16 l12 8"/>',
+    '<path d="M510 16 H450 l12 -8 M450 16 l12 8"/>',
+    "</g>",
+    '<g id="cloud" fill="#ffffff" stroke="#d5e0ea" stroke-width="1">',
+    '<ellipse cx="0" cy="18" rx="26" ry="13"/>',
+    '<ellipse cx="20" cy="20" rx="18" ry="12"/>',
+    '<ellipse cx="-20" cy="20" rx="16" ry="11"/>',
+    '<g stroke="#4d86ab" stroke-width="2" fill="none">',
+    '<path d="M-8 32 l-4 12M2 32 l-4 12M12 32 l-4 12"/>',
+    "</g></g>",
+    '<clipPath id="seaClip"><rect x="24" y="46" width="632" height="146" rx="26"/></clipPath>',
+    '<rect x="24" y="46" width="632" height="146" rx="26" fill="#1f7eae"/>',
+    '<g clip-path="url(#seaClip)">',
+    '<path id="coldPath" fill="#1c5c9c"/>',
+    '<path id="warmPath" fill="#e57a3c"/>',
+    "</g>",
+    '<g id="upwell" fill="none" stroke="#f7fbff" stroke-width="3" stroke-linecap="round">',
+    '<path d="M545 168 V118 M545 118 l-7 12 M545 118 l7 12"/>',
+    '<path d="M575 172 V124 M575 124 l-7 12 M575 124 l7 12"/>',
+    '<path d="M605 168 V120 M605 120 l-7 12 M605 120 l7 12"/>',
+    "</g>",
+    '<text id="westLab" x="36" y="214" fill="#17324a" font-size="15"></text>',
+    '<text id="eastLab" x="360" y="214" fill="#17324a" font-size="15"></text>'
+  ].join("");
+  sectionNodes = {
+    cold: sectionSvg.querySelector("#coldPath"),
+    warm: sectionSvg.querySelector("#warmPath"),
+    wind: sectionSvg.querySelector("#windMark"),
+    cloud: sectionSvg.querySelector("#cloud"),
+    up: sectionSvg.querySelector("#upwell"),
+    west: sectionSvg.querySelector("#westLab"),
+    east: sectionSvg.querySelector("#eastLab")
+  };
+}
+function updateSection() {
+  const w = S.wind;
+  const surface = 46;
+  const bottom = 190;
+  const left = 24;
+  const right = 656;
+  const pts = [];
+  for (let i = 0; i <= 28; i++) {
+    const t = i / 28;
+    const x = left + (right - left) * t;
+    const westD = 76 + 40 * w;
+    const eastD = 34 + 74 * (1 - w);
+    const depth = westD * (1 - t) + eastD * t;
+    pts.push([x, surface + depth]);
+  }
+  const forward = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  const back = pts.slice().reverse().map((p) => "L " + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  sectionNodes.warm.setAttribute("d", "M " + left + " " + surface + " L " + right + " " + surface + " " + back + " Z");
+  sectionNodes.cold.setAttribute("d", forward + " L " + right + " " + bottom + " L " + left + " " + bottom + " Z");
+  sectionNodes.wind.setAttribute("opacity", String(0.2 + 0.8 * w));
+  sectionNodes.up.setAttribute("opacity", String(w));
+  const cloudX = 110 + (1 - w) * 430;
+  sectionNodes.cloud.setAttribute("transform", "translate(" + cloudX + " 16)");
+  sectionNodes.west.textContent = w > 0.55 ? "西太平洋・溫暖、雨多" : "西太平洋・暖水與雨減少";
+  sectionNodes.east.textContent = w > 0.55 ? "東太平洋・較涼、有冷水湧升" : "東太平洋・變暖、雨多、湧升變弱";
+}
+
+function windSentence(w) {
+  if (w > 0.72) return "現在接近平常：信風強，暖水在西邊，東邊有冷水湧升。";
+  if (w < 0.28) return "現在接近聖嬰：信風弱，暖水移到東邊，東邊的湧升變弱。";
+  return "正在轉變：暖水跟著信風，在西邊和東邊之間移動。";
+}
+function setCaption(text) { caption.textContent = text; }
+function captionForWind() {
+  if (!S.showAnomaly) return "正對赤道太平洋";
+  if (S.wind > 0.72) return "平常：暖水在西邊";
+  if (S.wind < 0.28) return "聖嬰：暖水在東邊";
+  return "信風正在改變，暖水跟著移動";
+}
+
+function drawAll() {
+  drawGlobe();
+  if (!sectionCard.hidden) updateSection();
+}
+
+function fit() {
+  const css = Math.max(220, globeWrap.clientWidth || 420);
+  const buf = Math.min(680, Math.round(css * Math.min(1.6, window.devicePixelRatio || 1)));
+  canvas.width = buf;
+  canvas.height = buf;
+  drawAll();
+}
+
+function ease(u) {
+  return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+}
+function startSpin(target, ms, done) {
+  const token = ++spinToken;
+  const from = S.clon;
+  if (reduce || ms <= 0) {
+    S.clon = target;
+    drawAll();
+    if (done) done();
+    return;
+  }
+  const t0 = performance.now();
+  function step(now) {
+    if (token !== spinToken) return;
+    const u = Math.min(1, (now - t0) / ms);
+    S.clon = from + (target - from) * ease(u);
+    drawAll();
+    if (u < 1) requestAnimationFrame(step);
+    else if (done) done();
+  }
+  requestAnimationFrame(step);
+}
+function tweenWind(target, ms, done) {
+  const token = ++tweenToken;
+  const from = S.wind;
+  const dur = reduce ? 0 : ms;
+  if (dur <= 0) {
+    applyWind(target);
+    if (done) done();
+    return;
+  }
+  const t0 = performance.now();
+  function step(now) {
+    if (token !== tweenToken) return;
+    const u = Math.min(1, (now - t0) / dur);
+    const e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
+    applyWind(from + (target - from) * e);
+    if (u < 1) requestAnimationFrame(step);
+    else if (done) done();
+  }
+  requestAnimationFrame(step);
+}
+function applyWind(w) {
+  S.wind = clamp(w, 0, 1);
+  const slider = document.getElementById("windSlider");
+  if (slider && document.activeElement !== slider) slider.value = String(Math.round(S.wind * 100));
+  const read = document.getElementById("windRead");
+  if (read) read.textContent = windSentence(S.wind);
+  const weak = document.getElementById("checkWeak");
+  const back = document.getElementById("checkStrong");
+  if (weak) weak.classList.toggle("ok", S.seenWeak);
+  if (back) back.classList.toggle("ok", S.returnedStrong);
+  drawAll();
+}
+
+const chapterEl = document.getElementById("chapter");
+const lineEl = document.getElementById("line");
+const noteEl = document.getElementById("note");
+const extraEl = document.getElementById("extra");
+const boardEl = document.getElementById("board");
+const prevBtn = document.getElementById("prevBtn");
+const nextBtn = document.getElementById("nextBtn");
+const playBtn = document.getElementById("playBtn");
+const countEl = document.getElementById("count");
+const filmbar = document.getElementById("filmbar");
+
+let index = 0;
+let playToken = 0;
+let playing = false;
+let playTimer = 0;
+
+function oniColor(v) {
+  if (v < 0.5) return "#d7e4ea";
+  if (v < 1) return "#f3dd9a";
+  if (v < 1.5) return "#f0b15a";
+  if (v < 2) return "#ef7d45";
+  return "#e15a4a";
+}
+function showNote(text, bad) {
+  if (!text) {
+    noteEl.hidden = true;
+    noteEl.textContent = "";
+    return;
+  }
+  noteEl.hidden = false;
+  noteEl.className = bad ? "why" : "note";
+  noteEl.textContent = text;
+}
+
+function frame(mode) {
+  globeWrap.hidden = mode === "board";
+  sectionCard.hidden = mode !== "section";
+  boardEl.hidden = mode !== "board";
+  app.classList.toggle("show-board", mode === "board");
+  if (mode !== "board") requestAnimationFrame(fit);
+}
+
+function mountChoices(ready, rows) {
+  extraEl.innerHTML = "";
+  rows.forEach((row) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "choice";
+    b.textContent = row.t;
+    b.addEventListener("click", () => {
+      if (row.ok) {
+        extraEl.querySelectorAll("button").forEach((x) => { x.disabled = true; });
+        b.classList.add("correct");
+        showNote(row.yes, false);
+        ready();
+      } else {
+        b.classList.add("wrong");
+        b.disabled = true;
+        showNote(row.why, true);
+      }
+    });
+    extraEl.appendChild(b);
+  });
+}
+
+function paintBar() {
+  filmbar.innerHTML = "";
+  FILM.forEach((_, i) => {
+    const mark = document.createElement("i");
+    if (i < index) mark.className = "done";
+    if (i === index) mark.className = "on";
+    filmbar.appendChild(mark);
+  });
+}
+
+function ocean(mode, wind) {
+  S.showAnomaly = true;
+  S.labels = true;
+  S.clon = 200;
+  frame(mode);
+  applyWind(wind);
+}
+
+const FILM = [
+  {
+    chapter: "教學",
+    line: "地球轉到太平洋就停。聖嬰發生在赤道上的這一片海，不是地球自己在轉。",
+    hold: 700,
+    enter(ready) {
+      S.showAnomaly = false;
+      S.labels = false;
+      tagsKey = "";
+      mapKey = "";
+      frame("globe");
+      S.clon = reduce ? 200 : 30;
+      drawAll();
+      if (reduce) ready();
+      else startSpin(200, 5200, ready);
+    }
+  },
+  {
+    chapter: "教學",
+    line: "停了。白線是赤道。左邊靠近臺灣，右邊是秘魯。",
+    enter(ready) {
+      S.showAnomaly = false;
+      S.labels = true;
+      S.clon = 200;
+      frame("globe");
+      drawAll();
+      ready();
+    }
+  },
+  {
+    chapter: "教學",
+    line: "這一段海水每隔幾年變暖，常常在年底前後。秘魯漁民用聖誕節的名字 El Niño 來叫它，中文就是聖嬰。",
+    enter(ready) {
+      S.labels = true;
+      S.clon = 200;
+      frame("globe");
+      drawAll();
+      ready();
+    }
+  },
+  {
+    chapter: "引導",
+    line: "先看平常。海面上的箭頭是信風，從東邊吹向西邊。",
+    enter(ready) {
+      mapKey = "";
+      ocean("section", 1);
+      ready();
+    }
+  },
+  {
+    chapter: "引導",
+    line: "信風把表面的暖水堆到左邊。左邊比較暖，雨也下在左邊。",
+    enter(ready) {
+      ocean("section", 1);
+      ready();
+    }
+  },
+  {
+    chapter: "引導",
+    line: "右邊的暖水被吹走，冷水從下面補上來。秘魯外海就比較涼、比較乾。",
+    enter(ready) {
+      ocean("section", 1);
+      ready();
+    }
+  },
+  {
+    chapter: "引導",
+    line: "信風變弱了。看暖水離開左邊，流回右邊。",
+    hold: 800,
+    enter(ready) {
+      frame("section");
+      S.showAnomaly = true;
+      S.labels = true;
+      tweenWind(0, 1800, ready);
+    }
+  },
+  {
+    chapter: "引導",
+    line: "秘魯外海變暖，雨跟著過去。這個狀態就叫聖嬰。",
+    enter(ready) {
+      ocean("section", 0);
+      ready();
+    }
+  },
+  {
+    chapter: "練習",
+    line: "只看現在的畫面。這是平常，還是聖嬰？",
+    hold: 1400,
+    enter(ready) {
+      ocean("section", 1);
+      mountChoices(ready, [
+        { t: "平常：信風強，暖水在西邊", ok: true, yes: "對。箭頭還很清楚，暖色在左邊。" },
+        { t: "聖嬰：信風弱，暖水在東邊", ok: false, why: "現在箭頭還很清楚，暖色在左邊。這是平常。" }
+      ]);
+    }
+  },
+  {
+    chapter: "練習",
+    line: "再看現在。雨主要下在哪一側？",
+    hold: 1400,
+    enter(ready) {
+      ocean("section", 0);
+      mountChoices(ready, [
+        { t: "西邊，臺灣這一側", ok: false, why: "西邊是平常下雨的地方。現在雨雲在東邊。" },
+        { t: "東邊，秘魯這一側", ok: true, yes: "對。暖水到了東邊，雨跟著過去。" }
+      ]);
+    }
+  },
+  {
+    chapter: "練習",
+    line: "臺灣在這條赤道海水的哪一側？",
+    hold: 1400,
+    enter(ready) {
+      ocean("section", 0);
+      mountChoices(ready, [
+        { t: "西太平洋", ok: true, yes: "對。臺灣在左邊。聖嬰時，暖水是往右邊移動。" },
+        { t: "東太平洋", ok: false, why: "東太平洋在右邊，靠近秘魯。臺灣在左邊。" },
+        { t: "大西洋", ok: false, why: "現在正對的是太平洋。臺灣在太平洋西側。" }
+      ]);
+    }
+  },
+  {
+    chapter: "互動",
+    line: "換你撥。先撥到最弱，再撥回最強。暖水會跟著走。",
+    enter(ready) {
+      S.seenWeak = false;
+      S.returnedStrong = false;
+      ocean("section", 1);
+      extraEl.innerHTML = [
+        "<div class=\"slider-labels\"><span>弱 · 聖嬰</span><span>強 · 平常</span></div>",
+        "<input id=\"windSlider\" type=\"range\" min=\"0\" max=\"100\" value=\"100\">",
+        "<p class=\"quiet\" id=\"windRead\"></p>",
+        "<ul class=\"checks\"><li id=\"checkWeak\">撥到最弱</li><li id=\"checkStrong\">再撥回最強</li></ul>"
+      ].join("");
+      const slider = document.getElementById("windSlider");
+      slider.addEventListener("input", (e) => {
+        const w = Number(e.target.value) / 100;
+        if (w < 0.05) S.seenWeak = true;
+        if (S.seenWeak && w > 0.95) S.returnedStrong = true;
+        applyWind(w);
+        if (S.seenWeak && S.returnedStrong) {
+          showNote("暖水會跟著信風，在西邊和東邊之間移動。", false);
+          ready();
+        }
+      });
+    }
+  },
+  {
+    chapter: "互動",
+    line: "信風愈弱，暖水愈往哪一邊？",
+    hold: 1400,
+    enter(ready) {
+      frame("section");
+      mountChoices(ready, [
+        { t: "往西，靠近臺灣", ok: false, why: "再撥向「弱」看一次。暖色會到右邊。" },
+        { t: "往東，靠近秘魯", ok: true, yes: "對。信風愈弱，暖水愈往東。" }
+      ]);
+    }
+  },
+  {
+    chapter: "判定",
+    line: "ONI 是三個月的海溫距平。連續 5 段都達到 +0.5°C，才算正式發生。請點出那 5 段。",
+    hold: 1600,
+    enter(ready) {
+      ocean("board", 0);
+      S.oniOn = {};
+      S.oniDone = false;
+      const row = document.createElement("div");
+      row.className = "oni-row";
+      ONI.forEach((d) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "chip";
+        b.dataset.id = d.id;
+        b.style.background = oniColor(d.v);
+        b.style.color = d.v >= 1.5 ? "#fff" : "#17324a";
+        b.innerHTML = "<small>" + d.label + "</small><b>" + (d.v > 0 ? "+" : "") + d.v.toFixed(1) + "</b>";
+        b.addEventListener("click", () => {
+          if (S.oniDone) return;
+          S.oniOn[d.id] = !S.oniOn[d.id];
+          if (!S.oniOn[d.id]) delete S.oniOn[d.id];
+          b.classList.toggle("selected", !!S.oniOn[d.id]);
+          const picked = ONI.filter((x) => S.oniOn[x.id]).map((x) => x.id);
+          if (picked.length < 5) {
+            showNote("已點 " + picked.length + " / 5。從第一段 +0.5°C 開始數。", false);
+            return;
+          }
+          const ok = picked.length === 5 && ONI_OK.every((id) => S.oniOn[id]);
+          if (ok) {
+            S.oniDone = true;
+            row.querySelectorAll("button").forEach((x) => { x.disabled = true; });
+            showNote("7 到 9 月是第 5 段，所以 2026 年 7 至 9 月正式確立。", false);
+            ready();
+          } else if (S.oniOn.ASO && !S.oniOn.MAM) {
+            showNote("8 到 10 月已經很暖。確立要從第一段 +0.5°C 連數 5 段，第 5 段是 7 到 9 月。", true);
+          } else {
+            showNote("從 3 到 5 月的 +0.5 開始：3–5、4–6、5–7、6–8、7–9。", true);
+          }
+        });
+        row.appendChild(b);
+      });
+      boardEl.innerHTML = "";
+      const rule = document.createElement("p");
+      rule.className = "rule";
+      rule.textContent = "赤道中、東太平洋 Niño 3.4 區。低於 +0.5°C 的月份不要算。點滿連續的 5 段。";
+      boardEl.appendChild(rule);
+      boardEl.appendChild(row);
+    }
+  },
+  {
+    chapter: "判定",
+    line: "8 到 10 月的 ONI 是 +2.5°C。這是哪一種強度？",
+    hold: 1600,
+    enter(ready) {
+      frame("board");
+      boardEl.innerHTML = [
+        "<div class=\"scale\">",
+        "<div style=\"background:#d7e4ea\">中性<br>−0.5～+0.5</div>",
+        "<div style=\"background:#f3dd9a\">弱<br>+0.5～+0.9</div>",
+        "<div style=\"background:#f0b15a\">中度<br>+1.0～+1.4</div>",
+        "<div style=\"background:#ef7d45;color:#fff\">強<br>+1.5～+1.9</div>",
+        "<div style=\"background:#e15a4a;color:#fff\">超強<br>+2.0 以上</div>",
+        "</div>"
+      ].join("");
+      mountChoices(ready, [
+        { t: "弱聖嬰", ok: false, why: "+0.5 到 +0.9 才是弱。+2.5 比這個高很多。" },
+        { t: "中度", ok: false, why: "中度大約是 +1.0 到 +1.4。" },
+        { t: "強聖嬰", ok: false, why: "強大約是 +1.5 到 +1.9。+2.5 超過 +2.0。" },
+        { t: "超強", ok: true, yes: "對。+2.0°C 以上是超強。高峰預估還在 2026 年 11 月到 2027 年 1 月，所以寫「迄今」。" }
+      ]);
+    }
+  },
+  {
+    chapter: "比較",
+    line: "看高峰那一欄。前四次大多在哪幾個月？",
+    hold: 1500,
+    enter(ready) {
+      frame("board");
+      const rows = HISTORY.map((h) => "<tr" + (h.now ? " class=\"now\"" : "") + "><td>" + h.name + "</td><td>+" + h.early.toFixed(1) + "</td><td><div class=\"barwrap\"><span class=\"bar\" style=\"width:" + (h.late / 3 * 100).toFixed(1) + "%\"></span></div> +" + h.late.toFixed(1) + "</td><td>" + h.peak + "</td></tr>").join("");
+      boardEl.innerHTML = "<p>五次聖嬰的海溫距平（°C）。色條是 8–10 月。</p><table><thead><tr><th>時間</th><th>7–9月</th><th>8–10月</th><th>高峰</th></tr></thead><tbody>" + rows + "</tbody></table>";
+      mountChoices(ready, [
+        { t: "5–6 月", ok: false, why: "高峰欄寫的是 11 月到隔年 1 月前後，不是梅雨季。" },
+        { t: "11 月到隔年 1 月", ok: true, yes: "對。年底到年初，是這幾次常見的高峰。" },
+        { t: "7–8 月", ok: false, why: "7 到 9 月是發展中的數字。高峰在更後面。" }
+      ]);
+    }
+  },
+  {
+    chapter: "比較",
+    line: "世界氣象組織預估，這次也在 2026 年 11 月到 2027 年 1 月達到高峰。開始消退是什麼時候？",
+    hold: 1600,
+    enter(ready) {
+      frame("board");
+      boardEl.innerHTML = "<p class=\"quote\">高峰：2026 年 11 月到 2027 年 1 月。2027 年 5 月以後才消退，再慢慢回到平常。</p>";
+      mountChoices(ready, [
+        { t: "2026 年 11 月", ok: false, why: "11 月是高峰的開始，還不是消退。" },
+        { t: "2027 年 1 月", ok: false, why: "1 月仍在高峰這一段裡面。" },
+        { t: "2027 年 5 月以後", ok: true, yes: "對。高峰過了以後，要到 2027 年 5 月以後才開始消退。" }
+      ]);
+    }
+  },
+  {
+    chapter: "臺灣",
+    line: "臺灣在左邊。冬季還有季風和鋒面，不能只靠赤道那條暖水來猜。12 月到 2 月的預報是？",
+    hold: 1600,
+    enter(ready) {
+      ocean("section", 0);
+      boardEl.innerHTML = "";
+      mountChoices(ready, [
+        { t: "偏冷，全臺偏乾", ok: false, why: "冬季寫的是氣溫偏暖，西半部雨量偏多。" },
+        { t: "偏暖，西半部雨量偏多", ok: true, yes: "對。這講的是臺灣冬季，和赤道西太平洋變乾是兩件事。" },
+        { t: "跟平常完全一樣", ok: false, why: "預報不是跟平常一樣。冬季是偏暖、西半部雨偏多。" }
+      ]);
+    }
+  },
+  {
+    chapter: "臺灣",
+    line: "哪一段，現在的資料還不能判定？",
+    hold: 1600,
+    enter(ready) {
+      ocean("globe", 0);
+      mountChoices(ready, [
+        { t: "2026 年 12 月到 2027 年 2 月", ok: false, why: "這一段已經有看法：偏暖，西半部雨偏多。" },
+        { t: "2027 年 7 到 8 月", ok: false, why: "夏季已有偏暖的初步看法，只是變數大。" },
+        { t: "2027 年秋季，和 2027 年底到 2028 年初", ok: true, yes: "對。這兩段圖上寫：無法依現有資料判定。" }
+      ]);
+    }
+  },
+  {
+    chapter: "結論",
+    line: "這次是超強聖嬰。證據是 8 到 10 月 ONI +2.5°C，暖水在東邊。2027 年秋季以後，還不能判定。",
+    enter(ready) {
+      ocean("section", 0);
+      extraEl.innerHTML = "<p class=\"quiet\">臺灣冬季的預報仍是偏暖、西半部雨偏多。</p>";
+      ready();
+    }
+  }
+];
+
+function showBeat(i) {
+  if (i < 0 || i >= FILM.length) return;
+  clearTimeout(playTimer);
+  index = i;
+  const beat = FILM[i];
+  const token = ++playToken;
+  spinToken += 1;
+  tweenToken += 1;
+  chapterEl.textContent = beat.chapter;
+  lineEl.textContent = beat.line;
+  extraEl.innerHTML = "";
+  boardEl.innerHTML = "";
+  showNote("", false);
+  prevBtn.disabled = i === 0;
+  nextBtn.disabled = true;
+  nextBtn.textContent = i === FILM.length - 1 ? "從頭播放" : "下一步";
+  countEl.textContent = (i + 1) + " / " + FILM.length;
+  paintBar();
+  const ready = () => {
+    if (token !== playToken) return;
+    nextBtn.disabled = false;
+    if (!playing) return;
+    playTimer = setTimeout(() => {
+      if (token !== playToken || !playing || nextBtn.disabled) return;
+      if (index >= FILM.length - 1) {
+        playing = false;
+        playBtn.textContent = "播放";
+        return;
+      }
+      showBeat(index + 1);
+    }, beat.hold || 2300);
+  };
+  beat.enter(ready);
+}
+
+function setPlaying(on) {
+  playing = on;
+  playBtn.textContent = on ? "暫停" : "播放";
+  if (on && !nextBtn.disabled) {
+    playTimer = setTimeout(() => {
+      if (!playing || nextBtn.disabled) return;
+      if (index >= FILM.length - 1) showBeat(0);
+      else showBeat(index + 1);
+    }, 600);
+  } else {
+    clearTimeout(playTimer);
+  }
+}
+
+prevBtn.addEventListener("click", () => { if (!prevBtn.disabled) showBeat(index - 1); });
+nextBtn.addEventListener("click", () => {
+  if (nextBtn.disabled) return;
+  if (index >= FILM.length - 1) showBeat(0);
+  else showBeat(index + 1);
+});
+playBtn.addEventListener("click", () => setPlaying(!playing));
+window.addEventListener("keydown", (e) => {
+  if (e.target.matches("input, button")) return;
+  if (e.key === "ArrowRight") nextBtn.click();
+  if (e.key === "ArrowLeft" && !prevBtn.disabled) showBeat(index - 1);
+  if (e.key === " ") { e.preventDefault(); setPlaying(!playing); }
+});
+document.getElementById("fullBtn").addEventListener("click", () => {
+  if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+  else document.exitFullscreen();
+});
+window.addEventListener("resize", fit);
+
+buildMaps();
+initSection();
+window.__lesson = { S, showBeat, applyWind };
+showBeat(0);
+window.addEventListener("load", fit);
+</script>
+</body>
+</html>
