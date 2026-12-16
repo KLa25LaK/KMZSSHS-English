@@ -12,6 +12,7 @@
   var CUSTOM_PHRASES_KEY = 'customVocabularySavedPhrases';
   var SAIL_FOLDER_PREF_KEY = 'kmz-sail-custom-folder-v1';
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
+  var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
@@ -29,7 +30,7 @@
   }
 
   function dataUrl() {
-    return scriptBaseUrl() + 'study-group-data.json?v=20261216-sail-1';
+    return scriptBaseUrl() + 'study-group-data.json?v=20261216-sail-7';
   }
 
   function getGasUrl() {
@@ -112,7 +113,16 @@
 
   function allQuestionsOf(mission) {
     var list = [];
-    if (!mission || !mission.exam || !mission.exam.sections) return list;
+    if (!mission) return list;
+    if (mission.articles && mission.articles.length) {
+      mission.articles.forEach(function (art) {
+        (art.questions || []).forEach(function (q) {
+          list.push({ section: { type: 'reading', title: art.title }, q: q, article: art });
+        });
+      });
+      return list;
+    }
+    if (!mission.exam || !mission.exam.sections) return list;
     mission.exam.sections.forEach(function (sec) {
       (sec.questions || []).forEach(function (q) {
         list.push({ section: sec, q: q });
@@ -235,8 +245,90 @@
         ((m.review && m.review.vocab) || []).forEach(function (v) {
           registerVocabObjIntoGloss(v, false);
         });
+        (m.articles || []).forEach(function (art) {
+          (art.vocab || []).forEach(function (v) {
+            registerVocabObjIntoGloss(v, false);
+          });
+        });
       });
     });
+  }
+
+  // === 全程自動斷點記憶（離開再回來，直接回到原畫面與作答狀態） ===
+  function loadResumeStore() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(SAIL_RESUME_KEY) || '{}');
+      if (raw && typeof raw === 'object') {
+        if (!raw.missions || typeof raw.missions !== 'object') raw.missions = {};
+        return raw;
+      }
+    } catch (e) {}
+    return { last: null, missions: {} };
+  }
+
+  function saveResumeStore(store) {
+    try { localStorage.setItem(SAIL_RESUME_KEY, JSON.stringify(store)); } catch (e) {}
+  }
+
+  function resumeKey(grade, studentId, missionId) {
+    return grade + '|' + studentId + '|' + missionId;
+  }
+
+  function getMissionResume(grade, studentId, missionId) {
+    var store = loadResumeStore();
+    return store.missions[resumeKey(grade, studentId, missionId)] || null;
+  }
+
+  function saveMissionResume(grade, studentId, missionId, missionTitle, stateObj, stepLabel, completedAll) {
+    var store = loadResumeStore();
+    var k = resumeKey(grade, studentId, missionId);
+    stateObj.updatedAt = Date.now();
+    stateObj.stepLabel = stepLabel || '';
+    stateObj.completedAll = !!completedAll;
+    store.missions[k] = stateObj;
+    store.last = {
+      grade: grade,
+      studentId: studentId,
+      missionId: missionId,
+      missionTitle: missionTitle,
+      step: stateObj.step || 'a0-vocab',
+      stepLabel: stepLabel || '',
+      completedAll: !!completedAll,
+      updatedAt: Date.now()
+    };
+    saveResumeStore(store);
+    refreshHomepageResumeBanner();
+  }
+
+  function getLastUnfinishedResume() {
+    var store = loadResumeStore();
+    if (!store.last || store.last.completedAll) return null;
+    return store.last;
+  }
+
+  function refreshHomepageResumeBanner() {
+    var box = document.getElementById('kmz-sail-resume-banner');
+    if (!box) return;
+    var last = getLastUnfinishedResume();
+    if (!last || !DATA || !DATA.grades || !DATA.grades[last.grade]) {
+      box.style.display = 'none';
+      box.replaceChildren();
+      return;
+    }
+    var gInfo = DATA.grades[last.grade];
+    box.style.display = 'flex';
+    box.replaceChildren();
+    var info = el('div', 'kmzSailResumeInfo');
+    info.append(
+      el('strong', '', '📌 上次讀到：' + gInfo.label + '｜' + (last.missionTitle || last.missionId)),
+      el('span', 'kmzSGMuted', '斷點位置：' + (last.stepLabel || '進行中') + '（自動記憶，隨時接續）')
+    );
+    var go = el('button', 'kmzSGPrimaryBtn kmzSailResumeBtn', '▶ 回到上次畫面繼續');
+    go.type = 'button';
+    go.addEventListener('click', function () {
+      openStudentPortal(last.grade, false, last.missionId);
+    });
+    box.append(info, go);
   }
 
   function getCustomFolders() {
@@ -969,7 +1061,7 @@
   }
 
   // === Student Login ===
-  function openStudentPortal(grade, forcePicker) {
+  function openStudentPortal(grade, forcePicker, autoOpenMissionId) {
     if (!DATA) return;
     var gradeInfo = DATA.grades[grade];
     if (!gradeInfo) return;
@@ -986,6 +1078,24 @@
     openSGWindow('英文啟航計劃｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
       var loading = el('p', 'kmzSGMuted', '正在載入任務與進度...');
       view.body.appendChild(loading);
+      function enterWithLogin(loginRes, fallbackPin) {
+        var stu = loginRes.student;
+        var rels = loginRes.releases || {};
+        var recs = loginRes.records || {};
+        var activePin = loginRes.usedPin || fallbackPin || '';
+        if (autoOpenMissionId) {
+          var targetM = (gradeInfo.missions || []).filter(function (m) { return m.id === autoOpenMissionId; })[0];
+          if (targetM && targetM.ready && isMissionOpen(targetM, rels[targetM.id]).open) {
+            if (activePin) stu.pin = activePin;
+            openMission(stu, targetM, recs[targetM.id] || {}, false, function (updatedRec) {
+              if (updatedRec) recs[targetM.id] = updatedRec;
+              showMissionMap(stu, rels, recs, activePin);
+            });
+            return;
+          }
+        }
+        showMissionMap(stu, rels, recs, activePin);
+      }
       api.getRosterAndReleases(grade).then(function (res) {
         if (!res || !res.ok) {
           loading.textContent = '連線失敗：' + ((res && res.error) || '請稍後再試');
@@ -999,7 +1109,7 @@
             if (saved && saved.grade === grade && saved.id && (!requirePin || saved.pin)) {
               api.loginStudent(grade, saved.id, saved.pin || '', requirePin).then(function (loginRes) {
                 if (loginRes && loginRes.ok) {
-                  showMissionMap(loginRes.student, loginRes.releases, loginRes.records, loginRes.usedPin || saved.pin || '');
+                  enterWithLogin(loginRes, saved.pin || '');
                 } else {
                   paintLogin(view, grade, roster, requirePin);
                 }
@@ -1017,7 +1127,7 @@
                     grade: grade, id: loginRes.student.id, pin: activePin
                   }));
                 } catch (ex) {}
-                showMissionMap(loginRes.student, loginRes.releases || {}, loginRes.records || {}, activePin);
+                enterWithLogin(loginRes, activePin);
               } else {
                 paintLogin(view, grade, roster, requirePin);
               }
@@ -1158,17 +1268,35 @@
         });
         card.appendChild(tags);
 
+        var savedResume = getMissionResume(student.grade, student.id, m.id);
         var lights = el('div', 'kmzSGLights');
-        lights.appendChild(el('span', 'kmzSGLight' + (rec.reviewDone ? ' isDone' : ''),
-          '📖 單字 ' + (rec.reviewDone ? '✅' : '⬜')));
-        lights.appendChild(el('span', 'kmzSGLight' + (rec.examDone ? ' isDone' : ''),
-          '✍️ 實戰 ' + (rec.examDone ? (rec.examScore + '分') : '⬜')));
-        lights.appendChild(el('span', 'kmzSGLight' + (rec.clearDone ? ' isDone' : ''),
-          '🔍 檢討 ' + (rec.clearDone ? '✅' : '⬜')));
+        if (m.articles && m.articles.length) {
+          var a0 = savedResume && savedResume.articles && savedResume.articles['0'];
+          var a1 = savedResume && savedResume.articles && savedResume.articles['1'];
+          lights.appendChild(el('span', 'kmzSGLight' + ((a0 && a0.submitted) || rec.examDone ? ' isDone' : ''),
+            '① 第一篇 ' + ((a0 && a0.submitted) ? (a0.correctCount + '/5題') : (rec.clearDone ? '✅' : '⬜'))));
+          lights.appendChild(el('span', 'kmzSGLight' + ((a1 && a1.submitted) || rec.clearDone ? ' isDone' : ''),
+            '② 第二篇 ' + ((a1 && a1.submitted) ? (a1.correctCount + '/5題') : (rec.clearDone ? '✅' : '⬜'))));
+        } else {
+          lights.appendChild(el('span', 'kmzSGLight' + (rec.reviewDone ? ' isDone' : ''),
+            '📖 單字 ' + (rec.reviewDone ? '✅' : '⬜')));
+          lights.appendChild(el('span', 'kmzSGLight' + (rec.examDone ? ' isDone' : ''),
+            '✍️ 實戰 ' + (rec.examDone ? (rec.examScore + '分') : '⬜')));
+          lights.appendChild(el('span', 'kmzSGLight' + (rec.clearDone ? ' isDone' : ''),
+            '🔍 檢討 ' + (rec.clearDone ? '✅' : '⬜')));
+        }
         card.appendChild(lights);
+        if (savedResume && savedResume.stepLabel && !savedResume.completedAll && canEnter) {
+          card.appendChild(el('div', 'kmzSGResumeTag', '📌 上次停在：' + savedResume.stepLabel));
+        }
 
-        var btn = el('button', canEnter ? 'kmzSGPrimaryBtn' : 'kmzSGDisabledBtn',
-          !openInfo.open ? '尚未開放' : (!m.ready ? '題目建置中（敬請期待）' : (rec.clearDone ? '查看／複習本回' : (rec.examDone ? '繼續第 3 關：深度檢討' : (rec.reviewDone ? '進入第 2 關：文意選填＋閱測' : '開始第 1 關：背誦單字')))));
+        var btnText = !openInfo.open ? '尚未開放'
+          : (!m.ready ? '題目建置中（敬請期待）'
+            : (savedResume && !savedResume.completedAll && savedResume.stepLabel ? '▶ 繼續上次進度'
+              : (rec.clearDone ? '查看／複習本週兩篇'
+                : (m.articles && m.articles.length ? '開始第一篇：背單字＋四選一'
+                  : (rec.examDone ? '繼續第 3 關：深度檢討' : (rec.reviewDone ? '進入第 2 關：文意選填＋閱測' : '開始第 1 關：背誦單字'))))));
+        var btn = el('button', canEnter ? 'kmzSGPrimaryBtn' : 'kmzSGDisabledBtn', btnText);
         btn.type = 'button';
         btn.disabled = !canEnter;
         if (canEnter) {
@@ -1186,8 +1314,888 @@
     });
   }
 
-  // === Mission Runner: 3 Stages (單字背誦 → 文意選填＋閱讀測驗 → 四維深度檢討) ===
+  // === NEW: 6-Step Dual-Article Intensive Reading Mission Runner (含全程自動斷點記憶) ===
+  function openDualReadingMission(student, mission, initialRecord, isTeacherPreview, onBack) {
+    var articles = mission.articles || [];
+    var rec = Object.assign({
+      reviewDone: false, reviewMin: 0, reviewAccuracy: 0, unknownVocab: [],
+      examDone: false, examScore: null, examSeconds: 0, correctCount: 0, totalCount: allQuestionsOf(mission).length,
+      clearDone: false, clearAttempts: 0,
+      wrongIds: [], errorReasons: {}, clickedVocab: [], takeaway: '', answers: {}
+    }, initialRecord || {});
+
+    function defaultArtState() {
+      return {
+        vocabMode: 'card',
+        vocabIdx: 0,
+        quizDir: 'enToZh',
+        quizTotal: 0,
+        quizHits: 0,
+        quizMissed: [],
+        answers: {},
+        submitted: false,
+        correctCount: 0,
+        lookedUp: [],
+        errorReasons: {},
+        showZh: false,
+        activeQId: null,
+        reviewDone: false
+      };
+    }
+
+    var saved = !isTeacherPreview ? getMissionResume(student.grade, student.id, mission.id) : null;
+    var state = {
+      step: (saved && saved.step) || 'a0-vocab',
+      articles: {}
+    };
+    articles.forEach(function (art, i) {
+      var prev = saved && saved.articles && saved.articles[String(i)];
+      var st = Object.assign(defaultArtState(), prev || {});
+      // Hydrate from cloud rec.answers if local state didn't have it
+      if (!st.submitted && rec.answers) {
+        var matched = 0;
+        (art.questions || []).forEach(function (q) {
+          if (rec.answers[q.id]) { st.answers[q.id] = rec.answers[q.id]; matched += 1; }
+        });
+        if (matched === (art.questions || []).length && rec.examDone) {
+          st.submitted = true;
+          st.correctCount = (art.questions || []).filter(function (q) { return st.answers[q.id] === q.answer; }).length;
+        }
+      }
+      state.articles[String(i)] = st;
+    });
+
+    function computeStepLabel(stepId) {
+      var m = stepId.match(/^a(\d+)-(vocab|read|review)$/);
+      if (!m) return '進行中';
+      var idx = Number(m[1]);
+      var kind = m[2];
+      var prefix = idx === 0 ? '第一篇' : '第二篇';
+      var st = state.articles[String(idx)] || defaultArtState();
+      if (kind === 'vocab') {
+        return prefix + '・背單字與四選一（已測 ' + st.quizTotal + ' 題）';
+      }
+      if (kind === 'read') {
+        var ansCnt = Object.keys(st.answers || {}).length;
+        return prefix + '・閱讀測驗（已答 ' + ansCnt + '/5 題）';
+      }
+      return prefix + '・對答案與原句檢討（' + st.correctCount + '/5 題）';
+    }
+
+    function saveLocalCheckpoint(completedAll) {
+      if (isTeacherPreview) return;
+      saveMissionResume(
+        student.grade, student.id, mission.id, mission.title,
+        state, computeStepLabel(state.step), !!completedAll
+      );
+    }
+
+    function syncCloudProgress(extraPatch) {
+      var allAnswers = {};
+      var allWrong = [];
+      var allReasons = {};
+      var allLooked = [];
+      var allHits = 0;
+      var totalQs = 0;
+      var totalQuizHits = 0;
+      var totalQuizCnt = 0;
+      articles.forEach(function (art, idx) {
+        var st = state.articles[String(idx)];
+        Object.assign(allAnswers, st.answers || {});
+        Object.assign(allReasons, st.errorReasons || {});
+        allLooked = allLooked.concat(st.lookedUp || []);
+        totalQuizHits += st.quizHits || 0;
+        totalQuizCnt += st.quizTotal || 0;
+        (art.questions || []).forEach(function (q) {
+          totalQs += 1;
+          if (st.submitted) {
+            if (st.answers[q.id] === q.answer) allHits += 1;
+            else allWrong.push(q.id);
+          }
+        });
+      });
+      var a0 = state.articles['0'] || defaultArtState();
+      var a1 = state.articles['1'] || defaultArtState();
+      var bothSubmitted = !!(a0.submitted && (articles.length < 2 || a1.submitted));
+      var bothReviewed = !!(a0.reviewDone && (articles.length < 2 || a1.reviewDone));
+      var patch = Object.assign({
+        reviewDone: !!(a0.quizTotal > 0 || a0.submitted || a1.quizTotal > 0),
+        reviewAccuracy: totalQuizCnt ? Math.round(totalQuizHits * 100 / totalQuizCnt) : 0,
+        examDone: bothSubmitted,
+        examScore: bothSubmitted && totalQs ? Math.round(allHits * 100 / totalQs) : rec.examScore,
+        correctCount: allHits,
+        totalCount: totalQs,
+        clearDone: bothReviewed,
+        wrongIds: allWrong,
+        errorReasons: allReasons,
+        clickedVocab: uniqueStrings(allLooked),
+        answers: allAnswers
+      }, extraPatch || {});
+      Object.keys(patch).forEach(function (k) { rec[k] = patch[k]; });
+      if (isTeacherPreview) return Promise.resolve({ ok: true, record: rec });
+      return api.saveProgress(student, mission.id, patch).then(function (r) {
+        if (r && r.record) rec = Object.assign(rec, r.record);
+        return r;
+      }).catch(function () { return { ok: false }; });
+    }
+
+    openSGWindow(mission.title, function (view) {
+      var backBtn = el('button', 'kmzSGSubBtn', isTeacherPreview ? '回教師後台' : '回每週列表（進度自動存）');
+      backBtn.type = 'button';
+      backBtn.addEventListener('click', function () {
+        saveLocalCheckpoint(false);
+        clearActiveTimer();
+        onBack(rec);
+      });
+      view.bar.appendChild(backBtn);
+
+      if (isTeacherPreview) {
+        view.body.appendChild(el('div', 'kmzSGNotice', '👁️ 教師預覽模式：可自由切換全部 6 個關卡檢視單字、5 題閱測與原句對照詳解，不會寫入學生紀錄。'));
+      } else {
+        var memTip = el('div', 'kmzSGMemStrip', '💾 已開啟全程斷點記憶：中途離開或關掉網頁，下次點進來會直接回到現在這個畫面與已勾選的答案！');
+        view.body.appendChild(memTip);
+      }
+
+      var stepper = el('div', 'kmzSGDualStepper');
+      var stageWrap = el('div', 'kmzSGStageWrap');
+      view.body.append(stepper, stageWrap);
+
+      function goStep(stepId) {
+        state.step = stepId;
+        saveLocalCheckpoint(false);
+        paintStep();
+        if (view.win) view.win.scrollTop = 0;
+      }
+
+      function paintStepper() {
+        stepper.replaceChildren();
+        var a0 = state.articles['0'] || defaultArtState();
+        var a1 = state.articles['1'] || defaultArtState();
+        var defs = [
+          { id: 'a0-vocab', grp: '第一篇', label: '① 背單字＋四選一', status: a0.quizTotal ? ('自測 ' + a0.quizHits + '/' + a0.quizTotal) : '隨時自評前進', unlocked: true },
+          { id: 'a0-read', grp: '第一篇', label: '② 閱讀測驗（5題）', status: a0.submitted ? ('已交卷 ' + a0.correctCount + '/5') : ('已答 ' + Object.keys(a0.answers || {}).length + '/5'), unlocked: true },
+          { id: 'a0-review', grp: '第一篇', label: '③ 原句對照檢討', status: a0.reviewDone ? '✅ 已檢討' : (a0.submitted ? '可檢討' : '交卷後開啟'), unlocked: isTeacherPreview || a0.submitted }
+        ];
+        if (articles.length > 1) {
+          var a1Unlocked = isTeacherPreview || a0.submitted || a1.quizTotal > 0 || Object.keys(a1.answers || {}).length > 0;
+          defs.push(
+            { id: 'a1-vocab', grp: '第二篇', label: '④ 背單字＋四選一', status: a1.quizTotal ? ('自測 ' + a1.quizHits + '/' + a1.quizTotal) : (a1Unlocked ? '隨時自評前進' : '完成第一篇開啟'), unlocked: a1Unlocked },
+            { id: 'a1-read', grp: '第二篇', label: '⑤ 閱讀測驗（5題）', status: a1.submitted ? ('已交卷 ' + a1.correctCount + '/5') : ('已答 ' + Object.keys(a1.answers || {}).length + '/5'), unlocked: a1Unlocked },
+            { id: 'a1-review', grp: '第二篇', label: '⑥ 原句對照檢討', status: a1.reviewDone ? '✅ 已檢討' : (a1.submitted ? '可檢討' : '交卷後開啟'), unlocked: isTeacherPreview || a1.submitted }
+          );
+        }
+        defs.forEach(function (d) {
+          var b = el('button', 'kmzSGStepBtn kmzSGDualStepBtn' + (state.step === d.id ? ' isActive' : '') + (!d.unlocked ? ' isLocked' : ''));
+          b.type = 'button';
+          b.disabled = !d.unlocked;
+          b.append(el('small', 'kmzSGDualGrp', d.grp), el('strong', '', d.label), el('span', '', d.status));
+          b.addEventListener('click', function () {
+            if (!d.unlocked) return;
+            goStep(d.id);
+          });
+          stepper.appendChild(b);
+        });
+      }
+
+      // Reusable word popup (works BOTH during reading AND during review!)
+      function openDualWordPopup(art, st, vObj, triggerEl, onChanged) {
+        openSGPopup('📘 單字即時查詢｜' + vObj.w, function (body) {
+          var top = el('div', 'kmzSGVocabTitle');
+          top.append(
+            el('strong', '', vObj.w),
+            vObj.pos ? el('span', 'kmzSGPosTag', vObj.pos) : el('span', '', ''),
+            el('span', 'kmzSGPill', vObj.src || '全站字庫')
+          );
+          body.appendChild(top);
+          body.appendChild(el('div', 'kmzSGPopupZh', vObj.zh));
+          if (vObj.colloc) body.appendChild(el('div', 'kmzSGCollocTag', '🔗 常用搭配：' + vObj.colloc));
+          if (vObj.ex) body.appendChild(el('div', 'kmzSGContextBox', '例句：' + vObj.ex));
+
+          // Always record lookup for review summary
+          st.lookedUp = uniqueStrings((st.lookedUp || []).concat([vObj.w]));
+          saveLocalCheckpoint(false);
+          if (onChanged) onChanged();
+
+          var acts = el('div', 'kmzSGActionRow');
+          var spk = el('button', 'kmzSGSubBtn', '🔊 聽發音');
+          spk.type = 'button';
+          spk.addEventListener('click', function () { speakText(vObj.w); });
+
+          var folder = getSelectedSailFolder();
+          var isStarred = isWordStarredInCustom(vObj.w, folder);
+          var starBtn = el('button', isStarred ? 'kmzSGMiniBtn isWarn' : 'kmzSGPrimaryBtn',
+            isStarred ? ('★ 已存進自訂單字「' + folder + '」（再點可移除）') : ('⭐ 存進自訂單字區「' + folder + '」'));
+          starBtn.type = 'button';
+          starBtn.addEventListener('click', function () {
+            var f = getSelectedSailFolder();
+            if (isWordStarredInCustom(vObj.w, f)) {
+              removeFromCustomFolder(vObj.w, f);
+              starBtn.className = 'kmzSGPrimaryBtn';
+              starBtn.textContent = '⭐ 存進自訂單字區「' + f + '」';
+              if (triggerEl) triggerEl.classList.remove('isSaved');
+            } else {
+              saveToCustomFolder(vObj, f, art.title);
+              starBtn.className = 'kmzSGMiniBtn isWarn';
+              starBtn.textContent = '★ 已存進自訂單字「' + f + '」（再點可移除）';
+              if (triggerEl) triggerEl.classList.add('isSaved');
+            }
+            saveLocalCheckpoint(false);
+            if (onChanged) onChanged();
+          });
+          acts.append(spk, starBtn);
+          body.appendChild(acts);
+        });
+      }
+
+      // === STEP A: 背單字＋同時四選一自測 ===
+      function renderDualVocabStep(artIdx) {
+        var art = articles[artIdx];
+        var st = state.articles[String(artIdx)];
+        var vocab = art.vocab || [];
+        var prefix = artIdx === 0 ? '第一篇' : '第二篇';
+
+        var topBanner = el('div', 'kmzSGBanner');
+        topBanner.appendChild(el('div', 'kmzSGBannerTitle',
+          '📖 ' + prefix + '｜先背這篇的單字，同時用四選一測自己：' + art.title));
+        topBanner.appendChild(el('div', 'kmzSGMuted',
+          '共 ' + vocab.length + ' 個本篇必背核心單字／片語。左邊背單字卡（不熟就點星存進「自訂單字區」），右邊隨時做四選一自測；覺得準備好了，自己按下方按鈕進入閱讀測驗！'));
+        var folderBar = buildSailFolderBar(function () { paintVocabCard(); });
+        topBanner.appendChild(folderBar);
+        stageWrap.appendChild(topBanner);
+
+        var split = el('div', 'kmzSGDualGrid');
+        stageWrap.appendChild(split);
+
+        // Left: Vocab Study Card / List
+        var studyCard = el('div', 'kmzSGCard');
+        var sHead = el('div', 'kmzSGCardHead');
+        sHead.appendChild(el('h3', '', '📇 本篇單字學習（' + vocab.length + ' 項）'));
+        var modeSeg = el('div', 'kmzSGSeg');
+        var btnCard = el('button', st.vocabMode === 'card' ? 'isOn' : '', '⚡ 單字卡');
+        var btnList = el('button', st.vocabMode === 'list' ? 'isOn' : '', '📋 全部總覽');
+        btnCard.type = btnList.type = 'button';
+        modeSeg.append(btnCard, btnList);
+        sHead.appendChild(modeSeg);
+        studyCard.appendChild(sHead);
+        var studyBody = el('div', '');
+        studyCard.appendChild(studyBody);
+
+        var flipped = false;
+        function paintVocabCard() {
+          studyBody.replaceChildren();
+          if (folderBar && folderBar._refreshMeta) folderBar._refreshMeta();
+          var curFolder = getSelectedSailFolder();
+          if (st.vocabMode === 'card') {
+            if (st.vocabIdx >= vocab.length) st.vocabIdx = 0;
+            var item = vocab[st.vocabIdx];
+            var fc = el('div', 'kmzSGFlashcard');
+            var topMeta = el('div', 'kmzSGFlashTop');
+            var tags = el('div', 'kmzSGTypeRow');
+            tags.append(
+              el('span', 'kmzSGPill', (st.vocabIdx + 1) + ' / ' + vocab.length),
+              el('span', 'kmzSGPill', item.src || '段考核心')
+            );
+            var spk = el('button', 'kmzSGMiniBtn', '🔊 發音');
+            spk.type = 'button';
+            spk.addEventListener('click', function () { speakText(item.w); });
+            topMeta.append(tags, spk);
+            fc.appendChild(topMeta);
+
+            fc.appendChild(el('div', 'kmzSGFlashWord', item.w));
+            fc.appendChild(el('div', 'kmzSGFlashPos', item.pos || ''));
+            if (item.colloc) fc.appendChild(el('div', 'kmzSGCollocTag', '🔗 ' + item.colloc));
+
+            if (flipped) {
+              fc.appendChild(el('div', 'kmzSGFlashZh', item.zh));
+              if (item.ex) fc.appendChild(el('div', 'kmzSGFlashEx', '例句：' + item.ex));
+            } else {
+              var revBtn = el('button', 'kmzSGSubBtn', '👀 翻開中文與例句');
+              revBtn.type = 'button';
+              revBtn.addEventListener('click', function () { flipped = true; paintVocabCard(); });
+              fc.appendChild(revBtn);
+            }
+
+            var isStar = isWordStarredInCustom(item.w, curFolder);
+            var starToggle = el('button', 'kmzSGMiniBtn' + (isStar ? ' isWarn' : ''),
+              isStar ? '★ 已存進自訂單字區' : '☆ 不熟，存進自訂單字區');
+            starToggle.type = 'button';
+            starToggle.addEventListener('click', function () {
+              if (isWordStarredInCustom(item.w, curFolder)) removeFromCustomFolder(item.w, curFolder);
+              else saveToCustomFolder(item, curFolder, art.title);
+              saveLocalCheckpoint(false);
+              paintVocabCard();
+            });
+            fc.appendChild(starToggle);
+
+            var nav = el('div', 'kmzSGFlashActs');
+            var prevB = el('button', 'kmzSGSubBtn', '← 上一個');
+            var nextB = el('button', 'kmzSGYesBtn', st.vocabIdx === vocab.length - 1 ? '🔁 從頭再看一次' : '下一個 →');
+            prevB.type = nextB.type = 'button';
+            prevB.disabled = st.vocabIdx === 0;
+            prevB.addEventListener('click', function () {
+              st.vocabIdx = Math.max(0, st.vocabIdx - 1);
+              flipped = false;
+              saveLocalCheckpoint(false);
+              paintVocabCard();
+            });
+            nextB.addEventListener('click', function () {
+              st.vocabIdx = (st.vocabIdx + 1) % vocab.length;
+              flipped = false;
+              saveLocalCheckpoint(false);
+              paintVocabCard();
+            });
+            nav.append(prevB, nextB);
+            fc.appendChild(nav);
+            studyBody.appendChild(fc);
+          } else {
+            vocab.forEach(function (v) {
+              var isStar = isWordStarredInCustom(v.w, curFolder);
+              var row = el('div', 'kmzSGVocabRow' + (isStar ? ' isMarked' : ''));
+              var left = el('div', 'kmzSGVocabMain');
+              var l1 = el('div', 'kmzSGVocabTitle');
+              l1.append(el('strong', '', v.w), el('span', 'kmzSGPosTag', v.pos || ''), el('span', 'kmzSGPill', v.src || ''));
+              left.append(l1, el('div', 'kmzSGVocabZh', v.zh));
+              if (v.colloc) left.appendChild(el('div', 'kmzSGVocabColloc', '🔗 ' + v.colloc));
+              if (v.ex) left.appendChild(el('div', 'kmzSGVocabEx', v.ex));
+
+              var right = el('div', 'kmzSGVocabBtns');
+              var spk = el('button', 'kmzSGMiniBtn', '🔊');
+              spk.type = 'button';
+              spk.addEventListener('click', function () { speakText(v.w); });
+              var star = el('button', 'kmzSGMiniBtn' + (isStar ? ' isWarn' : ''), isStar ? '★ 已存自訂' : '☆ 存進自訂');
+              star.type = 'button';
+              star.addEventListener('click', function () {
+                if (isWordStarredInCustom(v.w, curFolder)) removeFromCustomFolder(v.w, curFolder);
+                else saveToCustomFolder(v, curFolder, art.title);
+                saveLocalCheckpoint(false);
+                paintVocabCard();
+              });
+              right.append(spk, star);
+              row.append(left, right);
+              studyBody.appendChild(row);
+            });
+          }
+        }
+        btnCard.addEventListener('click', function () {
+          st.vocabMode = 'card'; btnCard.classList.add('isOn'); btnList.classList.remove('isOn');
+          saveLocalCheckpoint(false); paintVocabCard();
+        });
+        btnList.addEventListener('click', function () {
+          st.vocabMode = 'list'; btnList.classList.add('isOn'); btnCard.classList.remove('isOn');
+          saveLocalCheckpoint(false); paintVocabCard();
+        });
+        paintVocabCard();
+
+        // Right: Simultaneous 4-Choice Multiple-Choice Drill
+        var quizCard = el('div', 'kmzSGCard kmzSGQuizPanel');
+        var qHead = el('div', 'kmzSGCardHead');
+        qHead.appendChild(el('h3', '', '🎯 單字四選一即時自測'));
+        var dirSeg = el('div', 'kmzSGSeg');
+        var dEn = el('button', st.quizDir === 'enToZh' ? 'isOn' : '', '英選中');
+        var dZh = el('button', st.quizDir === 'zhToEn' ? 'isOn' : '', '中選英');
+        dEn.type = dZh.type = 'button';
+        dirSeg.append(dEn, dZh);
+        qHead.appendChild(dirSeg);
+        quizCard.appendChild(qHead);
+
+        var quizStats = el('div', 'kmzSGMuted', '');
+        var quizBody = el('div', 'kmzSGQuizBody');
+        quizCard.append(quizStats, quizBody);
+
+        var lastWord = '';
+        function nextQuizItem() {
+          quizBody.replaceChildren();
+          var acc = st.quizTotal ? Math.round(st.quizHits * 100 / st.quizTotal) : 0;
+          quizStats.textContent = st.quizTotal
+            ? ('累計自測：答對 ' + st.quizHits + ' / ' + st.quizTotal + ' 題（正確率 ' + acc + '%）｜答錯的字會優先再出一次')
+            : '一邊背左邊單字，隨時在這裡點四選一驗收自己！';
+
+          var curFolder = getSelectedSailFolder();
+          var starredMap = getStarredInCustomMap(curFolder);
+          // Prioritize missed or starred words 50% of the time
+          var priorityPool = vocab.filter(function (v) {
+            return v.w !== lastWord && (starredMap[v.w.toLowerCase()] || (st.quizMissed || []).indexOf(v.w) !== -1);
+          });
+          var pool = (priorityPool.length && Math.random() < 0.55)
+            ? priorityPool
+            : vocab.filter(function (v) { return v.w !== lastWord; });
+          if (!pool.length) pool = vocab;
+          var ans = pool[Math.floor(Math.random() * pool.length)];
+          lastWord = ans.w;
+
+          var distractors = shuffle(vocab.filter(function (v) { return v.w !== ans.w && v.zh !== ans.zh; })).slice(0, 3);
+          var opts = shuffle([ans].concat(distractors));
+
+          var qBox = el('div', 'kmzSGQuizPromptBox');
+          var qMain = el('div', 'kmzSGQuizPromptWord', st.quizDir === 'enToZh' ? ans.w : ans.zh);
+          var qSub = el('div', 'kmzSGMuted', st.quizDir === 'enToZh' ? (ans.pos + '　' + (ans.src || '')) : ('請選出對應的英文單字（' + (ans.pos || '') + '）'));
+          if (st.quizDir === 'enToZh') {
+            var spkQ = el('button', 'kmzSGMiniBtn', '🔊');
+            spkQ.type = 'button';
+            spkQ.addEventListener('click', function () { speakText(ans.w); });
+            qBox.append(qMain, spkQ);
+          } else {
+            qBox.append(qMain);
+          }
+          quizBody.append(qBox, qSub);
+
+          var feedback = el('div', '');
+          var optList = el('div', 'kmzSGOptGrid isSingleCol');
+          opts.forEach(function (o, oi) {
+            var label = 'ABCD'[oi] + '. ' + (st.quizDir === 'enToZh' ? o.zh : (o.w + ' ' + (o.pos || '')));
+            var ob = el('button', 'kmzSGOptBtn', label);
+            ob.type = 'button';
+            ob.addEventListener('click', function () {
+              Array.from(optList.children).forEach(function (c) { c.disabled = true; });
+              var ok = o.w === ans.w;
+              st.quizTotal = (st.quizTotal || 0) + 1;
+              if (ok) {
+                st.quizHits = (st.quizHits || 0) + 1;
+                ob.classList.add('isHitOpt');
+                st.quizMissed = (st.quizMissed || []).filter(function (x) { return x !== ans.w; });
+                feedback.className = 'kmzSGSuccessBox';
+                feedback.textContent = '✅ 答對！' + ans.w + ' (' + (ans.pos || '') + ') ＝ ' + ans.zh + (ans.colloc ? ('｜搭配：' + ans.colloc) : '');
+              } else {
+                ob.classList.add('isMissOpt');
+                st.quizMissed = uniqueStrings((st.quizMissed || []).concat([ans.w]));
+                feedback.className = 'kmzSGTrapBadge';
+                feedback.textContent = '❌ 正解是：' + ans.w + ' (' + (ans.pos || '') + ') ＝ ' + ans.zh;
+                var saveMiss = el('button', 'kmzSGMiniBtn isWarn', '⭐ 存進自訂單字區');
+                saveMiss.type = 'button';
+                saveMiss.style.marginLeft = '8px';
+                saveMiss.addEventListener('click', function () {
+                  saveToCustomFolder(ans, getSelectedSailFolder(), art.title);
+                  saveMiss.textContent = '★ 已存自訂單字區';
+                  saveMiss.disabled = true;
+                  paintVocabCard();
+                });
+                feedback.appendChild(saveMiss);
+              }
+              saveLocalCheckpoint(false);
+              paintStepper();
+              var nextQ = el('button', 'kmzSGPrimaryBtn', '下一題四選一 →');
+              nextQ.type = 'button';
+              nextQ.addEventListener('click', nextQuizItem);
+              quizBody.appendChild(nextQ);
+            });
+            optList.appendChild(ob);
+          });
+          quizBody.append(optList, feedback);
+        }
+
+        dEn.addEventListener('click', function () {
+          st.quizDir = 'enToZh'; dEn.classList.add('isOn'); dZh.classList.remove('isOn');
+          saveLocalCheckpoint(false); nextQuizItem();
+        });
+        dZh.addEventListener('click', function () {
+          st.quizDir = 'zhToEn'; dZh.classList.add('isOn'); dEn.classList.remove('isOn');
+          saveLocalCheckpoint(false); nextQuizItem();
+        });
+        nextQuizItem();
+
+        split.append(studyCard, quizCard);
+
+        // Student-controlled Ready CTA (學生認為好了就前往閱讀測驗)
+        var readyCard = el('div', 'kmzSGCard kmzSGReadyBar');
+        var readyHint = el('p', 'kmzSGMuted',
+          '💡 覺得這篇單字已經大致熟悉了嗎？（不用背到 100% 完美也沒關係——讀文章時遇到忘記的字，點一下就能查中文＋存進自訂單字區！）');
+        var goReadBtn = el('button', 'kmzSGPrimaryBtn',
+          '✅ 我準備好了，進入' + prefix + '閱讀測驗（5 題）→');
+        goReadBtn.type = 'button';
+        goReadBtn.addEventListener('click', function () {
+          syncCloudProgress();
+          goStep('a' + artIdx + '-read');
+        });
+        readyCard.append(readyHint, goReadBtn);
+        stageWrap.appendChild(readyCard);
+      }
+
+      // === STEP B: 閱讀測驗 5 題（看文章過程中點任何單字查中文＋存自訂單字區） ===
+      function renderDualReadStep(artIdx) {
+        var art = articles[artIdx];
+        var st = state.articles[String(artIdx)];
+        var prefix = artIdx === 0 ? '第一篇' : '第二篇';
+        var matcher = buildVocabMatcher(art.vocab || []);
+        var qs = art.questions || [];
+
+        var topBanner = el('div', 'kmzSGBanner');
+        topBanner.appendChild(el('div', 'kmzSGBannerTitle', '✍️ ' + prefix + '閱讀測驗｜' + art.title));
+        topBanner.appendChild(el('div', 'kmzSGMuted',
+          '💡 看文章過程中，只要有不會的英文單字，直接「點那個字」就能立刻看中文意思，並一鍵存進首頁「自訂單字區」！答案勾選會自動記憶。'));
+        var liveMeta = el('div', 'kmzSGActionRow');
+        var ansPill = el('span', 'kmzSGPill', '');
+        var lookPill = el('span', 'kmzSGPill', '');
+        liveMeta.append(ansPill, lookPill);
+        var folderBar = buildSailFolderBar();
+        topBanner.append(liveMeta, folderBar);
+        stageWrap.appendChild(topBanner);
+
+        function refreshReadMeta() {
+          var answered = qs.filter(function (q) { return !!st.answers[q.id]; }).length;
+          ansPill.textContent = '📝 作答進度：' + answered + ' / ' + qs.length + ' 題';
+          lookPill.textContent = '📘 本篇已點查單字：' + (st.lookedUp || []).length + ' 個';
+          if (folderBar && folderBar._refreshMeta) folderBar._refreshMeta();
+          submitBtn.disabled = answered < qs.length;
+          submitBtn.className = answered < qs.length ? 'kmzSGDisabledBtn' : 'kmzSGPrimaryBtn';
+          submitBtn.textContent = answered < qs.length
+            ? ('請完成全部 ' + qs.length + ' 題再交卷（還差 ' + (qs.length - answered) + ' 題）')
+            : ('📩 交卷對答案，進入' + prefix + '原句對照檢討 →');
+          paintStepper();
+        }
+
+        var split = el('div', 'kmzSGReadSplit');
+        stageWrap.appendChild(split);
+
+        // Left: Interactive Passage with click-to-lookup + star
+        var artCard = el('div', 'kmzSGCard kmzSGStickyPane');
+        artCard.appendChild(el('h3', '', '📖 ' + (art.enTitle || art.title)));
+        artCard.appendChild(el('div', 'kmzSGMuted', '🔵 藍色虛線＝本篇核心字，其他英文單字也全部可點查＋存進自訂單字區'));
+        var pWrap = el('div', 'kmzSGPassage kmzSGInteractivePassage kmzSGReadingParas');
+        var savedStarMap = getStarredInCustomMap(getSelectedSailFolder());
+        (art.paragraphs || []).forEach(function (para) {
+          var p = el('p', '');
+          para.forEach(function (sent, sIdx) {
+            if (sIdx > 0) p.appendChild(document.createTextNode(' '));
+            appendClickableText(p, sent.text, matcher, savedStarMap, function (vObj, triggerEl) {
+              openDualWordPopup(art, st, vObj, triggerEl, refreshReadMeta);
+            });
+          });
+          pWrap.appendChild(p);
+        });
+        artCard.appendChild(pWrap);
+
+        // Right: 5 Reading Comprehension Questions
+        var qCard = el('div', 'kmzSGCard');
+        qCard.appendChild(el('h3', '', '❓ 閱讀測驗（共 ' + qs.length + ' 題）'));
+        qs.forEach(function (q) {
+          var qBox = el('div', 'kmzSGQBox');
+          if (q.qType) qBox.appendChild(el('span', 'kmzSGTypeTag', q.qType));
+          qBox.appendChild(el('div', 'kmzSGQPrompt', q.prompt));
+          var grid = el('div', 'kmzSGOptGrid isSingleCol');
+          (q.options || []).forEach(function (o) {
+            var ob = el('button', 'kmzSGOptBtn' + (st.answers[q.id] === o.key ? ' isSelected' : ''), '(' + o.key + ') ' + o.text);
+            ob.type = 'button';
+            ob.addEventListener('click', function () {
+              st.answers[q.id] = o.key;
+              Array.from(grid.children).forEach(function (c) { c.classList.remove('isSelected'); });
+              ob.classList.add('isSelected');
+              saveLocalCheckpoint(false);
+              refreshReadMeta();
+            });
+            grid.appendChild(ob);
+          });
+          qBox.appendChild(grid);
+          qCard.appendChild(qBox);
+        });
+
+        var submitBtn = el('button', 'kmzSGDisabledBtn', '');
+        submitBtn.type = 'button';
+        submitBtn.addEventListener('click', function () {
+          var hits = qs.filter(function (q) { return st.answers[q.id] === q.answer; }).length;
+          st.submitted = true;
+          st.correctCount = hits;
+          st.activeQId = (qs.filter(function (q) { return st.answers[q.id] !== q.answer; })[0] || qs[0]).id;
+          saveLocalCheckpoint(false);
+          syncCloudProgress();
+          goStep('a' + artIdx + '-review');
+        });
+        qCard.appendChild(submitBtn);
+
+        split.append(artCard, qCard);
+        refreshReadMeta();
+      }
+
+      // === STEP C: 對答案＋題目與原句同步對照檢討 ===
+      function renderDualReviewStep(artIdx) {
+        var art = articles[artIdx];
+        var st = state.articles[String(artIdx)];
+        var prefix = artIdx === 0 ? '第一篇' : '第二篇';
+        var matcher = buildVocabMatcher(art.vocab || []);
+        var qs = art.questions || [];
+        var hits = qs.filter(function (q) { return st.answers[q.id] === q.answer; }).length;
+        st.correctCount = hits;
+        var score100 = qs.length ? Math.round(hits * 100 / qs.length) : 0;
+
+        // Build sentence lookup map
+        var sentMap = {};
+        (art.paragraphs || []).forEach(function (para) {
+          para.forEach(function (s) { sentMap[s.id] = s; });
+        });
+
+        if (!st.activeQId && qs.length) {
+          var firstWrong = qs.filter(function (q) { return st.answers[q.id] !== q.answer; })[0];
+          st.activeQId = (firstWrong || qs[0]).id;
+        }
+
+        // Top score & looked-up vocab banner
+        var banner = el('div', 'kmzSGBanner');
+        banner.appendChild(el('div', 'kmzSGBannerTitle',
+          '🔍 ' + prefix + '對答案與原句檢討｜答對 ' + hits + ' / ' + qs.length + ' 題（' + score100 + ' 分）'));
+        banner.appendChild(el('div', 'kmzSGMuted',
+          '💡 點右側任何一題的「📍 對照原文」，左側原文就會立刻螢光標示對應原句並自動捲動對位；每題內也同步列出原句、中文句意與長難句骨架！'));
+        var folderBar = buildSailFolderBar();
+        banner.appendChild(folderBar);
+
+        if ((st.lookedUp || []).length) {
+          var lookRow = el('div', 'kmzSGActionRow');
+          lookRow.appendChild(el('span', 'kmzSGPill', '📘 剛剛看文章時你點查了 ' + st.lookedUp.length + ' 個字：' + st.lookedUp.slice(0, 6).join(', ') + (st.lookedUp.length > 6 ? '…' : '')));
+          var batchStar = el('button', 'kmzSGMiniBtn isWarn', '⭐ 把這 ' + st.lookedUp.length + ' 個查過的字全部存進自訂單字區');
+          batchStar.type = 'button';
+          batchStar.addEventListener('click', function () {
+            var f = getSelectedSailFolder();
+            st.lookedUp.forEach(function (w) {
+              var obj = matcher.lookupAny(w);
+              if (obj) saveToCustomFolder(obj, f, art.title);
+            });
+            batchStar.className = 'kmzSGMiniBtn isDone';
+            batchStar.textContent = '✅ 已全部存入「' + f + '」';
+            batchStar.disabled = true;
+            if (folderBar && folderBar._refreshMeta) folderBar._refreshMeta();
+          });
+          lookRow.appendChild(batchStar);
+          banner.appendChild(lookRow);
+        }
+        stageWrap.appendChild(banner);
+
+        var split = el('div', 'kmzSGReadSplit');
+        stageWrap.appendChild(split);
+
+        // Left: Synchronized Sticky Passage with Yellow Evidence Highlight + Toggleable Chinese/Syntax
+        var passCard = el('div', 'kmzSGCard kmzSGStickyPane');
+        var pHead = el('div', 'kmzSGCardHead');
+        pHead.appendChild(el('h3', '', '📖 原文對照（點任何字仍可查＋點星）'));
+        var zhToggle = el('button', 'kmzSGMiniBtn' + (st.showZh ? ' isDone' : ''),
+          st.showZh ? '🈳 隱藏逐句中文與句構' : '🈳 顯示逐句中文與句構');
+        zhToggle.type = 'button';
+        pHead.appendChild(zhToggle);
+        passCard.appendChild(pHead);
+
+        var passBox = el('div', 'kmzSGPassage kmzSGInteractivePassage kmzSGReadingParas kmzSGDualPassScroll');
+        passCard.appendChild(passBox);
+
+        var sentNodes = {};
+        function paintPassage() {
+          passBox.replaceChildren();
+          sentNodes = {};
+          var activeQ = qs.filter(function (q) { return q.id === st.activeQId; })[0];
+          var evIds = (activeQ && activeQ.evidenceSentenceIds) || [];
+          var starMap = getStarredInCustomMap(getSelectedSailFolder());
+
+          (art.paragraphs || []).forEach(function (para) {
+            var p = el('p', '');
+            para.forEach(function (s, idx) {
+              if (idx > 0) p.appendChild(document.createTextNode(' '));
+              var isEv = evIds.indexOf(s.id) !== -1;
+              var span = el('span', 'kmzSGRefSent' + (isEv ? ' isEvHighlight' : ''));
+              span.appendChild(el('span', 'kmzSGSentId', '[' + s.id + ']'));
+              appendClickableText(span, s.text, matcher, starMap, function (vObj, triggerEl) {
+                openDualWordPopup(art, st, vObj, triggerEl, function () {
+                  if (folderBar && folderBar._refreshMeta) folderBar._refreshMeta();
+                });
+              });
+              if (st.showZh) {
+                var zhSub = el('span', 'kmzSGSentZhBlock', s.zh + (s.syntax ? ('　🦴 ' + s.syntax) : ''));
+                span.appendChild(zhSub);
+              }
+              sentNodes[s.id] = span;
+              p.appendChild(span);
+            });
+            passBox.appendChild(p);
+          });
+        }
+
+        function focusQuestionEvidence(q) {
+          st.activeQId = q.id;
+          saveLocalCheckpoint(false);
+          paintPassage();
+          Array.from(qWrap.children).forEach(function (card) {
+            card.classList.toggle('isFocusedQ', card.getAttribute('data-qid') === q.id);
+          });
+          var firstId = (q.evidenceSentenceIds && q.evidenceSentenceIds[0]);
+          if (firstId && sentNodes[firstId]) {
+            try { sentNodes[firstId].scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
+          }
+        }
+
+        zhToggle.addEventListener('click', function () {
+          st.showZh = !st.showZh;
+          zhToggle.className = 'kmzSGMiniBtn' + (st.showZh ? ' isDone' : '');
+          zhToggle.textContent = st.showZh ? '🈳 隱藏逐句中文與句構' : '🈳 顯示逐句中文與句構';
+          saveLocalCheckpoint(false);
+          paintPassage();
+        });
+
+        // Right: 5 Question Detailed Side-by-Side Explanation Cards
+        var rightCol = el('div', 'kmzSGCard');
+        rightCol.appendChild(el('h3', '', '✅ 逐題詳解與原句對照（點題目同步亮出左邊原句）'));
+        var qWrap = el('div', 'kmzSGDualQList');
+        rightCol.appendChild(qWrap);
+
+        qs.forEach(function (q) {
+          var userAns = st.answers[q.id] || '';
+          var isHit = userAns === q.answer;
+          var ansOpt = (q.options || []).filter(function (o) { return o.key === q.answer; })[0];
+          var userOpt = (q.options || []).filter(function (o) { return o.key === userAns; })[0];
+
+          var qCard = el('div', 'kmzSGReviewQCard' + (isHit ? ' isHit' : ' isMiss') + (st.activeQId === q.id ? ' isFocusedQ' : ''));
+          qCard.setAttribute('data-qid', q.id);
+
+          var qTop = el('div', 'kmzSGCardHead');
+          var badgeRow = el('div', 'kmzSGTypeRow');
+          badgeRow.append(
+            el('span', 'kmzSGStatusTag ' + (isHit ? 'isOpen' : 'isLocked'), isHit ? '✅ 答對' : '❌ 答錯'),
+            q.qType ? el('span', 'kmzSGTypeTag', q.qType) : el('span', '', '')
+          );
+          var locBtn = el('button', 'kmzSGMiniBtn isDone', '📍 對照原文 ' + (q.evidenceSentenceIds || []).map(function (id) { return '[' + id + ']'; }).join(''));
+          locBtn.type = 'button';
+          locBtn.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            focusQuestionEvidence(q);
+          });
+          qTop.append(badgeRow, locBtn);
+          qCard.appendChild(qTop);
+
+          qCard.appendChild(el('div', 'kmzSGQPrompt', q.prompt));
+
+          // Answer comparison
+          var ansLine = el('div', 'kmzSGAnsLine', '✅ 正確答案：(' + q.answer + ') ' + (ansOpt ? ansOpt.text : ''));
+          qCard.appendChild(ansLine);
+          if (!isHit) {
+            var trapText = '你原本選了：' + (userAns ? ('(' + userAns + ') ' + (userOpt ? userOpt.text : '')) : '未作答');
+            if (userOpt && userOpt.trapType) trapText += '　⚠️ 陷阱診斷：' + userOpt.trapType;
+            qCard.appendChild(el('div', 'kmzSGTrapBadge', trapText));
+          }
+
+          // Inline Quoted Original Evidence Sentence + Chinese + Syntax (so question & original sentence are ALWAYS side-by-side!)
+          var evBox = el('div', 'kmzSGContextBox');
+          evBox.appendChild(el('div', 'kmzSGContextLabel', '📄 原文對應句（可直接點字查中文／存自訂單字區）'));
+          var starMap = getStarredInCustomMap(getSelectedSailFolder());
+          (q.evidenceSentenceIds || []).forEach(function (sid) {
+            var sObj = sentMap[sid];
+            if (!sObj) return;
+            var lineP = el('p', 'kmzSGContextText');
+            lineP.appendChild(el('span', 'kmzSGSentId', '[' + sid + '] '));
+            appendClickableText(lineP, sObj.text, matcher, starMap, function (vObj, triggerEl) {
+              openDualWordPopup(art, st, vObj, triggerEl, function () {
+                if (folderBar && folderBar._refreshMeta) folderBar._refreshMeta();
+              });
+            });
+            evBox.appendChild(lineP);
+            if (sObj.zh) evBox.appendChild(el('div', 'kmzSGQuoteZh', '中文：' + sObj.zh));
+            if (sObj.syntax) evBox.appendChild(el('div', 'kmzSGQuoteSyntax', '🦴 句構拆解：' + sObj.syntax));
+          });
+          qCard.appendChild(evBox);
+
+          // Paraphrase Bridge + 3-sec locate tip + explanation
+          if (q.paraphrase) {
+            var pBox = el('div', 'kmzSGParaBox');
+            pBox.append(
+              el('div', 'kmzSGParaCol', '📄 原文寫：' + q.paraphrase.passage),
+              el('div', 'kmzSGParaArrow', '⇄ 換句話說'),
+              el('div', 'kmzSGParaCol isOpt', '✅ 選項寫：' + q.paraphrase.option)
+            );
+            qCard.appendChild(pBox);
+          }
+          if (q.locateTip) qCard.appendChild(el('div', 'kmzSGExplainLine', '🧭 3 秒找句法：' + q.locateTip));
+          if (q.explanation) qCard.appendChild(el('div', 'kmzSGExplainLine', '🧠 題目解析：' + q.explanation));
+
+          // Optional 1-sec error reason tag for wrong questions
+          if (!isHit) {
+            var rWrap = el('div', 'kmzSGReasonWrap');
+            rWrap.appendChild(el('div', 'kmzSGReasonTitle', '🏷️ 幫自己標記這題為什麼錯（1 秒記錄盲點）：'));
+            var rRow = el('div', 'kmzSGReasonRow');
+            (DATA.errorReasons || []).forEach(function (er) {
+              var rb = el('button', 'kmzSGReasonBtn' + (st.errorReasons[q.id] === er.id ? ' isOn' : ''), er.icon + ' ' + er.label);
+              rb.type = 'button';
+              rb.addEventListener('click', function (ev) {
+                ev.stopPropagation();
+                st.errorReasons[q.id] = er.id;
+                Array.from(rRow.children).forEach(function (c) { c.classList.remove('isOn'); });
+                rb.classList.add('isOn');
+                saveLocalCheckpoint(false);
+                syncCloudProgress();
+              });
+              rRow.appendChild(rb);
+            });
+            rWrap.appendChild(rRow);
+            qCard.appendChild(rWrap);
+          }
+
+          qCard.addEventListener('click', function () { focusQuestionEvidence(q); });
+          qWrap.appendChild(qCard);
+        });
+
+        // Next Article OR Finish Week Action
+        var nextBox = el('div', 'kmzSGCard kmzSGClearCard');
+        if (artIdx === 0 && articles.length > 1) {
+          nextBox.appendChild(el('h3', '', '🎉 第一篇檢討完成！準備進入第二篇'));
+          nextBox.appendChild(el('p', 'kmzSGMuted', '接下來先背第二篇的單字＋四選一自測，準備好再看第二篇閱讀測驗。現在如果想休息一下，直接離開也沒關係，系統已經記住你的進度！'));
+          var nextArtBtn = el('button', 'kmzSGPrimaryBtn', '➡️ 進入第二篇：背單字＋四選一（' + articles[1].title + '）→');
+          nextArtBtn.type = 'button';
+          nextArtBtn.addEventListener('click', function () {
+            st.reviewDone = true;
+            syncCloudProgress();
+            goStep('a1-vocab');
+          });
+          nextBox.appendChild(nextArtBtn);
+        } else {
+          var a0Hits = (state.articles['0'] && state.articles['0'].correctCount) || 0;
+          nextBox.appendChild(el('h3', '', '🏆 本週兩篇閱讀測驗全部完成！'));
+          nextBox.appendChild(el('p', 'kmzSGMuted', '第一篇答對 ' + a0Hits + '/5 題 ＋ 第二篇答對 ' + hits + '/5 題（合計 ' + (a0Hits + hits) + ' / 10 題）。記得把這週點星的不熟字拿去「自訂單字區」反覆刷！'));
+          var doneBtn = el('button', 'kmzSGPrimaryBtn', '💾 完成本週任務並同步進度到雲端');
+          doneBtn.type = 'button';
+          doneBtn.addEventListener('click', function () {
+            st.reviewDone = true;
+            if (state.articles['0']) state.articles['0'].reviewDone = true;
+            saveLocalCheckpoint(true);
+            doneBtn.disabled = true;
+            doneBtn.textContent = '同步中...';
+            syncCloudProgress({ clearDone: true }).then(function () {
+              doneBtn.textContent = '✅ 已完成並同步！';
+              paintStepper();
+            });
+          });
+          var curF = getSelectedSailFolder();
+          var goCustom = el('button', 'kmzSGSubBtn', '⭐ 前往首頁「自訂單字區 → ' + curF + '」練這週星星單字（目前 ' + getCustomFolderCount(curF) + ' 字）→');
+          goCustom.type = 'button';
+          goCustom.addEventListener('click', function () {
+            st.reviewDone = true;
+            if (state.articles['0']) state.articles['0'].reviewDone = true;
+            saveLocalCheckpoint(true);
+            syncCloudProgress({ clearDone: true });
+            jumpToCustomFolder(curF);
+          });
+          nextBox.append(doneBtn, goCustom);
+        }
+        rightCol.appendChild(nextBox);
+
+        split.append(passCard, rightCol);
+        paintPassage();
+      }
+
+      function paintStep() {
+        clearActiveTimer();
+        paintStepper();
+        stageWrap.replaceChildren();
+        var m = (state.step || 'a0-vocab').match(/^a(\d+)-(vocab|read|review)$/);
+        var artIdx = m ? Math.min(articles.length - 1, Number(m[1])) : 0;
+        var kind = m ? m[2] : 'vocab';
+        if (kind === 'vocab') renderDualVocabStep(artIdx);
+        else if (kind === 'read') renderDualReadStep(artIdx);
+        else renderDualReviewStep(artIdx);
+      }
+
+      saveLocalCheckpoint(false);
+      paintStep();
+    });
+  }
+
+  // === Mission Runner ===
   function openMission(student, mission, initialRecord, isTeacherPreview, onBack) {
+    if (mission && mission.articles && mission.articles.length) {
+      openDualReadingMission(student, mission, initialRecord, isTeacherPreview, onBack);
+      return;
+    }
     var rec = Object.assign({
       reviewDone: false, reviewMin: 0, reviewAccuracy: 0, unknownVocab: [],
       examDone: false, examScore: null, examSeconds: 0, correctCount: 0, totalCount: allQuestionsOf(mission).length,
@@ -2989,15 +3997,21 @@
       folders.appendChild(btn);
     });
 
-    panel.append(header, folders);
+    var resumeBanner = el('div', 'kmzSailResumeBanner');
+    resumeBanner.id = 'kmz-sail-resume-banner';
+    resumeBanner.style.display = 'none';
+
+    panel.append(header, folders, resumeBanner);
     anchor.insertAdjacentElement('afterend', panel);
     refreshStatusBadge();
+    refreshHomepageResumeBanner();
   }
 
   fetch(dataUrl()).then(function (r) { return r.json(); }).then(function (json) {
     DATA = json;
     registerDataVocabIntoGloss(DATA);
     mountStudyGroup();
+    refreshHomepageResumeBanner();
   }).catch(function () {});
 
   var style = document.createElement('style');
@@ -3020,7 +4034,7 @@
     '.kmzSGModeBadge.isLocal{background:#fff5dc;color:#7a4f12}',
     '.kmzSGModeBadge.isCloud{background:#dcfce7;color:#14532d;border-color:#22c55e}',
 
-    '.kmzSGInner{max-width:980px!important}',
+    '.kmzSGInner{max-width:1160px!important}',
     '.kmzSGBody{gap:16px!important}',
     '.kmzSGCard{background:#131d31;border:1px solid #35476a;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}',
     '.kmzSGCard h3{margin:0;font-size:20px;color:#ffe2a0}',
@@ -3225,6 +4239,49 @@
     '.kmzSGFolderBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#101c33;border:1px solid #d99f45;border-radius:10px;padding:8px 12px}',
     '.kmzSGFolderBarLeft{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
     '.kmzSGFolderBarLabel{font-size:13px;font-weight:800;color:#ffe2a0}',
+    '.kmzSailResumeBanner{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(135deg,#2a210e,#1d273f);border:1px solid #d99f45;border-radius:12px;padding:12px 14px}',
+    '.kmzSailResumeInfo{display:flex;flex-direction:column;gap:3px;color:#ffe7b3;font-size:14px}',
+    '.kmzSailResumeBtn{min-height:42px!important;padding:8px 14px!important;font-size:15px!important}',
+    '.kmzSGResumeTag{font-size:12px;font-weight:800;color:#fde68a;background:#3a2b0d;border:1px solid #d99f45;border-radius:8px;padding:5px 8px}',
+    '.kmzSGMemStrip{background:#102235;border:1px solid #38bdf8;color:#bae6fd;padding:9px 12px;border-radius:10px;font-size:13px;line-height:1.5}',
+    '.kmzSGDualStepper{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}',
+    '@media(max-width:860px){.kmzSGDualStepper{grid-template-columns:repeat(3,minmax(0,1fr))}}',
+    '@media(max-width:520px){.kmzSGDualStepper{grid-template-columns:repeat(2,minmax(0,1fr))}}',
+    '.kmzSGDualStepBtn{padding:8px 6px!important;min-height:66px!important;gap:2px!important}',
+    '.kmzSGDualStepBtn strong{font-size:13px!important}',
+    '.kmzSGDualStepBtn span{font-size:11px!important}',
+    '.kmzSGDualGrp{font-size:10px;font-weight:900;color:#ffe2a0;letter-spacing:.05em}',
+    '.kmzSGDualGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:start}',
+    '@media(max-width:860px){.kmzSGDualGrid{grid-template-columns:1fr}}',
+    '.kmzSGQuizPanel{position:sticky;top:12px}',
+    '.kmzSGQuizBody{display:flex;flex-direction:column;gap:10px}',
+    '.kmzSGQuizPromptBox{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0d1526;border:1px solid #4c6494;border-radius:12px;padding:14px}',
+    '.kmzSGQuizPromptWord{font-size:24px;font-weight:900;color:#fff;line-height:1.35}',
+    '.kmzSGOptBtn.isHitOpt{background:#14532d!important;color:#bbf7d0!important;border-color:#22c55e!important;font-weight:900}',
+    '.kmzSGOptBtn.isMissOpt{background:#5c1d1d!important;color:#fecaca!important;border-color:#ef4444!important;font-weight:900}',
+    '.kmzSGCollocTag{display:inline-block;background:#1e2f4d;border:1px solid #60a5fa;color:#bfdbfe;font-size:13px;font-weight:700;padding:4px 10px;border-radius:8px}',
+    '.kmzSGVocabColloc{color:#93c5fd;font-size:13px;font-weight:700;margin-top:3px}',
+    '.kmzSGReadyBar{border:2px solid #22c55e;background:#0f211b}',
+    '.kmzSGReadSplit{display:grid;grid-template-columns:1.05fr .95fr;gap:14px;align-items:start}',
+    '@media(max-width:900px){.kmzSGReadSplit{grid-template-columns:1fr}}',
+    '.kmzSGStickyPane{position:sticky;top:10px}',
+    '@media(max-width:900px){.kmzSGStickyPane{position:static}}',
+    '.kmzSGDualPassScroll{max-height:72vh;overflow-y:auto}',
+    '@media(max-width:900px){.kmzSGDualPassScroll{max-height:none}}',
+    '.kmzSGRefSent{border-radius:6px;padding:2px 3px;transition:background .2s}',
+    '.kmzSGRefSent.isEvHighlight{background:#fef08a!important;color:#0f172a!important;font-weight:700;box-shadow:0 0 0 2px #eab308}',
+    '.kmzSGRefSent.isEvHighlight .kmzSGClickWord{color:#0f172a!important}',
+    '.kmzSGRefSent.isEvHighlight .kmzSGClickWord.isScope{color:#1e3a8a!important;border-bottom-color:#2563eb!important}',
+    '.kmzSGRefSent.isEvHighlight .kmzSGSentId{background:#0f172a;color:#fef08a}',
+    '.kmzSGSentId{display:inline-block;font-size:11px;font-weight:900;background:#1e2e4d;color:#93c5fd;padding:0 5px;border-radius:5px;margin-right:4px;vertical-align:middle}',
+    '.kmzSGSentZhBlock{display:block;font-size:13px;font-weight:400;line-height:1.55;color:#cbd5e1;background:#0e1a2e;border-left:3px solid #60a5fa;padding:4px 8px;margin:4px 0 8px;border-radius:4px}',
+    '.kmzSGDualQList{display:flex;flex-direction:column;gap:12px}',
+    '.kmzSGReviewQCard{background:#0d1628;border:2px solid #334155;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;cursor:pointer;transition:border-color .15s}',
+    '.kmzSGReviewQCard.isMiss{border-color:#7f2d2d}',
+    '.kmzSGReviewQCard.isHit{border-color:#1f4e37}',
+    '.kmzSGReviewQCard.isFocusedQ{border-color:#ffe2a0!important;box-shadow:0 0 0 2px rgba(255,226,160,.25)}',
+    '.kmzSGQuoteZh{font-size:13px;color:#cbd5e1;line-height:1.55}',
+    '.kmzSGQuoteSyntax{font-size:13px;color:#7dd3fc;background:#0a1c2e;border:1px dashed #38bdf8;padding:6px 8px;border-radius:6px;line-height:1.5}',
     '.kmzSGCode{background:#0b1220;border:1px solid #22c55e;color:#86efac;padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:13px;margin:0}'
   ].join('');
   document.head.appendChild(style);

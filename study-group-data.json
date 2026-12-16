@@ -1,5 +1,5 @@
 {
-  "version": "sail-plan-115-1-3-v1",
+  "version": "sail-plan-115-1-3-v2",
   "errorReasons": [
     {
       "id": "vocab",
@@ -1178,876 +1178,2461 @@
     "g2": {
       "label": "高二破浪",
       "shortLabel": "高二破浪",
-      "examScope": "115-1 第三次段考全範圍打散（B3 L7–9・解析英語 461・7000單 3+10・補充教材）｜每回：單字背誦 → 文意選填＋閱讀測驗 → 四維深度檢討",
+      "examScope": "115-1 第三次段考 1,469 精銳字庫（B3 L7–9・解析英語 461・7000單 3+10）｜每週兩篇獨立循環：背單字＋四選一 → 5 題閱讀測驗（讀中點字查詞＋存自訂單字區）→ 原句對照檢討（全程自動斷點記憶）",
       "missions": [
         {
           "id": "G2-M01",
           "num": 1,
           "week": 1,
-          "dayTag": "數位心理 × 氣候建築",
-          "title": "第 1 回｜短影音注意力危機 × 3D 列印泥土建築",
-          "scope": "高二第三次段考全範圍打散（B3 L7–L9・IVY 461 W1–W4・7000單 3+10・補充教材）｜段考範圍核心詞彙覆蓋率 100%",
+          "dayTag": "醫療史與公衛 × 身體科學與復健",
+          "title": "第 1 週｜歷史瘟疫與現代公衛防線 × 運動痠痛背後",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": true,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "open",
-            "unlockAt": "2026-12-14 18:00"
+            "unlockAt": ""
           },
-          "review": {
-            "durationMin": 20,
-            "goal": "先背熟接下來「短影音注意力（文意選填）」與「3D 列印泥土屋（閱讀測驗）」會用到的 22 個高二段考範圍單字，通過 6 題快篩驗收（≥ 5 題）即可解鎖實戰！",
-            "vocab": [
-              {
-                "w": "addictive",
-                "pos": "adj.",
-                "zh": "使人上癮的，容易成癮的",
-                "ex": "Short-form video apps are engineered to be as addictive as possible.",
-                "src": "IVY W4",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "prolonged",
-                "pos": "adj.",
-                "zh": "長時間的，持續很久的",
-                "ex": "Prolonged exposure to rapid video feeds can leave the brain mentally tired.",
-                "src": "IVY W3",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "disrupt",
-                "pos": "vt.",
-                "zh": "打斷，干擾，使中斷",
-                "ex": "Constant notifications can easily disrupt deep studying and sleep cycles.",
-                "src": "IVY W3",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "tendency",
-                "pos": "n.",
-                "zh": "傾向，趨勢（have a tendency to V）",
-                "ex": "Many teenagers have a tendency to check their phones every few minutes.",
-                "src": "7000單 10-1",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "concentration",
-                "pos": "n.",
-                "zh": "專注力，集中注意力",
-                "ex": "Reading long essays requires steady concentration rather than quick scrolling.",
-                "src": "IVY W4",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "accelerate",
-                "pos": "v.",
-                "zh": "加速，加快",
-                "ex": "Algorithmic feeds accelerate the speed at which users jump between topics.",
-                "src": "7000單 10-2",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "regain",
-                "pos": "vt.",
-                "zh": "重新獲得，恢復",
-                "ex": "Setting screen-free hours helps students regain control over their attention.",
-                "src": "IVY W4",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "routine",
-                "pos": "n.",
-                "zh": "例行公事，日常作息",
-                "ex": "Building a quiet evening reading routine improves both focus and sleep.",
-                "src": "B3L8 課本",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "drastic",
-                "pos": "adj.",
-                "zh": "激烈的，大幅度的",
-                "ex": "You do not need drastic rules like throwing away your phone to improve focus.",
-                "src": "B3L7 課本",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "voluntarily",
-                "pos": "adv.",
-                "zh": "自願地，主動地",
-                "ex": "Several students voluntarily turned off social media alerts during exam week.",
-                "src": "IVY W3 / 10-1",
-                "part": "banked_cloze"
-              },
-              {
-                "w": "massive",
-                "pos": "adj.",
-                "zh": "巨大的，龐大的",
-                "ex": "A massive 3D printer can build the walls of an eco-home in just days.",
-                "src": "補充 G2-1",
-                "part": "reading"
-              },
-              {
-                "w": "construction",
-                "pos": "n.",
-                "zh": "建造，建築工程",
-                "ex": "Traditional concrete construction produces a huge amount of carbon emissions.",
-                "src": "補充 G2-1",
-                "part": "reading"
-              },
-              {
-                "w": "abundant",
-                "pos": "adj.",
-                "zh": "豐富的，充裕的",
-                "ex": "Raw clay and local soil are abundant resources in many dry regions.",
-                "src": "7000單 10-2",
-                "part": "reading"
-              },
-              {
-                "w": "vulnerable",
-                "pos": "adj.",
-                "zh": "脆弱的，易受傷害的（vulnerable to）",
-                "ex": "Low-income communities are often the most vulnerable to extreme heatwaves.",
-                "src": "IVY W1",
-                "part": "reading"
-              },
-              {
-                "w": "drought",
-                "pos": "n.",
-                "zh": "乾旱，旱災",
-                "ex": "Severe drought has forced architects to rethink how homes save water and energy.",
-                "src": "IVY W3",
-                "part": "reading"
-              },
-              {
-                "w": "innovation",
-                "pos": "n.",
-                "zh": "創新，革新",
-                "ex": "Combining ancient earth building with robotics is a remarkable innovation.",
-                "src": "補充 G2-5",
-                "part": "reading"
-              },
-              {
-                "w": "assess",
-                "pos": "vt.",
-                "zh": "評估，評定",
-                "ex": "Engineers carefully assess how printed clay walls handle heavy rain and earthquakes.",
-                "src": "7000單 10-3",
-                "part": "reading"
-              },
-              {
-                "w": "capability",
-                "pos": "n.",
-                "zh": "能力，性能",
-                "ex": "New printing nozzles have expanded the capability to create curved roofs.",
-                "src": "7000單 10-4",
-                "part": "reading"
-              },
-              {
-                "w": "compatible",
-                "pos": "adj.",
-                "zh": "相容的，契合的（compatible with）",
-                "ex": "Natural earth mixtures are far more compatible with local climates than steel.",
-                "src": "7000單 10-5",
-                "part": "reading"
-              },
-              {
-                "w": "outweigh",
-                "pos": "vt.",
-                "zh": "勝過，比……更重要",
-                "ex": "Supporters argue that long-term climate benefits outweigh initial equipment costs.",
-                "src": "IVY W4",
-                "part": "reading"
-              },
-              {
-                "w": "collapse",
-                "pos": "v./n.",
-                "zh": "倒塌，崩潰",
-                "ex": "Proper structural testing ensures the printed domes will not collapse under stress.",
-                "src": "B3L7 課本",
-                "part": "reading"
-              },
-              {
-                "w": "commitment",
-                "pos": "n.",
-                "zh": "承諾，投入（commitment to）",
-                "ex": "Scaling green housing requires long-term commitment from both cities and builders.",
-                "src": "7000單 10-5",
-                "part": "reading"
-              }
-            ],
-            "radars": [
-              {
-                "title": "學測雷達 1｜高二文意選填「詞性＋副詞位置」秒判",
-                "pattern": "adv. 常夾在「主詞＋___＋動詞」之間（如 students voluntarily turned off）；動詞看前面的 can / to / may；名詞看所有格／冠詞",
-                "tip": "先用詞性篩選鈕把 10 選項切開，通常 1 個副詞格 5 秒就能先拿分，剩下 n./v./adj. 各 3 選 1 壓力大減！"
-              },
-              {
-                "title": "學測雷達 2｜高二閱測「證據句定位 ＋ 換句話說 ＋ 剔除極端選項」",
-                "pattern": "原文：far more compatible with local climates ↔ 選項：better suited to regional weather conditions",
-                "tip": "選項出現 completely / solely / impossible / all 等絕對字眼時，90% 是過度推論陷阱，務必回原文核對語氣強度！"
-              }
-            ]
-          },
-          "exam": {
-            "recommendedMin": 16,
-            "sections": [
-              {
-                "id": "S1",
-                "type": "banked_cloze",
-                "title": "一、文意選填（10 題，10 選 10）",
-                "topic": "數位心理｜短影音時代，如何搶回被演算法切碎的專注力？",
-                "instruction": "請閱讀短文，先運用詞性篩選判斷空格詞性，再從 (A)–(J) 選出最適當的單字（每個選項限用一次）。",
-                "passage": "Open a short-video app for a quick five-minute break, and you may suddenly look up to find an entire hour gone. Because these platforms deliver endless novelty in fifteen-second bursts, their design is intentionally __(1)__. While watching a few funny clips seems harmless, psychologists warn that __(2)__ exposure to fast-paced feeds gradually reshapes how our brains process information. Over time, frequent screen switching can __(3)__ our natural ability to stay engaged with a single demanding task, such as reading a textbook chapter. Researchers observe that heavy users develop a strong __(4)__ to reach for their phones the moment they feel even slight boredom. Worse still, constant pop-up alerts __(5)__ mental fatigue, leaving students exhausted before they even begin their homework. As a result, many teens complain that their __(6)__ breaks down after just a few paragraphs of silent reading. Fortunately, cognitive scientists emphasize that the brain remains flexible and can __(7)__ its deep-focus muscles with steady practice. Improving attention does not require __(8)__ measures like deleting every app overnight. Instead, experts recommend starting small: building a phone-free evening __(9)__ of twenty minutes of uninterrupted reading. In a recent high school experiment, students who __(10)__ kept their devices in another room during study sessions reported sharper memory and far less anxiety within two weeks.",
-                "wordBank": [
+          "articles": [
+            {
+              "id": "G2-W1-A1",
+              "articleNum": 1,
+              "label": "第一篇",
+              "domain": "醫療史與公衛",
+              "title": "歷史瘟疫與現代公衛防線",
+              "enTitle": "Echoes of the Plague: How Past Pandemics Empower Modern Medicine",
+              "targetTimeMin": 15,
+              "vocab": [
+                {
+                  "w": "pandemic",
+                  "pos": "n.",
+                  "zh": "瘟疫，大規模流行的疾病",
+                  "src": "B3 L7",
+                  "ex": "A historic pandemic can shake both public health and global trade.",
+                  "colloc": "combat a pandemic（對抗瘟疫）"
+                },
+                {
+                  "w": "medieval",
+                  "pos": "adj.",
+                  "zh": "中世紀的，中古時期的",
+                  "src": "B3 L7 Lv6",
+                  "ex": "Medieval towns lacked basic medical knowledge about germs.",
+                  "colloc": "medieval Europe（中世紀歐洲）"
+                },
+                {
+                  "w": "infectious",
+                  "pos": "adj.",
+                  "zh": "具傳染力的",
+                  "src": "B3 L7 Lv6",
+                  "ex": "Doctors acted swiftly to slow the infectious illness.",
+                  "colloc": "infectious disease / illness（傳染病）"
+                },
+                {
+                  "w": "transmit",
+                  "pos": "vt.",
+                  "zh": "傳遞，傳播",
+                  "src": "B3 L7 Lv6",
+                  "ex": "Citizens did not know that a tiny flea could transmit the deadly illness.",
+                  "colloc": "transmit a disease（傳播疾病）"
+                },
+                {
+                  "w": "transmission",
+                  "pos": "n.",
+                  "zh": "傳播",
+                  "src": "B3 L7 Lv5",
+                  "ex": "Clean water and handwashing block rapid transmission.",
+                  "colloc": "slow the transmission（減緩傳播）"
+                },
+                {
+                  "w": "flea",
+                  "pos": "n.",
+                  "zh": "跳蚤",
+                  "src": "B3 L7 Lv4",
+                  "ex": "A flea bite was the hidden cause of the outbreak.",
+                  "colloc": "a flea bite（跳蚤叮咬）"
+                },
+                {
+                  "w": "infect",
+                  "pos": "vt.",
+                  "zh": "使感染，傳染",
+                  "src": "B3 L7 Lv5",
+                  "ex": "The virus could infect whole families within days.",
+                  "colloc": "infect healthy people（感染健康者）"
+                },
+                {
+                  "w": "infection",
+                  "pos": "n.",
+                  "zh": "感染",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Early testing lowers the chance of a severe infection.",
+                  "colloc": "severe infection（嚴重感染）"
+                },
+                {
+                  "w": "severe",
+                  "pos": "adj.",
+                  "zh": "嚴重的，劇烈的",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Patients suffered severe pain and a feverish body.",
+                  "colloc": "severe pain / crisis（劇痛／嚴重危機）"
+                },
+                {
+                  "w": "fatal",
+                  "pos": "adj.",
+                  "zh": "致命的",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Without modern care, the illness often proved fatal.",
+                  "colloc": "prove fatal（證明是致命的）"
+                },
+                {
+                  "w": "feverish",
+                  "pos": "adj.",
+                  "zh": "發燒的",
+                  "src": "B3 L7",
+                  "ex": "Feverish patients rested on damp pillows in crowded rooms.",
+                  "colloc": "feverish patients（發燒的病患）"
+                },
+                {
+                  "w": "terrify",
+                  "pos": "vt.",
+                  "zh": "使害怕，使恐懼",
+                  "src": "B3 L7 Lv5",
+                  "ex": "The sudden crisis began to terrify entire cities.",
+                  "colloc": "terrify the public（使民眾恐懼）"
+                },
+                {
+                  "w": "terrified",
+                  "pos": "adj.",
+                  "zh": "非常害怕的，飽受驚嚇的",
+                  "src": "B3 L7",
+                  "ex": "Terrified families locked their doors at sunset.",
+                  "colloc": "terrified residents（驚恐的居民）"
+                },
+                {
+                  "w": "confuse",
+                  "pos": "vt.",
+                  "zh": "使糊塗，使混亂",
+                  "src": "B3 L7 Lv3",
+                  "ex": "Wild stories would confuse ordinary citizens.",
+                  "colloc": "confuse the public（使大眾混淆）"
+                },
+                {
+                  "w": "confusion",
+                  "pos": "n.",
+                  "zh": "困惑，糊塗",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Fear and confusion spread faster than the illness itself.",
+                  "colloc": "amid widespread confusion（在普遍混亂中）"
+                },
+                {
+                  "w": "peculiar",
+                  "pos": "adj.",
+                  "zh": "怪異的，奇怪的",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Plague doctors wore a peculiar mask shaped like a bird beak.",
+                  "colloc": "a peculiar mask（怪異的面具）"
+                },
+                {
+                  "w": "beak",
+                  "pos": "n.",
+                  "zh": "喙，鳥嘴",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Herbs were packed inside the long beak of the mask.",
+                  "colloc": "a bird-like beak（鳥喙狀）"
+                },
+                {
+                  "w": "sinister",
+                  "pos": "adj.",
+                  "zh": "不祥的，有凶兆的",
+                  "src": "B3 L7",
+                  "ex": "The dark coat and mask created a sinister sight in narrow streets.",
+                  "colloc": "a sinister figure（不祥的身影）"
+                },
+                {
+                  "w": "drastic",
+                  "pos": "adj.",
+                  "zh": "激烈的",
+                  "src": "B3 L7 Lv6",
+                  "ex": "City leaders took drastic steps to stop ships from landing.",
+                  "colloc": "take drastic measures（採取激烈措施）"
+                },
+                {
+                  "w": "collapse",
+                  "pos": "vi.",
+                  "zh": "崩潰，失敗",
+                  "src": "B3 L7 Lv4",
+                  "ex": "When markets closed, local trade began to collapse.",
+                  "colloc": "trade collapsed（貿易崩潰）"
+                },
+                {
+                  "w": "combat",
+                  "pos": "vt.",
+                  "zh": "戰鬥，對抗",
+                  "src": "B3 L7 Lv5",
+                  "ex": "Global medical organizations now work together to combat outbreaks.",
+                  "colloc": "combat infectious diseases（對抗傳染病）"
+                },
+                {
+                  "w": "parallel",
+                  "pos": "n.",
+                  "zh": "相似之處",
+                  "src": "B3 L7 Lv5",
+                  "ex": "Historians see a clear parallel between the 14th century and modern crises.",
+                  "colloc": "draw a parallel between（找出……的相似之處）"
+                },
+                {
+                  "w": "phenomenon",
+                  "pos": "n.",
+                  "zh": "現象（複數 phenomena）",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Panic buying is not a brand-new phenomenon.",
+                  "colloc": "a social phenomenon（社會現象）"
+                },
+                {
+                  "w": "spiritual",
+                  "pos": "adj.",
+                  "zh": "精神（上）的",
+                  "src": "B3 L7 Lv4",
+                  "ex": "People turned to music and faith for spiritual comfort.",
+                  "colloc": "spiritual comfort（心靈慰藉）"
+                },
+                {
+                  "w": "retain",
+                  "pos": "vt.",
+                  "zh": "保持，保有",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Even in dark years, communities tried to retain hope.",
+                  "colloc": "retain confidence（保持信心）"
+                },
+                {
+                  "w": "faithful",
+                  "pos": "adj.",
+                  "zh": "忠實的，忠誠的",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Faithful nurses stayed beside the sick when others fled.",
+                  "colloc": "faithful care（忠誠的照護）"
+                },
+                {
+                  "w": "empower",
+                  "pos": "vt.",
+                  "zh": "使能夠，賦予力量",
+                  "src": "B3 L7",
+                  "ex": "Historical lessons empower humanity to respond with calm confidence.",
+                  "colloc": "empower humanity（賦予人類力量）"
+                },
+                {
+                  "w": "humanity",
+                  "pos": "n.",
+                  "zh": "人類",
+                  "src": "B3 L7 Lv4",
+                  "ex": "Every major crisis tests the courage of humanity.",
+                  "colloc": "protect humanity（守護人類）"
+                },
+                {
+                  "w": "fight off",
+                  "pos": "phr.",
+                  "zh": "擊退…，克服…",
+                  "src": "B3 L7",
+                  "ex": "Our bodies need rest and care to fight off a strong infection.",
+                  "colloc": "fight off an illness（擊退疾病）"
+                },
+                {
+                  "w": "catch up on",
+                  "pos": "phr.",
+                  "zh": "了解最新情況；補上",
+                  "src": "B3 L7",
+                  "ex": "Scientists around the globe catch up on new medical reports daily.",
+                  "colloc": "catch up on global data（掌握全球最新數據）"
+                }
+              ],
+              "paragraphs": [
+                [
                   {
-                    "key": "A",
-                    "word": "addictive",
-                    "pos": "adj."
+                    "id": "S1",
+                    "text": "When a severe pandemic sweeps across the globe, modern citizens often feel that they are living through a completely new crisis.",
+                    "zh": "當一場嚴重的瘟疫席捲全球時，現代公民往往覺得自己正經歷一場前所未有的危機。",
+                    "syntax": "[When 子句表時間] + 主詞 modern citizens + 動詞 feel + [that 名詞子句]"
                   },
                   {
-                    "key": "B",
-                    "word": "prolonged",
-                    "pos": "adj."
+                    "id": "S2",
+                    "text": "Yet any historian who studies medieval records quickly spots a striking parallel between the Black Death of the fourteenth century and global health scares today.",
+                    "zh": "然而，任何研究中古世紀紀錄的歷史學家，很快就會在十四世紀黑死病與當今全球公衛恐慌之間，看出驚人的相似之處。",
+                    "syntax": "主詞 any historian (who 關代修飾) + 動詞 spots + 受詞 a striking parallel (between A and B)"
                   },
                   {
-                    "key": "C",
-                    "word": "disrupt",
-                    "pos": "v."
-                  },
-                  {
-                    "key": "D",
-                    "word": "tendency",
-                    "pos": "n."
-                  },
-                  {
-                    "key": "E",
-                    "word": "concentration",
-                    "pos": "n."
-                  },
-                  {
-                    "key": "F",
-                    "word": "accelerate",
-                    "pos": "v."
-                  },
-                  {
-                    "key": "G",
-                    "word": "regain",
-                    "pos": "v."
-                  },
-                  {
-                    "key": "H",
-                    "word": "routine",
-                    "pos": "n."
-                  },
-                  {
-                    "key": "I",
-                    "word": "drastic",
-                    "pos": "adj."
-                  },
-                  {
-                    "key": "J",
-                    "word": "voluntarily",
-                    "pos": "adv."
+                    "id": "S3",
+                    "text": "In both eras, fear and confusion traveled even faster than the infectious illness itself.",
+                    "zh": "在這兩個時代，恐懼與混亂傳播得甚至比傳染病本身還要快。"
                   }
                 ],
-                "questions": [
+                [
                   {
-                    "id": "G2-M01-Q01",
-                    "blank": 1,
-                    "prompt": "第 (1) 格",
-                    "answer": "A",
-                    "xray": "[be 動詞 is] ＋ [副詞 intentionally] ＋ [形容詞 ___]",
-                    "hint": "提示：be 動詞＋副詞後面需要「形容詞」；原本只想滑 5 分鐘結果滑掉 1 小時，因為平台設計刻意讓人「怎樣」？",
-                    "clue": "five-minute break ... entire hour gone ... design is intentionally _____",
-                    "step": "篩出形容詞 (A)(B)(I) → 讓人停不下來、不知不覺滑掉一小時 → 選 (A) addictive（令人上癮的）。",
-                    "trap": "別因前面有 intentionally（副詞）就誤填另一個副詞 (J) voluntarily！is + adv. + adj. 才是完整主詞補語。",
-                    "vocabTag": "addictive"
+                    "id": "S4",
+                    "text": "During medieval outbreaks, ordinary people had no medical knowledge of how a tiny flea could transmit a fatal disease and infect an entire town within weeks.",
+                    "zh": "在中世紀疫情爆發期間，一般民眾毫無醫學知識，不知道一隻微小的跳蚤竟能傳播致命疾病，並在幾週內感染整個城鎮。",
+                    "syntax": "had no medical knowledge of + [how 間接問句：a tiny flea could transmit... and infect...]"
                   },
                   {
-                    "id": "G2-M01-Q02",
-                    "blank": 2,
-                    "prompt": "第 (2) 格",
-                    "answer": "B",
-                    "xray": "[名詞子句主詞：形容詞 ___] ＋ [不可數名詞 exposure（暴露／接觸）]",
-                    "hint": "提示：修飾名詞 `exposure` 需要「形容詞」，且與前句 `a few funny clips`（看幾支短片）對比，指「長時間的」接觸！",
-                    "clue": "While watching a few funny clips seems harmless, _____ exposure to fast-paced feeds",
-                    "step": "與「幾支短片」形成對比 → 「長時間的接觸（prolonged exposure）」為 IVY W3/W4 黃金搭配 → 選 (B) prolonged。",
-                    "trap": "drastic（激烈的）通常修飾 measures / changes，不會形容 exposure。",
-                    "vocabTag": "prolonged"
+                    "id": "S5",
+                    "text": "Feverish patients lay on damp pillows with sharp pain in every organ, while wild rumors continued to confuse terrified families.",
+                    "zh": "發燒的病患躺在潮濕枕頭上、全身器官劇痛，而荒誕的謠言則持續讓驚恐的家庭更加混亂。"
                   },
                   {
-                    "id": "G2-M01-Q03",
-                    "blank": 3,
-                    "prompt": "第 (3) 格",
-                    "answer": "C",
-                    "xray": "[助動詞 can] ＋ [原形及物動詞 ___] ＋ [受詞 our natural ability]",
-                    "hint": "提示：can 後面接原形動詞；頻繁切換螢幕會「干擾／中斷」我們專注處理單一任務的能力。",
-                    "clue": "frequent screen switching can _____ our natural ability to stay engaged",
-                    "step": "動詞選項 (C)(F)(G) → 切換螢幕對專注能力造成負面破壞 → 選 (C) disrupt（干擾／打斷）。",
-                    "trap": "(F) accelerate（加速）與 (G) regain（重獲）語意皆與負面干擾不合。",
-                    "vocabTag": "disrupt"
+                    "id": "S6",
+                    "text": "To combat the invisible danger, doctors wore a peculiar outfit featuring a long bird beak stuffed with dried plants, creating a sinister figure that seemed to terrify rather than soothe the ill.",
+                    "zh": "為了對抗看不見的危險，醫生穿著怪異服裝，配戴塞滿乾燥植物的長鳥喙面具，形成一個不祥的身影，似乎更嚇壞了病人而非安撫他們。",
+                    "syntax": "[To combat... 表目的] + doctors wore a peculiar outfit (featuring... 分詞片語), creating... (分詞表結果)"
                   },
                   {
-                    "id": "G2-M01-Q04",
-                    "blank": 4,
-                    "prompt": "第 (4) 格",
-                    "answer": "D",
-                    "xray": "[develop a strong] ＋ [單數名詞 ___] ＋ [不定詞 to reach for]",
-                    "hint": "提示：看結構 `develop a strong _____ to V`，哪個名詞常接不定詞 `to V` 表「有做某事的傾向」？",
-                    "clue": "develop a strong _____ to reach for their phones（have/develop a tendency to V）",
-                    "step": "名詞選項 (D)(E)(H) → 唯一固定接 to V 表「傾向」的是 tendency → 選 (D) tendency。",
-                    "trap": "concentration（專注力）為不可數名詞，絕不會加冠詞 a！",
-                    "vocabTag": "tendency"
-                  },
-                  {
-                    "id": "G2-M01-Q05",
-                    "blank": 5,
-                    "prompt": "第 (5) 格",
-                    "answer": "F",
-                    "xray": "[複數主詞 constant pop-up alerts] ＋ [原形及物動詞 ___] ＋ [受詞 mental fatigue]",
-                    "hint": "提示：複數主詞後缺「原形動詞」；不斷跳出的通知會「加速」心智疲勞，還沒開始寫作業就累了。",
-                    "clue": "constant pop-up alerts _____ mental fatigue, leaving students exhausted",
-                    "step": "剩餘動詞 (F) accelerate 與 (G) regain → 讓疲勞來得更快＝「加速心智疲勞」→ 選 (F) accelerate。",
-                    "trap": "別被 exhausted 帶偏選錯詞性，這裡是「主詞(通知) + 動詞 + 受詞(心智疲勞)」完整骨架。",
-                    "vocabTag": "accelerate"
-                  },
-                  {
-                    "id": "G2-M01-Q06",
-                    "blank": 6,
-                    "prompt": "第 (6) 格",
-                    "answer": "E",
-                    "xray": "[所有格 their] ＋ [不可數單數名詞 ___] ＋ [三單動詞 breaks down]",
-                    "hint": "提示：後面動詞是三單 `breaks down`（瓦解／中斷），默讀幾段文字後就撐不住的是他們的「什麼」？",
-                    "clue": "their _____ breaks down after just a few paragraphs of silent reading",
-                    "step": "剩餘名詞 (E) concentration 與 (H) routine → 讀幾段就斷線的是「專注力」→ 選 (E) concentration。",
-                    "trap": "routine（例行作息）不會在「讀幾段文字後」瓦解。",
-                    "vocabTag": "concentration"
-                  },
-                  {
-                    "id": "G2-M01-Q07",
-                    "blank": 7,
-                    "prompt": "第 (7) 格",
-                    "answer": "G",
-                    "xray": "[助動詞 can] ＋ [原形及物動詞 ___] ＋ [受詞 its deep-focus muscles]",
-                    "hint": "提示：句首有 `Fortunately`（幸運的是），語氣翻正！大腦很有彈性，透過練習可以「重新找回」深度專注力。",
-                    "clue": "Fortunately, the brain remains flexible and can _____ its deep-focus muscles",
-                    "step": "動詞只剩最後一個 (G) regain（重獲／恢復），與 Fortunately 語氣完全呼應 → 選 (G)。",
-                    "trap": "Fortunately 是極強的轉折訊號詞，代表從前半段問題轉向後半段解方！",
-                    "vocabTag": "regain"
-                  },
-                  {
-                    "id": "G2-M01-Q08",
-                    "blank": 8,
-                    "prompt": "第 (8) 格",
-                    "answer": "I",
-                    "xray": "[does not require] ＋ [形容詞 ___] ＋ [複數名詞 measures]",
-                    "hint": "提示：後面緊跟著 `measures`（措施），並舉例「一夜之間刪光所有 App」，這屬於什麼樣的措施？",
-                    "clue": "does not require _____ measures like deleting every app overnight",
-                    "step": "形容詞僅剩 (I) drastic，且 drastic measures（激烈措施）為 B3L7 必考搭配 → 選 (I)。",
-                    "trap": "背下 drastic measures / drastic changes 這組搭配，學測看到直接秒選。",
-                    "vocabTag": "drastic"
-                  },
-                  {
-                    "id": "G2-M01-Q09",
-                    "blank": 9,
-                    "prompt": "第 (9) 格",
-                    "answer": "H",
-                    "xray": "[building a phone-free evening] ＋ [單數名詞 ___] ＋ [of twenty minutes]",
-                    "hint": "提示：名詞選項只剩最後一個！專家建議建立一個「每天傍晚不碰手機閱讀 20 分鐘的『例行作息』」。",
-                    "clue": "building a phone-free evening _____ of twenty minutes of uninterrupted reading",
-                    "step": "名詞只剩 (H) routine（例行作息），搭配 build a ... routine（建立作息）完全契合 → 選 (H)。",
-                    "trap": "B3L8 課本剛學過 workout routine，這裡換成 evening reading routine 就是跨單元活用！",
-                    "vocabTag": "routine"
-                  },
-                  {
-                    "id": "G2-M01-Q10",
-                    "blank": 10,
-                    "prompt": "第 (10) 格",
-                    "answer": "J",
-                    "xray": "[關代主詞 who] ＋ [副詞 ___] ＋ [過去式動詞 kept]",
-                    "hint": "提示：空格夾在主詞 `who` 和動詞 `kept` 中間，整個句子主詞動詞都齊全了，這裡只能放什麼詞性？",
-                    "clue": "students who _____ kept their devices in another room（S ＋ adv. ＋ V）",
-                    "step": "修飾動詞 kept 必須填副詞 → 全表唯一副詞 (J) voluntarily（自願地）→ 秒選 (J)。",
-                    "trap": "副詞插在「主詞與動詞之間」是學測文意選填最愛考的送分格！",
-                    "vocabTag": "voluntarily"
-                  }
-                ]
-              },
-              {
-                "id": "S2",
-                "type": "reading",
-                "title": "二、閱讀測驗（4 題）",
-                "topic": "氣候建築｜3D 列印泥土屋如何回應極端氣候與居住危機？",
-                "instruction": "請仔細閱讀短文，並選出第 (11)–(14) 題最適當的答案。",
-                "sentences": [
-                  {
-                    "id": "s1",
-                    "p": 1,
-                    "text": "Modern concrete has shaped almost every city skyline, yet its environmental cost is staggering."
-                  },
-                  {
-                    "id": "s2",
-                    "p": 1,
-                    "text": "Traditional cement production accounts for roughly eight percent of global carbon emissions, accelerating the very climate crisis that leaves millions of households vulnerable to extreme heat and prolonged drought."
-                  },
-                  {
-                    "id": "s3",
-                    "p": 1,
-                    "text": "In response, a growing movement of architects and engineers is turning to a surprising innovation: massive 3D printers that construct homes out of raw local soil and clay."
-                  },
-                  {
-                    "id": "s4",
-                    "p": 2,
-                    "text": "Instead of shipping heavy steel and concrete across long distances, these robotic arms squeeze carefully mixed layers of earth, water, and natural fibers into curved walls."
-                  },
-                  {
-                    "id": "s5",
-                    "p": 2,
-                    "text": "Because raw earth is an abundant resource in most regions, builders can dramatically cut transportation fuel and construction waste."
-                  },
-                  {
-                    "id": "s6",
-                    "p": 2,
-                    "text": "Equally important, thick clay walls are far more compatible with hot climates than thin concrete boxes: they naturally absorb daytime heat and release it slowly at night, reducing the need for air conditioning."
-                  },
-                  {
-                    "id": "s7",
-                    "p": 2,
-                    "text": "In recent demonstration projects in Italy and Texas, robotic printers completed entire house shells in under two hundred hours with minimal human labor."
-                  },
-                  {
-                    "id": "s8",
-                    "p": 3,
-                    "text": "Despite these exciting results, experts caution that earth-printed housing is not yet a miracle cure."
-                  },
-                  {
-                    "id": "s9",
-                    "p": 3,
-                    "text": "Local soil quality varies widely from site to site, so engineers must thoroughly assess each mixture to make sure the finished structures will not crack or collapse during heavy storms or earthquakes."
-                  },
-                  {
-                    "id": "s10",
-                    "p": 3,
-                    "text": "Moreover, current printing equipment remains expensive to transport, and strict municipal building codes often lack clear standards for earthen domes, slowing down official approval."
-                  },
-                  {
-                    "id": "s11",
-                    "p": 3,
-                    "text": "Still, many urban planners believe the long-term climate and housing benefits far outweigh these early obstacles."
-                  },
-                  {
-                    "id": "s12",
-                    "p": 3,
-                    "text": "With continued research to expand printing capability and stronger policy commitment from local governments, printed earth architecture could soon move from experimental prototypes into everyday neighborhoods."
+                    "id": "S7",
+                    "text": "Meanwhile, city leaders adopted drastic rules: harbors blocked arriving ships, streets emptied after dark, and local trade began to collapse.",
+                    "zh": "同時，城市領袖採取激烈的規定：港口阻擋進港船隻、天黑後街道空無一人，地方貿易也開始崩潰。"
                   }
                 ],
-                "questions": [
+                [
                   {
-                    "id": "G2-M01-Q11",
-                    "prompt": "11.【主旨與架構題】What is the primary purpose of this passage?",
-                    "options": [
-                      {
-                        "key": "A",
-                        "text": "To argue that all concrete buildings worldwide should be torn down immediately.",
-                        "trapType": "極端字眼＋過度推論（all / immediately 遠超原文語氣）"
-                      },
-                      {
-                        "key": "B",
-                        "text": "To introduce 3D-printed earth homes, explaining both their climate advantages and current challenges.",
-                        "trapType": ""
-                      },
-                      {
-                        "key": "C",
-                        "text": "To compare the housing markets of Italy and Texas in detail.",
-                        "trapType": "以偏概全（義大利與德州僅在第 2 段舉例一次）"
-                      },
-                      {
-                        "key": "D",
-                        "text": "To prove that ancient clay houses were stronger than modern steel skyscrapers.",
-                        "trapType": "無中生有（原文未比較古泥屋與摩天大樓強度）"
-                      }
-                    ],
-                    "answer": "B",
-                    "evidenceSentenceId": "s8",
-                    "paraphrase": {
-                      "original": "innovation: 3D printers + climate advantages (P2) + Despite these exciting results, experts caution... challenges (P3)",
-                      "option": "introduce 3D-printed earth homes, explaining both their climate advantages and current challenges"
-                    },
-                    "hint": "提示：看三段脈絡——第一段提水泥碳排問題與 3D 泥土屋登場、第二段講好處、第三段以 `Despite these exciting results` 轉折談限制與未來！",
-                    "clue": "第一段背景與創新(s3) ＋ 第二段優勢(s4–s7) ＋ 第三段 Despite 轉折挑戰與展望(s8–s12)",
-                    "step": "完整涵蓋「介紹創新工法＋環境優點＋目前面臨的限制」的只有 (B) → 選 (B)。",
-                    "trap": "(A) 的 all 與 immediately 屬於學測標準「極端語氣」誘答！",
-                    "vocabTag": "innovation"
+                    "id": "S8",
+                    "text": "Human reactions to such a historic shock also followed a familiar social phenomenon.",
+                    "zh": "人類面對這類歷史性衝擊的反應，也呈現出一種熟悉的社會現象。"
                   },
                   {
-                    "id": "G2-M01-Q12",
-                    "prompt": "12.【細節與換句話說】Why do thick 3D-printed clay walls help lower electricity use in hot regions?",
-                    "options": [
-                      {
-                        "key": "A",
-                        "text": "They generate solar electricity directly from desert sunlight.",
-                        "trapType": "無中生有（原文未提太陽能發電）"
-                      },
-                      {
-                        "key": "B",
-                        "text": "They naturally regulate indoor temperatures, decreasing reliance on cooling systems.",
-                        "trapType": ""
-                      },
-                      {
-                        "key": "C",
-                        "text": "They block all water and air from entering the house.",
-                        "trapType": "無中生有＋極端字眼"
-                      },
-                      {
-                        "key": "D",
-                        "text": "They are painted with special reflective steel coatings.",
-                        "trapType": "張冠李戴（原文說少用鋼材，不是塗鋼漆）"
-                      }
-                    ],
-                    "answer": "B",
-                    "evidenceSentenceId": "s6",
-                    "paraphrase": {
-                      "original": "naturally absorb daytime heat and release it slowly at night, reducing the need for air conditioning",
-                      "option": "naturally regulate indoor temperatures, decreasing reliance on cooling systems"
-                    },
-                    "hint": "提示：回第二段找 `air conditioning`（冷氣）這一句，看看厚泥土牆白天和晚上對熱能做了什麼事！",
-                    "clue": "naturally absorb daytime heat and release it slowly at night, reducing the need for air conditioning (s6)",
-                    "step": "白天吸熱、夜間緩慢釋放 ＝ regulate indoor temperatures（調節室溫）；reducing the need for air conditioning ＝ decreasing reliance on cooling systems → 選 (B)。",
-                    "trap": "這題考的就是學測最愛的 Paraphrase：air conditioning → cooling systems！",
-                    "vocabTag": "compatible"
+                    "id": "S9",
+                    "text": "Some residents fled into the countryside to save themselves; others searched for spiritual comfort in faith and quiet prayer; still others remained faithful to their neighbors, bringing food and water to locked doors.",
+                    "zh": "一些居民逃往鄉間自保；一些人在宗教信仰與靜默祈禱中尋求心靈慰藉；另一些人則對鄰居保持忠誠，把食物和水送到緊閉的門前。",
+                    "syntax": "三組對比句型：Some ... ; others ... ; still others ...（一些…一些…另一些…）"
                   },
                   {
-                    "id": "G2-M01-Q13",
-                    "prompt": "13.【細節題】Which of the following is NOT mentioned as a current challenge for earth-printed housing in Paragraph 3?",
-                    "options": [
-                      {
-                        "key": "A",
-                        "text": "Differences in local soil quality require careful safety evaluation.",
-                        "trapType": "原文 s9 有明確提到"
-                      },
-                      {
-                        "key": "B",
-                        "text": "Moving large 3D-printing machines between sites is still costly.",
-                        "trapType": "原文 s10 有明確提到"
-                      },
-                      {
-                        "key": "C",
-                        "text": "Existing city regulations do not always provide clear guidelines for approval.",
-                        "trapType": "原文 s10 有明確提到"
-                      },
-                      {
-                        "key": "D",
-                        "text": "Homeowners refuse to live in curved buildings for cultural reasons.",
-                        "trapType": ""
-                      }
-                    ],
-                    "answer": "D",
-                    "evidenceSentenceId": "s10",
-                    "paraphrase": {
-                      "original": "soil varies (s9) + equipment expensive to transport (s10) + building codes lack clear standards (s10)",
-                      "option": "(D) cultural refusal is NEVER mentioned"
-                    },
-                    "hint": "提示：注意題幹大寫的 `NOT`！回到第三段（s9–s10）逐一核對：土壤品質、設備運送成本、建築法規標準都有提到，哪一項根本沒寫？",
-                    "clue": "s9 提 soil quality varies / assess safety；s10 提 equipment expensive to transport ＋ building codes lack clear standards",
-                    "step": "(A)(B)(C) 都能在 s9–s10 找到精準對應，唯獨 (D)「屋主因文化因素拒絕住曲面建築」完全無中生有 → 選 (D)。",
-                    "trap": "NOT 題最怕粗心沒看到 NOT 而急著選第一個對的敘述！先圈 NOT 再逐項打勾刪除。",
-                    "vocabTag": "assess"
+                    "id": "S10",
+                    "text": "Even when medicines failed to fight off the infection, communities worked hard to retain their spirit and hold together.",
+                    "zh": "即使藥物無法擊退感染，社群仍努力保持精神意志、彼此扶持。"
+                  }
+                ],
+                [
+                  {
+                    "id": "S11",
+                    "text": "Today, humanity stands on far firmer ground.",
+                    "zh": "今天，人類站在穩固許多的基礎上。"
                   },
                   {
-                    "id": "G2-M01-Q14",
-                    "prompt": "14.【作者態度與推論題】What is the author's overall attitude toward the future of 3D-printed earth homes?",
-                    "options": [
-                      {
-                        "key": "A",
-                        "text": "Cautiously optimistic—acknowledging present hurdles while seeing strong long-term potential.",
-                        "trapType": ""
-                      },
-                      {
-                        "key": "B",
-                        "text": "Completely doubtful—believing the technology will soon disappear due to high costs.",
-                        "trapType": "與原文相反＋極端字眼（Completely doubtful）"
-                      },
-                      {
-                        "key": "C",
-                        "text": "Entirely indifferent—suggesting housing materials make little difference to climate change.",
-                        "trapType": "與原文相反（第一段明確強調水泥占全球碳排 8%）"
-                      },
-                      {
-                        "key": "D",
-                        "text": "Overly enthusiastic—claiming no further testing or policy support is needed.",
-                        "trapType": "與原文相反（s12 明確說仍需要研究與政策承諾）"
-                      }
-                    ],
-                    "answer": "A",
-                    "evidenceSentenceId": "s11",
-                    "paraphrase": {
-                      "original": "experts caution ... Still, benefits far outweigh early obstacles ... could soon move into everyday neighborhoods",
-                      "option": "Cautiously optimistic—acknowledging present hurdles while seeing strong long-term potential"
-                    },
-                    "hint": "提示：同時看 s8（not yet a miracle cure）與 s11–s12（benefits far outweigh obstacles ... could soon move into everyday neighborhoods），作者態度是哪一種平衡立場？",
-                    "clue": "not yet a miracle cure (s8) ＋ Still, ... benefits far outweigh these early obstacles (s11) ＋ continued research & policy commitment (s12)",
-                    "step": "既點出目前限制（cautious），又肯定長期效益遠大於阻礙（optimistic）→ 學測最經典態度選項「審慎樂觀（Cautiously optimistic）」→ 選 (A)。",
-                    "trap": "學測科普文章的作者態度，凡出現 Completely / Entirely / Overly 等極端副詞幾乎都是錯的！",
-                    "vocabTag": "outweigh"
+                    "id": "S12",
+                    "text": "Global health organizations share open data every hour so doctors everywhere can catch up on new patterns of transmission and stop an infection before it turns fatal.",
+                    "zh": "全球衛生組織每小時分享公開數據，讓各地醫師能即時掌握新的傳播模式，在感染變得致命之前就將其阻止。",
+                    "syntax": "so (that) 引導結果／目的：doctors can catch up on... and stop..."
+                  },
+                  {
+                    "id": "S13",
+                    "text": "Instead of burning objects out of blind fear, scientists study the exact cause of illness, build safer tools, and empower communities to respond with calm confidence.",
+                    "zh": "科學家不再出於盲目恐懼去焚燒物品，而是研究疾病確切原因、打造更安全的工具，並賦予社群冷靜自信地應對的能力。"
+                  },
+                  {
+                    "id": "S14",
+                    "text": "Looking back at historical records reminds us that while pandemics may return, shared knowledge and steady courage remain our strongest shield.",
+                    "zh": "回顧歷史紀錄提醒我們：雖然瘟疫可能捲土重來，但共享的知識與穩定的勇氣仍是我們最強大的盾牌。"
                   }
                 ]
-              }
-            ]
-          }
+              ],
+              "questions": [
+                {
+                  "id": "G2-W1-A1-Q1",
+                  "qType": "🎯 主旨大意題",
+                  "locateTip": "先看第 1 段轉折句（Yet...）與最後一段結論句（S14），抓整篇貫穿主軸。",
+                  "prompt": "1. What is the main purpose of this passage?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "To prove that medieval doctors had better herbal cures than modern scientists.",
+                      "trapType": "與原文相反（原文指出中世紀缺乏醫學知識）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "To compare historical pandemics with modern responses and show how knowledge strengthens humanity.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "To explain how fleas evolved to survive in cold European winters.",
+                      "trapType": "未提及細節（跳蚤演化不是文章重點）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "To argue that closing harbors always causes permanent economic collapse.",
+                      "trapType": "以偏概全（過度放大第 2 段單一細節）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S2",
+                    "S13",
+                    "S14"
+                  ],
+                  "paraphrase": {
+                    "passage": "spots a striking parallel between the Black Death... and global health scares today / shared knowledge and steady courage remain our strongest shield",
+                    "option": "compare historical pandemics with modern responses and show how knowledge strengthens humanity"
+                  },
+                  "explanation": "第 1 段點出古今瘟疫的相似處（parallel），第 2–3 段回顧中世紀困境與人性反應，第 4 段對比現代醫學與資料共享如何賦予人類力量（empower），故 (B) 最完整涵蓋全文主旨。"
+                },
+                {
+                  "id": "G2-W1-A1-Q2",
+                  "qType": "🔎 細節理解題",
+                  "locateTip": "抓題幹關鍵字「bird beak / medieval doctors」，直接回第 2 段 S6。",
+                  "prompt": "2. According to the second paragraph, how did sick people react to medieval plague doctors?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "They felt deeply comforted by the sweet smell of dried plants.",
+                      "trapType": "偷換概念（原文說似乎更嚇人而非安撫）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "They trusted the doctors because of their scientific reports.",
+                      "trapType": "時空錯置（科學報告是第 4 段現代情境）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "They found the doctors' strange beak masks frightening rather than calming.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "D",
+                      "text": "They forced the doctors to burn objects in the streets.",
+                      "trapType": "張冠李戴（燒物品是第 4 段提到民眾盲目恐懼的行為）"
+                    }
+                  ],
+                  "answer": "C",
+                  "evidenceSentenceIds": [
+                    "S6"
+                  ],
+                  "paraphrase": {
+                    "passage": "a peculiar outfit featuring a long bird beak... creating a sinister figure that seemed to terrify rather than soothe the ill",
+                    "option": "found the doctors' strange beak masks frightening rather than calming"
+                  },
+                  "explanation": "S6 明確寫出 peculiar（strange）鳥喙面具造成不祥身影，terrify rather than soothe（frightening rather than calming），與 (C) 完美同義替換。"
+                },
+                {
+                  "id": "G2-W1-A1-Q3",
+                  "qType": "🧩 篇章結構／舉例目的題",
+                  "locateTip": "定位到第 3 段 S9 的 Some... others... still others... 句型，看它在說明哪一句話（S8）。",
+                  "prompt": "3. Why does the author mention people fleeing to the countryside, praying, and delivering food in paragraph 3?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "To show the wide range of human responses during a historic crisis.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "B",
+                      "text": "To criticize religious groups for ignoring their neighbors.",
+                      "trapType": "過度解讀（原文對信仰與鄰里互助皆持中性正面態度）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "To prove that rural areas were completely safe from infection.",
+                      "trapType": "極端字眼（completely safe 原文未提）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "To list the official rules announced by medieval city leaders.",
+                      "trapType": "混淆段落（官方規定在第 2 段 S7）"
+                    }
+                  ],
+                  "answer": "A",
+                  "evidenceSentenceIds": [
+                    "S8",
+                    "S9"
+                  ],
+                  "paraphrase": {
+                    "passage": "Human reactions to such a historic shock... Some residents fled... others searched for spiritual comfort... still others remained faithful",
+                    "option": "show the wide range of human responses during a historic crisis"
+                  },
+                  "explanation": "S8 先說人類反應遵循熟悉的社會現象，接著 S9 用 Some... others... still others... 並列「逃離、尋求心靈慰藉、忠誠助人」三種截然不同的反應，目的就是呈現面對危機時多元的人性面貌。"
+                },
+                {
+                  "id": "G2-W1-A1-Q4",
+                  "qType": "💡 因果推理題",
+                  "locateTip": "抓關鍵字「Today / modern advantage」，定位第 4 段 S12–S13。",
+                  "prompt": "4. According to the passage, what mainly helps modern doctors stop an infection before it becomes fatal?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Locking every city harbor permanently.",
+                      "trapType": "時空錯置＋極端字眼（鎖港是中世紀做法）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Keeping medical findings secret to avoid public panic.",
+                      "trapType": "與原文相反（原文是 share open data）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "Sharing real-time global data and studying exact causes of disease.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "D",
+                      "text": "Encouraging patients to stay completely away from hospitals.",
+                      "trapType": "無中生有（原文未提及）"
+                    }
+                  ],
+                  "answer": "C",
+                  "evidenceSentenceIds": [
+                    "S12",
+                    "S13"
+                  ],
+                  "paraphrase": {
+                    "passage": "Global health organizations share open data every hour so doctors everywhere can catch up on new patterns of transmission / study the exact cause of illness",
+                    "option": "Sharing real-time global data and studying exact causes of disease"
+                  },
+                  "explanation": "S12 提到全球衛生組織每小時共享公開數據（share open data every hour），S13 提到科學家研究確切病因（study the exact cause of illness），正是現代能及早阻斷致命感染的主因。"
+                },
+                {
+                  "id": "G2-W1-A1-Q5",
+                  "qType": "📖 詞義與態度推論題",
+                  "locateTip": "回看最後兩句 S13–S14，感受作者對人類未來的語氣（empower, calm confidence, strongest shield）。",
+                  "prompt": "5. What is the author's tone toward humanity's ability to handle future pandemics?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Hopeless and fearful.",
+                      "trapType": "情緒相反（與 calm confidence 相違）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Cautiously confident and hopeful.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "Angry at modern health organizations.",
+                      "trapType": "無中生有（作者肯定衛生組織貢獻）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Doubtful that historical lessons are useful.",
+                      "trapType": "與原文相反（S14 明確肯定回顧歷史紀錄的價值）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S13",
+                    "S14"
+                  ],
+                  "paraphrase": {
+                    "passage": "empower communities to respond with calm confidence / while pandemics may return, shared knowledge and steady courage remain our strongest shield",
+                    "option": "Cautiously confident and hopeful"
+                  },
+                  "explanation": "作者在 S14 務實承認瘟疫仍可能回來（while pandemics may return＝審慎），但也強調共享知識與穩定勇氣是我們最強的盾牌（confident and hopeful），故選 (B)。"
+                }
+              ]
+            },
+            {
+              "id": "G2-W1-A2",
+              "articleNum": 2,
+              "label": "第二篇",
+              "domain": "身體科學與復健",
+              "title": "運動痠痛背後：筋膜、血液循環與科學復健",
+              "enTitle": "Sore No More: Understanding Muscle Pain and Smart Recovery",
+              "targetTimeMin": 15,
+              "vocab": [
+                {
+                  "w": "workout",
+                  "pos": "n.",
+                  "zh": "運動，訓練",
+                  "src": "B3 L8 Lv4",
+                  "ex": "A tough leg workout can leave your muscles stiff the next morning.",
+                  "colloc": "an intense workout（高強度訓練）"
+                },
+                {
+                  "w": "muscle",
+                  "pos": "n.",
+                  "zh": "肌肉",
+                  "src": "B3 L8 Lv3",
+                  "ex": "Tiny tears in muscle tissue trigger soreness.",
+                  "colloc": "muscle tissue / soreness（肌肉組織／痠痛）"
+                },
+                {
+                  "w": "stiff",
+                  "pos": "adj.",
+                  "zh": "（身體部位）僵硬的",
+                  "src": "B3 L8 Lv3",
+                  "ex": "Sitting too long makes your back feel stiff.",
+                  "colloc": "feel stiff and sore（感到僵硬痠痛）"
+                },
+                {
+                  "w": "discomfort",
+                  "pos": "n.",
+                  "zh": "不適",
+                  "src": "B3 L8 Lv6",
+                  "ex": "Mild discomfort after training is normal, but sharp pain is a warning.",
+                  "colloc": "relieve discomfort（紓解不適）"
+                },
+                {
+                  "w": "delayed onset muscle soreness",
+                  "pos": "n.",
+                  "zh": "延遲性肌肉痠痛（DOMS）",
+                  "src": "B3 L8",
+                  "ex": "Delayed onset muscle soreness usually peaks 24 to 48 hours after exercise.",
+                  "colloc": "experience DOMS（出現延遲性肌肉痠痛）"
+                },
+                {
+                  "w": "injure",
+                  "pos": "vt.",
+                  "zh": "傷害，使受傷",
+                  "src": "B3 L8 Lv4",
+                  "ex": "Skipping a warm-up can easily injure your knees.",
+                  "colloc": "injure a joint（傷到關節）"
+                },
+                {
+                  "w": "injury",
+                  "pos": "n.",
+                  "zh": "傷害，受傷",
+                  "src": "B3 L8 Lv3",
+                  "ex": "Smart rest prevents a minor strain from turning into a serious injury.",
+                  "colloc": "prevent sports injury（預防運動傷害）"
+                },
+                {
+                  "w": "swell",
+                  "pos": "vi.",
+                  "zh": "腫脹",
+                  "src": "B3 L8 Lv3",
+                  "ex": "An injured ankle may swell within minutes.",
+                  "colloc": "begin to swell（開始腫脹）"
+                },
+                {
+                  "w": "swelling",
+                  "pos": "n.",
+                  "zh": "腫脹，腫塊",
+                  "src": "B3 L8",
+                  "ex": "Ice and elevation help control swelling.",
+                  "colloc": "reduce swelling（消腫）"
+                },
+                {
+                  "w": "compression",
+                  "pos": "n.",
+                  "zh": "壓緊，壓縮",
+                  "src": "B3 L8",
+                  "ex": "Gentle compression with an elastic bandage supports sore tissue.",
+                  "colloc": "gentle compression（適度加壓）"
+                },
+                {
+                  "w": "compress",
+                  "pos": "vt.",
+                  "zh": "壓緊",
+                  "src": "B3 L8",
+                  "ex": "Wrap the cloth neatly so it will compress the area without cutting off blood.",
+                  "colloc": "compress the injured area（加壓患部）"
+                },
+                {
+                  "w": "bandage",
+                  "pos": "n.",
+                  "zh": "繃帶",
+                  "src": "B3 L8 Lv4",
+                  "ex": "The trainer wrapped a soft bandage around the runner's ankle.",
+                  "colloc": "wrap a bandage（纏上繃帶）"
+                },
+                {
+                  "w": "elevation",
+                  "pos": "n.",
+                  "zh": "提高，墊高",
+                  "src": "B3 L8",
+                  "ex": "Elevation lets gravity drain extra fluid away from the swollen foot.",
+                  "colloc": "rest and elevation（休息與抬高患部）"
+                },
+                {
+                  "w": "circulate",
+                  "pos": "vi.",
+                  "zh": "循環，流動",
+                  "src": "B3 L8 Lv4",
+                  "ex": "Light walking helps blood circulate smoothly through tired legs.",
+                  "colloc": "circulate smoothly（順暢循環）"
+                },
+                {
+                  "w": "circulation",
+                  "pos": "n.",
+                  "zh": "（血液）循環",
+                  "src": "B3 L8 Lv4",
+                  "ex": "Better circulation brings fresh oxygen to repairing cells.",
+                  "colloc": "boost blood circulation（促進血液循環）"
+                },
+                {
+                  "w": "stimulate",
+                  "pos": "vt.",
+                  "zh": "促進，激發",
+                  "src": "B3 L8 Lv5",
+                  "ex": "Warm showers can stimulate blood flow and calm tight shoulders.",
+                  "colloc": "stimulate recovery（促進復原）"
+                },
+                {
+                  "w": "relieve",
+                  "pos": "vt.",
+                  "zh": "紓解，解除",
+                  "src": "B3 L8 Lv4",
+                  "ex": "Slow stretching helps relieve lower-back tension.",
+                  "colloc": "relieve muscle pain（紓解肌肉疼痛）"
+                },
+                {
+                  "w": "relief",
+                  "pos": "n.",
+                  "zh": "寬慰；緩解",
+                  "src": "B3 L8 Lv3",
+                  "ex": "Many runners feel real relief after a ten-minute cool-down.",
+                  "colloc": "bring lasting relief（帶來持久緩解）"
+                },
+                {
+                  "w": "recovery",
+                  "pos": "n.",
+                  "zh": "恢復，痊癒",
+                  "src": "B3 L8 Lv4",
+                  "ex": "Quality sleep is the cheapest and best tool for recovery.",
+                  "colloc": "speed up recovery（加速復原）"
+                },
+                {
+                  "w": "acupuncture",
+                  "pos": "n.",
+                  "zh": "針灸",
+                  "src": "B3 L8",
+                  "ex": "Some athletes try acupuncture to calm stubborn muscle tightness.",
+                  "colloc": "traditional acupuncture（傳統針灸）"
+                },
+                {
+                  "w": "insert",
+                  "pos": "vt.",
+                  "zh": "插入，放進",
+                  "src": "B3 L8 Lv4",
+                  "ex": "A trained specialist will insert a thin needle into specific points.",
+                  "colloc": "insert a thin needle（刺入細針）"
+                },
+                {
+                  "w": "cupping",
+                  "pos": "n.",
+                  "zh": "拔罐",
+                  "src": "B3 L8",
+                  "ex": "Round marks on swimmers' shoulders made cupping famous worldwide.",
+                  "colloc": "cupping marks（拔罐印記）"
+                },
+                {
+                  "w": "suck",
+                  "pos": "vt.",
+                  "zh": "抽出（氣、液體）",
+                  "src": "B3 L8 Lv3",
+                  "ex": "Special cups suck air out to gently lift the skin.",
+                  "colloc": "suck air out（抽出空氣）"
+                },
+                {
+                  "w": "circular",
+                  "pos": "adj.",
+                  "zh": "圓形的，環形的",
+                  "src": "B3 L8 Lv4",
+                  "ex": "Cupping leaves temporary circular marks on the skin.",
+                  "colloc": "circular marks（圓形印記）"
+                },
+                {
+                  "w": "doubtful",
+                  "pos": "adj.",
+                  "zh": "懷疑的，有疑慮的",
+                  "src": "B3 L8 Lv3",
+                  "ex": "Some Western scientists remain doubtful about how much cupping really heals.",
+                  "colloc": "remain doubtful about（對……仍存疑）"
+                },
+                {
+                  "w": "competitive",
+                  "pos": "adj.",
+                  "zh": "競爭的，競賽的",
+                  "src": "B3 L8 Lv4",
+                  "ex": "Competitive athletes guard their recovery routine as closely as their training.",
+                  "colloc": "competitive athletes（競技運動員）"
+                },
+                {
+                  "w": "shorten",
+                  "pos": "vt.",
+                  "zh": "縮短，變短",
+                  "src": "B3 L8 Lv3",
+                  "ex": "Good hydration and sleep shorten the time needed to bounce back.",
+                  "colloc": "shorten recovery time（縮短復原時間）"
+                },
+                {
+                  "w": "stem from",
+                  "pos": "phr.",
+                  "zh": "由…造成",
+                  "src": "B3 L8",
+                  "ex": "Next-day soreness does not stem from laziness; it stems from tiny muscle tears.",
+                  "colloc": "stem from tiny tears（源自微小撕裂）"
+                },
+                {
+                  "w": "result in",
+                  "pos": "phr.",
+                  "zh": "導致…發生",
+                  "src": "B3 L8",
+                  "ex": "Pushing through sudden joint pain can result in a long-term injury.",
+                  "colloc": "result in serious injury（導致嚴重傷害）"
+                },
+                {
+                  "w": "speed up",
+                  "pos": "phr.",
+                  "zh": "使…加速",
+                  "src": "B3 L8",
+                  "ex": "Gentle movement can speed up blood circulation.",
+                  "colloc": "speed up healing（加速癒合）"
+                },
+                {
+                  "w": "strike a balance between A and B",
+                  "pos": "phr.",
+                  "zh": "在 A 與 B 之間取得平衡",
+                  "src": "IVY W4",
+                  "ex": "Smart runners strike a balance between hard effort and deep rest.",
+                  "colloc": "strike a balance between effort and rest（在努力與休息間取得平衡）"
+                }
+              ],
+              "paragraphs": [
+                [
+                  {
+                    "id": "S1",
+                    "text": "Almost anyone who starts a brand-new workout routine knows the strange surprise of waking up the next morning with legs too stiff to climb the stairs.",
+                    "zh": "幾乎每個展開全新運動習慣的人，都知道隔天早上醒來雙腿僵硬到爬不動樓梯的奇妙驚訝。",
+                    "syntax": "主詞 Almost anyone (who starts...) + 動詞 knows + 受詞 the strange surprise... (too... to... 太…以致不能…)"
+                  },
+                  {
+                    "id": "S2",
+                    "text": "This familiar ache is called delayed onset muscle soreness, and it usually hits its peak one to two days after heavy exercise.",
+                    "zh": "這種熟悉的痠痛稱為延遲性肌肉痠痛，通常會在劇烈運動後一到兩天達到高峰。"
+                  },
+                  {
+                    "id": "S3",
+                    "text": "Many beginners worry that the discomfort means they did something wrong, yet sports science reveals a calmer truth.",
+                    "zh": "許多初學者擔心這種不適代表自己做錯了什麼，但運動科學揭示了一個較令人安心的真相。"
+                  },
+                  {
+                    "id": "S4",
+                    "text": "In most cases, soreness does not mean you broke your body; rather, it stems from tiny, harmless tears in muscle tissue as your body adapts to new stress.",
+                    "zh": "在多數情況下，痠痛並不代表你弄壞了身體；相反地，它源自身體適應新壓力時，肌肉組織出現的微小無害撕裂。",
+                    "syntax": "not A; rather, B（不是 A，而是 B）+ stems from（源自於）"
+                  }
+                ],
+                [
+                  {
+                    "id": "S5",
+                    "text": "Still, knowing the difference between normal soreness and a real injury is vital.",
+                    "zh": "不過，分辨正常痠痛與真正受傷之間的差別至關重要。"
+                  },
+                  {
+                    "id": "S6",
+                    "text": "If a sudden, sharp pain strikes a joint or an ankle begins to swell, pushing harder can result in weeks away from athletic training.",
+                    "zh": "如果關節出現突如其來的劇痛或腳踝開始腫脹，硬撐著練可能會導致數週無法進行運動訓練。"
+                  },
+                  {
+                    "id": "S7",
+                    "text": "For mild swelling, trainers often suggest gentle compression with an elastic bandage and simple elevation of the hurt limb to control extra fluid.",
+                    "zh": "針對輕微腫脹，防護員常建議用彈性繃帶適度加壓，並簡單將受傷肢體墊高，以控制多餘液體堆積。"
+                  },
+                  {
+                    "id": "S8",
+                    "text": "When you compress the area lightly—never tightly enough to stop blood—and give it rest, the body can start smooth repair right away.",
+                    "zh": "當你輕柔加壓該部位——絕不要緊到阻斷血流——並讓它休息，身體就能立刻展開順暢的修復。"
+                  }
+                ],
+                [
+                  {
+                    "id": "S9",
+                    "text": "When athletes prepare for fierce competition, they look for safe ways to shorten recovery time and relieve tightness.",
+                    "zh": "當運動員備戰激烈競賽時，他們會尋找安全的方法來縮短復原時間並紓解緊繃。"
+                  },
+                  {
+                    "id": "S10",
+                    "text": "Beyond Western methods like ice baths and light stretching, ancient Eastern practices have drawn wide attention on the global stage.",
+                    "zh": "除了冰浴和輕度伸展等西方方法之外，古老的東方療法也在全球舞台上受到廣泛關注。"
+                  },
+                  {
+                    "id": "S11",
+                    "text": "In acupuncture, a skilled specialist will insert a hair-thin needle into key body points to stimulate nerves and ease discomfort.",
+                    "zh": "在針灸療法中，熟練的專家會將細如髮絲的針刺入身體關鍵穴位，以刺激神經並緩解不適。"
+                  },
+                  {
+                    "id": "S12",
+                    "text": "In cupping, special cups suck air away from the skin, pulling blood upward to speed up circulation and leaving recognizable circular marks behind.",
+                    "zh": "在拔罐療法中，特製罐子會抽出皮膚表面的空氣，將血液往上吸以加速循環，並在皮膚上留下顯眼的圓形印記。",
+                    "syntax": "主詞 special cups + 動詞 suck..., 分詞片語 pulling... and leaving...（表伴隨結果）"
+                  }
+                ],
+                [
+                  {
+                    "id": "S13",
+                    "text": "Some researchers still express doubt about whether cupping works mostly through better circulation or through a mental sense of relief.",
+                    "zh": "部分研究人員仍存疑：拔罐究竟主要是透過改善血液循環起作用，還是透過心理上的緩解感。",
+                    "syntax": "express doubt about + [whether A or B（究竟是 A 還是 B）]"
+                  },
+                  {
+                    "id": "S14",
+                    "text": "Even when scientists remain doubtful, many competitive runners and swimmers report that they perform with greater ease after these sessions.",
+                    "zh": "即使科學家仍抱持懷疑態度，許多競技跑者與游泳選手仍回報，在接受這些療程後表現起來更加輕鬆。"
+                  },
+                  {
+                    "id": "S15",
+                    "text": "Ultimately, top athletic performance does not come from one magic trick alone.",
+                    "zh": "歸根究柢，頂尖的運動表現並非來自單一神奇招數。"
+                  },
+                  {
+                    "id": "S16",
+                    "text": "Whether you compete for medals or simply jog in the park, the wisest strategy is to strike a balance between challenging workouts and patient recovery—with enough sleep, water, and listening to your own body.",
+                    "zh": "無論你是為了獎牌競賽，或只是在公園慢跑，最明智的策略都是在具挑戰性的訓練與耐心復原之間取得平衡——搭配充足睡眠、水分，並傾聽自己身體的聲音。"
+                  }
+                ]
+              ],
+              "questions": [
+                {
+                  "id": "G2-W1-A2-Q1",
+                  "qType": "🔎 細節理解題",
+                  "locateTip": "抓題幹「delayed onset muscle soreness / cause」，定位第 1 段 S2 與 S4。",
+                  "prompt": "1. According to paragraph 1, what usually causes delayed onset muscle soreness?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A broken bone or sudden joint injury.",
+                      "trapType": "與原文相反（S4 明說 does not mean you broke your body）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Tiny, harmless tears in muscle tissue as the body adapts to stress.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "Skipping sleep and drinking too little water before jogging.",
+                      "trapType": "張冠李戴（睡眠與水分出現在第 4 段復原建議）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Performing stretching exercises too slowly after a workout.",
+                      "trapType": "無中生有（原文未提及）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S4"
+                  ],
+                  "paraphrase": {
+                    "passage": "it stems from tiny, harmless tears in muscle tissue as your body adapts to new stress",
+                    "option": "Tiny, harmless tears in muscle tissue as the body adapts to stress"
+                  },
+                  "explanation": "S4 明確用 stems from（由…造成）指出延遲性肌肉痠痛源自肌肉組織適應新壓力時產生的微小無害撕裂，對應 (B)。"
+                },
+                {
+                  "id": "G2-W1-A2-Q2",
+                  "qType": "⚠️ 避坑細節題",
+                  "locateTip": "找題幹「bandage / compress / avoid」，定位第 2 段 S7–S8 破折號內的提醒！",
+                  "prompt": "2. What warning does the passage give when using a bandage for mild swelling?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Do not wrap it so tightly that it blocks blood flow.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "B",
+                      "text": "Never lift the swollen limb above heart level.",
+                      "trapType": "與原文相反（S7 建議 elevation 墊高患部）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "Keep exercising hard until the swelling disappears.",
+                      "trapType": "與原文相反（S6 警告硬撐會造成數週停練）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Only Western doctors are allowed to apply a bandage.",
+                      "trapType": "極端字眼＋無中生有"
+                    }
+                  ],
+                  "answer": "A",
+                  "evidenceSentenceIds": [
+                    "S8"
+                  ],
+                  "paraphrase": {
+                    "passage": "compress the area lightly—never tightly enough to stop blood",
+                    "option": "Do not wrap it so tightly that it blocks blood flow"
+                  },
+                  "explanation": "S8 破折號裡特別提醒「never tightly enough to stop blood（絕不要緊到阻斷血流）」，完全對應 (A)。"
+                },
+                {
+                  "id": "G2-W1-A2-Q3",
+                  "qType": "🔄 比較對照題",
+                  "locateTip": "找題幹「acupuncture vs. cupping」，回第 3 段 S11 與 S12 並列比較。",
+                  "prompt": "3. How does cupping differ from acupuncture according to paragraph 3?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Cupping uses ice water, whereas acupuncture uses heat.",
+                      "trapType": "張冠李戴（冰浴屬於 S10 西方方法）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Cupping sucks air away from the skin, whereas acupuncture inserts thin needles.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "Cupping is only for swimmers, whereas acupuncture is only for runners.",
+                      "trapType": "極端字眼（only 原文未提）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Cupping leaves no visible marks, whereas acupuncture causes swelling.",
+                      "trapType": "與原文相反（S12 明說 cupping 留下圓形印記）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S11",
+                    "S12"
+                  ],
+                  "paraphrase": {
+                    "passage": "In acupuncture, a skilled specialist will insert a hair-thin needle... In cupping, special cups suck air away from the skin",
+                    "option": "Cupping sucks air away from the skin, whereas acupuncture inserts thin needles"
+                  },
+                  "explanation": "S11 說明針灸是刺入細針（insert a hair-thin needle），S12 說明拔罐是用罐子抽出空氣（suck air away from the skin），故選 (B)。"
+                },
+                {
+                  "id": "G2-W1-A2-Q4",
+                  "qType": "💡 推論理解題",
+                  "locateTip": "定位第 4 段 S13–S14，看「研究人員（researchers）」與「運動員（athletes）」對拔罐的看法差異。",
+                  "prompt": "4. What can be inferred from paragraph 4 about cupping?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Scientists have completely proved that cupping cures broken bones.",
+                      "trapType": "極端字眼＋與原文相反（科學家仍存疑）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Athletes stopped using cupping once scientists expressed doubt.",
+                      "trapType": "與原文相反（許多選手仍回報有幫助）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "Even without full scientific agreement, many athletes feel it helps them perform better.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "D",
+                      "text": "Cupping works faster than sleep and hydration combined.",
+                      "trapType": "無中生有（S15 明說沒有單一神奇招數）"
+                    }
+                  ],
+                  "answer": "C",
+                  "evidenceSentenceIds": [
+                    "S13",
+                    "S14"
+                  ],
+                  "paraphrase": {
+                    "passage": "Even when scientists remain doubtful, many competitive runners and swimmers report that they perform with greater ease",
+                    "option": "Even without full scientific agreement, many athletes feel it helps them perform better"
+                  },
+                  "explanation": "S13–S14 點出雖然科學界對作用機制仍有疑慮（remain doubtful），許多競技選手仍主觀覺得療程後表現更輕鬆（perform with greater ease），對應 (C)。"
+                },
+                {
+                  "id": "G2-W1-A2-Q5",
+                  "qType": "🎯 結論主旨題",
+                  "locateTip": "直接看最後兩句 S15–S16（Ultimately... / the wisest strategy is...）。",
+                  "prompt": "5. What is the author's main advice in the final paragraph?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Avoid challenging workouts completely to stay free from soreness.",
+                      "trapType": "極端字眼（原文強調訓練與復原並行）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Rely on one special recovery tool instead of resting.",
+                      "trapType": "與原文相反（S15：not from one magic trick alone）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "Combine tough training with smart, patient recovery habits.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "D",
+                      "text": "Train only for competitive medals rather than casual jogging.",
+                      "trapType": "與原文相反（S16：Whether you compete or simply jog...）"
+                    }
+                  ],
+                  "answer": "C",
+                  "evidenceSentenceIds": [
+                    "S15",
+                    "S16"
+                  ],
+                  "paraphrase": {
+                    "passage": "strike a balance between challenging workouts and patient recovery—with enough sleep, water, and listening to your own body",
+                    "option": "Combine tough training with smart, patient recovery habits"
+                  },
+                  "explanation": "S16 總結最明智的策略就是在具挑戰性的訓練（challenging workouts）與耐心復原（patient recovery）之間取得平衡，與 (C) 完全吻合。"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "G2-M02",
           "num": 2,
-          "week": 1,
-          "dayTag": "生態入侵 × 運動復健",
-          "title": "第 2 回｜外來種鳥類如何改變城市生態 × 運動員的中西醫恢復術",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 2,
+          "dayTag": "都市生態與外來種 × 臺灣城市野生動物",
+          "title": "第 2 週｜外來入侵種如何改寫城市鳥類生態 × 公園裡的「胖地瓜」",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
-          "ready": false,
+          "ready": true,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
-            "mode": "locked",
-            "unlockAt": "2026-12-16 18:00"
-          }
+            "mode": "open",
+            "unlockAt": ""
+          },
+          "articles": [
+            {
+              "id": "G2-W2-A1",
+              "articleNum": 1,
+              "label": "第一篇",
+              "domain": "都市生態與外來種",
+              "title": "外來入侵種如何改寫城市鳥類生態",
+              "enTitle": "Loud Neighbors: How an Invasive Bird Took Over Urban Parks",
+              "targetTimeMin": 15,
+              "vocab": [
+                {
+                  "w": "invasive",
+                  "pos": "adj.",
+                  "zh": "外來入侵的",
+                  "src": "IVY W1",
+                  "ex": "An invasive species can quickly upset the balance of a city park.",
+                  "colloc": "invasive species（外來入侵種）"
+                },
+                {
+                  "w": "invade",
+                  "pos": "vt.",
+                  "zh": "侵略，侵占",
+                  "src": "IVY W1 Lv4",
+                  "ex": "Aggressive birds began to invade the nests of native songbirds.",
+                  "colloc": "invade local habitats（侵占當地棲地）"
+                },
+                {
+                  "w": "invader",
+                  "pos": "n.",
+                  "zh": "入侵者",
+                  "src": "IVY W1",
+                  "ex": "Once an invader settles in, removing it becomes extremely costly.",
+                  "colloc": "a stubborn invader（頑強的入侵者）"
+                },
+                {
+                  "w": "invasion",
+                  "pos": "n.",
+                  "zh": "入侵，侵襲",
+                  "src": "IVY W1 Lv4",
+                  "ex": "Scientists traced the invasion back to a handful of escaped cage birds.",
+                  "colloc": "trace the invasion（追溯入侵源頭）"
+                },
+                {
+                  "w": "species",
+                  "pos": "n.",
+                  "zh": "物種",
+                  "src": "IVY W2 Lv4",
+                  "ex": "Protecting rare native species requires steady public support.",
+                  "colloc": "rare native species（稀有原生種）"
+                },
+                {
+                  "w": "alien",
+                  "pos": "adj./n.",
+                  "zh": "外來的；陌生的",
+                  "src": "7000單 10-2 Lv5",
+                  "ex": "An alien plant or bird often lacks natural enemies in a new land.",
+                  "colloc": "alien species（外來物種）"
+                },
+                {
+                  "w": "intrude",
+                  "pos": "vi.",
+                  "zh": "闖入；侵擾",
+                  "src": "IVY W1 Lv6",
+                  "ex": "Bold flocks intrude onto outdoor café tables in search of crumbs.",
+                  "colloc": "intrude into spaces（闖入空間）"
+                },
+                {
+                  "w": "troublesome",
+                  "pos": "adj.",
+                  "zh": "麻煩的",
+                  "src": "IVY W1 Lv4",
+                  "ex": "Farmers call the noisy flock a troublesome visitor during harvest.",
+                  "colloc": "a troublesome pest（麻煩的害鳥）"
+                },
+                {
+                  "w": "frequently",
+                  "pos": "adv.",
+                  "zh": "經常地，頻繁地",
+                  "src": "IVY W1",
+                  "ex": "Residents frequently complain about harsh calls at dawn.",
+                  "colloc": "occur frequently（頻繁發生）"
+                },
+                {
+                  "w": "screech",
+                  "pos": "vi.",
+                  "zh": "發出尖銳的聲音",
+                  "src": "IVY W1",
+                  "ex": "Dozens of birds screech from streetlamps before sunrise.",
+                  "colloc": "screech loudly（發出刺耳叫聲）"
+                },
+                {
+                  "w": "aggressive",
+                  "pos": "adj.",
+                  "zh": "攻擊性的",
+                  "src": "IVY W1 Lv4",
+                  "ex": "Their aggressive behavior drives smaller birds away from trees.",
+                  "colloc": "aggressive behavior（攻擊性行為）"
+                },
+                {
+                  "w": "aggression",
+                  "pos": "n.",
+                  "zh": "侵略；攻擊性",
+                  "src": "7000單 10-2 Lv5",
+                  "ex": "Such aggression gives them an unfair edge during nesting season.",
+                  "colloc": "display aggression（展現攻擊性）"
+                },
+                {
+                  "w": "territorial",
+                  "pos": "adj.",
+                  "zh": "領地的，地盤性強的",
+                  "src": "IVY W1",
+                  "ex": "Highly territorial pairs guard every branch around their nest.",
+                  "colloc": "territorial defense（地盤防衛）"
+                },
+                {
+                  "w": "dominate",
+                  "pos": "vt.",
+                  "zh": "主導，占有重要地位",
+                  "src": "IVY W1 Lv4",
+                  "ex": "Within twenty years, one newcomer came to dominate urban skies.",
+                  "colloc": "dominate the ecosystem（主導生態系）"
+                },
+                {
+                  "w": "flourish",
+                  "pos": "vi.",
+                  "zh": "成長茁壯，生長茂盛",
+                  "src": "IVY W1 Lv6",
+                  "ex": "Clever birds flourish wherever humans leave open trash bins.",
+                  "colloc": "flourish in cities（在城市蓬勃繁衍）"
+                },
+                {
+                  "w": "adaptability",
+                  "pos": "n.",
+                  "zh": "適應力",
+                  "src": "IVY W1",
+                  "ex": "Remarkable adaptability lets them nest inside traffic lights and roofs.",
+                  "colloc": "remarkable adaptability（驚人的適應力）"
+                },
+                {
+                  "w": "exploit",
+                  "pos": "vt.",
+                  "zh": "利用，開發",
+                  "src": "IVY W1 Lv5",
+                  "ex": "The birds exploit both city scraps and nearby fruit farms.",
+                  "colloc": "exploit human resources（利用人類資源）"
+                },
+                {
+                  "w": "agricultural",
+                  "pos": "adj.",
+                  "zh": "農業的",
+                  "src": "IVY W1 Lv5",
+                  "ex": "Large flocks cause serious agricultural loss in sweet-fruit orchards.",
+                  "colloc": "agricultural damage（農業損失）"
+                },
+                {
+                  "w": "acknowledge",
+                  "pos": "vt.",
+                  "zh": "承認；確認",
+                  "src": "7000單 10-2 Lv5",
+                  "ex": "City planners now acknowledge that easy fixes rarely work.",
+                  "colloc": "acknowledge the problem（承認問題）"
+                },
+                {
+                  "w": "attribute",
+                  "pos": "vt.",
+                  "zh": "歸因於（attribute A to B）",
+                  "src": "7000單 10-3 Lv5",
+                  "ex": "Experts attribute the bird's rapid spread to warm winters and abundant food.",
+                  "colloc": "attribute A to B（把 A 歸因於 B）"
+                },
+                {
+                  "w": "array",
+                  "pos": "n.",
+                  "zh": "大批，一系列",
+                  "src": "7000單 10-2 Lv5",
+                  "ex": "The invaders eat a wide array of seeds, insects, and human snacks.",
+                  "colloc": "a wide array of（各式各樣的）"
+                },
+                {
+                  "w": "complexity",
+                  "pos": "n.",
+                  "zh": "複雜性",
+                  "src": "7000單 10-5 Lv5",
+                  "ex": "Removing one species without harming others shows the complexity of nature.",
+                  "colloc": "ecological complexity（生態複雜性）"
+                },
+                {
+                  "w": "conceive",
+                  "pos": "vt.",
+                  "zh": "構思，設想",
+                  "src": "7000單 10-5 Lv5",
+                  "ex": "Biologists must conceive thoughtful plans instead of using poison.",
+                  "colloc": "conceive a long-term plan（構思長遠計畫）"
+                },
+                {
+                  "w": "thoughtful",
+                  "pos": "adj.",
+                  "zh": "深思熟慮的；體貼的",
+                  "src": "7000單 10-1 Lv4",
+                  "ex": "Thoughtful park design can support native birds naturally.",
+                  "colloc": "thoughtful solutions（深思熟慮的解方）"
+                },
+                {
+                  "w": "alternate",
+                  "pos": "vi./adj.",
+                  "zh": "交替，輪流；替代的",
+                  "src": "7000單 10-2 Lv5",
+                  "ex": "The pair alternate guarding the nest and hunting for food.",
+                  "colloc": "alternate duties（輪流分工）"
+                },
+                {
+                  "w": "blur",
+                  "pos": "vt.",
+                  "zh": "使模糊",
+                  "src": "7000單 10-3 Lv5",
+                  "ex": "Global pet trade can blur natural borders between continents.",
+                  "colloc": "blur natural boundaries（模糊自然界線）"
+                },
+                {
+                  "w": "abolish",
+                  "pos": "vt.",
+                  "zh": "廢除，廢止",
+                  "src": "7000單 10-2 Lv5",
+                  "ex": "Some citizens urge officials to abolish the sale of wild alien birds.",
+                  "colloc": "abolish wild-bird trade（廢除野生外來鳥買賣）"
+                },
+                {
+                  "w": "botany",
+                  "pos": "n.",
+                  "zh": "植物學",
+                  "src": "7000單 10-3 Lv5",
+                  "ex": "Experts in urban botany plant native trees that favor local wildlife.",
+                  "colloc": "urban botany（都市植物學）"
+                },
+                {
+                  "w": "come down to",
+                  "pos": "phr.",
+                  "zh": "歸結於⋯⋯",
+                  "src": "IVY W1",
+                  "ex": "Stopping an invasion often comes down to cutting off easy food waste.",
+                  "colloc": "come down to human habits（歸結於人類習慣）"
+                },
+                {
+                  "w": "take over",
+                  "pos": "phr.",
+                  "zh": "占據，接管",
+                  "src": "IVY W1",
+                  "ex": "A single aggressive flock can take over an entire city park.",
+                  "colloc": "take over native nests（占據原生鳥巢）"
+                }
+              ],
+              "paragraphs": [
+                [
+                  {
+                    "id": "S1",
+                    "text": "Walk through almost any sunny park in Israel today, and you will frequently hear a sharp screech cutting through the morning air.",
+                    "zh": "今天走過以色列幾乎任何一座陽光充足的公園，你都會頻繁聽見一聲刺耳的尖叫劃破早晨空氣。",
+                    "syntax": "祈使句 Walk..., and you will...（只要…就會…）+ 分詞片語 cutting through..."
+                  },
+                  {
+                    "id": "S2",
+                    "text": "The noise belongs to the common myna, an invasive bird from South Asia that left a local park years ago and has since managed to take over urban areas.",
+                    "zh": "這個聲音來自家八哥——一種源自南亞的外來入侵鳥類，多年前從當地公園逃逸後，便設法占據了各大都市區域。"
+                  },
+                  {
+                    "id": "S3",
+                    "text": "What began as a small group of alien pet birds has turned into a textbook ecological invasion.",
+                    "zh": "原本只是一小群外來寵物鳥，如今卻演變成教科書等級的生態入侵。",
+                    "syntax": "主詞 What began as...（名詞子句當主詞）+ 動詞 has turned into..."
+                  }
+                ],
+                [
+                  {
+                    "id": "S4",
+                    "text": "Why did this single invader flourish so fast while many native birds struggled?",
+                    "zh": "為什麼這個單一入侵者能如此迅速地蓬勃繁衍，而許多原生鳥卻苦苦掙扎？"
+                  },
+                  {
+                    "id": "S5",
+                    "text": "Scientists attribute its rapid success to two powerful points: strong adaptability and sharp aggression.",
+                    "zh": "科學家將它迅速的成功歸因於兩項強大特點：高度適應力與強烈攻擊性。",
+                    "syntax": "attribute A to B（把 A 歸因於 B）"
+                  },
+                  {
+                    "id": "S6",
+                    "text": "Unlike rare local songbirds that rely on one narrow habitat, mynas exploit a wide array of food sources—from insects and fruit to leftover bread on restaurant tables.",
+                    "zh": "不同於依賴單一狹窄棲地的稀有在地鳴禽，家八哥能利用各式各樣的食物來源——從昆蟲、水果到餐廳桌上的剩餘麵包。"
+                  },
+                  {
+                    "id": "S7",
+                    "text": "They are also deeply territorial: mated pairs alternate watching their home and driving other birds away, showing aggressive habits that allow them to dominate tall trees and intrude into house windows.",
+                    "zh": "牠們也具有極強的領域性：成對的鳥會輪流看守家園並驅趕其他鳥類，展現出讓牠們得以主導高樹並闖入民宅窗台的攻擊性習性。"
+                  }
+                ],
+                [
+                  {
+                    "id": "S8",
+                    "text": "The troublesome newcomer soon caused losses far beyond noisy mornings.",
+                    "zh": "這位麻煩的新來者很快造成了遠超過早晨噪音的損失。"
+                  },
+                  {
+                    "id": "S9",
+                    "text": "In nearby agricultural areas, large groups eat sweet fruit and cut farm production, pushing farmers to spend heavily on protective nets.",
+                    "zh": "在鄰近的農業區，龐大鳥群啃食香甜水果並降低農場產量，迫使農民花費大筆資金購買防護網。"
+                  },
+                  {
+                    "id": "S10",
+                    "text": "Meanwhile, native small birds have grown harder to spot as the aggressive invaders take over their tree homes and even attack their eggs.",
+                    "zh": "與此同時，由於具攻擊性的入侵者占據樹上的家甚至攻擊鳥蛋，原生小型鳥類也越來越難見到。"
+                  },
+                  {
+                    "id": "S11",
+                    "text": "The global pet trade, experts note, can blur natural lines between regions, turning cute pets into costly crises.",
+                    "zh": "專家指出，全球寵物貿易可能模糊各地區之間的自然界線，讓可愛寵物演變成代價高昂的危機。"
+                  }
+                ],
+                [
+                  {
+                    "id": "S12",
+                    "text": "Solving the problem reveals the true complexity of city life.",
+                    "zh": "解決這個問題凸顯了城市生態真正的複雜性。"
+                  },
+                  {
+                    "id": "S13",
+                    "text": "Officials acknowledge that spreading poison is out of the question, since public opinion rightly rejects any method that could injure pets or rare native species.",
+                    "zh": "官員承認散布毒藥絕無可能，因為公眾輿論理所當然地拒絕任何可能傷害寵物或稀有原生物種的方法。"
+                  },
+                  {
+                    "id": "S14",
+                    "text": "Instead, skilled researchers and urban botany experts work together to conceive more thoughtful steps: closing open waste boxes, planting native trees, and urging leaders to abolish the sale of alien birds.",
+                    "zh": "相反地，熟練的研究人員與都市植物學專家攜手構思更深思熟慮的做法：關閉開放式垃圾箱、種植原生樹木，並呼籲領導者廢除外來鳥類買賣。"
+                  },
+                  {
+                    "id": "S15",
+                    "text": "In the end, keeping cities welcoming to native species comes down to everyday choices—what we buy, what we throw away, and how carefully we share our green spaces.",
+                    "zh": "歸根究柢，讓城市對原生物種保持友善，終究歸結於日常選擇——我們買什麼、丟什麼，以及我們多麼細心地共享綠地。"
+                  }
+                ]
+              ],
+              "questions": [
+                {
+                  "id": "G2-W2-A1-Q1",
+                  "qType": "🎯 主旨大意題",
+                  "locateTip": "綜覽第 1 段引出主角（common myna）、第 2–3 段成因與危害、第 4 段解方。",
+                  "prompt": "1. What is the passage mainly about?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "How an invasive bird thrived in cities, harmed local ecology, and challenged urban planners.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "B",
+                      "text": "Why South Asian songbirds make the best household pets.",
+                      "trapType": "與原文相反（原文警告寵物貿易引發危機）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "How Israeli farmers increased fruit production with new nets.",
+                      "trapType": "以偏概全（僅為第 3 段局部細節且語意相反）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Why city parks should remove all fruit trees and outdoor cafés.",
+                      "trapType": "過度推論（原文未建議拆咖啡館或砍所有樹）"
+                    }
+                  ],
+                  "answer": "A",
+                  "evidenceSentenceIds": [
+                    "S2",
+                    "S5",
+                    "S14"
+                  ],
+                  "paraphrase": {
+                    "passage": "common myna, an invasive bird... managed to take over / caused damage / conceive more thoughtful steps",
+                    "option": "How an invasive bird thrived in cities, harmed local ecology, and challenged urban planners"
+                  },
+                  "explanation": "全文依序介紹家八哥入侵由來、蓬勃繁衍的兩大特質、對農業與原生鳥的傷害，以及兼顧安全的生態管理對策，(A) 涵蓋最完整。"
+                },
+                {
+                  "id": "G2-W2-A1-Q2",
+                  "qType": "🔎 細節理解題",
+                  "locateTip": "找題幹「flourish / succeed」，直接回第 2 段 S5–S7。",
+                  "prompt": "2. According to paragraph 2, which TWO advantages help common mynas beat native songbirds?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Their small size and quiet morning songs.",
+                      "trapType": "與原文相反（S1 指出叫聲尖銳 screech）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Their broad diet adaptability and strong territorial aggression.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "Their dependence on one single rare kind of tree.",
+                      "trapType": "張冠李戴（依賴單一棲地的是原生鳴禽）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Their habit of migrating away every winter.",
+                      "trapType": "無中生有（原文未提及遷徙）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S5",
+                    "S6",
+                    "S7"
+                  ],
+                  "paraphrase": {
+                    "passage": "remarkable adaptability and fierce aggression / exploit a wide array of food sources / deeply territorial",
+                    "option": "broad diet adaptability and strong territorial aggression"
+                  },
+                  "explanation": "S5 明確點出兩大特質：adaptability（S6 舉例食性極廣）與 aggression（S7 舉例強烈地盤性），對應 (B)。"
+                },
+                {
+                  "id": "G2-W2-A1-Q3",
+                  "qType": "📖 詞義推敲題",
+                  "locateTip": "定位第 3 段 S11 的 blur，讀前後文「global pet trade ... natural borders between continents」。",
+                  "prompt": "3. In paragraph 3, the word 'blur' is closest in meaning to ______.",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "make less clear or erase",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "B",
+                      "text": "strictly protect and guard",
+                      "trapType": "語意相反"
+                    },
+                    {
+                      "key": "C",
+                      "text": "carefully measure on a map",
+                      "trapType": "無關聯想"
+                    },
+                    {
+                      "key": "D",
+                      "text": "completely freeze in winter",
+                      "trapType": "無關聯想"
+                    }
+                  ],
+                  "answer": "A",
+                  "evidenceSentenceIds": [
+                    "S11"
+                  ],
+                  "paraphrase": {
+                    "passage": "global pet trade... continues to blur natural borders between continents",
+                    "option": "make less clear or erase"
+                  },
+                  "explanation": "跨洲寵物貿易把原本隔開各大洲物種的自然界線「弄模糊、打破」（make less clear），導致外來種入侵，故選 (A)。"
+                },
+                {
+                  "id": "G2-W2-A1-Q4",
+                  "qType": "🔎 因果理解題",
+                  "locateTip": "找題幹「poison / rejected」，定位第 4 段 S13。",
+                  "prompt": "4. Why do officials refuse to use poison to remove the invasive birds?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Because common mynas cannot be harmed by poison.",
+                      "trapType": "無中生有（原文未說牠們不怕毒）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Because poison is far more expensive than protective farm nets.",
+                      "trapType": "無中生有（原文未比較毒藥與網子價格）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "Because the public opposes methods that might endanger pets and native animals.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "D",
+                      "text": "Because local farmers want to keep mynas to eat insects.",
+                      "trapType": "與原文相反（農民因水果受害損失慘重）"
+                    }
+                  ],
+                  "answer": "C",
+                  "evidenceSentenceIds": [
+                    "S13"
+                  ],
+                  "paraphrase": {
+                    "passage": "public opinion rightly rejects any method that could harm pets or rare native wildlife",
+                    "option": "the public opposes methods that might endanger pets and native animals"
+                  },
+                  "explanation": "S13 用 since 引出明確原因：公眾輿論反對任何可能危及寵物與稀有原生動物的手段，與 (C) 精準對應。"
+                },
+                {
+                  "id": "G2-W2-A1-Q5",
+                  "qType": "💡 結尾推論題",
+                  "locateTip": "定位最後兩句 S14–S15（thoughtful steps / comes down to human habits）。",
+                  "prompt": "5. Which action would the author most likely support based on the final paragraph?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Releasing unwanted exotic pet birds into local parks.",
+                      "trapType": "與原文相反（這正是入侵主因）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Securing outdoor garbage bins and choosing native plants for city parks.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "Feeding park birds leftover bread to keep them away from farms.",
+                      "trapType": "與原文相反（剩食反而養肥外來種）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Ignoring the problem until native birds adapt on their own.",
+                      "trapType": "與原文相反（作者倡議積極且周全的管理）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S14",
+                    "S15"
+                  ],
+                  "paraphrase": {
+                    "passage": "closing open trash bins, planting native shrubs... comes down to human habits",
+                    "option": "Securing outdoor garbage bins and choosing native plants for city parks"
+                  },
+                  "explanation": "S14 明確列出生物學家與植物學專家推動的周全對策：蓋好垃圾桶（securing garbage bins）與種植原生灌木（choosing native plants），故選 (B)。"
+                }
+              ]
+            },
+            {
+              "id": "G2-W2-A2",
+              "articleNum": 2,
+              "label": "第二篇",
+              "domain": "臺灣城市野生動物",
+              "title": "公園裡的「胖地瓜」：黑冠麻鷺與都市微棲地",
+              "enTitle": "The Motionless Hunter: How Night Herons Made City Parks Their Home",
+              "targetTimeMin": 15,
+              "vocab": [
+                {
+                  "w": "plump",
+                  "pos": "adj.",
+                  "zh": "胖嘟嘟的，圓潤的",
+                  "src": "IVY W1",
+                  "ex": "Passersby smile at the plump brown bird standing quietly on the grass.",
+                  "colloc": "a plump silhouette（圓滾滾的輪廓）"
+                },
+                {
+                  "w": "passerby",
+                  "pos": "n.",
+                  "zh": "路人（複數 passersby）",
+                  "src": "IVY W1",
+                  "ex": "A curious passerby often stops to snap a photo from a few steps away.",
+                  "colloc": "a curious passerby（好奇的路人）"
+                },
+                {
+                  "w": "motionless",
+                  "pos": "adj.",
+                  "zh": "一動也不動的",
+                  "src": "IVY W1",
+                  "ex": "The bird can stand completely motionless for ten full minutes.",
+                  "colloc": "stand motionless（一動不動站立）"
+                },
+                {
+                  "w": "freeze",
+                  "pos": "vi.",
+                  "zh": "僵立，呆住",
+                  "src": "IVY W1 Lv3",
+                  "ex": "When a noisy puppy runs near, the heron will freeze in place.",
+                  "colloc": "freeze in place（原地僵住）"
+                },
+                {
+                  "w": "posture",
+                  "pos": "n.",
+                  "zh": "姿勢",
+                  "src": "IVY W1 Lv6",
+                  "ex": "Its upright posture looks comical, yet it serves a sharp survival purpose.",
+                  "colloc": "an upright posture（直立姿勢）"
+                },
+                {
+                  "w": "upward",
+                  "pos": "adv.",
+                  "zh": "向上地",
+                  "src": "IVY W1 Lv6",
+                  "ex": "It stretches its neck upward so its brown feathers match tree trunks.",
+                  "colloc": "point its bill upward（把喙朝上指）"
+                },
+                {
+                  "w": "sway",
+                  "pos": "vi.",
+                  "zh": "搖擺",
+                  "src": "IVY W1 Lv4",
+                  "ex": "In a gentle breeze, the bird may even sway like a leafy branch.",
+                  "colloc": "sway with the wind（隨風輕搖）"
+                },
+                {
+                  "w": "mottled",
+                  "pos": "adj.",
+                  "zh": "斑駁的，色彩相雜的",
+                  "src": "IVY W1",
+                  "ex": "Mottled brown feathers help the bird vanish against soil and fallen leaves.",
+                  "colloc": "mottled feathers（斑駁羽毛）"
+                },
+                {
+                  "w": "concealment",
+                  "pos": "n.",
+                  "zh": "隱藏，偽裝",
+                  "src": "IVY W1",
+                  "ex": "Careful concealment keeps the heron safe from larger predators.",
+                  "colloc": "natural concealment（天然偽裝）"
+                },
+                {
+                  "w": "detection",
+                  "pos": "n.",
+                  "zh": "發現，察覺",
+                  "src": "IVY W1",
+                  "ex": "Standing still helps the bird avoid detection in busy parks.",
+                  "colloc": "avoid detection（避免被察覺）"
+                },
+                {
+                  "w": "mechanism",
+                  "pos": "n.",
+                  "zh": "機制",
+                  "src": "IVY W1 Lv5",
+                  "ex": "Freezing is not stupidity; it is a smart defense mechanism.",
+                  "colloc": "a defense mechanism（防禦機制）"
+                },
+                {
+                  "w": "misleading",
+                  "pos": "adj.",
+                  "zh": "誤導的，給錯誤印象的",
+                  "src": "IVY W1",
+                  "ex": "Its nickname 'silly bird' is quite misleading.",
+                  "colloc": "a misleading nickname（具誤導性的綽號）"
+                },
+                {
+                  "w": "seemingly",
+                  "pos": "adv.",
+                  "zh": "看似，表面上看來",
+                  "src": "IVY W1",
+                  "ex": "The seemingly sleepy bird is actually listening closely for underground prey.",
+                  "colloc": "seemingly calm（看似平靜）"
+                },
+                {
+                  "w": "forage",
+                  "pos": "vi.",
+                  "zh": "四處搜尋（食物），覓食",
+                  "src": "IVY W1",
+                  "ex": "After rain, herons forage calmly across soft park lawns.",
+                  "colloc": "forage for earthworms（覓食蚯蚓）"
+                },
+                {
+                  "w": "vibration",
+                  "pos": "n.",
+                  "zh": "震動",
+                  "src": "IVY W1 Lv6",
+                  "ex": "Sensitive feet detect the faintest vibration of worms moving in damp soil.",
+                  "colloc": "sense faint vibrations（感應微弱震動）"
+                },
+                {
+                  "w": "lure",
+                  "pos": "vt.",
+                  "zh": "引誘",
+                  "src": "IVY W1 Lv6",
+                  "ex": "Some birds tap the earth to lure hidden prey toward the surface.",
+                  "colloc": "lure hidden prey（引誘隱藏獵物）"
+                },
+                {
+                  "w": "jerk",
+                  "pos": "vt.",
+                  "zh": "（使）猛然一動",
+                  "src": "IVY W1",
+                  "ex": "In one flash, it will jerk its neck forward and pull a worm free.",
+                  "colloc": "jerk its head forward（猛然探頭）"
+                },
+                {
+                  "w": "contraction",
+                  "pos": "n.",
+                  "zh": "收縮",
+                  "src": "IVY W1",
+                  "ex": "Sudden muscle contraction gives the bird lightning-fast strike speed.",
+                  "colloc": "rapid muscle contraction（快速肌肉收縮）"
+                },
+                {
+                  "w": "prey",
+                  "pos": "n.",
+                  "zh": "獵物",
+                  "src": "IVY W1 Lv5",
+                  "ex": "Earthworms and small frogs are its favorite prey.",
+                  "colloc": "capture its prey（捕捉獵物）"
+                },
+                {
+                  "w": "predator",
+                  "pos": "n.",
+                  "zh": "掠食者",
+                  "src": "IVY W1 Lv5",
+                  "ex": "City campuses have far fewer large predators than deep mountain forests.",
+                  "colloc": "escape a predator（躲避掠食者）"
+                },
+                {
+                  "w": "habitat",
+                  "pos": "n.",
+                  "zh": "棲息地",
+                  "src": "IVY W1 Lv5",
+                  "ex": "Taiwan's shaded parks offer an ideal new habitat.",
+                  "colloc": "urban habitat（都市棲地）"
+                },
+                {
+                  "w": "vegetation",
+                  "pos": "n.",
+                  "zh": "植物，草木（總稱）",
+                  "src": "IVY W1 Lv5",
+                  "ex": "Dense vegetation around ponds gives chicks safe shelter.",
+                  "colloc": "dense vegetation（茂密草木）"
+                },
+                {
+                  "w": "dense",
+                  "pos": "adj.",
+                  "zh": "茂密的，稠密的",
+                  "src": "IVY W1 Lv4",
+                  "ex": "Herons once hid only inside dense mountain woods.",
+                  "colloc": "dense forests（茂密森林）"
+                },
+                {
+                  "w": "sparse",
+                  "pos": "adj.",
+                  "zh": "稀疏的，稀少的",
+                  "src": "IVY W1",
+                  "ex": "When park grass turns sparse and dry, earthworms burrow deeper.",
+                  "colloc": "sparse grass（稀疏草地）"
+                },
+                {
+                  "w": "pesticide",
+                  "pos": "n.",
+                  "zh": "農藥，殺蟲劑",
+                  "src": "IVY W1 Lv6",
+                  "ex": "Cutting back on chemical pesticide use lets soil life recover.",
+                  "colloc": "reduce pesticide use（減少農藥使用）"
+                },
+                {
+                  "w": "availability",
+                  "pos": "n.",
+                  "zh": "可得性",
+                  "src": "IVY W1",
+                  "ex": "Steady food availability is a crucial reason the birds moved into towns.",
+                  "colloc": "food availability（食物可得性）"
+                },
+                {
+                  "w": "byproduct",
+                  "pos": "n.",
+                  "zh": "附帶的結果，副產品",
+                  "src": "IVY W1",
+                  "ex": "Seeing herons in school courtyards is a happy byproduct of greener park care.",
+                  "colloc": "a welcome byproduct（令人欣喜的附帶成果）"
+                },
+                {
+                  "w": "courtyard",
+                  "pos": "n.",
+                  "zh": "庭院，中庭",
+                  "src": "IVY W1 Lv6",
+                  "ex": "Students often spot a heron strolling across the quiet school courtyard.",
+                  "colloc": "school courtyard（校園中庭）"
+                },
+                {
+                  "w": "disturb",
+                  "pos": "vt.",
+                  "zh": "打擾，干擾",
+                  "src": "IVY W1 Lv4",
+                  "ex": "Signs remind visitors to enjoy the view without trying to disturb the birds.",
+                  "colloc": "disturb wildlife（干擾野生動物）"
+                },
+                {
+                  "w": "blend into",
+                  "pos": "phr.",
+                  "zh": "融入⋯⋯，與⋯⋯融為一體",
+                  "src": "IVY W1",
+                  "ex": "Its spotted coat lets it blend into tree bark and shadows.",
+                  "colloc": "blend into the background（融入背景）"
+                },
+                {
+                  "w": "contribute to",
+                  "pos": "phr.",
+                  "zh": "促成／導致⋯⋯",
+                  "src": "IVY W1",
+                  "ex": "Reduced pesticides and moist lawns contribute to thriving earthworm populations.",
+                  "colloc": "contribute to a shift（促成轉變）"
+                },
+                {
+                  "w": "all but",
+                  "pos": "phr.",
+                  "zh": "幾乎⋯⋯",
+                  "src": "IVY W1",
+                  "ex": "When it freezes beside a trunk, the bird all but vanishes.",
+                  "colloc": "all but disappear（幾乎消失）"
+                },
+                {
+                  "w": "disappear from view",
+                  "pos": "phr.",
+                  "zh": "消失於視野中",
+                  "src": "IVY W1",
+                  "ex": "With one quiet step behind a bush, the heron can disappear from view.",
+                  "colloc": "disappear from view（從視野中消失）"
+                },
+                {
+                  "w": "discourage ... from",
+                  "pos": "phr.",
+                  "zh": "使……打消……念頭",
+                  "src": "IVY W1",
+                  "ex": "Park rangers discourage tourists from tossing human snacks to wild birds.",
+                  "colloc": "discourage visitors from feeding（勸阻遊客餵食）"
+                },
+                {
+                  "w": "take a liking to",
+                  "pos": "phr.",
+                  "zh": "喜歡上（做）⋯⋯",
+                  "src": "IVY W1",
+                  "ex": "Over the past twenty years, these shy forest birds have taken a liking to Taiwan's city parks.",
+                  "colloc": "take a liking to city campuses（喜歡上城市校園）"
+                }
+              ],
+              "paragraphs": [
+                [
+                  {
+                    "id": "S1",
+                    "text": "Walk across a quiet school courtyard or city park in Taiwan, and you may spot a plump brown bird standing on the green grass like a round sweet potato.",
+                    "zh": "走過臺灣安靜的校園中庭或城市公園，你可能會看到一隻胖嘟嘟的棕色鳥站在綠草地上，活像一顆圓滾滾的地瓜。",
+                    "syntax": "祈使句 Walk..., and you may spot... + 分詞 standing..."
+                  },
+                  {
+                    "id": "S2",
+                    "text": "Because it rarely flies away when a passerby steps close, people happily call this Malayan night heron a 'silly bird.'",
+                    "zh": "因為當路人走近時牠很少飛走，人們便開心地戲稱這隻黑冠麻鷺為「大笨鳥」。"
+                  },
+                  {
+                    "id": "S3",
+                    "text": "Yet researchers point out that this entertaining name is in fact quite misleading.",
+                    "zh": "然而，研究人員指出這個有趣的稱呼其實相當具誤導性。"
+                  },
+                  {
+                    "id": "S4",
+                    "text": "What looks like slow confusion is really a finely built defense mechanism.",
+                    "zh": "看起來像緩慢困惑的舉動，其實是一套精巧建立的防禦機制。",
+                    "syntax": "What looks like...（主詞子句）+ is really + a finely built defense mechanism"
+                  }
+                ],
+                [
+                  {
+                    "id": "S5",
+                    "text": "When a noisy puppy or curious runner approaches, the heron does not run in fear; instead, it will freeze in place, stretch its neck upward, and stay completely motionless.",
+                    "zh": "當吵鬧的小狗或好奇的跑者靠近時，黑冠麻鷺不會驚慌逃跑；相反地，牠會原地僵立、將脖子向上伸直，並保持完全不動。"
+                  },
+                  {
+                    "id": "S6",
+                    "text": "With mottled brown wings that fit tree trunks and fallen leaves, this stiff posture allows the bird to blend into dense vegetation and all but disappear from view.",
+                    "zh": "憑藉與樹幹和落葉相襯的斑駁棕色羽翼，這種僵直姿勢讓牠融入茂密草木，幾乎從視野中消失。",
+                    "syntax": "With 附帶狀況片語 + allows the bird to blend into... and all but disappear..."
+                  },
+                  {
+                    "id": "S7",
+                    "text": "If a soft wind blows, the bird may even sway lightly from side to side like a moving tree, escaping detection by any larger predator.",
+                    "zh": "如果微風吹過，牠甚至可能像晃動的樹木般輕輕左右搖擺，藉此躲避任何大型掠食者的察覺。"
+                  },
+                  {
+                    "id": "S8",
+                    "text": "In deep woods, such quiet concealment saves far more power than sudden flying.",
+                    "zh": "在深林中，這種安靜的偽裝比突然起飛省下多得多的體力。"
+                  }
+                ],
+                [
+                  {
+                    "id": "S9",
+                    "text": "Once the bird feels safe, its seemingly sleepy pose turns into skilled food searching.",
+                    "zh": "一旦這隻鳥感到安全，牠看似昏昏欲睡的姿態就會轉變為老練的覓食。"
+                  },
+                  {
+                    "id": "S10",
+                    "text": "As it begins to forage slowly over soft soil, it steps lightly and waits to sense the smallest underground vibration made by hidden prey.",
+                    "zh": "當牠開始在鬆軟土壤上緩慢覓食時，牠放輕腳步，靜待感應藏在地下的獵物發出的最微弱震動。"
+                  },
+                  {
+                    "id": "S11",
+                    "text": "Sometimes it even hits the earth softly to lure earthworms toward the top.",
+                    "zh": "有時牠甚至會輕踩地面，把蚯蚓引誘到地表。"
+                  },
+                  {
+                    "id": "S12",
+                    "text": "Then, driven by sudden neck-muscle contraction, it will jerk its head out in a second and pull a long earthworm free—showing calm focus and precision that leave park visitors surprised.",
+                    "zh": "接著，靠著頸部肌肉的瞬間收縮，牠會在一秒內猛然探頭並拉出一條長蚯蚓——展現出的冷靜專注與精準度讓公園遊客驚訝不已。",
+                    "syntax": "分詞構句 driven by... + 主要子句 it will jerk... and pull... — showing..."
+                  }
+                ],
+                [
+                  {
+                    "id": "S13",
+                    "text": "Why have these quiet forest birds taken a liking to busy city sites over this particular period of twenty years?",
+                    "zh": "為什麼這些安靜的森林鳥在過去這二十年間，突然喜歡上了繁忙的城市地點？"
+                  },
+                  {
+                    "id": "S14",
+                    "text": "Researchers explain that two crucial reasons contribute to this habitat shift: safer places with fewer natural predators, and strong food availability.",
+                    "zh": "研究人員解釋，兩大關鍵原因促成了這場棲地轉變：天敵較少的安全場所，以及穩定的食物可得性。"
+                  },
+                  {
+                    "id": "S15",
+                    "text": "Except for sparse, dry grass treated with heavy poison, many Taiwanese cities have cut pesticide use, creating rich earthworm beds as a welcome byproduct of clean park care.",
+                    "zh": "除了噴灑大量藥劑的稀疏乾草之外，許多臺灣城市已減少農藥使用，在潔淨的公園管理下，意外孕育出豐富的蚯蚓溫床。",
+                    "syntax": "Except for...（除了…之外）+ 主句 cities have cut..., creating... (分詞表附帶結果)"
+                  },
+                  {
+                    "id": "S16",
+                    "text": "Park staff still discourage visitors from running after or trying to disturb the herons; if people find a way to leave a polite space, these special birds will flourish right beside us.",
+                    "zh": "公園人員仍勸阻遊客追趕或試圖干擾黑冠麻鷺；只要人們想出辦法保留禮貌的空間，這些特別的鳥類就會在我們身旁蓬勃成長。"
+                  }
+                ]
+              ],
+              "questions": [
+                {
+                  "id": "G2-W2-A2-Q1",
+                  "qType": "🔎 細節破題題",
+                  "locateTip": "找題幹「silly bird / misleading」，回第 1 段 S2–S4 與第 2 段 S5–S8。",
+                  "prompt": "1. Why do biologists say the nickname 'silly bird' is misleading?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Because the heron actually flies faster than almost any other park bird.",
+                      "trapType": "無中生有（原文強調靜止偽裝而非飛最快）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Because standing frozen is an energy-saving defense mechanism, not foolishness.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "Because the bird only appears at midnight when passersby cannot see it.",
+                      "trapType": "與原文相反（S1–S2 指出路人在公園常近距離見到）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Because it loudly chases puppies away from school courtyards.",
+                      "trapType": "與原文相反（遇到小狗時是原地僵立不動）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S3",
+                    "S4",
+                    "S8"
+                  ],
+                  "paraphrase": {
+                    "passage": "What looks like clumsy hesitation is in fact a finely tuned defense mechanism / such quiet concealment saves far more energy",
+                    "option": "standing frozen is an energy-saving defense mechanism, not foolishness"
+                  },
+                  "explanation": "S4 明確指出看似笨拙的靜止其實是精細的防禦機制（defense mechanism），S8 更補充這比慌亂起飛更省能量，故選 (B)。"
+                },
+                {
+                  "id": "G2-W2-A2-Q2",
+                  "qType": "🔎 行為細節題",
+                  "locateTip": "找題幹「sway / breeze」，定位第 2 段 S6–S7。",
+                  "prompt": "2. Why might a Malayan night heron sway gently from side to side?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "To warn other herons away from its territory.",
+                      "trapType": "張冠李戴（這是前一篇家八哥的領域行為）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "To mimic a moving tree branch and stay hidden from predators.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "To shake water off its mottled feathers after rain.",
+                      "trapType": "無中生有（原文未提及）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "To entertain passersby who stop to take photos.",
+                      "trapType": "過度解讀（並不是為了取悅路人）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S7"
+                  ],
+                  "paraphrase": {
+                    "passage": "sway gently from side to side like a branch, avoiding detection by any larger predator",
+                    "option": "mimic a moving tree branch and stay hidden from predators"
+                  },
+                  "explanation": "S7 直接說明輕輕搖擺是像樹枝一樣（like a branch），目的是躲避大型掠食者察覺（avoiding detection），對應 (B)。"
+                },
+                {
+                  "id": "G2-W2-A2-Q3",
+                  "qType": "🔎 過程順序題",
+                  "locateTip": "找題幹「hunt / earthworms」，定位第 3 段 S10–S12。",
+                  "prompt": "3. How does the heron locate and catch earthworms according to paragraph 3?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "It digs deep holes with its feet until it sees worms.",
+                      "trapType": "與原文不符（牠是輕踩感應震動，而非用腳挖洞）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "It senses tiny underground vibrations, sometimes taps the soil, and strikes swiftly with its neck.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "It drops bread crumbs on the grass to attract prey.",
+                      "trapType": "無中生有（原文未提）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "It hunts in large aggressive flocks across dry lawns.",
+                      "trapType": "與原文相反（牠獨自安靜在潮濕土壤覓食）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S10",
+                    "S11",
+                    "S12"
+                  ],
+                  "paraphrase": {
+                    "passage": "sense the tiniest underground vibration... taps the earth softly to lure earthworms... jerk its head forward in a flash",
+                    "option": "senses tiny underground vibrations, sometimes taps the soil, and strikes swiftly with its neck"
+                  },
+                  "explanation": "S10–S12 完整描述三步驟：感應地下微弱震動 → 偶爾輕踩地面引誘蚯蚓 → 頸肌瞬間收縮猛然探頭拉出蚯蚓，對應 (B)。"
+                },
+                {
+                  "id": "G2-W2-A2-Q4",
+                  "qType": "💡 因果推論題",
+                  "locateTip": "找題幹「pesticide / city parks」，定位第 4 段 S14–S15。",
+                  "prompt": "4. According to paragraph 4, how has reducing pesticide use in Taiwanese cities affected night herons?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "It drove the herons back into deep mountain forests.",
+                      "trapType": "與原文相反（是吸引牠們進城）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "It made park grass too sparse and dry for birds to hide.",
+                      "trapType": "因果顛倒（減少農藥反而讓土壤生態豐富）"
+                    },
+                    {
+                      "key": "C",
+                      "text": "It accidentally created rich earthworm habitats that supply steady food for the birds.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "D",
+                      "text": "It increased the number of large natural predators in schools.",
+                      "trapType": "與原文相反（S14 明說都市天敵較少）"
+                    }
+                  ],
+                  "answer": "C",
+                  "evidenceSentenceIds": [
+                    "S14",
+                    "S15"
+                  ],
+                  "paraphrase": {
+                    "passage": "steady food availability / cut pesticide use, creating rich earthworm beds as a welcome byproduct",
+                    "option": "accidentally created rich earthworm habitats that supply steady food for the birds"
+                  },
+                  "explanation": "S15 說減少農藥帶來令人欣喜的附帶結果（byproduct ＝ accidentally created）：孕育出豐富的蚯蚓溫床，提供 S14 所說的穩定食物可得性，故選 (C)。"
+                },
+                {
+                  "id": "G2-W2-A2-Q5",
+                  "qType": "📖 詞義與主旨建議題",
+                  "locateTip": "看最後一句 S16，抓「discourage ... from」與「keep a respectful distance」。",
+                  "prompt": "5. What message does the author leave readers with in the final sentence?",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "Visitors should get as close as possible to test whether the bird freezes.",
+                      "trapType": "與原文相反（S16 勸阻干擾與追逐）"
+                    },
+                    {
+                      "key": "B",
+                      "text": "Humans and urban wildlife can share parks peacefully if people respect the birds' space.",
+                      "trapType": ""
+                    },
+                    {
+                      "key": "C",
+                      "text": "City parks should fence off all lawns so passersby cannot enter.",
+                      "trapType": "極端推論（原文只要求保持尊重距離）"
+                    },
+                    {
+                      "key": "D",
+                      "text": "Guides should capture night herons and return them to mountain woods.",
+                      "trapType": "無中生有（原文歡迎牠們在城市共存）"
+                    }
+                  ],
+                  "answer": "B",
+                  "evidenceSentenceIds": [
+                    "S16"
+                  ],
+                  "paraphrase": {
+                    "passage": "if humans find a way to keep a respectful distance, these charming hunters will continue to thrive right beside us",
+                    "option": "Humans and urban wildlife can share parks peacefully if people respect the birds' space"
+                  },
+                  "explanation": "S16 呼籲人們不追逐、不干擾，保持尊重的距離（keep a respectful distance），就能與這些城市獵手和平共處，與 (B) 完全契合。"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "G2-M03",
           "num": 3,
-          "week": 1,
-          "dayTag": "歷史瘟疫 × 商業設計",
-          "title": "第 3 回｜從黑死病看社會韌性 × IKEA 平板包裝的供應鏈革命",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 3,
+          "dayTag": "氣候變遷與水運 × 環境永續與消費史",
+          "title": "第 3 週｜當多瑙河見底 × 瓶裝水時代的代價",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2026-12-18 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M04",
           "num": 4,
-          "week": 2,
-          "dayTag": "科技安全 × 勞動經濟",
-          "title": "第 4 回｜鋰電池與 AI 假圖的雙重風險 × 現代職場性別結構轉變",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 4,
+          "dayTag": "AI 科技與媒體識讀 × 數位心理與專注力",
+          "title": "第 4 週｜行動電源危機與 AI 假圖 × 如果我們不再擁有專注力",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2026-12-21 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M05",
           "num": 5,
-          "week": 2,
-          "dayTag": "失敗心理 × 跨國追思",
-          "title": "第 5 回｜從失敗博物館看創新思維 × 菲律賓墓園裡的 Undas 團圓節",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 5,
+          "dayTag": "勞動經濟與職場 × 商業策略與空間設計",
+          "title": "第 5 週｜職場版圖翻轉 × 平板包裝與迷宮動線",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2026-12-23 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M06",
           "num": 6,
-          "week": 2,
-          "dayTag": "電影配樂 × 物理遊戲",
-          "title": "第 6 回｜聲音與節奏如何操控銀幕情緒 × 疊疊樂背後的力學秘密",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 6,
+          "dayTag": "東方藝術與美學 × 品牌行銷與聽覺心理",
+          "title": "第 6 週｜筆墨裡的氣韻 × 三秒記住一個品牌",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2026-12-25 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M07",
           "num": 7,
-          "week": 3,
-          "dayTag": "交通政策 × 藝術工藝",
-          "title": "第 7 回｜高鐵與捷運如何重塑通勤文化 × 皇室彩蛋的極致工藝",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 7,
+          "dayTag": "飲食文化與感官科學 × 學習科學與文具設計",
+          "title": "第 7 週｜不只是彈牙 × 手寫筆記為什麼更有效？文具設計與大腦記憶力",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2026-12-28 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M08",
           "num": 8,
-          "week": 3,
-          "dayTag": "生物年齡 × 極端乾旱",
-          "title": "第 8 回｜身分證年齡不等於生理年齡 × 長期乾旱如何衝擊全球航運",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 8,
+          "dayTag": "地理製圖與智慧財產 × 海洋史與視覺科學",
+          "title": "第 8 週｜地圖上的「幽靈街道」 × 海盜真的獨眼嗎？眼罩背後的暗視覺科學假說",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2026-12-30 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M09",
           "num": 9,
-          "week": 3,
-          "dayTag": "舞台焦慮 × 志工意義",
-          "title": "第 9 回｜專業演講者如何馴服恐懼荷爾蒙 × 退休後重尋人生價值",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 9,
+          "dayTag": "結構力學與桌遊 × 玩具史與旋轉力學",
+          "title": "第 9 週｜抽出一塊積木的物理學 × 從傳統木陀螺到戰鬥陀螺",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2027-01-01 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M10",
           "num": 10,
-          "week": 4,
-          "dayTag": "神經科學 × 飲食永續",
-          "title": "第 10 回｜大腦如何儲存情緒記憶 × 實驗室培養肉的倫理與未來",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 10,
+          "dayTag": "皇室工藝與拍賣文化 × 商業投資與英文慣用語",
+          "title": "第 10 週｜法貝熱冬日彩蛋 × 股市「暴跌」與「苦藥丸」",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2027-01-04 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M11",
           "num": 11,
-          "week": 4,
-          "dayTag": "城市微氣候 × 媒體識讀",
-          "title": "第 11 回｜垂直森林能幫都市降溫嗎 × 假新聞為何比真相傳得更快",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 11,
+          "dayTag": "影視戲劇與藝文頒獎 × 沙漠農業與極端環境",
+          "title": "第 11 週｜從喜劇獨白到紀錄片提名 × 荒漠裡的綠洲科技",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2027-01-06 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M12",
           "num": 12,
-          "week": 4,
-          "dayTag": "語言演化 × 醫療科技",
-          "title": "第 12 回｜瀕危語言裡藏著哪些生態智慧 × 穿戴裝置如何提早預警疾病",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 12,
+          "dayTag": "人際心理與品格修養 × 法律制度與公民參與",
+          "title": "第 12 週｜謙遜還是傲慢？團隊合作裡決定信任的關鍵特質 × 從選票到法庭",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2027-01-08 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M13",
           "num": 13,
-          "week": 5,
-          "dayTag": "行為經濟 × 海洋能源",
-          "title": "第 13 回｜為何我們總為免費贈品多花錢 × 潮汐發電的機遇與瓶頸",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 13,
+          "dayTag": "現代建築與城市交通 × 海洋科學與太空探測",
+          "title": "第 13 週｜通勤族的未來城市 × 從深海生物到星際電報",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2027-01-11 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M14",
           "num": 14,
-          "week": 5,
-          "dayTag": "太空農業 × 建築聲學",
-          "title": "第 14 回｜在月球土壤裡種蔬菜的挑戰 × 音樂廳設計的聲波魔法",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 14,
+          "dayTag": "歷史文明與考古發現 × 科學方法與數據思維",
+          "title": "第 14 週｜古董盔甲與千年遺產 × 相關不等於因果",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2027-01-13 18:00"
+            "unlockAt": ""
           }
         },
         {
           "id": "G2-M15",
           "num": 15,
-          "week": 5,
-          "dayTag": "全球公衛 × 考前總驗收",
-          "title": "第 15 回｜跨國合作如何防堵下一次危機 × 高二三段學測高頻字終極挑戰",
-          "scope": "高二第三次段考全範圍打散（B3 L7–9・IVY 461・7000單 3+10・補充教材）｜80%+ 範圍詞覆蓋",
+          "week": 15,
+          "dayTag": "日常生活與消費心理 × 生涯探索與長跑心態",
+          "title": "第 15 週｜結帳前的五秒鐘 × 給高二生的航行指南",
+          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
           "questionTypes": [
-            "讀前單字驗收",
-            "文意選填（10格）",
-            "閱讀測驗（4題）"
+            "第一篇：背字→5題閱測→檢討",
+            "第二篇：背字→5題閱測→檢討"
           ],
           "ready": false,
+          "mode": "dual-reading-v2",
           "defaultRelease": {
             "mode": "locked",
-            "unlockAt": "2027-01-15 18:00"
+            "unlockAt": ""
           }
         }
       ],
