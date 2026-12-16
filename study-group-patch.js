@@ -1,6 +1,6 @@
 (function () {
   // === 老師部署 Google Apps Script 後，把「網頁應用程式 /exec 網址」貼在下方引號內，push 後全班 28 人即可自動雲端同步 ===
-  var CONFIG_GAS_URL = '';
+  var CONFIG_GAS_URL = 'https://script.google.com/macros/s/AKfycbyA2U7SUqvDfIJojd65hjVh086A-ufu6QVY0oeqq0Rnyd2XCKxXNQgufpvYkzCRM3VyLw/exec';
   var DEFAULT_TEACHER_PIN = '1153';
 
   var LOCAL_STATE_KEY = 'kmz-sail-demo-state-v1';
