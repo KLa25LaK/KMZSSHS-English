@@ -243,7 +243,7 @@ function doGet(e) {
 
 function doPost(e) {
   var lock = LockService.getScriptLock();
-  lock.waitLock(15000);
+  lock.waitLock(25000);
   try {
     var body = JSON.parse((e && e.postData && e.postData.contents) || '{}');
     var action = body.action || '';
@@ -279,10 +279,22 @@ function doPost(e) {
 
     if (action === 'saveProgress') {
       setupSheets();
+      var gradeKey = normalizeGrade(body.grade);
+      // 安全鎖：每次寫入進度都必須重新驗證該學生的 4 碼密碼，防止偽造請求冒名寫入
+      var rosterCheck = readRoster(gradeKey, true);
+      var verifiedStu = null;
+      for (var cIdx = 0; cIdx < rosterCheck.length; cIdx++) {
+        if (rosterCheck[cIdx].id === String(body.studentId || '').trim()) {
+          verifiedStu = rosterCheck[cIdx];
+          break;
+        }
+      }
+      if (!verifiedStu || String(verifiedStu.pin) !== String(body.pin || '').trim()) {
+        return jsonOut({ ok: false, error: '學生身分驗證失敗，請重新登入後再存檔。' });
+      }
       var sh = getSS().getSheetByName(SHEET_RECORDS);
       var rows = sh.getDataRange().getValues();
       var term = String(body.term || DEFAULT_TERM).trim();
-      var gradeKey = normalizeGrade(body.grade);
       var targetRow = -1;
       var prev = {
         reviewDone: false, reviewMin: 0, reviewAccuracy: 0,

@@ -455,13 +455,21 @@
   }
 
   // === Unified API (Cloud Google Apps Script OR Local Demo) ===
-  function gasPost(payload) {
+  function gasPost(payload, attempt) {
     var url = getGasUrl();
+    var n = attempt || 0;
     return fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(payload)
-    }).then(function (r) { return r.json(); });
+    }).then(function (r) { return r.json(); }).catch(function (err) {
+      if (n < 1) {
+        return new Promise(function (resolve) { setTimeout(resolve, 1200); }).then(function () {
+          return gasPost(payload, n + 1);
+        });
+      }
+      throw err;
+    });
   }
 
   function gasGet(params) {
@@ -535,6 +543,7 @@
         grade: student.grade,
         studentId: student.id,
         studentName: student.name,
+        pin: String(student.pin || '').trim(),
         missionId: missionId,
         patch: patch
       });
@@ -711,7 +720,7 @@
     var gradeInfo = DATA.grades[grade];
     view.body.replaceChildren();
     var card = el('div', 'kmzSGCard');
-    card.appendChild(el('h3', '', gradeInfo.label + '（14 人專屬任務區）'));
+    card.appendChild(el('h3', '', gradeInfo.label + '（專屬任務區）'));
     card.appendChild(el('p', 'kmzSGMuted', gradeInfo.examScope));
 
     if (!isCloudMode()) {
@@ -785,6 +794,7 @@
 
   // === Student 15-Mission Map ===
   function showMissionMap(student, releases, records, pin) {
+    if (pin) student.pin = pin;
     var gradeInfo = DATA.grades[student.grade];
     openSGWindow('英文啟航計劃・' + (gradeInfo.icon || '') + ' ' + gradeInfo.label + '｜' + student.name, function (view) {
       var switchBtn = el('button', 'kmzSGSubBtn', '切換學生');
@@ -2074,9 +2084,9 @@
   function renderAdminDashboard(pin, grade, activeTab, stateData) {
     var gradeInfo = DATA.grades[grade];
     openSGWindow('英文啟航計劃・教師後台｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
-      var g1Btn = el('button', 'kmzSGSubBtn' + (grade === 'g1' ? ' isOn' : ''), '⛵ 高一起航(14人)');
-      var g2Btn = el('button', 'kmzSGSubBtn' + (grade === 'g2' ? ' isOn' : ''), '🌊 高二破浪(14人)');
-      var g3Btn = el('button', 'kmzSGSubBtn' + (grade === 'g3' ? ' isOn' : ''), '🏝️ 高三登岸(14人)');
+      var g1Btn = el('button', 'kmzSGSubBtn' + (grade === 'g1' ? ' isOn' : ''), '⛵ 高一起航');
+      var g2Btn = el('button', 'kmzSGSubBtn' + (grade === 'g2' ? ' isOn' : ''), '🌊 高二破浪');
+      var g3Btn = el('button', 'kmzSGSubBtn' + (grade === 'g3' ? ' isOn' : ''), '🏝️ 高三登岸');
       var refBtn = el('button', 'kmzSGSubBtn', '🔄 重新同步');
       g1Btn.type = g2Btn.type = g3Btn.type = refBtn.type = 'button';
 
@@ -2093,7 +2103,7 @@
 
       var tabs = el('div', 'kmzSGAdminTabs');
       [
-        { id: 'matrix', label: '📊 14×15 進度總表' },
+        { id: 'matrix', label: '📊 全組進度總表' },
         { id: 'analytics', label: '🔥 錯題・不熟字・講評' },
         { id: 'release', label: '🔓 任務開放控制' },
         { id: 'sheets', label: '☁️ Google 試算表連線' }
@@ -2168,7 +2178,7 @@
       var table = el('table', 'kmzSGMatrix');
       var thead = document.createElement('thead');
       var hr = document.createElement('tr');
-      hr.appendChild(el('th', 'isSticky', '學生（14人）'));
+      hr.appendChild(el('th', 'isSticky', '學生（共 ' + roster.length + ' 人）'));
       cols.forEach(function (m) {
         var open = isMissionOpen(m, releases[m.id]).open;
         hr.appendChild(el('th', '', '第' + m.num + '回 ' + (open ? '🔓' : '🔒')));
@@ -2317,7 +2327,7 @@
       copyBtn.addEventListener('click', function () {
         var lines = [
           '【' + gradeInfo.label + '｜' + m.title + ' 講評重點】',
-          '✅ 本回已交卷：' + recs.length + ' / 14 人',
+          '✅ 本回已交卷：' + recs.length + ' / ' + ((stateData.roster && stateData.roster.length) || 14) + ' 人',
           ''
         ];
         top3.forEach(function (qid, i) {
@@ -2583,8 +2593,8 @@
 
     var folders = el('div', 'kmzSailFolders');
     [
-      { grade: 'g1', icon: '⛵', title: '高一起航', sub: '同步 115上 第三次段考・14人・15回', cls: 'isG1' },
-      { grade: 'g2', icon: '🌊', title: '高二破浪', sub: '同步 115上 第三次段考・14人・15回', cls: 'isG2' },
+      { grade: 'g1', icon: '⛵', title: '高一起航', sub: '同步 115上 第三次段考・15回實戰', cls: 'isG1' },
+      { grade: 'g2', icon: '🌊', title: '高二破浪', sub: '同步 115上 第三次段考・15回實戰', cls: 'isG2' },
       { grade: 'g3', icon: '🏝️', title: '高三登岸', sub: '學測衝刺航道・預留啟用', cls: 'isG3' }
     ].forEach(function (f) {
       var btn = el('button', 'kmzSailFolderBtn ' + f.cls);
