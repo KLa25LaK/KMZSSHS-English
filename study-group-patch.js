@@ -7,6 +7,12 @@
   var LOCAL_URL_KEY = 'kmz-sg-gas-url-v1';
   var SESSION_STUDENT_KEY = 'kmz-sail-student-session-v1';
   var WRONG_BOOK_KEY = 'kmz-exam3-wrongs-v1';
+  var CUSTOM_FOLDERS_KEY = 'customVocabularyFolders';
+  var CUSTOM_WORDS_KEY = 'customVocabularySavedWords';
+  var CUSTOM_PHRASES_KEY = 'customVocabularySavedPhrases';
+  var SAIL_FOLDER_PREF_KEY = 'kmz-sail-custom-folder-v1';
+  var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
+  var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
   var activeTimer = null;
@@ -163,6 +169,270 @@
       var found = byWord[String(tag || '').toLowerCase()];
       if (found) addWordObjToWrongBook(setLabel, found);
     });
+  }
+
+  // === Native「自訂單字區」直接串接橋接層 ===
+  function readJsonArray(key) {
+    try {
+      var parsed = JSON.parse(localStorage.getItem(key) || '[]');
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) { return []; }
+  }
+
+  function hydrateExtraGloss() {
+    var gloss = window.__KMZ_GLOSS;
+    if (!gloss || typeof gloss !== 'object') return;
+    try {
+      var extra = JSON.parse(localStorage.getItem(SAIL_EXTRA_GLOSS_KEY) || '{}');
+      if (extra && typeof extra === 'object') {
+        Object.keys(extra).forEach(function (k) {
+          if (!gloss[k] && extra[k] && extra[k].word) gloss[k] = extra[k];
+        });
+      }
+    } catch (e) {}
+  }
+
+  function registerVocabObjIntoGloss(wordObj, persistCache) {
+    if (!wordObj || !wordObj.w) return String(wordObj && wordObj.w || '').trim();
+    var raw = String(wordObj.w).trim();
+    var key = raw.toLowerCase();
+    var gloss = window.__KMZ_GLOSS;
+    if (gloss && typeof gloss === 'object') {
+      if (gloss[raw] && gloss[raw].word) return gloss[raw].word;
+      if (gloss[key] && gloss[key].word) return gloss[key].word;
+      if (!/\s/.test(raw)) {
+        var posClean = String(wordObj.pos || '').replace(/\.$/, '');
+        var meanings = String(wordObj.zh || '').split(/[；;]/).map(function (s) { return s.trim(); }).filter(Boolean);
+        var entry = {
+          word: raw,
+          level: 0,
+          ipa: '',
+          pos: wordObj.pos || '',
+          meanings: meanings.length ? meanings : [wordObj.zh || ''],
+          example: wordObj.ex ? { pos: posClean, en: wordObj.ex, zh: wordObj.zh || '' } : undefined,
+          examples: wordObj.ex ? [{ pos: posClean, en: wordObj.ex, zh: wordObj.zh || '' }] : []
+        };
+        gloss[key] = entry;
+        if (persistCache) {
+          try {
+            var cache = JSON.parse(localStorage.getItem(SAIL_EXTRA_GLOSS_KEY) || '{}');
+            if (!cache || typeof cache !== 'object') cache = {};
+            cache[key] = entry;
+            localStorage.setItem(SAIL_EXTRA_GLOSS_KEY, JSON.stringify(cache));
+          } catch (e) {}
+        }
+      }
+    }
+    return raw;
+  }
+
+  function registerDataVocabIntoGloss(data) {
+    hydrateExtraGloss();
+    if (!data || !data.grades || !window.__KMZ_GLOSS) return;
+    Object.keys(data.grades).forEach(function (gKey) {
+      var g = data.grades[gKey];
+      ((g && g.missions) || []).forEach(function (m) {
+        ((m.review && m.review.vocab) || []).forEach(function (v) {
+          registerVocabObjIntoGloss(v, false);
+        });
+      });
+    });
+  }
+
+  function getCustomFolders() {
+    return readJsonArray(CUSTOM_FOLDERS_KEY).filter(function (f) { return typeof f === 'string' && f.trim(); });
+  }
+
+  function getSelectedSailFolder() {
+    var pref = '';
+    try { pref = (localStorage.getItem(SAIL_FOLDER_PREF_KEY) || '').trim(); } catch (e) {}
+    return (pref || DEFAULT_SAIL_FOLDER).slice(0, 18);
+  }
+
+  function setSelectedSailFolder(name) {
+    var clean = String(name || DEFAULT_SAIL_FOLDER).trim().slice(0, 18) || DEFAULT_SAIL_FOLDER;
+    try { localStorage.setItem(SAIL_FOLDER_PREF_KEY, clean); } catch (e) {}
+    return clean;
+  }
+
+  function ensureCustomFolder(folderName) {
+    var target = String(folderName || getSelectedSailFolder()).trim().slice(0, 18) || DEFAULT_SAIL_FOLDER;
+    var folders = getCustomFolders();
+    if (folders.indexOf(target) !== -1) return { ok: true, folder: target, full: false };
+    if (folders.length >= 21) {
+      return { ok: false, folder: folders[0] || target, full: true };
+    }
+    folders.push(target);
+    try {
+      localStorage.setItem(CUSTOM_FOLDERS_KEY, JSON.stringify(folders));
+      window.dispatchEvent(new Event('custom-folders-updated'));
+    } catch (e) {}
+    return { ok: true, folder: target, full: false };
+  }
+
+  function getCustomFolderCount(folderName) {
+    var target = folderName || getSelectedSailFolder();
+    var wCount = readJsonArray(CUSTOM_WORDS_KEY).filter(function (it) { return it && it.folder === target; }).length;
+    var pCount = readJsonArray(CUSTOM_PHRASES_KEY).filter(function (it) { return it && it.folder === target; }).length;
+    return wCount + pCount;
+  }
+
+  function getStarredInCustomMap(folderName) {
+    var map = {};
+    readJsonArray(CUSTOM_WORDS_KEY).forEach(function (it) {
+      if (!it || !it.word) return;
+      if (folderName && it.folder !== folderName) return;
+      map[String(it.word).toLowerCase()] = it.folder || true;
+    });
+    readJsonArray(CUSTOM_PHRASES_KEY).forEach(function (it) {
+      if (!it || !it.phrase) return;
+      if (folderName && it.folder !== folderName) return;
+      map[String(it.phrase).toLowerCase()] = it.folder || true;
+    });
+    return map;
+  }
+
+  function isWordStarredInCustom(wordStr, folderName) {
+    var key = String(wordStr || '').trim().toLowerCase();
+    if (!key) return false;
+    return !!getStarredInCustomMap(folderName)[key];
+  }
+
+  function saveToCustomFolder(wordObj, folderName, setLabel) {
+    if (!wordObj || !wordObj.w) return { ok: false };
+    var raw = String(wordObj.w).trim();
+    if (!raw) return { ok: false };
+    var target = String(folderName || getSelectedSailFolder()).trim().slice(0, 18) || DEFAULT_SAIL_FOLDER;
+    var folderRes = ensureCustomFolder(target);
+    var actualFolder = folderRes.folder;
+    addWordObjToWrongBook(setLabel || actualFolder, wordObj);
+
+    if (/\s/.test(raw)) {
+      var phrases = readJsonArray(CUSTOM_PHRASES_KEY);
+      var existsP = phrases.some(function (it) {
+        return it && String(it.phrase || '').toLowerCase() === raw.toLowerCase() && it.folder === actualFolder;
+      });
+      if (!existsP) {
+        phrases.push({ phrase: raw, folder: actualFolder });
+        try {
+          localStorage.setItem(CUSTOM_PHRASES_KEY, JSON.stringify(phrases));
+          window.dispatchEvent(new Event('custom-saved-phrases-updated'));
+        } catch (e) {}
+      }
+    } else {
+      var canonical = registerVocabObjIntoGloss(wordObj, true);
+      var words = readJsonArray(CUSTOM_WORDS_KEY);
+      var existsW = words.some(function (it) {
+        return it && String(it.word || '').toLowerCase() === canonical.toLowerCase() && it.folder === actualFolder;
+      });
+      if (!existsW) {
+        words.push({ word: canonical, folder: actualFolder });
+        try {
+          localStorage.setItem(CUSTOM_WORDS_KEY, JSON.stringify(words));
+          window.dispatchEvent(new Event('custom-saved-words-updated'));
+        } catch (e) {}
+      }
+    }
+    return { ok: true, folder: actualFolder, full: folderRes.full };
+  }
+
+  function removeFromCustomFolder(wordStr, folderName) {
+    var raw = String(wordStr || '').trim();
+    if (!raw) return;
+    var key = raw.toLowerCase();
+    var target = folderName || getSelectedSailFolder();
+    if (/\s/.test(raw)) {
+      var phrases = readJsonArray(CUSTOM_PHRASES_KEY);
+      var nextP = phrases.filter(function (it) {
+        if (!it) return false;
+        return !(String(it.phrase || '').toLowerCase() === key && (!target || it.folder === target));
+      });
+      if (nextP.length !== phrases.length) {
+        try {
+          localStorage.setItem(CUSTOM_PHRASES_KEY, JSON.stringify(nextP));
+          window.dispatchEvent(new Event('custom-saved-phrases-updated'));
+        } catch (e) {}
+      }
+    } else {
+      var words = readJsonArray(CUSTOM_WORDS_KEY);
+      var nextW = words.filter(function (it) {
+        if (!it) return false;
+        return !(String(it.word || '').toLowerCase() === key && (!target || it.folder === target));
+      });
+      if (nextW.length !== words.length) {
+        try {
+          localStorage.setItem(CUSTOM_WORDS_KEY, JSON.stringify(nextW));
+          window.dispatchEvent(new Event('custom-saved-words-updated'));
+        } catch (e) {}
+      }
+    }
+  }
+
+  function jumpToCustomFolder(folderName) {
+    var target = folderName || getSelectedSailFolder();
+    ensureCustomFolder(target);
+    closeSGWindow();
+    window.setTimeout(function () {
+      var panel = document.querySelector('.customPanel.indexPanel');
+      if (panel) {
+        var btns = panel.querySelectorAll('.customHomeFolderButton');
+        for (var i = 0; i < btns.length; i++) {
+          if (btns[i].getAttribute('title') === target || btns[i].textContent.trim() === target) {
+            btns[i].click();
+            return;
+          }
+        }
+        panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }, 90);
+  }
+
+  function buildSailFolderBar(onFolderChanged) {
+    var bar = el('div', 'kmzSGFolderBar');
+    var left = el('div', 'kmzSGFolderBarLeft');
+    var label = el('span', 'kmzSGFolderBarLabel', '⭐ 星星同步資料夾：');
+    var sel = el('select', 'kmzSGMiniSelect');
+    var current = getSelectedSailFolder();
+    var existing = getCustomFolders();
+    var choices = [DEFAULT_SAIL_FOLDER];
+    if (choices.indexOf(current) === -1) choices.push(current);
+    existing.forEach(function (f) { if (choices.indexOf(f) === -1) choices.push(f); });
+    choices.forEach(function (name) {
+      var opt = document.createElement('option');
+      opt.value = name;
+      opt.textContent = name + (existing.indexOf(name) === -1 ? '（自動建立）' : '');
+      if (name === current) opt.selected = true;
+      sel.appendChild(opt);
+    });
+    var countPill = el('span', 'kmzSGPill', '');
+    var goBtn = el('button', 'kmzSGMiniBtn isDone', '前往自訂單字區練字 →');
+    goBtn.type = 'button';
+
+    function refreshMeta() {
+      var f = getSelectedSailFolder();
+      var cnt = getCustomFolderCount(f);
+      var liveFolders = getCustomFolders();
+      Array.from(sel.options).forEach(function (opt) {
+        opt.textContent = opt.value + (liveFolders.indexOf(opt.value) === -1 ? '（自動建立）' : '');
+      });
+      countPill.textContent = '已存 ' + cnt + ' 字';
+      goBtn.style.display = cnt > 0 ? 'inline-flex' : 'none';
+    }
+
+    sel.addEventListener('change', function () {
+      setSelectedSailFolder(sel.value);
+      refreshMeta();
+      if (onFolderChanged) onFolderChanged(sel.value);
+    });
+    goBtn.addEventListener('click', function () {
+      jumpToCustomFolder(getSelectedSailFolder());
+    });
+
+    left.append(label, sel, countPill);
+    bar.append(left, goBtn);
+    refreshMeta();
+    bar._refreshMeta = refreshMeta;
+    return bar;
   }
 
   var STOP_WORDS = {
@@ -855,7 +1125,15 @@
 
       var banner = el('div', 'kmzSGBanner');
       banner.appendChild(el('div', 'kmzSGBannerTitle', '👋 ' + student.seat + '號 ' + student.name + '｜' + (gradeInfo.termLabel || '115上 第三次段考') + '（已完成 ' + allDone + ' / ' + gradeInfo.missions.length + ' 回）'));
-      banner.appendChild(el('div', 'kmzSGMuted', '每回三關：① 📖 背誦本回文章段考單字並驗收 → ② ✍️ 文意選填（10格）＋ 閱讀測驗（4題） → ③ 🔍 原文底線彈跳解析・任意點字查中文收入錯題本'));
+      banner.appendChild(el('div', 'kmzSGMuted', '每回三關：① 📖 背誦本回文章段考單字並驗收 → ② ✍️ 文意選填（10格）＋ 閱讀測驗（4題） → ③ 🔍 原文底線彈跳解析・點星同步進首頁「自訂單字區」'));
+      var sailFolder = getSelectedSailFolder();
+      var starCount = getCustomFolderCount(sailFolder);
+      var starRow = el('div', 'kmzSGActionRow');
+      var starGo = el('button', 'kmzSGMiniBtn isDone', '⭐ 打開自訂單字區「' + sailFolder + '」（目前 ' + starCount + ' 字・5 種模式練習）→');
+      starGo.type = 'button';
+      starGo.addEventListener('click', function () { jumpToCustomFolder(sailFolder); });
+      starRow.appendChild(starGo);
+      banner.appendChild(starRow);
       view.body.appendChild(banner);
 
       var grid = el('div', 'kmzSGMissionGrid');
@@ -994,6 +1272,10 @@
     var vocab = rev.vocab || [];
     var unknownMap = {};
     (rec.unknownVocab || []).forEach(function (w) { unknownMap[w] = true; });
+    var initialCustomMap = getStarredInCustomMap(getSelectedSailFolder());
+    vocab.forEach(function (v) {
+      if (initialCustomMap[v.w.toLowerCase()]) unknownMap[v.w] = true;
+    });
     var knownMap = {};
     var prepElapsed = (rec.reviewMin || 0) * 60;
     var timerRunning = true;
@@ -1032,6 +1314,14 @@
     vocabCard.appendChild(vHead);
 
     var vocabBody = el('div', '');
+    var folderBar = buildSailFolderBar(function () {
+      var curMap = getStarredInCustomMap(getSelectedSailFolder());
+      vocab.forEach(function (v) {
+        if (curMap[v.w.toLowerCase()]) unknownMap[v.w] = true;
+      });
+      paintVocab();
+    });
+    vocabCard.appendChild(folderBar);
     vocabCard.appendChild(vocabBody);
     var scanIdx = 0;
     var flipped = false;
@@ -1042,9 +1332,11 @@
 
     function paintVocab() {
       vocabBody.replaceChildren();
+      var activeFolder = getSelectedSailFolder();
+      if (folderBar && folderBar._refreshMeta) folderBar._refreshMeta();
       var unknownList = vocab.filter(function (v) { return unknownMap[v.w]; });
       var stats = el('p', 'kmzSGMuted',
-        '已標記熟練 ' + Object.keys(knownMap).length + ' 字 · 待背不熟 ' + unknownList.length + ' 字（標記「不熟」的字會優先出在下方驗收考，也會自動匯入第 3 關個人急救清單！）');
+        '已標記熟練 ' + Object.keys(knownMap).length + ' 字 · ⭐ 已標記不熟並存進「' + activeFolder + '」 ' + unknownList.length + ' 字（點星字會優先出在下方驗收考，也能回首頁「自訂單字區」用 5 種模式反覆練！）');
       vocabBody.appendChild(stats);
 
       if (mode === 'scan') {
@@ -1093,7 +1385,7 @@
 
           var acts = el('div', 'kmzSGFlashActs');
           var yesBtn = el('button', 'kmzSGYesBtn', '✅ 我背會了，下一個');
-          var noBtn = el('button', 'kmzSGNoBtn', '❌ 還不熟，加入待背');
+          var noBtn = el('button', 'kmzSGNoBtn', '⭐ 不熟，存進自訂單字區');
           yesBtn.type = noBtn.type = 'button';
           yesBtn.addEventListener('click', function () {
             knownMap[item.w] = true; delete unknownMap[item.w];
@@ -1101,6 +1393,7 @@
           });
           noBtn.addEventListener('click', function () {
             unknownMap[item.w] = true; delete knownMap[item.w];
+            saveToCustomFolder(item, getSelectedSailFolder(), mission.title);
             scanIdx += 1; flipped = false; paintVocab();
           });
           acts.append(yesBtn, noBtn);
@@ -1146,11 +1439,19 @@
           var spk = el('button', 'kmzSGMiniBtn', '🔊');
           spk.type = 'button';
           spk.addEventListener('click', function () { speakText(v.w); });
-          var mark = el('button', 'kmzSGMiniBtn' + (unknownMap[v.w] ? ' isWarn' : ''), unknownMap[v.w] ? '★ 待背' : '☆ 標記不熟');
+          var isStarred = !!unknownMap[v.w];
+          var mark = el('button', 'kmzSGMiniBtn' + (isStarred ? ' isWarn' : ''), isStarred ? '★ 已存自訂' : '☆ 存進自訂');
           mark.type = 'button';
           mark.addEventListener('click', function () {
-            if (unknownMap[v.w]) delete unknownMap[v.w];
-            else unknownMap[v.w] = true;
+            var folder = getSelectedSailFolder();
+            if (unknownMap[v.w]) {
+              delete unknownMap[v.w];
+              removeFromCustomFolder(v.w, folder);
+            } else {
+              unknownMap[v.w] = true;
+              delete knownMap[v.w];
+              saveToCustomFolder(v, folder, mission.title);
+            }
             paintVocab();
           });
           right.append(spk, mark);
@@ -1482,6 +1783,8 @@
     clickedVocab.forEach(function (w) { clickedSet[w.toLowerCase()] = true; });
     var wrongBookMap = getWrongBookMap();
     Object.keys(wrongBookMap).forEach(function (k) { clickedSet[k] = true; });
+    var customStarMap = getStarredInCustomMap(getSelectedSailFolder());
+    Object.keys(customStarMap).forEach(function (k) { clickedSet[k] = true; });
 
     var matcher = buildVocabMatcher(vocabList);
     var clozeSec = mission.exam.sections.filter(function (s) { return s.type === 'banked_cloze'; })[0];
@@ -1493,7 +1796,11 @@
     summary.appendChild(el('div', 'kmzSGBannerTitle',
       '📊 實戰成績：' + (rec.examScore !== null ? rec.examScore : '—') + ' / 100 分（答對 ' + (rec.correctCount || 0) + ' / ' + allQs.length + ' 題・用時 ' + formatSec(rec.examSeconds) + '）'));
     summary.appendChild(el('div', 'kmzSGMuted',
-      '💡 直接在下方「原文」裡檢討：點擊紅／綠底線空格或證據句，會直接彈出互動解析視窗；點任何不認識的英文單字，也會彈出中文解釋並可一鍵加入錯題本！'));
+      '💡 直接在下方「原文」裡檢討：點擊紅／綠底線空格或證據句，會直接彈出互動解析視窗；點任何不認識的英文單字，也能一鍵點星存入首頁「自訂單字區」！'));
+    var debriefFolderBar = buildSailFolderBar(function () {
+      paintFinishCard();
+    });
+    summary.appendChild(debriefFolderBar);
     container.appendChild(summary);
 
     var quickNav = el('div', 'kmzSGQuickNav');
@@ -1568,18 +1875,29 @@
         spk.type = 'button';
         spk.addEventListener('click', function () { speakText(vObj.w); });
 
-        var alreadySaved = !!clickedSet[vObj.w.toLowerCase()];
-        var saveBtn = el('button', alreadySaved ? 'kmzSGMiniBtn isDone' : 'kmzSGPrimaryBtn',
-          alreadySaved ? '✅ 已收入錯題本' : '＋ 加入錯題本');
+        var folder = getSelectedSailFolder();
+        var alreadySaved = isWordStarredInCustom(vObj.w, folder);
+        var saveBtn = el('button', alreadySaved ? 'kmzSGMiniBtn isWarn' : 'kmzSGPrimaryBtn',
+          alreadySaved ? ('★ 已存進「' + folder + '」（再點可移除）') : ('⭐ 存進自訂單字區「' + folder + '」'));
         saveBtn.type = 'button';
         saveBtn.addEventListener('click', function () {
-          clickedSet[vObj.w.toLowerCase()] = true;
-          clickedVocab = uniqueStrings(clickedVocab.concat([vObj.w]));
-          addWordObjToWrongBook(mission.title, vObj);
-          saveBtn.className = 'kmzSGMiniBtn isDone';
-          saveBtn.textContent = '✅ 已加入錯題本';
-          if (triggerEl) triggerEl.classList.add('isSaved');
-          persist({ clickedVocab: clickedVocab });
+          var curFolder = getSelectedSailFolder();
+          if (isWordStarredInCustom(vObj.w, curFolder)) {
+            removeFromCustomFolder(vObj.w, curFolder);
+            delete clickedSet[vObj.w.toLowerCase()];
+            saveBtn.className = 'kmzSGPrimaryBtn';
+            saveBtn.textContent = '⭐ 存進自訂單字區「' + curFolder + '」';
+            if (triggerEl) triggerEl.classList.remove('isSaved');
+          } else {
+            clickedSet[vObj.w.toLowerCase()] = true;
+            clickedVocab = uniqueStrings(clickedVocab.concat([vObj.w]));
+            saveToCustomFolder(vObj, curFolder, mission.title);
+            saveBtn.className = 'kmzSGMiniBtn isWarn';
+            saveBtn.textContent = '★ 已存進「' + curFolder + '」（再點可移除）';
+            if (triggerEl) triggerEl.classList.add('isSaved');
+            persist({ clickedVocab: clickedVocab });
+          }
+          if (debriefFolderBar && debriefFolderBar._refreshMeta) debriefFolderBar._refreshMeta();
           paintFinishCard();
         });
         acts.append(spk, saveBtn);
@@ -1669,16 +1987,26 @@
           var spk = el('button', 'kmzSGMiniBtn', '🔊');
           spk.type = 'button';
           spk.addEventListener('click', function () { speakText(vMatch.w); });
-          var saved = !!clickedSet[vMatch.w.toLowerCase()];
-          var addB = el('button', 'kmzSGMiniBtn' + (saved ? ' isDone' : ' isWarn'), saved ? '✅ 已在錯題本' : '＋ 收進錯題本');
+          var curF = getSelectedSailFolder();
+          var saved = isWordStarredInCustom(vMatch.w, curF);
+          var addB = el('button', 'kmzSGMiniBtn' + (saved ? ' isDone' : ' isWarn'), saved ? '★ 已存自訂單字區' : '⭐ 存進自訂單字區');
           addB.type = 'button';
           addB.addEventListener('click', function () {
-            clickedSet[vMatch.w.toLowerCase()] = true;
-            clickedVocab = uniqueStrings(clickedVocab.concat([vMatch.w]));
-            addWordObjToWrongBook(mission.title, vMatch);
-            addB.className = 'kmzSGMiniBtn isDone';
-            addB.textContent = '✅ 已加入錯題本';
-            persist({ clickedVocab: clickedVocab });
+            var f = getSelectedSailFolder();
+            if (isWordStarredInCustom(vMatch.w, f)) {
+              removeFromCustomFolder(vMatch.w, f);
+              delete clickedSet[vMatch.w.toLowerCase()];
+              addB.className = 'kmzSGMiniBtn isWarn';
+              addB.textContent = '⭐ 存進自訂單字區';
+            } else {
+              clickedSet[vMatch.w.toLowerCase()] = true;
+              clickedVocab = uniqueStrings(clickedVocab.concat([vMatch.w]));
+              saveToCustomFolder(vMatch, f, mission.title);
+              addB.className = 'kmzSGMiniBtn isDone';
+              addB.textContent = '★ 已存自訂單字區';
+              persist({ clickedVocab: clickedVocab });
+            }
+            if (debriefFolderBar && debriefFolderBar._refreshMeta) debriefFolderBar._refreshMeta();
             paintFinishCard();
           });
           vBtns.append(spk, addB);
@@ -2004,11 +2332,13 @@
       var finishBtn = el('button', allTagged ? 'kmzSGPrimaryBtn' : 'kmzSGDisabledBtn',
         !allTagged
           ? ('請先點擊原文中所有紅底線錯題並標記錯因（剩 ' + (wrongIds.length - taggedCount) + ' 題）')
-          : (rec.clearDone ? '💾 更新我的帶走筆記與錯題本' : '🎉 完成本回檢討（點亮 🔍 ✅ 並同步錯題本）'));
+          : (rec.clearDone ? '💾 更新帶走筆記並同步自訂單字區' : '🎉 完成本回檢討（點亮 🔍 ✅ 並同步自訂單字區）'));
       finishBtn.type = 'button';
       finishBtn.disabled = !allTagged;
       finishBtn.addEventListener('click', function () {
-        personalWords.forEach(function (v) { addWordObjToWrongBook(mission.title, v); });
+        var f = getSelectedSailFolder();
+        personalWords.forEach(function (v) { saveToCustomFolder(v, f, mission.title); });
+        if (debriefFolderBar && debriefFolderBar._refreshMeta) debriefFolderBar._refreshMeta();
         finishBtn.disabled = true;
         finishBtn.textContent = '正在同步檢討紀錄...';
         persist({
@@ -2021,11 +2351,20 @@
           onUpdated();
           paintFinishCard();
           card.insertBefore(el('div', 'kmzSGSuccessBox',
-            '🏆 本回「📖 讀前單字 → ✍️ 文意選填＋閱測 → 🔍 原文互動檢討」全部完成！不熟單字皆已同步收進錯題本。'), card.firstChild);
+            '🏆 本回「📖 讀前單字 → ✍️ 文意選填＋閱測 → 🔍 原文互動檢討」全部完成！不熟單字皆已自動存進首頁「自訂單字區 → ' + f + '」，隨時可用 5 種模式反覆刷！'), card.firstChild);
         });
       });
 
-      card.append(noteTitle, presetsWrap, customInp, finishBtn);
+      var curFolderName = getSelectedSailFolder();
+      var curFolderCnt = getCustomFolderCount(curFolderName);
+      var goCustomBtn = el('button', 'kmzSGSubBtn',
+        '⭐ 前往首頁「自訂單字區 → ' + curFolderName + '」練星星單字（目前 ' + curFolderCnt + ' 字・拼字／5秒選／發音／單字卡）→');
+      goCustomBtn.type = 'button';
+      goCustomBtn.addEventListener('click', function () {
+        jumpToCustomFolder(curFolderName);
+      });
+
+      card.append(noteTitle, presetsWrap, customInp, finishBtn, goCustomBtn);
       finishWrap.appendChild(card);
     }
 
@@ -2657,6 +2996,7 @@
 
   fetch(dataUrl()).then(function (r) { return r.json(); }).then(function (json) {
     DATA = json;
+    registerDataVocabIntoGloss(DATA);
     mountStudyGroup();
   }).catch(function () {});
 
@@ -2882,11 +3222,19 @@
     '.kmzSGReleaseInfo{display:flex;flex-direction:column;gap:2px;flex:1 1 280px}',
     '.kmzSGReleaseCtrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}',
     '.kmzSGMiniSelect,.kmzSGMiniInput{font:inherit;font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid #556b96;background:#0b1220;color:#f3f6ff;min-height:36px}',
+    '.kmzSGFolderBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#101c33;border:1px solid #d99f45;border-radius:10px;padding:8px 12px}',
+    '.kmzSGFolderBarLeft{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
+    '.kmzSGFolderBarLabel{font-size:13px;font-weight:800;color:#ffe2a0}',
     '.kmzSGCode{background:#0b1220;border:1px solid #22c55e;color:#86efac;padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:13px;margin:0}'
   ].join('');
   document.head.appendChild(style);
 
+  function onGlossReady() {
+    hydrateExtraGloss();
+    if (DATA) registerDataVocabIntoGloss(DATA);
+    mountStudyGroup();
+  }
   new MutationObserver(mountStudyGroup).observe(document.body, { childList: true, subtree: true });
-  window.addEventListener('kmz-retake-ready', mountStudyGroup);
-  mountStudyGroup();
+  window.addEventListener('kmz-retake-ready', onGlossReady);
+  onGlossReady();
 })();
