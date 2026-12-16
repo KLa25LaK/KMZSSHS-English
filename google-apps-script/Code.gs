@@ -43,9 +43,10 @@ function setupSheets() {
   if (!sSet) {
     sSet = ss.insertSheet(SHEET_SETTINGS);
     sSet.getRange(1, 1, 1, 3).setValues([['設定鍵', '設定值', '說明']]);
-    sSet.getRange(2, 1, 2, 3).setValues([
+    sSet.getRange(2, 1, 3, 3).setValues([
       ['teacherPin', DEFAULT_TEACHER_PIN, '教師後台登入密碼（建議初始化後立刻改成您自己的專屬密碼）'],
-      ['currentTerm', DEFAULT_TERM, '目前同步的學期段考期別（例如 115-1-3）']
+      ['currentTerm', DEFAULT_TERM, '目前同步的學期段考期別（例如 115-1-3）'],
+      ['requireStudentPin', 'FALSE', '是否要求學生輸入密碼（測試期填 FALSE 直接選名字進入；正式給學生用改 TRUE）']
     ]);
     styleHeader(sSet, 3, '#182234');
   }
@@ -134,6 +135,19 @@ function getTeacherPin() {
     }
   }
   return DEFAULT_TEACHER_PIN;
+}
+
+function isStudentPinRequired() {
+  var sh = getSS().getSheetByName(SHEET_SETTINGS);
+  if (!sh) return false;
+  var values = sh.getDataRange().getValues();
+  for (var i = 1; i < values.length; i++) {
+    if (String(values[i][0]).trim() === 'requireStudentPin') {
+      var val = values[i][1];
+      return val === true || String(val).trim().toUpperCase() === 'TRUE';
+    }
+  }
+  return false;
 }
 
 function readRoster(grade, includePin) {
@@ -231,6 +245,7 @@ function doGet(e) {
       return jsonOut({
         ok: true,
         mode: 'cloud',
+        requireStudentPin: isStudentPinRequired(),
         roster: readRoster(grade, false),
         releases: readReleases(grade)
       });
@@ -258,12 +273,13 @@ function doPost(e) {
 
     if (action === 'loginStudent') {
       var grade = normalizeGrade(body.grade);
+      var requirePin = isStudentPinRequired();
       var roster = readRoster(grade, true);
       var found = null;
       for (var i = 0; i < roster.length; i++) {
         if (roster[i].id === body.studentId) { found = roster[i]; break; }
       }
-      if (!found || String(found.pin) !== String(body.pin || '').trim()) {
+      if (!found || (requirePin && String(found.pin) !== String(body.pin || '').trim())) {
         return jsonOut({ ok: false, error: '密碼錯誤，請確認你的 4 碼專屬密碼。' });
       }
       var list = readRecords(grade, found.id);
@@ -280,17 +296,20 @@ function doPost(e) {
     if (action === 'saveProgress') {
       setupSheets();
       var gradeKey = normalizeGrade(body.grade);
-      // 安全鎖：每次寫入進度都必須重新驗證該學生的 4 碼密碼，防止偽造請求冒名寫入
-      var rosterCheck = readRoster(gradeKey, true);
-      var verifiedStu = null;
-      for (var cIdx = 0; cIdx < rosterCheck.length; cIdx++) {
-        if (rosterCheck[cIdx].id === String(body.studentId || '').trim()) {
-          verifiedStu = rosterCheck[cIdx];
-          break;
+      var requireSavePin = isStudentPinRequired();
+      // 安全鎖：當系統設定 requireStudentPin = TRUE 時，每次寫入進度都必須重新驗證該學生的 4 碼密碼
+      if (requireSavePin) {
+        var rosterCheck = readRoster(gradeKey, true);
+        var verifiedStu = null;
+        for (var cIdx = 0; cIdx < rosterCheck.length; cIdx++) {
+          if (rosterCheck[cIdx].id === String(body.studentId || '').trim()) {
+            verifiedStu = rosterCheck[cIdx];
+            break;
+          }
         }
-      }
-      if (!verifiedStu || String(verifiedStu.pin) !== String(body.pin || '').trim()) {
-        return jsonOut({ ok: false, error: '學生身分驗證失敗，請重新登入後再存檔。' });
+        if (!verifiedStu || String(verifiedStu.pin) !== String(body.pin || '').trim()) {
+          return jsonOut({ ok: false, error: '學生身分驗證失敗，請重新登入後再存檔。' });
+        }
       }
       var sh = getSS().getSheetByName(SHEET_RECORDS);
       var rows = sh.getDataRange().getValues();

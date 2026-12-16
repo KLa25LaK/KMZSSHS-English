@@ -481,6 +481,12 @@
     return fetch(url + sep + qs).then(function (r) { return r.json(); });
   }
 
+  function defaultTestPinFor(studentId) {
+    var m = String(studentId || '').match(/^g([123])-(\d+)$/i);
+    if (!m) return '';
+    return String(Number(m[1]) * 1000 + Number(m[2]));
+  }
+
   var api = {
     getRosterAndReleases: function (grade) {
       if (!isCloudMode()) {
@@ -488,18 +494,20 @@
         return Promise.resolve({
           ok: true,
           mode: 'local',
+          requireStudentPin: false,
           roster: (st.roster && st.roster[grade]) || DATA.defaultRoster[grade],
           releases: (st.releases && st.releases[grade]) || {}
         });
       }
       return gasGet({ action: 'bootstrap', grade: grade });
     },
-    loginStudent: function (grade, studentId, pin) {
+    loginStudent: function (grade, studentId, pin, requirePin) {
+      var cleanPin = String(pin || '').trim();
       if (!isCloudMode()) {
         var st = loadLocalState();
         var list = (st.roster && st.roster[grade]) || DATA.defaultRoster[grade];
         var stu = list.filter(function (s) { return s.id === studentId; })[0];
-        if (!stu || String(stu.pin) !== String(pin).trim()) {
+        if (!stu || (requirePin && String(stu.pin) !== cleanPin)) {
           return Promise.resolve({ ok: false, error: '密碼錯誤，請再試一次。' });
         }
         var myRecords = {};
@@ -510,12 +518,29 @@
         });
         return Promise.resolve({
           ok: true,
+          usedPin: cleanPin,
           student: { id: stu.id, seat: stu.seat, name: stu.name, grade: grade },
           releases: (st.releases && st.releases[grade]) || {},
           records: myRecords
         });
       }
-      return gasPost({ action: 'loginStudent', grade: grade, studentId: studentId, pin: String(pin).trim() });
+      return gasPost({ action: 'loginStudent', grade: grade, studentId: studentId, pin: cleanPin }).then(function (res) {
+        if (res && res.ok) {
+          res.usedPin = cleanPin;
+          return res;
+        }
+        // If testing password-free before Code.gs is redeployed, auto-fallback to default test PIN
+        if (!requirePin && !cleanPin) {
+          var fallbackPin = defaultTestPinFor(studentId);
+          if (fallbackPin) {
+            return gasPost({ action: 'loginStudent', grade: grade, studentId: studentId, pin: fallbackPin }).then(function (res2) {
+              if (res2 && res2.ok) res2.usedPin = fallbackPin;
+              return res2;
+            });
+          }
+        }
+        return res;
+      });
     },
     saveProgress: function (student, missionId, patch) {
       if (!isCloudMode()) {
@@ -696,43 +721,37 @@
           loading.textContent = '連線失敗：' + ((res && res.error) || '請稍後再試');
           return;
         }
+        var requirePin = res.requireStudentPin === true;
         try {
           var saved = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null');
-          if (saved && saved.grade === grade && saved.id && saved.pin) {
-            api.loginStudent(grade, saved.id, saved.pin).then(function (loginRes) {
+          if (saved && saved.grade === grade && saved.id && (!requirePin || saved.pin)) {
+            api.loginStudent(grade, saved.id, saved.pin || '', requirePin).then(function (loginRes) {
               if (loginRes && loginRes.ok) {
-                showMissionMap(loginRes.student, loginRes.releases, loginRes.records, saved.pin);
+                showMissionMap(loginRes.student, loginRes.releases, loginRes.records, loginRes.usedPin || saved.pin || '');
               } else {
-                paintLogin(view, grade, res.roster || DATA.defaultRoster[grade]);
+                paintLogin(view, grade, res.roster || DATA.defaultRoster[grade], requirePin);
               }
             });
             return;
           }
         } catch (e) {}
-        paintLogin(view, grade, res.roster || DATA.defaultRoster[grade]);
+        paintLogin(view, grade, res.roster || DATA.defaultRoster[grade], requirePin);
       }).catch(function () {
         loading.textContent = '無法連線至 Google 試算表，請檢查 Apps Script 網址或網路狀態。';
       });
     });
   }
 
-  function paintLogin(view, grade, roster) {
+  function paintLogin(view, grade, roster, requirePin) {
     var gradeInfo = DATA.grades[grade];
     view.body.replaceChildren();
     var card = el('div', 'kmzSGCard');
     card.appendChild(el('h3', '', gradeInfo.label + '（專屬任務區）'));
     card.appendChild(el('p', 'kmzSGMuted', gradeInfo.examScope));
 
-    if (!isCloudMode()) {
-      var demoNote = el('div', 'kmzSGNotice',
-        '💡 目前為「本機預覽模式」：可任選同學測試完整流程（例如 ' +
-        roster[0].name + '，預設密碼 ' + roster[0].pin + '）。正式啟用時由老師在「教師後台 → Google 試算表連線」貼上網址即可全班雲端同步。');
-      card.appendChild(demoNote);
-    }
-
     var form = el('form', 'kmzSGLoginForm');
     var stuLabel = el('label', 'kmzSGField');
-    stuLabel.appendChild(el('span', '', '選擇你的座號與姓名'));
+    stuLabel.appendChild(el('span', '', '選擇座號與姓名'));
     var sel = el('select', 'kmzSGSelect');
     roster.forEach(function (s) {
       var opt = document.createElement('option');
@@ -742,48 +761,49 @@
     });
     stuLabel.appendChild(sel);
 
-    var pinLabel = el('label', 'kmzSGField');
-    pinLabel.appendChild(el('span', '', '輸入 4 碼專屬密碼'));
-    var pinInput = el('input', 'kmzSGInput');
-    pinInput.type = 'password';
-    pinInput.inputMode = 'numeric';
-    pinInput.maxLength = 8;
-    pinInput.placeholder = isCloudMode() ? '請輸入 4 碼密碼' : ('展示密碼：' + roster[0].pin);
-    if (!isCloudMode()) pinInput.value = roster[0].pin;
-    sel.addEventListener('change', function () {
-      if (!isCloudMode()) {
-        var found = roster.filter(function (s) { return s.id === sel.value; })[0];
-        if (found) pinInput.value = found.pin;
-      }
-    });
-    pinLabel.appendChild(pinInput);
+    var pinInput = null;
+    if (requirePin) {
+      var pinLabel = el('label', 'kmzSGField');
+      pinLabel.appendChild(el('span', '', '輸入 4 碼專屬密碼'));
+      pinInput = el('input', 'kmzSGInput');
+      pinInput.type = 'password';
+      pinInput.inputMode = 'numeric';
+      pinInput.maxLength = 8;
+      pinInput.placeholder = '請輸入 4 碼密碼';
+      pinLabel.appendChild(pinInput);
+      form.append(stuLabel, pinLabel);
+    } else {
+      form.append(stuLabel);
+    }
 
     var err = el('p', 'kmzSGError', '');
-    var submit = el('button', 'kmzSGPrimaryBtn', '登入並查看 15 回任務');
+    var submit = el('button', 'kmzSGPrimaryBtn', '進入 15 回任務區');
     submit.type = 'submit';
 
-    form.append(stuLabel, pinLabel, err, submit);
+    form.append(err, submit);
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       err.textContent = '';
       submit.disabled = true;
-      submit.textContent = '驗證中...';
-      api.loginStudent(grade, sel.value, pinInput.value).then(function (res) {
+      submit.textContent = '進入中...';
+      var enteredPin = pinInput ? pinInput.value.trim() : '';
+      api.loginStudent(grade, sel.value, enteredPin, requirePin).then(function (res) {
         submit.disabled = false;
-        submit.textContent = '登入並查看 15 回任務';
+        submit.textContent = '進入 15 回任務區';
         if (!res || !res.ok) {
-          err.textContent = (res && res.error) || '登入失敗，請確認密碼。';
+          err.textContent = (res && res.error) || '登入失敗，請稍後再試。';
           return;
         }
+        var activePin = res.usedPin || enteredPin;
         try {
           sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify({
-            grade: grade, id: res.student.id, pin: pinInput.value.trim()
+            grade: grade, id: res.student.id, pin: activePin
           }));
         } catch (ex) {}
-        showMissionMap(res.student, res.releases || {}, res.records || {}, pinInput.value.trim());
+        showMissionMap(res.student, res.releases || {}, res.records || {}, activePin);
       }).catch(function () {
         submit.disabled = false;
-        submit.textContent = '登入並查看 15 回任務';
+        submit.textContent = '進入 15 回任務區';
         err.textContent = '連線失敗，請稍後再試。';
       });
     });
