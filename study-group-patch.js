@@ -3,9 +3,9 @@
   var CONFIG_GAS_URL = '';
   var DEFAULT_TEACHER_PIN = '1153';
 
-  var LOCAL_STATE_KEY = 'kmz-sg-demo-state-v2';
+  var LOCAL_STATE_KEY = 'kmz-sail-demo-state-v1';
   var LOCAL_URL_KEY = 'kmz-sg-gas-url-v1';
-  var SESSION_STUDENT_KEY = 'kmz-sg-student-session-v1';
+  var SESSION_STUDENT_KEY = 'kmz-sail-student-session-v1';
   var WRONG_BOOK_KEY = 'kmz-exam3-wrongs-v1';
 
   var DATA = null;
@@ -23,7 +23,7 @@
   }
 
   function dataUrl() {
-    return scriptBaseUrl() + 'study-group-data.json?v=20261213-2';
+    return scriptBaseUrl() + 'study-group-data.json?v=20261216-sail-1';
   }
 
   function getGasUrl() {
@@ -331,8 +331,9 @@
 
   // === Local Demo Store (v2: 14 questions = 10 banked cloze + 4 reading) ===
   function buildSeedLocalState() {
-    var releases = { g1: {}, g2: {} };
-    ['g1', 'g2'].forEach(function (g) {
+    var releases = { g1: {}, g2: {}, g3: {} };
+    ['g1', 'g2', 'g3'].forEach(function (g) {
+      if (!DATA.grades[g] || !DATA.grades[g].missions) return;
       DATA.grades[g].missions.forEach(function (m) {
         releases[g][m.id] = {
           mode: m.defaultRelease ? m.defaultRelease.mode : 'locked',
@@ -343,7 +344,7 @@
     var now = Date.now();
     var records = {
       'g1-01::G1-M01': {
-        grade: 'g1', studentId: 'g1-01', studentName: '高一學生 01', missionId: 'G1-M01',
+        term: '115-1-3', grade: 'g1', studentId: 'g1-01', studentName: '高一起航 01', missionId: 'G1-M01',
         reviewDone: true, reviewMin: 18, reviewAccuracy: 100, unknownVocab: ['beneath', 'participate'],
         examDone: true, examScore: 93, examSeconds: 820, correctCount: 13, totalCount: 14,
         clearDone: true, clearAttempts: 1,
@@ -355,7 +356,7 @@
         updatedAt: now - 86400000
       },
       'g1-02::G1-M01': {
-        grade: 'g1', studentId: 'g1-02', studentName: '高一學生 02', missionId: 'G1-M01',
+        term: '115-1-3', grade: 'g1', studentId: 'g1-02', studentName: '高一起航 02', missionId: 'G1-M01',
         reviewDone: true, reviewMin: 16, reviewAccuracy: 83, unknownVocab: ['participate', 'profit', 'sensitive'],
         examDone: true, examScore: 71, examSeconds: 890, correctCount: 10, totalCount: 14,
         clearDone: false, clearAttempts: 0,
@@ -367,7 +368,7 @@
         updatedAt: now - 43200000
       },
       'g1-03::G1-M01': {
-        grade: 'g1', studentId: 'g1-03', studentName: '高一學生 03', missionId: 'G1-M01',
+        term: '115-1-3', grade: 'g1', studentId: 'g1-03', studentName: '高一起航 03', missionId: 'G1-M01',
         reviewDone: true, reviewMin: 3, reviewAccuracy: 83, unknownVocab: ['wasteful', 'profit'],
         examDone: true, examScore: 43, examSeconds: 46, correctCount: 6, totalCount: 14,
         clearDone: false, clearAttempts: 0,
@@ -379,14 +380,14 @@
         updatedAt: now - 21600000
       },
       'g1-04::G1-M01': {
-        grade: 'g1', studentId: 'g1-04', studentName: '高一學生 04', missionId: 'G1-M01',
+        term: '115-1-3', grade: 'g1', studentId: 'g1-04', studentName: '高一起航 04', missionId: 'G1-M01',
         reviewDone: true, reviewMin: 19, reviewAccuracy: 100, unknownVocab: ['advantage', 'surface'],
         examDone: false, examScore: null, examSeconds: 0, correctCount: 0, totalCount: 14,
         clearDone: false, clearAttempts: 0, wrongIds: [], errorReasons: {}, clickedVocab: [], takeaway: '', answers: {},
         updatedAt: now - 7200000
       },
       'g2-01::G2-M01': {
-        grade: 'g2', studentId: 'g2-01', studentName: '高二學生 01', missionId: 'G2-M01',
+        term: '115-1-3', grade: 'g2', studentId: 'g2-01', studentName: '高二破浪 01', missionId: 'G2-M01',
         reviewDone: true, reviewMin: 18, reviewAccuracy: 100, unknownVocab: ['compatible', 'outweigh'],
         examDone: true, examScore: 86, examSeconds: 910, correctCount: 12, totalCount: 14,
         clearDone: true, clearAttempts: 1,
@@ -398,7 +399,7 @@
         updatedAt: now - 64000000
       },
       'g2-02::G2-M01': {
-        grade: 'g2', studentId: 'g2-02', studentName: '高二學生 02', missionId: 'G2-M01',
+        term: '115-1-3', grade: 'g2', studentId: 'g2-02', studentName: '高二破浪 02', missionId: 'G2-M01',
         reviewDone: true, reviewMin: 16, reviewAccuracy: 83, unknownVocab: ['prolonged', 'drought', 'assess'],
         examDone: true, examScore: 79, examSeconds: 860, correctCount: 11, totalCount: 14,
         clearDone: false, clearAttempts: 0,
@@ -410,7 +411,7 @@
         updatedAt: now - 36000000
       },
       'g2-03::G2-M01': {
-        grade: 'g2', studentId: 'g2-03', studentName: '高二學生 03', missionId: 'G2-M01',
+        term: '115-1-3', grade: 'g2', studentId: 'g2-03', studentName: '高二破浪 03', missionId: 'G2-M01',
         reviewDone: true, reviewMin: 4, reviewAccuracy: 83, unknownVocab: ['disrupt'],
         examDone: true, examScore: 50, examSeconds: 51, correctCount: 7, totalCount: 14,
         clearDone: false, clearAttempts: 0,
@@ -530,6 +531,7 @@
       }
       return gasPost({
         action: 'saveProgress',
+        term: (DATA.grades[student.grade] && DATA.grades[student.grade].term) || DATA.currentTerm || '115-1-3',
         grade: student.grade,
         studentId: student.id,
         studentName: student.name,
@@ -666,7 +668,18 @@
   function openStudentPortal(grade) {
     if (!DATA) return;
     var gradeInfo = DATA.grades[grade];
-    openSGWindow(gradeInfo.label + '｜登入', function (view) {
+    if (!gradeInfo) return;
+    if (gradeInfo.comingSoon || !(gradeInfo.missions && gradeInfo.missions.length)) {
+      openSGWindow('英文啟航計劃｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
+        var card = el('div', 'kmzSGCard');
+        card.appendChild(el('h3', '', (gradeInfo.icon || '🏝️') + ' ' + gradeInfo.label + '（學測總衝刺航道）'));
+        card.appendChild(el('p', 'kmzSGMuted', gradeInfo.examScope || '高三學測衝刺航道籌備中。'));
+        card.appendChild(el('div', 'kmzSGNotice', '✨ 本資料夾為「英文啟航計劃」最終航段：現在的高一起航、高二破浪成員升上高三後，所有歷年單字錯題與成長紀錄都會在同一份試算表無縫銜接，一路陪你登岸畢業！'));
+        view.body.appendChild(card);
+      });
+      return;
+    }
+    openSGWindow('英文啟航計劃｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label + '登入', function (view) {
       var loading = el('p', 'kmzSGMuted', '正在讀取名單與開放狀態...');
       view.body.appendChild(loading);
       api.getRosterAndReleases(grade).then(function (res) {
@@ -773,7 +786,7 @@
   // === Student 15-Mission Map ===
   function showMissionMap(student, releases, records, pin) {
     var gradeInfo = DATA.grades[student.grade];
-    openSGWindow(gradeInfo.shortLabel + '額外學習專區｜' + student.name, function (view) {
+    openSGWindow('英文啟航計劃・' + (gradeInfo.icon || '') + ' ' + gradeInfo.label + '｜' + student.name, function (view) {
       var switchBtn = el('button', 'kmzSGSubBtn', '切換學生');
       switchBtn.type = 'button';
       switchBtn.addEventListener('click', function () {
@@ -789,8 +802,8 @@
       });
 
       var banner = el('div', 'kmzSGBanner');
-      banner.appendChild(el('div', 'kmzSGBannerTitle', '👋 ' + student.seat + '號 ' + student.name + '｜三段 15 回闖關進度：已完成 ' + allDone + ' / 15 回'));
-      banner.appendChild(el('div', 'kmzSGMuted', '每回固定流程：① 📖 背誦本回文章會用到的段考單字並驗收 → ② ✍️ 文意選填（10格）＋ 閱讀測驗（4題） → ③ 🔍 文章點字收錯字・詞性X光・證據句對照・急救清倉'));
+      banner.appendChild(el('div', 'kmzSGBannerTitle', '👋 ' + student.seat + '號 ' + student.name + '｜' + (gradeInfo.termLabel || '115上 第三次段考') + '（已完成 ' + allDone + ' / ' + gradeInfo.missions.length + ' 回）'));
+      banner.appendChild(el('div', 'kmzSGMuted', '每回三關：① 📖 背誦本回文章段考單字並驗收 → ② ✍️ 文意選填（10格）＋ 閱讀測驗（4題） → ③ 🔍 原文底線彈跳解析・任意點字查中文收入錯題本'));
       view.body.appendChild(banner);
 
       var grid = el('div', 'kmzSGMissionGrid');
@@ -2060,11 +2073,12 @@
 
   function renderAdminDashboard(pin, grade, activeTab, stateData) {
     var gradeInfo = DATA.grades[grade];
-    openSGWindow('教師後台｜' + gradeInfo.label, function (view) {
-      var g1Btn = el('button', 'kmzSGSubBtn' + (grade === 'g1' ? ' isOn' : ''), '📘 高一組(14人)');
-      var g2Btn = el('button', 'kmzSGSubBtn' + (grade === 'g2' ? ' isOn' : ''), '📗 高二組(14人)');
+    openSGWindow('英文啟航計劃・教師後台｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
+      var g1Btn = el('button', 'kmzSGSubBtn' + (grade === 'g1' ? ' isOn' : ''), '⛵ 高一起航(14人)');
+      var g2Btn = el('button', 'kmzSGSubBtn' + (grade === 'g2' ? ' isOn' : ''), '🌊 高二破浪(14人)');
+      var g3Btn = el('button', 'kmzSGSubBtn' + (grade === 'g3' ? ' isOn' : ''), '🏝️ 高三登岸(14人)');
       var refBtn = el('button', 'kmzSGSubBtn', '🔄 重新同步');
-      g1Btn.type = g2Btn.type = refBtn.type = 'button';
+      g1Btn.type = g2Btn.type = g3Btn.type = refBtn.type = 'button';
 
       function reload(nextGrade, nextTab) {
         api.adminFetch(pin, nextGrade).then(function (res) {
@@ -2073,8 +2087,9 @@
       }
       g1Btn.addEventListener('click', function () { reload('g1', activeTab); });
       g2Btn.addEventListener('click', function () { reload('g2', activeTab); });
+      g3Btn.addEventListener('click', function () { reload('g3', activeTab); });
       refBtn.addEventListener('click', function () { reload(grade, activeTab); });
-      view.bar.append(g1Btn, g2Btn, refBtn);
+      view.bar.append(g1Btn, g2Btn, g3Btn, refBtn);
 
       var tabs = el('div', 'kmzSGAdminTabs');
       [
@@ -2104,6 +2119,13 @@
 
   function renderAdminMatrix(container, grade, stateData) {
     var gradeInfo = DATA.grades[grade];
+    if (!gradeInfo.missions || !gradeInfo.missions.length) {
+      var emptyCard = el('div', 'kmzSGCard');
+      emptyCard.appendChild(el('h3', '', (gradeInfo.icon || '🏝️') + ' ' + gradeInfo.label + '（預留航道）'));
+      emptyCard.appendChild(el('p', 'kmzSGMuted', '此航道尚未排入回次；單一 Google 試算表已預留 14 位高三登岸席次，待日後啟用即可直接追蹤。'));
+      container.appendChild(emptyCard);
+      return;
+    }
     var roster = stateData.roster || DATA.defaultRoster[grade];
     var releases = stateData.releases || {};
     var records = stateData.records || [];
@@ -2216,8 +2238,14 @@
 
   function renderAdminAnalytics(container, grade, stateData) {
     var gradeInfo = DATA.grades[grade];
-    var readyMissions = gradeInfo.missions.filter(function (m) { return m.ready; });
-    var selectedId = readyMissions[0] ? readyMissions[0].id : gradeInfo.missions[0].id;
+    var readyMissions = (gradeInfo.missions || []).filter(function (m) { return m.ready; });
+    if (!readyMissions.length) {
+      var ec = el('div', 'kmzSGCard');
+      ec.appendChild(el('p', 'kmzSGMuted', gradeInfo.label + ' 目前尚無已上線的回次可統計。'));
+      container.appendChild(ec);
+      return;
+    }
+    var selectedId = readyMissions[0].id;
 
     var selRow = el('div', 'kmzSGActionRow');
     var sel = el('select', 'kmzSGSelect');
@@ -2355,6 +2383,13 @@
 
   function renderAdminRelease(container, pin, grade, stateData, onSaved) {
     var gradeInfo = DATA.grades[grade];
+    if (!gradeInfo.missions || !gradeInfo.missions.length) {
+      var ec = el('div', 'kmzSGCard');
+      ec.appendChild(el('h3', '', '🔓 任務開放控制（' + gradeInfo.label + '）'));
+      ec.appendChild(el('p', 'kmzSGMuted', '高三登岸航道目前尚未建立回次，之後新增題庫即會出現在這裡供一鍵開放。'));
+      container.appendChild(ec);
+      return;
+    }
     var releases = Object.assign({}, stateData.releases || {});
     var draft = {};
 
@@ -2501,7 +2536,7 @@
     container.appendChild(card);
   }
 
-  // === Mount inside #kmz-exam3 (第三次段考專區) ===
+  // === Mount as standalone homepage panel: ⛵ 英文啟航計劃 ===
   function refreshStatusBadge() {
     var badge = document.getElementById('kmz-sg-mode-badge');
     if (!badge) return;
@@ -2516,31 +2551,55 @@
 
   function mountStudyGroup() {
     if (!window.__KMZ_RETAKE_READY) return;
-    var exam3 = document.getElementById('kmz-exam3');
-    if (!exam3 || document.getElementById('kmz-sg-bar')) return;
+    var anchor = document.getElementById('retake-zone') || document.getElementById('vocabulary');
+    if (!anchor) return;
 
-    var bar = el('div', 'kmzSGEntry');
-    bar.id = 'kmz-sg-bar';
+    var existing = document.getElementById('sail-zone');
+    if (existing) {
+      // Ensure #sail-zone sits right after #retake-zone once #retake-zone mounts
+      var retake = document.getElementById('retake-zone');
+      if (retake && retake.nextElementSibling !== existing) {
+        retake.insertAdjacentElement('afterend', existing);
+      }
+      return;
+    }
 
-    var head = el('div', 'kmzSGEntryHead');
-    head.appendChild(el('h4', '', '🎯 額外學習群組專區（15 回・單字背誦 → 文意選填＋閱測 → 原文檢討）'));
-    var badge = el('span', 'kmzSGModeBadge isLocal', '');
+    var panel = el('article', 'entryPanel indexPanel');
+    panel.id = 'sail-zone';
+
+    var header = el('div', 'entryHeader kmzSailHeader');
+    var titleWrap = el('div', 'inlineTitle');
+    titleWrap.append(el('h2', '', '⛵ 英文啟航計劃'), el('span', '', '從啟航到登岸・同步段考一路陪跑到畢業'));
+
+    var headRight = el('div', 'kmzSailHeadRight');
+    var badge = el('span', 'kmzSGModeBadge isCloud', '');
     badge.id = 'kmz-sg-mode-badge';
-    head.appendChild(badge);
-    bar.appendChild(head);
+    badge.style.display = 'none';
+    var adminBtn = el('button', 'kmzSailAdminBtn', '🛠️ 教師後台');
+    adminBtn.type = 'button';
+    adminBtn.addEventListener('click', openTeacherAdmin);
+    headRight.append(badge, adminBtn);
+    header.append(titleWrap, headRight);
 
-    var btns = el('div', 'kmzSGEntryBtns');
-    var b1 = el('button', 'kmzSGEntryBtn isG1', '📘 高一額外學習專區（14人）');
-    var b2 = el('button', 'kmzSGEntryBtn isG2', '📗 高二額外學習專區（14人）');
-    var bAdmin = el('button', 'kmzSGEntryBtn isAdmin', '🛠️ 教師後台（進度・開放）');
-    b1.type = b2.type = bAdmin.type = 'button';
-    b1.addEventListener('click', function () { openStudentPortal('g1'); });
-    b2.addEventListener('click', function () { openStudentPortal('g2'); });
-    bAdmin.addEventListener('click', openTeacherAdmin);
-    btns.append(b1, b2, bAdmin);
-    bar.appendChild(btns);
+    var folders = el('div', 'kmzSailFolders');
+    [
+      { grade: 'g1', icon: '⛵', title: '高一起航', sub: '同步 115上 第三次段考・14人・15回', cls: 'isG1' },
+      { grade: 'g2', icon: '🌊', title: '高二破浪', sub: '同步 115上 第三次段考・14人・15回', cls: 'isG2' },
+      { grade: 'g3', icon: '🏝️', title: '高三登岸', sub: '學測衝刺航道・預留啟用', cls: 'isG3' }
+    ].forEach(function (f) {
+      var btn = el('button', 'kmzSailFolderBtn ' + f.cls);
+      btn.type = 'button';
+      btn.append(
+        el('div', 'kmzSailFolderIcon', f.icon),
+        el('strong', 'kmzSailFolderTitle', f.title),
+        el('small', 'kmzSailFolderSub', f.sub)
+      );
+      btn.addEventListener('click', function () { openStudentPortal(f.grade); });
+      folders.appendChild(btn);
+    });
 
-    exam3.appendChild(bar);
+    panel.append(header, folders);
+    anchor.insertAdjacentElement('afterend', panel);
     refreshStatusBadge();
   }
 
@@ -2551,18 +2610,23 @@
 
   var style = document.createElement('style');
   style.textContent = [
-    '.kmzSGEntry{margin-top:14px;padding-top:14px;border-top:1px dashed #d99f4588}',
-    '.kmzSGEntryHead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}',
-    '.kmzSGEntryHead h4{margin:0;font-size:18px;font-weight:900;color:#ffe2a0}',
+    '#sail-zone{grid-column:1/-1}',
+    '#sail-zone .kmzSailHeader{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}',
+    '#sail-zone .kmzSailHeadRight{display:flex;align-items:center;gap:8px;flex-wrap:wrap}',
+    '#sail-zone .kmzSailAdminBtn{font:inherit;cursor:pointer;min-height:42px;padding:8px 14px;border-radius:10px;border:1px solid #d99f45;background:#fff5dc;color:#533b20;font-weight:800;font-size:15px}',
+    '#sail-zone .kmzSailFolders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}',
+    '@media(max-width:760px){#sail-zone .kmzSailFolders{grid-template-columns:1fr}}',
+    '#sail-zone .kmzSailFolderBtn{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:18px 16px;border-radius:14px;text-align:left;transition:transform .12s,box-shadow .12s}',
+    '#sail-zone .kmzSailFolderBtn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.28)}',
+    '#sail-zone .kmzSailFolderBtn.isG1{background:linear-gradient(135deg,#132c52,#1a3d70);color:#f3f6ff;border:1px solid #4b79b8}',
+    '#sail-zone .kmzSailFolderBtn.isG2{background:linear-gradient(135deg,#123930,#175245);color:#ecfdf5;border:1px solid #34a085}',
+    '#sail-zone .kmzSailFolderBtn.isG3{background:linear-gradient(135deg,#2c233f,#3b2d54);color:#f5f3ff;border:1px solid #8b74b8}',
+    '#sail-zone .kmzSailFolderIcon{font-size:28px;line-height:1}',
+    '#sail-zone .kmzSailFolderTitle{font-size:22px;font-weight:900;color:#ffe2a0}',
+    '#sail-zone .kmzSailFolderSub{font-size:13px;opacity:.88;line-height:1.45}',
     '.kmzSGModeBadge{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;border:1px solid #d99f45}',
     '.kmzSGModeBadge.isLocal{background:#fff5dc;color:#7a4f12}',
     '.kmzSGModeBadge.isCloud{background:#dcfce7;color:#14532d;border-color:#22c55e}',
-    '.kmzSGEntryBtns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}',
-    '#retake-zone .kmzSGEntryBtn{min-height:60px!important;font-size:17px!important;font-weight:900!important;text-align:center!important}',
-    '#retake-zone .kmzSGEntryBtn.isG1{background:#15325b!important;color:#f3f6ff!important;border-color:#4b79b8!important}',
-    '#retake-zone .kmzSGEntryBtn.isG2{background:#163d34!important;color:#ecfdf5!important;border-color:#34a085!important}',
-    '#retake-zone .kmzSGEntryBtn.isAdmin{background:#fff5dc!important;color:#533b20!important;border-color:#d99f45!important}',
-    '@media(max-width:720px){.kmzSGEntryBtns{grid-template-columns:1fr}}',
 
     '.kmzSGInner{max-width:980px!important}',
     '.kmzSGBody{gap:16px!important}',
