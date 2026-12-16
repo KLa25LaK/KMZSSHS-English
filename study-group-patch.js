@@ -541,7 +541,7 @@
       if (!isCloudMode()) {
         var st = loadLocalState();
         if (String(pin).trim() !== String(st.teacherPin || DEFAULT_TEACHER_PIN)) {
-          return Promise.resolve({ ok: false, error: '教師密碼錯誤（預設 1153）。' });
+          return Promise.resolve({ ok: false, error: '教師密碼錯誤，請再試一次。' });
         }
         var gradeRecords = [];
         Object.keys(st.records).forEach(function (k) {
@@ -2024,15 +2024,11 @@
     openSGWindow('教師後台｜進度監控與開放控制', function (view) {
       var card = el('div', 'kmzSGCard');
       card.appendChild(el('h3', '', '🔐 教師身分驗證'));
-      card.appendChild(el('p', 'kmzSGMuted',
-        isCloudMode()
-          ? '目前連線模式：☁️ Google 試算表雲端同步（密碼於試算表「系統設定」分頁維護，預設 1153）。'
-          : '目前連線模式：💻 本機預覽模式（預設教師密碼：1153，登入後可直接在後台設定 Google 試算表連線）。'));
+      card.appendChild(el('p', 'kmzSGMuted', '請輸入教師密碼以進入後台管理進度與任務開放。'));
       var form = el('form', 'kmzSGLoginForm');
       var inp = el('input', 'kmzSGInput');
       inp.type = 'password';
-      inp.placeholder = '請輸入教師密碼（預設 1153）';
-      if (!isCloudMode()) inp.value = DEFAULT_TEACHER_PIN;
+      inp.placeholder = '請輸入教師密碼';
       var err = el('p', 'kmzSGError', '');
       var btn = el('button', 'kmzSGPrimaryBtn', '進入教師後台');
       btn.type = 'submit';
@@ -2509,8 +2505,13 @@
   function refreshStatusBadge() {
     var badge = document.getElementById('kmz-sg-mode-badge');
     if (!badge) return;
-    badge.textContent = isCloudMode() ? '☁️ Google 試算表同步中' : '💻 本機預覽模式（可連線 Google 試算表）';
-    badge.className = 'kmzSGModeBadge ' + (isCloudMode() ? 'isCloud' : 'isLocal');
+    if (isCloudMode()) {
+      badge.style.display = 'inline-block';
+      badge.textContent = '☁️ 雲端同步中';
+      badge.className = 'kmzSGModeBadge isCloud';
+    } else {
+      badge.style.display = 'none';
+    }
   }
 
   function mountStudyGroup() {
@@ -2522,7 +2523,7 @@
     bar.id = 'kmz-sg-bar';
 
     var head = el('div', 'kmzSGEntryHead');
-    head.appendChild(el('h4', '', '🎯 額外學習群組專區（15 回・單字背誦 → 文意選填＋閱測 → 四維檢討）'));
+    head.appendChild(el('h4', '', '🎯 額外學習群組專區（15 回・單字背誦 → 文意選填＋閱測 → 原文檢討）'));
     var badge = el('span', 'kmzSGModeBadge isLocal', '');
     badge.id = 'kmz-sg-mode-badge';
     head.appendChild(badge);
