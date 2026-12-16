@@ -699,7 +699,7 @@
   }
 
   // === Student Login ===
-  function openStudentPortal(grade) {
+  function openStudentPortal(grade, forcePicker) {
     if (!DATA) return;
     var gradeInfo = DATA.grades[grade];
     if (!gradeInfo) return;
@@ -713,8 +713,8 @@
       });
       return;
     }
-    openSGWindow('英文啟航計劃｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label + '登入', function (view) {
-      var loading = el('p', 'kmzSGMuted', '正在讀取名單與開放狀態...');
+    openSGWindow('英文啟航計劃｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
+      var loading = el('p', 'kmzSGMuted', '正在載入任務與進度...');
       view.body.appendChild(loading);
       api.getRosterAndReleases(grade).then(function (res) {
         if (!res || !res.ok) {
@@ -722,20 +722,42 @@
           return;
         }
         var requirePin = res.requireStudentPin === true;
-        try {
-          var saved = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null');
-          if (saved && saved.grade === grade && saved.id && (!requirePin || saved.pin)) {
-            api.loginStudent(grade, saved.id, saved.pin || '', requirePin).then(function (loginRes) {
+        var roster = (res.roster && res.roster.length) ? res.roster : DATA.defaultRoster[grade];
+        if (!forcePicker) {
+          try {
+            var saved = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null');
+            if (saved && saved.grade === grade && saved.id && (!requirePin || saved.pin)) {
+              api.loginStudent(grade, saved.id, saved.pin || '', requirePin).then(function (loginRes) {
+                if (loginRes && loginRes.ok) {
+                  showMissionMap(loginRes.student, loginRes.releases, loginRes.records, loginRes.usedPin || saved.pin || '');
+                } else {
+                  paintLogin(view, grade, roster, requirePin);
+                }
+              });
+              return;
+            }
+          } catch (e) {}
+          // 測試免登入模式：直接以第一位同學自動進入 15 回任務，免選座號姓名與密碼
+          if (!requirePin && roster.length) {
+            api.loginStudent(grade, roster[0].id, '', false).then(function (loginRes) {
               if (loginRes && loginRes.ok) {
-                showMissionMap(loginRes.student, loginRes.releases, loginRes.records, loginRes.usedPin || saved.pin || '');
+                var activePin = loginRes.usedPin || '';
+                try {
+                  sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify({
+                    grade: grade, id: loginRes.student.id, pin: activePin
+                  }));
+                } catch (ex) {}
+                showMissionMap(loginRes.student, loginRes.releases || {}, loginRes.records || {}, activePin);
               } else {
-                paintLogin(view, grade, res.roster || DATA.defaultRoster[grade], requirePin);
+                paintLogin(view, grade, roster, requirePin);
               }
+            }).catch(function () {
+              paintLogin(view, grade, roster, requirePin);
             });
             return;
           }
-        } catch (e) {}
-        paintLogin(view, grade, res.roster || DATA.defaultRoster[grade], requirePin);
+        }
+        paintLogin(view, grade, roster, requirePin);
       }).catch(function () {
         loading.textContent = '無法連線至 Google 試算表，請檢查 Apps Script 網址或網路狀態。';
       });
@@ -821,7 +843,7 @@
       switchBtn.type = 'button';
       switchBtn.addEventListener('click', function () {
         try { sessionStorage.removeItem(SESSION_STUDENT_KEY); } catch (e) {}
-        openStudentPortal(student.grade);
+        openStudentPortal(student.grade, true);
       });
       view.bar.appendChild(switchBtn);
 
@@ -2599,7 +2621,7 @@
 
     var header = el('div', 'entryHeader kmzSailHeader');
     var titleWrap = el('div', 'inlineTitle');
-    titleWrap.append(el('h2', '', '⛵ 英文啟航計劃'), el('span', '', '從啟航到登岸・同步段考一路陪跑到畢業'));
+    titleWrap.append(el('h2', '', '⛵ 英文啟航計劃'));
 
     var headRight = el('div', 'kmzSailHeadRight');
     var badge = el('span', 'kmzSGModeBadge isCloud', '');
