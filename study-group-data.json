@@ -1,5 +1,5 @@
 {
-  "version": "sail-plan-115-1-3-v2",
+  "version": "sail-plan-115-1-3-v3",
   "errorReasons": [
     {
       "id": "vocab",
@@ -1178,30 +1178,31 @@
     "g2": {
       "label": "高二破浪",
       "shortLabel": "高二破浪",
-      "examScope": "115-1 第三次段考 1,469 精銳字庫（B3 L7–9・解析英語 461・7000單 3+10）｜每週兩篇獨立循環：背單字＋四選一 → 5 題閱讀測驗（讀中點字查詞＋存自訂單字區）→ 原句對照檢討（全程自動斷點記憶）",
+      "examScope": "共 30 篇自主進度精讀（完整覆蓋高二三段 1,469 精銳字庫，0 超綱難字）｜每篇：背單字＋四選一 → 5 題閱測（讀中點字存自訂單字）→ 原句對照檢討",
       "missions": [
         {
-          "id": "G2-M01",
+          "id": "G2-A01",
           "num": 1,
-          "week": 1,
-          "dayTag": "醫療史與公衛 × 身體科學與復健",
-          "title": "第 1 週｜歷史瘟疫與現代公衛防線 × 運動痠痛背後",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "醫療史與公衛",
+          "title": "第 1 篇｜歷史瘟疫與現代公衛防線",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": true,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "open",
             "unlockAt": ""
           },
           "articles": [
             {
-              "id": "G2-W1-A1",
+              "id": "G2-A01",
               "articleNum": 1,
-              "label": "第一篇",
+              "label": "第 1 篇",
               "domain": "醫療史與公衛",
               "title": "歷史瘟疫與現代公衛防線",
               "enTitle": "Echoes of the Plague: How Past Pandemics Empower Modern Medicine",
@@ -1726,11 +1727,32 @@
                   "explanation": "作者在 S14 務實承認瘟疫仍可能回來（while pandemics may return＝審慎），但也強調共享知識與穩定勇氣是我們最強的防線（confident and hopeful），故選 (B)。"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "G2-A02",
+          "num": 2,
+          "week": null,
+          "dayTag": "身體科學與復健",
+          "title": "第 2 篇｜運動痠痛背後：筋膜、血液循環與科學復健",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": true,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "open",
+            "unlockAt": ""
+          },
+          "articles": [
             {
-              "id": "G2-W1-A2",
+              "id": "G2-A02",
               "articleNum": 2,
-              "label": "第二篇",
+              "label": "第 2 篇",
               "domain": "身體科學與復健",
               "title": "運動痠痛背後：筋膜、血液循環與科學復健",
               "enTitle": "Sore No More: Understanding Muscle Pain and Smart Recovery",
@@ -2273,27 +2295,28 @@
           ]
         },
         {
-          "id": "G2-M02",
-          "num": 2,
-          "week": 2,
-          "dayTag": "都市生態與外來種 × 臺灣城市野生動物",
-          "title": "第 2 週｜外來入侵種如何改寫城市鳥類生態 × 公園裡的「胖地瓜」",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "id": "G2-A03",
+          "num": 3,
+          "week": null,
+          "dayTag": "都市生態與外來種",
+          "title": "第 3 篇｜外來入侵種如何改寫城市鳥類生態",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": true,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "open",
             "unlockAt": ""
           },
           "articles": [
             {
-              "id": "G2-W2-A1",
-              "articleNum": 1,
-              "label": "第一篇",
+              "id": "G2-A03",
+              "articleNum": 3,
+              "label": "第 3 篇",
               "domain": "都市生態與外來種",
               "title": "外來入侵種如何改寫城市鳥類生態",
               "enTitle": "Loud Neighbors: How an Invasive Bird Took Over Urban Parks",
@@ -2820,11 +2843,32 @@
                   "explanation": "S14 明確列出生物學家與植物學專家推動的周全對策：蓋好垃圾桶（securing garbage bins）與種植原生灌木（choosing native plants），故選 (B)。"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "G2-A04",
+          "num": 4,
+          "week": null,
+          "dayTag": "臺灣城市野生動物",
+          "title": "第 4 篇｜公園裡的「胖地瓜」：黑冠麻鷺與都市微棲地",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": true,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "open",
+            "unlockAt": ""
+          },
+          "articles": [
             {
-              "id": "G2-W2-A2",
-              "articleNum": 2,
-              "label": "第二篇",
+              "id": "G2-A04",
+              "articleNum": 4,
+              "label": "第 4 篇",
               "domain": "臺灣城市野生動物",
               "title": "公園裡的「胖地瓜」：黑冠麻鷺與都市微棲地",
               "enTitle": "The Motionless Hunter: How Night Herons Made City Parks Their Home",
@@ -3402,234 +3446,494 @@
           ]
         },
         {
-          "id": "G2-M03",
-          "num": 3,
-          "week": 3,
-          "dayTag": "氣候變遷與水運 × 環境永續與消費史",
-          "title": "第 3 週｜當多瑙河見底 × 瓶裝水時代的代價",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
-          "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
-          ],
-          "ready": false,
-          "mode": "dual-reading-v2",
-          "defaultRelease": {
-            "mode": "locked",
-            "unlockAt": ""
-          }
-        },
-        {
-          "id": "G2-M04",
-          "num": 4,
-          "week": 4,
-          "dayTag": "AI 科技與媒體識讀 × 數位心理與專注力",
-          "title": "第 4 週｜行動電源危機與 AI 假圖 × 如果我們不再擁有專注力",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
-          "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
-          ],
-          "ready": false,
-          "mode": "dual-reading-v2",
-          "defaultRelease": {
-            "mode": "locked",
-            "unlockAt": ""
-          }
-        },
-        {
-          "id": "G2-M05",
+          "id": "G2-A05",
           "num": 5,
-          "week": 5,
-          "dayTag": "勞動經濟與職場 × 商業策略與空間設計",
-          "title": "第 5 週｜職場版圖翻轉 × 平板包裝與迷宮動線",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "氣候變遷與水運",
+          "title": "第 5 篇｜當多瑙河見底：極端乾旱與歐洲內陸航運危機",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M06",
+          "id": "G2-A06",
           "num": 6,
-          "week": 6,
-          "dayTag": "東方藝術與美學 × 品牌行銷與聽覺心理",
-          "title": "第 6 週｜筆墨裡的氣韻 × 三秒記住一個品牌",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "環境永續與消費史",
+          "title": "第 6 篇｜瓶裝水時代的代價：便利背後的環境與文化帳單",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M07",
+          "id": "G2-A07",
           "num": 7,
-          "week": 7,
-          "dayTag": "飲食文化與感官科學 × 學習科學與文具設計",
-          "title": "第 7 週｜不只是彈牙 × 手寫筆記為什麼更有效？文具設計與大腦記憶力",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "AI 科技與媒體識讀",
+          "title": "第 7 篇｜行動電源危機與 AI 假圖：數位生活的安全警訊",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M08",
+          "id": "G2-A08",
           "num": 8,
-          "week": 8,
-          "dayTag": "地理製圖與智慧財產 × 海洋史與視覺科學",
-          "title": "第 8 週｜地圖上的「幽靈街道」 × 海盜真的獨眼嗎？眼罩背後的暗視覺科學假說",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "數位心理與專注力",
+          "title": "第 8 篇｜如果我們不再擁有專注力：短影音時代的大腦修復術",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M09",
+          "id": "G2-A09",
           "num": 9,
-          "week": 9,
-          "dayTag": "結構力學與桌遊 × 玩具史與旋轉力學",
-          "title": "第 9 週｜抽出一塊積木的物理學 × 從傳統木陀螺到戰鬥陀螺",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "勞動經濟與職場",
+          "title": "第 9 篇｜職場版圖翻轉：照護經濟崛起與性別結構變遷",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M10",
+          "id": "G2-A10",
           "num": 10,
-          "week": 10,
-          "dayTag": "皇室工藝與拍賣文化 × 商業投資與英文慣用語",
-          "title": "第 10 週｜法貝熱冬日彩蛋 × 股市「暴跌」與「苦藥丸」",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "商業策略與空間設計",
+          "title": "第 10 篇｜平板包裝與迷宮動線：IKEA 如何打造全球居家帝國",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M11",
+          "id": "G2-A11",
           "num": 11,
-          "week": 11,
-          "dayTag": "影視戲劇與藝文頒獎 × 沙漠農業與極端環境",
-          "title": "第 11 週｜從喜劇獨白到紀錄片提名 × 荒漠裡的綠洲科技",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "東方藝術與美學",
+          "title": "第 11 篇｜筆墨裡的氣韻：東方書法在數位時代的動態新生",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M12",
+          "id": "G2-A12",
           "num": 12,
-          "week": 12,
-          "dayTag": "人際心理與品格修養 × 法律制度與公民參與",
-          "title": "第 12 週｜謙遜還是傲慢？團隊合作裡決定信任的關鍵特質 × 從選票到法庭",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "品牌行銷與聽覺心理",
+          "title": "第 12 篇｜三秒記住一個品牌：「聲音識別」如何悄悄影響消費",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M13",
+          "id": "G2-A13",
           "num": 13,
-          "week": 13,
-          "dayTag": "現代建築與城市交通 × 海洋科學與太空探測",
-          "title": "第 13 週｜通勤族的未來城市 × 從深海生物到星際電報",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "飲食文化與感官科學",
+          "title": "第 13 篇｜不只是彈牙：臺灣「QQ」口感背後的飲食美學",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M14",
+          "id": "G2-A14",
           "num": 14,
-          "week": 14,
-          "dayTag": "歷史文明與考古發現 × 科學方法與數據思維",
-          "title": "第 14 週｜古董盔甲與千年遺產 × 相關不等於因果",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "學習科學與文具設計",
+          "title": "第 14 篇｜手寫筆記為什麼更有效？文具設計與大腦記憶力",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
           }
         },
         {
-          "id": "G2-M15",
+          "id": "G2-A15",
           "num": 15,
-          "week": 15,
-          "dayTag": "日常生活與消費心理 × 生涯探索與長跑心態",
-          "title": "第 15 週｜結帳前的五秒鐘 × 給高二生的航行指南",
-          "scope": "高二第三次段考精銳字庫（B3 L7–9・解析英語 461・7000單 3+10，排除 Lv.1）｜每篇：背單字＋四選一 → 5 題閱測（讀中可查字點星）→ 原句對照檢討",
+          "week": null,
+          "dayTag": "地理製圖與智慧財產",
+          "title": "第 15 篇｜地圖上的「幽靈街道」：製圖師的防盜版秘密武器",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
           "questionTypes": [
-            "第一篇：背字→5題閱測→檢討",
-            "第二篇：背字→5題閱測→檢討"
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
           ],
           "ready": false,
-          "mode": "dual-reading-v2",
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A16",
+          "num": 16,
+          "week": null,
+          "dayTag": "海洋史與視覺科學",
+          "title": "第 16 篇｜海盜真的獨眼嗎？眼罩背後的暗視覺科學假說",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A17",
+          "num": 17,
+          "week": null,
+          "dayTag": "結構力學與桌遊",
+          "title": "第 17 篇｜抽出一塊積木的物理學：疊疊樂裡的平衡與風險",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A18",
+          "num": 18,
+          "week": null,
+          "dayTag": "玩具史與旋轉力學",
+          "title": "第 18 篇｜從傳統木陀螺到戰鬥陀螺：跨世代玩具的物理魅力",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A19",
+          "num": 19,
+          "week": null,
+          "dayTag": "皇室工藝與拍賣文化",
+          "title": "第 19 篇｜法貝熱冬日彩蛋：失落工藝、拍賣傳奇與文化密碼",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A20",
+          "num": 20,
+          "week": null,
+          "dayTag": "商業投資與英文慣用語",
+          "title": "第 20 篇｜股市「暴跌」與「苦藥丸」：聽懂職場必備的英文慣用語",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A21",
+          "num": 21,
+          "week": null,
+          "dayTag": "影視戲劇與藝文頒獎",
+          "title": "第 21 篇｜從喜劇獨白到紀錄片提名：一場頒獎晚宴背後的創作告白",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A22",
+          "num": 22,
+          "week": null,
+          "dayTag": "沙漠農業與極端環境",
+          "title": "第 22 篇｜荒漠裡的綠洲科技：仙人掌、耐旱作物與糧食安全",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A23",
+          "num": 23,
+          "week": null,
+          "dayTag": "人際心理與品格修養",
+          "title": "第 23 篇｜謙遜還是傲慢？團隊合作裡決定信任的關鍵特質",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A24",
+          "num": 24,
+          "week": null,
+          "dayTag": "法律制度與公民參與",
+          "title": "第 24 篇｜從選票到法庭：現代民主社會的司法、監察與官僚運作",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A25",
+          "num": 25,
+          "week": null,
+          "dayTag": "現代建築與城市交通",
+          "title": "第 25 篇｜通勤族的未來城市：從建築美學、公設到無縫大眾運輸",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A26",
+          "num": 26,
+          "week": null,
+          "dayTag": "海洋科學與太空探測",
+          "title": "第 26 篇｜從深海生物到星際電報：探索地球與宇宙最後邊疆",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A27",
+          "num": 27,
+          "week": null,
+          "dayTag": "歷史文明與考古發現",
+          "title": "第 27 篇｜古董盔甲與千年遺產：考古學家如何還原失落的帝國",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A28",
+          "num": 28,
+          "week": null,
+          "dayTag": "科學方法與數據思維",
+          "title": "第 28 篇｜相關不等於因果：看懂統計報告與科學驗證的關鍵思維",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A29",
+          "num": 29,
+          "week": null,
+          "dayTag": "日常生活與消費心理",
+          "title": "第 29 篇｜結帳前的五秒鐘：從商品陳列、標價到理性消費選擇",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
+          "defaultRelease": {
+            "mode": "locked",
+            "unlockAt": ""
+          }
+        },
+        {
+          "id": "G2-A30",
+          "num": 30,
+          "week": null,
+          "dayTag": "生涯探索與長跑心態",
+          "title": "第 30 篇｜給高二生的航行指南：如何在不確定中找到自己的方向",
+          "scope": "高二三段 1,469 精銳字庫（0 超綱難字）｜背單字＋四選一 → 5 題閱測（讀中點字點星）→ 原句對照檢討",
+          "questionTypes": [
+            "背單字＋四選一",
+            "5 題閱讀測驗",
+            "原句對照檢討"
+          ],
+          "ready": false,
+          "mode": "single-reading-v2",
           "defaultRelease": {
             "mode": "locked",
             "unlockAt": ""
@@ -3639,7 +3943,7 @@
       "icon": "🌊",
       "term": "115-1-3",
       "termLabel": "115上 第三次段考",
-      "subtitle": "同步 115上 第三次段考・14人・15回"
+      "subtitle": "同步 115上 第三次段考・30篇自主精讀"
     },
     "g3": {
       "label": "高三登岸",

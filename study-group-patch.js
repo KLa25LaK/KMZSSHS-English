@@ -30,7 +30,7 @@
   }
 
   function dataUrl() {
-    return scriptBaseUrl() + 'study-group-data.json?v=20261217-sail-8';
+    return scriptBaseUrl() + 'study-group-data.json?v=20261217-sail-9';
   }
 
   function getGasUrl() {
@@ -1233,9 +1233,13 @@
         if (r && r.reviewDone && r.examDone && r.clearDone) allDone += 1;
       });
 
+      var isArticleSeries = gradeInfo.missions.length > 0 && gradeInfo.missions[0].mode === 'single-reading-v2';
+      var unitWord = isArticleSeries ? '篇' : '回';
       var banner = el('div', 'kmzSGBanner');
-      banner.appendChild(el('div', 'kmzSGBannerTitle', '👋 ' + student.seat + '號 ' + student.name + '｜' + (gradeInfo.termLabel || '115上 第三次段考') + '（已完成 ' + allDone + ' / ' + gradeInfo.missions.length + ' 回）'));
-      banner.appendChild(el('div', 'kmzSGMuted', '每回三關：① 📖 背誦本回文章段考單字並驗收 → ② ✍️ 文意選填（10格）＋ 閱讀測驗（4題） → ③ 🔍 原文底線彈跳解析・點星同步進首頁「自訂單字區」'));
+      banner.appendChild(el('div', 'kmzSGBannerTitle', '👋 ' + student.seat + '號 ' + student.name + '｜' + (gradeInfo.termLabel || '115上 第三次段考') + '（已完成 ' + allDone + ' / ' + gradeInfo.missions.length + ' ' + unitWord + '）'));
+      banner.appendChild(el('div', 'kmzSGMuted', isArticleSeries
+        ? '共 ' + gradeInfo.missions.length + ' 篇自主進度精讀（不分週，照自己的步調往前走）：① 📖 背本篇單字＋四選一自測 → ② ✍️ 5 題閱讀測驗（讀中不會就點字查中文＋存自訂單字區） → ③ 🔍 原句同步對照檢討'
+        : '每回三關：① 📖 背誦本回文章段考單字並驗收 → ② ✍️ 文意選填（10格）＋ 閱讀測驗（4題） → ③ 🔍 原文底線彈跳解析・點星同步進首頁「自訂單字區」'));
       var sailFolder = getSelectedSailFolder();
       var starCount = getCustomFolderCount(sailFolder);
       var starRow = el('div', 'kmzSGActionRow');
@@ -1254,7 +1258,7 @@
 
         var card = el('div', 'kmzSGMissionCard' + (canEnter ? ' isOpen' : ' isLocked'));
         var top = el('div', 'kmzSGMissionTop');
-        top.appendChild(el('span', 'kmzSGPill', 'W' + m.week + ' · ' + m.dayTag));
+        top.appendChild(el('span', 'kmzSGPill', m.week ? ('W' + m.week + ' · ' + m.dayTag) : m.dayTag));
         top.appendChild(el('span', 'kmzSGStatusTag ' + (canEnter ? 'isOpen' : 'isLocked'),
           !openInfo.open ? ('🔒 ' + openInfo.label) : (m.ready ? '🔓 開放作答' : '📝 題目建置中')));
         card.appendChild(top);
@@ -1270,7 +1274,15 @@
 
         var savedResume = getMissionResume(student.grade, student.id, m.id);
         var lights = el('div', 'kmzSGLights');
-        if (m.articles && m.articles.length) {
+        if (m.articles && m.articles.length === 1) {
+          var a0s = savedResume && savedResume.articles && savedResume.articles['0'];
+          lights.appendChild(el('span', 'kmzSGLight' + ((a0s && a0s.quizTotal > 0) || rec.reviewDone ? ' isDone' : ''),
+            '📖 單字 ' + ((a0s && a0s.quizTotal > 0) ? (a0s.quizHits + '/' + a0s.quizTotal) : (rec.reviewDone ? '✅' : '⬜'))));
+          lights.appendChild(el('span', 'kmzSGLight' + ((a0s && a0s.submitted) || rec.examDone ? ' isDone' : ''),
+            '✍️ 閱測 ' + ((a0s && a0s.submitted) ? (a0s.correctCount + '/5題') : (rec.examDone ? (rec.examScore + '分') : '⬜'))));
+          lights.appendChild(el('span', 'kmzSGLight' + ((a0s && a0s.reviewDone) || rec.clearDone ? ' isDone' : ''),
+            '🔍 檢討 ' + (((a0s && a0s.reviewDone) || rec.clearDone) ? '✅' : '⬜')));
+        } else if (m.articles && m.articles.length > 1) {
           var a0 = savedResume && savedResume.articles && savedResume.articles['0'];
           var a1 = savedResume && savedResume.articles && savedResume.articles['1'];
           lights.appendChild(el('span', 'kmzSGLight' + ((a0 && a0.submitted) || rec.examDone ? ' isDone' : ''),
@@ -1293,18 +1305,26 @@
         var btnText = !openInfo.open ? '尚未開放'
           : (!m.ready ? '題目建置中（敬請期待）'
             : (savedResume && !savedResume.completedAll && savedResume.stepLabel ? '▶ 繼續上次進度'
-              : (rec.clearDone ? '查看／複習本週兩篇'
-                : (m.articles && m.articles.length ? '開始第一篇：背單字＋四選一'
-                  : (rec.examDone ? '繼續第 3 關：深度檢討' : (rec.reviewDone ? '進入第 2 關：文意選填＋閱測' : '開始第 1 關：背誦單字'))))));
+              : (rec.clearDone ? (m.articles && m.articles.length === 1 ? '查看／複習本篇' : '查看／複習本回')
+                : (m.articles && m.articles.length === 1 ? '開始本篇：背單字＋四選一'
+                  : (m.articles && m.articles.length > 1 ? '開始第一篇：背單字＋四選一'
+                    : (rec.examDone ? '繼續第 3 關：深度檢討' : (rec.reviewDone ? '進入第 2 關：文意選填＋閱測' : '開始第 1 關：背誦單字')))))));
         var btn = el('button', canEnter ? 'kmzSGPrimaryBtn' : 'kmzSGDisabledBtn', btnText);
         btn.type = 'button';
         btn.disabled = !canEnter;
         if (canEnter) {
           btn.addEventListener('click', function () {
-            openMission(student, m, rec, false, function (updatedRec) {
+            openMission(student, m, rec, false, function (updatedRec, nextMissionId) {
               if (updatedRec) records[m.id] = updatedRec;
+              if (nextMissionId) {
+                var nextM = (gradeInfo.missions || []).filter(function (x) { return x.id === nextMissionId; })[0];
+                if (nextM && nextM.ready && isMissionOpen(nextM, releases[nextM.id]).open) {
+                  openMission(student, nextM, records[nextM.id] || {}, false, arguments.callee);
+                  return;
+                }
+              }
               showMissionMap(student, releases, records, pin);
-            });
+            }, { gradeInfo: gradeInfo, releases: releases });
           });
         }
         card.appendChild(btn);
@@ -1314,9 +1334,10 @@
     });
   }
 
-  // === NEW: 6-Step Dual-Article Intensive Reading Mission Runner (含全程自動斷點記憶) ===
-  function openDualReadingMission(student, mission, initialRecord, isTeacherPreview, onBack) {
+  // === Standalone / Dual-Article Intensive Reading Mission Runner (含全程自動斷點記憶) ===
+  function openDualReadingMission(student, mission, initialRecord, isTeacherPreview, onBack, navCtx) {
     var articles = mission.articles || [];
+    var isSingle = articles.length === 1;
     var rec = Object.assign({
       reviewDone: false, reviewMin: 0, reviewAccuracy: 0, unknownVocab: [],
       examDone: false, examScore: null, examSeconds: 0, correctCount: 0, totalCount: allQuestionsOf(mission).length,
@@ -1370,16 +1391,16 @@
       if (!m) return '進行中';
       var idx = Number(m[1]);
       var kind = m[2];
-      var prefix = idx === 0 ? '第一篇' : '第二篇';
+      var prefix = isSingle ? '' : ((idx === 0 ? '第一篇' : '第二篇') + '・');
       var st = state.articles[String(idx)] || defaultArtState();
       if (kind === 'vocab') {
-        return prefix + '・背單字與四選一（已測 ' + st.quizTotal + ' 題）';
+        return prefix + '背單字與四選一（已測 ' + st.quizTotal + ' 題）';
       }
       if (kind === 'read') {
         var ansCnt = Object.keys(st.answers || {}).length;
-        return prefix + '・閱讀測驗（已答 ' + ansCnt + '/5 題）';
+        return prefix + '閱讀測驗（已答 ' + ansCnt + '/5 題）';
       }
-      return prefix + '・對答案與原句檢討（' + st.correctCount + '/5 題）';
+      return prefix + '對答案與原句檢討（' + st.correctCount + '/5 題）';
     }
 
     function saveLocalCheckpoint(completedAll) {
@@ -1440,7 +1461,7 @@
     }
 
     openSGWindow(mission.title, function (view) {
-      var backBtn = el('button', 'kmzSGSubBtn', isTeacherPreview ? '回教師後台' : '回每週列表（進度自動存）');
+      var backBtn = el('button', 'kmzSGSubBtn', isTeacherPreview ? '回教師後台' : (isSingle ? '回 30 篇總覽（進度自動存）' : '回任務列表（進度自動存）'));
       backBtn.type = 'button';
       backBtn.addEventListener('click', function () {
         saveLocalCheckpoint(false);
@@ -1450,13 +1471,13 @@
       view.bar.appendChild(backBtn);
 
       if (isTeacherPreview) {
-        view.body.appendChild(el('div', 'kmzSGNotice', '👁️ 教師預覽模式：可自由切換全部 6 個關卡檢視單字、5 題閱測與原句對照詳解，不會寫入學生紀錄。'));
+        view.body.appendChild(el('div', 'kmzSGNotice', '👁️ 教師預覽模式：可自由切換所有關卡檢視單字、5 題閱測與原句對照詳解，不會寫入學生紀錄。'));
       } else {
         var memTip = el('div', 'kmzSGMemStrip', '💾 已開啟全程斷點記憶：中途離開或關掉網頁，下次點進來會直接回到現在這個畫面與已勾選的答案！');
         view.body.appendChild(memTip);
       }
 
-      var stepper = el('div', 'kmzSGDualStepper');
+      var stepper = el('div', isSingle ? 'kmzSGStepper' : 'kmzSGDualStepper');
       var stageWrap = el('div', 'kmzSGStageWrap');
       view.body.append(stepper, stageWrap);
 
@@ -1472,9 +1493,9 @@
         var a0 = state.articles['0'] || defaultArtState();
         var a1 = state.articles['1'] || defaultArtState();
         var defs = [
-          { id: 'a0-vocab', grp: '第一篇', label: '① 背單字＋四選一', status: a0.quizTotal ? ('自測 ' + a0.quizHits + '/' + a0.quizTotal) : '隨時自評前進', unlocked: true },
-          { id: 'a0-read', grp: '第一篇', label: '② 閱讀測驗（5題）', status: a0.submitted ? ('已交卷 ' + a0.correctCount + '/5') : ('已答 ' + Object.keys(a0.answers || {}).length + '/5'), unlocked: true },
-          { id: 'a0-review', grp: '第一篇', label: '③ 原句對照檢討', status: a0.reviewDone ? '✅ 已檢討' : (a0.submitted ? '可檢討' : '交卷後開啟'), unlocked: isTeacherPreview || a0.submitted }
+          { id: 'a0-vocab', grp: isSingle ? '' : '第一篇', label: '① 背單字＋四選一', status: a0.quizTotal ? ('自測 ' + a0.quizHits + '/' + a0.quizTotal) : '隨時自評前進', unlocked: true },
+          { id: 'a0-read', grp: isSingle ? '' : '第一篇', label: '② 閱讀測驗（5題）', status: a0.submitted ? ('已交卷 ' + a0.correctCount + '/5') : ('已答 ' + Object.keys(a0.answers || {}).length + '/5'), unlocked: true },
+          { id: 'a0-review', grp: isSingle ? '' : '第一篇', label: '③ 原句對照檢討', status: a0.reviewDone ? '✅ 已檢討' : (a0.submitted ? '可檢討' : '交卷後開啟'), unlocked: isTeacherPreview || a0.submitted }
         ];
         if (articles.length > 1) {
           var a1Unlocked = isTeacherPreview || a0.submitted || a1.quizTotal > 0 || Object.keys(a1.answers || {}).length > 0;
@@ -1485,10 +1506,11 @@
           );
         }
         defs.forEach(function (d) {
-          var b = el('button', 'kmzSGStepBtn kmzSGDualStepBtn' + (state.step === d.id ? ' isActive' : '') + (!d.unlocked ? ' isLocked' : ''));
+          var b = el('button', 'kmzSGStepBtn' + (isSingle ? '' : ' kmzSGDualStepBtn') + (state.step === d.id ? ' isActive' : '') + (!d.unlocked ? ' isLocked' : ''));
           b.type = 'button';
           b.disabled = !d.unlocked;
-          b.append(el('small', 'kmzSGDualGrp', d.grp), el('strong', '', d.label), el('span', '', d.status));
+          if (d.grp) b.appendChild(el('small', 'kmzSGDualGrp', d.grp));
+          b.append(el('strong', '', d.label), el('span', '', d.status));
           b.addEventListener('click', function () {
             if (!d.unlocked) return;
             goStep(d.id);
@@ -1552,11 +1574,11 @@
         var art = articles[artIdx];
         var st = state.articles[String(artIdx)];
         var vocab = art.vocab || [];
-        var prefix = artIdx === 0 ? '第一篇' : '第二篇';
+        var prefix = isSingle ? (art.label || ('第 ' + mission.num + ' 篇')) : (artIdx === 0 ? '第一篇' : '第二篇');
 
         var topBanner = el('div', 'kmzSGBanner');
         topBanner.appendChild(el('div', 'kmzSGBannerTitle',
-          '📖 ' + prefix + '｜先背這篇的單字，同時用四選一測自己：' + art.title));
+          '📖 ' + prefix + '｜先背本篇單字，同時用四選一測自己：' + art.title));
         topBanner.appendChild(el('div', 'kmzSGMuted',
           '共 ' + vocab.length + ' 個本篇必背核心單字／片語。左邊背單字卡（不熟就點星存進「自訂單字區」），右邊隨時做四選一自測；覺得準備好了，自己按下方按鈕進入閱讀測驗！'));
         var folderBar = buildSailFolderBar(function () { paintVocabCard(); });
@@ -1814,12 +1836,12 @@
       function renderDualReadStep(artIdx) {
         var art = articles[artIdx];
         var st = state.articles[String(artIdx)];
-        var prefix = artIdx === 0 ? '第一篇' : '第二篇';
+        var prefix = isSingle ? (art.label || ('第 ' + mission.num + ' 篇')) : (artIdx === 0 ? '第一篇' : '第二篇');
         var matcher = buildVocabMatcher(art.vocab || []);
         var qs = art.questions || [];
 
         var topBanner = el('div', 'kmzSGBanner');
-        topBanner.appendChild(el('div', 'kmzSGBannerTitle', '✍️ ' + prefix + '閱讀測驗｜' + art.title));
+        topBanner.appendChild(el('div', 'kmzSGBannerTitle', '✍️ ' + prefix + '｜閱讀測驗（5 題）：' + art.title));
         topBanner.appendChild(el('div', 'kmzSGMuted',
           '💡 看文章過程中，只要有不會的英文單字，直接「點那個字」就能立刻看中文意思，並一鍵存進首頁「自訂單字區」！答案勾選會自動記憶。'));
         var liveMeta = el('div', 'kmzSGActionRow');
@@ -1909,7 +1931,7 @@
       function renderDualReviewStep(artIdx) {
         var art = articles[artIdx];
         var st = state.articles[String(artIdx)];
-        var prefix = artIdx === 0 ? '第一篇' : '第二篇';
+        var prefix = isSingle ? (art.label || ('第 ' + mission.num + ' 篇')) : (artIdx === 0 ? '第一篇' : '第二篇');
         var matcher = buildVocabMatcher(art.vocab || []);
         var qs = art.questions || [];
         var hits = qs.filter(function (q) { return st.answers[q.id] === q.answer; }).length;
@@ -1930,7 +1952,7 @@
         // Top score & looked-up vocab banner
         var banner = el('div', 'kmzSGBanner');
         banner.appendChild(el('div', 'kmzSGBannerTitle',
-          '🔍 ' + prefix + '對答案與原句檢討｜答對 ' + hits + ' / ' + qs.length + ' 題（' + score100 + ' 分）'));
+          '🔍 ' + prefix + '｜對答案與原句檢討（答對 ' + hits + ' / ' + qs.length + ' 題・' + score100 + ' 分）'));
         banner.appendChild(el('div', 'kmzSGMuted',
           '💡 點右側任何一題的「📍 對照原文」，左側原文就會立刻螢光標示對應原句並自動捲動對位；每題內也同步列出原句、中文句意與長難句骨架！'));
         var folderBar = buildSailFolderBar();
@@ -2140,9 +2162,11 @@
           nextBox.appendChild(nextArtBtn);
         } else {
           var a0Hits = (state.articles['0'] && state.articles['0'].correctCount) || 0;
-          nextBox.appendChild(el('h3', '', '🏆 本週兩篇閱讀測驗全部完成！'));
-          nextBox.appendChild(el('p', 'kmzSGMuted', '第一篇答對 ' + a0Hits + '/5 題 ＋ 第二篇答對 ' + hits + '/5 題（合計 ' + (a0Hits + hits) + ' / 10 題）。記得把這週點星的不熟字拿去「自訂單字區」反覆刷！'));
-          var doneBtn = el('button', 'kmzSGPrimaryBtn', '💾 完成本週任務並同步進度到雲端');
+          nextBox.appendChild(el('h3', '', isSingle ? ('🏆 ' + prefix + '完成！（答對 ' + hits + ' / ' + qs.length + ' 題）') : '🏆 本回兩篇閱讀測驗全部完成！'));
+          nextBox.appendChild(el('p', 'kmzSGMuted', isSingle
+            ? '照自己的步調往前走就好！別忘了把剛剛點星的不熟字拿去首頁「自訂單字區」反覆刷，也可以直接往下一篇前進。'
+            : ('第一篇答對 ' + a0Hits + '/5 題 ＋ 第二篇答對 ' + hits + '/5 題（合計 ' + (a0Hits + hits) + ' / 10 題）。記得把點星的不熟字拿去「自訂單字區」反覆刷！')));
+          var doneBtn = el('button', 'kmzSGPrimaryBtn', isSingle ? '💾 完成本篇並同步進度到雲端' : '💾 完成本回並同步進度到雲端');
           doneBtn.type = 'button';
           doneBtn.addEventListener('click', function () {
             st.reviewDone = true;
@@ -2155,8 +2179,27 @@
               paintStepper();
             });
           });
+          nextBox.appendChild(doneBtn);
+
+          if (isSingle && navCtx && navCtx.gradeInfo && !isTeacherPreview) {
+            var listM = navCtx.gradeInfo.missions || [];
+            var curPos = listM.findIndex(function (x) { return x.id === mission.id; });
+            var nextM = curPos >= 0 ? listM[curPos + 1] : null;
+            if (nextM && nextM.ready && isMissionOpen(nextM, (navCtx.releases || {})[nextM.id]).open) {
+              var goNextBtn = el('button', 'kmzSGPrimaryBtn', '➡️ 繼續下一篇：' + nextM.title + ' →');
+              goNextBtn.type = 'button';
+              goNextBtn.addEventListener('click', function () {
+                st.reviewDone = true;
+                saveLocalCheckpoint(true);
+                syncCloudProgress({ clearDone: true });
+                onBack(rec, nextM.id);
+              });
+              nextBox.appendChild(goNextBtn);
+            }
+          }
+
           var curF = getSelectedSailFolder();
-          var goCustom = el('button', 'kmzSGSubBtn', '⭐ 前往首頁「自訂單字區 → ' + curF + '」練這週星星單字（目前 ' + getCustomFolderCount(curF) + ' 字）→');
+          var goCustom = el('button', 'kmzSGSubBtn', '⭐ 前往首頁「自訂單字區 → ' + curF + '」練星星單字（目前 ' + getCustomFolderCount(curF) + ' 字）→');
           goCustom.type = 'button';
           goCustom.addEventListener('click', function () {
             st.reviewDone = true;
@@ -2165,7 +2208,7 @@
             syncCloudProgress({ clearDone: true });
             jumpToCustomFolder(curF);
           });
-          nextBox.append(doneBtn, goCustom);
+          nextBox.appendChild(goCustom);
         }
         rightCol.appendChild(nextBox);
 
@@ -2191,9 +2234,9 @@
   }
 
   // === Mission Runner ===
-  function openMission(student, mission, initialRecord, isTeacherPreview, onBack) {
+  function openMission(student, mission, initialRecord, isTeacherPreview, onBack, navCtx) {
     if (mission && mission.articles && mission.articles.length) {
-      openDualReadingMission(student, mission, initialRecord, isTeacherPreview, onBack);
+      openDualReadingMission(student, mission, initialRecord, isTeacherPreview, onBack, navCtx);
       return;
     }
     var rec = Object.assign({
@@ -3537,9 +3580,11 @@
     var fullyDone = records.filter(function (r) { return r.reviewDone && r.examDone && r.clearDone; }).length;
     var rushAlerts = records.filter(function (r) { return r.examDone && r.examSeconds > 0 && r.examSeconds < 60 && r.examScore < 60; }).length;
 
+    var totalM = gradeInfo.missions.length;
+    var unitLbl = (totalM > 0 && gradeInfo.missions[0].mode === 'single-reading-v2') ? '篇' : '回';
     var kpis = el('div', 'kmzSGKpiGrid');
     [
-      { label: '目前開放回數', val: openMissions.length + ' / 15 回' },
+      { label: '目前開放' + unitLbl + '數', val: openMissions.length + ' / ' + totalM + ' ' + unitLbl },
       { label: '三關全過人次', val: fullyDone + ' 人次' },
       { label: '已考平均分數', val: examScores.length ? (avgScore + ' 分') : '尚無' },
       { label: '疑快猜警示 (<60秒)', val: rushAlerts + ' 件' }
@@ -3552,7 +3597,7 @@
 
     var showAll = false;
     var filterRow = el('div', 'kmzSGActionRow');
-    var toggleBtn = el('button', 'kmzSGMiniBtn', '目前僅顯示已開放回次（點此切換顯示全部 15 回）');
+    var toggleBtn = el('button', 'kmzSGMiniBtn', '目前僅顯示已開放項目（點此切換顯示全部 ' + totalM + ' ' + unitLbl + '）');
     toggleBtn.type = 'button';
     filterRow.appendChild(toggleBtn);
     container.appendChild(filterRow);
@@ -3570,7 +3615,7 @@
       hr.appendChild(el('th', 'isSticky', '學生（共 ' + roster.length + ' 人）'));
       cols.forEach(function (m) {
         var open = isMissionOpen(m, releases[m.id]).open;
-        hr.appendChild(el('th', '', '第' + m.num + '回 ' + (open ? '🔓' : '🔒')));
+        hr.appendChild(el('th', '', '第' + m.num + unitLbl + ' ' + (open ? '🔓' : '🔒')));
       });
       thead.appendChild(hr);
       table.appendChild(thead);
@@ -3629,7 +3674,7 @@
 
     toggleBtn.addEventListener('click', function () {
       showAll = !showAll;
-      toggleBtn.textContent = showAll ? '目前顯示全部 15 回（點此只看已開放）' : '目前僅顯示已開放回次（點此切換顯示全部 15 回）';
+      toggleBtn.textContent = showAll ? ('目前顯示全部 ' + totalM + ' ' + unitLbl + '（點此只看已開放）') : ('目前僅顯示已開放項目（點此切換顯示全部 ' + totalM + ' ' + unitLbl + '）');
       paintTable();
     });
     paintTable();
@@ -3792,8 +3837,10 @@
     var releases = Object.assign({}, stateData.releases || {});
     var draft = {};
 
+    var totalCnt = gradeInfo.missions.length;
+    var unitW = (totalCnt > 0 && gradeInfo.missions[0].mode === 'single-reading-v2') ? '篇' : '回';
     var card = el('div', 'kmzSGCard');
-    card.appendChild(el('h3', '', '🔓 15 回任務開放控制（' + gradeInfo.label + '）'));
+    card.appendChild(el('h3', '', '🔓 ' + totalCnt + ' ' + unitW + '任務開放控制（' + gradeInfo.label + '）'));
     card.appendChild(el('p', 'kmzSGMuted', '可設定「立即開放」、「鎖定」或「定時自動開放」，改完按下方「儲存開放設定」即會同步至 Google 試算表。'));
 
     gradeInfo.missions.forEach(function (m) {
@@ -3804,7 +3851,7 @@
       var info = el('div', 'kmzSGReleaseInfo');
       info.append(
         el('strong', '', m.title + (m.ready ? ' ✅' : ' （待補題目）')),
-        el('small', 'kmzSGMuted', 'W' + m.week + ' · ' + m.dayTag)
+        el('small', 'kmzSGMuted', m.week ? ('W' + m.week + ' · ' + m.dayTag) : m.dayTag)
       );
 
       var ctrl = el('div', 'kmzSGReleaseCtrl');
@@ -3983,7 +4030,7 @@
     var folders = el('div', 'kmzSailFolders');
     [
       { grade: 'g1', icon: '⛵', title: '高一起航', sub: '同步 115上 第三次段考・15回實戰', cls: 'isG1' },
-      { grade: 'g2', icon: '🌊', title: '高二破浪', sub: '同步 115上 第三次段考・15回實戰', cls: 'isG2' },
+      { grade: 'g2', icon: '🌊', title: '高二破浪', sub: '同步 115上 第三次段考・30篇自主精讀', cls: 'isG2' },
       { grade: 'g3', icon: '🏝️', title: '高三登岸', sub: '學測衝刺航道・預留啟用', cls: 'isG3' }
     ].forEach(function (f) {
       var btn = el('button', 'kmzSailFolderBtn ' + f.cls);
