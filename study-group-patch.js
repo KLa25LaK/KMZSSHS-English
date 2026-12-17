@@ -30,7 +30,7 @@
   }
 
   function dataUrl() {
-    return scriptBaseUrl() + 'study-group-data.json?v=20261217-sail-9';
+    return scriptBaseUrl() + 'study-group-data.json?v=20261217-sail-30';
   }
 
   function getGasUrl() {
