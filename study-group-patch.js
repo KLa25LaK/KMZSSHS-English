@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261217-fast-1';
+  var DATA_VER = '20261217-g1-30';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
@@ -4168,7 +4168,7 @@
 
     var folders = el('div', 'kmzSailFolders');
     [
-      { grade: 'g1', icon: '⛵', title: '高一起航', sub: '同步 115上 第三次段考・15回實戰', cls: 'isG1' },
+      { grade: 'g1', icon: '⛵', title: '高一起航', sub: '同步 115上 第三次段考・30篇自主精讀', cls: 'isG1' },
       { grade: 'g2', icon: '🌊', title: '高二破浪', sub: '同步 115上 第三次段考・30篇自主精讀', cls: 'isG2' },
       { grade: 'g3', icon: '🏝️', title: '高三登岸', sub: '學測衝刺航道・預留啟用', cls: 'isG3' }
     ].forEach(function (f) {
