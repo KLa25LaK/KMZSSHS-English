@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-learning-system-v17-blank-select-unify";
+const CACHE_NAME = "english-learning-system-v18-fast-swr";
 const BASE = self.location.pathname.replace(/\/sw\.js$/, "").replace(/\/$/, "") || "";
 const STATIC_ASSETS = [`${BASE}/manifest.webmanifest`, `${BASE}/icon.svg`];
 
@@ -13,7 +13,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((key) => caches.delete(key))))
       .then(() => caches.open(CACHE_NAME).then((cache) => cache.addAll(STATIC_ASSETS)))
   );
   self.clients.claim();
@@ -24,17 +24,55 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Always prefer network for HTML/JS/CSS so bad chunk mixes don't stick as a white screen.
   const url = new URL(event.request.url);
-  const isAppShell =
-    url.pathname.endsWith(".html") ||
-    url.pathname.endsWith("/") ||
-    url.pathname.includes("/_next/") ||
-    url.pathname.endsWith(".js") ||
-    url.pathname.endsWith(".css");
+  // Never intercept cross-origin API calls (e.g. Google Apps Script)
+  if (url.origin !== self.location.origin) {
+    return;
+  }
 
-  if (isAppShell) {
-    event.respondWith(fetch(event.request));
+  // Keep HTML shell network-first so new ?v= script versions always arrive promptly
+  const isHtmlShell = url.pathname.endsWith(".html") || url.pathname.endsWith("/");
+  if (isHtmlShell) {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(event.request, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // Stale-While-Revalidate for JS, CSS, fonts, _next/static chunks (incl. 11MB dictionary), and JSON data:
+  // Instant return from local cache + silent background refresh!
+  const isCacheableStatic =
+    url.pathname.includes("/_next/static/") ||
+    url.pathname.includes("/sail-articles/") ||
+    url.pathname.endsWith(".js") ||
+    url.pathname.endsWith(".css") ||
+    url.pathname.endsWith(".woff2") ||
+    url.pathname.endsWith(".json");
+
+  if (isCacheableStatic) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then((cache) =>
+        cache.match(event.request).then((cached) => {
+          const networkPromise = fetch(event.request)
+            .then((res) => {
+              if (res && res.ok) {
+                cache.put(event.request, res.clone());
+              }
+              return res;
+            })
+            .catch(() => cached);
+          return cached || networkPromise;
+        })
+      )
+    );
     return;
   }
 

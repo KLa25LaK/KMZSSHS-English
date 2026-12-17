@@ -13,10 +13,14 @@
   var SAIL_FOLDER_PREF_KEY = 'kmz-sail-custom-folder-v1';
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
+  var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
+  var DATA_VER = '20261217-fast-1';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
+  var ARTICLE_CACHE = {};
   var activeTimer = null;
+  var activePortalTag = null;
 
   function scriptBaseUrl() {
     var scripts = document.getElementsByTagName('script');
@@ -30,7 +34,58 @@
   }
 
   function dataUrl() {
-    return scriptBaseUrl() + 'study-group-data.json?v=20261217-sail-30';
+    return scriptBaseUrl() + 'study-group-index.json?v=' + DATA_VER;
+  }
+
+  function isSingleArticleMission(m) {
+    return !!(m && (m.mode === 'single-reading-v2' || m.articleUrl || (m.articles && m.articles.length === 1)));
+  }
+
+  function loadMissionContent(mission) {
+    if (!mission) return Promise.resolve(mission);
+    if (mission.articles && mission.articles.length) return Promise.resolve(mission);
+    if (!mission.articleUrl) return Promise.resolve(mission);
+    if (ARTICLE_CACHE[mission.id]) {
+      mission.articles = [ARTICLE_CACHE[mission.id]];
+      return Promise.resolve(mission);
+    }
+    var url = scriptBaseUrl() + mission.articleUrl + '?v=' + DATA_VER;
+    return fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (art) {
+      ARTICLE_CACHE[mission.id] = art;
+      mission.articles = [art];
+      (art.vocab || []).forEach(function (v) { registerVocabObjIntoGloss(v, false); });
+      return mission;
+    });
+  }
+
+  function prefetchNextMission(gradeInfo, currentMission) {
+    if (!gradeInfo || !gradeInfo.missions || !currentMission) return;
+    var idx = gradeInfo.missions.findIndex(function (x) { return x.id === currentMission.id; });
+    var nextM = idx >= 0 ? gradeInfo.missions[idx + 1] : null;
+    if (nextM && nextM.ready && nextM.articleUrl && !ARTICLE_CACHE[nextM.id]) {
+      window.setTimeout(function () {
+        loadMissionContent(nextM).catch(function () {});
+      }, 600);
+    }
+  }
+
+  function loadPortalCache(grade) {
+    try {
+      var all = JSON.parse(localStorage.getItem(PORTAL_CACHE_KEY) || '{}');
+      return (all && all[grade]) || null;
+    } catch (e) { return null; }
+  }
+
+  function savePortalCache(grade, entry) {
+    try {
+      var all = JSON.parse(localStorage.getItem(PORTAL_CACHE_KEY) || '{}');
+      if (!all || typeof all !== 'object') all = {};
+      all[grade] = Object.assign({}, all[grade] || {}, entry, { updatedAt: Date.now() });
+      localStorage.setItem(PORTAL_CACHE_KEY, JSON.stringify(all));
+    } catch (e) {}
   }
 
   function getGasUrl() {
@@ -1034,7 +1089,7 @@
   function onEsc(e) {
     if (e.key === 'Escape') {
       if (document.getElementById('kmz-sg-popup')) closeSGPopup();
-      else closeSGWindow();
+      else { activePortalTag = null; closeSGWindow(); }
     }
   }
 
@@ -1050,7 +1105,7 @@
     var bar = el('div', 'kmzE3WindowBar kmzSGBar');
     var home = el('button', 'kmzE3Home', '回主頁');
     home.type = 'button';
-    home.addEventListener('click', closeSGWindow);
+    home.addEventListener('click', function () { activePortalTag = null; closeSGWindow(); });
     var heading = el('h2', '', title);
     bar.append(home, heading);
     var body = el('div', 'kmzE3WindowBody kmzSGBody');
@@ -1060,7 +1115,7 @@
     render({ body: body, bar: bar, heading: heading, win: win });
   }
 
-  // === Student Login ===
+  // === Student Login (快取秒開＋背景同步 Google 試算表) ===
   function openStudentPortal(grade, forcePicker, autoOpenMissionId) {
     if (!DATA) return;
     var gradeInfo = DATA.grades[grade];
@@ -1075,27 +1130,107 @@
       });
       return;
     }
-    openSGWindow('英文啟航計劃｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
-      var loading = el('p', 'kmzSGMuted', '正在載入任務與進度...');
-      view.body.appendChild(loading);
-      function enterWithLogin(loginRes, fallbackPin) {
-        var stu = loginRes.student;
-        var rels = loginRes.releases || {};
-        var recs = loginRes.records || {};
-        var activePin = loginRes.usedPin || fallbackPin || '';
-        if (autoOpenMissionId) {
-          var targetM = (gradeInfo.missions || []).filter(function (m) { return m.id === autoOpenMissionId; })[0];
-          if (targetM && targetM.ready && isMissionOpen(targetM, rels[targetM.id]).open) {
-            if (activePin) stu.pin = activePin;
-            openMission(stu, targetM, recs[targetM.id] || {}, false, function (updatedRec) {
-              if (updatedRec) recs[targetM.id] = updatedRec;
-              showMissionMap(stu, rels, recs, activePin);
-            });
-            return;
-          }
+
+    function enterWithSession(stu, rels, recs, activePin, syncState) {
+      if (activePin) stu.pin = activePin;
+      if (autoOpenMissionId) {
+        var targetM = (gradeInfo.missions || []).filter(function (m) { return m.id === autoOpenMissionId; })[0];
+        if (targetM && targetM.ready && isMissionOpen(targetM, rels[targetM.id]).open) {
+          activePortalTag = null;
+          openMission(stu, targetM, recs[targetM.id] || {}, false, function (updatedRec, nextMissionId) {
+            if (updatedRec) recs[targetM.id] = updatedRec;
+            if (nextMissionId) {
+              var nextM = (gradeInfo.missions || []).filter(function (x) { return x.id === nextMissionId; })[0];
+              if (nextM && nextM.ready && isMissionOpen(nextM, rels[nextM.id]).open) {
+                openMission(stu, nextM, recs[nextM.id] || {}, false, arguments.callee, { gradeInfo: gradeInfo, releases: rels });
+                return;
+              }
+            }
+            showMissionMap(stu, rels, recs, activePin, syncState);
+          }, { gradeInfo: gradeInfo, releases: rels });
+          return;
         }
-        showMissionMap(stu, rels, recs, activePin);
       }
+      showMissionMap(stu, rels, recs, activePin, syncState);
+    }
+
+    // Fast path: 0ms instant render from cache / default roster when !forcePicker & passwordless (or saved PIN)
+    var cached = loadPortalCache(grade);
+    var savedSess = null;
+    try { savedSess = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null'); } catch (e) {}
+    var hasSavedPin = !!(savedSess && savedSess.grade === grade && savedSess.id && savedSess.pin);
+    var canInstant = !forcePicker && (!(cached && cached.requireStudentPin === true) || hasSavedPin);
+
+    if (canInstant) {
+      var initRoster = (cached && cached.roster && cached.roster.length) ? cached.roster : (DATA.defaultRoster[grade] || []);
+      var initStu = (cached && cached.student) || (savedSess && savedSess.grade === grade && initRoster.filter(function (x) { return x.id === savedSess.id; })[0]) || initRoster[0];
+      if (initStu) {
+        var initRels = (cached && cached.releases) || {};
+        var initRecs = (cached && cached.records) || {};
+        var initPin = (savedSess && savedSess.pin) || (cached && cached.usedPin) || '';
+        var portalToken = 'map-' + grade + '-' + Date.now();
+        activePortalTag = portalToken;
+        var syncObj = { status: isCloudMode() ? 'syncing' : 'local', token: portalToken };
+        enterWithSession(Object.assign({ grade: grade }, initStu), initRels, initRecs, initPin, syncObj);
+
+        // Background sync with Google Sheets (zero UI blocking!)
+        if (isCloudMode()) {
+          api.getRosterAndReleases(grade).then(function (res) {
+            if (!res || !res.ok) {
+              var b = document.getElementById('kmz-sg-sync-pill');
+              if (b) b.textContent = '💾 本機快取模式（離線仍可作答）';
+              return;
+            }
+            var reqPin = res.requireStudentPin === true;
+            var freshRoster = (res.roster && res.roster.length) ? res.roster : initRoster;
+            savePortalCache(grade, { requireStudentPin: reqPin, roster: freshRoster, releases: res.releases || {} });
+            if (reqPin && !hasSavedPin) {
+              if (activePortalTag === portalToken) {
+                openStudentPortal(grade, true);
+              }
+              return;
+            }
+            var targetId = (savedSess && savedSess.grade === grade && savedSess.id) || initStu.id || (freshRoster[0] && freshRoster[0].id);
+            api.loginStudent(grade, targetId, initPin, reqPin).then(function (loginRes) {
+              if (!loginRes || !loginRes.ok) return;
+              var freshPin = loginRes.usedPin || initPin || '';
+              var freshStu = loginRes.student;
+              var freshRels = loginRes.releases || res.releases || {};
+              var freshRecs = loginRes.records || {};
+              try {
+                sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify({ grade: grade, id: freshStu.id, pin: freshPin }));
+              } catch (ex) {}
+              savePortalCache(grade, {
+                requireStudentPin: reqPin,
+                roster: freshRoster,
+                student: freshStu,
+                releases: freshRels,
+                records: freshRecs,
+                usedPin: freshPin
+              });
+              // Quietly update sync pill (and refresh map ONLY if still on map and records/releases changed)
+              if (activePortalTag === portalToken) {
+                var changed = JSON.stringify(initRecs) !== JSON.stringify(freshRecs) || JSON.stringify(initRels) !== JSON.stringify(freshRels);
+                if (changed) {
+                  showMissionMap(freshStu, freshRels, freshRecs, freshPin, { status: 'synced', token: portalToken });
+                } else {
+                  var pill = document.getElementById('kmz-sg-sync-pill');
+                  if (pill) { pill.textContent = '☁️ 雲端已同步'; pill.className = 'kmzSGPill isSynced'; }
+                }
+              }
+            }).catch(function () {});
+          }).catch(function () {
+            var b = document.getElementById('kmz-sg-sync-pill');
+            if (b) b.textContent = '💾 本機快取模式';
+          });
+        }
+        return;
+      }
+    }
+
+    openSGWindow('英文啟航計劃｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
+      var loading = el('p', 'kmzSGMuted', '正在載入名單與設定...');
+      view.body.appendChild(loading);
       api.getRosterAndReleases(grade).then(function (res) {
         if (!res || !res.ok) {
           loading.textContent = '連線失敗：' + ((res && res.error) || '請稍後再試');
@@ -1103,40 +1238,7 @@
         }
         var requirePin = res.requireStudentPin === true;
         var roster = (res.roster && res.roster.length) ? res.roster : DATA.defaultRoster[grade];
-        if (!forcePicker) {
-          try {
-            var saved = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null');
-            if (saved && saved.grade === grade && saved.id && (!requirePin || saved.pin)) {
-              api.loginStudent(grade, saved.id, saved.pin || '', requirePin).then(function (loginRes) {
-                if (loginRes && loginRes.ok) {
-                  enterWithLogin(loginRes, saved.pin || '');
-                } else {
-                  paintLogin(view, grade, roster, requirePin);
-                }
-              });
-              return;
-            }
-          } catch (e) {}
-          // 測試免登入模式：直接以第一位同學自動進入 15 回任務，免選座號姓名與密碼
-          if (!requirePin && roster.length) {
-            api.loginStudent(grade, roster[0].id, '', false).then(function (loginRes) {
-              if (loginRes && loginRes.ok) {
-                var activePin = loginRes.usedPin || '';
-                try {
-                  sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify({
-                    grade: grade, id: loginRes.student.id, pin: activePin
-                  }));
-                } catch (ex) {}
-                enterWithLogin(loginRes, activePin);
-              } else {
-                paintLogin(view, grade, roster, requirePin);
-              }
-            }).catch(function () {
-              paintLogin(view, grade, roster, requirePin);
-            });
-            return;
-          }
-        }
+        savePortalCache(grade, { requireStudentPin: requirePin, roster: roster, releases: res.releases || {} });
         paintLogin(view, grade, roster, requirePin);
       }).catch(function () {
         loading.textContent = '無法連線至 Google 試算表，請檢查 Apps Script 網址或網路狀態。';
@@ -1202,7 +1304,15 @@
             grade: grade, id: res.student.id, pin: activePin
           }));
         } catch (ex) {}
-        showMissionMap(res.student, res.releases || {}, res.records || {}, activePin);
+        savePortalCache(grade, {
+          requireStudentPin: requirePin,
+          roster: roster,
+          student: res.student,
+          releases: res.releases || {},
+          records: res.records || {},
+          usedPin: activePin
+        });
+        showMissionMap(res.student, res.releases || {}, res.records || {}, activePin, { status: 'synced' });
       }).catch(function () {
         submit.disabled = false;
         submit.textContent = '進入 15 回任務區';
@@ -1214,14 +1324,16 @@
     view.body.appendChild(card);
   }
 
-  // === Student 15-Mission Map ===
-  function showMissionMap(student, releases, records, pin) {
+  // === Student Mission Map ===
+  function showMissionMap(student, releases, records, pin, syncInfo) {
     if (pin) student.pin = pin;
     var gradeInfo = DATA.grades[student.grade];
+    if (syncInfo && syncInfo.token) activePortalTag = syncInfo.token;
     openSGWindow('英文啟航計劃・' + (gradeInfo.icon || '') + ' ' + gradeInfo.label + '｜' + student.name, function (view) {
       var switchBtn = el('button', 'kmzSGSubBtn', '切換學生');
       switchBtn.type = 'button';
       switchBtn.addEventListener('click', function () {
+        activePortalTag = null;
         try { sessionStorage.removeItem(SESSION_STUDENT_KEY); } catch (e) {}
         openStudentPortal(student.grade, true);
       });
@@ -1233,10 +1345,18 @@
         if (r && r.reviewDone && r.examDone && r.clearDone) allDone += 1;
       });
 
-      var isArticleSeries = gradeInfo.missions.length > 0 && gradeInfo.missions[0].mode === 'single-reading-v2';
+      var isArticleSeries = gradeInfo.missions.length > 0 && isSingleArticleMission(gradeInfo.missions[0]);
       var unitWord = isArticleSeries ? '篇' : '回';
       var banner = el('div', 'kmzSGBanner');
-      banner.appendChild(el('div', 'kmzSGBannerTitle', '👋 ' + student.seat + '號 ' + student.name + '｜' + (gradeInfo.termLabel || '115上 第三次段考') + '（已完成 ' + allDone + ' / ' + gradeInfo.missions.length + ' ' + unitWord + '）'));
+      var bHead = el('div', 'kmzSGCardHead');
+      bHead.appendChild(el('div', 'kmzSGBannerTitle', '👋 ' + student.seat + '號 ' + student.name + '｜' + (gradeInfo.termLabel || '115上 第三次段考') + '（已完成 ' + allDone + ' / ' + gradeInfo.missions.length + ' ' + unitWord + '）'));
+      if (isCloudMode()) {
+        var sPill = el('span', 'kmzSGPill' + (syncInfo && syncInfo.status === 'synced' ? ' isSynced' : ''),
+          syncInfo && syncInfo.status === 'synced' ? '☁️ 雲端已同步' : '☁️ 背景同步中…');
+        sPill.id = 'kmz-sg-sync-pill';
+        bHead.appendChild(sPill);
+      }
+      banner.appendChild(bHead);
       banner.appendChild(el('div', 'kmzSGMuted', isArticleSeries
         ? '共 ' + gradeInfo.missions.length + ' 篇自主進度精讀（不分週，照自己的步調往前走）：① 📖 背本篇單字＋四選一自測 → ② ✍️ 5 題閱讀測驗（讀中不會就點字查中文＋存自訂單字區） → ③ 🔍 原句同步對照檢討'
         : '每回三關：① 📖 背誦本回文章段考單字並驗收 → ② ✍️ 文意選填（10格）＋ 閱讀測驗（4題） → ③ 🔍 原文底線彈跳解析・點星同步進首頁「自訂單字區」'));
@@ -1274,7 +1394,8 @@
 
         var savedResume = getMissionResume(student.grade, student.id, m.id);
         var lights = el('div', 'kmzSGLights');
-        if (m.articles && m.articles.length === 1) {
+        var singleMode = isSingleArticleMission(m);
+        if (singleMode) {
           var a0s = savedResume && savedResume.articles && savedResume.articles['0'];
           lights.appendChild(el('span', 'kmzSGLight' + ((a0s && a0s.quizTotal > 0) || rec.reviewDone ? ' isDone' : ''),
             '📖 單字 ' + ((a0s && a0s.quizTotal > 0) ? (a0s.quizHits + '/' + a0s.quizTotal) : (rec.reviewDone ? '✅' : '⬜'))));
@@ -1305,8 +1426,8 @@
         var btnText = !openInfo.open ? '尚未開放'
           : (!m.ready ? '題目建置中（敬請期待）'
             : (savedResume && !savedResume.completedAll && savedResume.stepLabel ? '▶ 繼續上次進度'
-              : (rec.clearDone ? (m.articles && m.articles.length === 1 ? '查看／複習本篇' : '查看／複習本回')
-                : (m.articles && m.articles.length === 1 ? '開始本篇：背單字＋四選一'
+              : (rec.clearDone ? (singleMode ? '查看／複習本篇' : '查看／複習本回')
+                : (singleMode ? '開始本篇：背單字＋四選一'
                   : (m.articles && m.articles.length > 1 ? '開始第一篇：背單字＋四選一'
                     : (rec.examDone ? '繼續第 3 關：深度檢討' : (rec.reviewDone ? '進入第 2 關：文意選填＋閱測' : '開始第 1 關：背誦單字')))))));
         var btn = el('button', canEnter ? 'kmzSGPrimaryBtn' : 'kmzSGDisabledBtn', btnText);
@@ -1314,16 +1435,20 @@
         btn.disabled = !canEnter;
         if (canEnter) {
           btn.addEventListener('click', function () {
+            activePortalTag = null;
             openMission(student, m, rec, false, function (updatedRec, nextMissionId) {
-              if (updatedRec) records[m.id] = updatedRec;
+              if (updatedRec) {
+                records[m.id] = updatedRec;
+                savePortalCache(student.grade, { records: records });
+              }
               if (nextMissionId) {
                 var nextM = (gradeInfo.missions || []).filter(function (x) { return x.id === nextMissionId; })[0];
                 if (nextM && nextM.ready && isMissionOpen(nextM, releases[nextM.id]).open) {
-                  openMission(student, nextM, records[nextM.id] || {}, false, arguments.callee);
+                  openMission(student, nextM, records[nextM.id] || {}, false, arguments.callee, { gradeInfo: gradeInfo, releases: releases });
                   return;
                 }
               }
-              showMissionMap(student, releases, records, pin);
+              showMissionMap(student, releases, records, pin, { status: 'synced' });
             }, { gradeInfo: gradeInfo, releases: releases });
           });
         }
@@ -2233,9 +2358,23 @@
     });
   }
 
-  // === Mission Runner ===
+  // === Mission Runner (支援按需懶載入單篇 JSON) ===
   function openMission(student, mission, initialRecord, isTeacherPreview, onBack, navCtx) {
+    if (mission && mission.articleUrl && !(mission.articles && mission.articles.length)) {
+      openSGWindow(mission.title, function (view) {
+        var msg = el('p', 'kmzSGMuted', '正在載入本篇文章與單字卡（約 18 KB）...');
+        view.body.appendChild(msg);
+        loadMissionContent(mission).then(function (loaded) {
+          if (navCtx && navCtx.gradeInfo) prefetchNextMission(navCtx.gradeInfo, loaded);
+          openDualReadingMission(student, loaded, initialRecord, isTeacherPreview, onBack, navCtx);
+        }).catch(function () {
+          msg.textContent = '❌ 載入文章失敗，請檢查網路後重試。';
+        });
+      });
+      return;
+    }
     if (mission && mission.articles && mission.articles.length) {
+      if (navCtx && navCtx.gradeInfo) prefetchNextMission(navCtx.gradeInfo, mission);
       openDualReadingMission(student, mission, initialRecord, isTeacherPreview, onBack, navCtx);
       return;
     }
@@ -4115,6 +4254,7 @@
     '.kmzSGMissionTop{display:flex;justify-content:space-between;gap:6px;align-items:center;flex-wrap:wrap}',
     '.kmzSGMissionScope{margin:0;font-size:13px;color:#b0bdd6;line-height:1.45;flex:1}',
     '.kmzSGPill{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;background:#1e2e4d;color:#cbd5e1}',
+    '.kmzSGPill.isSynced{background:#14532d;color:#86efac}',
     '.kmzSGPill.isMiss{background:#4c1d1d;color:#fecaca}',
     '.kmzSGStatusTag{font-size:12px;font-weight:800;padding:3px 8px;border-radius:999px}',
     '.kmzSGStatusTag.isOpen{background:#14532d;color:#86efac}',
