@@ -14,10 +14,10 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-quiz-v5';
+  var DATA_VER = '20261218-g1-quiz-v6';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
-  var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-state-v3';
+  var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
   var ACTIVE_G1_ROUTE = null;
   var G1_BOOT_AT = Date.now();
   var G1_RESTORING = false;
@@ -1907,23 +1907,41 @@
     });
   }
 
+  function g1ReadQuizProgressMap() {
+    try {
+      var parsed = JSON.parse(localStorage.getItem(G1_QUIZ_STATE_KEY) || '{}');
+      return (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
+    } catch (e) { return {}; }
+  }
+
   function g1SaveQuizSession(stateObj) {
     try {
-      if (!stateObj) sessionStorage.removeItem(G1_QUIZ_STATE_KEY);
-      else sessionStorage.setItem(G1_QUIZ_STATE_KEY, JSON.stringify(stateObj));
+      if (!stateObj || !stateObj.folderId) return;
+      var map = g1ReadQuizProgressMap();
+      map[stateObj.folderId] = stateObj;
+      localStorage.setItem(G1_QUIZ_STATE_KEY, JSON.stringify(map));
     } catch (e) {}
   }
 
   function g1LoadQuizSession(folderId) {
     try {
-      var raw = sessionStorage.getItem(G1_QUIZ_STATE_KEY);
-      if (!raw) return null;
-      var parsed = JSON.parse(raw);
+      var map = g1ReadQuizProgressMap();
+      var parsed = map[folderId];
       if (parsed && parsed.folderId === folderId && Array.isArray(parsed.questions) && parsed.questions.length) {
         return parsed;
       }
     } catch (e) {}
     return null;
+  }
+
+  function g1ClearQuizSession(folderId) {
+    try {
+      var map = g1ReadQuizProgressMap();
+      if (map[folderId]) {
+        delete map[folderId];
+        localStorage.setItem(G1_QUIZ_STATE_KEY, JSON.stringify(map));
+      }
+    } catch (e) {}
   }
 
   function openG1CleanFolders(routeMode) {
@@ -1974,12 +1992,32 @@
         var actionRow = el('div', 'kmzG1QuizActionBar');
         var quizCount = Math.min(G1_QUIZ_TARGET_COUNT, wordItems.length);
         var passNeed = g1PassThresholdOf(quizCount);
-        var quizBtn = el('button', 'kmzG1StartQuizBtn', '單字四選一測驗（隨機 ' + quizCount + ' 題）');
-        quizBtn.type = 'button';
-        quizBtn.addEventListener('click', function () {
-          openG1CleanVocabQuiz(folder, 'push', true);
-        });
-        actionRow.appendChild(quizBtn);
+        var savedQuiz = g1LoadQuizSession(folder.id);
+        var answeredAny = !!(savedQuiz && Array.isArray(savedQuiz.answers) && savedQuiz.answers.some(Boolean));
+        var hasInProgress = !!(savedQuiz && !savedQuiz.done && (savedQuiz.cursor > 0 || answeredAny) && savedQuiz.cursor < savedQuiz.questions.length);
+
+        if (hasInProgress) {
+          var resumeBtn = el('button', 'kmzG1StartQuizBtn', '繼續單字測驗（第 ' + (savedQuiz.cursor + 1) + ' / ' + savedQuiz.questions.length + ' 題）');
+          resumeBtn.type = 'button';
+          resumeBtn.addEventListener('click', function () {
+            openG1CleanVocabQuiz(folder, 'push', false);
+          });
+          actionRow.appendChild(resumeBtn);
+          var restartBtn = el('button', 'kmzG1NavBtn', '重新開始');
+          restartBtn.type = 'button';
+          restartBtn.addEventListener('click', function () {
+            openG1CleanVocabQuiz(folder, 'push', true);
+          });
+          actionRow.appendChild(restartBtn);
+        } else {
+          var quizBtn = el('button', 'kmzG1StartQuizBtn', '單字四選一測驗（隨機 ' + quizCount + ' 題）');
+          quizBtn.type = 'button';
+          quizBtn.addEventListener('click', function () {
+            openG1CleanVocabQuiz(folder, 'push', true);
+          });
+          actionRow.appendChild(quizBtn);
+        }
+
         if (passInfo && passInfo.passed) {
           var goReadBtn = el('button', 'kmzG1EnterReadBtn', '進入閱讀測驗 →');
           goReadBtn.type = 'button';
@@ -2072,12 +2110,23 @@
             recorded: false
           };
           g1SaveQuizSession(state);
+        } else if (!state.done && state.cursor < state.questions.length) {
+          // If tab closed right after a correct click before 420ms auto-advance finished, advance cleanly
+          var curQ = state.questions[state.cursor];
+          if (curQ && state.answers[state.cursor] === curQ.answer) {
+            state.cursor += 1;
+            if (state.cursor >= state.questions.length) state.done = true;
+            g1SaveQuizSession(state);
+          }
         }
 
         function renderQuiz() {
           if (G1_QUIZ_ADV_TIMER) {
             window.clearTimeout(G1_QUIZ_ADV_TIMER);
             G1_QUIZ_ADV_TIMER = null;
+          }
+          if (document.activeElement && typeof document.activeElement.blur === 'function') {
+            document.activeElement.blur();
           }
           view.body.replaceChildren();
           var qs = state.questions;
@@ -2204,7 +2253,15 @@
           promptMain.appendChild(spk);
           promptBox.appendChild(promptMain);
 
-          var optList = el('div', 'kmzG1QuizOpts');
+          var optList = el('div', 'kmzG1QuizOpts' + (answered ? '' : ' isFreshQ'));
+          if (!answered) {
+            var unlockHover = function () {
+              optList.classList.remove('isFreshQ');
+            };
+            optList.addEventListener('pointermove', function (ev) {
+              if (ev.pointerType === 'mouse' || ev.pointerType === 'pen') unlockHover();
+            }, { once: true });
+          }
           q.options.forEach(function (opt, oi) {
             var letter = 'ABCD'[oi];
             var cls = 'kmzG1QuizOpt';
@@ -5768,8 +5825,9 @@
     '.kmzG1QuizWord.isLookupable{cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--teal,#7dd3fc)}',
     '.kmzG1QuizPos{font-size:15px;font-weight:700;color:var(--muted,#94a3b8)}',
     '.kmzG1QuizOpts{display:grid;gap:10px}',
-    '.kmzG1QuizOpt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:54px;padding:12px 16px;text-align:left;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);font:inherit;font-size:17px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s}',
-    '.kmzG1QuizOpt:hover:not(:disabled){border-color:var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.12))}',
+    '.kmzG1QuizOpt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:54px;padding:12px 16px;text-align:left;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);font:inherit;font-size:17px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s;box-shadow:none;-webkit-tap-highlight-color:transparent}',
+    '.kmzG1QuizOpt:hover,.kmzG1QuizOpt:focus,.kmzG1QuizOpt:focus-visible{border-color:var(--line,#4a6085)!important;background:var(--panel-2,#1a2740)!important;color:var(--ink,#f4f7ff)!important;box-shadow:none!important;outline:none!important}',
+    '@media(hover:hover) and (pointer:fine){.kmzG1QuizOpts:not(.isFreshQ) .kmzG1QuizOpt:hover:not(:disabled){border-color:var(--teal,#7dd3fc)!important;background:var(--teal-soft,rgba(125,211,252,.12))!important}}',
     '.kmzG1QuizOpt:disabled{cursor:default}',
     '.kmzG1QuizOpt.isCorrect{border-color:#22c55e!important;background:rgba(34,197,94,.18)!important;color:#dcfce7!important}',
     '.kmzG1QuizOpt.isWrong{border-color:#f43f5e!important;background:rgba(244,63,94,.18)!important;color:#ffe4e6!important}',
