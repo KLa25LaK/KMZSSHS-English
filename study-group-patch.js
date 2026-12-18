@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-clean-v2';
+  var DATA_VER = '20261218-g1-clean-v3';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
@@ -1174,13 +1174,15 @@
   function registerG1FallbacksIntoGloss(data, persist) {
     hydrateExtraGloss();
     var gloss = window.__KMZ_GLOSS;
-    if (!gloss || !data || !data.folders) return;
+    if (!data || !data.folders) return;
+    window.__KMZ_G1_ROUND_MAP = window.__KMZ_G1_ROUND_MAP || {};
     data.folders.forEach(function (f) {
       (f.words || []).forEach(function (it) {
         var fb = it && (it.entry || it.fallback);
         if (!fb || !fb.word) return;
         var k = fb.word.toLowerCase();
-        if (!gloss[k]) {
+        window.__KMZ_G1_ROUND_MAP[k] = fb;
+        if (gloss && !gloss[k]) {
           gloss[k] = fb;
           if (persist) {
             try {
@@ -1323,39 +1325,108 @@
     return { word: raw, level: null, ipa: '', pos: '', meanings: [], examples: [] };
   }
 
-  function g1LookupTokenKey(token) {
-    var gloss = window.__KMZ_GLOSS || {};
-    var a = token.toLowerCase().replace(/^'+|'+$/g, '');
-    var cands = [a];
-    if (a.endsWith('ies') && a.length > 4) cands.push(a.slice(0, -3) + 'y');
-    if (a.endsWith('es') && a.length > 3) cands.push(a.slice(0, -2));
-    if (a.endsWith('s') && a.length > 3) cands.push(a.slice(0, -1));
-    if (a.endsWith('ing') && a.length > 5) {
-      cands.push(a.slice(0, -3));
-      cands.push(a.slice(0, -3) + 'e');
-    }
+  var G1_IRREG = {
+    began:'begin',begun:'begin',broke:'break',broken:'break',brought:'bring',built:'build',bought:'buy',
+    caught:'catch',chose:'choose',chosen:'choose',came:'come',dealt:'deal',drawn:'draw',drew:'draw',
+    driven:'drive',drove:'drive',fallen:'fall',fell:'fall',fed:'feed',felt:'feel',fought:'fight',
+    fled:'flee',flew:'fly',flown:'fly',forgot:'forget',forgotten:'forget',found:'find',froze:'freeze',
+    frozen:'freeze',gave:'give',given:'give',went:'go',gone:'go',grew:'grow',grown:'grow',heard:'hear',
+    held:'hold',hid:'hide',hidden:'hide',kept:'keep',knew:'know',known:'know',laid:'lay',led:'lead',
+    left:'leave',lent:'lend',lost:'lose',made:'make',meant:'mean',met:'meet',paid:'pay',ran:'run',
+    rose:'rise',risen:'rise',said:'say',saw:'see',seen:'see',sold:'sell',sent:'send',shook:'shake',
+    shaken:'shake',shone:'shine',shot:'shoot',shown:'show',sang:'sing',sung:'sing',sank:'sink',
+    sunk:'sink',sat:'sit',slept:'sleep',spoke:'speak',spoken:'speak',spent:'spend',stood:'stand',
+    stole:'steal',stolen:'steal',struck:'strike',swam:'swim',swum:'swim',taken:'take',took:'take',
+    taught:'teach',told:'tell',thought:'think',threw:'throw',thrown:'throw',understood:'understand',
+    woke:'wake',woken:'wake',wore:'wear',worn:'wear',won:'win',wrote:'write',written:'write',
+    better:'good',best:'good',worse:'bad',worst:'bad',children:'child',men:'man',women:'woman',
+    people:'person',feet:'foot',teeth:'tooth',mice:'mouse',crises:'crisis'
+  };
+
+  function g1IsRichEntry(e) {
+    if (!e || !e.word) return false;
+    var hasLv = e.level >= 1 && e.level <= 6;
+    var hasEx = g1ExamplesOf(e).length > 0;
+    var hasIpa = !!String(e.ipa || '').trim();
+    return (hasLv && (hasEx || hasIpa)) || (hasEx && hasIpa);
+  }
+
+  function g1LemmaCands(token) {
+    var a = String(token || '').toLowerCase().replace(/^'+|'+$/g, '');
+    var cands = [];
+    function push(w) { if (w && cands.indexOf(w) === -1) cands.push(w); }
+    push(a);
+    if (G1_IRREG[a]) push(G1_IRREG[a]);
+    if (a.endsWith('ies') && a.length > 4) push(a.slice(0, -3) + 'y');
+    if (a.endsWith('es') && a.length > 3) { push(a.slice(0, -2)); push(a.slice(0, -1)); }
+    if (a.endsWith('s') && a.length > 3) push(a.slice(0, -1));
+    if (a.endsWith('ied') && a.length > 4) push(a.slice(0, -3) + 'y');
     if (a.endsWith('ed') && a.length > 4) {
-      cands.push(a.slice(0, -2));
-      cands.push(a.slice(0, -1));
+      var st = a.slice(0, -2);
+      push(st);
+      push(st + 'e');
+      if (st.length >= 3 && st[st.length - 1] === st[st.length - 2]) push(st.slice(0, -1));
     }
+    if (a.endsWith('d') && a.length > 3) push(a.slice(0, -1));
+    if (a.endsWith('ing') && a.length > 5) {
+      var st2 = a.slice(0, -3);
+      push(st2);
+      push(st2 + 'e');
+      if (st2.length >= 3 && st2[st2.length - 1] === st2[st2.length - 2]) push(st2.slice(0, -1));
+    }
+    if (a.endsWith('er') && a.length > 4) {
+      var st3 = a.slice(0, -2);
+      push(st3);
+      push(st3 + 'e');
+      if (st3.length >= 3 && st3[st3.length - 1] === st3[st3.length - 2]) push(st3.slice(0, -1));
+    }
+    if (a.endsWith('est') && a.length > 5) {
+      var st4 = a.slice(0, -3);
+      push(st4);
+      push(st4 + 'e');
+    }
+    if (a.endsWith('ily') && a.length > 5) push(a.slice(0, -3) + 'y');
+    if (a.endsWith('ly') && a.length > 4) push(a.slice(0, -2));
+    return cands;
+  }
+
+  function g1FindEntryForToken(token) {
+    var gloss = window.__KMZ_GLOSS || {};
+    var cands = g1LemmaCands(token);
+    var roundMap = window.__KMZ_G1_ROUND_MAP || {};
+    // 1. Prefer exact Round 1-13 multi-example entry
+    for (var r = 0; r < cands.length; r++) {
+      if (roundMap[cands[r]] && g1IsRichEntry(roundMap[cands[r]])) return roundMap[cands[r]];
+    }
+    // 2. Prefer rich native 7000-word entry (with level + IPA/examples) over any bare stub (e.g. "shared" -> "share")
     for (var i = 0; i < cands.length; i++) {
-      if (gloss[cands[i]]) return cands[i];
+      var e = gloss[cands[i]];
+      if (g1IsRichEntry(e)) return e;
     }
-    return a;
+    // 3. Fallback to any existing entry with meanings
+    for (var j = 0; j < cands.length; j++) {
+      var e2 = gloss[cands[j]];
+      if (e2 && e2.word && (e2.meanings && e2.meanings.length)) return e2;
+    }
+    return null;
   }
 
   function g1RenderExampleSentence(sentence, skipSet, onLookupWord) {
     var p = document.createElement('p');
-    var gloss = window.__KMZ_GLOSS || {};
     var parts = String(sentence || '').split(/([A-Za-z][A-Za-z'-]*)/g).filter(Boolean);
     parts.forEach(function (part) {
       if (!/^[A-Za-z]/.test(part)) {
         p.appendChild(document.createTextNode(part));
         return;
       }
-      var k = g1LookupTokenKey(part);
-      var entry = gloss[k];
-      if (!entry || (skipSet && skipSet[k]) || G1_STOPWORDS[k]) {
+      var low = part.toLowerCase().replace(/^'+|'+$/g, '');
+      if (G1_STOPWORDS[low]) {
+        p.appendChild(document.createTextNode(part));
+        return;
+      }
+      var entry = g1FindEntryForToken(part);
+      var ek = entry ? entry.word.toLowerCase() : low;
+      if (!entry || (skipSet && (skipSet[ek] || skipSet[low])) || G1_STOPWORDS[ek]) {
         p.appendChild(document.createTextNode(part));
         return;
       }
@@ -1417,10 +1488,11 @@
     return box;
   }
 
-  function openG1RelatedDialog(entry, openPickerInitially, onSync) {
+  function openG1RelatedDialog(entry, openPickerInitially, onSync, historyStack) {
     closeG1RelatedDialog();
     if (!entry || !entry.word) return;
     var showPicker = !!openPickerInitially;
+    var stack = Array.isArray(historyStack) ? historyStack : [];
 
     var overlay = el('div', 'relatedOverlay kmzG1RelatedOverlay');
     overlay.id = 'kmz-g1-related-overlay';
@@ -1431,7 +1503,7 @@
       if (ev.target === overlay) closeG1RelatedDialog();
     });
 
-    var dialog = el('div', 'relatedDialog');
+    var dialog = el('div', 'relatedDialog kmzG1RichDialog');
     dialog.addEventListener('click', function (ev) { ev.stopPropagation(); });
     overlay.appendChild(dialog);
     document.body.appendChild(overlay);
@@ -1440,12 +1512,26 @@
       dialog.replaceChildren();
       var savedIn = g1SavedFolderOf(entry.word);
 
-      var closeBtn = el('button', 'closeDialog', '關閉');
+      var topActions = el('div', 'kmzG1DialogActions');
+      if (stack.length) {
+        var prevEntry = stack[stack.length - 1];
+        var backWordBtn = el('button', 'kmzG1DialogBackBtn', '← ' + prevEntry.word);
+        backWordBtn.type = 'button';
+        backWordBtn.addEventListener('click', function () {
+          openG1RelatedDialog(prevEntry, false, onSync, stack.slice(0, -1));
+        });
+        topActions.appendChild(backWordBtn);
+      }
+      var closeBtn = el('button', 'closeDialog kmzG1CloseBtn', '關閉');
       closeBtn.type = 'button';
       closeBtn.addEventListener('click', closeG1RelatedDialog);
-      dialog.appendChild(closeBtn);
+      topActions.appendChild(closeBtn);
+      dialog.appendChild(topActions);
 
-      var titleRow = el('div', 'relatedTitle');
+      var panel = el('article', 'wordDetailPanel kmzG1DialogPanel');
+      var info = el('div', 'wordInfo');
+
+      var topLine = el('div', 'wordTopLine');
       var starBtn = el('button', savedIn ? 'largeStar isSaved' : 'largeStar', '★');
       starBtn.type = 'button';
       starBtn.title = savedIn ? ('取消收藏：' + savedIn) : '收藏到自訂資料夾';
@@ -1461,10 +1547,6 @@
         }
       });
 
-      var infoWrap = el('div', '');
-      var topLine = el('div', 'dialogWordTopLine');
-      topLine.appendChild(el('h4', '', entry.word));
-      topLine.appendChild(el('span', '', entry.ipa ? ('/' + entry.ipa + '/') : ''));
       var spk = el('button', 'speakButton');
       spk.type = 'button';
       spk.setAttribute('aria-label', '播放 ' + entry.word + ' 發音');
@@ -1473,47 +1555,60 @@
       ico.appendChild(el('span', ''));
       spk.appendChild(ico);
       spk.addEventListener('click', function () { g1SpeakWord(entry.word); });
-      topLine.appendChild(spk);
 
-      var secLine = el('div', 'dialogWordSecondLine');
+      topLine.append(
+        starBtn,
+        el('strong', '', entry.word),
+        el('span', '', entry.ipa ? ('/' + entry.ipa + '/') : ''),
+        spk
+      );
+
+      var secLine = el('div', 'wordSecondLine');
       if (entry.level >= 1 && entry.level <= 6) secLine.appendChild(g1MakeLevelBadge(entry.level));
       if (entry.pos) secLine.appendChild(el('span', '', entry.pos));
       secLine.appendChild(el('span', '', (entry.meanings || []).join('；')));
 
-      infoWrap.append(topLine, secLine);
-      titleRow.append(starBtn, infoWrap);
-      dialog.appendChild(titleRow);
+      info.append(topLine, secLine);
+
+      if (savedIn) {
+        info.appendChild(el('div', 'savedNotice', '已收藏在「' + savedIn + '」。再點紅色星星可以取消收藏。'));
+      } else if (showPicker) {
+        info.appendChild(g1BuildFolderPicker(entry, function () {
+          showPicker = false;
+          renderDialog();
+          if (onSync) onSync();
+        }));
+      }
+
+      panel.appendChild(info);
 
       var exs = g1ExamplesOf(entry);
       if (exs.length) {
-        var exBox = el('div', 'relatedExample');
+        var exBox = el('div', 'wordExamples');
         var skip = {};
         skip[entry.word.toLowerCase()] = true;
         exs.forEach(function (ex) {
           var row = el('div', '');
           if (ex.pos) row.appendChild(el('span', 'examplePosTag', g1ShortPos(ex.pos)));
           row.appendChild(g1RenderExampleSentence(ex.en, skip, function (nextEntry, openP) {
-            openG1RelatedDialog(nextEntry, openP, onSync);
+            openG1RelatedDialog(nextEntry, openP, onSync, stack.concat([entry]));
           }));
           if (ex.zh) row.appendChild(el('span', '', ex.zh));
           exBox.appendChild(row);
         });
-        dialog.appendChild(exBox);
+        panel.appendChild(exBox);
       }
 
-      if (savedIn) {
-        dialog.appendChild(el('div', 'savedNotice', '已收藏在「' + savedIn + '」。再點紅色星星可以取消收藏。'));
-      } else if (showPicker) {
-        dialog.appendChild(g1BuildFolderPicker(entry, function () {
-          showPicker = false;
-          renderDialog();
-          if (onSync) onSync();
-        }));
-      }
+      dialog.appendChild(panel);
     }
 
     renderDialog();
   }
+
+  window.__KMZ_G1_WORD_POPUP = function (wordOrEntry, openPicker, onSync) {
+    var entry = (typeof wordOrEntry === 'string') ? g1FindEntryForToken(wordOrEntry) : wordOrEntry;
+    if (entry) openG1RelatedDialog(entry, !!openPicker, onSync);
+  };
 
   function openG1CleanFolders() {
     openG1CleanWindow('高一起航', function (view) {
@@ -1547,9 +1642,6 @@
       backBtn.addEventListener('click', openG1CleanFolders);
       view.bar.insertBefore(backBtn, view.bar.firstChild);
 
-      var expandedWord = null;
-      var pickerForWord = null;
-
       function renderVocabList() {
         view.body.replaceChildren();
         var viewer = el('section', 'vocabularyViewer kmzG1VocabViewer');
@@ -1560,8 +1652,6 @@
 
         wordItems.forEach(function (item) {
           var entry = g1ResolveEntry(item);
-          var wKey = entry.word.toLowerCase();
-          var isOpen = expandedWord === wKey;
           var savedIn = g1SavedFolderOf(entry.word);
 
           var itemBox = el('div', 'unitWordItem');
@@ -1576,94 +1666,18 @@
             openG1RelatedDialog(entry, !savedIn, renderVocabList);
           });
 
-          var btn = el('button', isOpen ? 'unitPracticeWordButton isActive' : 'unitPracticeWordButton');
+          var btn = el('button', 'unitPracticeWordButton');
           btn.type = 'button';
-          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
           btn.appendChild(el('strong', '', entry.word));
           btn.appendChild(g1MakeLevelBadge(entry.level, '—'));
           btn.appendChild(el('small', '', entry.pos || ''));
           btn.appendChild(el('small', '', (entry.meanings || []).join('；')));
           btn.addEventListener('click', function () {
-            expandedWord = (expandedWord === wKey) ? null : wKey;
-            pickerForWord = null;
-            renderVocabList();
+            openG1RelatedDialog(entry, false, renderVocabList);
           });
 
           rowWrap.append(quickStar, btn);
           itemBox.appendChild(rowWrap);
-
-          if (isOpen) {
-            var panel = el('article', 'wordDetailPanel');
-            var info = el('div', 'wordInfo');
-
-            var topLine = el('div', 'wordTopLine');
-            var bigStar = el('button', savedIn ? 'largeStar isSaved' : 'largeStar', '★');
-            bigStar.type = 'button';
-            bigStar.title = savedIn ? ('取消收藏：' + savedIn) : '收藏到自訂資料夾';
-            bigStar.addEventListener('click', function (ev) {
-              ev.stopPropagation();
-              if (savedIn) {
-                g1RemoveSavedWord(entry.word);
-                pickerForWord = null;
-                renderVocabList();
-              } else {
-                pickerForWord = (pickerForWord === wKey) ? null : wKey;
-                renderVocabList();
-              }
-            });
-
-            var spk = el('button', 'speakButton');
-            spk.type = 'button';
-            spk.setAttribute('aria-label', '播放 ' + entry.word + ' 發音');
-            var ico = el('span', 'speakerIcon');
-            ico.setAttribute('aria-hidden', 'true');
-            ico.appendChild(el('span', ''));
-            spk.appendChild(ico);
-            spk.addEventListener('click', function (ev) {
-              ev.stopPropagation();
-              g1SpeakWord(entry.word);
-            });
-
-            topLine.append(bigStar, el('strong', '', entry.word), el('span', '', entry.ipa ? ('/' + entry.ipa + '/') : ''), spk);
-
-            var secLine = el('div', 'wordSecondLine');
-            if (entry.level >= 1 && entry.level <= 6) secLine.appendChild(g1MakeLevelBadge(entry.level));
-            if (entry.pos) secLine.appendChild(el('span', '', entry.pos));
-            secLine.appendChild(el('span', '', (entry.meanings || []).join('；')));
-
-            info.append(topLine, secLine);
-
-            if (savedIn) {
-              info.appendChild(el('div', 'savedNotice', '已收藏在「' + savedIn + '」。再點紅色星星可以取消收藏。'));
-            } else if (pickerForWord === wKey) {
-              info.appendChild(g1BuildFolderPicker(entry, function () {
-                pickerForWord = null;
-                renderVocabList();
-              }));
-            }
-
-            panel.appendChild(info);
-
-            var exs = g1ExamplesOf(entry);
-            if (exs.length) {
-              var exWrap = el('div', 'wordExamples');
-              var skipSelf = {};
-              skipSelf[wKey] = true;
-              exs.forEach(function (ex) {
-                var exRow = el('div', '');
-                if (ex.pos) exRow.appendChild(el('span', 'examplePosTag', g1ShortPos(ex.pos)));
-                exRow.appendChild(g1RenderExampleSentence(ex.en, skipSelf, function (nextEntry, openP) {
-                  openG1RelatedDialog(nextEntry, openP, renderVocabList);
-                }));
-                if (ex.zh) exRow.appendChild(el('span', '', ex.zh));
-                exWrap.appendChild(exRow);
-              });
-              panel.appendChild(exWrap);
-            }
-
-            itemBox.appendChild(panel);
-          }
-
           grid.appendChild(itemBox);
         });
 
@@ -5053,7 +5067,15 @@
     '.kmzG1QuickStar:hover{opacity:1;transform:scale(1.08)}',
     '.kmzG1QuickStar.isSaved{color:var(--danger,#fb7185);opacity:1}',
     '.kmzG1Window .wordTopLine .largeStar{font-size:28px;margin-right:2px}',
-    '.kmzG1RelatedOverlay{z-index:10050!important}'
+    '.kmzG1RelatedOverlay{z-index:10050!important}',
+    '.kmzG1RichDialog{width:min(860px,100%)!important;padding:16px 18px 18px!important;gap:10px!important}',
+    '.kmzG1DialogActions{display:flex;align-items:center;justify-content:flex-end;gap:8px}',
+    '.kmzG1DialogBackBtn{margin-right:auto;min-height:34px;padding:4px 12px;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel,#142038);color:var(--teal,#7dd3fc);font:inherit;font-size:14px;font-weight:700;cursor:pointer}',
+    '.kmzG1DialogBackBtn:hover{border-color:var(--teal,#7dd3fc)}',
+    '.kmzG1CloseBtn{position:static!important;min-height:34px;padding:4px 14px}',
+    '.kmzG1DialogPanel{border:0!important;padding:4px 2px!important;background:transparent!important}',
+    '.kmzG1DialogPanel .wordTopLine .largeStar{font-size:32px;margin-right:2px}',
+    '@media(max-width:720px){.kmzG1DialogPanel{grid-template-columns:1fr!important}}'
   ].join('');
   document.head.appendChild(style);
 
