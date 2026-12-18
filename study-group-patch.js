@@ -14,10 +14,11 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261217-g1-30';
+  var DATA_VER = '20261218-g1-clean-v1';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
+  var G1_CLEAN_DATA = null;
   var ARTICLE_CACHE = {};
   var activeTimer = null;
   var activePortalTag = null;
@@ -1076,7 +1077,13 @@
   }
 
   // === Fullscreen Modal Window ===
+  function closeG1RelatedDialog() {
+    var ov = document.getElementById('kmz-g1-related-overlay');
+    if (ov) ov.remove();
+  }
+
   function closeSGWindow() {
+    closeG1RelatedDialog();
     closeSGPopup();
     clearActiveTimer();
     var win = document.getElementById('kmz-sg-window');
@@ -1088,7 +1095,8 @@
 
   function onEsc(e) {
     if (e.key === 'Escape') {
-      if (document.getElementById('kmz-sg-popup')) closeSGPopup();
+      if (document.getElementById('kmz-g1-related-overlay')) closeG1RelatedDialog();
+      else if (document.getElementById('kmz-sg-popup')) closeSGPopup();
       else { activePortalTag = null; closeSGWindow(); }
     }
   }
@@ -1115,8 +1123,539 @@
     render({ body: body, bar: bar, heading: heading, win: win });
   }
 
+  // === 高一起航：極簡 1-30 資料夾＋綁定 1-13 回原生單字庫與自訂資料夾收藏 ===
+  var G1_STOPWORDS = {
+    a:1,an:1,and:1,are:1,as:1,at:1,be:1,been:1,being:1,but:1,by:1,can:1,could:1,did:1,do:1,does:1,
+    for:1,from:1,had:1,has:1,have:1,he:1,her:1,him:1,his:1,i:1,if:1,in:1,is:1,it:1,its:1,me:1,my:1,
+    no:1,not:1,of:1,on:1,or:1,our:1,she:1,so:1,than:1,that:1,the:1,their:1,them:1,they:1,this:1,
+    to:1,us:1,was:1,we:1,were:1,when:1,while:1,with:1,you:1,your:1
+  };
+
+  function g1FoldersUrl() {
+    return scriptBaseUrl() + 'sail-g1-folders.json?v=' + DATA_VER;
+  }
+
+  function loadG1CleanData() {
+    if (G1_CLEAN_DATA) return Promise.resolve(G1_CLEAN_DATA);
+    return fetch(g1FoldersUrl()).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (json) {
+      G1_CLEAN_DATA = json;
+      registerG1FallbacksIntoGloss(json, false);
+      return json;
+    });
+  }
+
+  function registerG1FallbacksIntoGloss(data, persist) {
+    hydrateExtraGloss();
+    var gloss = window.__KMZ_GLOSS;
+    if (!gloss || !data || !data.folders) return;
+    data.folders.forEach(function (f) {
+      (f.words || []).forEach(function (it) {
+        if (!it || !it.fallback || !it.fallback.word) return;
+        var k = it.fallback.word.toLowerCase();
+        if (!gloss[k]) {
+          gloss[k] = it.fallback;
+          if (persist) {
+            try {
+              var cache = JSON.parse(localStorage.getItem(SAIL_EXTRA_GLOSS_KEY) || '{}');
+              if (!cache || typeof cache !== 'object') cache = {};
+              cache[k] = it.fallback;
+              localStorage.setItem(SAIL_EXTRA_GLOSS_KEY, JSON.stringify(cache));
+            } catch (e) {}
+          }
+        }
+      });
+    });
+  }
+
+  function waitForNativeGloss(cb) {
+    if (window.__KMZ_GLOSS && Object.keys(window.__KMZ_GLOSS).length > 100) {
+      hydrateExtraGloss();
+      if (G1_CLEAN_DATA) registerG1FallbacksIntoGloss(G1_CLEAN_DATA, false);
+      cb();
+      return;
+    }
+    var tries = 0;
+    var timer = window.setInterval(function () {
+      tries++;
+      if ((window.__KMZ_GLOSS && Object.keys(window.__KMZ_GLOSS).length > 100) || tries >= 80) {
+        window.clearInterval(timer);
+        hydrateExtraGloss();
+        if (G1_CLEAN_DATA) registerG1FallbacksIntoGloss(G1_CLEAN_DATA, false);
+        cb();
+      }
+    }, 100);
+  }
+
+  function g1ShortPos(pos) {
+    var t = String(pos || '').trim().toLowerCase();
+    if (t === 'noun') return 'n.';
+    if (t === 'verb') return 'v.';
+    if (t === 'adjective') return 'adj.';
+    if (t === 'adverb') return 'adv.';
+    if (t === 'preposition') return 'prep.';
+    if (t === 'conjunction') return 'conj.';
+    if (t === 'pronoun') return 'pron.';
+    if (t === 'interjection') return 'int.';
+    if (t === 'phrase') return 'phr.';
+    return pos || '';
+  }
+
+  function g1ExamplesOf(entry) {
+    if (!entry) return [];
+    if (Array.isArray(entry.examples) && entry.examples.length) return entry.examples;
+    if (entry.example) return [entry.example];
+    return [];
+  }
+
+  function g1LevelClass(level) {
+    return (level >= 1 && level <= 6) ? ('levelL' + level) : '';
+  }
+
+  function g1MakeLevelBadge(level, emptyLabel) {
+    var lv = (level >= 1 && level <= 6) ? level : null;
+    var cls = 'unitWordLevel' + (lv ? (' levelL' + lv) : '');
+    var sp = el('span', cls, lv ? ('L' + lv) : (emptyLabel || '—'));
+    sp.title = lv ? ('大考中心 7000 單 Level ' + lv) : '補充詞彙';
+    return sp;
+  }
+
+  function g1SpeakWord(word) {
+    if (!('speechSynthesis' in window) || !word) return;
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(word);
+    u.lang = 'en-US';
+    window.speechSynthesis.speak(u);
+  }
+
+  function g1SavedFolderOf(word) {
+    var list = readJsonArray(CUSTOM_WORDS_KEY);
+    var low = String(word || '').toLowerCase();
+    for (var i = 0; i < list.length; i++) {
+      if (String(list[i].word || '').toLowerCase() === low) return list[i].folder || '';
+    }
+    return '';
+  }
+
+  function g1SaveWordToFolder(entry, folderName) {
+    if (!entry || !entry.word || !folderName) return;
+    var gloss = window.__KMZ_GLOSS;
+    var k = entry.word.toLowerCase();
+    if (gloss && !gloss[k] && !gloss[entry.word]) {
+      gloss[k] = entry;
+      try {
+        var cache = JSON.parse(localStorage.getItem(SAIL_EXTRA_GLOSS_KEY) || '{}');
+        if (!cache || typeof cache !== 'object') cache = {};
+        cache[k] = entry;
+        localStorage.setItem(SAIL_EXTRA_GLOSS_KEY, JSON.stringify(cache));
+      } catch (e) {}
+    }
+    var list = readJsonArray(CUSTOM_WORDS_KEY).filter(function (it) {
+      return String(it.word || '').toLowerCase() !== k;
+    });
+    list.push({ word: entry.word, folder: folderName });
+    localStorage.setItem(CUSTOM_WORDS_KEY, JSON.stringify(list));
+    window.dispatchEvent(new Event('custom-saved-words-updated'));
+  }
+
+  function g1RemoveSavedWord(word) {
+    var k = String(word || '').toLowerCase();
+    var list = readJsonArray(CUSTOM_WORDS_KEY).filter(function (it) {
+      return String(it.word || '').toLowerCase() !== k;
+    });
+    localStorage.setItem(CUSTOM_WORDS_KEY, JSON.stringify(list));
+    window.dispatchEvent(new Event('custom-saved-words-updated'));
+  }
+
+  function g1AddCustomFolder(name) {
+    var clean = String(name || '').trim().slice(0, 18);
+    if (!clean) return false;
+    var folders = readJsonArray(CUSTOM_FOLDERS_KEY);
+    if (folders.indexOf(clean) !== -1 || folders.length >= 21) return false;
+    folders.push(clean);
+    localStorage.setItem(CUSTOM_FOLDERS_KEY, JSON.stringify(folders));
+    window.dispatchEvent(new Event('custom-folders-updated'));
+    return true;
+  }
+
+  function g1ResolveEntry(item) {
+    var gloss = window.__KMZ_GLOSS || {};
+    var raw = typeof item === 'string' ? item : (item && item.w) || '';
+    var key = raw.toLowerCase();
+    if (gloss[raw]) return gloss[raw];
+    if (gloss[key]) return gloss[key];
+    if (item && item.fallback) {
+      if (window.__KMZ_GLOSS) window.__KMZ_GLOSS[key] = item.fallback;
+      return item.fallback;
+    }
+    return { word: raw, level: null, ipa: '', pos: '', meanings: [], examples: [] };
+  }
+
+  function g1LookupTokenKey(token) {
+    var gloss = window.__KMZ_GLOSS || {};
+    var a = token.toLowerCase().replace(/^'+|'+$/g, '');
+    var cands = [a];
+    if (a.endsWith('ies') && a.length > 4) cands.push(a.slice(0, -3) + 'y');
+    if (a.endsWith('es') && a.length > 3) cands.push(a.slice(0, -2));
+    if (a.endsWith('s') && a.length > 3) cands.push(a.slice(0, -1));
+    if (a.endsWith('ing') && a.length > 5) {
+      cands.push(a.slice(0, -3));
+      cands.push(a.slice(0, -3) + 'e');
+    }
+    if (a.endsWith('ed') && a.length > 4) {
+      cands.push(a.slice(0, -2));
+      cands.push(a.slice(0, -1));
+    }
+    for (var i = 0; i < cands.length; i++) {
+      if (gloss[cands[i]]) return cands[i];
+    }
+    return a;
+  }
+
+  function g1RenderExampleSentence(sentence, skipSet, onLookupWord) {
+    var p = document.createElement('p');
+    var gloss = window.__KMZ_GLOSS || {};
+    var parts = String(sentence || '').split(/([A-Za-z][A-Za-z'-]*)/g).filter(Boolean);
+    parts.forEach(function (part) {
+      if (!/^[A-Za-z]/.test(part)) {
+        p.appendChild(document.createTextNode(part));
+        return;
+      }
+      var k = g1LookupTokenKey(part);
+      var entry = gloss[k];
+      if (!entry || (skipSet && skipSet[k]) || G1_STOPWORDS[k]) {
+        p.appendChild(document.createTextNode(part));
+        return;
+      }
+      var savedIn = g1SavedFolderOf(entry.word);
+      var wrap = el('span', 'relatedWordWrap');
+      var btn = el('button', ['relatedWord', savedIn ? 'isSaved' : '', g1LevelClass(entry.level)].filter(Boolean).join(' '), part);
+      btn.type = 'button';
+      btn.title = savedIn
+        ? ('已收藏在 ' + savedIn + (entry.level ? ' · L' + entry.level : ''))
+        : ('查看 ' + entry.word + (entry.level ? ' · L' + entry.level : ''));
+      btn.addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        onLookupWord(entry, false);
+      });
+      wrap.appendChild(btn);
+      p.appendChild(wrap);
+    });
+    return p;
+  }
+
+  function g1BuildFolderPicker(entry, onChanged) {
+    var box = el('div', 'folderPicker');
+    box.appendChild(el('p', '', '選擇要存入的自訂資料夾：'));
+    var folders = readJsonArray(CUSTOM_FOLDERS_KEY);
+    if (folders.length) {
+      folders.forEach(function (fname) {
+        var b = el('button', '', fname);
+        b.type = 'button';
+        b.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          g1SaveWordToFolder(entry, fname);
+          onChanged();
+        });
+        box.appendChild(b);
+      });
+    } else {
+      box.appendChild(el('span', 'emptyFolderNote', '還沒有自訂資料夾，可以直接在下面新增。'));
+    }
+    var creator = el('div', 'dialogFolderCreator');
+    var inp = document.createElement('input');
+    inp.maxLength = 18;
+    inp.placeholder = '新增資料夾名稱';
+    var addBtn = el('button', '', '新增資料夾');
+    addBtn.type = 'button';
+    function doAdd() {
+      var val = inp.value.trim();
+      if (!val) return;
+      if (g1AddCustomFolder(val)) {
+        g1SaveWordToFolder(entry, val);
+        onChanged();
+      }
+    }
+    addBtn.addEventListener('click', function (ev) { ev.stopPropagation(); doAdd(); });
+    inp.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter') { ev.preventDefault(); doAdd(); }
+    });
+    creator.append(inp, addBtn);
+    box.appendChild(creator);
+    return box;
+  }
+
+  function openG1RelatedDialog(entry, openPickerInitially, onSync) {
+    closeG1RelatedDialog();
+    if (!entry || !entry.word) return;
+    var showPicker = !!openPickerInitially;
+
+    var overlay = el('div', 'relatedOverlay kmzG1RelatedOverlay');
+    overlay.id = 'kmz-g1-related-overlay';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', entry.word + ' 說明');
+    overlay.addEventListener('click', function (ev) {
+      if (ev.target === overlay) closeG1RelatedDialog();
+    });
+
+    var dialog = el('div', 'relatedDialog');
+    dialog.addEventListener('click', function (ev) { ev.stopPropagation(); });
+    overlay.appendChild(dialog);
+    document.body.appendChild(overlay);
+
+    function renderDialog() {
+      dialog.replaceChildren();
+      var savedIn = g1SavedFolderOf(entry.word);
+
+      var closeBtn = el('button', 'closeDialog', '關閉');
+      closeBtn.type = 'button';
+      closeBtn.addEventListener('click', closeG1RelatedDialog);
+      dialog.appendChild(closeBtn);
+
+      var titleRow = el('div', 'relatedTitle');
+      var starBtn = el('button', savedIn ? 'largeStar isSaved' : 'largeStar', '★');
+      starBtn.type = 'button';
+      starBtn.title = savedIn ? ('取消收藏：' + savedIn) : '收藏到自訂資料夾';
+      starBtn.addEventListener('click', function () {
+        if (savedIn) {
+          g1RemoveSavedWord(entry.word);
+          showPicker = false;
+          renderDialog();
+          if (onSync) onSync();
+        } else {
+          showPicker = !showPicker;
+          renderDialog();
+        }
+      });
+
+      var infoWrap = el('div', '');
+      var topLine = el('div', 'dialogWordTopLine');
+      topLine.appendChild(el('h4', '', entry.word));
+      topLine.appendChild(el('span', '', entry.ipa ? ('/' + entry.ipa + '/') : ''));
+      var spk = el('button', 'speakButton');
+      spk.type = 'button';
+      spk.setAttribute('aria-label', '播放 ' + entry.word + ' 發音');
+      var ico = el('span', 'speakerIcon');
+      ico.setAttribute('aria-hidden', 'true');
+      ico.appendChild(el('span', ''));
+      spk.appendChild(ico);
+      spk.addEventListener('click', function () { g1SpeakWord(entry.word); });
+      topLine.appendChild(spk);
+
+      var secLine = el('div', 'dialogWordSecondLine');
+      if (entry.level >= 1 && entry.level <= 6) secLine.appendChild(g1MakeLevelBadge(entry.level));
+      if (entry.pos) secLine.appendChild(el('span', '', entry.pos));
+      secLine.appendChild(el('span', '', (entry.meanings || []).join('；')));
+
+      infoWrap.append(topLine, secLine);
+      titleRow.append(starBtn, infoWrap);
+      dialog.appendChild(titleRow);
+
+      var exs = g1ExamplesOf(entry);
+      if (exs.length) {
+        var exBox = el('div', 'relatedExample');
+        var skip = {};
+        skip[entry.word.toLowerCase()] = true;
+        exs.forEach(function (ex) {
+          var row = el('div', '');
+          if (ex.pos) row.appendChild(el('span', 'examplePosTag', g1ShortPos(ex.pos)));
+          row.appendChild(g1RenderExampleSentence(ex.en, skip, function (nextEntry, openP) {
+            openG1RelatedDialog(nextEntry, openP, onSync);
+          }));
+          if (ex.zh) row.appendChild(el('span', '', ex.zh));
+          exBox.appendChild(row);
+        });
+        dialog.appendChild(exBox);
+      }
+
+      if (savedIn) {
+        dialog.appendChild(el('div', 'savedNotice', '已收藏在「' + savedIn + '」。再點紅色星星可以取消收藏。'));
+      } else if (showPicker) {
+        dialog.appendChild(g1BuildFolderPicker(entry, function () {
+          showPicker = false;
+          renderDialog();
+          if (onSync) onSync();
+        }));
+      }
+    }
+
+    renderDialog();
+  }
+
+  function openG1CleanFolders() {
+    openSGWindow('高一起航', function (view) {
+      view.body.replaceChildren();
+      loadG1CleanData().then(function (g1Data) {
+        view.body.replaceChildren();
+        var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
+        (g1Data.folders || []).forEach(function (folder) {
+          var btn = el('button', 'kmzG1FolderItem' + (folder.ready ? ' isReady' : ' isPending'), folder.label);
+          btn.type = 'button';
+          if (folder.ready) {
+            btn.addEventListener('click', function () {
+              openG1CleanArticleVocab(folder);
+            });
+          } else {
+            btn.disabled = true;
+          }
+          grid.appendChild(btn);
+        });
+        view.body.appendChild(grid);
+      }).catch(function () {
+        view.body.appendChild(el('p', 'emptyFolderNote', '載入失敗，請重新整理頁面。'));
+      });
+    });
+  }
+
+  function openG1CleanArticleVocab(folder) {
+    openSGWindow(folder.label, function (view) {
+      var backBtn = el('button', 'kmzE3Home', '回高一起航');
+      backBtn.type = 'button';
+      backBtn.addEventListener('click', openG1CleanFolders);
+      view.bar.insertBefore(backBtn, view.bar.firstChild);
+
+      var expandedWord = null;
+      var pickerForWord = null;
+
+      function renderVocabList() {
+        view.body.replaceChildren();
+        var viewer = el('section', 'vocabularyViewer kmzG1VocabViewer');
+        var shell = el('div', 'unitWordShell');
+        var grid = el('div', 'unitWordGrid');
+
+        var wordItems = folder.words || [];
+        var skipUnitWords = {};
+        wordItems.forEach(function (it) {
+          var k = String((typeof it === 'string' ? it : it.w) || '').toLowerCase();
+          if (k) skipUnitWords[k] = true;
+        });
+
+        wordItems.forEach(function (item) {
+          var entry = g1ResolveEntry(item);
+          var wKey = entry.word.toLowerCase();
+          var isOpen = expandedWord === wKey;
+          var savedIn = g1SavedFolderOf(entry.word);
+
+          var itemBox = el('div', 'unitWordItem');
+          var rowWrap = el('div', 'kmzG1WordRow');
+
+          var quickStar = el('button', 'kmzG1QuickStar' + (savedIn ? ' isSaved' : ''), '★');
+          quickStar.type = 'button';
+          quickStar.title = savedIn ? ('已收藏在：' + savedIn) : '收藏到自訂資料夾';
+          quickStar.setAttribute('aria-label', (savedIn ? '查看或取消收藏 ' : '收藏 ') + entry.word);
+          quickStar.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            openG1RelatedDialog(entry, !savedIn, renderVocabList);
+          });
+
+          var btn = el('button', isOpen ? 'unitPracticeWordButton isActive' : 'unitPracticeWordButton');
+          btn.type = 'button';
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          btn.appendChild(el('strong', '', entry.word));
+          btn.appendChild(g1MakeLevelBadge(entry.level, '—'));
+          btn.appendChild(el('small', '', entry.pos || ''));
+          btn.appendChild(el('small', '', (entry.meanings || []).join('；')));
+          btn.addEventListener('click', function () {
+            expandedWord = (expandedWord === wKey) ? null : wKey;
+            pickerForWord = null;
+            renderVocabList();
+          });
+
+          rowWrap.append(quickStar, btn);
+          itemBox.appendChild(rowWrap);
+
+          if (isOpen) {
+            var panel = el('article', 'wordDetailPanel');
+            var info = el('div', 'wordInfo');
+
+            var topLine = el('div', 'wordTopLine');
+            var bigStar = el('button', savedIn ? 'largeStar isSaved' : 'largeStar', '★');
+            bigStar.type = 'button';
+            bigStar.title = savedIn ? ('取消收藏：' + savedIn) : '收藏到自訂資料夾';
+            bigStar.addEventListener('click', function (ev) {
+              ev.stopPropagation();
+              if (savedIn) {
+                g1RemoveSavedWord(entry.word);
+                pickerForWord = null;
+                renderVocabList();
+              } else {
+                pickerForWord = (pickerForWord === wKey) ? null : wKey;
+                renderVocabList();
+              }
+            });
+
+            var spk = el('button', 'speakButton');
+            spk.type = 'button';
+            spk.setAttribute('aria-label', '播放 ' + entry.word + ' 發音');
+            var ico = el('span', 'speakerIcon');
+            ico.setAttribute('aria-hidden', 'true');
+            ico.appendChild(el('span', ''));
+            spk.appendChild(ico);
+            spk.addEventListener('click', function (ev) {
+              ev.stopPropagation();
+              g1SpeakWord(entry.word);
+            });
+
+            topLine.append(bigStar, el('strong', '', entry.word), el('span', '', entry.ipa ? ('/' + entry.ipa + '/') : ''), spk);
+
+            var secLine = el('div', 'wordSecondLine');
+            if (entry.level >= 1 && entry.level <= 6) secLine.appendChild(g1MakeLevelBadge(entry.level));
+            if (entry.pos) secLine.appendChild(el('span', '', entry.pos));
+            secLine.appendChild(el('span', '', (entry.meanings || []).join('；')));
+
+            info.append(topLine, secLine);
+            panel.appendChild(info);
+
+            if (savedIn) {
+              panel.appendChild(el('div', 'savedNotice', '已收藏在「' + savedIn + '」。再點紅色星星可以取消收藏。'));
+            } else if (pickerForWord === wKey) {
+              panel.appendChild(g1BuildFolderPicker(entry, function () {
+                pickerForWord = null;
+                renderVocabList();
+              }));
+            }
+
+            var exs = g1ExamplesOf(entry);
+            if (exs.length) {
+              var exWrap = el('div', 'wordExamples');
+              var skipSelf = {};
+              skipSelf[wKey] = true;
+              exs.forEach(function (ex) {
+                var exRow = el('div', '');
+                if (ex.pos) exRow.appendChild(el('span', 'examplePosTag', g1ShortPos(ex.pos)));
+                exRow.appendChild(g1RenderExampleSentence(ex.en, skipSelf, function (nextEntry, openP) {
+                  openG1RelatedDialog(nextEntry, openP, renderVocabList);
+                }));
+                if (ex.zh) exRow.appendChild(el('span', '', ex.zh));
+                exWrap.appendChild(exRow);
+              });
+              panel.appendChild(exWrap);
+            }
+
+            itemBox.appendChild(panel);
+          }
+
+          grid.appendChild(itemBox);
+        });
+
+        shell.appendChild(grid);
+        viewer.appendChild(shell);
+        view.body.appendChild(viewer);
+      }
+
+      waitForNativeGloss(renderVocabList);
+    });
+  }
+
   // === Student Login (快取秒開＋背景同步 Google 試算表) ===
   function openStudentPortal(grade, forcePicker, autoOpenMissionId) {
+    if (grade === 'g1') {
+      openG1CleanFolders();
+      return;
+    }
     if (!DATA) return;
     var gradeInfo = DATA.grades[grade];
     if (!gradeInfo) return;
@@ -4469,15 +5008,28 @@
     '.kmzSGReviewQCard.isFocusedQ{border-color:#ffe2a0!important;box-shadow:0 0 0 2px rgba(255,226,160,.25)}',
     '.kmzSGQuoteZh{font-size:13px;color:#cbd5e1;line-height:1.55}',
     '.kmzSGQuoteSyntax{font-size:13px;color:#7dd3fc;background:#0a1c2e;border:1px dashed #38bdf8;padding:6px 8px;border-radius:6px;line-height:1.5}',
-    '.kmzSGCode{background:#0b1220;border:1px solid #22c55e;color:#86efac;padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:13px;margin:0}'
+    '.kmzSGCode{background:#0b1220;border:1px solid #22c55e;color:#86efac;padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:13px;margin:0}',
+    '.kmzG1FolderGrid{display:grid;grid-template-columns:1fr;gap:10px}',
+    '.kmzG1FolderItem{min-height:54px;padding:12px 18px;text-align:left!important;font-size:17px;font-weight:800;border-radius:10px;border:2px solid #5a7198;background:#1d2e4a;color:#f4f7ff;cursor:pointer;transition:border-color .15s,background .15s}',
+    '.kmzG1FolderItem.isReady:hover,.kmzG1FolderItem.isReady:focus-visible{border-color:#ffe08a;background:#263d61}',
+    '.kmzG1FolderItem.isPending{opacity:.42;cursor:not-allowed;border-color:#334666;background:#131f33}',
+    '.kmzG1VocabViewer{padding:14px!important}',
+    '.kmzG1WordRow{display:flex;align-items:stretch;gap:6px}',
+    '.kmzG1WordRow .unitPracticeWordButton{flex:1 1 auto;min-width:0}',
+    '.kmzG1QuickStar{flex:0 0 42px;min-height:58px;border:2px solid #445a80;border-radius:8px;background:#1a2942;color:#ffcc19;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;transition:border-color .15s,transform .12s}',
+    '.kmzG1QuickStar:hover{border-color:#ffe08a;transform:scale(1.04)}',
+    '.kmzG1QuickStar.isSaved{color:var(--danger,#fb7185);border-color:var(--danger,#fb7185);background:#331a27}',
+    '.kmzG1RelatedOverlay{z-index:10050!important}'
   ].join('');
   document.head.appendChild(style);
 
   function onGlossReady() {
     hydrateExtraGloss();
     if (DATA) registerDataVocabIntoGloss(DATA);
+    if (G1_CLEAN_DATA) registerG1FallbacksIntoGloss(G1_CLEAN_DATA, false);
     mountStudyGroup();
   }
+  loadG1CleanData().catch(function () {});
   new MutationObserver(mountStudyGroup).observe(document.body, { childList: true, subtree: true });
   window.addEventListener('kmz-retake-ready', onGlossReady);
   onGlossReady();
