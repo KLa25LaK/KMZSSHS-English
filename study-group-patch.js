@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-clean-v1';
+  var DATA_VER = '20261218-g1-clean-v2';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
@@ -1088,6 +1088,8 @@
     clearActiveTimer();
     var win = document.getElementById('kmz-sg-window');
     if (win) win.remove();
+    var g1win = document.getElementById('kmz-g1-window');
+    if (g1win) g1win.remove();
     document.body.classList.remove('kmzE3Lock');
     document.removeEventListener('keydown', onEsc);
     refreshStatusBadge();
@@ -1147,21 +1149,44 @@
     });
   }
 
+  function openG1CleanWindow(title, render) {
+    closeSGWindow();
+    document.body.classList.add('kmzE3Lock');
+    document.addEventListener('keydown', onEsc);
+    var win = el('div', 'kmzG1Window');
+    win.id = 'kmz-g1-window';
+    win.setAttribute('role', 'dialog');
+    win.setAttribute('aria-modal', 'true');
+    var inner = el('div', 'kmzG1Inner');
+    var bar = el('div', 'kmzG1Bar');
+    var home = el('button', 'kmzG1NavBtn', '回主頁');
+    home.type = 'button';
+    home.addEventListener('click', function () { activePortalTag = null; closeSGWindow(); });
+    var heading = el('h2', 'kmzG1Heading', title);
+    bar.append(home, heading);
+    var body = el('div', 'kmzG1Body');
+    inner.append(bar, body);
+    win.appendChild(inner);
+    document.body.appendChild(win);
+    render({ body: body, bar: bar, heading: heading, win: win });
+  }
+
   function registerG1FallbacksIntoGloss(data, persist) {
     hydrateExtraGloss();
     var gloss = window.__KMZ_GLOSS;
     if (!gloss || !data || !data.folders) return;
     data.folders.forEach(function (f) {
       (f.words || []).forEach(function (it) {
-        if (!it || !it.fallback || !it.fallback.word) return;
-        var k = it.fallback.word.toLowerCase();
+        var fb = it && (it.entry || it.fallback);
+        if (!fb || !fb.word) return;
+        var k = fb.word.toLowerCase();
         if (!gloss[k]) {
-          gloss[k] = it.fallback;
+          gloss[k] = fb;
           if (persist) {
             try {
               var cache = JSON.parse(localStorage.getItem(SAIL_EXTRA_GLOSS_KEY) || '{}');
               if (!cache || typeof cache !== 'object') cache = {};
-              cache[k] = it.fallback;
+              cache[k] = fb;
               localStorage.setItem(SAIL_EXTRA_GLOSS_KEY, JSON.stringify(cache));
             } catch (e) {}
           }
@@ -1284,6 +1309,11 @@
     var gloss = window.__KMZ_GLOSS || {};
     var raw = typeof item === 'string' ? item : (item && item.w) || '';
     var key = raw.toLowerCase();
+    // Prefer exact Round 1-13 multi-example entry when attached; fall back to window.__KMZ_GLOSS
+    if (item && item.entry && item.entry.word) {
+      if (window.__KMZ_GLOSS && !window.__KMZ_GLOSS[key]) window.__KMZ_GLOSS[key] = item.entry;
+      return item.entry;
+    }
     if (gloss[raw]) return gloss[raw];
     if (gloss[key]) return gloss[key];
     if (item && item.fallback) {
@@ -1486,7 +1516,7 @@
   }
 
   function openG1CleanFolders() {
-    openSGWindow('高一起航', function (view) {
+    openG1CleanWindow('高一起航', function (view) {
       view.body.replaceChildren();
       loadG1CleanData().then(function (g1Data) {
         view.body.replaceChildren();
@@ -1511,8 +1541,8 @@
   }
 
   function openG1CleanArticleVocab(folder) {
-    openSGWindow(folder.label, function (view) {
-      var backBtn = el('button', 'kmzE3Home', '回高一起航');
+    openG1CleanWindow(folder.label, function (view) {
+      var backBtn = el('button', 'kmzG1NavBtn', '回高一起航');
       backBtn.type = 'button';
       backBtn.addEventListener('click', openG1CleanFolders);
       view.bar.insertBefore(backBtn, view.bar.firstChild);
@@ -1527,11 +1557,6 @@
         var grid = el('div', 'unitWordGrid');
 
         var wordItems = folder.words || [];
-        var skipUnitWords = {};
-        wordItems.forEach(function (it) {
-          var k = String((typeof it === 'string' ? it : it.w) || '').toLowerCase();
-          if (k) skipUnitWords[k] = true;
-        });
 
         wordItems.forEach(function (item) {
           var entry = g1ResolveEntry(item);
@@ -1607,16 +1632,17 @@
             secLine.appendChild(el('span', '', (entry.meanings || []).join('；')));
 
             info.append(topLine, secLine);
-            panel.appendChild(info);
 
             if (savedIn) {
-              panel.appendChild(el('div', 'savedNotice', '已收藏在「' + savedIn + '」。再點紅色星星可以取消收藏。'));
+              info.appendChild(el('div', 'savedNotice', '已收藏在「' + savedIn + '」。再點紅色星星可以取消收藏。'));
             } else if (pickerForWord === wKey) {
-              panel.appendChild(g1BuildFolderPicker(entry, function () {
+              info.appendChild(g1BuildFolderPicker(entry, function () {
                 pickerForWord = null;
                 renderVocabList();
               }));
             }
+
+            panel.appendChild(info);
 
             var exs = g1ExamplesOf(entry);
             if (exs.length) {
@@ -5009,16 +5035,24 @@
     '.kmzSGQuoteZh{font-size:13px;color:#cbd5e1;line-height:1.55}',
     '.kmzSGQuoteSyntax{font-size:13px;color:#7dd3fc;background:#0a1c2e;border:1px dashed #38bdf8;padding:6px 8px;border-radius:6px;line-height:1.5}',
     '.kmzSGCode{background:#0b1220;border:1px solid #22c55e;color:#86efac;padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:13px;margin:0}',
+    '.kmzG1Window{position:fixed;inset:0;z-index:9999;background:var(--bg,#0d1526);color:var(--ink,#f4f7ff);overflow:auto;padding:18px}',
+    '.kmzG1Inner{max-width:1180px;margin:0 auto;display:grid;gap:16px}',
+    '.kmzG1Bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-bottom:6px;border-bottom:1px solid var(--line,rgba(148,163,184,.25))}',
+    '.kmzG1NavBtn{min-height:42px;padding:8px 16px;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);font:inherit;font-size:15px;font-weight:700;cursor:pointer}',
+    '.kmzG1NavBtn:hover{border-color:var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.12))}',
+    '.kmzG1Heading{margin:0;font-size:22px;font-weight:800;color:var(--ink,#f4f7ff);line-height:1.35}',
+    '.kmzG1Body{display:grid;gap:14px}',
     '.kmzG1FolderGrid{display:grid;grid-template-columns:1fr;gap:10px}',
-    '.kmzG1FolderItem{min-height:54px;padding:12px 18px;text-align:left!important;font-size:17px;font-weight:800;border-radius:10px;border:2px solid #5a7198;background:#1d2e4a;color:#f4f7ff;cursor:pointer;transition:border-color .15s,background .15s}',
-    '.kmzG1FolderItem.isReady:hover,.kmzG1FolderItem.isReady:focus-visible{border-color:#ffe08a;background:#263d61}',
-    '.kmzG1FolderItem.isPending{opacity:.42;cursor:not-allowed;border-color:#334666;background:#131f33}',
-    '.kmzG1VocabViewer{padding:14px!important}',
-    '.kmzG1WordRow{display:flex;align-items:stretch;gap:6px}',
+    '.kmzG1FolderItem{min-height:54px;padding:12px 18px;text-align:left!important;font-size:17px;font-weight:800;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);cursor:pointer;transition:border-color .15s,background .15s}',
+    '.kmzG1FolderItem.isReady:hover,.kmzG1FolderItem.isReady:focus-visible{border-color:var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.12))}',
+    '.kmzG1FolderItem.isPending{opacity:.42;cursor:not-allowed}',
+    '.kmzG1VocabViewer{padding:16px!important}',
+    '.kmzG1WordRow{display:flex;align-items:center;gap:6px}',
     '.kmzG1WordRow .unitPracticeWordButton{flex:1 1 auto;min-width:0}',
-    '.kmzG1QuickStar{flex:0 0 42px;min-height:58px;border:2px solid #445a80;border-radius:8px;background:#1a2942;color:#ffcc19;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;transition:border-color .15s,transform .12s}',
-    '.kmzG1QuickStar:hover{border-color:#ffe08a;transform:scale(1.04)}',
-    '.kmzG1QuickStar.isSaved{color:var(--danger,#fb7185);border-color:var(--danger,#fb7185);background:#331a27}',
+    '.kmzG1QuickStar{flex:0 0 34px;min-height:44px;border:0;border-radius:0;background:transparent;color:#ffcc19;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;opacity:.75;transition:opacity .15s,transform .12s}',
+    '.kmzG1QuickStar:hover{opacity:1;transform:scale(1.08)}',
+    '.kmzG1QuickStar.isSaved{color:var(--danger,#fb7185);opacity:1}',
+    '.kmzG1Window .wordTopLine .largeStar{font-size:28px;margin-right:2px}',
     '.kmzG1RelatedOverlay{z-index:10050!important}'
   ].join('');
   document.head.appendChild(style);
