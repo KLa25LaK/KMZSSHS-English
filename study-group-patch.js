@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-quiz-v6';
+  var DATA_VER = '20261218-g1-read-v1';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -2330,11 +2330,15 @@
 
   function openG1CleanReading(folder, routeMode) {
     saveG1Route({ view: 'reading', id: folder.id }, routeMode || 'push');
-    openG1CleanWindow(folder.label + '｜閱讀測驗', function (view) {
-      var vocabBackBtn = el('button', 'kmzG1NavBtn', '回單字表');
+    openG1CleanWindow(folder.label, function (view) {
+      view.win.classList.add('isReadingMode');
+      // Slim single-line top bar so header never steals vertical space from the 3:2 reading/question split
+      var homeBtn = view.bar.querySelector('.kmzG1NavBtn');
+      if (homeBtn) homeBtn.textContent = '主頁';
+      var vocabBackBtn = el('button', 'kmzG1NavBtn', '← 單字表');
       vocabBackBtn.type = 'button';
       vocabBackBtn.addEventListener('click', function () { openG1CleanArticleVocab(folder, 'push'); });
-      var listBackBtn = el('button', 'kmzG1NavBtn', '回高一起航');
+      var listBackBtn = el('button', 'kmzG1NavBtn', '高一起航');
       listBackBtn.type = 'button';
       listBackBtn.addEventListener('click', function () { openG1CleanFolders('push'); });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
@@ -2344,6 +2348,11 @@
       var submitted = false;
 
       function renderReading() {
+        var prevPass = view.body.querySelector('.kmzG1ReadPassage');
+        var prevQ = view.body.querySelector('.kmzG1ReadQuestions');
+        var passTop = prevPass ? prevPass.scrollTop : 0;
+        var qTop = prevQ ? prevQ.scrollTop : 0;
+
         view.body.replaceChildren();
         var wrap = el('div', 'kmzG1ReadLayout');
 
@@ -2393,7 +2402,7 @@
 
         var footer = el('div', 'kmzG1ReadFooter');
         if (!submitted) {
-          var submitBtn = el('button', 'kmzG1EnterReadBtn', '交卷（' + answeredCount + ' / ' + qs.length + '）');
+          var submitBtn = el('button', 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn', '交卷（' + answeredCount + ' / ' + qs.length + '）');
           submitBtn.type = 'button';
           submitBtn.disabled = answeredCount < qs.length;
           submitBtn.addEventListener('click', function () {
@@ -2416,6 +2425,10 @@
 
         wrap.append(passageCard, qCard);
         view.body.appendChild(wrap);
+
+        // Preserve both panes' independent scroll positions after clicking an option
+        passageCard.scrollTop = passTop;
+        qCard.scrollTop = qTop;
       }
 
       waitForNativeGloss(renderReading);
@@ -5799,18 +5812,28 @@
     '.kmzG1EnterReadBtn:hover:not(:disabled){background:rgba(34,197,94,.32)}',
     '.kmzG1EnterReadBtn:disabled{opacity:.45;cursor:not-allowed}',
     '.kmzG1BarReadBtn{margin-left:auto;min-height:40px;padding:6px 14px;font-size:15px}',
-    '.kmzG1ReadLayout{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:start}',
-    '@media(max-width:900px){.kmzG1ReadLayout{grid-template-columns:1fr}}',
-    '.kmzG1ReadPassage{display:grid;gap:14px}',
-    '.kmzG1ReadEnTitle{margin:0;font-size:21px;font-weight:900;color:var(--ink,#f4f7ff);line-height:1.35}',
-    '.kmzG1ReadPara{margin:0;font-size:18px;line-height:1.9;color:var(--ink,#f4f7ff)}',
-    '.kmzG1ReadQuestions{display:grid;gap:16px}',
-    '.kmzG1ReadQItem{display:grid;gap:8px}',
-    '.kmzG1ReadQStem{margin:0;font-size:16px;font-weight:800;line-height:1.5;color:var(--ink,#f4f7ff)}',
-    '.kmzG1ReadQOpts{display:grid;gap:8px}',
-    '.kmzG1ReadQOpt{min-height:44px;padding:10px 14px;font-size:15px;font-weight:600;line-height:1.45}',
-    '.kmzG1ReadQOpt.isSelected{border-color:var(--teal,#7dd3fc)!important;background:var(--teal-soft,rgba(125,211,252,.18))!important}',
-    '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:4px}',
+    '.kmzG1Window.isReadingMode{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:8px 12px 10px}',
+    '.kmzG1Window.isReadingMode .kmzG1Inner{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:8px;max-width:1240px;width:100%}',
+    '.kmzG1Window.isReadingMode .kmzG1Bar{flex:0 0 auto;flex-wrap:nowrap;gap:6px;padding-bottom:6px;min-width:0}',
+    '.kmzG1Window.isReadingMode .kmzG1NavBtn{flex:0 0 auto;white-space:nowrap;min-height:32px;padding:4px 10px;font-size:13px}',
+    '.kmzG1Window.isReadingMode .kmzG1Heading{flex:1 1 auto;min-width:0;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+    '.kmzG1Window.isReadingMode .kmzG1Body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}',
+    '.kmzG1ReadLayout{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:minmax(0,1fr);gap:12px}',
+    '.kmzG1ReadPassage{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;gap:12px;align-content:start;padding:14px 16px!important}',
+    '.kmzG1ReadPassage .relatedWord{border-bottom:0!important;text-decoration:none!important;color:inherit!important;background:transparent!important;box-shadow:none!important;padding:0!important;font:inherit!important;line-height:inherit!important}',
+    '.kmzG1ReadPassage .relatedWord:hover,.kmzG1ReadPassage .relatedWord:focus{border-bottom:0!important;background:transparent!important;color:inherit!important;box-shadow:none!important;outline:none!important}',
+    '@media(hover:hover) and (pointer:fine){.kmzG1ReadPassage .relatedWord:hover{background:rgba(125,211,252,.16)!important;border-radius:3px}}',
+    '.kmzG1ReadEnTitle{margin:0;font-size:19px;font-weight:900;color:var(--ink,#f4f7ff);line-height:1.35}',
+    '.kmzG1ReadPara{margin:0;font-size:17px;line-height:1.8;color:var(--ink,#f4f7ff)}',
+    '.kmzG1ReadQuestions{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;gap:12px;align-content:start;padding:10px 12px!important}',
+    '.kmzG1ReadQItem{display:grid;gap:5px}',
+    '.kmzG1ReadQStem{margin:0;font-size:15px;font-weight:800;line-height:1.4;color:var(--ink,#f4f7ff)}',
+    '.kmzG1ReadQOpts{display:grid;gap:5px}',
+    '.kmzG1ReadQOpt{min-height:0!important;padding:6px 10px!important;font-size:15px!important;font-weight:600!important;line-height:1.35!important;border-radius:6px!important}',
+    '.kmzG1ReadQOpt.isSelected{border-color:var(--teal,#7dd3fc)!important;background:var(--teal-soft,rgba(125,211,252,.2))!important;color:var(--ink,#f4f7ff)!important}',
+    '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:2px}',
+    '.kmzG1ReadSubmitBtn{min-height:38px!important;padding:7px 16px!important;font-size:15px!important}',
+    '@media(max-width:900px){.kmzG1Window.isReadingMode{padding:6px 8px 8px}.kmzG1Window.isReadingMode .kmzG1Inner{gap:6px}.kmzG1ReadLayout{grid-template-columns:1fr;grid-template-rows:minmax(0,3fr) minmax(0,2fr);gap:8px}.kmzG1ReadPassage{padding:10px 12px!important;gap:10px}.kmzG1ReadEnTitle{font-size:17px}.kmzG1ReadPara{font-size:16px;line-height:1.72}.kmzG1ReadQuestions{padding:8px 10px!important;gap:10px}.kmzG1ReadQOpt{padding:5px 9px!important;font-size:15px!important;line-height:1.3!important}}',
     '.kmzG1QuizRuleNote{font-size:15px;font-weight:700;color:var(--ink,#f4f7ff);opacity:.9}',
     '.kmzG1QuizRuleInline{font-size:13px;font-weight:700;color:var(--teal,#7dd3fc)}',
     '.kmzG1PassBadge{font-size:14px;font-weight:800;color:#86efac;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);border-radius:999px;padding:5px 12px}',
