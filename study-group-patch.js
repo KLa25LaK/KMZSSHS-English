@@ -14,10 +14,10 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-quiz-v2';
+  var DATA_VER = '20261218-g1-quiz-v3';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
-  var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-state-v2';
+  var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-state-v3';
   var ACTIVE_G1_ROUTE = null;
   var G1_BOOT_AT = Date.now();
   var G1_RESTORING = false;
@@ -1104,6 +1104,8 @@
       var targetHash = '#sail-g1';
       if (routeObj.view === 'quiz' && routeObj.id) {
         targetHash = '#sail-g1/' + encodeURIComponent(routeObj.id) + '/quiz';
+      } else if (routeObj.view === 'reading' && routeObj.id) {
+        targetHash = '#sail-g1/' + encodeURIComponent(routeObj.id) + '/reading';
       } else if (routeObj.view === 'article' && routeObj.id) {
         targetHash = '#sail-g1/' + encodeURIComponent(routeObj.id);
       }
@@ -1122,6 +1124,7 @@
       var segs = h.slice('#sail-g1/'.length).split('/').filter(Boolean);
       var id = decodeURIComponent(segs[0] || '');
       if (id && segs[1] === 'quiz') return { view: 'quiz', id: id };
+      if (id && segs[1] === 'reading') return { view: 'reading', id: id };
       if (id) return { view: 'article', id: id };
       return { view: 'folders', id: '' };
     }
@@ -1131,7 +1134,7 @@
       var raw = sessionStorage.getItem(G1_ROUTE_KEY);
       if (raw) {
         var parsed = JSON.parse(raw);
-        if (parsed && (parsed.view === 'folders' || ((parsed.view === 'article' || parsed.view === 'quiz') && parsed.id))) return parsed;
+        if (parsed && (parsed.view === 'folders' || ((parsed.view === 'article' || parsed.view === 'quiz' || parsed.view === 'reading') && parsed.id))) return parsed;
       }
     } catch (e) {}
     return null;
@@ -1775,28 +1778,96 @@
     return false;
   }
 
-  function g1PickDistractors(target, pool) {
-    var strict = pool.filter(function (cand) { return !g1IsConfusablePair(target, cand); });
-    var isPhr = /\s/.test(target.word) || /phr/i.test(target.pos || '');
-    var sameType = strict.filter(function (cand) {
-      var cp = /\s/.test(cand.word) || /phr/i.test(cand.pos || '');
-      return cp === isPhr;
+  function g1PosTagsOf(item) {
+    var raw = String((item && item.pos) || '').toLowerCase();
+    var tags = [];
+    if (/\bphr/.test(raw) || /\s/.test(String((item && item.word) || ''))) tags.push('phr');
+    if (/\badj/.test(raw)) tags.push('adj');
+    if (/\badv/.test(raw)) tags.push('adv');
+    if (/(^|[^a-z])v(\.|\/|$)/.test(raw) || /\bvt\b|\bvi\b|\bverb/.test(raw)) tags.push('v');
+    if (/(^|[^a-z])n(\.|\/|$)/.test(raw) || /\bnoun/.test(raw)) tags.push('n');
+    return tags;
+  }
+
+  function g1PrimaryPos(item) {
+    var raw = String((item && item.pos) || '').toLowerCase().trim();
+    if (/\s/.test(String((item && item.word) || '')) || raw.indexOf('phr') === 0) return 'phr';
+    var first = raw.split(/[\/,;\s]+/)[0] || '';
+    if (first.indexOf('adj') === 0) return 'adj';
+    if (first.indexOf('adv') === 0) return 'adv';
+    if (first === 'v.' || first === 'v' || first === 'vt.' || first === 'vi.' || first === 'verb') return 'v';
+    if (first === 'n.' || first === 'n' || first === 'noun') return 'n';
+    var tags = g1PosTagsOf(item);
+    return tags[0] || '';
+  }
+
+  function g1SharesPos(a, b) {
+    var ta = g1PosTagsOf(a);
+    var tb = g1PosTagsOf(b);
+    for (var i = 0; i < ta.length; i++) {
+      if (tb.indexOf(ta[i]) !== -1) return true;
+    }
+    return false;
+  }
+
+  function g1SortByLowestUsage(list, usageMap, targetZhLen) {
+    // Shuffle first so equal-usage candidates are randomized, then sort by lowest distractor reuse count
+    // (tie-break gently toward similar Chinese gloss length so 1-word concrete nouns don't dominate)
+    var shuffled = g1Shuffle(list);
+    return shuffled.sort(function (a, b) {
+      var ua = usageMap[a.word] || 0;
+      var ub = usageMap[b.word] || 0;
+      if (ua !== ub) return ua - ub;
+      var da = Math.abs((a.zh || '').length - targetZhLen);
+      var db = Math.abs((b.zh || '').length - targetZhLen);
+      if (Math.abs(da - db) >= 4) return da - db;
+      return 0;
     });
+  }
+
+  function g1PickDistractors(target, pool, usageMap) {
+    var strict = pool.filter(function (cand) { return !g1IsConfusablePair(target, cand); });
+    var tPrim = g1PrimaryPos(target);
+    var tLen = (target.zh || '').length;
+
+    // Tier 1: Exact primary POS match (e.g., adj <-> adj, v <-> v, n <-> n, phr <-> phr)
+    var tier1 = strict.filter(function (c) { return tPrim && g1PrimaryPos(c) === tPrim; });
+    // Tier 2: Any shared POS tag (e.g., v./n. matches v. or n.)
+    var tier2 = strict.filter(function (c) { return g1SharesPos(target, c); });
+    // Tier 3: Compatible modifier fallback for adv/phr (adv <-> adj/phr, never random concrete nouns first)
+    var tier3 = (tPrim === 'adv' || tPrim === 'phr')
+      ? strict.filter(function (c) {
+          var p = g1PrimaryPos(c);
+          return p === 'adv' || p === 'adj' || p === 'phr';
+        })
+      : [];
+
     var chosen = [];
     function tryAddFrom(list) {
-      g1Shuffle(list).forEach(function (cand) {
-        if (chosen.length >= 3) return;
+      if (chosen.length >= 3 || !list.length) return;
+      var ranked = g1SortByLowestUsage(list, usageMap, tLen);
+      for (var r = 0; r < ranked.length && chosen.length < 3; r++) {
+        var cand = ranked[r];
+        var clash = false;
         for (var i = 0; i < chosen.length; i++) {
-          if (g1IsConfusablePair(chosen[i], cand)) return;
+          if (chosen[i].word === cand.word || g1IsConfusablePair(chosen[i], cand)) {
+            clash = true; break;
+          }
         }
-        chosen.push(cand);
-      });
+        if (!clash) chosen.push(cand);
+      }
     }
-    tryAddFrom(sameType);
+
+    tryAddFrom(tier1);
+    if (chosen.length < 3) tryAddFrom(tier2);
+    if (chosen.length < 3) tryAddFrom(tier3);
     if (chosen.length < 3) tryAddFrom(strict);
     if (chosen.length < 3) {
       tryAddFrom(pool.filter(function (c) { return c.word !== target.word && c.zh !== target.zh; }));
     }
+    chosen.forEach(function (c) {
+      usageMap[c.word] = (usageMap[c.word] || 0) + 1;
+    });
     return chosen.slice(0, 3);
   }
 
@@ -1813,8 +1884,9 @@
       });
     });
     var ordered = g1Shuffle(pool).slice(0, Math.min(G1_QUIZ_TARGET_COUNT, pool.length));
+    var usageMap = {};
     return ordered.map(function (target, idx) {
-      var wrong = g1PickDistractors(target, pool);
+      var wrong = g1PickDistractors(target, pool, usageMap);
       var opts = g1Shuffle([
         { word: target.word, zh: target.zh, ok: true }
       ].concat(wrong.map(function (w) {
@@ -1908,6 +1980,14 @@
           openG1CleanVocabQuiz(folder, 'push', true);
         });
         actionRow.appendChild(quizBtn);
+        if (passInfo && passInfo.passed) {
+          var goReadBtn = el('button', 'kmzG1EnterReadBtn', '進入閱讀測驗 →');
+          goReadBtn.type = 'button';
+          goReadBtn.addEventListener('click', function () {
+            openG1CleanReading(folder, 'push');
+          });
+          actionRow.appendChild(goReadBtn);
+        }
         actionRow.appendChild(el('span', 'kmzG1QuizRuleNote', '答對 ' + passNeed + ' 題可以進入閱讀測驗'));
         if (passInfo && passInfo.passed) {
           var bc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
@@ -1967,6 +2047,17 @@
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
 
+      var priorPass = !!(g1LoadVocabPassMap()[folder.id] && g1LoadVocabPassMap()[folder.id].passed);
+      if (priorPass) {
+        var skipToReadBtn = el('button', 'kmzG1EnterReadBtn kmzG1BarReadBtn', '進入閱讀測驗 →');
+        skipToReadBtn.type = 'button';
+        skipToReadBtn.addEventListener('click', function () {
+          if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
+          openG1CleanReading(folder, 'push');
+        });
+        view.bar.appendChild(skipToReadBtn);
+      }
+
       var entryByWord = {};
 
       function startOrRestore() {
@@ -2022,7 +2113,16 @@
             resTop.appendChild(el('div', 'kmzG1QuizVerdict ' + (passed ? 'isPass' : 'isFail'), passed ? '✓ 已通過，可以進入閱讀測驗' : '未達 ' + passNeed + ' 題標準，請全部重考'));
 
             var resBtns = el('div', 'kmzG1QuizResultBtns');
-            var retakeBtn = el('button', 'kmzG1StartQuizBtn', passed ? '再考一次（隨機 ' + total + ' 題）' : '全部重考（隨機 ' + total + ' 題）');
+            var canEnterReading = passed || !!(g1LoadVocabPassMap()[folder.id] && g1LoadVocabPassMap()[folder.id].passed);
+            if (canEnterReading) {
+              var enterReadBtn = el('button', 'kmzG1EnterReadBtn', '進入閱讀測驗 →');
+              enterReadBtn.type = 'button';
+              enterReadBtn.addEventListener('click', function () {
+                openG1CleanReading(folder, 'push');
+              });
+              resBtns.appendChild(enterReadBtn);
+            }
+            var retakeBtn = el('button', 'kmzG1StartQuizBtn', canEnterReading ? '再考一次（隨機 ' + total + ' 題）' : '全部重考（隨機 ' + total + ' 題）');
             retakeBtn.type = 'button';
             retakeBtn.addEventListener('click', function () {
               openG1CleanVocabQuiz(folder, 'replace', true);
@@ -2172,6 +2272,100 @@
       }
 
       waitForNativeGloss(startOrRestore);
+    });
+  }
+
+  function openG1CleanReading(folder, routeMode) {
+    saveG1Route({ view: 'reading', id: folder.id }, routeMode || 'push');
+    openG1CleanWindow(folder.label + '｜閱讀測驗', function (view) {
+      var vocabBackBtn = el('button', 'kmzG1NavBtn', '回單字表');
+      vocabBackBtn.type = 'button';
+      vocabBackBtn.addEventListener('click', function () { openG1CleanArticleVocab(folder, 'push'); });
+      var listBackBtn = el('button', 'kmzG1NavBtn', '回高一起航');
+      listBackBtn.type = 'button';
+      listBackBtn.addEventListener('click', function () { openG1CleanFolders('push'); });
+      view.bar.insertBefore(listBackBtn, view.bar.firstChild);
+      view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
+
+      var userAnswers = {};
+      var submitted = false;
+
+      function renderReading() {
+        view.body.replaceChildren();
+        var wrap = el('div', 'kmzG1ReadLayout');
+
+        var passageCard = el('article', 'vocabularyViewer kmzG1ReadPassage');
+        if (folder.enTitle) passageCard.appendChild(el('h3', 'kmzG1ReadEnTitle', folder.enTitle));
+        (folder.paragraphs || []).forEach(function (paraText) {
+          var pNode = g1RenderExampleSentence(paraText, null, function (entry, openP) {
+            openG1RelatedDialog(entry, openP);
+          });
+          pNode.className = 'kmzG1ReadPara';
+          passageCard.appendChild(pNode);
+        });
+
+        var qCard = el('section', 'vocabularyViewer kmzG1ReadQuestions');
+        var qs = folder.questions || [];
+        var answeredCount = 0;
+        var correctCount = 0;
+
+        qs.forEach(function (q, qi) {
+          var chosen = userAnswers[qi] || '';
+          if (chosen) answeredCount++;
+          if (submitted && chosen === q.answer) correctCount++;
+
+          var qBox = el('div', 'kmzG1ReadQItem');
+          qBox.appendChild(el('p', 'kmzG1ReadQStem', (qi + 1) + '. ' + q.prompt));
+          var optsWrap = el('div', 'kmzG1ReadQOpts');
+          (q.options || []).forEach(function (optText, oi) {
+            var letter = 'ABCD'[oi];
+            var cls = 'kmzG1QuizOpt kmzG1ReadQOpt';
+            if (!submitted && chosen === letter) cls += ' isSelected';
+            if (submitted) {
+              if (letter === q.answer) cls += ' isCorrect';
+              else if (letter === chosen) cls += ' isWrong';
+            }
+            var b = el('button', cls, optText);
+            b.type = 'button';
+            b.disabled = submitted;
+            b.addEventListener('click', function () {
+              userAnswers[qi] = letter;
+              renderReading();
+            });
+            optsWrap.appendChild(b);
+          });
+          qBox.appendChild(optsWrap);
+          qCard.appendChild(qBox);
+        });
+
+        var footer = el('div', 'kmzG1ReadFooter');
+        if (!submitted) {
+          var submitBtn = el('button', 'kmzG1EnterReadBtn', '交卷（' + answeredCount + ' / ' + qs.length + '）');
+          submitBtn.type = 'button';
+          submitBtn.disabled = answeredCount < qs.length;
+          submitBtn.addEventListener('click', function () {
+            submitted = true;
+            renderReading();
+          });
+          footer.appendChild(submitBtn);
+        } else {
+          footer.appendChild(el('span', 'kmzG1PassBadge', '答對 ' + correctCount + ' / ' + qs.length + ' 題'));
+          var retryBtn = el('button', 'kmzG1NavBtn', '重新作答');
+          retryBtn.type = 'button';
+          retryBtn.addEventListener('click', function () {
+            userAnswers = {};
+            submitted = false;
+            renderReading();
+          });
+          footer.appendChild(retryBtn);
+        }
+        qCard.appendChild(footer);
+
+        wrap.append(passageCard, qCard);
+        view.body.appendChild(wrap);
+      }
+
+      waitForNativeGloss(renderReading);
     });
   }
 
@@ -5548,6 +5742,22 @@
     '.kmzG1QuizActionBar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}',
     '.kmzG1StartQuizBtn{min-height:46px;padding:10px 20px;border-radius:8px;border:1px solid var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.16));color:var(--ink,#f4f7ff);font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:background .15s,border-color .15s}',
     '.kmzG1StartQuizBtn:hover{background:rgba(125,211,252,.26)}',
+    '.kmzG1EnterReadBtn{min-height:46px;padding:10px 20px;border-radius:8px;border:1px solid #22c55e;background:rgba(34,197,94,.2);color:#dcfce7;font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:background .15s}',
+    '.kmzG1EnterReadBtn:hover:not(:disabled){background:rgba(34,197,94,.32)}',
+    '.kmzG1EnterReadBtn:disabled{opacity:.45;cursor:not-allowed}',
+    '.kmzG1BarReadBtn{margin-left:auto;min-height:40px;padding:6px 14px;font-size:15px}',
+    '.kmzG1ReadLayout{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:start}',
+    '@media(max-width:900px){.kmzG1ReadLayout{grid-template-columns:1fr}}',
+    '.kmzG1ReadPassage{display:grid;gap:14px}',
+    '.kmzG1ReadEnTitle{margin:0;font-size:21px;font-weight:900;color:var(--ink,#f4f7ff);line-height:1.35}',
+    '.kmzG1ReadPara{margin:0;font-size:18px;line-height:1.9;color:var(--ink,#f4f7ff)}',
+    '.kmzG1ReadQuestions{display:grid;gap:16px}',
+    '.kmzG1ReadQItem{display:grid;gap:8px}',
+    '.kmzG1ReadQStem{margin:0;font-size:16px;font-weight:800;line-height:1.5;color:var(--ink,#f4f7ff)}',
+    '.kmzG1ReadQOpts{display:grid;gap:8px}',
+    '.kmzG1ReadQOpt{min-height:44px;padding:10px 14px;font-size:15px;font-weight:600;line-height:1.45}',
+    '.kmzG1ReadQOpt.isSelected{border-color:var(--teal,#7dd3fc)!important;background:var(--teal-soft,rgba(125,211,252,.18))!important}',
+    '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:4px}',
     '.kmzG1QuizRuleNote{font-size:15px;font-weight:700;color:var(--ink,#f4f7ff);opacity:.9}',
     '.kmzG1QuizRuleInline{font-size:13px;font-weight:700;color:var(--teal,#7dd3fc)}',
     '.kmzG1PassBadge{font-size:14px;font-weight:800;color:#86efac;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);border-radius:999px;padding:5px 12px}',
@@ -5613,13 +5823,14 @@
     }
     ACTIVE_G1_ROUTE = { view: saved.view, id: saved.id || '' };
     G1_RESTORING = true;
-    if ((saved.view === 'article' || saved.view === 'quiz') && saved.id) {
+    if ((saved.view === 'article' || saved.view === 'quiz' || saved.view === 'reading') && saved.id) {
       loadG1CleanData().then(function (g1Data) {
         G1_RESTORING = false;
         if (!ACTIVE_G1_ROUTE) return;
         var found = (g1Data.folders || []).filter(function (f) { return f.id === saved.id && f.ready; })[0];
         if (found) {
           if (saved.view === 'quiz') openG1CleanVocabQuiz(found, 'replace', false);
+          else if (saved.view === 'reading') openG1CleanReading(found, 'replace');
           else openG1CleanArticleVocab(found, 'replace');
         } else {
           openG1CleanFolders('replace');
