@@ -14,8 +14,11 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-clean-v6';
+  var DATA_VER = '20261218-g1-clean-v7';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
+  var ACTIVE_G1_ROUTE = null;
+  var G1_BOOT_AT = Date.now();
+  var G1_RESTORING = false;
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
@@ -1084,34 +1087,38 @@
   }
 
   function saveG1Route(routeObj, mode) {
+    ACTIVE_G1_ROUTE = routeObj ? { view: routeObj.view, id: routeObj.id || '' } : null;
     try {
+      var prevState = (history.state && typeof history.state === 'object') ? history.state : {};
       if (!routeObj) {
         sessionStorage.removeItem(G1_ROUTE_KEY);
         if (location.hash && location.hash.indexOf('#sail-g1') === 0) {
-          history.replaceState(null, '', location.pathname + location.search);
+          history.replaceState(prevState, '', location.pathname + location.search);
         }
         return;
       }
-      sessionStorage.setItem(G1_ROUTE_KEY, JSON.stringify(routeObj));
+      sessionStorage.setItem(G1_ROUTE_KEY, JSON.stringify(ACTIVE_G1_ROUTE));
       var targetHash = routeObj.view === 'article' && routeObj.id
         ? ('#sail-g1/' + encodeURIComponent(routeObj.id))
         : '#sail-g1';
       if (location.hash !== targetHash) {
-        if (mode === 'push') history.pushState(routeObj, '', location.pathname + location.search + targetHash);
-        else history.replaceState(routeObj, '', location.pathname + location.search + targetHash);
+        var nextState = Object.assign({}, prevState, { kmzG1: ACTIVE_G1_ROUTE });
+        if (mode === 'push') history.pushState(nextState, '', location.pathname + location.search + targetHash);
+        else history.replaceState(nextState, '', location.pathname + location.search + targetHash);
       }
     } catch (e) {}
   }
 
   function readSavedG1Route(allowSessionFallback) {
     var h = String(location.hash || '');
-    if (h === '#sail-g1' || h === '#sail-g1/') return { view: 'folders' };
+    if (h === '#sail-g1' || h === '#sail-g1/') return { view: 'folders', id: '' };
     if (h.indexOf('#sail-g1/') === 0) {
       var id = decodeURIComponent(h.slice('#sail-g1/'.length).split('/')[0] || '');
       if (id) return { view: 'article', id: id };
-      return { view: 'folders' };
+      return { view: 'folders', id: '' };
     }
     if (!allowSessionFallback) return null;
+    if (ACTIVE_G1_ROUTE) return ACTIVE_G1_ROUTE;
     try {
       var raw = sessionStorage.getItem(G1_ROUTE_KEY);
       if (raw) {
@@ -1120,6 +1127,13 @@
       }
     } catch (e) {}
     return null;
+  }
+
+  function ensureG1WindowAlive() {
+    if (!ACTIVE_G1_ROUTE || G1_RESTORING) return;
+    if (!document.getElementById('kmz-g1-window')) {
+      restoreG1RouteIfNeeded(true);
+    }
   }
 
   function closeSGWindow(keepRoute) {
@@ -5121,16 +5135,26 @@
   function restoreG1RouteIfNeeded(isInitialLoad) {
     var saved = readSavedG1Route(isInitialLoad === true);
     if (!saved) {
+      if (!isInitialLoad && Date.now() - G1_BOOT_AT < 1500 && ACTIVE_G1_ROUTE) {
+        // Ignore Next.js startup router events during initial hydration
+        ensureG1WindowAlive();
+        return;
+      }
       if (document.getElementById('kmz-g1-window')) closeSGWindow(false);
       return;
     }
+    ACTIVE_G1_ROUTE = { view: saved.view, id: saved.id || '' };
+    G1_RESTORING = true;
     if (saved.view === 'article' && saved.id) {
       loadG1CleanData().then(function (g1Data) {
+        G1_RESTORING = false;
+        if (!ACTIVE_G1_ROUTE) return;
         var found = (g1Data.folders || []).filter(function (f) { return f.id === saved.id && f.ready; })[0];
         if (found) openG1CleanArticleVocab(found, 'replace');
         else openG1CleanFolders('replace');
-      }).catch(function () {});
+      }).catch(function () { G1_RESTORING = false; });
     } else {
+      G1_RESTORING = false;
       openG1CleanFolders('replace');
     }
   }
@@ -5140,12 +5164,22 @@
     if (DATA) registerDataVocabIntoGloss(DATA);
     if (G1_CLEAN_DATA) registerG1FallbacksIntoGloss(G1_CLEAN_DATA, false);
     mountStudyGroup();
+    ensureG1WindowAlive();
   }
   loadG1CleanData().catch(function () {});
+  // Capture route synchronously before Next.js hydration runs
+  ACTIVE_G1_ROUTE = readSavedG1Route(true);
+  new MutationObserver(function () {
+    mountStudyGroup();
+    ensureG1WindowAlive();
+  }).observe(document.body, { childList: true, subtree: true });
+  window.addEventListener('kmz-retake-ready', onGlossReady);
   window.addEventListener('popstate', function () { restoreG1RouteIfNeeded(false); });
   window.addEventListener('hashchange', function () { restoreG1RouteIfNeeded(false); });
-  restoreG1RouteIfNeeded(true);
-  new MutationObserver(mountStudyGroup).observe(document.body, { childList: true, subtree: true });
-  window.addEventListener('kmz-retake-ready', onGlossReady);
   onGlossReady();
+  if (ACTIVE_G1_ROUTE) {
+    restoreG1RouteIfNeeded(true);
+    window.setTimeout(ensureG1WindowAlive, 350);
+    window.setTimeout(ensureG1WindowAlive, 1000);
+  }
 })();
