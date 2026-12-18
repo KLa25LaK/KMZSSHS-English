@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-quiz-v4';
+  var DATA_VER = '20261218-g1-quiz-v5';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-state-v3';
@@ -1987,14 +1987,8 @@
             openG1CleanReading(folder, 'push');
           });
           actionRow.appendChild(goReadBtn);
-          var bc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
-          actionRow.appendChild(el('span', 'kmzG1PassBadge', '✓ 已通過（最高 ' + bc + '）'));
         } else {
           actionRow.appendChild(el('span', 'kmzG1QuizRuleNote', '答對 ' + passNeed + ' 題可以進入閱讀測驗'));
-          if (passInfo && passInfo.attempts) {
-            var lc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
-            actionRow.appendChild(el('span', 'kmzG1FailBadge', '尚未通過（最高 ' + lc + '）'));
-          }
         }
         view.body.appendChild(actionRow);
 
