@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-quiz-v3';
+  var DATA_VER = '20261218-g1-quiz-v4';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-state-v3';
@@ -1987,14 +1987,14 @@
             openG1CleanReading(folder, 'push');
           });
           actionRow.appendChild(goReadBtn);
-        }
-        actionRow.appendChild(el('span', 'kmzG1QuizRuleNote', '答對 ' + passNeed + ' 題可以進入閱讀測驗'));
-        if (passInfo && passInfo.passed) {
           var bc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
           actionRow.appendChild(el('span', 'kmzG1PassBadge', '✓ 已通過（最高 ' + bc + '）'));
-        } else if (passInfo && passInfo.attempts) {
-          var lc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
-          actionRow.appendChild(el('span', 'kmzG1FailBadge', '尚未通過（最高 ' + lc + '）'));
+        } else {
+          actionRow.appendChild(el('span', 'kmzG1QuizRuleNote', '答對 ' + passNeed + ' 題可以進入閱讀測驗'));
+          if (passInfo && passInfo.attempts) {
+            var lc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
+            actionRow.appendChild(el('span', 'kmzG1FailBadge', '尚未通過（最高 ' + lc + '）'));
+          }
         }
         view.body.appendChild(actionRow);
 
@@ -2176,7 +2176,9 @@
 
           var progRow = el('div', 'kmzG1QuizProgRow');
           progRow.appendChild(el('span', 'kmzG1QuizProgText', '第 ' + (curIdx + 1) + ' / ' + total + ' 題'));
-          progRow.appendChild(el('span', 'kmzG1QuizRuleInline', '答對 ' + g1PassThresholdOf(total) + ' 題可以進入閱讀測驗'));
+          if (!priorPass) {
+            progRow.appendChild(el('span', 'kmzG1QuizRuleInline', '答對 ' + g1PassThresholdOf(total) + ' 題可以進入閱讀測驗'));
+          }
           progRow.appendChild(el('span', 'kmzG1QuizProgRight', '已答對 ' + answeredCorrectSoFar + ' 題'));
           var barWrap = el('div', 'kmzG1QuizBarWrap');
           var barFill = el('div', 'kmzG1QuizBarFill');
