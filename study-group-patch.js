@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-clean-v4';
+  var DATA_VER = '20261218-g1-clean-v5';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
@@ -1695,19 +1695,7 @@
 
         wordItems.forEach(function (item) {
           var entry = g1ResolveEntry(item);
-          var savedIn = g1SavedFolderOf(entry.word);
-
           var itemBox = el('div', 'unitWordItem');
-          var rowWrap = el('div', 'kmzG1WordRow');
-
-          var quickStar = el('button', 'kmzG1QuickStar' + (savedIn ? ' isSaved' : ''), '★');
-          quickStar.type = 'button';
-          quickStar.title = savedIn ? ('已收藏在：' + savedIn) : '收藏到自訂資料夾';
-          quickStar.setAttribute('aria-label', (savedIn ? '查看或取消收藏 ' : '收藏 ') + entry.word);
-          quickStar.addEventListener('click', function (ev) {
-            ev.stopPropagation();
-            openG1RelatedDialog(entry, !savedIn, renderVocabList);
-          });
 
           var btn = el('button', 'unitPracticeWordButton');
           btn.type = 'button';
@@ -1719,8 +1707,7 @@
             openG1RelatedDialog(entry, false, renderVocabList);
           });
 
-          rowWrap.append(quickStar, btn);
-          itemBox.appendChild(rowWrap);
+          itemBox.appendChild(btn);
           grid.appendChild(itemBox);
         });
 
@@ -5104,12 +5091,6 @@
     '.kmzG1FolderItem.isReady:hover,.kmzG1FolderItem.isReady:focus-visible{border-color:var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.12))}',
     '.kmzG1FolderItem.isPending{opacity:.42;cursor:not-allowed}',
     '.kmzG1VocabViewer{padding:16px!important}',
-    '.kmzG1WordRow{display:flex;align-items:center;gap:6px}',
-    '.kmzG1WordRow .unitPracticeWordButton{flex:1 1 auto;min-width:0}',
-    '.kmzG1QuickStar{flex:0 0 34px;min-height:44px;border:0;border-radius:0;background:transparent;color:#ffcc19;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;opacity:.75;transition:opacity .15s,transform .12s}',
-    '.kmzG1QuickStar:hover{opacity:1;transform:scale(1.08)}',
-    '.kmzG1QuickStar.isSaved{color:var(--danger,#fb7185);opacity:1}',
-    '.kmzG1Window .wordTopLine .largeStar{font-size:28px;margin-right:2px}',
     '.kmzG1RelatedOverlay{z-index:10050!important}',
     '.kmzG1RichDialog{width:min(860px,100%)!important;padding:16px 18px 18px!important;gap:10px!important}',
     '.kmzG1DialogActions{display:flex;align-items:center;justify-content:flex-end;gap:8px}',
