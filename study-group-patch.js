@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-clean-v5';
+  var DATA_VER = '20261218-g1-clean-v6';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
@@ -1555,13 +1555,24 @@
 
       var topActions = el('div', 'kmzG1DialogActions');
       if (stack.length) {
-        var prevEntry = stack[stack.length - 1];
-        var backWordBtn = el('button', 'kmzG1DialogBackBtn', '← ' + prevEntry.word);
-        backWordBtn.type = 'button';
-        backWordBtn.addEventListener('click', function () {
-          openG1RelatedDialog(prevEntry, false, onSync, stack.slice(0, -1));
+        var crumbBar = el('nav', 'kmzG1Breadcrumb');
+        crumbBar.setAttribute('aria-label', '查字歷程');
+        stack.forEach(function (prevEntry, idx) {
+          if (idx > 0) crumbBar.appendChild(el('span', 'kmzG1CrumbSep', '›'));
+          var crumbBtn = el('button', 'kmzG1CrumbBtn', prevEntry.word);
+          crumbBtn.type = 'button';
+          crumbBtn.title = '回到 ' + prevEntry.word;
+          crumbBtn.addEventListener('click', function () {
+            openG1RelatedDialog(prevEntry, false, onSync, stack.slice(0, idx));
+          });
+          crumbBar.appendChild(crumbBtn);
         });
-        topActions.appendChild(backWordBtn);
+        crumbBar.appendChild(el('span', 'kmzG1CrumbSep', '›'));
+        crumbBar.appendChild(el('span', 'kmzG1CrumbCurrent', entry.word));
+        topActions.appendChild(crumbBar);
+        window.requestAnimationFrame(function () {
+          crumbBar.scrollLeft = crumbBar.scrollWidth;
+        });
       }
       var closeBtn = el('button', 'closeDialog kmzG1CloseBtn', '關閉');
       closeBtn.type = 'button';
@@ -5093,10 +5104,14 @@
     '.kmzG1VocabViewer{padding:16px!important}',
     '.kmzG1RelatedOverlay{z-index:10050!important}',
     '.kmzG1RichDialog{width:min(860px,100%)!important;padding:16px 18px 18px!important;gap:10px!important}',
-    '.kmzG1DialogActions{display:flex;align-items:center;justify-content:flex-end;gap:8px}',
-    '.kmzG1DialogBackBtn{margin-right:auto;min-height:34px;padding:4px 12px;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel,#142038);color:var(--teal,#7dd3fc);font:inherit;font-size:14px;font-weight:700;cursor:pointer}',
-    '.kmzG1DialogBackBtn:hover{border-color:var(--teal,#7dd3fc)}',
-    '.kmzG1CloseBtn{position:static!important;min-height:34px;padding:4px 14px}',
+    '.kmzG1DialogActions{display:flex;align-items:center;flex-wrap:nowrap;justify-content:flex-end;gap:10px;min-width:0}',
+    '.kmzG1Breadcrumb{display:flex;align-items:center;flex-wrap:nowrap;gap:4px;flex:1 1 auto;min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-ms-overflow-style:none;padding:2px 0}',
+    '.kmzG1Breadcrumb::-webkit-scrollbar{display:none}',
+    '.kmzG1CrumbBtn{flex:0 0 auto;white-space:nowrap;min-height:28px;padding:2px 9px;border-radius:6px;border:1px solid var(--line,#4a6085);background:var(--panel,#142038);color:var(--teal,#7dd3fc);font:inherit;font-size:13px;font-weight:700;line-height:1.2;cursor:pointer}',
+    '.kmzG1CrumbBtn:hover{border-color:var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.12))}',
+    '.kmzG1CrumbSep{flex:0 0 auto;color:var(--muted,#94a3b8);font-size:14px;line-height:1;user-select:none;padding:0 1px}',
+    '.kmzG1CrumbCurrent{flex:0 0 auto;white-space:nowrap;font-size:13px;font-weight:800;color:var(--ink,#f4f7ff);padding:2px 4px}',
+    '.kmzG1CloseBtn{position:static!important;flex:0 0 auto;white-space:nowrap;min-height:34px;padding:4px 14px}',
     '.kmzG1DialogPanel{border:0!important;padding:4px 2px!important;background:transparent!important}',
     '.kmzG1DialogPanel .wordTopLine .largeStar{font-size:32px;margin-right:2px}',
     '@media(max-width:720px){.kmzG1DialogPanel{grid-template-columns:1fr!important}}'
