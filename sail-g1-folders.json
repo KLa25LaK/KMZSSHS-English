@@ -1266,7 +1266,38 @@
             "(C) To trace Scrooge's inner change and explain why the tale still matters today.",
             "(D) To compare Dickens's writing style with that of other British authors."
           ],
-          "answer": "C"
+          "answer": "C",
+          "optionAnalysis": {
+            "A": {
+              "kind": "conflict",
+              "evidence": [
+                "S1"
+              ],
+              "reason": "S1 只是用「商店佈置街道」當開場背景引出對比（yet），全文並沒有列舉佈置櫥窗的方法。"
+            },
+            "B": {
+              "kind": "unmentioned",
+              "evidence": [],
+              "reason": "原文未提及：文章完全沒有討論十九世紀鬼故事受不受歡迎。"
+            },
+            "C": {
+              "kind": "correct",
+              "evidence": [
+                "S2",
+                "S8",
+                "S11",
+                "S12",
+                "S14"
+              ],
+              "locateTip": "問整篇寫作目的（main purpose）→ 串看「各段主軸＋末段總結」：前 3 段寫史顧己由吝嗇到重生的內在轉變（S2→S8→S11），第 4 段解釋為何近兩百年後對現代人仍有意義（S12、S14）。",
+              "reason": "前 3 段完整追蹤史顧己從小氣到慷慨的心靈轉變（S2、S8、S11），末段則說明這個故事對現代都市人的持久啟示（S12、S14），正好對應 (C)。"
+            },
+            "D": {
+              "kind": "unmentioned",
+              "evidence": [],
+              "reason": "原文未提及：文章完全沒有把狄更斯的文風拿去跟其他英國作家比較。"
+            }
+          }
         },
         {
           "num": 2,
@@ -1278,7 +1309,50 @@
             "(C) Marley's spirit warns Scrooge -> Scrooge grumbles at holiday wishes -> Scrooge sends a turkey to Bob Cratchit -> Three spirits show Scrooge his past, present, and future.",
             "(D) Three spirits show Scrooge his past, present, and future -> Marley's spirit warns Scrooge -> Scrooge grumbles at holiday wishes -> Scrooge sends a turkey to Bob Cratchit."
           ],
-          "answer": "B"
+          "answer": "B",
+          "optionAnalysis": {
+            "A": {
+              "kind": "conflict",
+              "evidence": [
+                "S9",
+                "S2"
+              ],
+              "reason": "順序整個倒反：送火雞給包柏（S9）發生在耶誕節早晨改變之後，是最後一件事，不可能排在第一；對祝福發牢騷（S2）才是開頭。"
+            },
+            "B": {
+              "kind": "correct",
+              "evidence": [
+                "S2",
+                "S4",
+                "S6",
+                "S9"
+              ],
+              "steps": {
+                "S2": "①",
+                "S4": "②",
+                "S6": "③",
+                "S9": "④"
+              },
+              "locateTip": "時間順序題（chronological order）→ 直接找時間線索詞：平日性格（S2）→ On Christmas Eve（S4）→ In a flash（S6）→ By Christmas morning（S9）。",
+              "reason": "依原文時間軸：① 原本對祝福發牢騷（S2）→ ② 平安夜馬利亡靈警告他（S4）→ ③ 三個精靈帶他看過去、現在、未來（S6）→ ④ 耶誕早晨送火雞給包柏（S9）。"
+            },
+            "C": {
+              "kind": "conflict",
+              "evidence": [
+                "S6",
+                "S9"
+              ],
+              "reason": "順序錯亂：史顧己是先被三個精靈帶去看場景（S6）才痛改前非，最後在耶誕早晨送火雞（S9），不是先送火雞才遇到三個精靈。"
+            },
+            "D": {
+              "kind": "conflict",
+              "evidence": [
+                "S4",
+                "S6"
+              ],
+              "reason": "順序顛倒：是馬利的亡靈先出現警告他（S4），接著才是「另外三個精靈（three more spirits）」現身（S6）。"
+            }
+          }
         },
         {
           "num": 3,
@@ -1290,7 +1364,41 @@
             "(C) Simple and easy to forget.",
             "(D) Wealthy and respected by all."
           ],
-          "answer": "A"
+          "answer": "A",
+          "optionAnalysis": {
+            "A": {
+              "kind": "correct",
+              "evidence": [
+                "S4",
+                "S5"
+              ],
+              "locateTip": "語境猜字義 → 回到第 2 段找 miserable 前後的線索詞：heavy iron chains（沉重鐵鍊）、greedy（貪婪）、urges ... to change before ... meets the same end（力勸改變免得落得同樣下場）。",
+              "reason": "S4 描寫馬利拖著沉重鐵鍊現身，S5 接著說他因生前貪婪而承受 miserable fate，還要老友趕快改變免得落得同樣下場，可見這是一種「非常痛苦悲慘的」命運。"
+            },
+            "B": {
+              "kind": "conflict",
+              "evidence": [
+                "S4",
+                "S5"
+              ],
+              "reason": "語氣完全相反：拖著鐵鍊且勸朋友千萬別落得同樣下場（S4–S5），絕對不是「令人興奮又充滿驚喜的」。"
+            },
+            "C": {
+              "kind": "conflict",
+              "evidence": [
+                "S4",
+                "S5"
+              ],
+              "reason": "S4 說這幕讓史顧己受到極大驚嚇（sudden shock），S5 要他引以為戒，絕非「簡單又容易忘記的」。"
+            },
+            "D": {
+              "kind": "conflict",
+              "evidence": [
+                "S5"
+              ],
+              "reason": "馬利是生前貪婪（greedy），死後才受懲罰並警告老友快改變（S5），並不是「富有且受人尊敬的」。"
+            }
+          }
         },
         {
           "num": 4,
@@ -1302,7 +1410,41 @@
             "(C) On Christmas morning, he raised his clerk's pay and asked his relatives for pardon.",
             "(D) He refused to listen to Marley's warning until his relatives visited his office."
           ],
-          "answer": "D"
+          "answer": "D",
+          "optionAnalysis": {
+            "A": {
+              "kind": "true_fact",
+              "evidence": [
+                "S2"
+              ],
+              "reason": "原文有寫（這是真的，所以不選）：S2 明講他 views every holiday party as a wasteful habit（把每場節日派對當成浪費習慣）。"
+            },
+            "B": {
+              "kind": "true_fact",
+              "evidence": [
+                "S7"
+              ],
+              "reason": "原文有寫（這是真的，所以不選）：S7 說他看完包柏一家的晚餐後 feels a sharp stab of regret and grows deeply concerned about the family's sick child。"
+            },
+            "C": {
+              "kind": "true_fact",
+              "evidence": [
+                "S9"
+              ],
+              "reason": "原文有寫（這是真的，所以不選）：S9 清楚寫到耶誕早晨他 raises his clerk's pay, and asks pardon from the relatives。"
+            },
+            "D": {
+              "kind": "correct",
+              "evidence": [
+                "S4",
+                "S6",
+                "S7",
+                "S9"
+              ],
+              "locateTip": "問 NOT true → 把 A、B、C、D 逐一拉回原文核對，刪掉原文有證實的 3 個，留下與原文矛盾的那個！",
+              "reason": "這是錯的敘述（所以選 D）：促使史顧己改變的是馬利的警告與三個精靈帶他看到的景象（S4、S6–S7），而且是他在耶誕早晨主動向親戚道歉（S9），原文並沒說他「直到親戚來辦公室找他才肯聽」。"
+            }
+          }
         },
         {
           "num": 5,
@@ -1314,8 +1456,139 @@
             "(C) People can only become kind after experiencing a frightening shock.",
             "(D) Business partnerships always lead to greed and loneliness."
           ],
-          "answer": "B"
+          "answer": "B",
+          "optionAnalysis": {
+            "A": {
+              "kind": "conflict",
+              "evidence": [
+                "S15"
+              ],
+              "reason": "與原文相反：S15 明講要讓節日的精神 all year long（一整年都保持明亮），不是「只在十二月才慷慨」。"
+            },
+            "B": {
+              "kind": "correct",
+              "evidence": [
+                "S14"
+              ],
+              "locateTip": "問作者最可能同意哪句話 → 直接定位末段作者的核心主張句（S14 的冒號後就是明確結論）。",
+              "reason": "S14 直白說出核心真理：true treasure is not locked inside a cold safe, but shared through everyday warmth and care（真正的財富來自日常分享溫暖與關懷），與 (B) 完全吻合。"
+            },
+            "C": {
+              "kind": "conflict",
+              "evidence": [
+                "S15"
+              ],
+              "reason": "以偏概全且違背主旨：S15 鼓勵讀者在遺憾到來前就主動選擇善良（choosing kindness before regret arrives），並不是非得先被嚇到才能變善良。"
+            },
+            "D": {
+              "kind": "conflict",
+              "evidence": [
+                "S5"
+              ],
+              "reason": "過度推論：S5 只是說史顧己與馬利過去是「貪婪的合夥關係（greedy partnership）」，並沒有說「所有商業合夥必然導致貪婪與孤獨」。"
+            }
+          }
         }
+      ],
+      "sentences": [
+        [
+          {
+            "id": "S1",
+            "text": "Every December, shops decorate streets with bright decorations and play joyful carols, yet Charles Dickens's classic tale A Christmas Carol reminds us that holiday warmth does not reach every heart.",
+            "zh": "每年十二月，商店都會用明亮的飾品佈置街道、播放歡樂的耶誕頌歌，但狄更斯的經典故事《小氣財神》提醒我們，節日的溫暖並沒有照進每一顆心。",
+            "syntax": "前半句：shops（主詞）decorate ... and play ...｜轉折 yet｜後半句：classic tale（主詞）reminds us + that 名詞子句（提醒的內容）。"
+          },
+          {
+            "id": "S2",
+            "text": "Its main character, Scrooge, is a stingy businessman who grumbles at cheerful wishes, calls Christmas \"nonsense,\" and views every holiday party as a wasteful habit.",
+            "zh": "主角史顧己是個吝嗇的商人，他會對歡快的祝福發牢騷、稱耶誕節是「胡說八道」，並把每場節日派對都看作浪費的習慣。",
+            "syntax": "主詞 Scrooge + is a stingy businessman｜who 關係子句一口氣接三個並列動詞：grumbles ...、calls ...、and views ... as ...（描寫他有多小氣）。"
+          },
+          {
+            "id": "S3",
+            "text": "To him, counting riches in a cold office matters more than noticing a poor beggar who begs outside his door.",
+            "zh": "對他而言，在冰冷的辦公室裡數錢，比注意門外行乞的窮苦乞丐重要得多。",
+            "syntax": "動名詞當主詞：counting riches（數錢）+ 動詞 matters more than + noticing a poor beggar（比注意乞丐更重要）。"
+          }
+        ],
+        [
+          {
+            "id": "S4",
+            "text": "On Christmas Eve, Scrooge receives a sudden shock when the spirit of his dead business partner, Marley, appears in heavy iron chains to warn him about his awful attitude.",
+            "zh": "平安夜那晚，史顧己受到突如其來的驚嚇——他已故的商業夥伴馬利的亡靈拖著沉重鐵鍊現身，警告他那糟糕透頂的態度。",
+            "syntax": "主句：Scrooge receives a sudden shock｜時間子句 when：the spirit (of ..., Marley)（主詞）appears ... to warn him（現身目的是警告他）。"
+          },
+          {
+            "id": "S5",
+            "text": "Having shared a greedy partnership with Scrooge in life, Marley now bears a miserable fate and urges his old friend to change before his own soul meets the same end.",
+            "zh": "馬利生前與史顧己曾是貪婪的合夥關係，如今背負悲慘的命運，因此力勸老友趁自己的靈魂落得同樣下場之前趕快改變。",
+            "syntax": "分詞構句（表原因）：Having shared ...（因為生前曾共同貪婪）｜主句：Marley（主詞）bears ... and urges his old friend to change（承受命運並力勸改變）。"
+          },
+          {
+            "id": "S6",
+            "text": "In a flash, three more spirits shoot through the dark night, carrying Scrooge across vivid scenes of his past, present, and future.",
+            "zh": "轉瞬間，另外三個精靈劃過漆黑夜空，帶著史顧己穿梭於他過去、現在與未來的生動場景。",
+            "syntax": "主句：three more spirits（主詞）shoot through ...｜分詞構句（表伴隨動作）：carrying Scrooge across ...（帶著他穿梭各場景）。"
+          },
+          {
+            "id": "S7",
+            "text": "As Scrooge watches his underpaid clerk Bob Cratchit share a simple dinner full of love and laughter, he feels a sharp stab of regret and grows deeply concerned about the family's sick child.",
+            "zh": "當史顧己看著薪水微薄的職員包柏‧克萊奇特一家共享充滿愛與笑聲的簡樸晚餐時，他心頭湧起一陣劇烈的懊悔，也對這家人生病的孩子深感憂慮。",
+            "syntax": "時間子句 As：Scrooge watches + 受詞（clerk）+ 原形動詞 share（感官動詞用法）｜主句：he feels ... and grows concerned about ...。"
+          }
+        ],
+        [
+          {
+            "id": "S8",
+            "text": "By Christmas morning, Scrooge's icy fear begins to fade into joyful action.",
+            "zh": "到了耶誕節早晨，史顧己冰冷的恐懼開始消散，化為歡喜的善行。",
+            "syntax": "時間片語 By Christmas morning｜主詞 Scrooge's icy fear + 動詞 begins to fade into joyful action（從恐懼轉化為行動）。"
+          },
+          {
+            "id": "S9",
+            "text": "Instead of treating kindness as a waste of money, he sends a huge turkey to Bob Cratchit's home, raises his clerk's pay, and asks pardon from the relatives he once turned away.",
+            "zh": "他不再把行善當成浪費錢，而是送了一隻大火雞到包柏‧克萊奇特家、替職員加薪，並向過去被他拒於門外的親戚請求原諒。",
+            "syntax": "對比片語 Instead of ...｜主詞 he + 三個並列動詞：sends ...、raises ...、and asks pardon from the relatives (whom) he once turned away。"
+          },
+          {
+            "id": "S10",
+            "text": "Now he is willing to provide help to the poor and bless everyone around him with honest care.",
+            "zh": "現在他樂意伸手幫助窮人，並以真誠的關懷祝福身邊的每一個人。",
+            "syntax": "主詞 he + is willing to + 兩個並列原形動詞：provide help ... and bless everyone ...。"
+          },
+          {
+            "id": "S11",
+            "text": "A chilling ghost story thus turns into a moving portrait of spiritual rebirth.",
+            "zh": "一則令人發毛的鬼故事，就這樣蛻變成一幅動人的心靈重生寫照。",
+            "syntax": "主詞 A chilling ghost story + 副詞 thus（因此）+ 動詞 turns into（轉變成）+ a moving portrait。"
+          }
+        ],
+        [
+          {
+            "id": "S12",
+            "text": "Modern readers may still wonder why Dickens's story, written nearly two hundred years ago, continues to concern them.",
+            "zh": "現代讀者或許仍會好奇，為什麼狄更斯近兩百年前寫下的故事至今仍與自己息息相關。",
+            "syntax": "主句：Modern readers may wonder + why 間接問句｜插入語 written nearly two hundred years ago 修飾 story｜continues to concern them（持續關乎他們）。"
+          },
+          {
+            "id": "S13",
+            "text": "Few people today openly admit to being as stingy as Scrooge, yet fast city life can still push us to guard our time and money so tightly that human connection quietly fades.",
+            "zh": "今天很少有人會公開承認自己像史顧己一樣吝嗇，但快節奏的都市生活依然可能逼得我們把時間與金錢守得太緊，讓人與人之間的連結悄悄淡去。",
+            "syntax": "Few people（否定含義：幾乎沒有人）admit to + V-ing｜轉折 yet｜so tightly that ...（如此緊密以致於人際連結消退）。"
+          },
+          {
+            "id": "S14",
+            "text": "Dickens invites us to ponder a lasting truth: true treasure is not locked inside a cold safe, but shared through everyday warmth and care.",
+            "zh": "狄更斯邀請我們思索一個永恆的真理：真正的財富不是鎖在冰冷的保險箱裡，而是透過日常的溫暖與關懷去分享。",
+            "syntax": "冒號後是核心真理：true treasure（主詞）+ is not locked ... but (is) shared ...（not A but B：不是 A，而是 B）。"
+          },
+          {
+            "id": "S15",
+            "text": "By choosing kindness before regret arrives, we keep the living spirit of the season bright all year long.",
+            "zh": "只要在遺憾來臨前選擇善良，我們就能讓這個節日的鮮活精神一整年都保持明亮。",
+            "syntax": "方式片語 By + V-ing（藉由選擇善良）｜主句：we keep + 受詞（the living spirit）+ 受詞補語 bright（讓它保持明亮）。"
+          }
+        ]
       ]
     },
     {
@@ -3062,7 +3335,34 @@
             "(C) Local governments forbid farmers from selling crops on their own.",
             "(D) Middlemen give every small farm free organic farming lessons."
           ],
-          "answer": "B"
+          "answer": "B",
+          "optionAnalysis": {
+            "A": {
+              "kind": "conflict",
+              "evidence": [
+                "S5"
+              ],
+              "reason": "與原文相反：S5 明講小農是「照對方開出的任何低價（at whatever low price is offered）」賣給中間商，而不是中間商出價比海外品牌高。"
+            },
+            "B": {
+              "kind": "correct",
+              "evidence": [
+                "S5"
+              ],
+              "locateTip": "細節因果題 → 題目指定 paragraph 2 並找關鍵字 local middleman，立刻鎖定 S5。",
+              "reason": "S5 清楚列出三個原因：買不起卡車（lack transport）、沒有安全乾燥室（safe dry rooms）、且缺乏海外買家直接管道（lack direct links to overseas buyers），完整對應 (B)。"
+            },
+            "C": {
+              "kind": "unmentioned",
+              "evidence": [],
+              "reason": "原文未提及：文章沒有提到當地政府禁止農夫自行販售農作物。"
+            },
+            "D": {
+              "kind": "unmentioned",
+              "evidence": [],
+              "reason": "原文未提及：文章沒有說中間商會免費教小農有機耕作（有機耕作是在第 3 段公平貿易底下才提到）。"
+            }
+          }
         },
         {
           "num": 2,
@@ -3074,7 +3374,48 @@
             "(C) Farmers sell crops at low prices -> Falling market prices cut their income -> Farmers spray heavy pesticides for bigger yields -> Debt, poor health, and worse economic conditions follow.",
             "(D) Debt and poor health strike first -> Farmers build direct buyer links -> Farmers lower their yields -> Middlemen leave the region."
           ],
-          "answer": "C"
+          "answer": "C",
+          "optionAnalysis": {
+            "A": {
+              "kind": "conflict",
+              "evidence": [
+                "S6",
+                "S7"
+              ],
+              "reason": "因果全錯：第 2 段講的是市價「下跌」（S6）與噴重藥導致惡性循環（S7），並沒有市價上漲、農夫買卡車或土壤變肥沃。"
+            },
+            "B": {
+              "kind": "conflict",
+              "evidence": [
+                "S5",
+                "S6"
+              ],
+              "reason": "與原文相反：農夫賣給中間商拿到的是低價（S5），也無力提升咖啡豆品質（S6），並非賺取高額利潤。"
+            },
+            "C": {
+              "kind": "correct",
+              "evidence": [
+                "S5",
+                "S6",
+                "S7"
+              ],
+              "steps": {
+                "S5": "①",
+                "S6": "②",
+                "S7": "③→④"
+              },
+              "locateTip": "流程因果順序題 → 鎖定第 2 段關鍵詞 vicious circle，順著 S5 → S6 → S7 串起每一步因果。",
+              "reason": "依第 2 段因果鏈：① 小農低價賣給中間商（S5）→ ② 國際市價下跌讓收入更慘（S6）→ ③ 為求產量噴灑大量農藥（S7 前半）→ ④ 陷入負債、健康差與經濟惡化的惡性循環（S7 後半）。"
+            },
+            "D": {
+              "kind": "conflict",
+              "evidence": [
+                "S5",
+                "S7"
+              ],
+              "reason": "順序與事實皆錯：負債與健康問題是最後的結果（S7），且小農缺乏直接買家管道（S5），並非先建立買家管道再逼走中間商。"
+            }
+          }
         },
         {
           "num": 3,
@@ -3086,7 +3427,36 @@
             "(C) Offering higher pay to growers who switch to organic farming.",
             "(D) Giving every smallholder farmer a free retail coffee shop in big cities."
           ],
-          "answer": "D"
+          "answer": "D",
+          "optionAnalysis": {
+            "A": {
+              "kind": "true_fact",
+              "evidence": [
+                "S9"
+              ],
+              "reason": "第 3 段有提到（不選）：S9 說明制度訂定合理保障底價，當國際市價跌破時保障成員農夫的穩定收益。"
+            },
+            "B": {
+              "kind": "true_fact",
+              "evidence": [
+                "S10"
+              ],
+              "reason": "第 3 段有提到（不選）：S10 指出額外社區基金用來支應乾淨水源、更安全的道路與地方基礎建設。"
+            },
+            "C": {
+              "kind": "true_fact",
+              "evidence": [
+                "S11"
+              ],
+              "reason": "第 3 段有提到（不選）：S11 寫到轉作有機耕作的農夫能因更純淨的豆子拿到更高報酬（receive higher pay）。"
+            },
+            "D": {
+              "kind": "correct",
+              "evidence": [],
+              "locateTip": "問 NOT mentioned in paragraph 3 → 把 A、B、C 逐一對照 S9、S10、S11 確認都有寫，剩下的 D 就是原文未提及。",
+              "reason": "原文未提及（所以選 D）：第 3 段只提到保障底價、社區建設／教育基金與有機農法加價，完全沒說要「送每位小農一間大城市免費咖啡店」。"
+            }
+          }
         },
         {
           "num": 4,
@@ -3098,7 +3468,39 @@
             "(C) The extra community fund for clean water and roads.",
             "(D) The joining fee charged to smallholder farmers."
           ],
-          "answer": "A"
+          "answer": "A",
+          "optionAnalysis": {
+            "A": {
+              "kind": "correct",
+              "evidence": [
+                "S9"
+              ],
+              "locateTip": "代名詞指涉題（refer to）→ 緊盯 it 前面最接近、語意上能被「市價跌破（falls below）」的單數名詞，就在同一句 S9 前半！",
+              "reason": "回看 S9 前半：By setting a fair base price（設定合理底價）... at least that set price ... whenever the world market price falls below it。市價跌破的對象正是公平貿易所訂的「保障底價（fair base price / that set price）」。"
+            },
+            "B": {
+              "kind": "conflict",
+              "evidence": [
+                "S2",
+                "S9"
+              ],
+              "reason": "零售咖啡杯價在第 1 段（S2）提過，S9 討論的是農夫收購底價與國際市價的關係，it 不可能跨段指零售杯價。"
+            },
+            "C": {
+              "kind": "conflict",
+              "evidence": [
+                "S10"
+              ],
+              "reason": "社區基金（extra community funds）在下一句 S10 才出現，而且是複數，不可能是前一句 S9 的單數 it。"
+            },
+            "D": {
+              "kind": "conflict",
+              "evidence": [
+                "S12"
+              ],
+              "reason": "加入費用（joining fees）要到第 4 段 S12 才出現，而且是複數，與 S9 的單數 it 無關。"
+            }
+          }
         },
         {
           "num": 5,
@@ -3110,8 +3512,143 @@
             "(C) Overly optimistic, claiming Fairtrade has already solved every farm problem.",
             "(D) Balanced and supportive, recognizing its limits while valuing its practical impact."
           ],
-          "answer": "D"
+          "answer": "D",
+          "optionAnalysis": {
+            "A": {
+              "kind": "conflict",
+              "evidence": [
+                "S12",
+                "S13"
+              ],
+              "reason": "太極端：S12 雖提到加入費過高的限制，但緊接著用 yet 轉折肯定它仍帶來改變，S13 稱讚它是務實做法，絕非「完全否定」。"
+            },
+            "B": {
+              "kind": "conflict",
+              "evidence": [
+                "S14",
+                "S15"
+              ],
+              "reason": "與原文相反：S14–S15 強調每個日常消費者的早晨選擇與提問，都是促成長久公平的關鍵，絕非「漠不關心」。"
+            },
+            "C": {
+              "kind": "conflict",
+              "evidence": [
+                "S12"
+              ],
+              "reason": "與原文相反：S12 開頭就明說 Fairtrade cannot solve every challenge at once（無法一次解決所有難題），作者並非盲目樂觀。"
+            },
+            "D": {
+              "kind": "correct",
+              "evidence": [
+                "S12",
+                "S13",
+                "S14"
+              ],
+              "locateTip": "問作者態度（attitude）→ 專看末段轉折詞（S12 的 cannot solve ... yet ...）：先誠實講限制、再肯定實質影響，就是典型的「平衡且支持（balanced and supportive）」。",
+              "reason": "S12 先坦承公平貿易有其限制（無法一次解決所有問題、加入費偏高），接著在 S12–S14 肯定它對日常消費與農戶帶來的務實正向改變，立場客觀平衡且支持。"
+            }
+          }
         }
+      ],
+      "sentences": [
+        [
+          {
+            "id": "S1",
+            "text": "Every morning, millions of people brew a hot cup of coffee without thinking about the long journey behind that familiar product.",
+            "zh": "每天早上，數百萬人沖泡一杯熱咖啡，卻很少想到這個熟悉產品背後的漫長旅程。",
+            "syntax": "主詞 millions of people + 動詞 brew a hot cup of coffee｜介系詞片語 without thinking about ...（沒有想到背後的旅程）。"
+          },
+          {
+            "id": "S2",
+            "text": "Although global coffee brands earn huge profits at retail shops, the smallholder farmers who actually produce the beans often struggle simply to survive.",
+            "zh": "雖然跨國咖啡品牌在零售門市賺取暴利，但真正種植咖啡豆的小農往往光是要維生就苦苦掙扎。",
+            "syntax": "讓步子句 Although ...（大品牌賺暴利）｜主句：the smallholder farmers（主詞）+ who 關係子句 + struggle simply to survive（苦苦掙扎只求溫飽）。"
+          },
+          {
+            "id": "S3",
+            "text": "In many growing regions, these hardworking families remain trapped in poverty despite working long hours under tough conditions.",
+            "zh": "在許多產區裡，儘管在艱困條件下長時間工作，這些辛勤的農戶依然受困於貧窮。",
+            "syntax": "主詞 these hardworking families + 連綴動詞 remain + 補語 trapped in poverty｜despite + V-ing（儘管長時間工作）。"
+          }
+        ],
+        [
+          {
+            "id": "S4",
+            "text": "The root problem lies in how the conventional coffee economy functions.",
+            "zh": "根本問題出在傳統咖啡經濟的運作方式。",
+            "syntax": "主詞 The root problem + 動詞 lies in（在於）+ how 引導的名詞子句（傳統咖啡經濟如何運作）。"
+          },
+          {
+            "id": "S5",
+            "text": "Small growers who cannot afford trucks or safe dry rooms and lack direct links to overseas buyers often have to sell their crop to a local middleman at whatever low price is offered.",
+            "zh": "買不起卡車或安全乾燥室、又缺乏海外買家直接管道的小農，往往只能照對方開出的任何低價，把收成賣給當地中間商。",
+            "syntax": "主詞 Small growers + 長關係子句（who cannot afford ... and lack ...）+ 主要動詞 have to sell their crop to a local middleman（不得不賣給中間商）。"
+          },
+          {
+            "id": "S6",
+            "text": "When world market prices drop, a producer may earn too little to cover basic survival, let alone improve bean quality.",
+            "zh": "當國際市場價格下跌時，生產者賺到的錢可能連基本溫飽都付不起，更不用說提升咖啡豆品質。",
+            "syntax": "too ... to ...（太少以致於無法負擔基本維生）+ let alone + 原形動詞 improve（更別說提升品質）。"
+          },
+          {
+            "id": "S7",
+            "text": "Moreover, hoping to force a bigger yield from tired soil, worried growers sometimes spray heavy pesticides, locking their land and families into a vicious circle of debt, poor health, and worsening economic conditions.",
+            "zh": "此外，為了硬從貧瘠的土地擠出更高產量，焦急的農夫有時會大量噴灑農藥，結果把土地與家人都鎖進負債、健康惡化與經濟每況愈下的惡性循環。",
+            "syntax": "前面分詞構句（目的）：hoping to force ...｜主句：worried growers spray heavy pesticides｜後面分詞構句（結果）：locking ... into a vicious circle（鎖進惡性循環）。"
+          }
+        ],
+        [
+          {
+            "id": "S8",
+            "text": "Seeking a fairer solution, organizations such as Fairtrade work to reshape coffee production from the ground up.",
+            "zh": "為了尋找更公平的解方，像公平貿易這樣的組織致力於從根本徹底重塑咖啡生產體系。",
+            "syntax": "分詞構句 Seeking a fairer solution（尋求解方）｜主詞 organizations (such as Fairtrade) + 動詞 work to reshape ... from the ground up。"
+          },
+          {
+            "id": "S9",
+            "text": "By setting a fair base price, the system helps ensure that member growers receive a steady return of at least that set price on Fairtrade sales whenever the world market price falls below it.",
+            "zh": "透過訂定合理的保障底價，這套制度有助於確保每當國際市價跌破這個底價時，成員農夫在公平貿易銷售上仍能獲得至少該底價的穩定收益。",
+            "syntax": "方式 By setting a fair base price｜主句：the system helps ensure + that 子句（農夫拿到至少該底價）+ whenever 時間子句（每當市價跌破它）。"
+          },
+          {
+            "id": "S10",
+            "text": "Extra community funds also benefit whole villages by paying for clean water, safer roads, and other local infrastructure, as well as educational programs that widen children's access to education.",
+            "zh": "額外的社區基金也造福整個村莊，用於支應乾淨水源、更安全的道路與其他地方基礎建設，以及擴大孩童受教機會的教育計畫。",
+            "syntax": "主詞 Extra community funds + 動詞 benefit whole villages｜by paying for A, B, and C, as well as D（that 子句修飾教育計畫）。"
+          },
+          {
+            "id": "S11",
+            "text": "Growers who turn to organic farming further protect their soil and receive higher pay for cleaner beans.",
+            "zh": "轉向有機耕作的農夫更能保護土壤，也能因為咖啡豆更純淨而拿到較高報酬。",
+            "syntax": "主詞 Growers (who turn to organic farming) + 兩個並列動詞：protect their soil and receive higher pay。"
+          }
+        ],
+        [
+          {
+            "id": "S12",
+            "text": "Fairtrade cannot solve every challenge at once, especially when joining fees are too high for small producers, yet it still changes how we look at daily shopping.",
+            "zh": "公平貿易無法一下子解決所有難題，特別是當加入費用對小農而言過高時，但它依然改變了我們看待日常消費的方式。",
+            "syntax": "先讓步點出限制：Fairtrade cannot solve ...（especially when ...）｜轉折 yet｜主主張：it still changes how we look at daily shopping。"
+          },
+          {
+            "id": "S13",
+            "text": "Paying a little more at retail is not just an extra cost, but a practical way to support fairer working conditions and cleaner land.",
+            "zh": "在零售端多付一點錢不只是額外開銷，更是支持更公平勞動條件與更潔淨土地的務實做法。",
+            "syntax": "動名詞當主詞 Paying a little more + is not just A, but B（不只是 A，更是 B）。"
+          },
+          {
+            "id": "S14",
+            "text": "A simple morning choice can help turn struggling survivors of an unfair market into hopeful partners in a healthier situation.",
+            "zh": "一個簡單的早晨選擇，就能幫忙把不公平市場裡苦撐的倖存者，轉變為更健康處境中充滿希望的夥伴。",
+            "syntax": "主詞 A simple morning choice + 動詞 can help turn A into B（把 A 轉變成 B）。"
+          },
+          {
+            "id": "S15",
+            "text": "In the end, lasting fairness depends not only on big brands, but on whether everyday drinkers care enough to ask who paid the real price for their cup.",
+            "zh": "說到底，長久的公平不只取決於大品牌，更取決於日常喝咖啡的人是否足夠關心、願意去問是誰替這杯咖啡付出了真正的代價。",
+            "syntax": "主詞 lasting fairness + depends not only on A, but on whether 子句（日常消費者是否關心並追問）。"
+          }
+        ]
       ]
     },
     {

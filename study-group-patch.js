@@ -14,10 +14,11 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-read-v3';
+  var DATA_VER = '20261218-g1-review-v1';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
+  var G1_READ_PROG_KEY = 'kmz-g1-read-progress-v1';
   var ACTIVE_G1_ROUTE = null;
   var G1_BOOT_AT = Date.now();
   var G1_RESTORING = false;
@@ -1147,11 +1148,17 @@
     }
   }
 
+  function closeG1SentDialog() {
+    var ov = document.getElementById('kmz-g1-sent-overlay');
+    if (ov) ov.remove();
+  }
+
   function closeSGWindow(keepRoute) {
     if (G1_QUIZ_ADV_TIMER) {
       window.clearTimeout(G1_QUIZ_ADV_TIMER);
       G1_QUIZ_ADV_TIMER = null;
     }
+    closeG1SentDialog();
     closeG1RelatedDialog();
     closeSGPopup();
     clearActiveTimer();
@@ -1167,7 +1174,8 @@
 
   function onEsc(e) {
     if (e.key === 'Escape') {
-      if (document.getElementById('kmz-g1-related-overlay')) closeG1RelatedDialog();
+      if (document.getElementById('kmz-g1-sent-overlay')) closeG1SentDialog();
+      else if (document.getElementById('kmz-g1-related-overlay')) closeG1RelatedDialog();
       else if (document.getElementById('kmz-sg-popup')) closeSGPopup();
       else { activePortalTag = null; closeSGWindow(); }
     }
@@ -1952,6 +1960,104 @@
     } catch (e) {}
   }
 
+  function g1LoadReadProgMap() {
+    try {
+      var parsed = JSON.parse(localStorage.getItem(G1_READ_PROG_KEY) || '{}');
+      return (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
+    } catch (e) { return {}; }
+  }
+
+  function g1SaveReadProg(folderId, rec) {
+    try {
+      var map = g1LoadReadProgMap();
+      map[folderId] = rec;
+      localStorage.setItem(G1_READ_PROG_KEY, JSON.stringify(map));
+    } catch (e) {}
+  }
+
+  function g1RenderSentenceNodesInto(container, text, skipSet, onLookupWord) {
+    var parts = String(text || '').split(/([A-Za-z][A-Za-z'-]*)/g).filter(Boolean);
+    for (var i = 0; i < parts.length; i++) {
+      var part = parts[i];
+      if (!/^[A-Za-z]/.test(part)) {
+        container.appendChild(document.createTextNode(part));
+        continue;
+      }
+      var low = part.toLowerCase().replace(/^'+|'+$/g, '');
+      var entry = G1_STOPWORDS[low] ? null : g1FindEntryForToken(part);
+      var ek = entry ? entry.word.toLowerCase() : low;
+      if (!entry || (skipSet && (skipSet[ek] || skipSet[low])) || G1_STOPWORDS[ek]) {
+        container.appendChild(document.createTextNode(part));
+        continue;
+      }
+      var savedIn = g1SavedFolderOf(entry.word);
+      var wrap = el('span', 'relatedWordWrap');
+      var btn = el('button', ['relatedWord', savedIn ? 'isSaved' : '', g1LevelClass(entry.level)].filter(Boolean).join(' '), part);
+      btn.type = 'button';
+      btn.title = savedIn
+        ? ('已收藏在 ' + savedIn + (entry.level ? ' · L' + entry.level : ''))
+        : ('查看 ' + entry.word + (entry.level ? ' · L' + entry.level : ''));
+      (function (eRef) {
+        btn.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          onLookupWord(eRef, false);
+        });
+      })(entry);
+      wrap.appendChild(btn);
+      if (i + 1 < parts.length && !/^[A-Za-z]/.test(parts[i + 1])) {
+        var mTrail = parts[i + 1].match(/^([,.;:!?"”’')\]—–-]+)([\s\S]*)$/);
+        if (mTrail) {
+          wrap.appendChild(document.createTextNode(mTrail[1]));
+          if (mTrail[2]) parts[i + 1] = mTrail[2];
+          else i++;
+        }
+      }
+      container.appendChild(wrap);
+    }
+  }
+
+  function openG1SentenceZhModal(sentObj) {
+    closeG1SentDialog();
+    if (!sentObj) return;
+    var overlay = el('div', 'relatedOverlay kmzG1SentOverlay');
+    overlay.id = 'kmz-g1-sent-overlay';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', '單句中文解析');
+    overlay.addEventListener('click', function (ev) {
+      if (ev.target === overlay) closeG1SentDialog();
+    });
+
+    var dialog = el('div', 'relatedDialog kmzG1SentDialog');
+    dialog.addEventListener('click', function (ev) { ev.stopPropagation(); });
+
+    var head = el('div', 'kmzG1DialogActions');
+    head.appendChild(el('span', 'kmzG1SentDialogTag', '單句翻譯與句構'));
+    var closeBtn = el('button', 'closeDialog kmzG1CloseBtn', '關閉');
+    closeBtn.type = 'button';
+    closeBtn.addEventListener('click', closeG1SentDialog);
+    head.appendChild(closeBtn);
+    dialog.appendChild(head);
+
+    dialog.appendChild(el('p', 'kmzG1SentDialogEn', sentObj.text || ''));
+
+    if (sentObj.zh) {
+      var zhWrap = el('div', 'kmzG1SentDialogBlock');
+      zhWrap.appendChild(el('div', 'kmzG1SentDialogLabel', '中文翻譯'));
+      zhWrap.appendChild(el('p', 'kmzG1SentDialogZh', sentObj.zh));
+      dialog.appendChild(zhWrap);
+    }
+    if (sentObj.syntax) {
+      var synWrap = el('div', 'kmzG1SentDialogBlock isSyntax');
+      synWrap.appendChild(el('div', 'kmzG1SentDialogLabel', '句子骨架切塊'));
+      synWrap.appendChild(el('p', 'kmzG1SentDialogSyn', sentObj.syntax));
+      dialog.appendChild(synWrap);
+    }
+
+    overlay.appendChild(dialog);
+    document.body.appendChild(overlay);
+  }
+
   function openG1CleanFolders(routeMode) {
     saveG1Route({ view: 'folders', id: '' }, routeMode || 'push');
     openG1CleanWindow('高一起航', function (view) {
@@ -1959,14 +2065,18 @@
       loadG1CleanData().then(function (g1Data) {
         view.body.replaceChildren();
         var passMap = g1LoadVocabPassMap();
+        var readMap = g1LoadReadProgMap();
         var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
         (g1Data.folders || []).forEach(function (folder) {
           var btn = el('button', 'kmzG1FolderItem' + (folder.ready ? ' isReady' : ' isPending'));
           btn.type = 'button';
           btn.appendChild(el('span', 'kmzG1FolderLabel', folder.label));
+          var rp = readMap[folder.id];
           var st = passMap[folder.id];
-          if (folder.ready && st && st.passed) {
-            btn.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 單字已通過（' + g1FormatScore(st.bestScore) + ' 分）'));
+          if (folder.ready && rp && rp.completedReview) {
+            btn.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 已完成'));
+          } else if (folder.ready && st && st.passed) {
+            btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '✓ 單字已通過'));
           }
           if (folder.ready) {
             btn.addEventListener('click', function () {
@@ -2369,8 +2479,25 @@
       view.bar.appendChild(numChip);
       view.bar.appendChild(titlePop);
 
-      var userAnswers = {};
-      var submitted = false;
+      var savedRead = g1LoadReadProgMap()[folder.id];
+      var userAnswers = (savedRead && savedRead.answers && typeof savedRead.answers === 'object') ? Object.assign({}, savedRead.answers) : {};
+      var submitted = !!(savedRead && savedRead.submitted);
+      var completedReview = !!(savedRead && savedRead.completedReview);
+      var activeInspect = null; // { qi, letter } — starts collapsed until student taps an option
+
+      function persistReadState() {
+        var qs = folder.questions || [];
+        var cc = 0;
+        qs.forEach(function (q, i) { if (userAnswers[i] === q.answer) cc++; });
+        g1SaveReadProg(folder.id, {
+          answers: userAnswers,
+          submitted: submitted,
+          correctCount: cc,
+          total: qs.length,
+          completedReview: completedReview,
+          updatedAt: Date.now()
+        });
+      }
 
       function renderReading() {
         var prevPass = view.body.querySelector('.kmzG1ReadPassage');
@@ -2383,29 +2510,115 @@
 
         var passageCard = el('article', 'vocabularyViewer kmzG1ReadPassage');
         if (folder.enTitle) passageCard.appendChild(el('h3', 'kmzG1ReadEnTitle', folder.enTitle));
-        (folder.paragraphs || []).forEach(function (paraText) {
-          var pNode = g1RenderExampleSentence(paraText, null, function (entry, openP) {
-            openG1RelatedDialog(entry, openP);
+
+        var sentElById = {};
+        if (Array.isArray(folder.sentences) && folder.sentences.length) {
+          folder.sentences.forEach(function (paraSents) {
+            var pNode = el('p', 'kmzG1ReadPara');
+            paraSents.forEach(function (sentObj, si) {
+              if (si > 0) pNode.appendChild(document.createTextNode(' '));
+              var span = el('span', 'kmzG1SentSpan');
+              span.setAttribute('data-sid', sentObj.id);
+              g1RenderSentenceNodesInto(span, sentObj.text, null, function (entry, openP) {
+                openG1RelatedDialog(entry, openP);
+              });
+              if (submitted && (sentObj.zh || sentObj.syntax)) {
+                var zhBtn = el('button', 'kmzG1SentZhBtn', '譯');
+                zhBtn.type = 'button';
+                zhBtn.title = '查看這一句的中文與句構';
+                zhBtn.setAttribute('aria-label', '查看單句中文');
+                (function (sRef) {
+                  zhBtn.addEventListener('click', function (ev) {
+                    ev.stopPropagation();
+                    openG1SentenceZhModal(sRef);
+                  });
+                })(sentObj);
+                span.appendChild(zhBtn);
+              }
+              sentElById[sentObj.id] = span;
+              pNode.appendChild(span);
+            });
+            passageCard.appendChild(pNode);
           });
-          pNode.className = 'kmzG1ReadPara';
-          passageCard.appendChild(pNode);
-        });
+        } else {
+          (folder.paragraphs || []).forEach(function (paraText) {
+            var pNode = g1RenderExampleSentence(paraText, null, function (entry, openP) {
+              openG1RelatedDialog(entry, openP);
+            });
+            pNode.className = 'kmzG1ReadPara';
+            passageCard.appendChild(pNode);
+          });
+        }
+
+        function applyPassageHighlight(analysis) {
+          Object.keys(sentElById).forEach(function (sid) {
+            var sp = sentElById[sid];
+            sp.classList.remove('isHlCorrect', 'isHlConflict', 'isHlTrueFact');
+            var oldBadge = sp.querySelector('.kmzG1StepBadge');
+            if (oldBadge) oldBadge.remove();
+          });
+          if (!analysis || !Array.isArray(analysis.evidence) || !analysis.evidence.length) return;
+          var hlCls = analysis.kind === 'correct'
+            ? 'isHlCorrect'
+            : (analysis.kind === 'true_fact' ? 'isHlTrueFact' : 'isHlConflict');
+          var firstEl = null;
+          analysis.evidence.forEach(function (sid) {
+            var sp = sentElById[sid];
+            if (!sp) return;
+            sp.classList.add(hlCls);
+            if (analysis.steps && analysis.steps[sid]) {
+              var badge = el('span', 'kmzG1StepBadge', analysis.steps[sid]);
+              sp.insertBefore(badge, sp.firstChild);
+            }
+            if (!firstEl) firstEl = sp;
+          });
+          if (firstEl) {
+            var pRect = passageCard.getBoundingClientRect();
+            var eRect = firstEl.getBoundingClientRect();
+            var targetTop = passageCard.scrollTop + (eRect.top - pRect.top) - Math.max(16, pRect.height * 0.24);
+            passageCard.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+          }
+        }
 
         var qCard = el('section', 'vocabularyViewer kmzG1ReadQuestions');
         var qs = folder.questions || [];
         var answeredCount = 0;
         var correctCount = 0;
-
         var submitBtnRef = null;
-        var optBtnsByQ = [];
+        var reviewOptNodes = [];
+
+        if (submitted) {
+          qs.forEach(function (q, qi) { if (userAnswers[qi] === q.answer) correctCount++; });
+          var reviewTop = el('div', 'kmzG1ReviewBanner');
+          reviewTop.appendChild(el('strong', '', '答對 ' + correctCount + ' / ' + qs.length + ' 題'));
+          reviewTop.appendChild(el('span', '', '點任一選項（A–D）會在文章亮出證據；點句末「譯」看單句中文'));
+          qCard.appendChild(reviewTop);
+        }
+
+        function syncReviewExpansion() {
+          var activeAnalysis = null;
+          reviewOptNodes.forEach(function (item) {
+            var isAct = !!(activeInspect && activeInspect.qi === item.qi && activeInspect.letter === item.letter);
+            item.btn.classList.toggle('isInspecting', isAct);
+            item.box.style.display = isAct ? 'grid' : 'none';
+            if (isAct) activeAnalysis = item.analysis;
+          });
+          applyPassageHighlight(activeAnalysis);
+        }
 
         qs.forEach(function (q, qi) {
           var chosen = userAnswers[qi] || '';
           if (chosen) answeredCount++;
-          if (submitted && chosen === q.answer) correctCount++;
 
           var qBox = el('div', 'kmzG1ReadQItem');
-          qBox.appendChild(el('p', 'kmzG1ReadQStem', (qi + 1) + '. ' + q.prompt));
+          var stemRow = el('div', 'kmzG1ReadQStemRow');
+          stemRow.appendChild(el('p', 'kmzG1ReadQStem', (qi + 1) + '. ' + q.prompt));
+          if (submitted) {
+            var hit = chosen === q.answer;
+            stemRow.appendChild(el('span', 'kmzG1QMark ' + (hit ? 'isHit' : 'isMiss'), hit ? '✓' : '✗'));
+          }
+          qBox.appendChild(stemRow);
+
           var optsWrap = el('div', 'kmzG1ReadQOpts');
           var rowBtns = [];
           (q.options || []).forEach(function (optText, oi) {
@@ -2413,28 +2626,69 @@
             var cls = 'kmzG1ReadQOpt';
             if (!submitted && chosen === letter) cls += ' isSelected';
             if (submitted) {
+              cls += ' isReviewOpt';
               if (letter === q.answer) cls += ' isCorrect';
               else if (letter === chosen) cls += ' isWrong';
             }
-            var b = el('button', cls, optText);
+            var optWrap = el('div', 'kmzG1ReadQOptWrap');
+            var b = el('button', cls);
             b.type = 'button';
-            b.disabled = submitted;
-            b.addEventListener('click', function () {
-              if (submitted) return;
-              userAnswers[qi] = letter;
-              rowBtns.forEach(function (btnEl, idx) {
-                btnEl.classList.toggle('isSelected', idx === oi);
+            b.appendChild(el('span', 'kmzG1ReadQOptBody', optText));
+            if (submitted) {
+              if (letter === chosen && letter !== q.answer) b.appendChild(el('span', 'kmzG1OptUserTag isWrong', '你選'));
+              else if (letter === chosen && letter === q.answer) b.appendChild(el('span', 'kmzG1OptUserTag isRight', '你選 ✓'));
+            }
+
+            if (!submitted) {
+              b.addEventListener('click', function () {
+                userAnswers[qi] = letter;
+                persistReadState();
+                rowBtns.forEach(function (btnEl, idx) {
+                  btnEl.classList.toggle('isSelected', idx === oi);
+                });
+                if (submitBtnRef) {
+                  var cnt = Object.keys(userAnswers).filter(function (k) { return !!userAnswers[k]; }).length;
+                  submitBtnRef.textContent = '交卷（' + cnt + ' / ' + qs.length + '）';
+                  submitBtnRef.disabled = cnt < qs.length;
+                }
               });
-              if (submitBtnRef) {
-                var cnt = Object.keys(userAnswers).filter(function (k) { return !!userAnswers[k]; }).length;
-                submitBtnRef.textContent = '交卷（' + cnt + ' / ' + qs.length + '）';
-                submitBtnRef.disabled = cnt < qs.length;
+              optWrap.appendChild(b);
+            } else {
+              var analysis = (q.optionAnalysis && q.optionAnalysis[letter]) || {
+                kind: letter === q.answer ? 'correct' : 'unmentioned',
+                evidence: [],
+                reason: letter === q.answer ? '此為正確答案。' : '此選項不符合原文。'
+              };
+              var expBox = el('div', 'kmzG1OptExplain is-' + (analysis.kind || 'conflict'));
+              expBox.style.display = 'none';
+              var badgeText = analysis.kind === 'correct'
+                ? '✓ 正確答案'
+                : (analysis.kind === 'true_fact'
+                  ? '✗ 原文為真（題目問不符合／未提及）'
+                  : (analysis.kind === 'unmentioned' ? '✗ 原文未提及' : '✗ 與原文不符'));
+              expBox.appendChild(el('div', 'kmzG1OptExpTag', badgeText));
+              if (analysis.locateTip) {
+                expBox.appendChild(el('div', 'kmzG1OptExpTip', '🔎 找線索：' + analysis.locateTip));
               }
-            });
+              if (analysis.reason) {
+                expBox.appendChild(el('div', 'kmzG1OptExpReason', analysis.reason));
+              }
+
+              b.addEventListener('click', function () {
+                if (activeInspect && activeInspect.qi === qi && activeInspect.letter === letter) {
+                  activeInspect = null;
+                } else {
+                  activeInspect = { qi: qi, letter: letter };
+                }
+                syncReviewExpansion();
+              });
+              optWrap.append(b, expBox);
+              reviewOptNodes.push({ qi: qi, letter: letter, btn: b, box: expBox, analysis: analysis });
+            }
+
             rowBtns.push(b);
-            optsWrap.appendChild(b);
+            optsWrap.appendChild(optWrap);
           });
-          optBtnsByQ.push(rowBtns);
           qBox.appendChild(optsWrap);
           qCard.appendChild(qBox);
         });
@@ -2446,26 +2700,36 @@
           submitBtnRef.disabled = answeredCount < qs.length;
           submitBtnRef.addEventListener('click', function () {
             submitted = true;
+            activeInspect = null;
+            persistReadState();
             renderReading();
           });
           footer.appendChild(submitBtnRef);
         } else {
-          footer.appendChild(el('span', 'kmzG1PassBadge', '答對 ' + correctCount + ' / ' + qs.length + ' 題'));
+          var doneBtn = el('button', completedReview ? 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn isDone' : 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn', completedReview ? '✓ 已完成本篇檢討' : '完成本篇檢討');
+          doneBtn.type = 'button';
+          doneBtn.addEventListener('click', function () {
+            completedReview = true;
+            persistReadState();
+            doneBtn.textContent = '✓ 已完成本篇檢討';
+            doneBtn.classList.add('isDone');
+          });
           var retryBtn = el('button', 'kmzG1NavBtn', '重新作答');
           retryBtn.type = 'button';
           retryBtn.addEventListener('click', function () {
             userAnswers = {};
             submitted = false;
+            activeInspect = null;
+            persistReadState();
             renderReading();
           });
-          footer.appendChild(retryBtn);
+          footer.append(doneBtn, retryBtn);
         }
         qCard.appendChild(footer);
 
         wrap.append(passageCard, qCard);
         view.body.appendChild(wrap);
 
-        // Preserve both panes' independent scroll positions after clicking an option
         passageCard.scrollTop = passTop;
         qCard.scrollTop = qTop;
       }
@@ -5844,6 +6108,7 @@
     '.kmzG1FolderItem{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:12px 18px;text-align:left!important;font-size:17px;font-weight:800;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);cursor:pointer;transition:border-color .15s,background .15s}',
     '.kmzG1FolderLabel{min-width:0}',
     '.kmzG1FolderPassTag{flex:0 0 auto;font-size:13px;font-weight:800;color:#86efac;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);border-radius:999px;padding:3px 10px;white-space:nowrap}',
+    '.kmzG1FolderPassTag.isVocabOnly{color:#7dd3fc;background:rgba(125,211,252,.12);border-color:rgba(125,211,252,.4)}',
     '.kmzG1QuizActionBar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}',
     '.kmzG1StartQuizBtn{min-height:46px;padding:10px 20px;border-radius:8px;border:1px solid var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.16));color:var(--ink,#f4f7ff);font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:background .15s,border-color .15s}',
     '.kmzG1StartQuizBtn:hover{background:rgba(125,211,252,.26)}',
@@ -5871,7 +6136,46 @@
     '.kmzG1ReadQItem{display:grid;gap:5px}',
     '.kmzG1ReadQStem{margin:0;font-size:15px;font-weight:800;line-height:1.4;color:var(--ink,#f4f7ff)}',
     '.kmzG1ReadQOpts{display:grid;gap:5px}',
-    '.kmzG1ReadQOpt{display:block;width:100%;text-align:left;min-height:0!important;padding:6px 10px!important;font:inherit;font-size:15px!important;font-weight:600!important;line-height:1.35!important;border-radius:6px!important;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);cursor:pointer;box-shadow:none;-webkit-tap-highlight-color:transparent}',
+    '.kmzG1SentSpan{border-radius:5px;padding:1px 2px;transition:background .2s,box-shadow .2s}',
+    '.kmzG1SentSpan.isHlCorrect{background:rgba(34,197,94,.28)!important;box-shadow:0 0 0 1px rgba(74,222,128,.6)}',
+    '.kmzG1SentSpan.isHlConflict{background:rgba(244,63,94,.28)!important;box-shadow:0 0 0 1px rgba(251,113,133,.6)}',
+    '.kmzG1SentSpan.isHlTrueFact{background:rgba(56,189,248,.26)!important;box-shadow:0 0 0 1px rgba(125,211,252,.6)}',
+    '.kmzG1StepBadge{display:inline-block;margin-right:4px;padding:0 5px;border-radius:999px;background:#22c55e;color:#052e16;font-size:12px;font-weight:900;line-height:1.45;vertical-align:1px}',
+    '.kmzG1SentZhBtn{display:inline-flex;align-items:center;justify-content:center;margin-left:4px;min-height:0!important;height:20px;padding:0 5px!important;border-radius:4px!important;border:1px solid rgba(148,163,184,.45)!important;background:rgba(30,41,59,.8)!important;color:#93c5fd!important;font:inherit;font-size:11px!important;font-weight:800!important;line-height:1!important;vertical-align:2px;cursor:pointer;box-shadow:none!important}',
+    '.kmzG1SentZhBtn:hover{border-color:#7dd3fc!important;color:#e0f2fe!important;background:rgba(56,189,248,.22)!important}',
+    '.kmzG1SentOverlay{z-index:10060!important}',
+    '.kmzG1SentDialog{width:min(620px,100%)!important;padding:16px 18px!important;gap:10px!important}',
+    '.kmzG1SentDialogTag{margin-right:auto;font-size:13px;font-weight:800;color:var(--teal,#7dd3fc)}',
+    '.kmzG1SentDialogEn{margin:0;font-size:16px;line-height:1.65;color:var(--ink,#f4f7ff);font-weight:600;padding:8px 10px;border-radius:8px;background:rgba(15,23,42,.55);border:1px solid var(--line,#4a6085)}',
+    '.kmzG1SentDialogBlock{display:grid;gap:4px;padding:8px 10px;border-radius:8px;background:rgba(30,41,59,.55);border-left:3px solid #7dd3fc}',
+    '.kmzG1SentDialogBlock.isSyntax{border-left-color:#fbbf24}',
+    '.kmzG1SentDialogLabel{font-size:12px;font-weight:800;color:var(--muted,#94a3b8)}',
+    '.kmzG1SentDialogZh,.kmzG1SentDialogSyn{margin:0;font-size:15px;line-height:1.6;color:var(--ink,#f4f7ff)}',
+    '.kmzG1ReviewBanner{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;padding:7px 10px;border-radius:8px;background:rgba(30,41,59,.75);border:1px solid var(--line,#4a6085);font-size:13px;color:var(--muted,#cbd5e1)}',
+    '.kmzG1ReviewBanner strong{font-size:15px;color:#86efac}',
+    '.kmzG1ReadQStemRow{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}',
+    '.kmzG1QMark{flex:0 0 auto;font-size:14px;font-weight:900;padding:1px 7px;border-radius:999px}',
+    '.kmzG1QMark.isHit{color:#86efac;background:rgba(34,197,94,.16)}',
+    '.kmzG1QMark.isMiss{color:#fda4af;background:rgba(244,63,94,.16)}',
+    '.kmzG1ReadQOptWrap{display:grid;gap:4px}',
+    '.kmzG1ReadQOpt{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;min-height:0!important;padding:6px 10px!important;font:inherit;font-size:15px!important;font-weight:600!important;line-height:1.35!important;border-radius:6px!important;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);cursor:pointer;box-shadow:none;-webkit-tap-highlight-color:transparent}',
+    '.kmzG1ReadQOptBody{flex:1 1 auto;min-width:0}',
+    '.kmzG1OptUserTag{flex:0 0 auto;font-size:11px;font-weight:800;padding:1px 6px;border-radius:999px;white-space:nowrap}',
+    '.kmzG1OptUserTag.isWrong{background:rgba(244,63,94,.28);color:#fecdd3}',
+    '.kmzG1OptUserTag.isRight{background:rgba(34,197,94,.28);color:#bbf7d0}',
+    '.kmzG1ReadQOpt.isInspecting,.kmzG1ReadQOpt.isInspecting:hover,.kmzG1ReadQOpt.isInspecting:focus{box-shadow:0 0 0 2px #ffe08a!important}',
+    '.kmzG1OptExplain{display:grid;gap:4px;padding:8px 10px;border-radius:6px;background:#0e1729;border-left:3px solid #94a3b8;font-size:13.5px;line-height:1.55;color:#e2e8f0}',
+    '.kmzG1OptExplain.is-correct{border-left-color:#22c55e;background:rgba(20,83,45,.22)}',
+    '.kmzG1OptExplain.is-conflict{border-left-color:#f43f5e;background:rgba(136,19,55,.2)}',
+    '.kmzG1OptExplain.is-true_fact{border-left-color:#38bdf8;background:rgba(12,74,110,.22)}',
+    '.kmzG1OptExplain.is-unmentioned{border-left-color:#94a3b8;background:rgba(30,41,59,.45)}',
+    '.kmzG1OptExpTag{font-size:12px;font-weight:900;color:#ffe08a}',
+    '.kmzG1OptExplain.is-correct .kmzG1OptExpTag{color:#86efac}',
+    '.kmzG1OptExplain.is-conflict .kmzG1OptExpTag{color:#fda4af}',
+    '.kmzG1OptExplain.is-true_fact .kmzG1OptExpTag{color:#7dd3fc}',
+    '.kmzG1OptExpTip{font-size:13px;font-weight:700;color:#fde68a}',
+    '.kmzG1OptExpReason{font-size:13.5px;color:#f1f5f9}',
+    '.kmzG1ReadSubmitBtn.isDone{background:rgba(34,197,94,.32)!important;border-color:#4ade80!important}',
     '.kmzG1ReadQOpt:hover:not(.isSelected):not(.isCorrect):not(.isWrong),.kmzG1ReadQOpt:focus:not(.isSelected):not(.isCorrect):not(.isWrong){border-color:var(--line,#4a6085)!important;background:var(--panel-2,#1a2740)!important;color:var(--ink,#f4f7ff)!important;box-shadow:none!important;outline:none!important}',
     '.kmzG1ReadQOpt.isSelected,.kmzG1ReadQOpt.isSelected:hover,.kmzG1ReadQOpt.isSelected:focus{border-color:#7dd3fc!important;background:rgba(125,211,252,.24)!important;color:#f8fafc!important;box-shadow:inset 0 0 0 1px rgba(125,211,252,.55)!important;outline:none!important}',
     '.kmzG1ReadQOpt.isCorrect,.kmzG1ReadQOpt.isCorrect:hover{border-color:#22c55e!important;background:rgba(34,197,94,.2)!important;color:#dcfce7!important;box-shadow:none!important}',
