@@ -14,7 +14,8 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-clean-v3';
+  var DATA_VER = '20261218-g1-clean-v4';
+  var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
@@ -1082,7 +1083,46 @@
     if (ov) ov.remove();
   }
 
-  function closeSGWindow() {
+  function saveG1Route(routeObj, mode) {
+    try {
+      if (!routeObj) {
+        sessionStorage.removeItem(G1_ROUTE_KEY);
+        if (location.hash && location.hash.indexOf('#sail-g1') === 0) {
+          history.replaceState(null, '', location.pathname + location.search);
+        }
+        return;
+      }
+      sessionStorage.setItem(G1_ROUTE_KEY, JSON.stringify(routeObj));
+      var targetHash = routeObj.view === 'article' && routeObj.id
+        ? ('#sail-g1/' + encodeURIComponent(routeObj.id))
+        : '#sail-g1';
+      if (location.hash !== targetHash) {
+        if (mode === 'push') history.pushState(routeObj, '', location.pathname + location.search + targetHash);
+        else history.replaceState(routeObj, '', location.pathname + location.search + targetHash);
+      }
+    } catch (e) {}
+  }
+
+  function readSavedG1Route(allowSessionFallback) {
+    var h = String(location.hash || '');
+    if (h === '#sail-g1' || h === '#sail-g1/') return { view: 'folders' };
+    if (h.indexOf('#sail-g1/') === 0) {
+      var id = decodeURIComponent(h.slice('#sail-g1/'.length).split('/')[0] || '');
+      if (id) return { view: 'article', id: id };
+      return { view: 'folders' };
+    }
+    if (!allowSessionFallback) return null;
+    try {
+      var raw = sessionStorage.getItem(G1_ROUTE_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && (parsed.view === 'folders' || (parsed.view === 'article' && parsed.id))) return parsed;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function closeSGWindow(keepRoute) {
     closeG1RelatedDialog();
     closeSGPopup();
     clearActiveTimer();
@@ -1092,6 +1132,7 @@
     if (g1win) g1win.remove();
     document.body.classList.remove('kmzE3Lock');
     document.removeEventListener('keydown', onEsc);
+    if (!keepRoute) saveG1Route(null);
     refreshStatusBadge();
   }
 
@@ -1150,7 +1191,7 @@
   }
 
   function openG1CleanWindow(title, render) {
-    closeSGWindow();
+    closeSGWindow(true);
     document.body.classList.add('kmzE3Lock');
     document.addEventListener('keydown', onEsc);
     var win = el('div', 'kmzG1Window');
@@ -1161,7 +1202,7 @@
     var bar = el('div', 'kmzG1Bar');
     var home = el('button', 'kmzG1NavBtn', '回主頁');
     home.type = 'button';
-    home.addEventListener('click', function () { activePortalTag = null; closeSGWindow(); });
+    home.addEventListener('click', function () { activePortalTag = null; closeSGWindow(false); });
     var heading = el('h2', 'kmzG1Heading', title);
     bar.append(home, heading);
     var body = el('div', 'kmzG1Body');
@@ -1610,7 +1651,8 @@
     if (entry) openG1RelatedDialog(entry, !!openPicker, onSync);
   };
 
-  function openG1CleanFolders() {
+  function openG1CleanFolders(routeMode) {
+    saveG1Route({ view: 'folders' }, routeMode || 'push');
     openG1CleanWindow('高一起航', function (view) {
       view.body.replaceChildren();
       loadG1CleanData().then(function (g1Data) {
@@ -1621,7 +1663,7 @@
           btn.type = 'button';
           if (folder.ready) {
             btn.addEventListener('click', function () {
-              openG1CleanArticleVocab(folder);
+              openG1CleanArticleVocab(folder, 'push');
             });
           } else {
             btn.disabled = true;
@@ -1635,11 +1677,12 @@
     });
   }
 
-  function openG1CleanArticleVocab(folder) {
+  function openG1CleanArticleVocab(folder, routeMode) {
+    saveG1Route({ view: 'article', id: folder.id }, routeMode || 'push');
     openG1CleanWindow(folder.label, function (view) {
       var backBtn = el('button', 'kmzG1NavBtn', '回高一起航');
       backBtn.type = 'button';
-      backBtn.addEventListener('click', openG1CleanFolders);
+      backBtn.addEventListener('click', function () { openG1CleanFolders('push'); });
       view.bar.insertBefore(backBtn, view.bar.firstChild);
 
       function renderVocabList() {
@@ -5079,6 +5122,23 @@
   ].join('');
   document.head.appendChild(style);
 
+  function restoreG1RouteIfNeeded(isInitialLoad) {
+    var saved = readSavedG1Route(isInitialLoad === true);
+    if (!saved) {
+      if (document.getElementById('kmz-g1-window')) closeSGWindow(false);
+      return;
+    }
+    if (saved.view === 'article' && saved.id) {
+      loadG1CleanData().then(function (g1Data) {
+        var found = (g1Data.folders || []).filter(function (f) { return f.id === saved.id && f.ready; })[0];
+        if (found) openG1CleanArticleVocab(found, 'replace');
+        else openG1CleanFolders('replace');
+      }).catch(function () {});
+    } else {
+      openG1CleanFolders('replace');
+    }
+  }
+
   function onGlossReady() {
     hydrateExtraGloss();
     if (DATA) registerDataVocabIntoGloss(DATA);
@@ -5086,6 +5146,9 @@
     mountStudyGroup();
   }
   loadG1CleanData().catch(function () {});
+  window.addEventListener('popstate', function () { restoreG1RouteIfNeeded(false); });
+  window.addEventListener('hashchange', function () { restoreG1RouteIfNeeded(false); });
+  restoreG1RouteIfNeeded(true);
   new MutationObserver(mountStudyGroup).observe(document.body, { childList: true, subtree: true });
   window.addEventListener('kmz-retake-ready', onGlossReady);
   onGlossReady();
