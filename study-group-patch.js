@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-read-v1';
+  var DATA_VER = '20261218-g1-read-v2';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -1484,21 +1484,18 @@
   function g1RenderExampleSentence(sentence, skipSet, onLookupWord) {
     var p = document.createElement('p');
     var parts = String(sentence || '').split(/([A-Za-z][A-Za-z'-]*)/g).filter(Boolean);
-    parts.forEach(function (part) {
+    for (var i = 0; i < parts.length; i++) {
+      var part = parts[i];
       if (!/^[A-Za-z]/.test(part)) {
         p.appendChild(document.createTextNode(part));
-        return;
+        continue;
       }
       var low = part.toLowerCase().replace(/^'+|'+$/g, '');
-      if (G1_STOPWORDS[low]) {
-        p.appendChild(document.createTextNode(part));
-        return;
-      }
-      var entry = g1FindEntryForToken(part);
+      var entry = G1_STOPWORDS[low] ? null : g1FindEntryForToken(part);
       var ek = entry ? entry.word.toLowerCase() : low;
       if (!entry || (skipSet && (skipSet[ek] || skipSet[low])) || G1_STOPWORDS[ek]) {
         p.appendChild(document.createTextNode(part));
-        return;
+        continue;
       }
       var savedIn = g1SavedFolderOf(entry.word);
       var wrap = el('span', 'relatedWordWrap');
@@ -1507,13 +1504,24 @@
       btn.title = savedIn
         ? ('已收藏在 ' + savedIn + (entry.level ? ' · L' + entry.level : ''))
         : ('查看 ' + entry.word + (entry.level ? ' · L' + entry.level : ''));
-      btn.addEventListener('click', function (ev) {
-        ev.stopPropagation();
-        onLookupWord(entry, false);
-      });
+      (function (eRef) {
+        btn.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          onLookupWord(eRef, false);
+        });
+      })(entry);
       wrap.appendChild(btn);
+      // Keep immediately trailing punctuation (e.g. ," . ? ! ; :) attached to the word so Safari never wraps punctuation onto a new line
+      if (i + 1 < parts.length && !/^[A-Za-z]/.test(parts[i + 1])) {
+        var mTrail = parts[i + 1].match(/^([,.;:!?"”’')\]—–-]+)([\s\S]*)$/);
+        if (mTrail) {
+          wrap.appendChild(document.createTextNode(mTrail[1]));
+          if (mTrail[2]) parts[i + 1] = mTrail[2];
+          else i++;
+        }
+      }
       p.appendChild(wrap);
-    });
+    }
     return p;
   }
 
@@ -2330,9 +2338,10 @@
 
   function openG1CleanReading(folder, routeMode) {
     saveG1Route({ view: 'reading', id: folder.id }, routeMode || 'push');
-    openG1CleanWindow(folder.label, function (view) {
+    openG1CleanWindow('', function (view) {
       view.win.classList.add('isReadingMode');
-      // Slim single-line top bar so header never steals vertical space from the 3:2 reading/question split
+      // Slim single-line top bar: remove truncated long title; show clean short article number (tap to peek full title if needed)
+      if (view.heading) view.heading.remove();
       var homeBtn = view.bar.querySelector('.kmzG1NavBtn');
       if (homeBtn) homeBtn.textContent = '主頁';
       var vocabBackBtn = el('button', 'kmzG1NavBtn', '← 單字表');
@@ -2343,6 +2352,22 @@
       listBackBtn.addEventListener('click', function () { openG1CleanFolders('push'); });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
+
+      var shortNum = '第' + (folder.num < 10 ? '0' : '') + folder.num + '篇';
+      var numChip = el('button', 'kmzG1ReadNumChip', shortNum);
+      numChip.type = 'button';
+      numChip.title = folder.label;
+      var titlePop = el('div', 'kmzG1TitlePop', folder.label);
+      titlePop.style.display = 'none';
+      numChip.addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        titlePop.style.display = titlePop.style.display === 'none' ? 'block' : 'none';
+      });
+      view.win.addEventListener('click', function () {
+        if (titlePop.style.display !== 'none') titlePop.style.display = 'none';
+      });
+      view.bar.appendChild(numChip);
+      view.bar.appendChild(titlePop);
 
       var userAnswers = {};
       var submitted = false;
@@ -5814,9 +5839,12 @@
     '.kmzG1BarReadBtn{margin-left:auto;min-height:40px;padding:6px 14px;font-size:15px}',
     '.kmzG1Window.isReadingMode{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:8px 12px 10px}',
     '.kmzG1Window.isReadingMode .kmzG1Inner{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:8px;max-width:1240px;width:100%}',
-    '.kmzG1Window.isReadingMode .kmzG1Bar{flex:0 0 auto;flex-wrap:nowrap;gap:6px;padding-bottom:6px;min-width:0}',
+    '.kmzG1Window.isReadingMode .kmzG1Bar{position:relative;flex:0 0 auto;flex-wrap:nowrap;gap:6px;padding-bottom:6px;min-width:0}',
     '.kmzG1Window.isReadingMode .kmzG1NavBtn{flex:0 0 auto;white-space:nowrap;min-height:32px;padding:4px 10px;font-size:13px}',
-    '.kmzG1Window.isReadingMode .kmzG1Heading{flex:1 1 auto;min-width:0;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+    '.kmzG1ReadNumChip{margin-left:auto;flex:0 0 auto;white-space:nowrap;min-height:32px;padding:4px 10px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--muted,#cbd5e1);font:inherit;font-size:14px;font-weight:800;cursor:pointer}',
+    '.kmzG1ReadNumChip:hover{color:var(--ink,#f4f7ff);border-color:var(--line,#4a6085)}',
+    '.kmzG1TitlePop{position:absolute;top:calc(100% + 4px);right:0;z-index:20;max-width:min(92vw,460px);padding:8px 12px;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);font-size:14px;font-weight:700;line-height:1.45;box-shadow:0 10px 28px rgba(0,0,0,.45)}',
+    '.kmzG1ReadPassage .relatedWordWrap{white-space:nowrap}',
     '.kmzG1Window.isReadingMode .kmzG1Body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}',
     '.kmzG1ReadLayout{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:minmax(0,1fr);gap:12px}',
     '.kmzG1ReadPassage{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;gap:12px;align-content:start;padding:14px 16px!important}',
