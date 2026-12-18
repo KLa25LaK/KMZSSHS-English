@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-review-v1';
+  var DATA_VER = '20261218-g1g2-v1';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -26,6 +26,7 @@
   var DEFAULT_SAIL_FOLDER = '啟航-115上三段';
 
   var DATA = null;
+  var SAIL_CLEAN_DATA = {};
   var G1_CLEAN_DATA = null;
   var ARTICLE_CACHE = {};
   var activeTimer = null;
@@ -1090,25 +1091,43 @@
     if (ov) ov.remove();
   }
 
+  function sailNormGrade(gradeOrFolder) {
+    if (gradeOrFolder && typeof gradeOrFolder === 'object') {
+      if (gradeOrFolder.grade === 'g2') return 'g2';
+      if (String(gradeOrFolder.id || '').toUpperCase().indexOf('G2-') === 0) return 'g2';
+      return 'g1';
+    }
+    return gradeOrFolder === 'g2' ? 'g2' : 'g1';
+  }
+
+  function sailGradeTitle(grade) {
+    return sailNormGrade(grade) === 'g2' ? '高二破浪' : '高一起航';
+  }
+
   function saveG1Route(routeObj, mode) {
-    ACTIVE_G1_ROUTE = routeObj ? { view: routeObj.view, id: routeObj.id || '' } : null;
+    ACTIVE_G1_ROUTE = routeObj ? {
+      grade: sailNormGrade(routeObj.grade || (routeObj.id && routeObj.id.indexOf('G2-') === 0 ? 'g2' : 'g1')),
+      view: routeObj.view,
+      id: routeObj.id || ''
+    } : null;
     try {
       var prevState = (history.state && typeof history.state === 'object') ? history.state : {};
       if (!routeObj) {
         sessionStorage.removeItem(G1_ROUTE_KEY);
-        if (location.hash && location.hash.indexOf('#sail-g1') === 0) {
+        if (location.hash && (location.hash.indexOf('#sail-g1') === 0 || location.hash.indexOf('#sail-g2') === 0)) {
           history.replaceState(prevState, '', location.pathname + location.search);
         }
         return;
       }
       sessionStorage.setItem(G1_ROUTE_KEY, JSON.stringify(ACTIVE_G1_ROUTE));
-      var targetHash = '#sail-g1';
-      if (routeObj.view === 'quiz' && routeObj.id) {
-        targetHash = '#sail-g1/' + encodeURIComponent(routeObj.id) + '/quiz';
-      } else if (routeObj.view === 'reading' && routeObj.id) {
-        targetHash = '#sail-g1/' + encodeURIComponent(routeObj.id) + '/reading';
-      } else if (routeObj.view === 'article' && routeObj.id) {
-        targetHash = '#sail-g1/' + encodeURIComponent(routeObj.id);
+      var prefix = '#sail-' + ACTIVE_G1_ROUTE.grade;
+      var targetHash = prefix;
+      if (ACTIVE_G1_ROUTE.view === 'quiz' && ACTIVE_G1_ROUTE.id) {
+        targetHash = prefix + '/' + encodeURIComponent(ACTIVE_G1_ROUTE.id) + '/quiz';
+      } else if (ACTIVE_G1_ROUTE.view === 'reading' && ACTIVE_G1_ROUTE.id) {
+        targetHash = prefix + '/' + encodeURIComponent(ACTIVE_G1_ROUTE.id) + '/reading';
+      } else if (ACTIVE_G1_ROUTE.view === 'article' && ACTIVE_G1_ROUTE.id) {
+        targetHash = prefix + '/' + encodeURIComponent(ACTIVE_G1_ROUTE.id);
       }
       if (location.hash !== targetHash) {
         var nextState = Object.assign({}, prevState, { kmzG1: ACTIVE_G1_ROUTE });
@@ -1120,14 +1139,15 @@
 
   function readSavedG1Route(allowSessionFallback) {
     var h = String(location.hash || '');
-    if (h === '#sail-g1' || h === '#sail-g1/') return { view: 'folders', id: '' };
-    if (h.indexOf('#sail-g1/') === 0) {
-      var segs = h.slice('#sail-g1/'.length).split('/').filter(Boolean);
-      var id = decodeURIComponent(segs[0] || '');
-      if (id && segs[1] === 'quiz') return { view: 'quiz', id: id };
-      if (id && segs[1] === 'reading') return { view: 'reading', id: id };
-      if (id) return { view: 'article', id: id };
-      return { view: 'folders', id: '' };
+    var mHash = h.match(/^#sail-(g1|g2)(?:\/(.*))?$/);
+    if (mHash) {
+      var g = mHash[1];
+      var rest = String(mHash[2] || '').split('/').filter(Boolean);
+      var id = decodeURIComponent(rest[0] || '');
+      if (id && rest[1] === 'quiz') return { grade: g, view: 'quiz', id: id };
+      if (id && rest[1] === 'reading') return { grade: g, view: 'reading', id: id };
+      if (id) return { grade: g, view: 'article', id: id };
+      return { grade: g, view: 'folders', id: '' };
     }
     if (!allowSessionFallback) return null;
     if (ACTIVE_G1_ROUTE) return ACTIVE_G1_ROUTE;
@@ -1135,7 +1155,10 @@
       var raw = sessionStorage.getItem(G1_ROUTE_KEY);
       if (raw) {
         var parsed = JSON.parse(raw);
-        if (parsed && (parsed.view === 'folders' || ((parsed.view === 'article' || parsed.view === 'quiz' || parsed.view === 'reading') && parsed.id))) return parsed;
+        if (parsed && (parsed.view === 'folders' || ((parsed.view === 'article' || parsed.view === 'quiz' || parsed.view === 'reading') && parsed.id))) {
+          parsed.grade = sailNormGrade(parsed.grade || (parsed.id && parsed.id.indexOf('G2-') === 0 ? 'g2' : 'g1'));
+          return parsed;
+        }
       }
     } catch (e) {}
     return null;
@@ -1211,17 +1234,20 @@
     to:1,us:1,was:1,we:1,were:1,when:1,while:1,with:1,you:1,your:1
   };
 
-  function g1FoldersUrl() {
-    return scriptBaseUrl() + 'sail-g1-folders.json?v=' + DATA_VER;
+  function g1FoldersUrl(grade) {
+    var g = sailNormGrade(grade);
+    return scriptBaseUrl() + 'sail-' + g + '-folders.json?v=' + DATA_VER;
   }
 
-  function loadG1CleanData() {
-    if (G1_CLEAN_DATA) return Promise.resolve(G1_CLEAN_DATA);
-    return fetch(g1FoldersUrl()).then(function (r) {
+  function loadG1CleanData(grade) {
+    var g = sailNormGrade(grade);
+    if (SAIL_CLEAN_DATA[g]) return Promise.resolve(SAIL_CLEAN_DATA[g]);
+    return fetch(g1FoldersUrl(g)).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (json) {
-      G1_CLEAN_DATA = json;
+      SAIL_CLEAN_DATA[g] = json;
+      if (g === 'g1') G1_CLEAN_DATA = json;
       registerG1FallbacksIntoGloss(json, false);
       return json;
     });
@@ -1275,10 +1301,16 @@
     });
   }
 
+  function syncAllSailFallbacks() {
+    hydrateExtraGloss();
+    Object.keys(SAIL_CLEAN_DATA).forEach(function (gk) {
+      if (SAIL_CLEAN_DATA[gk]) registerG1FallbacksIntoGloss(SAIL_CLEAN_DATA[gk], false);
+    });
+  }
+
   function waitForNativeGloss(cb) {
     if (window.__KMZ_GLOSS && Object.keys(window.__KMZ_GLOSS).length > 100) {
-      hydrateExtraGloss();
-      if (G1_CLEAN_DATA) registerG1FallbacksIntoGloss(G1_CLEAN_DATA, false);
+      syncAllSailFallbacks();
       cb();
       return;
     }
@@ -1287,8 +1319,7 @@
       tries++;
       if ((window.__KMZ_GLOSS && Object.keys(window.__KMZ_GLOSS).length > 100) || tries >= 80) {
         window.clearInterval(timer);
-        hydrateExtraGloss();
-        if (G1_CLEAN_DATA) registerG1FallbacksIntoGloss(G1_CLEAN_DATA, false);
+        syncAllSailFallbacks();
         cb();
       }
     }, 100);
@@ -2058,16 +2089,18 @@
     document.body.appendChild(overlay);
   }
 
-  function openG1CleanFolders(routeMode) {
-    saveG1Route({ view: 'folders', id: '' }, routeMode || 'push');
-    openG1CleanWindow('高一起航', function (view) {
+  function openG1CleanFolders(routeMode, grade) {
+    var g = sailNormGrade(grade);
+    var gTitle = sailGradeTitle(g);
+    saveG1Route({ grade: g, view: 'folders', id: '' }, routeMode || 'push');
+    openG1CleanWindow(gTitle, function (view) {
       view.body.replaceChildren();
-      loadG1CleanData().then(function (g1Data) {
+      loadG1CleanData(g).then(function (gData) {
         view.body.replaceChildren();
         var passMap = g1LoadVocabPassMap();
         var readMap = g1LoadReadProgMap();
         var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
-        (g1Data.folders || []).forEach(function (folder) {
+        (gData.folders || []).forEach(function (folder) {
           var btn = el('button', 'kmzG1FolderItem' + (folder.ready ? ' isReady' : ' isPending'));
           btn.type = 'button';
           btn.appendChild(el('span', 'kmzG1FolderLabel', folder.label));
@@ -2080,7 +2113,7 @@
           }
           if (folder.ready) {
             btn.addEventListener('click', function () {
-              openG1CleanArticleVocab(folder, 'push');
+              openG1CleanArticleVocab(folder, 'push', g);
             });
           } else {
             btn.disabled = true;
@@ -2094,12 +2127,14 @@
     });
   }
 
-  function openG1CleanArticleVocab(folder, routeMode) {
-    saveG1Route({ view: 'article', id: folder.id }, routeMode || 'push');
+  function openG1CleanArticleVocab(folder, routeMode, grade) {
+    var g = sailNormGrade(grade || folder);
+    var gTitle = sailGradeTitle(g);
+    saveG1Route({ grade: g, view: 'article', id: folder.id }, routeMode || 'push');
     openG1CleanWindow(folder.label, function (view) {
-      var backBtn = el('button', 'kmzG1NavBtn', '回高一起航');
+      var backBtn = el('button', 'kmzG1NavBtn', '回' + gTitle);
       backBtn.type = 'button';
-      backBtn.addEventListener('click', function () { openG1CleanFolders('push'); });
+      backBtn.addEventListener('click', function () { openG1CleanFolders('push', g); });
       view.bar.insertBefore(backBtn, view.bar.firstChild);
 
       function renderVocabList() {
@@ -2118,20 +2153,20 @@
           var resumeBtn = el('button', 'kmzG1StartQuizBtn', '繼續單字測驗（第 ' + (savedQuiz.cursor + 1) + ' / ' + savedQuiz.questions.length + ' 題）');
           resumeBtn.type = 'button';
           resumeBtn.addEventListener('click', function () {
-            openG1CleanVocabQuiz(folder, 'push', false);
+            openG1CleanVocabQuiz(folder, 'push', false, g);
           });
           actionRow.appendChild(resumeBtn);
           var restartBtn = el('button', 'kmzG1NavBtn', '重新開始');
           restartBtn.type = 'button';
           restartBtn.addEventListener('click', function () {
-            openG1CleanVocabQuiz(folder, 'push', true);
+            openG1CleanVocabQuiz(folder, 'push', true, g);
           });
           actionRow.appendChild(restartBtn);
         } else {
           var quizBtn = el('button', 'kmzG1StartQuizBtn', '單字四選一測驗（隨機 ' + quizCount + ' 題）');
           quizBtn.type = 'button';
           quizBtn.addEventListener('click', function () {
-            openG1CleanVocabQuiz(folder, 'push', true);
+            openG1CleanVocabQuiz(folder, 'push', true, g);
           });
           actionRow.appendChild(quizBtn);
         }
@@ -2140,7 +2175,7 @@
           var goReadBtn = el('button', 'kmzG1EnterReadBtn', '進入閱讀測驗 →');
           goReadBtn.type = 'button';
           goReadBtn.addEventListener('click', function () {
-            openG1CleanReading(folder, 'push');
+            openG1CleanReading(folder, 'push', g);
           });
           actionRow.appendChild(goReadBtn);
         } else {
@@ -2179,20 +2214,22 @@
     });
   }
 
-  function openG1CleanVocabQuiz(folder, routeMode, forceFresh) {
-    saveG1Route({ view: 'quiz', id: folder.id }, routeMode || 'push');
+  function openG1CleanVocabQuiz(folder, routeMode, forceFresh, grade) {
+    var g = sailNormGrade(grade || folder);
+    var gTitle = sailGradeTitle(g);
+    saveG1Route({ grade: g, view: 'quiz', id: folder.id }, routeMode || 'push');
     openG1CleanWindow(folder.label + '｜單字四選一', function (view) {
       var vocabBackBtn = el('button', 'kmzG1NavBtn', '回單字表');
       vocabBackBtn.type = 'button';
       vocabBackBtn.addEventListener('click', function () {
         if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
-        openG1CleanArticleVocab(folder, 'push');
+        openG1CleanArticleVocab(folder, 'push', g);
       });
-      var listBackBtn = el('button', 'kmzG1NavBtn', '回高一起航');
+      var listBackBtn = el('button', 'kmzG1NavBtn', '回' + gTitle);
       listBackBtn.type = 'button';
       listBackBtn.addEventListener('click', function () {
         if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
-        openG1CleanFolders('push');
+        openG1CleanFolders('push', g);
       });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
@@ -2203,7 +2240,7 @@
         skipToReadBtn.type = 'button';
         skipToReadBtn.addEventListener('click', function () {
           if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
-          openG1CleanReading(folder, 'push');
+          openG1CleanReading(folder, 'push', g);
         });
         view.bar.appendChild(skipToReadBtn);
       }
@@ -2446,8 +2483,10 @@
     });
   }
 
-  function openG1CleanReading(folder, routeMode) {
-    saveG1Route({ view: 'reading', id: folder.id }, routeMode || 'push');
+  function openG1CleanReading(folder, routeMode, grade) {
+    var g = sailNormGrade(grade || folder);
+    var gTitle = sailGradeTitle(g);
+    saveG1Route({ grade: g, view: 'reading', id: folder.id }, routeMode || 'push');
     openG1CleanWindow('', function (view) {
       view.win.classList.add('isReadingMode');
       // Slim single-line top bar: remove truncated long title; show clean short article number (tap to peek full title if needed)
@@ -2456,10 +2495,10 @@
       if (homeBtn) homeBtn.textContent = '主頁';
       var vocabBackBtn = el('button', 'kmzG1NavBtn', '← 單字表');
       vocabBackBtn.type = 'button';
-      vocabBackBtn.addEventListener('click', function () { openG1CleanArticleVocab(folder, 'push'); });
-      var listBackBtn = el('button', 'kmzG1NavBtn', '高一起航');
+      vocabBackBtn.addEventListener('click', function () { openG1CleanArticleVocab(folder, 'push', g); });
+      var listBackBtn = el('button', 'kmzG1NavBtn', gTitle);
       listBackBtn.type = 'button';
-      listBackBtn.addEventListener('click', function () { openG1CleanFolders('push'); });
+      listBackBtn.addEventListener('click', function () { openG1CleanFolders('push', g); });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
 
@@ -2740,8 +2779,8 @@
 
   // === Student Login (快取秒開＋背景同步 Google 試算表) ===
   function openStudentPortal(grade, forcePicker, autoOpenMissionId) {
-    if (grade === 'g1') {
-      openG1CleanFolders();
+    if (grade === 'g1' || grade === 'g2') {
+      openG1CleanFolders('push', grade);
       return;
     }
     if (!DATA) return;
@@ -6241,42 +6280,45 @@
     var saved = readSavedG1Route(isInitialLoad === true);
     if (!saved) {
       if (!isInitialLoad && Date.now() - G1_BOOT_AT < 1500 && ACTIVE_G1_ROUTE) {
-        // Ignore Next.js startup router events during initial hydration
         ensureG1WindowAlive();
         return;
       }
       if (document.getElementById('kmz-g1-window')) closeSGWindow(false);
       return;
     }
-    ACTIVE_G1_ROUTE = { view: saved.view, id: saved.id || '' };
+    var g = sailNormGrade(saved.grade || (saved.id && saved.id.indexOf('G2-') === 0 ? 'g2' : 'g1'));
+    ACTIVE_G1_ROUTE = { grade: g, view: saved.view, id: saved.id || '' };
     G1_RESTORING = true;
     if ((saved.view === 'article' || saved.view === 'quiz' || saved.view === 'reading') && saved.id) {
-      loadG1CleanData().then(function (g1Data) {
+      loadG1CleanData(g).then(function (gData) {
         G1_RESTORING = false;
         if (!ACTIVE_G1_ROUTE) return;
-        var found = (g1Data.folders || []).filter(function (f) { return f.id === saved.id && f.ready; })[0];
+        var found = (gData.folders || []).filter(function (f) { return f.id === saved.id && f.ready; })[0];
         if (found) {
-          if (saved.view === 'quiz') openG1CleanVocabQuiz(found, 'replace', false);
-          else if (saved.view === 'reading') openG1CleanReading(found, 'replace');
-          else openG1CleanArticleVocab(found, 'replace');
+          if (saved.view === 'quiz') openG1CleanVocabQuiz(found, 'replace', false, g);
+          else if (saved.view === 'reading') openG1CleanReading(found, 'replace', g);
+          else openG1CleanArticleVocab(found, 'replace', g);
         } else {
-          openG1CleanFolders('replace');
+          openG1CleanFolders('replace', g);
         }
       }).catch(function () { G1_RESTORING = false; });
     } else {
       G1_RESTORING = false;
-      openG1CleanFolders('replace');
+      openG1CleanFolders('replace', g);
     }
   }
 
   function onGlossReady() {
     hydrateExtraGloss();
     if (DATA) registerDataVocabIntoGloss(DATA);
-    if (G1_CLEAN_DATA) registerG1FallbacksIntoGloss(G1_CLEAN_DATA, false);
+    Object.keys(SAIL_CLEAN_DATA).forEach(function (gk) {
+      if (SAIL_CLEAN_DATA[gk]) registerG1FallbacksIntoGloss(SAIL_CLEAN_DATA[gk], false);
+    });
     mountStudyGroup();
     ensureG1WindowAlive();
   }
-  loadG1CleanData().catch(function () {});
+  loadG1CleanData('g1').catch(function () {});
+  loadG1CleanData('g2').catch(function () {});
   // Capture route synchronously before Next.js hydration runs
   ACTIVE_G1_ROUTE = readSavedG1Route(true);
   new MutationObserver(function () {
