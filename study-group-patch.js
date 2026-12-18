@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-read-v2';
+  var DATA_VER = '20261218-g1-read-v3';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -2396,6 +2396,9 @@
         var answeredCount = 0;
         var correctCount = 0;
 
+        var submitBtnRef = null;
+        var optBtnsByQ = [];
+
         qs.forEach(function (q, qi) {
           var chosen = userAnswers[qi] || '';
           if (chosen) answeredCount++;
@@ -2404,9 +2407,10 @@
           var qBox = el('div', 'kmzG1ReadQItem');
           qBox.appendChild(el('p', 'kmzG1ReadQStem', (qi + 1) + '. ' + q.prompt));
           var optsWrap = el('div', 'kmzG1ReadQOpts');
+          var rowBtns = [];
           (q.options || []).forEach(function (optText, oi) {
             var letter = 'ABCD'[oi];
-            var cls = 'kmzG1QuizOpt kmzG1ReadQOpt';
+            var cls = 'kmzG1ReadQOpt';
             if (!submitted && chosen === letter) cls += ' isSelected';
             if (submitted) {
               if (letter === q.answer) cls += ' isCorrect';
@@ -2416,25 +2420,35 @@
             b.type = 'button';
             b.disabled = submitted;
             b.addEventListener('click', function () {
+              if (submitted) return;
               userAnswers[qi] = letter;
-              renderReading();
+              rowBtns.forEach(function (btnEl, idx) {
+                btnEl.classList.toggle('isSelected', idx === oi);
+              });
+              if (submitBtnRef) {
+                var cnt = Object.keys(userAnswers).filter(function (k) { return !!userAnswers[k]; }).length;
+                submitBtnRef.textContent = '交卷（' + cnt + ' / ' + qs.length + '）';
+                submitBtnRef.disabled = cnt < qs.length;
+              }
             });
+            rowBtns.push(b);
             optsWrap.appendChild(b);
           });
+          optBtnsByQ.push(rowBtns);
           qBox.appendChild(optsWrap);
           qCard.appendChild(qBox);
         });
 
         var footer = el('div', 'kmzG1ReadFooter');
         if (!submitted) {
-          var submitBtn = el('button', 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn', '交卷（' + answeredCount + ' / ' + qs.length + '）');
-          submitBtn.type = 'button';
-          submitBtn.disabled = answeredCount < qs.length;
-          submitBtn.addEventListener('click', function () {
+          submitBtnRef = el('button', 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn', '交卷（' + answeredCount + ' / ' + qs.length + '）');
+          submitBtnRef.type = 'button';
+          submitBtnRef.disabled = answeredCount < qs.length;
+          submitBtnRef.addEventListener('click', function () {
             submitted = true;
             renderReading();
           });
-          footer.appendChild(submitBtn);
+          footer.appendChild(submitBtnRef);
         } else {
           footer.appendChild(el('span', 'kmzG1PassBadge', '答對 ' + correctCount + ' / ' + qs.length + ' 題'));
           var retryBtn = el('button', 'kmzG1NavBtn', '重新作答');
@@ -5857,8 +5871,12 @@
     '.kmzG1ReadQItem{display:grid;gap:5px}',
     '.kmzG1ReadQStem{margin:0;font-size:15px;font-weight:800;line-height:1.4;color:var(--ink,#f4f7ff)}',
     '.kmzG1ReadQOpts{display:grid;gap:5px}',
-    '.kmzG1ReadQOpt{min-height:0!important;padding:6px 10px!important;font-size:15px!important;font-weight:600!important;line-height:1.35!important;border-radius:6px!important}',
-    '.kmzG1ReadQOpt.isSelected{border-color:var(--teal,#7dd3fc)!important;background:var(--teal-soft,rgba(125,211,252,.2))!important;color:var(--ink,#f4f7ff)!important}',
+    '.kmzG1ReadQOpt{display:block;width:100%;text-align:left;min-height:0!important;padding:6px 10px!important;font:inherit;font-size:15px!important;font-weight:600!important;line-height:1.35!important;border-radius:6px!important;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);cursor:pointer;box-shadow:none;-webkit-tap-highlight-color:transparent}',
+    '.kmzG1ReadQOpt:hover:not(.isSelected):not(.isCorrect):not(.isWrong),.kmzG1ReadQOpt:focus:not(.isSelected):not(.isCorrect):not(.isWrong){border-color:var(--line,#4a6085)!important;background:var(--panel-2,#1a2740)!important;color:var(--ink,#f4f7ff)!important;box-shadow:none!important;outline:none!important}',
+    '.kmzG1ReadQOpt.isSelected,.kmzG1ReadQOpt.isSelected:hover,.kmzG1ReadQOpt.isSelected:focus{border-color:#7dd3fc!important;background:rgba(125,211,252,.24)!important;color:#f8fafc!important;box-shadow:inset 0 0 0 1px rgba(125,211,252,.55)!important;outline:none!important}',
+    '.kmzG1ReadQOpt.isCorrect,.kmzG1ReadQOpt.isCorrect:hover{border-color:#22c55e!important;background:rgba(34,197,94,.2)!important;color:#dcfce7!important;box-shadow:none!important}',
+    '.kmzG1ReadQOpt.isWrong,.kmzG1ReadQOpt.isWrong:hover{border-color:#f43f5e!important;background:rgba(244,63,94,.2)!important;color:#ffe4e6!important;box-shadow:none!important}',
+    '.kmzG1ReadQOpt:disabled{cursor:default}',
     '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:2px}',
     '.kmzG1ReadSubmitBtn{min-height:38px!important;padding:7px 16px!important;font-size:15px!important}',
     '@media(max-width:900px){.kmzG1Window.isReadingMode{padding:6px 8px 8px}.kmzG1Window.isReadingMode .kmzG1Inner{gap:6px}.kmzG1ReadLayout{grid-template-columns:1fr;grid-template-rows:minmax(0,3fr) minmax(0,2fr);gap:8px}.kmzG1ReadPassage{padding:10px 12px!important;gap:10px}.kmzG1ReadEnTitle{font-size:17px}.kmzG1ReadPara{font-size:16px;line-height:1.72}.kmzG1ReadQuestions{padding:8px 10px!important;gap:10px}.kmzG1ReadQOpt{padding:5px 9px!important;font-size:15px!important;line-height:1.3!important}}',
@@ -5877,7 +5895,7 @@
     '.kmzG1QuizPos{font-size:15px;font-weight:700;color:var(--muted,#94a3b8)}',
     '.kmzG1QuizOpts{display:grid;gap:10px}',
     '.kmzG1QuizOpt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:54px;padding:12px 16px;text-align:left;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);font:inherit;font-size:17px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s;box-shadow:none;-webkit-tap-highlight-color:transparent}',
-    '.kmzG1QuizOpt:hover,.kmzG1QuizOpt:focus,.kmzG1QuizOpt:focus-visible{border-color:var(--line,#4a6085)!important;background:var(--panel-2,#1a2740)!important;color:var(--ink,#f4f7ff)!important;box-shadow:none!important;outline:none!important}',
+    '.kmzG1QuizOpt:hover:not(.isCorrect):not(.isWrong):not(.isSelected),.kmzG1QuizOpt:focus:not(.isCorrect):not(.isWrong):not(.isSelected),.kmzG1QuizOpt:focus-visible:not(.isCorrect):not(.isWrong):not(.isSelected){border-color:var(--line,#4a6085)!important;background:var(--panel-2,#1a2740)!important;color:var(--ink,#f4f7ff)!important;box-shadow:none!important;outline:none!important}',
     '@media(hover:hover) and (pointer:fine){.kmzG1QuizOpts:not(.isFreshQ) .kmzG1QuizOpt:hover:not(:disabled){border-color:var(--teal,#7dd3fc)!important;background:var(--teal-soft,rgba(125,211,252,.12))!important}}',
     '.kmzG1QuizOpt:disabled{cursor:default}',
     '.kmzG1QuizOpt.isCorrect{border-color:#22c55e!important;background:rgba(34,197,94,.18)!important;color:#dcfce7!important}',
