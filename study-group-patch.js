@@ -14,10 +14,10 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1-quiz-v1';
+  var DATA_VER = '20261218-g1-quiz-v2';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
-  var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-state-v1';
+  var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-state-v2';
   var ACTIVE_G1_ROUTE = null;
   var G1_BOOT_AT = Date.now();
   var G1_RESTORING = false;
@@ -1695,14 +1695,24 @@
     } catch (e) { return {}; }
   }
 
+  var G1_QUIZ_TARGET_COUNT = 50;
+  var G1_QUIZ_PASS_CORRECT = 45;
+
+  function g1PassThresholdOf(total) {
+    return total >= G1_QUIZ_TARGET_COUNT ? G1_QUIZ_PASS_CORRECT : Math.ceil(total * 0.9);
+  }
+
   function g1RecordVocabAttempt(folderId, score, correct, total) {
     var map = g1LoadVocabPassMap();
     var prev = map[folderId] || {};
-    var passedNow = score >= 90;
+    var passNeed = g1PassThresholdOf(total);
+    var passedNow = correct >= passNeed;
     var best = Math.max(Number(prev.bestScore) || 0, score);
+    var bestCorrect = Math.max(Number(prev.bestCorrect) || 0, correct);
     map[folderId] = {
       passed: !!(prev.passed || passedNow),
       bestScore: best,
+      bestCorrect: bestCorrect,
       lastScore: score,
       lastCorrect: correct,
       total: total,
@@ -1802,7 +1812,7 @@
         zh: zh
       });
     });
-    var ordered = g1Shuffle(pool);
+    var ordered = g1Shuffle(pool).slice(0, Math.min(G1_QUIZ_TARGET_COUNT, pool.length));
     return ordered.map(function (target, idx) {
       var wrong = g1PickDistractors(target, pool);
       var opts = g1Shuffle([
@@ -1890,16 +1900,21 @@
         var wordItems = folder.words || [];
 
         var actionRow = el('div', 'kmzG1QuizActionBar');
-        var quizBtn = el('button', 'kmzG1StartQuizBtn', '單字四選一測驗（共 ' + wordItems.length + ' 題）');
+        var quizCount = Math.min(G1_QUIZ_TARGET_COUNT, wordItems.length);
+        var passNeed = g1PassThresholdOf(quizCount);
+        var quizBtn = el('button', 'kmzG1StartQuizBtn', '單字四選一測驗（隨機 ' + quizCount + ' 題）');
         quizBtn.type = 'button';
         quizBtn.addEventListener('click', function () {
           openG1CleanVocabQuiz(folder, 'push', true);
         });
         actionRow.appendChild(quizBtn);
+        actionRow.appendChild(el('span', 'kmzG1QuizRuleNote', '答對 ' + passNeed + ' 題可以進入閱讀測驗'));
         if (passInfo && passInfo.passed) {
-          actionRow.appendChild(el('span', 'kmzG1PassBadge', '✓ 已通過（最高 ' + g1FormatScore(passInfo.bestScore) + ' 分）'));
+          var bc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
+          actionRow.appendChild(el('span', 'kmzG1PassBadge', '✓ 已通過（最高 ' + bc + '）'));
         } else if (passInfo && passInfo.attempts) {
-          actionRow.appendChild(el('span', 'kmzG1FailBadge', '尚未通過（最高 ' + g1FormatScore(passInfo.bestScore) + ' 分／需達 90 分）'));
+          var lc = passInfo.bestCorrect != null ? (passInfo.bestCorrect + ' / ' + (passInfo.total || quizCount) + ' 題') : (g1FormatScore(passInfo.bestScore) + ' 分');
+          actionRow.appendChild(el('span', 'kmzG1FailBadge', '尚未通過（最高 ' + lc + '）'));
         }
         view.body.appendChild(actionRow);
 
@@ -1992,7 +2007,8 @@
               else wrongItems.push({ q: q, picked: state.answers[i] || '' });
             });
             var score = g1CalcScore(correctCount, total);
-            var passed = score >= 90;
+            var passNeed = g1PassThresholdOf(total);
+            var passed = correctCount >= passNeed;
             if (!state.recorded) {
               g1RecordVocabAttempt(folder.id, score, correctCount, total);
               state.recorded = true;
@@ -2001,12 +2017,12 @@
 
             var resCard = el('section', 'vocabularyViewer kmzG1QuizCard');
             var resTop = el('div', 'kmzG1QuizResultHead');
-            resTop.appendChild(el('div', 'kmzG1QuizScoreNum ' + (passed ? 'isPass' : 'isFail'), g1FormatScore(score) + ' 分'));
-            resTop.appendChild(el('div', 'kmzG1QuizScoreSub', '答對 ' + correctCount + ' / ' + total + ' 題'));
-            resTop.appendChild(el('div', 'kmzG1QuizVerdict ' + (passed ? 'isPass' : 'isFail'), passed ? '✓ 通過（已達 90 分標準）' : '未達 90 分，需全部重考'));
+            resTop.appendChild(el('div', 'kmzG1QuizScoreNum ' + (passed ? 'isPass' : 'isFail'), correctCount + ' / ' + total + ' 題'));
+            resTop.appendChild(el('div', 'kmzG1QuizScoreSub', g1FormatScore(score) + ' 分（標準：答對 ' + passNeed + ' 題可以進入閱讀測驗）'));
+            resTop.appendChild(el('div', 'kmzG1QuizVerdict ' + (passed ? 'isPass' : 'isFail'), passed ? '✓ 已通過，可以進入閱讀測驗' : '未達 ' + passNeed + ' 題標準，請全部重考'));
 
             var resBtns = el('div', 'kmzG1QuizResultBtns');
-            var retakeBtn = el('button', 'kmzG1StartQuizBtn', passed ? '再考一次（重新打散）' : '全部重考（重新打散）');
+            var retakeBtn = el('button', 'kmzG1StartQuizBtn', passed ? '再考一次（隨機 ' + total + ' 題）' : '全部重考（隨機 ' + total + ' 題）');
             retakeBtn.type = 'button';
             retakeBtn.addEventListener('click', function () {
               openG1CleanVocabQuiz(folder, 'replace', true);
@@ -2060,6 +2076,7 @@
 
           var progRow = el('div', 'kmzG1QuizProgRow');
           progRow.appendChild(el('span', 'kmzG1QuizProgText', '第 ' + (curIdx + 1) + ' / ' + total + ' 題'));
+          progRow.appendChild(el('span', 'kmzG1QuizRuleInline', '答對 ' + g1PassThresholdOf(total) + ' 題可以進入閱讀測驗'));
           progRow.appendChild(el('span', 'kmzG1QuizProgRight', '已答對 ' + answeredCorrectSoFar + ' 題'));
           var barWrap = el('div', 'kmzG1QuizBarWrap');
           var barFill = el('div', 'kmzG1QuizBarFill');
@@ -5531,6 +5548,8 @@
     '.kmzG1QuizActionBar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}',
     '.kmzG1StartQuizBtn{min-height:46px;padding:10px 20px;border-radius:8px;border:1px solid var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.16));color:var(--ink,#f4f7ff);font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:background .15s,border-color .15s}',
     '.kmzG1StartQuizBtn:hover{background:rgba(125,211,252,.26)}',
+    '.kmzG1QuizRuleNote{font-size:15px;font-weight:700;color:var(--ink,#f4f7ff);opacity:.9}',
+    '.kmzG1QuizRuleInline{font-size:13px;font-weight:700;color:var(--teal,#7dd3fc)}',
     '.kmzG1PassBadge{font-size:14px;font-weight:800;color:#86efac;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);border-radius:999px;padding:5px 12px}',
     '.kmzG1FailBadge{font-size:14px;font-weight:700;color:#fda4af;background:rgba(244,63,94,.12);border:1px solid rgba(244,63,94,.4);border-radius:999px;padding:5px 12px}',
     '.kmzG1QuizCard{display:grid;gap:14px;max-width:760px;width:100%;margin:0 auto}',
