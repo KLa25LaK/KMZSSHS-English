@@ -6,6 +6,8 @@
   var LOCAL_STATE_KEY = 'kmz-sail-demo-state-v1';
   var LOCAL_URL_KEY = 'kmz-sg-gas-url-v1';
   var SESSION_STUDENT_KEY = 'kmz-sail-student-session-v1';
+  var DEVICE_STUDENT_KEY = 'kmz-sail-student-device-v1';
+  var DEVICE_TEACHER_KEY = 'kmz-sail-teacher-device-v1';
   var WRONG_BOOK_KEY = 'kmz-exam3-wrongs-v1';
   var CUSTOM_FOLDERS_KEY = 'customVocabularyFolders';
   var CUSTOM_WORDS_KEY = 'customVocabularySavedWords';
@@ -14,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261220-subject-tips-v1';
+  var DATA_VER = '20261220-teacher-remember-v1';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -1879,10 +1881,25 @@
     if (entry) openG1RelatedDialog(entry, !!openPicker, onSync);
   };
 
+  function parseSailStudentSession(raw) {
+    try {
+      var parsed = typeof raw === 'string' ? JSON.parse(raw || 'null') : raw;
+      if (parsed && parsed.id && parsed.grade && parsed.pin) return parsed;
+    } catch (e) {}
+    return null;
+  }
+
   function loadSailStudentSession() {
     try {
-      var parsed = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null');
-      if (parsed && parsed.id && parsed.grade && parsed.pin) return parsed;
+      var deviceSaved = parseSailStudentSession(localStorage.getItem(DEVICE_STUDENT_KEY));
+      if (deviceSaved) return deviceSaved;
+    } catch (e) {}
+    try {
+      var tabSaved = parseSailStudentSession(sessionStorage.getItem(SESSION_STUDENT_KEY));
+      if (tabSaved) {
+        try { localStorage.setItem(DEVICE_STUDENT_KEY, JSON.stringify(tabSaved)); } catch (e2) {}
+        return tabSaved;
+      }
     } catch (e) {}
     return null;
   }
@@ -1890,8 +1907,14 @@
   function saveSailStudentSession(stu) {
     ACTIVE_SAIL_STUDENT = stu || null;
     try {
-      if (stu) sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify(stu));
-      else sessionStorage.removeItem(SESSION_STUDENT_KEY);
+      if (stu) {
+        var raw = JSON.stringify(stu);
+        localStorage.setItem(DEVICE_STUDENT_KEY, raw);
+        sessionStorage.setItem(SESSION_STUDENT_KEY, raw);
+      } else {
+        localStorage.removeItem(DEVICE_STUDENT_KEY);
+        sessionStorage.removeItem(SESSION_STUDENT_KEY);
+      }
     } catch (e) {}
   }
 
@@ -1966,11 +1989,27 @@
     }).catch(function () {});
   }
 
+  function sailSessionRejected(res) {
+    if (!res) return false;
+    if (res.needsPinSetup) return true;
+    return /密碼|找不到這位學生/.test(String(res.error || ''));
+  }
+
   function sailRefreshStudentProgress(stu) {
-    if (!stu || !stu.id) return Promise.resolve();
+    if (!stu || !stu.id) return Promise.resolve(false);
     return api.loginStudent(stu.grade, stu.id, stu.pin, true).then(function (res) {
-      if (res && res.ok) sailHydrateCleanProgress(res.records || {});
-    }).catch(function () {});
+      if (res && res.ok) {
+        sailHydrateCleanProgress(res.records || {});
+        return true;
+      }
+      if (sailSessionRejected(res)) {
+        saveSailStudentSession(null);
+        return false;
+      }
+      return true;
+    }).catch(function () {
+      return true;
+    });
   }
 
   function g1LoadVocabPassMap() {
@@ -2558,8 +2597,8 @@
         var roster = sailRosterForGrade(g, res.roster || []);
         var anyNeedPin = roster.some(function (s) { return s.needsPin; });
         intro.textContent = anyNeedPin
-          ? '選擇自己的班級座號與姓名。第一次登入請自己設定 4 到 8 位數字密碼；之後用同一組密碼進入。登入後，完成狀況會記在你的帳號裡。'
-          : '選擇自己的座號與姓名，並輸入密碼。登入後，完成狀況會記在你的帳號裡。';
+          ? '選擇自己的班級座號與姓名。第一次登入請自己設定 4 到 8 位數字密碼；之後用同一組密碼進入。同一台裝置會記得你已登入，下次打開就不用再輸入。若要換成別人，請按「切換學生」。'
+          : '選擇自己的座號與姓名，並輸入密碼。同一台裝置會記得你已登入，下次打開就不用再輸入。若要換成別人，請按「切換學生」。';
         var form = el('form', 'kmzSGLoginForm');
         var stuLabel = el('label', 'kmzSGField');
         stuLabel.appendChild(el('span', '', '選擇班級座號與姓名'));
@@ -3382,7 +3421,11 @@
     if (grade === 'g1' || grade === 'g2') {
       var sess = currentSailStudent();
       if (!forcePicker && sess && sess.grade === grade && sess.pin) {
-        sailRefreshStudentProgress(sess).then(function () {
+        sailRefreshStudentProgress(sess).then(function (stillIn) {
+          if (!stillIn || !currentSailStudent()) {
+            openSailCleanLogin(grade);
+            return;
+          }
           openG1CleanFolders('push', grade);
         });
         return;
@@ -3430,8 +3473,7 @@
 
     // Fast path: 0ms instant render from cache / default roster when !forcePicker & passwordless (or saved PIN)
     var cached = loadPortalCache(grade);
-    var savedSess = null;
-    try { savedSess = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null'); } catch (e) {}
+    var savedSess = currentSailStudent();
     var hasSavedPin = !!(savedSess && savedSess.grade === grade && savedSess.id && savedSess.pin);
     var canInstant = !forcePicker && (!(cached && cached.requireStudentPin === true) || hasSavedPin);
 
@@ -3471,9 +3513,13 @@
               var freshStu = loginRes.student;
               var freshRels = loginRes.releases || res.releases || {};
               var freshRecs = loginRes.records || {};
-              try {
-                sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify({ grade: grade, id: freshStu.id, pin: freshPin }));
-              } catch (ex) {}
+              saveSailStudentSession({
+                grade: grade,
+                id: freshStu.id,
+                seat: freshStu.seat || '',
+                name: freshStu.name || '',
+                pin: freshPin
+              });
               savePortalCache(grade, {
                 requireStudentPin: reqPin,
                 roster: freshRoster,
@@ -3573,11 +3619,13 @@
           return;
         }
         var activePin = res.usedPin || enteredPin;
-        try {
-          sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify({
-            grade: grade, id: res.student.id, pin: activePin
-          }));
-        } catch (ex) {}
+        saveSailStudentSession({
+          grade: grade,
+          id: res.student.id,
+          seat: res.student.seat || '',
+          name: res.student.name || '',
+          pin: activePin
+        });
         savePortalCache(grade, {
           requireStudentPin: requirePin,
           roster: roster,
@@ -3608,7 +3656,7 @@
       switchBtn.type = 'button';
       switchBtn.addEventListener('click', function () {
         activePortalTag = null;
-        try { sessionStorage.removeItem(SESSION_STUDENT_KEY); } catch (e) {}
+        saveSailStudentSession(null);
         openStudentPortal(student.grade, true);
       });
       view.bar.appendChild(switchBtn);
@@ -5887,64 +5935,195 @@
   }
 
   // === Teacher Admin Dashboard ===
+  function loadSavedTeacherPin() {
+    try { return String(localStorage.getItem(DEVICE_TEACHER_KEY) || '').trim(); } catch (e) { return ''; }
+  }
+
+  function saveTeacherPin(pin) {
+    try {
+      if (pin) localStorage.setItem(DEVICE_TEACHER_KEY, String(pin).trim());
+      else localStorage.removeItem(DEVICE_TEACHER_KEY);
+    } catch (e) {}
+  }
+
+  function finishTeacherLogin(pin, res) {
+    saveTeacherPin(pin);
+    rememberAdminData('g1', res);
+    renderAdminDashboard(pin, 'g1', 'matrix', res);
+    prefetchAdminGrades(pin, 'g1');
+  }
+
+  function paintTeacherLogin(view, message) {
+    view.body.replaceChildren();
+    var card = el('div', 'kmzSGCard');
+    card.appendChild(el('h3', '', '🔐 教師身分驗證'));
+    card.appendChild(el('p', 'kmzSGMuted', '請輸入教師密碼以進入後台管理進度與任務開放。同一台裝置會記得這組密碼，下次打開就不用再輸入。若要清除，請在後台按「登出後台」。'));
+    var form = el('form', 'kmzSGLoginForm');
+    var inp = el('input', 'kmzSGInput');
+    inp.type = 'password';
+    inp.placeholder = '請輸入教師密碼';
+    inp.autocomplete = 'current-password';
+    inp.name = 'teacher-pin';
+    var err = el('p', 'kmzSGError', message || '');
+    var btn = el('button', 'kmzSGPrimaryBtn', '進入教師後台');
+    btn.type = 'submit';
+    form.append(inp, err, btn);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      err.textContent = '';
+      btn.disabled = true;
+      btn.textContent = '驗證並載入後台...';
+      var pin = inp.value.trim();
+      api.adminFetch(pin, 'g1').then(function (res) {
+        btn.disabled = false;
+        btn.textContent = '進入教師後台';
+        if (!res || !res.ok) {
+          err.textContent = (res && res.error) || '密碼錯誤。';
+          return;
+        }
+        finishTeacherLogin(pin, res);
+      }).catch(function () {
+        btn.disabled = false;
+        btn.textContent = '進入教師後台';
+        err.textContent = '連線失敗，請確認試算表網址是否正確。';
+      });
+    });
+    card.appendChild(form);
+    view.body.appendChild(card);
+    inp.focus();
+  }
+
   function openTeacherAdmin() {
     if (!DATA) return;
+    var savedPin = loadSavedTeacherPin();
     openSGWindow('教師後台｜進度監控與開放控制', function (view) {
-      var card = el('div', 'kmzSGCard');
-      card.appendChild(el('h3', '', '🔐 教師身分驗證'));
-      card.appendChild(el('p', 'kmzSGMuted', '請輸入教師密碼以進入後台管理進度與任務開放。'));
-      var form = el('form', 'kmzSGLoginForm');
-      var inp = el('input', 'kmzSGInput');
-      inp.type = 'password';
-      inp.placeholder = '請輸入教師密碼';
-      var err = el('p', 'kmzSGError', '');
-      var btn = el('button', 'kmzSGPrimaryBtn', '進入教師後台');
-      btn.type = 'submit';
-      form.append(inp, err, btn);
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        err.textContent = '';
-        btn.disabled = true;
-        btn.textContent = '驗證並載入後台...';
-        var pin = inp.value.trim();
-        api.adminFetch(pin, 'g1').then(function (res) {
-          btn.disabled = false;
-          btn.textContent = '進入教師後台';
-          if (!res || !res.ok) {
-            err.textContent = (res && res.error) || '密碼錯誤。';
-            return;
-          }
-          renderAdminDashboard(pin, 'g1', 'matrix', res);
-        }).catch(function () {
-          btn.disabled = false;
-          btn.textContent = '進入教師後台';
-          err.textContent = '連線失敗，請確認試算表網址是否正確。';
-        });
+      if (!savedPin) {
+        paintTeacherLogin(view);
+        return;
+      }
+      view.body.appendChild(el('p', 'kmzSGMuted', '正在用這台裝置記住的教師密碼進入後台...'));
+      api.adminFetch(savedPin, 'g1').then(function (res) {
+        if (res && res.ok) {
+          finishTeacherLogin(savedPin, res);
+          return;
+        }
+        saveTeacherPin('');
+        paintTeacherLogin(view, (res && res.error) || '教師密碼已變更，請重新輸入。');
+      }).catch(function () {
+        paintTeacherLogin(view, '連線失敗，請確認試算表網址是否正確。');
       });
-      card.appendChild(form);
-      view.body.appendChild(card);
     });
+  }
+
+  var ADMIN_STATE = { pin: '', grade: 'g1', tab: 'matrix', cache: {}, cacheAt: {}, inflight: {} };
+
+  function rememberAdminData(grade, res, fresh) {
+    if (res && res.ok) {
+      ADMIN_STATE.cache[grade] = res;
+      if (fresh || !ADMIN_STATE.cacheAt[grade]) ADMIN_STATE.cacheAt[grade] = Date.now();
+    }
+  }
+
+  function fetchAdminGrade(pin, grade) {
+    if (ADMIN_STATE.inflight[grade]) return ADMIN_STATE.inflight[grade];
+    ADMIN_STATE.inflight[grade] = api.adminFetch(pin, grade).then(function (res) {
+      rememberAdminData(grade, res, true);
+      return res;
+    }).then(function (res) {
+      delete ADMIN_STATE.inflight[grade];
+      return res;
+    }, function (err) {
+      delete ADMIN_STATE.inflight[grade];
+      throw err;
+    });
+    return ADMIN_STATE.inflight[grade];
+  }
+
+  function prefetchAdminGrades(pin, exceptGrade) {
+    var queue = ['g1', 'g2', 'g3'].filter(function (g) {
+      return g !== exceptGrade && !ADMIN_STATE.cache[g];
+    });
+    function next() {
+      var g = queue.shift();
+      if (!g) return;
+      fetchAdminGrade(pin, g).catch(function () {}).then(next);
+    }
+    window.setTimeout(next, 900);
+  }
+
+  function setAdminBusy(text) {
+    var win = document.getElementById('kmz-sg-window');
+    if (!win) return;
+    var note = win.querySelector('.kmzSGAdminBusy');
+    if (!text) {
+      if (note) note.remove();
+      return;
+    }
+    if (!note) {
+      note = el('p', 'kmzSGMuted kmzSGAdminBusy', text);
+      var body = win.querySelector('.kmzSGBody');
+      if (body) body.insertBefore(note, body.firstChild);
+    } else {
+      note.textContent = text;
+    }
   }
 
   function renderAdminDashboard(pin, grade, activeTab, stateData) {
     var gradeInfo = DATA.grades[grade];
-    openSGWindow('英文啟航計劃・教師後台｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, function (view) {
+    ADMIN_STATE.pin = pin;
+    ADMIN_STATE.grade = grade;
+    ADMIN_STATE.tab = activeTab;
+    if (stateData && stateData.ok) rememberAdminData(grade, stateData);
+
+    function paint(view) {
+      view.win.setAttribute('data-admin', '1');
+      if (view.heading) view.heading.textContent = '英文啟航計劃・教師後台｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label;
+      Array.prototype.slice.call(view.bar.querySelectorAll('.kmzSGSubBtn')).forEach(function (btn) { btn.remove(); });
+      view.body.replaceChildren();
+
       var g1Btn = el('button', 'kmzSGSubBtn' + (grade === 'g1' ? ' isOn' : ''), '⛵ 高一起航');
       var g2Btn = el('button', 'kmzSGSubBtn' + (grade === 'g2' ? ' isOn' : ''), '🌊 高二破浪');
       var g3Btn = el('button', 'kmzSGSubBtn' + (grade === 'g3' ? ' isOn' : ''), '🏝️ 高三登岸');
       var refBtn = el('button', 'kmzSGSubBtn', '🔄 重新同步');
-      g1Btn.type = g2Btn.type = g3Btn.type = refBtn.type = 'button';
+      var outBtn = el('button', 'kmzSGSubBtn', '登出後台');
+      g1Btn.type = g2Btn.type = g3Btn.type = refBtn.type = outBtn.type = 'button';
 
-      function reload(nextGrade, nextTab) {
-        api.adminFetch(pin, nextGrade).then(function (res) {
-          if (res && res.ok) renderAdminDashboard(pin, nextGrade, nextTab || activeTab, res);
+      function reload(nextGrade, nextTab, force) {
+        var tab = nextTab || activeTab;
+        var cached = ADMIN_STATE.cache[nextGrade];
+        if (cached && !force) {
+          var age = Date.now() - (ADMIN_STATE.cacheAt[nextGrade] || 0);
+          renderAdminDashboard(pin, nextGrade, tab, cached);
+          if (age < 45000) return;
+          fetchAdminGrade(pin, nextGrade).then(function (res) {
+            if (!res || !res.ok) return;
+            if (ADMIN_STATE.grade === nextGrade && ADMIN_STATE.tab !== 'release') {
+              renderAdminDashboard(pin, nextGrade, ADMIN_STATE.tab, res);
+            }
+          }).catch(function () {});
+          return;
+        }
+        setAdminBusy(force ? '正在重新同步試算表...' : '正在載入這個年級的資料...');
+        fetchAdminGrade(pin, nextGrade).then(function (res) {
+          setAdminBusy('');
+          if (res && res.ok) renderAdminDashboard(pin, nextGrade, tab, res);
+          else setAdminBusy((res && res.error) || '同步失敗，請再試一次。');
+        }).catch(function () {
+          setAdminBusy('連線失敗，請稍後再試。');
         });
       }
-      g1Btn.addEventListener('click', function () { reload('g1', activeTab); });
-      g2Btn.addEventListener('click', function () { reload('g2', activeTab); });
-      g3Btn.addEventListener('click', function () { reload('g3', activeTab); });
-      refBtn.addEventListener('click', function () { reload(grade, activeTab); });
-      view.bar.append(g1Btn, g2Btn, g3Btn, refBtn);
+      g1Btn.addEventListener('click', function () { reload('g1', activeTab, false); });
+      g2Btn.addEventListener('click', function () { reload('g2', activeTab, false); });
+      g3Btn.addEventListener('click', function () { reload('g3', activeTab, false); });
+      refBtn.addEventListener('click', function () { reload(grade, activeTab, true); });
+      outBtn.addEventListener('click', function () {
+        saveTeacherPin('');
+        ADMIN_STATE.pin = '';
+        ADMIN_STATE.cache = {};
+        ADMIN_STATE.cacheAt = {};
+        closeSGWindow();
+      });
+      view.bar.append(g1Btn, g2Btn, g3Btn, refBtn, outBtn);
 
       var tabs = el('div', 'kmzSGAdminTabs');
       [
@@ -5957,7 +6136,7 @@
         var b = el('button', 'kmzSGTabBtn' + (activeTab === t.id ? ' isOn' : ''), t.label);
         b.type = 'button';
         b.addEventListener('click', function () {
-          renderAdminDashboard(pin, grade, t.id, stateData);
+          renderAdminDashboard(pin, grade, t.id, ADMIN_STATE.cache[grade] || stateData);
         });
         tabs.appendChild(b);
       });
@@ -5970,11 +6149,24 @@
         if (grade === 'g1' || grade === 'g2') renderAdminCleanMatrix(content, grade, stateData);
         else renderAdminMatrix(content, grade, stateData);
       }
-      else if (activeTab === 'roster') renderAdminRoster(content, pin, grade, stateData, function () { reload(grade, 'roster'); });
+      else if (activeTab === 'roster') renderAdminRoster(content, pin, grade, stateData, function () { reload(grade, 'roster', true); });
       else if (activeTab === 'analytics') renderAdminAnalytics(content, grade, stateData);
-      else if (activeTab === 'release') renderAdminRelease(content, pin, grade, stateData, function () { reload(grade, 'release'); });
-      else renderAdminSheets(content, pin, function () { reload(grade, 'sheets'); });
-    });
+      else if (activeTab === 'release') renderAdminRelease(content, pin, grade, stateData, function () { reload(grade, 'release', true); });
+      else renderAdminSheets(content, pin, function () { reload(grade, 'sheets', true); });
+    }
+
+    var existing = document.getElementById('kmz-sg-window');
+    if (existing && existing.getAttribute('data-admin') === '1') {
+      paint({
+        win: existing,
+        bar: existing.querySelector('.kmzSGBar'),
+        body: existing.querySelector('.kmzSGBody'),
+        heading: existing.querySelector('.kmzSGBar h2')
+      });
+      return;
+    }
+
+    openSGWindow('英文啟航計劃・教師後台｜' + (gradeInfo.icon || '') + ' ' + gradeInfo.label, paint);
   }
 
   function renderAdminRoster(container, pin, grade, stateData, onChanged) {
@@ -6075,7 +6267,7 @@
 
     container.appendChild(el('p', 'kmzSGMuted', '這裡顯示目前「' + (gradeInfo.label || '') + '」學生登入後的完成狀況：單字關、閱讀交卷、完成本篇檢討。'));
 
-    loadG1CleanData(grade).then(function (gData) {
+    function paintCleanMatrix(gData) {
       var folders = gData.folders || [];
       var readyFolders = folders.filter(function (f) { return f.ready; });
       var folderIds = {};
@@ -6142,7 +6334,11 @@
       table.appendChild(tbody);
       tableWrap.appendChild(table);
       container.appendChild(tableWrap);
-    }).catch(function () {
+    }
+
+    var cachedFolders = SAIL_CLEAN_DATA[sailNormGrade(grade)];
+    if (cachedFolders) paintCleanMatrix(cachedFolders);
+    else loadG1CleanData(grade).then(paintCleanMatrix).catch(function () {
       container.appendChild(el('p', 'kmzSGError', '篇目資料載入失敗，請重新整理後再試。'));
     });
   }
@@ -7134,7 +7330,12 @@
     }
     ACTIVE_G1_ROUTE = { grade: g, view: saved.view, id: saved.id || '' };
     G1_RESTORING = true;
-    sailRefreshStudentProgress(sess).then(function () {
+    sailRefreshStudentProgress(sess).then(function (stillIn) {
+      if (!stillIn || !currentSailStudent()) {
+        G1_RESTORING = false;
+        openSailCleanLogin(g, function () { restoreG1RouteIfNeeded(isInitialLoad); });
+        return;
+      }
       restoreG1RouteAfterProgress(saved, g);
     }).catch(function () {
       restoreG1RouteAfterProgress(saved, g);
