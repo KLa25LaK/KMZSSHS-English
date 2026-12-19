@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261219-syntax-ab-v1';
+  var DATA_VER = '20261219-syntax-ab-zh-v2';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -2071,6 +2071,9 @@
     dialog.appendChild(head);
 
     var chunks = Array.isArray(sentObj.chunks) && sentObj.chunks.length ? sentObj.chunks : null;
+    var zhChunks = Array.isArray(sentObj.zhChunks) && sentObj.zhChunks.length ? sentObj.zhChunks : null;
+    var skelTargets = [];
+
     if (chunks) {
       var toolbar = el('div', 'kmzG1SentToolbar');
       var legend = el('div', 'kmzG1SentLegend');
@@ -2087,17 +2090,22 @@
       });
       toolbar.appendChild(legend);
 
-      var hasMod = chunks.some(function (ch) { return ch && ch.r === 'mod'; });
+      var hasMod = chunks.some(function (ch) { return ch && ch.r === 'mod'; }) ||
+        (zhChunks && zhChunks.some(function (ch) { return ch && ch.r === 'mod'; }));
       var enBox = el('div', 'kmzG1SentDialogEn isAnnotated');
+      skelTargets.push(enBox);
       if (hasMod) {
         var skelBtn = el('button', 'kmzG1SkelToggle', '只看骨幹');
         skelBtn.type = 'button';
         skelBtn.setAttribute('aria-pressed', 'false');
         skelBtn.addEventListener('click', function () {
-          var active = enBox.classList.toggle('isSkeletonOnly');
-          skelBtn.classList.toggle('isActive', active);
-          skelBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
-          skelBtn.textContent = active ? '顯示完整句' : '只看骨幹';
+          var nextActive = !skelBtn.classList.contains('isActive');
+          skelTargets.forEach(function (node) {
+            node.classList.toggle('isSkeletonOnly', nextActive);
+          });
+          skelBtn.classList.toggle('isActive', nextActive);
+          skelBtn.setAttribute('aria-pressed', nextActive ? 'true' : 'false');
+          skelBtn.textContent = nextActive ? '顯示完整句' : '只看骨幹';
         });
         toolbar.appendChild(skelBtn);
       }
@@ -2109,8 +2117,7 @@
         if (role === 'plain') {
           enBox.appendChild(document.createTextNode(ch.t));
         } else if (role === 'mod') {
-          var modSpan = el('span', 'kmzG1ChunkMod', ch.t);
-          enBox.appendChild(modSpan);
+          enBox.appendChild(el('span', 'kmzG1ChunkMod', ch.t));
         } else if (role === 'clause' || ch.t.length > 28) {
           var clWrap = el('span', 'kmzG1InlineClause is-' + role);
           if (ch.l) {
@@ -2132,10 +2139,27 @@
       dialog.appendChild(el('p', 'kmzG1SentDialogEn', sentObj.text || ''));
     }
 
-    if (sentObj.zh) {
+    if (zhChunks || sentObj.zh) {
       var zhWrap = el('div', 'kmzG1SentDialogBlock');
       zhWrap.appendChild(el('div', 'kmzG1SentDialogLabel', '中文翻譯'));
-      zhWrap.appendChild(el('p', 'kmzG1SentDialogZh', sentObj.zh));
+      if (zhChunks) {
+        var zhBox = el('p', 'kmzG1SentDialogZh isAnnotatedZh');
+        skelTargets.push(zhBox);
+        zhChunks.forEach(function (ch) {
+          if (!ch || !ch.t) return;
+          var role = ch.r || 'plain';
+          if (role === 'plain') {
+            zhBox.appendChild(document.createTextNode(ch.t));
+          } else if (role === 'mod') {
+            zhBox.appendChild(el('span', 'kmzG1ChunkMod', ch.t));
+          } else {
+            zhBox.appendChild(el('span', 'kmzG1ZhMark is-' + role, ch.t));
+          }
+        });
+        zhWrap.appendChild(zhBox);
+      } else {
+        zhWrap.appendChild(el('p', 'kmzG1SentDialogZh', sentObj.zh));
+      }
       dialog.appendChild(zhWrap);
     }
     if (!chunks && sentObj.syntax) {
@@ -6259,7 +6283,13 @@
     '.kmzG1SentDialogEn{margin:0;font-size:16px;line-height:1.65;color:var(--ink,#f4f7ff);font-weight:600;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,.62);border:1px solid var(--line,#4a6085)}',
     '.kmzG1SentDialogEn.isAnnotated{font-size:16px;line-height:2.25;font-weight:500;word-break:normal;overflow-wrap:break-word}',
     '.kmzG1ChunkMod{color:#cbd5e1;transition:opacity .2s ease}',
-    '.kmzG1SentDialogEn.isSkeletonOnly .kmzG1ChunkMod{opacity:.2}',
+    '.kmzG1SentDialogEn.isSkeletonOnly .kmzG1ChunkMod,.kmzG1SentDialogZh.isSkeletonOnly .kmzG1ChunkMod{opacity:.2}',
+    '.kmzG1SentDialogZh.isAnnotatedZh{line-height:1.85}',
+    '.kmzG1ZhMark{border-radius:4px;padding:1px 3px;margin:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}',
+    '.kmzG1ZhMark.is-s{color:#e0f2fe;background:rgba(56,189,248,.16);border-bottom:2px solid #38bdf8;font-weight:700}',
+    '.kmzG1ZhMark.is-v{color:#fef3c7;background:rgba(245,158,11,.16);border-bottom:2px solid #fbbf24;font-weight:700}',
+    '.kmzG1ZhMark.is-conn{color:#fce7f3;background:rgba(244,114,182,.2);border:1px solid rgba(244,114,182,.55);border-radius:999px;padding:0 5px;font-weight:700}',
+    '.kmzG1ZhMark.is-clause{color:#ecfdf5;background:rgba(52,211,153,.13);border-bottom:1.5px dashed rgba(52,211,153,.78)}',
     '.kmzG1RubyChip{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:bottom;line-height:1.25;margin:2px 1px}',
     '.kmzG1RubyTag{font-size:11px;font-weight:800;line-height:1.15;margin-bottom:2px;white-space:nowrap;letter-spacing:.01em}',
     '.kmzG1RubyTag.is-s{color:#7dd3fc}',
