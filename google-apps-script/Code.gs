@@ -112,6 +112,7 @@ function setupSheets() {
     ]]);
     styleHeader(sRec, 22, '#533b20');
   }
+  sRec.getRange('B:B').setNumberFormat('@');
 
   return { ok: true, message: '英文啟航計劃 4 個分頁已就緒（含高一起航／高二破浪／高三登岸）' };
 }
@@ -159,12 +160,14 @@ function readRoster(grade, includePin) {
     var r = rows[i];
     if (String(r[0]).trim() !== grade) continue;
     if (r[6] === false || String(r[6]).toUpperCase() === 'FALSE') continue;
+    var pin = String(r[5] || '').trim();
     var item = {
       id: String(r[3]).trim(),
       seat: String(r[2]).trim(),
-      name: String(r[4]).trim()
+      name: String(r[4]).trim(),
+      needsPin: !pin
     };
-    if (includePin) item.pin = String(r[5]).trim();
+    if (includePin) item.pin = pin;
     list.push(item);
   }
   return list;
@@ -185,6 +188,15 @@ function readReleases(grade) {
     };
   }
   return map;
+}
+
+function termsMatch(cell, term) {
+  var want = String(term || DEFAULT_TERM).trim();
+  var got = String(cell || '').trim();
+  if (got === want) return true;
+  // Google 試算表可能把 115-1-3 誤判成日期，舊列仍視為同一學期
+  if (Object.prototype.toString.call(cell) === '[object Date]' && want === DEFAULT_TERM) return true;
+  return false;
 }
 
 function parseJsonSafe(str, fallback) {
@@ -279,8 +291,14 @@ function doPost(e) {
       for (var i = 0; i < roster.length; i++) {
         if (roster[i].id === body.studentId) { found = roster[i]; break; }
       }
-      if (!found || (requirePin && String(found.pin) !== String(body.pin || '').trim())) {
-        return jsonOut({ ok: false, error: '密碼錯誤，請確認你的 4 碼專屬密碼。' });
+      if (!found) {
+        return jsonOut({ ok: false, error: '找不到這位學生。' });
+      }
+      if (!found.pin) {
+        return jsonOut({ ok: false, needsPinSetup: true, error: '第一次登入請先設定自己的密碼。' });
+      }
+      if (String(found.pin) !== String(body.pin || '').trim()) {
+        return jsonOut({ ok: false, error: '密碼錯誤，請確認你的專屬密碼。' });
       }
       var list = readRecords(grade, found.id);
       var recMap = {};
@@ -293,23 +311,57 @@ function doPost(e) {
       });
     }
 
+    if (action === 'setStudentPin') {
+      var gradeSet = normalizeGrade(body.grade);
+      var newPin = String(body.pin || '').trim();
+      if (!/^\d{4,8}$/.test(newPin)) {
+        return jsonOut({ ok: false, error: '密碼請設定 4 到 8 位數字。' });
+      }
+      var shRos = getSS().getSheetByName(SHEET_ROSTER);
+      if (!shRos) return jsonOut({ ok: false, error: '尚未建立名單。' });
+      var rosRows = shRos.getDataRange().getValues();
+      var targetRos = -1;
+      var foundSet = null;
+      for (var sIdx = 1; sIdx < rosRows.length; sIdx++) {
+        if (String(rosRows[sIdx][0]).trim() !== gradeSet) continue;
+        if (String(rosRows[sIdx][3]).trim() !== String(body.studentId || '').trim()) continue;
+        if (rosRows[sIdx][6] === false || String(rosRows[sIdx][6]).toUpperCase() === 'FALSE') continue;
+        targetRos = sIdx + 1;
+        foundSet = {
+          id: String(rosRows[sIdx][3]).trim(),
+          seat: String(rosRows[sIdx][2]).trim(),
+          name: String(rosRows[sIdx][4]).trim(),
+          pin: String(rosRows[sIdx][5] || '').trim()
+        };
+        break;
+      }
+      if (!foundSet) return jsonOut({ ok: false, error: '找不到這位學生。' });
+      if (foundSet.pin) return jsonOut({ ok: false, error: '這位學生已經設定過密碼，請直接登入。若忘記密碼，請老師在後台重設。' });
+      shRos.getRange(targetRos, 6).setNumberFormat('@').setValue(newPin);
+      var recsSet = readRecords(gradeSet, foundSet.id);
+      var recMapSet = {};
+      recsSet.forEach(function (r) { recMapSet[r.missionId] = r; });
+      return jsonOut({
+        ok: true,
+        student: { id: foundSet.id, seat: foundSet.seat, name: foundSet.name, grade: gradeSet },
+        releases: readReleases(gradeSet),
+        records: recMapSet
+      });
+    }
+
     if (action === 'saveProgress') {
       setupSheets();
       var gradeKey = normalizeGrade(body.grade);
-      var requireSavePin = isStudentPinRequired();
-      // 安全鎖：當系統設定 requireStudentPin = TRUE 時，每次寫入進度都必須重新驗證該學生的 4 碼密碼
-      if (requireSavePin) {
-        var rosterCheck = readRoster(gradeKey, true);
-        var verifiedStu = null;
-        for (var cIdx = 0; cIdx < rosterCheck.length; cIdx++) {
-          if (rosterCheck[cIdx].id === String(body.studentId || '').trim()) {
-            verifiedStu = rosterCheck[cIdx];
-            break;
-          }
+      var rosterCheck = readRoster(gradeKey, true);
+      var verifiedStu = null;
+      for (var cIdx = 0; cIdx < rosterCheck.length; cIdx++) {
+        if (rosterCheck[cIdx].id === String(body.studentId || '').trim()) {
+          verifiedStu = rosterCheck[cIdx];
+          break;
         }
-        if (!verifiedStu || String(verifiedStu.pin) !== String(body.pin || '').trim()) {
-          return jsonOut({ ok: false, error: '學生身分驗證失敗，請重新登入後再存檔。' });
-        }
+      }
+      if (!verifiedStu || !verifiedStu.pin || String(verifiedStu.pin) !== String(body.pin || '').trim()) {
+        return jsonOut({ ok: false, error: '學生身分驗證失敗，請重新登入後再存檔。' });
       }
       var sh = getSS().getSheetByName(SHEET_RECORDS);
       var rows = sh.getDataRange().getValues();
@@ -322,7 +374,7 @@ function doPost(e) {
         unknownVocab: [], clickedVocab: [], takeaway: ''
       };
       for (var rIdx = 1; rIdx < rows.length; rIdx++) {
-        if (String(rows[rIdx][1]).trim() === term &&
+        if (termsMatch(rows[rIdx][1], term) &&
             String(rows[rIdx][3]).trim() === String(body.studentId).trim() &&
             String(rows[rIdx][5]).trim() === String(body.missionId).trim()) {
           targetRow = rIdx + 1;
@@ -375,8 +427,13 @@ function doPost(e) {
         JSON.stringify(prev.clickedVocab || []),
         String(prev.takeaway || '')
       ];
-      if (targetRow === -1) sh.appendRow(rowValues);
-      else sh.getRange(targetRow, 1, 1, rowValues.length).setValues([rowValues]);
+      if (targetRow === -1) {
+        sh.appendRow(rowValues);
+        targetRow = sh.getLastRow();
+      } else {
+        sh.getRange(targetRow, 1, 1, rowValues.length).setValues([rowValues]);
+      }
+      sh.getRange(targetRow, 2).setNumberFormat('@').setValue(term);
 
       prev.updatedAt = nowStr;
       prev.term = term;
@@ -399,6 +456,67 @@ function doPost(e) {
         releases: readReleases(g),
         records: readRecords(g, null)
       });
+    }
+
+    if (action === 'adminSyncRoster') {
+      if (String(body.pin || '').trim() !== getTeacherPin()) {
+        return jsonOut({ ok: false, error: '教師密碼錯誤' });
+      }
+      setupSheets();
+      var gradeSync = normalizeGrade(body.grade);
+      var rosterSync = body.roster || [];
+      var shSync = getSS().getSheetByName(SHEET_ROSTER);
+      var syncRows = shSync.getDataRange().getValues();
+      var keepIds = {};
+      rosterSync.forEach(function (stu) { keepIds[String(stu.id)] = stu; });
+      for (var u = 1; u < syncRows.length; u++) {
+        if (String(syncRows[u][0]).trim() !== gradeSync) continue;
+        var sid = String(syncRows[u][3]).trim();
+        if (keepIds[sid]) {
+          var next = keepIds[sid];
+          shSync.getRange(u + 1, 3, 1, 3).setValues([[
+            String(next.seat || ''),
+            String(next.id || sid),
+            String(next.name || '')
+          ]]);
+          if (body.clearPins) shSync.getRange(u + 1, 6).setNumberFormat('@').setValue('');
+          shSync.getRange(u + 1, 7).setValue(true);
+          delete keepIds[sid];
+        } else {
+          shSync.getRange(u + 1, 7).setValue(false);
+        }
+      }
+      Object.keys(keepIds).forEach(function (id) {
+        var add = keepIds[id];
+        shSync.appendRow([
+          gradeSync,
+          gradeSync === 'g2' ? '高二破浪' : (gradeSync === 'g3' ? '高三登岸' : '高一起航'),
+          String(add.seat || ''),
+          String(add.id || ''),
+          String(add.name || ''),
+          '',
+          true
+        ]);
+      });
+      shSync.getRange(2, 3, Math.max(shSync.getLastRow() - 1, 1), 1).setNumberFormat('@');
+      shSync.getRange(2, 6, Math.max(shSync.getLastRow() - 1, 1), 1).setNumberFormat('@');
+      return jsonOut({ ok: true, roster: readRoster(gradeSync, false) });
+    }
+
+    if (action === 'adminResetStudentPin') {
+      if (String(body.pin || '').trim() !== getTeacherPin()) {
+        return jsonOut({ ok: false, error: '教師密碼錯誤' });
+      }
+      var gradeReset = normalizeGrade(body.grade);
+      var shReset = getSS().getSheetByName(SHEET_ROSTER);
+      var resetRows = shReset.getDataRange().getValues();
+      for (var rIdx2 = 1; rIdx2 < resetRows.length; rIdx2++) {
+        if (String(resetRows[rIdx2][0]).trim() !== gradeReset) continue;
+        if (String(resetRows[rIdx2][3]).trim() !== String(body.studentId || '').trim()) continue;
+        shReset.getRange(rIdx2 + 1, 6).setNumberFormat('@').setValue('');
+        return jsonOut({ ok: true });
+      }
+      return jsonOut({ ok: false, error: '找不到這位學生。' });
     }
 
     if (action === 'saveReleases') {

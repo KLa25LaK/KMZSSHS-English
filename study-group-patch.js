@@ -14,12 +14,13 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261219-syntax-palette-v6';
+  var DATA_VER = '20261220-subject-tips-v1';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
   var G1_READ_PROG_KEY = 'kmz-g1-read-progress-v1';
   var ACTIVE_G1_ROUTE = null;
+  var ACTIVE_SAIL_STUDENT = null;
   var G1_BOOT_AT = Date.now();
   var G1_RESTORING = false;
   var G1_QUIZ_ADV_TIMER = null;
@@ -934,7 +935,13 @@
         var st = loadLocalState();
         var list = (st.roster && st.roster[grade]) || DATA.defaultRoster[grade];
         var stu = list.filter(function (s) { return s.id === studentId; })[0];
-        if (!stu || (requirePin && String(stu.pin) !== cleanPin)) {
+        if (!stu) {
+          return Promise.resolve({ ok: false, error: '找不到這位學生。' });
+        }
+        if (!String(stu.pin || '').trim()) {
+          return Promise.resolve({ ok: false, needsPinSetup: true, error: '第一次登入請先設定自己的密碼。' });
+        }
+        if ((requirePin || cleanPin) && String(stu.pin) !== cleanPin) {
           return Promise.resolve({ ok: false, error: '密碼錯誤，請再試一次。' });
         }
         var myRecords = {};
@@ -1038,6 +1045,71 @@
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify({ action: 'initSheets', pin: String(pin).trim() })
       }).then(function (r) { return r.json(); });
+    },
+    setStudentPin: function (grade, studentId, pin) {
+      var cleanPin = String(pin || '').trim();
+      if (!isCloudMode()) {
+        var st = loadLocalState();
+        var list = (st.roster && st.roster[grade]) || DATA.defaultRoster[grade];
+        var stu = list.filter(function (s) { return s.id === studentId; })[0];
+        if (!stu) return Promise.resolve({ ok: false, error: '找不到這位學生。' });
+        if (String(stu.pin || '').trim()) return Promise.resolve({ ok: false, error: '這位學生已經設定過密碼。' });
+        stu.pin = cleanPin;
+        stu.needsPin = false;
+        if (!st.roster) st.roster = DATA.defaultRoster;
+        st.roster[grade] = list;
+        saveLocalState(st);
+        return Promise.resolve({
+          ok: true,
+          student: { id: stu.id, seat: stu.seat, name: stu.name, grade: grade },
+          records: {}
+        });
+      }
+      return gasPost({ action: 'setStudentPin', grade: grade, studentId: studentId, pin: cleanPin });
+    },
+    adminSyncRoster: function (pin, grade, roster, clearPins) {
+      if (!isCloudMode()) {
+        var st = loadLocalState();
+        if (String(pin).trim() !== String(st.teacherPin || DEFAULT_TEACHER_PIN)) {
+          return Promise.resolve({ ok: false, error: '教師密碼錯誤。' });
+        }
+        if (!st.roster) st.roster = {};
+        st.roster[grade] = (roster || []).map(function (s) {
+          return {
+            id: s.id,
+            seat: s.seat,
+            name: s.name,
+            pin: clearPins ? '' : String(s.pin || ''),
+            needsPin: !!clearPins || !String(s.pin || '').trim()
+          };
+        });
+        saveLocalState(st);
+        return Promise.resolve({ ok: true, roster: st.roster[grade] });
+      }
+      return gasPost({
+        action: 'adminSyncRoster',
+        pin: String(pin).trim(),
+        grade: grade,
+        roster: roster,
+        clearPins: !!clearPins
+      });
+    },
+    adminResetStudentPin: function (pin, grade, studentId) {
+      if (!isCloudMode()) {
+        var st = loadLocalState();
+        if (String(pin).trim() !== String(st.teacherPin || DEFAULT_TEACHER_PIN)) {
+          return Promise.resolve({ ok: false, error: '教師密碼錯誤。' });
+        }
+        var list = ((st.roster && st.roster[grade]) || DATA.defaultRoster[grade] || []).map(function (s) {
+          if (s.id === studentId) return Object.assign({}, s, { pin: '', needsPin: true });
+          return s;
+        });
+        if (!st.roster) st.roster = {};
+        st.roster[grade] = list;
+        saveLocalState(st);
+        return Promise.resolve({ ok: true });
+      }
+      return gasPost({ action: 'adminResetStudentPin', pin: String(pin).trim(), grade: grade, studentId: studentId });
     }
   };
 
@@ -1089,6 +1161,62 @@
   function closeG1RelatedDialog() {
     var ov = document.getElementById('kmz-g1-related-overlay');
     if (ov) ov.remove();
+  }
+
+  function sailStudentLabel(stu) {
+    if (!stu) return '';
+    if (stu.klass) return stu.klass + ' ' + stu.seat + '｜' + stu.name;
+    var seat = String(stu.seat || '');
+    if (/[忠孝仁愛]/.test(seat)) return seat + '｜' + stu.name;
+    return seat + '號｜' + stu.name;
+  }
+
+  function sailStudentNeedsPin(hit, fallback) {
+    if (!hit || !hit.id) return !!fallback;
+    if (typeof hit.needsPin === 'boolean') return hit.needsPin;
+    if (Object.prototype.hasOwnProperty.call(hit, 'pin')) return !String(hit.pin || '').trim();
+    return false;
+  }
+
+  function sailRosterForGrade(grade, cloudRoster) {
+    var local = (DATA && DATA.defaultRoster && DATA.defaultRoster[grade]) || [];
+    var cloud = cloudRoster || [];
+    if ((grade === 'g1' || grade === 'g2') && local.length) {
+      return local.map(function (s) {
+        var hit = cloud.filter(function (c) { return c.id === s.id; })[0] || {};
+        return {
+          id: s.id,
+          seat: s.seat,
+          klass: s.klass || '',
+          name: s.name,
+          needsPin: sailStudentNeedsPin(hit, true)
+        };
+      });
+    }
+    var source = cloud.length ? cloud : local;
+    return source.map(function (s) {
+      return {
+        id: s.id,
+        seat: s.seat,
+        klass: s.klass || '',
+        name: s.name,
+        pin: s.pin,
+        needsPin: sailStudentNeedsPin(s, false)
+      };
+    });
+  }
+
+  function sailSyncRosterPayload(grade) {
+    var local = (DATA && DATA.defaultRoster && DATA.defaultRoster[grade]) || [];
+    return local.map(function (s) {
+      return {
+        id: s.id,
+        seat: s.klass ? (s.klass + s.seat) : s.seat,
+        name: s.name,
+        pin: '',
+        needsPin: true
+      };
+    });
   }
 
   function sailNormGrade(gradeOrFolder) {
@@ -1268,6 +1396,19 @@
     home.addEventListener('click', function () { activePortalTag = null; closeSGWindow(false); });
     var heading = el('h2', 'kmzG1Heading', title);
     bar.append(home, heading);
+    var stu = currentSailStudent();
+    var routeGrade = ACTIVE_G1_ROUTE && ACTIVE_G1_ROUTE.grade;
+    if (stu && stu.name && (!routeGrade || stu.grade === routeGrade)) {
+      var who = el('span', 'kmzG1StudentChip', sailStudentLabel(stu));
+      var switchBtn = el('button', 'kmzG1NavBtn', '切換學生');
+      switchBtn.type = 'button';
+      switchBtn.addEventListener('click', function () {
+        var grade = stu.grade;
+        saveSailStudentSession(null);
+        openSailCleanLogin(grade);
+      });
+      bar.append(who, switchBtn);
+    }
     var body = el('div', 'kmzG1Body');
     inner.append(bar, body);
     win.appendChild(inner);
@@ -1738,9 +1879,103 @@
     if (entry) openG1RelatedDialog(entry, !!openPicker, onSync);
   };
 
+  function loadSailStudentSession() {
+    try {
+      var parsed = JSON.parse(sessionStorage.getItem(SESSION_STUDENT_KEY) || 'null');
+      if (parsed && parsed.id && parsed.grade && parsed.pin) return parsed;
+    } catch (e) {}
+    return null;
+  }
+
+  function saveSailStudentSession(stu) {
+    ACTIVE_SAIL_STUDENT = stu || null;
+    try {
+      if (stu) sessionStorage.setItem(SESSION_STUDENT_KEY, JSON.stringify(stu));
+      else sessionStorage.removeItem(SESSION_STUDENT_KEY);
+    } catch (e) {}
+  }
+
+  function currentSailStudent() {
+    if (ACTIVE_SAIL_STUDENT && ACTIVE_SAIL_STUDENT.id) return ACTIVE_SAIL_STUDENT;
+    var saved = loadSailStudentSession();
+    if (saved) ACTIVE_SAIL_STUDENT = saved;
+    return ACTIVE_SAIL_STUDENT;
+  }
+
+  function g1ScopedStorageKey(baseKey) {
+    var stu = currentSailStudent();
+    return stu && stu.id ? (baseKey + '::' + stu.id) : (baseKey + '::guest');
+  }
+
+  function sailHydrateCleanProgress(records) {
+    var passMap = g1LoadVocabPassMap();
+    var readMap = g1LoadReadProgMap();
+    Object.keys(records || {}).forEach(function (missionId) {
+      var rec = records[missionId];
+      if (!rec || !missionId) return;
+      if (rec.reviewDone) {
+        var prevPass = passMap[missionId] || {};
+        passMap[missionId] = {
+          passed: true,
+          bestScore: Math.max(Number(prevPass.bestScore) || 0, Number(rec.reviewAccuracy) || 0),
+          bestCorrect: Number(prevPass.bestCorrect) || 0,
+          lastScore: Number(rec.reviewAccuracy) || Number(prevPass.lastScore) || 0,
+          lastCorrect: Number(prevPass.lastCorrect) || 0,
+          total: Number(prevPass.total) || 0,
+          attempts: Number(prevPass.attempts) || 1,
+          passedAt: prevPass.passedAt || Date.now()
+        };
+      }
+      if (rec.examDone || rec.clearDone || (rec.answers && Object.keys(rec.answers).length)) {
+        var prevRead = readMap[missionId] || {};
+        readMap[missionId] = {
+          answers: rec.answers && Object.keys(rec.answers).length ? rec.answers : (prevRead.answers || {}),
+          submitted: !!(rec.examDone || prevRead.submitted),
+          correctCount: rec.examDone ? (Number(rec.correctCount) || 0) : (Number(prevRead.correctCount) || 0),
+          total: Number(rec.totalCount) || Number(prevRead.total) || 5,
+          completedReview: !!(rec.clearDone || prevRead.completedReview),
+          updatedAt: Date.now()
+        };
+      }
+    });
+    try { localStorage.setItem(g1ScopedStorageKey(G1_VOCAB_PASS_KEY), JSON.stringify(passMap)); } catch (e) {}
+    try { localStorage.setItem(g1ScopedStorageKey(G1_READ_PROG_KEY), JSON.stringify(readMap)); } catch (e) {}
+  }
+
+  function sailSyncFolderProgress(folderId) {
+    var stu = currentSailStudent();
+    if (!stu || !folderId) return;
+    var pass = g1LoadVocabPassMap()[folderId] || {};
+    var read = g1LoadReadProgMap()[folderId] || {};
+    var total = Number(read.total) || 5;
+    var correct = Number(read.correctCount) || 0;
+    api.saveProgress({
+      id: stu.id,
+      name: stu.name,
+      grade: stu.grade,
+      pin: stu.pin
+    }, folderId, {
+      reviewDone: !!pass.passed,
+      reviewAccuracy: Number(pass.bestScore) || 0,
+      examDone: !!read.submitted,
+      examScore: read.submitted ? g1CalcScore(correct, total) : null,
+      correctCount: correct,
+      totalCount: total,
+      clearDone: !!read.completedReview,
+      answers: read.answers || {}
+    }).catch(function () {});
+  }
+
+  function sailRefreshStudentProgress(stu) {
+    if (!stu || !stu.id) return Promise.resolve();
+    return api.loginStudent(stu.grade, stu.id, stu.pin, true).then(function (res) {
+      if (res && res.ok) sailHydrateCleanProgress(res.records || {});
+    }).catch(function () {});
+  }
+
   function g1LoadVocabPassMap() {
     try {
-      var parsed = JSON.parse(localStorage.getItem(G1_VOCAB_PASS_KEY) || '{}');
+      var parsed = JSON.parse(localStorage.getItem(g1ScopedStorageKey(G1_VOCAB_PASS_KEY)) || '{}');
       return (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
     } catch (e) { return {}; }
   }
@@ -1769,7 +2004,8 @@
       attempts: (Number(prev.attempts) || 0) + 1,
       passedAt: (prev.passed ? prev.passedAt : (passedNow ? Date.now() : 0))
     };
-    try { localStorage.setItem(G1_VOCAB_PASS_KEY, JSON.stringify(map)); } catch (e) {}
+    try { localStorage.setItem(g1ScopedStorageKey(G1_VOCAB_PASS_KEY), JSON.stringify(map)); } catch (e) {}
+    sailSyncFolderProgress(folderId);
     return map[folderId];
   }
 
@@ -1956,7 +2192,7 @@
 
   function g1ReadQuizProgressMap() {
     try {
-      var parsed = JSON.parse(localStorage.getItem(G1_QUIZ_STATE_KEY) || '{}');
+      var parsed = JSON.parse(localStorage.getItem(g1ScopedStorageKey(G1_QUIZ_STATE_KEY)) || '{}');
       return (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
     } catch (e) { return {}; }
   }
@@ -1966,7 +2202,7 @@
       if (!stateObj || !stateObj.folderId) return;
       var map = g1ReadQuizProgressMap();
       map[stateObj.folderId] = stateObj;
-      localStorage.setItem(G1_QUIZ_STATE_KEY, JSON.stringify(map));
+      localStorage.setItem(g1ScopedStorageKey(G1_QUIZ_STATE_KEY), JSON.stringify(map));
     } catch (e) {}
   }
 
@@ -1986,14 +2222,14 @@
       var map = g1ReadQuizProgressMap();
       if (map[folderId]) {
         delete map[folderId];
-        localStorage.setItem(G1_QUIZ_STATE_KEY, JSON.stringify(map));
+        localStorage.setItem(g1ScopedStorageKey(G1_QUIZ_STATE_KEY), JSON.stringify(map));
       }
     } catch (e) {}
   }
 
   function g1LoadReadProgMap() {
     try {
-      var parsed = JSON.parse(localStorage.getItem(G1_READ_PROG_KEY) || '{}');
+      var parsed = JSON.parse(localStorage.getItem(g1ScopedStorageKey(G1_READ_PROG_KEY)) || '{}');
       return (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
     } catch (e) { return {}; }
   }
@@ -2002,8 +2238,9 @@
     try {
       var map = g1LoadReadProgMap();
       map[folderId] = rec;
-      localStorage.setItem(G1_READ_PROG_KEY, JSON.stringify(map));
+      localStorage.setItem(g1ScopedStorageKey(G1_READ_PROG_KEY), JSON.stringify(map));
     } catch (e) {}
+    sailSyncFolderProgress(folderId);
   }
 
   function g1RenderSentenceNodesInto(container, text, skipSet, onLookupWord) {
@@ -2298,8 +2535,162 @@
     document.body.appendChild(overlay);
   }
 
+  function openSailCleanLogin(grade, afterLogin) {
+    var g = sailNormGrade(grade);
+    var gTitle = sailGradeTitle(g);
+    saveG1Route({ grade: g, view: 'login', id: '' }, 'replace');
+    openG1CleanWindow(gTitle + '｜學生登入', function (view) {
+      view.body.replaceChildren();
+      var card = el('div', 'kmzSGCard');
+      card.appendChild(el('h3', '', '請先登入再開始閱讀'));
+      var intro = el('p', 'kmzSGMuted', '正在準備登入說明...');
+      card.appendChild(intro);
+      var loading = el('p', 'kmzSGMuted', '正在載入名單...');
+      card.appendChild(loading);
+      view.body.appendChild(card);
+
+      api.getRosterAndReleases(g).then(function (res) {
+        loading.remove();
+        if (!res || !res.ok) {
+          card.appendChild(el('p', 'kmzSGError', '名單載入失敗，請重新整理後再試。'));
+          return;
+        }
+        var roster = sailRosterForGrade(g, res.roster || []);
+        var anyNeedPin = roster.some(function (s) { return s.needsPin; });
+        intro.textContent = anyNeedPin
+          ? '選擇自己的班級座號與姓名。第一次登入請自己設定 4 到 8 位數字密碼；之後用同一組密碼進入。登入後，完成狀況會記在你的帳號裡。'
+          : '選擇自己的座號與姓名，並輸入密碼。登入後，完成狀況會記在你的帳號裡。';
+        var form = el('form', 'kmzSGLoginForm');
+        var stuLabel = el('label', 'kmzSGField');
+        stuLabel.appendChild(el('span', '', '選擇班級座號與姓名'));
+        var sel = el('select', 'kmzSGSelect');
+        roster.forEach(function (s) {
+          var opt = document.createElement('option');
+          opt.value = s.id;
+          opt.textContent = sailStudentLabel(s);
+          sel.appendChild(opt);
+        });
+        stuLabel.appendChild(sel);
+
+        var pinLabel = el('label', 'kmzSGField');
+        var pinCaption = el('span', '', '輸入密碼');
+        pinLabel.appendChild(pinCaption);
+        var pinInput = el('input', 'kmzSGInput');
+        pinInput.type = 'password';
+        pinInput.inputMode = 'numeric';
+        pinInput.maxLength = 8;
+        pinInput.placeholder = '請輸入密碼';
+        pinInput.autocomplete = 'current-password';
+        pinLabel.appendChild(pinInput);
+
+        var pin2Label = el('label', 'kmzSGField');
+        pin2Label.appendChild(el('span', '', '再輸入一次密碼'));
+        var pin2Input = el('input', 'kmzSGInput');
+        pin2Input.type = 'password';
+        pin2Input.inputMode = 'numeric';
+        pin2Input.maxLength = 8;
+        pin2Input.placeholder = '請再輸入一次';
+        pin2Label.appendChild(pin2Input);
+        pin2Label.style.display = 'none';
+
+        var err = el('p', 'kmzSGError', '');
+        var submit = el('button', 'kmzSGPrimaryBtn', '登入並進入' + gTitle);
+        submit.type = 'submit';
+        form.append(stuLabel, pinLabel, pin2Label, err, submit);
+
+        function selectedStudent() {
+          return roster.filter(function (s) { return s.id === sel.value; })[0] || {};
+        }
+        function refreshPinMode() {
+          var picked = selectedStudent();
+          var setup = !!picked.needsPin;
+          pinCaption.textContent = setup ? '設定自己的密碼（4 到 8 位數字）' : '輸入密碼';
+          pinInput.placeholder = setup ? '請設定密碼' : '請輸入密碼';
+          pinInput.autocomplete = setup ? 'new-password' : 'current-password';
+          pin2Label.style.display = setup ? '' : 'none';
+          submit.textContent = setup ? ('設定密碼並進入' + gTitle) : ('登入並進入' + gTitle);
+        }
+        sel.addEventListener('change', refreshPinMode);
+        refreshPinMode();
+
+        function finishLogin(loginRes, enteredPin) {
+          var picked = selectedStudent();
+          saveSailStudentSession({
+            grade: g,
+            id: (loginRes.student && loginRes.student.id) || sel.value,
+            seat: picked.seat || (loginRes.student && loginRes.student.seat) || '',
+            klass: picked.klass || '',
+            name: picked.name || (loginRes.student && loginRes.student.name) || '',
+            pin: loginRes.usedPin || enteredPin
+          });
+          sailHydrateCleanProgress(loginRes.records || {});
+          if (typeof afterLogin === 'function') afterLogin();
+          else openG1CleanFolders('push', g);
+        }
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          err.textContent = '';
+          var picked = selectedStudent();
+          var enteredPin = pinInput.value.trim();
+          var setup = !!picked.needsPin;
+          if (!/^\d{4,8}$/.test(enteredPin)) {
+            err.textContent = '密碼請使用 4 到 8 位數字。';
+            return;
+          }
+          if (setup && enteredPin !== pin2Input.value.trim()) {
+            err.textContent = '兩次輸入的密碼不一樣，請再確認。';
+            return;
+          }
+          submit.disabled = true;
+          submit.textContent = setup ? '設定中...' : '登入中...';
+          var req = setup
+            ? api.setStudentPin(g, sel.value, enteredPin)
+            : api.loginStudent(g, sel.value, enteredPin, true);
+          req.then(function (loginRes) {
+            submit.disabled = false;
+            refreshPinMode();
+            if (loginRes && loginRes.needsPinSetup) {
+              picked.needsPin = true;
+              refreshPinMode();
+              err.textContent = '第一次登入請先設定自己的密碼。';
+              return;
+            }
+            if (!loginRes || !loginRes.ok) {
+              err.textContent = (loginRes && loginRes.error) || '登入失敗，請確認姓名與密碼。';
+              return;
+            }
+            finishLogin(loginRes, enteredPin);
+          }).catch(function () {
+            submit.disabled = false;
+            refreshPinMode();
+            err.textContent = '連線失敗，請稍後再試。';
+          });
+        });
+        card.appendChild(form);
+      }).catch(function () {
+        loading.textContent = '無法連線，請檢查網路後再試。';
+      });
+    });
+  }
+
+  function ensureSailCleanLogin(grade, afterLogin) {
+    var g = sailNormGrade(grade);
+    var sess = currentSailStudent();
+    if (sess && sess.grade === g && sess.id && sess.pin) {
+      if (typeof afterLogin === 'function') afterLogin();
+      return;
+    }
+    openSailCleanLogin(g, afterLogin);
+  }
+
   function openG1CleanFolders(routeMode, grade) {
     var g = sailNormGrade(grade);
+    var sess = currentSailStudent();
+    if (!sess || sess.grade !== g || !sess.pin) {
+      openSailCleanLogin(g, function () { openG1CleanFolders(routeMode, g); });
+      return;
+    }
     var gTitle = sailGradeTitle(g);
     saveG1Route({ grade: g, view: 'folders', id: '' }, routeMode || 'push');
     openG1CleanWindow(gTitle, function (view) {
@@ -2989,7 +3380,15 @@
   // === Student Login (快取秒開＋背景同步 Google 試算表) ===
   function openStudentPortal(grade, forcePicker, autoOpenMissionId) {
     if (grade === 'g1' || grade === 'g2') {
-      openG1CleanFolders('push', grade);
+      var sess = currentSailStudent();
+      if (!forcePicker && sess && sess.grade === grade && sess.pin) {
+        sailRefreshStudentProgress(sess).then(function () {
+          openG1CleanFolders('push', grade);
+        });
+        return;
+      }
+      if (forcePicker) saveSailStudentSession(null);
+      openSailCleanLogin(grade);
       return;
     }
     if (!DATA) return;
@@ -5550,6 +5949,7 @@
       var tabs = el('div', 'kmzSGAdminTabs');
       [
         { id: 'matrix', label: '📊 全組進度總表' },
+        { id: 'roster', label: '👤 名單與密碼' },
         { id: 'analytics', label: '🔥 錯題・不熟字・講評' },
         { id: 'release', label: '🔓 任務開放控制' },
         { id: 'sheets', label: '☁️ Google 試算表連線' }
@@ -5566,10 +5966,184 @@
       var content = el('div', '');
       view.body.appendChild(content);
 
-      if (activeTab === 'matrix') renderAdminMatrix(content, grade, stateData);
+      if (activeTab === 'matrix') {
+        if (grade === 'g1' || grade === 'g2') renderAdminCleanMatrix(content, grade, stateData);
+        else renderAdminMatrix(content, grade, stateData);
+      }
+      else if (activeTab === 'roster') renderAdminRoster(content, pin, grade, stateData, function () { reload(grade, 'roster'); });
       else if (activeTab === 'analytics') renderAdminAnalytics(content, grade, stateData);
       else if (activeTab === 'release') renderAdminRelease(content, pin, grade, stateData, function () { reload(grade, 'release'); });
       else renderAdminSheets(content, pin, function () { reload(grade, 'sheets'); });
+    });
+  }
+
+  function renderAdminRoster(container, pin, grade, stateData, onChanged) {
+    var roster = sailRosterForGrade(grade, stateData.roster || []);
+    var card = el('div', 'kmzSGCard');
+    card.appendChild(el('h3', '', '名單與密碼'));
+    var realRoster = grade === 'g1' || grade === 'g2';
+    var gradeLabel = grade === 'g2' ? '高二破浪' : (grade === 'g1' ? '高一起航' : '此航道');
+    card.appendChild(el('p', 'kmzSGMuted', realRoster
+      ? gradeLabel + '已改成真實班級座號與姓名。請先把這份名單同步到試算表，並清空舊密碼；學生第一次登入時會自己設定密碼。若學生忘記密碼，可在下方重設，讓他重新設定。'
+      : '學生若忘記密碼，可在這裡重設。重設後，該生下次登入要重新設定密碼。'));
+    var msg = el('p', 'kmzSGMuted', '');
+    var syncBtn = el('button', 'kmzSGPrimaryBtn', realRoster ? ('同步' + gradeLabel + '真實名單，並讓學生自己設定密碼') : '同步目前名單');
+    syncBtn.type = 'button';
+    syncBtn.addEventListener('click', function () {
+      var payload = sailSyncRosterPayload(grade);
+      if (!payload.length) {
+        msg.textContent = '目前沒有可同步的名單。';
+        return;
+      }
+      var ok = window.confirm(realRoster
+        ? ('要把' + gradeLabel + '改成這 ' + payload.length + ' 位真實學生，並清空密碼讓他們第一次登入時自己設定嗎？')
+        : '要同步目前名單嗎？');
+      if (!ok) return;
+      syncBtn.disabled = true;
+      msg.textContent = '同步中...';
+      api.adminSyncRoster(pin, grade, payload, realRoster).then(function (res) {
+        syncBtn.disabled = false;
+        if (!res || !res.ok) {
+          msg.textContent = (res && res.error) || '同步失敗。若剛更新過程式，請先重新部署 Google Apps Script。';
+          return;
+        }
+        msg.textContent = '名單已同步。';
+        if (typeof onChanged === 'function') onChanged();
+      }).catch(function () {
+        syncBtn.disabled = false;
+        msg.textContent = '連線失敗，請稍後再試。';
+      });
+    });
+    card.append(syncBtn, msg);
+    container.appendChild(card);
+
+    var tableWrap = el('div', 'kmzSGTableWrap');
+    var table = el('table', 'kmzSGMatrix');
+    var thead = document.createElement('thead');
+    var hr = document.createElement('tr');
+    ['學生', '密碼狀態', '操作'].forEach(function (h) { hr.appendChild(el('th', '', h)); });
+    thead.appendChild(hr);
+    table.appendChild(thead);
+    var tbody = document.createElement('tbody');
+    roster.forEach(function (stu) {
+      var tr = document.createElement('tr');
+      tr.appendChild(el('th', 'isSticky', sailStudentLabel(stu)));
+      tr.appendChild(el('td', '', stu.needsPin ? '尚未設定，第一次登入時自己設定' : '已設定'));
+      var td = document.createElement('td');
+      var resetBtn = el('button', 'kmzSGMiniBtn isWarn', '重設密碼');
+      resetBtn.type = 'button';
+      resetBtn.addEventListener('click', function () {
+        if (!window.confirm('要重設「' + sailStudentLabel(stu) + '」的密碼，讓他下次登入時重新設定嗎？')) return;
+        resetBtn.disabled = true;
+        api.adminResetStudentPin(pin, grade, stu.id).then(function (res) {
+          resetBtn.disabled = false;
+          if (!res || !res.ok) {
+            msg.textContent = (res && res.error) || '重設失敗。若剛更新過程式，請先重新部署 Google Apps Script。';
+            return;
+          }
+          msg.textContent = sailStudentLabel(stu) + ' 的密碼已重設。';
+          if (typeof onChanged === 'function') onChanged();
+        }).catch(function () {
+          resetBtn.disabled = false;
+          msg.textContent = '連線失敗，請稍後再試。';
+        });
+      });
+      td.appendChild(resetBtn);
+      tr.appendChild(td);
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    tableWrap.appendChild(table);
+    container.appendChild(tableWrap);
+  }
+
+  function renderAdminCleanMatrix(container, grade, stateData) {
+    var gradeInfo = DATA.grades[grade] || {};
+    var roster = sailRosterForGrade(grade, stateData.roster || []);
+    var records = stateData.records || [];
+    var recMap = {};
+    function recRank(r) {
+      return (r && r.clearDone ? 4 : 0) + (r && r.examDone ? 2 : 0) + (r && r.reviewDone ? 1 : 0);
+    }
+    records.forEach(function (r) {
+      var key = r.studentId + '::' + r.missionId;
+      var prev = recMap[key];
+      if (!prev || recRank(r) > recRank(prev) || (recRank(r) === recRank(prev) && String(r.updatedAt || '') >= String(prev.updatedAt || ''))) {
+        recMap[key] = r;
+      }
+    });
+
+    container.appendChild(el('p', 'kmzSGMuted', '這裡顯示目前「' + (gradeInfo.label || '') + '」學生登入後的完成狀況：單字關、閱讀交卷、完成本篇檢討。'));
+
+    loadG1CleanData(grade).then(function (gData) {
+      var folders = gData.folders || [];
+      var readyFolders = folders.filter(function (f) { return f.ready; });
+      var folderIds = {};
+      folders.forEach(function (f) { folderIds[f.id] = true; });
+      var doneCount = 0;
+      var vocabCount = 0;
+      Object.keys(recMap).forEach(function (key) {
+        var r = recMap[key];
+        if (!r || !folderIds[r.missionId]) return;
+        if (r.clearDone) doneCount += 1;
+        if (r.reviewDone) vocabCount += 1;
+      });
+
+      var kpis = el('div', 'kmzSGKpiGrid');
+      [
+        { label: '目前開放篇數', val: readyFolders.length + ' / ' + folders.length + ' 篇' },
+        { label: '單字關通過人次', val: vocabCount + ' 人次' },
+        { label: '整篇完成人次', val: doneCount + ' 人次' },
+        { label: '全組人數', val: roster.length + ' 人' }
+      ].forEach(function (k) {
+        var box = el('div', 'kmzSGKpi');
+        box.append(el('span', '', k.label), el('strong', '', k.val));
+        kpis.appendChild(box);
+      });
+      container.appendChild(kpis);
+
+      var tableWrap = el('div', 'kmzSGTableWrap');
+      var table = el('table', 'kmzSGMatrix');
+      var thead = document.createElement('thead');
+      var hr = document.createElement('tr');
+      hr.appendChild(el('th', 'isSticky', '學生（共 ' + roster.length + ' 人）'));
+      folders.forEach(function (folder) {
+        hr.appendChild(el('th', '', '第' + folder.num + '篇 ' + (folder.ready ? '🔓' : '🔒')));
+      });
+      thead.appendChild(hr);
+      table.appendChild(thead);
+
+      var tbody = document.createElement('tbody');
+      roster.forEach(function (stu) {
+        var tr = document.createElement('tr');
+        tr.appendChild(el('th', 'isSticky', sailStudentLabel(stu)));
+        folders.forEach(function (folder) {
+          var td = document.createElement('td');
+          if (!folder.ready) {
+            td.appendChild(el('span', 'kmzSGMuted', '尚未開放'));
+          } else {
+            var r = recMap[stu.id + '::' + folder.id];
+            if (!r || (!r.reviewDone && !r.examDone && !r.clearDone)) {
+              td.appendChild(el('span', 'kmzSGMuted', '⬜ 未開始'));
+            } else if (r.clearDone) {
+              td.appendChild(el('span', '', '✅ 已完成' + (r.examDone && r.examScore != null ? ('｜閱測 ' + r.examScore + ' 分') : '')));
+            } else if (r.examDone) {
+              td.appendChild(el('span', '', '✍️ 已交卷 ' + (r.examScore != null ? (r.examScore + ' 分') : '') + '｜檢討未完成'));
+            } else if (r.reviewDone) {
+              td.appendChild(el('span', '', '📖 單字已通過｜尚未交卷'));
+            } else {
+              td.appendChild(el('span', 'kmzSGMuted', '進行中'));
+            }
+          }
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      tableWrap.appendChild(table);
+      container.appendChild(tableWrap);
+    }).catch(function () {
+      container.appendChild(el('p', 'kmzSGError', '篇目資料載入失敗，請重新整理後再試。'));
     });
   }
 
@@ -5637,7 +6211,7 @@
       var tbody = document.createElement('tbody');
       roster.forEach(function (stu) {
         var tr = document.createElement('tr');
-        tr.appendChild(el('th', 'isSticky', stu.seat + ' ' + stu.name));
+        tr.appendChild(el('th', 'isSticky', sailStudentLabel(stu)));
         cols.forEach(function (m) {
           var td = document.createElement('td');
           var r = recMap[stu.id + '::' + m.id];
@@ -6351,6 +6925,7 @@
     '.kmzG1NavBtn{min-height:42px;padding:8px 16px;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);font:inherit;font-size:15px;font-weight:700;cursor:pointer}',
     '.kmzG1NavBtn:hover{border-color:var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.12))}',
     '.kmzG1Heading{margin:0;font-size:22px;font-weight:800;color:var(--ink,#f4f7ff);line-height:1.35}',
+    '.kmzG1StudentChip{margin-left:auto;font-size:14px;font-weight:800;color:#ffe2a0}',
     '.kmzG1Body{display:grid;gap:14px}',
     '.kmzG1FolderGrid{display:grid;grid-template-columns:1fr;gap:10px}',
     '.kmzG1FolderItem{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:12px 18px;text-align:left!important;font-size:17px;font-weight:800;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);cursor:pointer;transition:border-color .15s,background .15s}',
@@ -6552,8 +7127,25 @@
       return;
     }
     var g = sailNormGrade(saved.grade || (saved.id && saved.id.indexOf('G2-') === 0 ? 'g2' : 'g1'));
+    var sess = currentSailStudent();
+    if (!sess || sess.grade !== g || !sess.pin) {
+      openSailCleanLogin(g, function () { restoreG1RouteIfNeeded(isInitialLoad); });
+      return;
+    }
     ACTIVE_G1_ROUTE = { grade: g, view: saved.view, id: saved.id || '' };
     G1_RESTORING = true;
+    sailRefreshStudentProgress(sess).then(function () {
+      restoreG1RouteAfterProgress(saved, g);
+    }).catch(function () {
+      restoreG1RouteAfterProgress(saved, g);
+    });
+  }
+
+  function restoreG1RouteAfterProgress(saved, g) {
+    if (!ACTIVE_G1_ROUTE) {
+      G1_RESTORING = false;
+      return;
+    }
     if ((saved.view === 'article' || saved.view === 'quiz' || saved.view === 'reading') && saved.id) {
       loadG1CleanData(g).then(function (gData) {
         G1_RESTORING = false;
