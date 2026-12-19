@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261219-syntax-a2-v4';
+  var DATA_VER = '20261219-syntax-a2-v5';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -6440,7 +6440,7 @@
     '.kmzG1GapBadge.is-noun{border:1px dashed #c084fc;color:#e9d5ff;background:rgba(192,132,252,.18)}',
     '.kmzG1GapBadge.isClickable{cursor:pointer}',
     '.kmzG1HostTarget{border-radius:4px;padding:0 3px;transition:box-shadow .18s ease,background .18s ease,color .18s ease}',
-    '.isHostLit-noun,.isHostLit-adj,.isHostLit-adv{box-shadow:0 0 0 2px #fde047,0 0 10px rgba(253,224,71,.35)!important;background:rgba(250,204,21,.24)!important;color:#fefce8!important;border-radius:5px;font-weight:800}',
+    '.isHostLit-noun,.isHostLit-adj,.isHostLit-adv{box-shadow:0 0 0 2px #ffffff,0 0 12px rgba(255,255,255,.5)!important;background:#ffffff!important;color:#0b1324!important;border-color:#ffffff!important;border-radius:5px;padding:0 5px!important;font-weight:900!important}',
     '.kmzG1GrammarTipCard{display:grid;gap:4px;padding:9px 11px;border-radius:8px;border:1px solid var(--line,#4a6085);background:#0f192d;font-size:13.5px;line-height:1.55;color:#f1f5f9}',
     '.kmzG1GrammarTipCard.isHidden{display:none}',
     '.kmzG1GrammarTipCard.is-noun{border-color:rgba(192,132,252,.65);background:rgba(88,28,135,.22)}',
