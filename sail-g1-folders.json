@@ -1496,19 +1496,191 @@
             "id": "S1",
             "text": "Every December, shops decorate streets with bright decorations and play joyful carols, yet Charles Dickens's classic tale A Christmas Carol reminds us that holiday warmth does not reach every heart.",
             "zh": "每年十二月，商店都會用明亮的飾品佈置街道、播放歡樂的耶誕頌歌，但狄更斯的經典故事《小氣財神》提醒我們，節日的溫暖並沒有照進每一顆心。",
-            "syntax": "前半句：shops（主詞）decorate ... and play ...｜轉折 yet｜後半句：classic tale（主詞）reminds us + that 名詞子句（提醒的內容）。"
+            "syntax": "前半句：shops（主詞）decorate ... and play ...｜轉折 yet｜後半句：classic tale（主詞）reminds us + that 名詞子句（提醒的內容）。",
+            "chunks": [
+              {
+                "t": "Every December, ",
+                "r": "mod"
+              },
+              {
+                "t": "shops",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "decorate",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " streets ",
+                "r": "plain"
+              },
+              {
+                "t": "with bright decorations ",
+                "r": "mod"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "play",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "joyful ",
+                "r": "mod"
+              },
+              {
+                "t": "carols, ",
+                "r": "plain"
+              },
+              {
+                "t": "yet",
+                "r": "conn",
+                "l": "轉折"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "Charles Dickens's ",
+                "r": "mod"
+              },
+              {
+                "t": "classic tale",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " A Christmas Carol",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "reminds",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " us ",
+                "r": "plain"
+              },
+              {
+                "t": "that holiday warmth does not reach every heart.",
+                "r": "clause",
+                "l": "that 名詞子句（提醒的內容）"
+              }
+            ]
           },
           {
             "id": "S2",
             "text": "Its main character, Scrooge, is a stingy businessman who grumbles at cheerful wishes, calls Christmas \"nonsense,\" and views every holiday party as a wasteful habit.",
             "zh": "主角史顧己是個吝嗇的商人，他會對歡快的祝福發牢騷、稱耶誕節是「胡說八道」，並把每場節日派對都看作浪費的習慣。",
-            "syntax": "主詞 Scrooge + is a stingy businessman｜who 關係子句一口氣接三個並列動詞：grumbles ...、calls ...、and views ... as ...（描寫他有多小氣）。"
+            "syntax": "主詞 Scrooge + is a stingy businessman｜who 關係子句一口氣接三個並列動詞：grumbles ...、calls ...、and views ... as ...（描寫他有多小氣）。",
+            "chunks": [
+              {
+                "t": "Its main character, ",
+                "r": "mod"
+              },
+              {
+                "t": "Scrooge",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": ", ",
+                "r": "plain"
+              },
+              {
+                "t": "is",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "stingy ",
+                "r": "mod"
+              },
+              {
+                "t": "businessman ",
+                "r": "plain"
+              },
+              {
+                "t": "who grumbles at cheerful wishes, calls Christmas \"nonsense,\" and views every holiday party as a wasteful habit.",
+                "r": "clause",
+                "l": "who 關係子句（並列三個壞習慣）"
+              }
+            ]
           },
           {
             "id": "S3",
             "text": "To him, counting riches in a cold office matters more than noticing a poor beggar who begs outside his door.",
             "zh": "對他而言，在冰冷的辦公室裡數錢，比注意門外行乞的窮苦乞丐重要得多。",
-            "syntax": "動名詞當主詞：counting riches（數錢）+ 動詞 matters more than + noticing a poor beggar（比注意乞丐更重要）。"
+            "syntax": "動名詞當主詞：counting riches（數錢）+ 動詞 matters more than + noticing a poor beggar（比注意乞丐更重要）。",
+            "chunks": [
+              {
+                "t": "To him, ",
+                "r": "mod"
+              },
+              {
+                "t": "counting riches",
+                "r": "s",
+                "l": "動名詞主詞 S"
+              },
+              {
+                "t": " in a cold office",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "matters",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "more than noticing a poor beggar",
+                "r": "clause",
+                "l": "比較對象（勝過關心乞丐）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "who begs outside his door.",
+                "r": "mod"
+              }
+            ]
           }
         ],
         [
@@ -1516,25 +1688,296 @@
             "id": "S4",
             "text": "On Christmas Eve, Scrooge receives a sudden shock when the spirit of his dead business partner, Marley, appears in heavy iron chains to warn him about his awful attitude.",
             "zh": "平安夜那晚，史顧己受到突如其來的驚嚇——他已故的商業夥伴馬利的亡靈拖著沉重鐵鍊現身，警告他那糟糕透頂的態度。",
-            "syntax": "主句：Scrooge receives a sudden shock｜時間子句 when：the spirit (of ..., Marley)（主詞）appears ... to warn him（現身目的是警告他）。"
+            "syntax": "主句：Scrooge receives a sudden shock｜時間子句 when：the spirit (of ..., Marley)（主詞）appears ... to warn him（現身目的是警告他）。",
+            "chunks": [
+              {
+                "t": "On Christmas Eve, ",
+                "r": "mod"
+              },
+              {
+                "t": "Scrooge",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "receives",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "sudden ",
+                "r": "mod"
+              },
+              {
+                "t": "shock ",
+                "r": "plain"
+              },
+              {
+                "t": "when",
+                "r": "conn",
+                "l": "時間"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "the spirit",
+                "r": "s",
+                "l": "子句主詞 S"
+              },
+              {
+                "t": " of his dead business partner, Marley,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "appears",
+                "r": "v",
+                "l": "子句動詞 V"
+              },
+              {
+                "t": " in heavy iron chains",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "to warn him about his awful attitude.",
+                "r": "clause",
+                "l": "不定詞（目的：警告他）"
+              }
+            ]
           },
           {
             "id": "S5",
             "text": "Having shared a greedy partnership with Scrooge in life, Marley now bears a miserable fate and urges his old friend to change before his own soul meets the same end.",
             "zh": "馬利生前與史顧己曾是貪婪的合夥關係，如今背負悲慘的命運，因此力勸老友趁自己的靈魂落得同樣下場之前趕快改變。",
-            "syntax": "分詞構句（表原因）：Having shared ...（因為生前曾共同貪婪）｜主句：Marley（主詞）bears ... and urges his old friend to change（承受命運並力勸改變）。"
+            "syntax": "分詞構句（表原因）：Having shared ...（因為生前曾共同貪婪）｜主句：Marley（主詞）bears ... and urges his old friend to change（承受命運並力勸改變）。",
+            "chunks": [
+              {
+                "t": "Having shared a greedy partnership with Scrooge in life,",
+                "r": "clause",
+                "l": "完成分詞構句（因為生前曾合夥）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "Marley",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "now ",
+                "r": "mod"
+              },
+              {
+                "t": "bears",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "miserable ",
+                "r": "mod"
+              },
+              {
+                "t": "fate ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "urges",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " his old friend to change ",
+                "r": "plain"
+              },
+              {
+                "t": "before his own soul meets the same end.",
+                "r": "clause",
+                "l": "before 時間子句（免得步上後塵）"
+              }
+            ]
           },
           {
             "id": "S6",
             "text": "In a flash, three more spirits shoot through the dark night, carrying Scrooge across vivid scenes of his past, present, and future.",
             "zh": "轉瞬間，另外三個精靈劃過漆黑夜空，帶著史顧己穿梭於他過去、現在與未來的生動場景。",
-            "syntax": "主句：three more spirits（主詞）shoot through ...｜分詞構句（表伴隨動作）：carrying Scrooge across ...（帶著他穿梭各場景）。"
+            "syntax": "主句：three more spirits（主詞）shoot through ...｜分詞構句（表伴隨動作）：carrying Scrooge across ...（帶著他穿梭各場景）。",
+            "chunks": [
+              {
+                "t": "In a flash, ",
+                "r": "mod"
+              },
+              {
+                "t": "three more spirits",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "shoot",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " through the dark night,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "carrying Scrooge across vivid scenes of his past, present, and future.",
+                "r": "clause",
+                "l": "現在分詞（伴隨動作：帶他看見）"
+              }
+            ]
           },
           {
             "id": "S7",
             "text": "As Scrooge watches his underpaid clerk Bob Cratchit share a simple dinner full of love and laughter, he feels a sharp stab of regret and grows deeply concerned about the family's sick child.",
             "zh": "當史顧己看著薪水微薄的職員包柏‧克萊奇特一家共享充滿愛與笑聲的簡樸晚餐時，他心頭湧起一陣劇烈的懊悔，也對這家人生病的孩子深感憂慮。",
-            "syntax": "時間子句 As：Scrooge watches + 受詞（clerk）+ 原形動詞 share（感官動詞用法）｜主句：he feels ... and grows concerned about ...。"
+            "syntax": "時間子句 As：Scrooge watches + 受詞（clerk）+ 原形動詞 share（感官動詞用法）｜主句：he feels ... and grows concerned about ...。",
+            "chunks": [
+              {
+                "t": "As",
+                "r": "conn",
+                "l": "當…時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "Scrooge",
+                "r": "s",
+                "l": "子句主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "watches",
+                "r": "v",
+                "l": "感官動詞"
+              },
+              {
+                "t": " his ",
+                "r": "plain"
+              },
+              {
+                "t": "underpaid ",
+                "r": "mod"
+              },
+              {
+                "t": "clerk Bob Cratchit ",
+                "r": "plain"
+              },
+              {
+                "t": "share a simple dinner",
+                "r": "clause",
+                "l": "受詞補語（原形動詞）"
+              },
+              {
+                "t": " full of love and laughter,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "he",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "feels",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "sharp ",
+                "r": "mod"
+              },
+              {
+                "t": "stab of regret ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "grows",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "deeply ",
+                "r": "mod"
+              },
+              {
+                "t": "concerned about the family's sick child.",
+                "r": "plain"
+              }
+            ]
           }
         ],
         [
@@ -1542,25 +1985,213 @@
             "id": "S8",
             "text": "By Christmas morning, Scrooge's icy fear begins to fade into joyful action.",
             "zh": "到了耶誕節早晨，史顧己冰冷的恐懼開始消散，化為歡喜的善行。",
-            "syntax": "時間片語 By Christmas morning｜主詞 Scrooge's icy fear + 動詞 begins to fade into joyful action（從恐懼轉化為行動）。"
+            "syntax": "時間片語 By Christmas morning｜主詞 Scrooge's icy fear + 動詞 begins to fade into joyful action（從恐懼轉化為行動）。",
+            "chunks": [
+              {
+                "t": "By Christmas morning, ",
+                "r": "mod"
+              },
+              {
+                "t": "Scrooge's icy fear",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "begins to fade",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " into ",
+                "r": "plain"
+              },
+              {
+                "t": "joyful ",
+                "r": "mod"
+              },
+              {
+                "t": "action.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S9",
             "text": "Instead of treating kindness as a waste of money, he sends a huge turkey to Bob Cratchit's home, raises his clerk's pay, and asks pardon from the relatives he once turned away.",
             "zh": "他不再把行善當成浪費錢，而是送了一隻大火雞到包柏‧克萊奇特家、替職員加薪，並向過去被他拒於門外的親戚請求原諒。",
-            "syntax": "對比片語 Instead of ...｜主詞 he + 三個並列動詞：sends ...、raises ...、and asks pardon from the relatives (whom) he once turned away。"
+            "syntax": "對比片語 Instead of ...｜主詞 he + 三個並列動詞：sends ...、raises ...、and asks pardon from the relatives (whom) he once turned away。",
+            "chunks": [
+              {
+                "t": "Instead of treating kindness as a waste of money,",
+                "r": "clause",
+                "l": "對比片語（不再視善意為浪費）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "he",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "sends",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " a huge turkey ",
+                "r": "plain"
+              },
+              {
+                "t": "to Bob Cratchit's home,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "raises",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " his clerk's pay, ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "asks",
+                "r": "v",
+                "l": "動詞 V3"
+              },
+              {
+                "t": " pardon from the relatives ",
+                "r": "plain"
+              },
+              {
+                "t": "he once turned away.",
+                "r": "clause",
+                "l": "省略關係代名詞子句（曾趕走的親戚）"
+              }
+            ]
           },
           {
             "id": "S10",
             "text": "Now he is willing to provide help to the poor and bless everyone around him with honest care.",
             "zh": "現在他樂意伸手幫助窮人，並以真誠的關懷祝福身邊的每一個人。",
-            "syntax": "主詞 he + is willing to + 兩個並列原形動詞：provide help ... and bless everyone ...。"
+            "syntax": "主詞 he + is willing to + 兩個並列原形動詞：provide help ... and bless everyone ...。",
+            "chunks": [
+              {
+                "t": "Now ",
+                "r": "mod"
+              },
+              {
+                "t": "he",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "is willing to provide",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " help to the poor ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "bless",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " everyone ",
+                "r": "plain"
+              },
+              {
+                "t": "around him with honest care.",
+                "r": "mod"
+              }
+            ]
           },
           {
             "id": "S11",
             "text": "A chilling ghost story thus turns into a moving portrait of spiritual rebirth.",
             "zh": "一則令人發毛的鬼故事，就這樣蛻變成一幅動人的心靈重生寫照。",
-            "syntax": "主詞 A chilling ghost story + 副詞 thus（因此）+ 動詞 turns into（轉變成）+ a moving portrait。"
+            "syntax": "主詞 A chilling ghost story + 副詞 thus（因此）+ 動詞 turns into（轉變成）+ a moving portrait。",
+            "chunks": [
+              {
+                "t": "A chilling ghost story",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "thus",
+                "r": "conn",
+                "l": "因此"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "turns into",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "moving ",
+                "r": "mod"
+              },
+              {
+                "t": "portrait ",
+                "r": "plain"
+              },
+              {
+                "t": "of spiritual rebirth.",
+                "r": "mod"
+              }
+            ]
           }
         ],
         [
@@ -1568,25 +2199,207 @@
             "id": "S12",
             "text": "Modern readers may still wonder why Dickens's story, written nearly two hundred years ago, continues to concern them.",
             "zh": "現代讀者或許仍會好奇，為什麼狄更斯近兩百年前寫下的故事至今仍與自己息息相關。",
-            "syntax": "主句：Modern readers may wonder + why 間接問句｜插入語 written nearly two hundred years ago 修飾 story｜continues to concern them（持續關乎他們）。"
+            "syntax": "主句：Modern readers may wonder + why 間接問句｜插入語 written nearly two hundred years ago 修飾 story｜continues to concern them（持續關乎他們）。",
+            "chunks": [
+              {
+                "t": "Modern readers",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "may",
+                "r": "v",
+                "l": "助動詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "still ",
+                "r": "mod"
+              },
+              {
+                "t": "wonder",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "why Dickens's story, written nearly two hundred years ago, continues to concern them.",
+                "r": "clause",
+                "l": "why 名詞子句（內含過去分詞補充說明）"
+              }
+            ]
           },
           {
             "id": "S13",
             "text": "Few people today openly admit to being as stingy as Scrooge, yet fast city life can still push us to guard our time and money so tightly that human connection quietly fades.",
             "zh": "今天很少有人會公開承認自己像史顧己一樣吝嗇，但快節奏的都市生活依然可能逼得我們把時間與金錢守得太緊，讓人與人之間的連結悄悄淡去。",
-            "syntax": "Few people（否定含義：幾乎沒有人）admit to + V-ing｜轉折 yet｜so tightly that ...（如此緊密以致於人際連結消退）。"
+            "syntax": "Few people（否定含義：幾乎沒有人）admit to + V-ing｜轉折 yet｜so tightly that ...（如此緊密以致於人際連結消退）。",
+            "chunks": [
+              {
+                "t": "Few people",
+                "r": "s",
+                "l": "主詞 S（幾乎沒人）"
+              },
+              {
+                "t": " today openly",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "admit",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " to being as stingy as Scrooge, ",
+                "r": "plain"
+              },
+              {
+                "t": "yet",
+                "r": "conn",
+                "l": "轉折"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "fast city life",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "can",
+                "r": "v",
+                "l": "助動詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "still ",
+                "r": "mod"
+              },
+              {
+                "t": "push",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " us to guard our time and money ",
+                "r": "plain"
+              },
+              {
+                "t": "so tightly that human connection quietly fades.",
+                "r": "clause",
+                "l": "so...that...（如此…以致於）"
+              }
+            ]
           },
           {
             "id": "S14",
             "text": "Dickens invites us to ponder a lasting truth: true treasure is not locked inside a cold safe, but shared through everyday warmth and care.",
             "zh": "狄更斯邀請我們思索一個永恆的真理：真正的財富不是鎖在冰冷的保險箱裡，而是透過日常的溫暖與關懷去分享。",
-            "syntax": "冒號後是核心真理：true treasure（主詞）+ is not locked ... but (is) shared ...（not A but B：不是 A，而是 B）。"
+            "syntax": "冒號後是核心真理：true treasure（主詞）+ is not locked ... but (is) shared ...（not A but B：不是 A，而是 B）。",
+            "chunks": [
+              {
+                "t": "Dickens",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "invites",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " us to ponder a lasting truth: ",
+                "r": "plain"
+              },
+              {
+                "t": "true treasure",
+                "r": "s",
+                "l": "說明主詞 S"
+              },
+              {
+                "t": " is ",
+                "r": "plain"
+              },
+              {
+                "t": "not locked inside a cold safe, but shared through everyday warmth and care.",
+                "r": "clause",
+                "l": "not A, but B（不是鎖在保險箱，而是日常分享）"
+              }
+            ]
           },
           {
             "id": "S15",
             "text": "By choosing kindness before regret arrives, we keep the living spirit of the season bright all year long.",
             "zh": "只要在遺憾來臨前選擇善良，我們就能讓這個節日的鮮活精神一整年都保持明亮。",
-            "syntax": "方式片語 By + V-ing（藉由選擇善良）｜主句：we keep + 受詞（the living spirit）+ 受詞補語 bright（讓它保持明亮）。"
+            "syntax": "方式片語 By + V-ing（藉由選擇善良）｜主句：we keep + 受詞（the living spirit）+ 受詞補語 bright（讓它保持明亮）。",
+            "chunks": [
+              {
+                "t": "By choosing kindness before regret arrives,",
+                "r": "clause",
+                "l": "By + V-ing（方法手段）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "we",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "keep",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " the living spirit ",
+                "r": "plain"
+              },
+              {
+                "t": "of the season ",
+                "r": "mod"
+              },
+              {
+                "t": "bright ",
+                "r": "plain"
+              },
+              {
+                "t": "all year long.",
+                "r": "mod"
+              }
+            ]
           }
         ]
       ]
@@ -3556,19 +4369,161 @@
             "id": "S1",
             "text": "Every morning, millions of people brew a hot cup of coffee without thinking about the long journey behind that familiar product.",
             "zh": "每天早上，數百萬人沖泡一杯熱咖啡，卻很少想到這個熟悉產品背後的漫長旅程。",
-            "syntax": "主詞 millions of people + 動詞 brew a hot cup of coffee｜介系詞片語 without thinking about ...（沒有想到背後的旅程）。"
+            "syntax": "主詞 millions of people + 動詞 brew a hot cup of coffee｜介系詞片語 without thinking about ...（沒有想到背後的旅程）。",
+            "chunks": [
+              {
+                "t": "Every morning, ",
+                "r": "mod"
+              },
+              {
+                "t": "millions of people",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "brew",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "hot ",
+                "r": "mod"
+              },
+              {
+                "t": "cup of coffee ",
+                "r": "plain"
+              },
+              {
+                "t": "without thinking about the long journey behind that familiar product.",
+                "r": "clause",
+                "l": "without + V-ing（沒有想到背後旅程）"
+              }
+            ]
           },
           {
             "id": "S2",
             "text": "Although global coffee brands earn huge profits at retail shops, the smallholder farmers who actually produce the beans often struggle simply to survive.",
             "zh": "雖然跨國咖啡品牌在零售門市賺取暴利，但真正種植咖啡豆的小農往往光是要維生就苦苦掙扎。",
-            "syntax": "讓步子句 Although ...（大品牌賺暴利）｜主句：the smallholder farmers（主詞）+ who 關係子句 + struggle simply to survive（苦苦掙扎只求溫飽）。"
+            "syntax": "讓步子句 Although ...（大品牌賺暴利）｜主句：the smallholder farmers（主詞）+ who 關係子句 + struggle simply to survive（苦苦掙扎只求溫飽）。",
+            "chunks": [
+              {
+                "t": "Although",
+                "r": "conn",
+                "l": "雖然（讓步）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "global coffee brands",
+                "r": "s",
+                "l": "讓步主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "earn",
+                "r": "v",
+                "l": "讓步動詞"
+              },
+              {
+                "t": " huge profits ",
+                "r": "plain"
+              },
+              {
+                "t": "at retail shops,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "the smallholder farmers",
+                "r": "s",
+                "l": "主要主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "who actually produce the beans",
+                "r": "clause",
+                "l": "who 關係子句（修飾小農）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "often ",
+                "r": "mod"
+              },
+              {
+                "t": "struggle",
+                "r": "v",
+                "l": "主要動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "simply ",
+                "r": "mod"
+              },
+              {
+                "t": "to survive.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S3",
             "text": "In many growing regions, these hardworking families remain trapped in poverty despite working long hours under tough conditions.",
             "zh": "在許多產區裡，儘管在艱困條件下長時間工作，這些辛勤的農戶依然受困於貧窮。",
-            "syntax": "主詞 these hardworking families + 連綴動詞 remain + 補語 trapped in poverty｜despite + V-ing（儘管長時間工作）。"
+            "syntax": "主詞 these hardworking families + 連綴動詞 remain + 補語 trapped in poverty｜despite + V-ing（儘管長時間工作）。",
+            "chunks": [
+              {
+                "t": "In many growing regions, ",
+                "r": "mod"
+              },
+              {
+                "t": "these hardworking families",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "remain trapped",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " in poverty ",
+                "r": "plain"
+              },
+              {
+                "t": "despite working long hours under tough conditions.",
+                "r": "clause",
+                "l": "despite + V-ing（儘管工時長又辛苦）"
+              }
+            ]
           }
         ],
         [
@@ -3576,25 +4531,204 @@
             "id": "S4",
             "text": "The root problem lies in how the conventional coffee economy functions.",
             "zh": "根本問題出在傳統咖啡經濟的運作方式。",
-            "syntax": "主詞 The root problem + 動詞 lies in（在於）+ how 引導的名詞子句（傳統咖啡經濟如何運作）。"
+            "syntax": "主詞 The root problem + 動詞 lies in（在於）+ how 引導的名詞子句（傳統咖啡經濟如何運作）。",
+            "chunks": [
+              {
+                "t": "The root problem",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "lies in",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "how the conventional coffee economy functions.",
+                "r": "clause",
+                "l": "how 名詞子句（傳統咖啡經濟如何運作）"
+              }
+            ]
           },
           {
             "id": "S5",
             "text": "Small growers who cannot afford trucks or safe dry rooms and lack direct links to overseas buyers often have to sell their crop to a local middleman at whatever low price is offered.",
             "zh": "買不起卡車或安全乾燥室、又缺乏海外買家直接管道的小農，往往只能照對方開出的任何低價，把收成賣給當地中間商。",
-            "syntax": "主詞 Small growers + 長關係子句（who cannot afford ... and lack ...）+ 主要動詞 have to sell their crop to a local middleman（不得不賣給中間商）。"
+            "syntax": "主詞 Small growers + 長關係子句（who cannot afford ... and lack ...）+ 主要動詞 have to sell their crop to a local middleman（不得不賣給中間商）。",
+            "chunks": [
+              {
+                "t": "Small growers",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "who cannot afford trucks or safe dry rooms and lack direct links to overseas buyers",
+                "r": "clause",
+                "l": "who 關係子句（說明小農缺乏資源）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "often ",
+                "r": "mod"
+              },
+              {
+                "t": "have to sell",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " their crop to a local middleman ",
+                "r": "plain"
+              },
+              {
+                "t": "at whatever low price is offered.",
+                "r": "clause",
+                "l": "whatever 名詞子句（無論被開多低的價）"
+              }
+            ]
           },
           {
             "id": "S6",
             "text": "When world market prices drop, a producer may earn too little to cover basic survival, let alone improve bean quality.",
             "zh": "當國際市場價格下跌時，生產者賺到的錢可能連基本溫飽都付不起，更不用說提升咖啡豆品質。",
-            "syntax": "too ... to ...（太少以致於無法負擔基本維生）+ let alone + 原形動詞 improve（更別說提升品質）。"
+            "syntax": "too ... to ...（太少以致於無法負擔基本維生）+ let alone + 原形動詞 improve（更別說提升品質）。",
+            "chunks": [
+              {
+                "t": "When",
+                "r": "conn",
+                "l": "當…時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "world market prices",
+                "r": "s",
+                "l": "時間主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "drop",
+                "r": "v",
+                "l": "時間動詞"
+              },
+              {
+                "t": ", ",
+                "r": "plain"
+              },
+              {
+                "t": "a producer",
+                "r": "s",
+                "l": "主要主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "may earn",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "too little to cover basic survival,",
+                "r": "clause",
+                "l": "too...to...（少到連溫飽都不夠）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "let alone",
+                "r": "conn",
+                "l": "更不用說"
+              },
+              {
+                "t": " improve bean quality.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S7",
             "text": "Moreover, hoping to force a bigger yield from tired soil, worried growers sometimes spray heavy pesticides, locking their land and families into a vicious circle of debt, poor health, and worsening economic conditions.",
             "zh": "此外，為了硬從貧瘠的土地擠出更高產量，焦急的農夫有時會大量噴灑農藥，結果把土地與家人都鎖進負債、健康惡化與經濟每況愈下的惡性循環。",
-            "syntax": "前面分詞構句（目的）：hoping to force ...｜主句：worried growers spray heavy pesticides｜後面分詞構句（結果）：locking ... into a vicious circle（鎖進惡性循環）。"
+            "syntax": "前面分詞構句（目的）：hoping to force ...｜主句：worried growers spray heavy pesticides｜後面分詞構句（結果）：locking ... into a vicious circle（鎖進惡性循環）。",
+            "chunks": [
+              {
+                "t": "Moreover,",
+                "r": "conn",
+                "l": "此外"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "hoping to force a bigger yield from tired soil,",
+                "r": "clause",
+                "l": "分詞構句（原因：為了逼出產量）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "worried ",
+                "r": "mod"
+              },
+              {
+                "t": "growers",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "sometimes ",
+                "r": "mod"
+              },
+              {
+                "t": "spray",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " heavy pesticides, ",
+                "r": "plain"
+              },
+              {
+                "t": "locking their land and families into a vicious circle of debt, poor health, and worsening economic conditions.",
+                "r": "clause",
+                "l": "分詞構句（結果：鎖進惡性循環）"
+              }
+            ]
           }
         ],
         [
@@ -3602,25 +4736,207 @@
             "id": "S8",
             "text": "Seeking a fairer solution, organizations such as Fairtrade work to reshape coffee production from the ground up.",
             "zh": "為了尋找更公平的解方，像公平貿易這樣的組織致力於從根本徹底重塑咖啡生產體系。",
-            "syntax": "分詞構句 Seeking a fairer solution（尋求解方）｜主詞 organizations (such as Fairtrade) + 動詞 work to reshape ... from the ground up。"
+            "syntax": "分詞構句 Seeking a fairer solution（尋求解方）｜主詞 organizations (such as Fairtrade) + 動詞 work to reshape ... from the ground up。",
+            "chunks": [
+              {
+                "t": "Seeking a fairer solution,",
+                "r": "clause",
+                "l": "分詞構句（目的：尋求更公平解方）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "organizations",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " such as Fairtrade",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "work",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " to reshape coffee production ",
+                "r": "plain"
+              },
+              {
+                "t": "from the ground up.",
+                "r": "mod"
+              }
+            ]
           },
           {
             "id": "S9",
             "text": "By setting a fair base price, the system helps ensure that member growers receive a steady return of at least that set price on Fairtrade sales whenever the world market price falls below it.",
             "zh": "透過訂定合理的保障底價，這套制度有助於確保每當國際市價跌破這個底價時，成員農夫在公平貿易銷售上仍能獲得至少該底價的穩定收益。",
-            "syntax": "方式 By setting a fair base price｜主句：the system helps ensure + that 子句（農夫拿到至少該底價）+ whenever 時間子句（每當市價跌破它）。"
+            "syntax": "方式 By setting a fair base price｜主句：the system helps ensure + that 子句（農夫拿到至少該底價）+ whenever 時間子句（每當市價跌破它）。",
+            "chunks": [
+              {
+                "t": "By setting a fair base price,",
+                "r": "clause",
+                "l": "By + V-ing（方法：設定合理底價）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "the system",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "helps ensure",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "that member growers receive a steady return of at least that set price on Fairtrade sales",
+                "r": "clause",
+                "l": "that 名詞子句（確保穩定收益）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "whenever the world market price falls below it.",
+                "r": "clause",
+                "l": "whenever 時間子句（每當市價跌破底價）"
+              }
+            ]
           },
           {
             "id": "S10",
             "text": "Extra community funds also benefit whole villages by paying for clean water, safer roads, and other local infrastructure, as well as educational programs that widen children's access to education.",
             "zh": "額外的社區基金也造福整個村莊，用於支應乾淨水源、更安全的道路與其他地方基礎建設，以及擴大孩童受教機會的教育計畫。",
-            "syntax": "主詞 Extra community funds + 動詞 benefit whole villages｜by paying for A, B, and C, as well as D（that 子句修飾教育計畫）。"
+            "syntax": "主詞 Extra community funds + 動詞 benefit whole villages｜by paying for A, B, and C, as well as D（that 子句修飾教育計畫）。",
+            "chunks": [
+              {
+                "t": "Extra community funds",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "also ",
+                "r": "mod"
+              },
+              {
+                "t": "benefit",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " whole villages ",
+                "r": "plain"
+              },
+              {
+                "t": "by paying for clean water, safer roads, and other local infrastructure,",
+                "r": "clause",
+                "l": "by + V-ing（建設基礎設施）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "as well as",
+                "r": "conn",
+                "l": "以及"
+              },
+              {
+                "t": " educational programs ",
+                "r": "plain"
+              },
+              {
+                "t": "that widen children's access to education.",
+                "r": "clause",
+                "l": "that 關係子句（擴大孩子受教機會）"
+              }
+            ]
           },
           {
             "id": "S11",
             "text": "Growers who turn to organic farming further protect their soil and receive higher pay for cleaner beans.",
             "zh": "轉向有機耕作的農夫更能保護土壤，也能因為咖啡豆更純淨而拿到較高報酬。",
-            "syntax": "主詞 Growers (who turn to organic farming) + 兩個並列動詞：protect their soil and receive higher pay。"
+            "syntax": "主詞 Growers (who turn to organic farming) + 兩個並列動詞：protect their soil and receive higher pay。",
+            "chunks": [
+              {
+                "t": "Growers",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "who turn to organic farming",
+                "r": "clause",
+                "l": "who 關係子句（轉向有機耕作）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "further ",
+                "r": "mod"
+              },
+              {
+                "t": "protect",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " their soil ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "receive",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " higher pay ",
+                "r": "plain"
+              },
+              {
+                "t": "for cleaner beans.",
+                "r": "mod"
+              }
+            ]
           }
         ],
         [
@@ -3628,25 +4944,185 @@
             "id": "S12",
             "text": "Fairtrade cannot solve every challenge at once, especially when joining fees are too high for small producers, yet it still changes how we look at daily shopping.",
             "zh": "公平貿易無法一下子解決所有難題，特別是當加入費用對小農而言過高時，但它依然改變了我們看待日常消費的方式。",
-            "syntax": "先讓步點出限制：Fairtrade cannot solve ...（especially when ...）｜轉折 yet｜主主張：it still changes how we look at daily shopping。"
+            "syntax": "先讓步點出限制：Fairtrade cannot solve ...（especially when ...）｜轉折 yet｜主主張：it still changes how we look at daily shopping。",
+            "chunks": [
+              {
+                "t": "Fairtrade",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "cannot solve",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " every challenge ",
+                "r": "plain"
+              },
+              {
+                "t": "at once, ",
+                "r": "mod"
+              },
+              {
+                "t": "especially when joining fees are too high for small producers,",
+                "r": "clause",
+                "l": "條件補充（尤其加盟費過高時）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "yet",
+                "r": "conn",
+                "l": "轉折"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "it",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "still ",
+                "r": "mod"
+              },
+              {
+                "t": "changes",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "how we look at daily shopping.",
+                "r": "clause",
+                "l": "how 名詞子句（我們看待日常消費的方式）"
+              }
+            ]
           },
           {
             "id": "S13",
             "text": "Paying a little more at retail is not just an extra cost, but a practical way to support fairer working conditions and cleaner land.",
             "zh": "在零售端多付一點錢不只是額外開銷，更是支持更公平勞動條件與更潔淨土地的務實做法。",
-            "syntax": "動名詞當主詞 Paying a little more + is not just A, but B（不只是 A，更是 B）。"
+            "syntax": "動名詞當主詞 Paying a little more + is not just A, but B（不只是 A，更是 B）。",
+            "chunks": [
+              {
+                "t": "Paying a little more",
+                "r": "s",
+                "l": "動名詞主詞 S"
+              },
+              {
+                "t": " at retail",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "is",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "not just an extra cost, but a practical way to support fairer working conditions and cleaner land.",
+                "r": "clause",
+                "l": "not just A, but B（不只是多花錢，而是實際支持）"
+              }
+            ]
           },
           {
             "id": "S14",
             "text": "A simple morning choice can help turn struggling survivors of an unfair market into hopeful partners in a healthier situation.",
             "zh": "一個簡單的早晨選擇，就能幫忙把不公平市場裡苦撐的倖存者，轉變為更健康處境中充滿希望的夥伴。",
-            "syntax": "主詞 A simple morning choice + 動詞 can help turn A into B（把 A 轉變成 B）。"
+            "syntax": "主詞 A simple morning choice + 動詞 can help turn A into B（把 A 轉變成 B）。",
+            "chunks": [
+              {
+                "t": "A simple morning choice",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "can help turn",
+                "r": "v",
+                "l": "動詞 V（把 A 變成 B）"
+              },
+              {
+                "t": " struggling survivors ",
+                "r": "plain"
+              },
+              {
+                "t": "of an unfair market ",
+                "r": "mod"
+              },
+              {
+                "t": "into hopeful partners",
+                "r": "clause",
+                "l": "turn A into B（轉變為有希望的夥伴）"
+              },
+              {
+                "t": " in a healthier situation.",
+                "r": "mod"
+              }
+            ]
           },
           {
             "id": "S15",
             "text": "In the end, lasting fairness depends not only on big brands, but on whether everyday drinkers care enough to ask who paid the real price for their cup.",
             "zh": "說到底，長久的公平不只取決於大品牌，更取決於日常喝咖啡的人是否足夠關心、願意去問是誰替這杯咖啡付出了真正的代價。",
-            "syntax": "主詞 lasting fairness + depends not only on A, but on whether 子句（日常消費者是否關心並追問）。"
+            "syntax": "主詞 lasting fairness + depends not only on A, but on whether 子句（日常消費者是否關心並追問）。",
+            "chunks": [
+              {
+                "t": "In the end, ",
+                "r": "mod"
+              },
+              {
+                "t": "lasting fairness",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "depends",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "not only on big brands, but on whether everyday drinkers care enough to ask who paid the real price for their cup.",
+                "r": "clause",
+                "l": "not only...but... + whether/who 名詞子句"
+              }
+            ]
           }
         ]
       ]

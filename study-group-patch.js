@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261218-g1g2-v1';
+  var DATA_VER = '20261219-syntax-ab-v1';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -2054,7 +2054,7 @@
     overlay.id = 'kmz-g1-sent-overlay';
     overlay.setAttribute('role', 'dialog');
     overlay.setAttribute('aria-modal', 'true');
-    overlay.setAttribute('aria-label', '單句中文解析');
+    overlay.setAttribute('aria-label', '單句結構與翻譯');
     overlay.addEventListener('click', function (ev) {
       if (ev.target === overlay) closeG1SentDialog();
     });
@@ -2063,14 +2063,74 @@
     dialog.addEventListener('click', function (ev) { ev.stopPropagation(); });
 
     var head = el('div', 'kmzG1DialogActions');
-    head.appendChild(el('span', 'kmzG1SentDialogTag', '單句翻譯與句構'));
+    head.appendChild(el('span', 'kmzG1SentDialogTag', '單句結構與翻譯'));
     var closeBtn = el('button', 'closeDialog kmzG1CloseBtn', '關閉');
     closeBtn.type = 'button';
     closeBtn.addEventListener('click', closeG1SentDialog);
     head.appendChild(closeBtn);
     dialog.appendChild(head);
 
-    dialog.appendChild(el('p', 'kmzG1SentDialogEn', sentObj.text || ''));
+    var chunks = Array.isArray(sentObj.chunks) && sentObj.chunks.length ? sentObj.chunks : null;
+    if (chunks) {
+      var toolbar = el('div', 'kmzG1SentToolbar');
+      var legend = el('div', 'kmzG1SentLegend');
+      [
+        { cls: 'is-s', label: '主詞' },
+        { cls: 'is-v', label: '動詞' },
+        { cls: 'is-conn', label: '轉折/連接' },
+        { cls: 'is-clause', label: '子句/句型' }
+      ].forEach(function (lg) {
+        var item = el('span', 'kmzG1SentLegendItem');
+        item.appendChild(el('span', 'kmzG1SentLegendDot ' + lg.cls));
+        item.appendChild(document.createTextNode(lg.label));
+        legend.appendChild(item);
+      });
+      toolbar.appendChild(legend);
+
+      var hasMod = chunks.some(function (ch) { return ch && ch.r === 'mod'; });
+      var enBox = el('div', 'kmzG1SentDialogEn isAnnotated');
+      if (hasMod) {
+        var skelBtn = el('button', 'kmzG1SkelToggle', '只看骨幹');
+        skelBtn.type = 'button';
+        skelBtn.setAttribute('aria-pressed', 'false');
+        skelBtn.addEventListener('click', function () {
+          var active = enBox.classList.toggle('isSkeletonOnly');
+          skelBtn.classList.toggle('isActive', active);
+          skelBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          skelBtn.textContent = active ? '顯示完整句' : '只看骨幹';
+        });
+        toolbar.appendChild(skelBtn);
+      }
+      dialog.appendChild(toolbar);
+
+      chunks.forEach(function (ch) {
+        if (!ch || !ch.t) return;
+        var role = ch.r || 'plain';
+        if (role === 'plain') {
+          enBox.appendChild(document.createTextNode(ch.t));
+        } else if (role === 'mod') {
+          var modSpan = el('span', 'kmzG1ChunkMod', ch.t);
+          enBox.appendChild(modSpan);
+        } else if (role === 'clause' || ch.t.length > 28) {
+          var clWrap = el('span', 'kmzG1InlineClause is-' + role);
+          if (ch.l) {
+            clWrap.appendChild(el('span', 'kmzG1InlineTag is-' + role, ch.l));
+          }
+          clWrap.appendChild(el('span', 'kmzG1InlineText is-' + role, ch.t));
+          enBox.appendChild(clWrap);
+        } else {
+          var chip = el('span', 'kmzG1RubyChip');
+          if (ch.l) {
+            chip.appendChild(el('span', 'kmzG1RubyTag is-' + role, ch.l));
+          }
+          chip.appendChild(el('span', 'kmzG1Chunk is-' + role, ch.t));
+          enBox.appendChild(chip);
+        }
+      });
+      dialog.appendChild(enBox);
+    } else {
+      dialog.appendChild(el('p', 'kmzG1SentDialogEn', sentObj.text || ''));
+    }
 
     if (sentObj.zh) {
       var zhWrap = el('div', 'kmzG1SentDialogBlock');
@@ -2078,7 +2138,7 @@
       zhWrap.appendChild(el('p', 'kmzG1SentDialogZh', sentObj.zh));
       dialog.appendChild(zhWrap);
     }
-    if (sentObj.syntax) {
+    if (!chunks && sentObj.syntax) {
       var synWrap = el('div', 'kmzG1SentDialogBlock isSyntax');
       synWrap.appendChild(el('div', 'kmzG1SentDialogLabel', '句子骨架切塊'));
       synWrap.appendChild(el('p', 'kmzG1SentDialogSyn', sentObj.syntax));
@@ -6183,9 +6243,41 @@
     '.kmzG1SentZhBtn{display:inline-flex;align-items:center;justify-content:center;margin-left:4px;min-height:0!important;height:20px;padding:0 5px!important;border-radius:4px!important;border:1px solid rgba(148,163,184,.45)!important;background:rgba(30,41,59,.8)!important;color:#93c5fd!important;font:inherit;font-size:11px!important;font-weight:800!important;line-height:1!important;vertical-align:2px;cursor:pointer;box-shadow:none!important}',
     '.kmzG1SentZhBtn:hover{border-color:#7dd3fc!important;color:#e0f2fe!important;background:rgba(56,189,248,.22)!important}',
     '.kmzG1SentOverlay{z-index:10060!important}',
-    '.kmzG1SentDialog{width:min(620px,100%)!important;padding:16px 18px!important;gap:10px!important}',
+    '.kmzG1SentDialog{width:min(660px,100%)!important;max-height:86dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:15px 16px!important;gap:10px!important}',
     '.kmzG1SentDialogTag{margin-right:auto;font-size:13px;font-weight:800;color:var(--teal,#7dd3fc)}',
-    '.kmzG1SentDialogEn{margin:0;font-size:16px;line-height:1.65;color:var(--ink,#f4f7ff);font-weight:600;padding:8px 10px;border-radius:8px;background:rgba(15,23,42,.55);border:1px solid var(--line,#4a6085)}',
+    '.kmzG1SentToolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}',
+    '.kmzG1SentLegend{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:12px;font-weight:700;color:#cbd5e1}',
+    '.kmzG1SentLegendItem{display:inline-flex;align-items:center;gap:4px}',
+    '.kmzG1SentLegendDot{display:inline-block;width:9px;height:9px;border-radius:2px}',
+    '.kmzG1SentLegendDot.is-s{background:#38bdf8}',
+    '.kmzG1SentLegendDot.is-v{background:#fbbf24}',
+    '.kmzG1SentLegendDot.is-conn{background:#f472b6;border-radius:999px}',
+    '.kmzG1SentLegendDot.is-clause{background:rgba(52,211,153,.3);border:1.5px dashed #34d399}',
+    '.kmzG1SkelToggle{min-height:0!important;padding:4px 11px!important;border-radius:999px!important;border:1px solid rgba(125,211,252,.55)!important;background:rgba(30,41,59,.85)!important;color:#bae6fd!important;font:inherit;font-size:12px!important;font-weight:800!important;line-height:1.3!important;cursor:pointer;box-shadow:none!important;-webkit-tap-highlight-color:transparent}',
+    '.kmzG1SkelToggle:hover,.kmzG1SkelToggle:focus{border-color:#7dd3fc!important;background:rgba(56,189,248,.18)!important;color:#f0f9ff!important;outline:none!important}',
+    '.kmzG1SkelToggle.isActive,.kmzG1SkelToggle.isActive:hover,.kmzG1SkelToggle.isActive:focus{border-color:#fbbf24!important;background:rgba(251,191,36,.22)!important;color:#fef3c7!important}',
+    '.kmzG1SentDialogEn{margin:0;font-size:16px;line-height:1.65;color:var(--ink,#f4f7ff);font-weight:600;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,.62);border:1px solid var(--line,#4a6085)}',
+    '.kmzG1SentDialogEn.isAnnotated{font-size:16px;line-height:2.25;font-weight:500;word-break:normal;overflow-wrap:break-word}',
+    '.kmzG1ChunkMod{color:#cbd5e1;transition:opacity .2s ease}',
+    '.kmzG1SentDialogEn.isSkeletonOnly .kmzG1ChunkMod{opacity:.2}',
+    '.kmzG1RubyChip{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:bottom;line-height:1.25;margin:2px 1px}',
+    '.kmzG1RubyTag{font-size:11px;font-weight:800;line-height:1.15;margin-bottom:2px;white-space:nowrap;letter-spacing:.01em}',
+    '.kmzG1RubyTag.is-s{color:#7dd3fc}',
+    '.kmzG1RubyTag.is-v{color:#fcd34d}',
+    '.kmzG1RubyTag.is-conn{color:#f9a8d4}',
+    '.kmzG1Chunk{font-weight:700;border-radius:4px;padding:1px 4px;line-height:1.35}',
+    '.kmzG1Chunk.is-s{color:#e0f2fe;background:rgba(56,189,248,.18);border-bottom:2px solid #38bdf8}',
+    '.kmzG1Chunk.is-v{color:#fef3c7;background:rgba(245,158,11,.18);border-bottom:2px solid #fbbf24}',
+    '.kmzG1Chunk.is-conn{color:#fce7f3;background:rgba(244,114,182,.2);border:1px solid rgba(244,114,182,.65);border-radius:999px;padding:0 7px}',
+    '.kmzG1InlineClause{display:inline}',
+    '.kmzG1InlineTag{display:inline-block;font-size:11px;font-weight:800;line-height:1.25;padding:1px 6px;margin-right:4px;border-radius:4px;vertical-align:1px}',
+    '.kmzG1InlineTag.is-clause{color:#052e16;background:#34d399}',
+    '.kmzG1InlineTag.is-s{color:#082f49;background:#38bdf8}',
+    '.kmzG1InlineTag.is-v{color:#451a03;background:#fbbf24}',
+    '.kmzG1InlineText{border-radius:4px;padding:1px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}',
+    '.kmzG1InlineText.is-clause{color:#ecfdf5;background:rgba(52,211,153,.14);border-bottom:1.5px dashed rgba(52,211,153,.8)}',
+    '.kmzG1InlineText.is-s{color:#e0f2fe;background:rgba(56,189,248,.18);border-bottom:2px solid #38bdf8;font-weight:700}',
+    '.kmzG1InlineText.is-v{color:#fef3c7;background:rgba(245,158,11,.18);border-bottom:2px solid #fbbf24;font-weight:700}',
     '.kmzG1SentDialogBlock{display:grid;gap:4px;padding:8px 10px;border-radius:8px;background:rgba(30,41,59,.55);border-left:3px solid #7dd3fc}',
     '.kmzG1SentDialogBlock.isSyntax{border-left-color:#fbbf24}',
     '.kmzG1SentDialogLabel{font-size:12px;font-weight:800;color:var(--muted,#94a3b8)}',

@@ -1911,19 +1911,163 @@
             "id": "S1",
             "text": "When a severe pandemic sweeps across the globe, modern citizens often feel that they are living through a completely new crisis.",
             "zh": "當一場嚴重的全球大流行席捲世界時，現代公民常會覺得自己正在經歷一場前所未見的危機。",
-            "syntax": "時間子句 When a severe pandemic sweeps ...｜主句：modern citizens（主詞）feel + that 名詞子句（覺得自己正經歷全新危機）。"
+            "syntax": "時間子句 When a severe pandemic sweeps ...｜主句：modern citizens（主詞）feel + that 名詞子句（覺得自己正經歷全新危機）。",
+            "chunks": [
+              {
+                "t": "When",
+                "r": "conn",
+                "l": "當…時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "a severe pandemic",
+                "r": "s",
+                "l": "時間主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "sweeps",
+                "r": "v",
+                "l": "時間動詞"
+              },
+              {
+                "t": " across the globe,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "modern citizens",
+                "r": "s",
+                "l": "主要主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "often ",
+                "r": "mod"
+              },
+              {
+                "t": "feel",
+                "r": "v",
+                "l": "主要動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "that they are living through a completely new crisis.",
+                "r": "clause",
+                "l": "that 名詞子句（認為正經歷全新危機）"
+              }
+            ]
           },
           {
             "id": "S2",
             "text": "Yet any historian who studies medieval records quickly spots a striking parallel between the Black Death of the fourteenth century and global health scares today.",
             "zh": "然而，任何研究中世紀史料的歷史學家，很快就能在十四世紀的黑死病與今日全球健康恐慌之間，看出驚人的相似處。",
-            "syntax": "轉折 Yet｜主詞 any historian (who studies medieval records) + 動詞 spots（發現）+ a striking parallel between A and B。"
+            "syntax": "轉折 Yet｜主詞 any historian (who studies medieval records) + 動詞 spots（發現）+ a striking parallel between A and B。",
+            "chunks": [
+              {
+                "t": "Yet",
+                "r": "conn",
+                "l": "轉折（然而）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "any historian",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "who studies medieval records",
+                "r": "clause",
+                "l": "who 關係子句（研究中古紀錄）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "quickly ",
+                "r": "mod"
+              },
+              {
+                "t": "spots",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "striking ",
+                "r": "mod"
+              },
+              {
+                "t": "parallel ",
+                "r": "plain"
+              },
+              {
+                "t": "between the Black Death of the fourteenth century and global health scares today.",
+                "r": "clause",
+                "l": "between A and B（古今兩者相似點）"
+              }
+            ]
           },
           {
             "id": "S3",
             "text": "In both periods, fear and confusion traveled even faster than the infectious illness itself.",
             "zh": "在這兩個時期裡，恐懼與混亂傳播得甚至比傳染病本身還要快。",
-            "syntax": "主詞 fear and confusion + 動詞 traveled even faster than + the infectious illness itself（比較級修飾副詞 faster）。"
+            "syntax": "主詞 fear and confusion + 動詞 traveled even faster than + the infectious illness itself（比較級修飾副詞 faster）。",
+            "chunks": [
+              {
+                "t": "In both periods, ",
+                "r": "mod"
+              },
+              {
+                "t": "fear and confusion",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "traveled",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "even faster than the infectious illness itself.",
+                "r": "clause",
+                "l": "比較級（跑得比傳染病還快）"
+              }
+            ]
           }
         ],
         [
@@ -1931,31 +2075,266 @@
             "id": "S4",
             "text": "During medieval outbreaks, ordinary people had no medical knowledge of how a tiny flea could transmit a fatal disease and infect an entire town within weeks.",
             "zh": "中世紀疫情爆發期間，一般民眾完全沒有醫學知識，不知道一隻微小的跳蚤怎麼能在幾週內傳播致命疾病並感染整座城鎮。",
-            "syntax": "主句：ordinary people had no medical knowledge of + how 名詞子句（a tiny flea could transmit ... and infect ...）。"
+            "syntax": "主句：ordinary people had no medical knowledge of + how 名詞子句（a tiny flea could transmit ... and infect ...）。",
+            "chunks": [
+              {
+                "t": "During medieval outbreaks, ",
+                "r": "mod"
+              },
+              {
+                "t": "ordinary people",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "had",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " no medical knowledge of ",
+                "r": "plain"
+              },
+              {
+                "t": "how a tiny flea could transmit a fatal disease and infect an entire town within weeks.",
+                "r": "clause",
+                "l": "how 名詞子句（跳蚤如何傳播致命疾病）"
+              }
+            ]
           },
           {
             "id": "S5",
             "text": "Feverish patients lay on wet pillows with sharp pain in every organ, while wild rumors continued to confuse terrified families.",
             "zh": "發燒的病患躺在潮濕枕頭上，每個器官都劇痛難耐，同時荒誕謠言不斷讓飽受驚嚇的家庭陷入混亂。",
-            "syntax": "前半句：Feverish patients lay ... with sharp pain｜對比／同時 while｜後半句：wild rumors continued to confuse terrified families。"
+            "syntax": "前半句：Feverish patients lay ... with sharp pain｜對比／同時 while｜後半句：wild rumors continued to confuse terrified families。",
+            "chunks": [
+              {
+                "t": "Feverish ",
+                "r": "mod"
+              },
+              {
+                "t": "patients",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "lay",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " on wet pillows with sharp pain in every organ,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "while",
+                "r": "conn",
+                "l": "同時對比"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "wild ",
+                "r": "mod"
+              },
+              {
+                "t": "rumors",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "continued to confuse",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "terrified ",
+                "r": "mod"
+              },
+              {
+                "t": "families.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S6",
             "text": "Many people picture medieval doctors in a peculiar coat with a long bird beak filled with dried plants, yet that sinister look actually belonged to later European outbreaks centuries after the fourteenth-century Black Death.",
             "zh": "許多人常想像中世紀醫師穿著奇特長袍、戴著塞滿乾燥植物的長鳥嘴面具，但那副陰森造型其實屬於十四世紀黑死病數百年後的較晚期歐洲疫情。",
-            "syntax": "前半句：Many people picture A in B（想像某人穿著某裝扮）｜轉折 yet｜後半句：that sinister look belonged to later outbreaks（糾正時代迷思）。"
+            "syntax": "前半句：Many people picture A in B（想像某人穿著某裝扮）｜轉折 yet｜後半句：that sinister look belonged to later outbreaks（糾正時代迷思）。",
+            "chunks": [
+              {
+                "t": "Many people",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "picture",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " medieval doctors ",
+                "r": "plain"
+              },
+              {
+                "t": "in a peculiar coat with a long bird beak filled with dried plants,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "yet",
+                "r": "conn",
+                "l": "轉折（關鍵澄清）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "that sinister look",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "actually ",
+                "r": "mod"
+              },
+              {
+                "t": "belonged to",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " later European outbreaks ",
+                "r": "plain"
+              },
+              {
+                "t": "centuries after the fourteenth-century Black Death.",
+                "r": "mod"
+              }
+            ]
           },
           {
             "id": "S7",
             "text": "Worn to combat the invisible danger, the strange mask often seemed to terrify rather than comfort the ill.",
             "zh": "這款原本為了對抗無形危險而戴上的怪異面具，往往沒能安撫病人，反而讓他們更恐懼。",
-            "syntax": "過去分詞構句（被動）：Worn to combat ...（被戴來對抗……）｜主句：the strange mask seemed to terrify rather than comfort the ill（寧可說是嚇壞而非安撫）。"
+            "syntax": "過去分詞構句（被動）：Worn to combat ...（被戴來對抗……）｜主句：the strange mask seemed to terrify rather than comfort the ill（寧可說是嚇壞而非安撫）。",
+            "chunks": [
+              {
+                "t": "Worn to combat the invisible danger,",
+                "r": "clause",
+                "l": "過去分詞構句（被動：被戴上用來對抗威脅）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "the strange mask",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "often ",
+                "r": "mod"
+              },
+              {
+                "t": "seemed to terrify",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "rather than",
+                "r": "conn",
+                "l": "而非"
+              },
+              {
+                "t": " comfort the ill.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S8",
             "text": "Meanwhile, city leaders set drastic rules: harbors blocked arriving ships, streets emptied after dark, and local trade began to collapse.",
             "zh": "與此同時，城市領袖頒布嚴厲禁令：港口封鎖入港船隻、天黑後街道空無一人、地方貿易也開始崩潰。",
-            "syntax": "冒號前總說：city leaders set drastic rules｜冒號後三個並列子句具體舉例：harbors blocked ...、streets emptied ...、and local trade began to collapse。"
+            "syntax": "冒號前總說：city leaders set drastic rules｜冒號後三個並列子句具體舉例：harbors blocked ...、streets emptied ...、and local trade began to collapse。",
+            "chunks": [
+              {
+                "t": "Meanwhile,",
+                "r": "conn",
+                "l": "與此同時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "city leaders",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "set",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " drastic rules: ",
+                "r": "plain"
+              },
+              {
+                "t": "harbors blocked arriving ships, streets emptied after dark, and local trade began to collapse.",
+                "r": "clause",
+                "l": "冒號後三個並列子句（具體說明嚴厲管制）"
+              }
+            ]
           }
         ],
         [
@@ -1963,19 +2342,180 @@
             "id": "S9",
             "text": "Human reactions to such a historic shock also followed a familiar social phenomenon.",
             "zh": "人類面對這場歷史性衝擊的反應，也呈現出熟悉的社會現象。",
-            "syntax": "主詞 Human reactions (to such a historic shock) + 動詞 followed + 受詞 a familiar social phenomenon（本段主題句）。"
+            "syntax": "主詞 Human reactions (to such a historic shock) + 動詞 followed + 受詞 a familiar social phenomenon（本段主題句）。",
+            "chunks": [
+              {
+                "t": "Human reactions",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " to such a historic shock",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "also ",
+                "r": "mod"
+              },
+              {
+                "t": "followed",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "familiar ",
+                "r": "mod"
+              },
+              {
+                "t": "social phenomenon.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S10",
             "text": "Some people ran away into the countryside to save themselves; others searched for spiritual comfort in faith and quiet prayer; still others remained faithful to their neighbors, bringing food and water to locked doors.",
             "zh": "有些人逃往鄉間自保；另一些人在信仰與靜默祈禱中尋求心靈慰藉；還有些人始終忠誠守望鄰里，把食物和水送到緊閉的門前。",
-            "syntax": "三組並列對照句型：Some people ... ; others ... ; still others ...（＋分詞構句 bringing food and water 表伴隨善行）。"
+            "syntax": "三組並列對照句型：Some people ... ; others ... ; still others ...（＋分詞構句 bringing food and water 表伴隨善行）。",
+            "chunks": [
+              {
+                "t": "Some people",
+                "r": "s",
+                "l": "第一類人"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "ran away",
+                "r": "v",
+                "l": "動詞"
+              },
+              {
+                "t": " into the countryside to save themselves;",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "others",
+                "r": "s",
+                "l": "第二類人"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "searched for",
+                "r": "v",
+                "l": "動詞"
+              },
+              {
+                "t": " spiritual comfort ",
+                "r": "plain"
+              },
+              {
+                "t": "in faith and quiet prayer;",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "still others",
+                "r": "s",
+                "l": "第三類人"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "remained faithful",
+                "r": "v",
+                "l": "動詞"
+              },
+              {
+                "t": " to their neighbors, ",
+                "r": "plain"
+              },
+              {
+                "t": "bringing food and water to locked doors.",
+                "r": "clause",
+                "l": "分詞構句（伴隨動作：送物資到門外）"
+              }
+            ]
           },
           {
             "id": "S11",
             "text": "Even when medicines failed to fight off the infection, towns worked hard to retain their spirit and hold together.",
             "zh": "即使藥物無法擊退感染，城鎮居民仍努力保有凝聚力、彼此扶持撐住。",
-            "syntax": "讓步子句 Even when medicines failed to ...｜主句：towns worked hard to retain ... and hold together。"
+            "syntax": "讓步子句 Even when medicines failed to ...｜主句：towns worked hard to retain ... and hold together。",
+            "chunks": [
+              {
+                "t": "Even when",
+                "r": "conn",
+                "l": "即使當…時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "medicines",
+                "r": "s",
+                "l": "讓步主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "failed to fight off",
+                "r": "v",
+                "l": "讓步動詞"
+              },
+              {
+                "t": " the infection, ",
+                "r": "plain"
+              },
+              {
+                "t": "towns",
+                "r": "s",
+                "l": "主要主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "worked hard",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "to retain their spirit and hold together.",
+                "r": "clause",
+                "l": "不定詞（目的：保持信念並團結）"
+              }
+            ]
           }
         ],
         [
@@ -1983,25 +2523,228 @@
             "id": "S12",
             "text": "Today, humanity stands on far firmer ground.",
             "zh": "如今，人類已站在穩固得多的基礎上。",
-            "syntax": "時間副詞 Today｜主詞 humanity + 動詞 stands on far firmer ground（far 修飾比較級 firmer，表「穩固得多」）。"
+            "syntax": "時間副詞 Today｜主詞 humanity + 動詞 stands on far firmer ground（far 修飾比較級 firmer，表「穩固得多」）。",
+            "chunks": [
+              {
+                "t": "Today, ",
+                "r": "mod"
+              },
+              {
+                "t": "humanity",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "stands",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " on ",
+                "r": "plain"
+              },
+              {
+                "t": "far firmer ",
+                "r": "mod"
+              },
+              {
+                "t": "ground.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S13",
             "text": "Global health organizations share open data quickly so doctors everywhere can catch up on new patterns of transmission and treat an infection before it turns fatal.",
             "zh": "全球衛生組織迅速分享公開數據，讓世界各地的醫師能掌握最新傳播模式，並在感染演變致命前及時治療。",
-            "syntax": "主句：Global health organizations share open data quickly｜結果／目的 so：doctors can catch up on ... and treat ... before it turns fatal。"
+            "syntax": "主句：Global health organizations share open data quickly｜結果／目的 so：doctors can catch up on ... and treat ... before it turns fatal。",
+            "chunks": [
+              {
+                "t": "Global health organizations",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "share",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " open data ",
+                "r": "plain"
+              },
+              {
+                "t": "quickly ",
+                "r": "mod"
+              },
+              {
+                "t": "so",
+                "r": "conn",
+                "l": "以便（目的）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "doctors",
+                "r": "s",
+                "l": "後半主詞"
+              },
+              {
+                "t": " everywhere",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "can catch up on",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " new patterns of transmission ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "treat",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " an infection ",
+                "r": "plain"
+              },
+              {
+                "t": "before it turns fatal.",
+                "r": "clause",
+                "l": "before 時間子句（趁它還沒致命前）"
+              }
+            ]
           },
           {
             "id": "S14",
             "text": "Instead of burning objects out of blind fear, scientists study the exact cause of illness, build safer tools, and empower people to respond with calm confidence.",
             "zh": "科學家不再出於盲目恐懼去焚燒物品，而是研究確切病因、打造更安全的工具，並讓人們有能力以冷靜的信心因應。",
-            "syntax": "對比片語 Instead of burning ...｜主詞 scientists + 三個並列動詞：study ...、build ...、and empower people to respond ...。"
+            "syntax": "對比片語 Instead of burning ...｜主詞 scientists + 三個並列動詞：study ...、build ...、and empower people to respond ...。",
+            "chunks": [
+              {
+                "t": "Instead of burning objects out of blind fear,",
+                "r": "clause",
+                "l": "對比片語（不再出於盲目恐懼）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "scientists",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "study",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " the exact cause ",
+                "r": "plain"
+              },
+              {
+                "t": "of illness,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "build",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " safer tools, ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "empower",
+                "r": "v",
+                "l": "動詞 V3"
+              },
+              {
+                "t": " people to respond ",
+                "r": "plain"
+              },
+              {
+                "t": "with calm confidence.",
+                "r": "mod"
+              }
+            ]
           },
           {
             "id": "S15",
             "text": "Looking back at historical records reminds us that while pandemics may return, shared knowledge and steady courage remain our strongest defense.",
             "zh": "回顧歷史紀錄提醒我們：雖然大流行可能捲土重來，但共享知識與沉著勇氣始終是我們最強大的防線。",
-            "syntax": "動名詞當主詞：Looking back at historical records + 動詞 reminds us + that 子句（while 讓步子句 + shared knowledge and steady courage remain ...）。"
+            "syntax": "動名詞當主詞：Looking back at historical records + 動詞 reminds us + that 子句（while 讓步子句 + shared knowledge and steady courage remain ...）。",
+            "chunks": [
+              {
+                "t": "Looking back at historical records",
+                "r": "s",
+                "l": "動名詞主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "reminds",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " us ",
+                "r": "plain"
+              },
+              {
+                "t": "that while pandemics may return, shared knowledge and steady courage remain our strongest defense.",
+                "r": "clause",
+                "l": "that 名詞子句（內含 while 雖然轉折）"
+              }
+            ]
           }
         ]
       ]
@@ -3854,25 +4597,260 @@
             "id": "S1",
             "text": "Almost anyone who starts a new workout routine knows the surprise of waking up the next morning with legs too stiff to climb the stairs.",
             "zh": "幾乎任何剛開始新運動計畫的人，都體會過隔天早上醒來雙腿僵硬到爬不動樓梯的驚訝。",
-            "syntax": "主詞 Almost anyone (who starts a new workout routine) + 動詞 knows the surprise｜too stiff to climb（太僵硬以致於爬不動）。"
+            "syntax": "主詞 Almost anyone (who starts a new workout routine) + 動詞 knows the surprise｜too stiff to climb（太僵硬以致於爬不動）。",
+            "chunks": [
+              {
+                "t": "Almost anyone",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "who starts a new workout routine",
+                "r": "clause",
+                "l": "who 關係子句（開始新運動習慣）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "knows",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " the surprise ",
+                "r": "plain"
+              },
+              {
+                "t": "of waking up the next morning ",
+                "r": "mod"
+              },
+              {
+                "t": "with legs too stiff to climb the stairs.",
+                "r": "clause",
+                "l": "too...to...（僵硬到爬不動樓梯）"
+              }
+            ]
           },
           {
             "id": "S2",
             "text": "This familiar ache is called delayed onset muscle soreness, and it often follows unfamiliar or heavy exercise, peaking one to two days later.",
             "zh": "這種熟悉的痠痛稱為延遲性肌肉痠痛，常出現在不熟悉或高強度的運動之後，並在一到兩天後達到高峰。",
-            "syntax": "兩個並列子句：This ache is called ... and it often follows ...｜分詞構句 peaking one to two days later（補充說明高峰時間）。"
+            "syntax": "兩個並列子句：This ache is called ... and it often follows ...｜分詞構句 peaking one to two days later（補充說明高峰時間）。",
+            "chunks": [
+              {
+                "t": "This familiar ache",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "is called",
+                "r": "v",
+                "l": "被動動詞 V"
+              },
+              {
+                "t": " delayed onset muscle soreness, ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "it",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "often ",
+                "r": "mod"
+              },
+              {
+                "t": "follows",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "unfamiliar or heavy ",
+                "r": "mod"
+              },
+              {
+                "t": "exercise, ",
+                "r": "plain"
+              },
+              {
+                "t": "peaking one to two days later.",
+                "r": "clause",
+                "l": "分詞構句（補充：一兩天後達高峰）"
+              }
+            ]
           },
           {
             "id": "S3",
             "text": "Many beginners worry that the discomfort means they have hurt themselves, yet sports science offers a calmer view.",
             "zh": "許多新手擔心這種不適代表自己受傷了，但運動科學提供了更冷靜客觀的觀點。",
-            "syntax": "Many beginners worry + that 子句（擔心不適代表受傷）｜轉折 yet｜sports science offers a calmer view。"
+            "syntax": "Many beginners worry + that 子句（擔心不適代表受傷）｜轉折 yet｜sports science offers a calmer view。",
+            "chunks": [
+              {
+                "t": "Many beginners",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "worry",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "that the discomfort means they have hurt themselves,",
+                "r": "clause",
+                "l": "that 名詞子句（擔心自己受傷了）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "yet",
+                "r": "conn",
+                "l": "轉折"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "sports science",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "offers",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "calmer ",
+                "r": "mod"
+              },
+              {
+                "t": "view.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S4",
             "text": "Usually, this dull soreness stems from normal stress in muscle tissue as your body adapts to new demands, though soreness alone cannot show whether a real tear has happened.",
             "zh": "通常，這種隱隱的痠痛源自於身體適應新負荷時肌肉組織承受的正常壓力，不過單靠痠痛本身無法判斷肌肉是否真的撕裂。",
-            "syntax": "主句：this dull soreness stems from normal stress｜時間 as ...｜讓步 though：soreness alone cannot show whether ...（無法單靠它判斷是否真的撕裂）。"
+            "syntax": "主句：this dull soreness stems from normal stress｜時間 as ...｜讓步 though：soreness alone cannot show whether ...（無法單靠它判斷是否真的撕裂）。",
+            "chunks": [
+              {
+                "t": "Usually, ",
+                "r": "mod"
+              },
+              {
+                "t": "this dull soreness",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "stems from",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " normal stress ",
+                "r": "plain"
+              },
+              {
+                "t": "in muscle tissue ",
+                "r": "mod"
+              },
+              {
+                "t": "as your body adapts to new demands,",
+                "r": "clause",
+                "l": "as 時間／原因子句（當身體適應新強度）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "though",
+                "r": "conn",
+                "l": "雖然（謹慎補充）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "soreness alone",
+                "r": "s",
+                "l": "讓步主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "cannot show",
+                "r": "v",
+                "l": "讓步動詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "whether a real tear has happened.",
+                "r": "clause",
+                "l": "whether 名詞子句（是否真的拉傷）"
+              }
+            ]
           }
         ],
         [
@@ -3880,25 +4858,257 @@
             "id": "S5",
             "text": "Still, knowing the difference between normal soreness and a real injury is vital.",
             "zh": "儘管如此，分清楚正常痠痛與真正受傷之間的差別至關重要。",
-            "syntax": "動名詞當主詞：knowing the difference (between A and B) + 單數動詞 is vital。"
+            "syntax": "動名詞當主詞：knowing the difference (between A and B) + 單數動詞 is vital。",
+            "chunks": [
+              {
+                "t": "Still,",
+                "r": "conn",
+                "l": "然而"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "knowing the difference",
+                "r": "s",
+                "l": "動名詞主詞 S"
+              },
+              {
+                "t": " between normal soreness and a real injury",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "is",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " vital.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S6",
             "text": "If sudden, sharp pain strikes a joint or an ankle begins to swell, stop exercising right away and see a doctor; pushing through pain can worsen the damage and result in weeks away from training.",
             "zh": "如果關節突然劇痛或腳踝開始腫脹，請立刻停止運動並就醫；硬撐著痛繼續練只會讓傷勢惡化，導致好幾週無法訓練。",
-            "syntax": "條件句 If ... + 祈使句 stop ... and see a doctor｜分號後解釋後果：pushing through pain（動名詞主詞）can worsen ... and result in ...。"
+            "syntax": "條件句 If ... + 祈使句 stop ... and see a doctor｜分號後解釋後果：pushing through pain（動名詞主詞）can worsen ... and result in ...。",
+            "chunks": [
+              {
+                "t": "If",
+                "r": "conn",
+                "l": "如果（條件）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "sudden, sharp pain",
+                "r": "s",
+                "l": "條件主詞 1"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "strikes",
+                "r": "v",
+                "l": "動詞"
+              },
+              {
+                "t": " a joint ",
+                "r": "plain"
+              },
+              {
+                "t": "or",
+                "r": "conn",
+                "l": "或者"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "an ankle",
+                "r": "s",
+                "l": "條件主詞 2"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "begins to swell",
+                "r": "v",
+                "l": "動詞"
+              },
+              {
+                "t": ", ",
+                "r": "plain"
+              },
+              {
+                "t": "stop",
+                "r": "v",
+                "l": "祈使動詞 1"
+              },
+              {
+                "t": " exercising right away ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "see",
+                "r": "v",
+                "l": "祈使動詞 2"
+              },
+              {
+                "t": " a doctor; ",
+                "r": "plain"
+              },
+              {
+                "t": "pushing through pain",
+                "r": "s",
+                "l": "分號後動名詞主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "can worsen",
+                "r": "v",
+                "l": "動詞 V1"
+              },
+              {
+                "t": " the damage ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "result in",
+                "r": "v",
+                "l": "動詞 V2"
+              },
+              {
+                "t": " weeks away from training.",
+                "r": "plain"
+              }
+            ]
           },
           {
             "id": "S7",
             "text": "Instead of treating a possible injury yourself, ask for medical advice before using a bandage for light compression or raising the hurt area for elevation.",
             "zh": "與其自行處理疑似傷勢，在使用繃帶輕度加壓或墊高受傷部位之前，應先徵詢醫療建議。",
-            "syntax": "Instead of V-ing｜主句祈使句：ask for medical advice｜before + 兩個並列 V-ing（using ... or raising ...）。"
+            "syntax": "Instead of V-ing｜主句祈使句：ask for medical advice｜before + 兩個並列 V-ing（using ... or raising ...）。",
+            "chunks": [
+              {
+                "t": "Instead of treating a possible injury yourself,",
+                "r": "clause",
+                "l": "對比片語（別自己亂處理疑似傷害）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "ask for",
+                "r": "v",
+                "l": "祈使動詞 V"
+              },
+              {
+                "t": " medical advice ",
+                "r": "plain"
+              },
+              {
+                "t": "before using a bandage for light compression or raising the hurt area for elevation.",
+                "r": "clause",
+                "l": "before + V-ing（先問醫師再加壓或抬高）"
+              }
+            ]
           },
           {
             "id": "S8",
             "text": "When a doctor suggests rest and a wrap to compress light swelling gently—never tightly enough to block blood flow—proper care helps the body heal safely.",
             "zh": "當醫師建議休息並以繃帶輕柔加壓消腫時——切記絕不能纏緊到阻斷血流——適當的照護就能幫助身體安全復原。",
-            "syntax": "時間子句 When a doctor suggests ...（破折號內補充提醒：絕不可緊到阻斷血流）｜主句：proper care helps the body heal safely。"
+            "syntax": "時間子句 When a doctor suggests ...（破折號內補充提醒：絕不可緊到阻斷血流）｜主句：proper care helps the body heal safely。",
+            "chunks": [
+              {
+                "t": "When",
+                "r": "conn",
+                "l": "當…時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "a doctor",
+                "r": "s",
+                "l": "時間主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "suggests",
+                "r": "v",
+                "l": "時間動詞"
+              },
+              {
+                "t": " rest and a wrap ",
+                "r": "plain"
+              },
+              {
+                "t": "to compress light swelling gently—never tightly enough to block blood flow—",
+                "r": "mod"
+              },
+              {
+                "t": "proper care",
+                "r": "s",
+                "l": "主要主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "helps",
+                "r": "v",
+                "l": "主要動詞 V"
+              },
+              {
+                "t": " the body heal ",
+                "r": "plain"
+              },
+              {
+                "t": "safely.",
+                "r": "mod"
+              }
+            ]
           }
         ],
         [
@@ -3906,25 +5116,196 @@
             "id": "S9",
             "text": "When athletes prepare for hard competition, they look for safe ways to shorten recovery time and relieve tightness.",
             "zh": "運動員備戰艱苦賽事時，都會尋找安全的方法來縮短恢復時間並緩解緊繃感。",
-            "syntax": "When athletes prepare ...｜主句：they look for safe ways to shorten ... and relieve ...（不定詞修飾 ways）。"
+            "syntax": "When athletes prepare ...｜主句：they look for safe ways to shorten ... and relieve ...（不定詞修飾 ways）。",
+            "chunks": [
+              {
+                "t": "When",
+                "r": "conn",
+                "l": "當…時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "athletes",
+                "r": "s",
+                "l": "時間主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "prepare",
+                "r": "v",
+                "l": "時間動詞"
+              },
+              {
+                "t": " for hard competition,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "they",
+                "r": "s",
+                "l": "主要主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "look for",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " safe ways ",
+                "r": "plain"
+              },
+              {
+                "t": "to shorten recovery time and relieve tightness.",
+                "r": "clause",
+                "l": "不定詞（修飾 ways：縮短恢復、舒緩緊繃）"
+              }
+            ]
           },
           {
             "id": "S10",
             "text": "Beyond Western methods like ice baths and light stretching, ancient Eastern practices have drawn wide attention on the global stage.",
             "zh": "除了冰浴和輕度伸展等西方做法外，古老的東方療法也在國際舞台上備受矚目。",
-            "syntax": "介系詞片語 Beyond Western methods ...（除了西方方法之外）｜主句：ancient Eastern practices have drawn wide attention。"
+            "syntax": "介系詞片語 Beyond Western methods ...（除了西方方法之外）｜主句：ancient Eastern practices have drawn wide attention。",
+            "chunks": [
+              {
+                "t": "Beyond Western methods",
+                "r": "clause",
+                "l": "介系詞片語（除了西方療法之外）"
+              },
+              {
+                "t": " like ice baths and light stretching,",
+                "r": "mod"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "ancient Eastern practices",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "have drawn",
+                "r": "v",
+                "l": "完成式動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "wide ",
+                "r": "mod"
+              },
+              {
+                "t": "attention ",
+                "r": "plain"
+              },
+              {
+                "t": "on the global stage.",
+                "r": "mod"
+              }
+            ]
           },
           {
             "id": "S11",
             "text": "In acupuncture, a skilled specialist will insert a hair-thin needle into chosen body points to stimulate nerves and ease discomfort.",
             "zh": "在針灸中，熟練的專業人員會將細如髮絲的針扎入特定穴位，以刺激神經並減輕不適。",
-            "syntax": "主詞 a skilled specialist + 動詞 will insert A into B + 目的不定詞 to stimulate ... and ease ...。"
+            "syntax": "主詞 a skilled specialist + 動詞 will insert A into B + 目的不定詞 to stimulate ... and ease ...。",
+            "chunks": [
+              {
+                "t": "In acupuncture, ",
+                "r": "mod"
+              },
+              {
+                "t": "a skilled specialist",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "will insert",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " a ",
+                "r": "plain"
+              },
+              {
+                "t": "hair-thin ",
+                "r": "mod"
+              },
+              {
+                "t": "needle ",
+                "r": "plain"
+              },
+              {
+                "t": "into chosen body points ",
+                "r": "mod"
+              },
+              {
+                "t": "to stimulate nerves and ease discomfort.",
+                "r": "clause",
+                "l": "不定詞（目的：刺激神經、緩解不適）"
+              }
+            ]
           },
           {
             "id": "S12",
             "text": "In cupping, special cups suck air away from the skin, lifting the tissue in hopes of speeding up circulation and leaving recognizable circular marks behind.",
             "zh": "而在拔罐中，特製罐子會把皮膚上的空氣吸走、將組織向上吸起，希望能加快血液循環，並留下明顯的圓形印記。",
-            "syntax": "主句：special cups suck air away ...｜兩個並列分詞構句表伴隨動作與結果：lifting the tissue ... and leaving circular marks behind。"
+            "syntax": "主句：special cups suck air away ...｜兩個並列分詞構句表伴隨動作與結果：lifting the tissue ... and leaving circular marks behind。",
+            "chunks": [
+              {
+                "t": "In cupping, ",
+                "r": "mod"
+              },
+              {
+                "t": "special cups",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "suck",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " air away from the skin, ",
+                "r": "plain"
+              },
+              {
+                "t": "lifting the tissue in hopes of speeding up circulation and leaving recognizable circular marks behind.",
+                "r": "clause",
+                "l": "分詞構句（並列兩個伴隨作用與結果）"
+              }
+            ]
           }
         ],
         [
@@ -3932,25 +5313,204 @@
             "id": "S13",
             "text": "Researchers are still studying how well these Eastern practices work for different conditions, and some express doubt about whether cupping brings relief through better circulation or mainly through a mental effect.",
             "zh": "研究人員仍在探討這些東方療法對不同狀況究竟有多有效，有些人也質疑拔罐帶來舒緩究竟是靠促進循環，還是主要來自心理作用。",
-            "syntax": "前半句：Researchers are studying + how well 子句｜後半句：some express doubt about + whether ... or ...（質疑究竟是前者還是後者）。"
+            "syntax": "前半句：Researchers are studying + how well 子句｜後半句：some express doubt about + whether ... or ...（質疑究竟是前者還是後者）。",
+            "chunks": [
+              {
+                "t": "Researchers",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "are still studying",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "how well these Eastern practices work for different conditions,",
+                "r": "clause",
+                "l": "how 名詞子句（研究成效如何）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "and",
+                "r": "conn",
+                "l": "連接"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "some",
+                "r": "s",
+                "l": "後半主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "express",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " doubt about ",
+                "r": "plain"
+              },
+              {
+                "t": "whether cupping brings relief through better circulation or mainly through a mental effect.",
+                "r": "clause",
+                "l": "whether...or... 名詞子句（是靠循環還是心理作用）"
+              }
+            ]
           },
           {
             "id": "S14",
             "text": "Even when scientists remain doubtful, many competitive runners and swimmers report that they perform with greater ease after these treatments.",
             "zh": "即使科學家仍持保留態度，許多競技跑者與游泳選手仍表示，接受這些療法後比賽表現更輕鬆自在。",
-            "syntax": "讓步子句 Even when scientists remain doubtful｜主句：many runners and swimmers report + that 子句。"
+            "syntax": "讓步子句 Even when scientists remain doubtful｜主句：many runners and swimmers report + that 子句。",
+            "chunks": [
+              {
+                "t": "Even when",
+                "r": "conn",
+                "l": "即使當…時"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "scientists",
+                "r": "s",
+                "l": "讓步主詞"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "remain doubtful",
+                "r": "v",
+                "l": "讓步動詞"
+              },
+              {
+                "t": ", ",
+                "r": "plain"
+              },
+              {
+                "t": "many competitive runners and swimmers",
+                "r": "s",
+                "l": "主要主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "report",
+                "r": "v",
+                "l": "主要動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "that they perform with greater ease after these treatments.",
+                "r": "clause",
+                "l": "that 名詞子句（回報的自身感受）"
+              }
+            ]
           },
           {
             "id": "S15",
             "text": "In the end, top athletic performance does not come from one magic trick alone.",
             "zh": "說到底，頂尖的運動表現從來不是靠單一神奇妙招就能達成。",
-            "syntax": "轉折總結 In the end｜主詞 top athletic performance + does not come from one magic trick alone。"
+            "syntax": "轉折總結 In the end｜主詞 top athletic performance + does not come from one magic trick alone。",
+            "chunks": [
+              {
+                "t": "In the end, ",
+                "r": "mod"
+              },
+              {
+                "t": "top athletic performance",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "does not come from",
+                "r": "v",
+                "l": "否定動詞 V"
+              },
+              {
+                "t": " one magic trick ",
+                "r": "plain"
+              },
+              {
+                "t": "alone.",
+                "r": "mod"
+              }
+            ]
           },
           {
             "id": "S16",
             "text": "Whether you compete for medals or simply jog in the park, the wisest strategy is to strike a balance between challenging workouts and patient recovery—with enough sleep, water, and careful attention to your own body.",
             "zh": "不論你是為了奪牌而競技，還是單純在公園慢跑，最聰明的策略都是在高強度訓練與耐心恢復之間取得平衡——搭配充足睡眠、水分以及對自己身體的細心傾聽。",
-            "syntax": "讓步子句 Whether you A or B（不論你是 A 還是 B）｜主句：the wisest strategy is to strike a balance between X and Y。"
+            "syntax": "讓步子句 Whether you A or B（不論你是 A 還是 B）｜主句：the wisest strategy is to strike a balance between X and Y。",
+            "chunks": [
+              {
+                "t": "Whether you compete for medals or simply jog in the park,",
+                "r": "clause",
+                "l": "Whether...or... 讓步子句（無論比賽或慢跑）"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "the wisest strategy",
+                "r": "s",
+                "l": "主詞 S"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "is",
+                "r": "v",
+                "l": "動詞 V"
+              },
+              {
+                "t": " ",
+                "r": "plain"
+              },
+              {
+                "t": "to strike a balance between challenging workouts and patient recovery",
+                "r": "clause",
+                "l": "不定詞作主詞補語（在訓練與恢復間取平衡）"
+              },
+              {
+                "t": "—with enough sleep, water, and careful attention to your own body.",
+                "r": "mod"
+              }
+            ]
           }
         ]
       ]
