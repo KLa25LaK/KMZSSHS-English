@@ -14,7 +14,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261219-syntax-ab-zh-v2';
+  var DATA_VER = '20261219-syntax-a2-v3';
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -2070,18 +2070,23 @@
     head.appendChild(closeBtn);
     dialog.appendChild(head);
 
-    var chunks = Array.isArray(sentObj.chunks) && sentObj.chunks.length ? sentObj.chunks : null;
-    var zhChunks = Array.isArray(sentObj.zhChunks) && sentObj.zhChunks.length ? sentObj.zhChunks : null;
-    var skelTargets = [];
+    var enTree = Array.isArray(sentObj.enTree) && sentObj.enTree.length ? sentObj.enTree : null;
+    var zhTree = Array.isArray(sentObj.zhTree) && sentObj.zhTree.length ? sentObj.zhTree : null;
+    var tipsMap = (sentObj.tips && typeof sentObj.tips === 'object') ? sentObj.tips : {};
+    var hasTips = Object.keys(tipsMap).length > 0;
 
-    if (chunks) {
+    if (enTree) {
+      var activeTipId = null;
+      var skelTargets = [];
+
       var toolbar = el('div', 'kmzG1SentToolbar');
       var legend = el('div', 'kmzG1SentLegend');
       [
-        { cls: 'is-s', label: '主詞' },
-        { cls: 'is-v', label: '動詞' },
-        { cls: 'is-conn', label: '轉折/連接' },
-        { cls: 'is-clause', label: '子句/句型' }
+        { cls: 'is-s', label: 'S 主詞' },
+        { cls: 'is-v', label: 'V 動詞' },
+        { cls: 'is-noun', label: '名(不可省)' },
+        { cls: 'is-adj', label: '形(修飾)' },
+        { cls: 'is-adv', label: '副(背景)' }
       ].forEach(function (lg) {
         var item = el('span', 'kmzG1SentLegendItem');
         item.appendChild(el('span', 'kmzG1SentLegendDot ' + lg.cls));
@@ -2090,11 +2095,18 @@
       });
       toolbar.appendChild(legend);
 
-      var hasMod = chunks.some(function (ch) { return ch && ch.r === 'mod'; }) ||
-        (zhChunks && zhChunks.some(function (ch) { return ch && ch.r === 'mod'; }));
-      var enBox = el('div', 'kmzG1SentDialogEn isAnnotated');
-      skelTargets.push(enBox);
-      if (hasMod) {
+      function treeHasDimmable(nodes) {
+        if (!Array.isArray(nodes)) return false;
+        for (var i = 0; i < nodes.length; i++) {
+          var nd = nodes[i];
+          if (!nd) continue;
+          if (nd.r === 'mod' || nd.r === 'adj' || nd.r === 'adv') return true;
+          if (nd.c && treeHasDimmable(nd.c)) return true;
+        }
+        return false;
+      }
+
+      if (treeHasDimmable(enTree) || treeHasDimmable(zhTree)) {
         var skelBtn = el('button', 'kmzG1SkelToggle', '只看骨幹');
         skelBtn.type = 'button';
         skelBtn.setAttribute('aria-pressed', 'false');
@@ -2111,62 +2123,175 @@
       }
       dialog.appendChild(toolbar);
 
-      chunks.forEach(function (ch) {
-        if (!ch || !ch.t) return;
-        var role = ch.r || 'plain';
-        if (role === 'plain') {
-          enBox.appendChild(document.createTextNode(ch.t));
-        } else if (role === 'mod') {
-          enBox.appendChild(el('span', 'kmzG1ChunkMod', ch.t));
-        } else if (role === 'clause' || ch.t.length > 28) {
-          var clWrap = el('span', 'kmzG1InlineClause is-' + role);
-          if (ch.l) {
-            clWrap.appendChild(el('span', 'kmzG1InlineTag is-' + role, ch.l));
-          }
-          clWrap.appendChild(el('span', 'kmzG1InlineText is-' + role, ch.t));
-          enBox.appendChild(clWrap);
-        } else {
-          var chip = el('span', 'kmzG1RubyChip');
-          if (ch.l) {
-            chip.appendChild(el('span', 'kmzG1RubyTag is-' + role, ch.l));
-          }
-          chip.appendChild(el('span', 'kmzG1Chunk is-' + role, ch.t));
-          enBox.appendChild(chip);
-        }
-      });
-      dialog.appendChild(enBox);
-    } else {
-      dialog.appendChild(el('p', 'kmzG1SentDialogEn', sentObj.text || ''));
-    }
+      var enBox = el('div', 'kmzG1SentDialogEn isAnnotated');
+      skelTargets.push(enBox);
 
-    if (zhChunks || sentObj.zh) {
-      var zhWrap = el('div', 'kmzG1SentDialogBlock');
-      zhWrap.appendChild(el('div', 'kmzG1SentDialogLabel', '中文翻譯'));
-      if (zhChunks) {
-        var zhBox = el('p', 'kmzG1SentDialogZh isAnnotatedZh');
-        skelTargets.push(zhBox);
-        zhChunks.forEach(function (ch) {
-          if (!ch || !ch.t) return;
-          var role = ch.r || 'plain';
-          if (role === 'plain') {
-            zhBox.appendChild(document.createTextNode(ch.t));
-          } else if (role === 'mod') {
-            zhBox.appendChild(el('span', 'kmzG1ChunkMod', ch.t));
-          } else {
-            zhBox.appendChild(el('span', 'kmzG1ZhMark is-' + role, ch.t));
+      var tipCard = el('div', 'kmzG1GrammarTipCard isHidden');
+
+      var zhWrap = null;
+      var zhBox = null;
+      if (zhTree || sentObj.zh) {
+        zhWrap = el('div', 'kmzG1SentDialogBlock');
+        var zhLabelRow = el('div', 'kmzG1SentLabelRow');
+        zhLabelRow.appendChild(el('div', 'kmzG1SentDialogLabel', '中文翻譯'));
+        if (hasTips) {
+          zhLabelRow.appendChild(el('span', 'kmzG1TapHint', '點彩色區塊看文法提醒'));
+        }
+        zhWrap.appendChild(zhLabelRow);
+        if (zhTree) {
+          zhBox = el('p', 'kmzG1SentDialogZh isAnnotatedZh');
+          skelTargets.push(zhBox);
+          zhWrap.appendChild(zhBox);
+        } else {
+          zhWrap.appendChild(el('p', 'kmzG1SentDialogZh', sentObj.zh));
+        }
+      }
+
+      function syncSelectionUI() {
+        var allFams = dialog.querySelectorAll('[data-tip-id]');
+        for (var i = 0; i < allFams.length; i++) {
+          var fn = allFams[i];
+          fn.classList.toggle('isSelected', !!activeTipId && fn.getAttribute('data-tip-id') === activeTipId);
+        }
+        var allHosts = dialog.querySelectorAll('[data-host]');
+        var activeFam = (activeTipId && tipsMap[activeTipId]) ? tipsMap[activeTipId].fam : '';
+        for (var j = 0; j < allHosts.length; j++) {
+          var hn = allHosts[j];
+          hn.classList.remove('isHostLit-noun', 'isHostLit-adj', 'isHostLit-adv');
+          if (activeTipId && activeFam) {
+            var hList = (hn.getAttribute('data-host') || '').split(',');
+            if (hList.indexOf(activeTipId) >= 0) {
+              hn.classList.add('isHostLit-' + activeFam);
+            }
+          }
+        }
+        if (activeTipId && tipsMap[activeTipId]) {
+          var tInfo = tipsMap[activeTipId];
+          tipCard.className = 'kmzG1GrammarTipCard is-' + (tInfo.fam || 'noun');
+          tipCard.replaceChildren();
+          tipCard.appendChild(el('div', 'kmzG1GrammarTipTitle', tInfo.title || ''));
+          tipCard.appendChild(el('div', 'kmzG1GrammarTipBody', tInfo.body || ''));
+        } else {
+          tipCard.className = 'kmzG1GrammarTipCard isHidden';
+          tipCard.replaceChildren();
+        }
+      }
+
+      function toggleTip(tid, ev) {
+        if (ev) ev.stopPropagation();
+        if (!tid || !tipsMap[tid]) return;
+        activeTipId = (activeTipId === tid) ? null : tid;
+        syncSelectionUI();
+      }
+
+      function renderTreeNodes(nodes, isZh, parentEl) {
+        if (!Array.isArray(nodes)) return;
+        nodes.forEach(function (nd) {
+          if (!nd) return;
+          var r = nd.r || '';
+          var hostAttr = Array.isArray(nd.host) && nd.host.length ? nd.host.join(',') : '';
+
+          if (r === 'gap') {
+            var gb = el('span', 'kmzG1GapBadge is-' + (nd.fam || 'adj'), nd.t || '');
+            if (nd.id && tipsMap[nd.id]) {
+              gb.classList.add('isClickable');
+              gb.addEventListener('click', function (ev) { toggleTip(nd.id, ev); });
+            }
+            parentEl.appendChild(gb);
+            return;
+          }
+
+          if (r === 'noun' || r === 'adj' || r === 'adv') {
+            var famCls = 'kmzG1Fam kmzG1Fam' + (r === 'noun' ? 'Noun' : r === 'adj' ? 'Adj' : 'Adv') + (isZh ? ' isZh' : '');
+            var wrap = el('span', famCls);
+            if (nd.id) {
+              wrap.setAttribute('data-tip-id', nd.id);
+              if (tipsMap[nd.id]) {
+                wrap.setAttribute('role', 'button');
+                wrap.setAttribute('tabindex', '0');
+                wrap.addEventListener('click', function (ev) { toggleTip(nd.id, ev); });
+                wrap.addEventListener('keydown', function (ev) {
+                  if (ev.key === 'Enter' || ev.key === ' ') {
+                    ev.preventDefault();
+                    toggleTip(nd.id, ev);
+                  }
+                });
+              }
+            }
+            if (!isZh && nd.pill) {
+              wrap.appendChild(el('span', 'kmzG1MiniPill is-' + r, nd.pill));
+            }
+            if (Array.isArray(nd.c)) {
+              renderTreeNodes(nd.c, isZh, wrap);
+            } else if (nd.t) {
+              wrap.appendChild(document.createTextNode(nd.t));
+            }
+            parentEl.appendChild(wrap);
+            return;
+          }
+
+          if (r === 's' || r === 'v') {
+            if (!isZh) {
+              var chip = el('span', 'kmzG1RubyChip');
+              chip.appendChild(el('span', 'kmzG1RubyTag is-' + r, r === 's' ? 'S' : 'V'));
+              var inner = el('span', 'kmzG1Chunk is-' + r, nd.t || '');
+              if (hostAttr) inner.setAttribute('data-host', hostAttr);
+              chip.appendChild(inner);
+              parentEl.appendChild(chip);
+            } else {
+              var zm = el('span', 'kmzG1ZhMark is-' + r, nd.t || '');
+              if (hostAttr) zm.setAttribute('data-host', hostAttr);
+              parentEl.appendChild(zm);
+            }
+            return;
+          }
+
+          if (r === 'conn') {
+            var cn = el('span', isZh ? 'kmzG1ZhMark is-conn' : 'kmzG1Chunk is-conn', nd.t || '');
+            if (hostAttr) cn.setAttribute('data-host', hostAttr);
+            parentEl.appendChild(cn);
+            return;
+          }
+
+          if (r === 'mod') {
+            var md = el('span', 'kmzG1ChunkMod', nd.t || '');
+            if (hostAttr) md.setAttribute('data-host', hostAttr);
+            parentEl.appendChild(md);
+            return;
+          }
+
+          if (hostAttr) {
+            var ht = el('span', 'kmzG1HostTarget', nd.t || '');
+            ht.setAttribute('data-host', hostAttr);
+            parentEl.appendChild(ht);
+          } else if (Array.isArray(nd.c)) {
+            renderTreeNodes(nd.c, isZh, parentEl);
+          } else if (nd.t) {
+            parentEl.appendChild(document.createTextNode(nd.t));
           }
         });
-        zhWrap.appendChild(zhBox);
-      } else {
-        zhWrap.appendChild(el('p', 'kmzG1SentDialogZh', sentObj.zh));
       }
-      dialog.appendChild(zhWrap);
-    }
-    if (!chunks && sentObj.syntax) {
-      var synWrap = el('div', 'kmzG1SentDialogBlock isSyntax');
-      synWrap.appendChild(el('div', 'kmzG1SentDialogLabel', '句子骨架切塊'));
-      synWrap.appendChild(el('p', 'kmzG1SentDialogSyn', sentObj.syntax));
-      dialog.appendChild(synWrap);
+
+      renderTreeNodes(enTree, false, enBox);
+      if (zhBox && zhTree) renderTreeNodes(zhTree, true, zhBox);
+
+      dialog.appendChild(enBox);
+      dialog.appendChild(tipCard);
+      if (zhWrap) dialog.appendChild(zhWrap);
+    } else {
+      dialog.appendChild(el('p', 'kmzG1SentDialogEn', sentObj.text || ''));
+      if (sentObj.zh) {
+        var zhFallback = el('div', 'kmzG1SentDialogBlock');
+        zhFallback.appendChild(el('div', 'kmzG1SentDialogLabel', '中文翻譯'));
+        zhFallback.appendChild(el('p', 'kmzG1SentDialogZh', sentObj.zh));
+        dialog.appendChild(zhFallback);
+      }
+      if (sentObj.syntax) {
+        var synWrap = el('div', 'kmzG1SentDialogBlock isSyntax');
+        synWrap.appendChild(el('div', 'kmzG1SentDialogLabel', '句子骨架切塊'));
+        synWrap.appendChild(el('p', 'kmzG1SentDialogSyn', sentObj.syntax));
+        dialog.appendChild(synWrap);
+      }
     }
 
     overlay.appendChild(dialog);
@@ -6270,46 +6395,68 @@
     '.kmzG1SentDialog{width:min(660px,100%)!important;max-height:86dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:15px 16px!important;gap:10px!important}',
     '.kmzG1SentDialogTag{margin-right:auto;font-size:13px;font-weight:800;color:var(--teal,#7dd3fc)}',
     '.kmzG1SentToolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}',
-    '.kmzG1SentLegend{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:12px;font-weight:700;color:#cbd5e1}',
+    '.kmzG1SentLegend{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#cbd5e1}',
     '.kmzG1SentLegendItem{display:inline-flex;align-items:center;gap:4px}',
     '.kmzG1SentLegendDot{display:inline-block;width:9px;height:9px;border-radius:2px}',
     '.kmzG1SentLegendDot.is-s{background:#38bdf8}',
     '.kmzG1SentLegendDot.is-v{background:#fbbf24}',
-    '.kmzG1SentLegendDot.is-conn{background:#f472b6;border-radius:999px}',
-    '.kmzG1SentLegendDot.is-clause{background:rgba(52,211,153,.3);border:1.5px dashed #34d399}',
+    '.kmzG1SentLegendDot.is-noun{background:#c084fc}',
+    '.kmzG1SentLegendDot.is-adj{background:#34d399}',
+    '.kmzG1SentLegendDot.is-adv{background:#2dd4bf}',
     '.kmzG1SkelToggle{min-height:0!important;padding:4px 11px!important;border-radius:999px!important;border:1px solid rgba(125,211,252,.55)!important;background:rgba(30,41,59,.85)!important;color:#bae6fd!important;font:inherit;font-size:12px!important;font-weight:800!important;line-height:1.3!important;cursor:pointer;box-shadow:none!important;-webkit-tap-highlight-color:transparent}',
     '.kmzG1SkelToggle:hover,.kmzG1SkelToggle:focus{border-color:#7dd3fc!important;background:rgba(56,189,248,.18)!important;color:#f0f9ff!important;outline:none!important}',
     '.kmzG1SkelToggle.isActive,.kmzG1SkelToggle.isActive:hover,.kmzG1SkelToggle.isActive:focus{border-color:#fbbf24!important;background:rgba(251,191,36,.22)!important;color:#fef3c7!important}',
     '.kmzG1SentDialogEn{margin:0;font-size:16px;line-height:1.65;color:var(--ink,#f4f7ff);font-weight:600;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,.62);border:1px solid var(--line,#4a6085)}',
-    '.kmzG1SentDialogEn.isAnnotated{font-size:16px;line-height:2.25;font-weight:500;word-break:normal;overflow-wrap:break-word}',
+    '.kmzG1SentDialogEn.isAnnotated{font-size:16px;line-height:2.15;font-weight:500;word-break:normal;overflow-wrap:break-word}',
     '.kmzG1ChunkMod{color:#cbd5e1;transition:opacity .2s ease}',
-    '.kmzG1SentDialogEn.isSkeletonOnly .kmzG1ChunkMod,.kmzG1SentDialogZh.isSkeletonOnly .kmzG1ChunkMod{opacity:.2}',
-    '.kmzG1SentDialogZh.isAnnotatedZh{line-height:1.85}',
-    '.kmzG1ZhMark{border-radius:4px;padding:1px 3px;margin:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}',
-    '.kmzG1ZhMark.is-s{color:#e0f2fe;background:rgba(56,189,248,.16);border-bottom:2px solid #38bdf8;font-weight:700}',
-    '.kmzG1ZhMark.is-v{color:#fef3c7;background:rgba(245,158,11,.16);border-bottom:2px solid #fbbf24;font-weight:700}',
-    '.kmzG1ZhMark.is-conn{color:#fce7f3;background:rgba(244,114,182,.2);border:1px solid rgba(244,114,182,.55);border-radius:999px;padding:0 5px;font-weight:700}',
-    '.kmzG1ZhMark.is-clause{color:#ecfdf5;background:rgba(52,211,153,.13);border-bottom:1.5px dashed rgba(52,211,153,.78)}',
-    '.kmzG1RubyChip{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:bottom;line-height:1.25;margin:2px 1px}',
-    '.kmzG1RubyTag{font-size:11px;font-weight:800;line-height:1.15;margin-bottom:2px;white-space:nowrap;letter-spacing:.01em}',
+    '.kmzG1SentDialogEn.isSkeletonOnly .kmzG1ChunkMod,.kmzG1SentDialogZh.isSkeletonOnly .kmzG1ChunkMod,.kmzG1SentDialogEn.isSkeletonOnly .kmzG1FamAdj,.kmzG1SentDialogZh.isSkeletonOnly .kmzG1FamAdj,.kmzG1SentDialogEn.isSkeletonOnly .kmzG1FamAdv,.kmzG1SentDialogZh.isSkeletonOnly .kmzG1FamAdv{opacity:.18}',
+    '.kmzG1SentDialogEn.isSkeletonOnly .kmzG1Fam.isSelected,.kmzG1SentDialogZh.isSkeletonOnly .kmzG1Fam.isSelected{opacity:1!important}',
+    '.kmzG1SentDialogZh.isAnnotatedZh{line-height:1.9}',
+    '.kmzG1RubyChip{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:bottom;line-height:1.2;margin:1px 1px}',
+    '.kmzG1RubyTag{font-size:11px;font-weight:900;line-height:1.05;margin-bottom:2px;white-space:nowrap}',
     '.kmzG1RubyTag.is-s{color:#7dd3fc}',
     '.kmzG1RubyTag.is-v{color:#fcd34d}',
-    '.kmzG1RubyTag.is-conn{color:#f9a8d4}',
-    '.kmzG1Chunk{font-weight:700;border-radius:4px;padding:1px 4px;line-height:1.35}',
-    '.kmzG1Chunk.is-s{color:#e0f2fe;background:rgba(56,189,248,.18);border-bottom:2px solid #38bdf8}',
-    '.kmzG1Chunk.is-v{color:#fef3c7;background:rgba(245,158,11,.18);border-bottom:2px solid #fbbf24}',
+    '.kmzG1Chunk{font-weight:700;border-radius:4px;padding:1px 4px;line-height:1.35;transition:box-shadow .18s ease,background .18s ease}',
+    '.kmzG1Chunk.is-s{color:#e0f2fe;background:rgba(56,189,248,.16);border-bottom:2px solid #38bdf8}',
+    '.kmzG1Chunk.is-v{color:#fef3c7;background:rgba(245,158,11,.16);border-bottom:2px solid #fbbf24}',
     '.kmzG1Chunk.is-conn{color:#fce7f3;background:rgba(244,114,182,.2);border:1px solid rgba(244,114,182,.65);border-radius:999px;padding:0 7px}',
-    '.kmzG1InlineClause{display:inline}',
-    '.kmzG1InlineTag{display:inline-block;font-size:11px;font-weight:800;line-height:1.25;padding:1px 6px;margin-right:4px;border-radius:4px;vertical-align:1px}',
-    '.kmzG1InlineTag.is-clause{color:#052e16;background:#34d399}',
-    '.kmzG1InlineTag.is-s{color:#082f49;background:#38bdf8}',
-    '.kmzG1InlineTag.is-v{color:#451a03;background:#fbbf24}',
-    '.kmzG1InlineText{border-radius:4px;padding:1px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}',
-    '.kmzG1InlineText.is-clause{color:#ecfdf5;background:rgba(52,211,153,.14);border-bottom:1.5px dashed rgba(52,211,153,.8)}',
-    '.kmzG1InlineText.is-s{color:#e0f2fe;background:rgba(56,189,248,.18);border-bottom:2px solid #38bdf8;font-weight:700}',
-    '.kmzG1InlineText.is-v{color:#fef3c7;background:rgba(245,158,11,.18);border-bottom:2px solid #fbbf24;font-weight:700}',
+    '.kmzG1ZhMark{border-radius:4px;padding:1px 3px;margin:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:box-shadow .18s ease,background .18s ease}',
+    '.kmzG1ZhMark.is-s{color:#e0f2fe;background:rgba(56,189,248,.15);border-bottom:2px solid #38bdf8;font-weight:700}',
+    '.kmzG1ZhMark.is-v{color:#fef3c7;background:rgba(245,158,11,.15);border-bottom:2px solid #fbbf24;font-weight:700}',
+    '.kmzG1ZhMark.is-conn{color:#fce7f3;background:rgba(244,114,182,.2);border:1px solid rgba(244,114,182,.55);border-radius:999px;padding:0 5px;font-weight:700}',
+    '.kmzG1Fam{display:inline;border-radius:5px;padding:1px 4px;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:opacity .2s ease,background .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent}',
+    '.kmzG1FamNoun{background:rgba(192,132,252,.15);border-bottom:2px solid rgba(192,132,252,.82);color:#f5f3ff}',
+    '.kmzG1FamAdj{background:rgba(52,211,153,.13);border-bottom:1.5px dashed rgba(52,211,153,.85);color:#ecfdf5}',
+    '.kmzG1FamAdv{background:rgba(45,212,191,.11);border-bottom:1.5px dotted rgba(45,212,191,.85);color:#f0fdfa}',
+    '.kmzG1FamNoun.isSelected{background:rgba(192,132,252,.28);box-shadow:0 0 0 1.5px #c084fc}',
+    '.kmzG1FamAdj.isSelected{background:rgba(52,211,153,.26);box-shadow:0 0 0 1.5px #34d399}',
+    '.kmzG1FamAdv.isSelected{background:rgba(45,212,191,.24);box-shadow:0 0 0 1.5px #2dd4bf}',
+    '.kmzG1MiniPill{display:inline-block;font-size:11px;font-weight:900;line-height:1.25;padding:0 5px;margin-right:4px;border-radius:4px;vertical-align:1px;letter-spacing:.01em}',
+    '.kmzG1MiniPill.is-noun{background:#c084fc;color:#2e1065}',
+    '.kmzG1MiniPill.is-adj{background:#34d399;color:#052e16}',
+    '.kmzG1MiniPill.is-adv{background:#2dd4bf;color:#042f2e}',
+    '.kmzG1GapBadge{display:inline-block;font-size:11px;font-weight:800;line-height:1.2;padding:0 4px;margin:0 3px;border-radius:4px;vertical-align:1px}',
+    '.kmzG1GapBadge.is-adj{border:1px dashed #fb7185;color:#fda4af;background:rgba(244,63,94,.16)}',
+    '.kmzG1GapBadge.is-noun{border:1px dashed #c084fc;color:#e9d5ff;background:rgba(192,132,252,.18)}',
+    '.kmzG1GapBadge.isClickable{cursor:pointer}',
+    '.kmzG1HostTarget{border-radius:4px;padding:0 2px;transition:box-shadow .18s ease,background .18s ease}',
+    '.isHostLit-noun{box-shadow:0 0 0 2px #c084fc!important;background:rgba(192,132,252,.3)!important;color:#fff!important;border-radius:5px}',
+    '.isHostLit-adj{box-shadow:0 0 0 2px #34d399!important;background:rgba(52,211,153,.28)!important;color:#fff!important;border-radius:5px}',
+    '.isHostLit-adv{box-shadow:0 0 0 2px #2dd4bf!important;background:rgba(45,212,191,.26)!important;color:#fff!important;border-radius:5px}',
+    '.kmzG1GrammarTipCard{display:grid;gap:4px;padding:9px 11px;border-radius:8px;border:1px solid var(--line,#4a6085);background:#0f192d;font-size:13.5px;line-height:1.55;color:#f1f5f9}',
+    '.kmzG1GrammarTipCard.isHidden{display:none}',
+    '.kmzG1GrammarTipCard.is-noun{border-color:rgba(192,132,252,.65);background:rgba(88,28,135,.22)}',
+    '.kmzG1GrammarTipCard.is-adj{border-color:rgba(52,211,153,.65);background:rgba(6,78,59,.24)}',
+    '.kmzG1GrammarTipCard.is-adv{border-color:rgba(45,212,191,.65);background:rgba(19,78,74,.24)}',
+    '.kmzG1GrammarTipTitle{font-size:13px;font-weight:900;color:#fff}',
+    '.kmzG1GrammarTipCard.is-noun .kmzG1GrammarTipTitle{color:#e9d5ff}',
+    '.kmzG1GrammarTipCard.is-adj .kmzG1GrammarTipTitle{color:#a7f3d0}',
+    '.kmzG1GrammarTipCard.is-adv .kmzG1GrammarTipTitle{color:#99f6e4}',
+    '.kmzG1GrammarTipBody{font-size:13.5px;color:#e2e8f0}',
     '.kmzG1SentDialogBlock{display:grid;gap:4px;padding:8px 10px;border-radius:8px;background:rgba(30,41,59,.55);border-left:3px solid #7dd3fc}',
     '.kmzG1SentDialogBlock.isSyntax{border-left-color:#fbbf24}',
+    '.kmzG1SentLabelRow{display:flex;align-items:center;justify-content:space-between;gap:8px}',
+    '.kmzG1TapHint{font-size:11.5px;font-weight:700;color:#94a3b8}',
     '.kmzG1SentDialogLabel{font-size:12px;font-weight:800;color:var(--muted,#94a3b8)}',
     '.kmzG1SentDialogZh,.kmzG1SentDialogSyn{margin:0;font-size:15px;line-height:1.6;color:var(--ink,#f4f7ff)}',
     '.kmzG1ReviewBanner{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;padding:7px 10px;border-radius:8px;background:rgba(30,41,59,.75);border:1px solid var(--line,#4a6085);font-size:13px;color:var(--muted,#cbd5e1)}',

@@ -1912,46 +1912,34 @@
             "text": "When a severe pandemic sweeps across the globe, modern citizens often feel that they are living through a completely new crisis.",
             "zh": "當一場嚴重的全球大流行席捲世界時，現代公民常會覺得自己正在經歷一場前所未見的危機。",
             "syntax": "時間子句 When a severe pandemic sweeps ...｜主句：modern citizens（主詞）feel + that 名詞子句（覺得自己正經歷全新危機）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "When",
-                "r": "conn",
-                "l": "當…時"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "When",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " a severe pandemic sweeps"
+                  },
+                  {
+                    "t": " across the globe,",
+                    "r": "mod"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "a severe pandemic",
-                "r": "s",
-                "l": "時間主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "sweeps",
-                "r": "v",
-                "l": "時間動詞"
-              },
-              {
-                "t": " across the globe,",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "modern citizens",
-                "r": "s",
-                "l": "主要主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "often ",
@@ -1960,38 +1948,42 @@
               {
                 "t": "feel",
                 "r": "v",
-                "l": "主要動詞 V"
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "that they are living through a completely new crisis.",
-                "r": "clause",
-                "l": "that 名詞子句（認為正經歷全新危機）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "that they are living through a completely new crisis."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "當",
-                "r": "conn"
-              },
-              {
-                "t": "一場嚴重的全球大流行",
-                "r": "s"
-              },
-              {
-                "t": "席捲",
-                "r": "v"
-              },
-              {
-                "t": "世界",
-                "r": "mod"
-              },
-              {
-                "t": "時，",
-                "r": "conn"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "當",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "一場嚴重的全球大流行席捲"
+                  },
+                  {
+                    "t": "世界",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "時，",
+                    "r": "conn"
+                  }
+                ]
               },
               {
                 "t": "現代公民",
@@ -2003,46 +1995,74 @@
               },
               {
                 "t": "會覺得",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": "自己正在經歷一場前所未見的危機。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "t": "自己正在經歷一場前所未見的危機。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間）｜當大流行席捲世界時",
+                "body": "由 When 引導的時間背景，拿掉後主句 modern citizens often feel that... 依然完整。"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 feel 的受詞 O（第1個 that 可省・完整句 ✓）",
+                "body": "整包 that 子句當動詞 feel（覺得）的受詞，子句內完整不缺字；因為是第 1 個受詞 that 所以可省略。"
+              }
+            }
           },
           {
             "id": "S2",
             "text": "Yet any historian who studies medieval records quickly spots a striking parallel between the Black Death of the fourteenth century and global health scares today.",
             "zh": "然而，任何研究中世紀史料的歷史學家，很快就能在十四世紀的黑死病與今日全球健康恐慌之間，看出驚人的相似處。",
             "syntax": "轉折 Yet｜主詞 any historian (who studies medieval records) + 動詞 spots（發現）+ a striking parallel between A and B。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Yet",
-                "r": "conn",
-                "l": "轉折（然而）"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "any historian",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "who studies medieval records",
-                "r": "clause",
-                "l": "who 關係子句（研究中古紀錄）"
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "t": "who "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "補主詞 S"
+                  },
+                  {
+                    "t": "studies medieval records"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "quickly ",
@@ -2050,59 +2070,63 @@
               },
               {
                 "t": "spots",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "striking ",
                 "r": "mod"
               },
               {
-                "t": "parallel ",
-                "r": "plain"
+                "t": "parallel between the Black Death"
               },
               {
-                "t": "between the Black Death of the fourteenth century and global health scares today.",
-                "r": "clause",
-                "l": "between A and B（古今兩者相似點）"
+                "t": " of the fourteenth century",
+                "r": "mod"
+              },
+              {
+                "t": " and global health scares"
+              },
+              {
+                "t": " today.",
+                "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "然而，",
                 "r": "conn"
               },
               {
                 "t": "任何",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": "研究中世紀史料的",
-                "r": "clause"
+                "r": "adj",
+                "id": "a1",
+                "t": "研究中世紀史料的"
               },
               {
                 "t": "歷史學家",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
                 "t": "很快",
                 "r": "mod"
               },
               {
-                "t": "就能",
-                "r": "plain"
-              },
-              {
-                "t": "在十四世紀的黑死病與今日全球健康恐慌之間，",
-                "r": "clause"
+                "t": "就能在十四世紀的黑死病與今日全球健康恐慌之間，"
               },
               {
                 "t": "看出",
@@ -2113,46 +2137,43 @@
                 "r": "mod"
               },
               {
-                "t": "相似處。",
-                "r": "plain"
+                "t": "相似處。"
               }
-            ]
+            ],
+            "tips": {
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 historian（歷史學家）｜缺主詞 S（who 不可省）",
+                "body": "關代 who 補上子句主詞 S，修飾先行詞 historian，所以後面直接接動詞 studies，不可省略。"
+              }
+            }
           },
           {
             "id": "S3",
             "text": "In both periods, fear and confusion traveled even faster than the infectious illness itself.",
             "zh": "在這兩個時期裡，恐懼與混亂傳播得甚至比傳染病本身還要快。",
             "syntax": "主詞 fear and confusion + 動詞 traveled even faster than + the infectious illness itself（比較級修飾副詞 faster）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "In both periods, ",
                 "r": "mod"
               },
               {
                 "t": "fear and confusion",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "traveled",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "even faster than the infectious illness itself.",
-                "r": "clause",
-                "l": "比較級（跑得比傳染病還快）"
+                "t": " even faster than the infectious illness itself."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "在這兩個時期裡，",
                 "r": "mod"
@@ -2166,14 +2187,10 @@
                 "r": "v"
               },
               {
-                "t": "得",
-                "r": "plain"
-              },
-              {
-                "t": "甚至比傳染病本身還要快。",
-                "r": "clause"
+                "t": "得甚至比傳染病本身還要快。"
               }
-            ]
+            ],
+            "tips": {}
           }
         ],
         [
@@ -2182,36 +2199,42 @@
             "text": "During medieval outbreaks, ordinary people had no medical knowledge of how a tiny flea could transmit a fatal disease and infect an entire town within weeks.",
             "zh": "中世紀疫情爆發期間，一般民眾完全沒有醫學知識，不知道一隻微小的跳蚤怎麼能在幾週內傳播致命疾病並感染整座城鎮。",
             "syntax": "主句：ordinary people had no medical knowledge of + how 名詞子句（a tiny flea could transmit ... and infect ...）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "During medieval outbreaks, ",
                 "r": "mod"
               },
               {
                 "t": "ordinary people",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "had",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " no medical knowledge of ",
-                "r": "plain"
+                "t": " no medical knowledge "
               },
               {
-                "t": "how a tiny flea could transmit a fatal disease and infect an entire town within weeks.",
-                "r": "clause",
-                "l": "how 名詞子句（跳蚤如何傳播致命疾病）"
+                "t": "of",
+                "host": [
+                  "n1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "how a tiny flea could transmit a fatal disease and infect an entire town within weeks."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "中世紀疫情爆發期間，",
                 "r": "mod"
@@ -2225,88 +2248,89 @@
                 "r": "v"
               },
               {
-                "t": "醫學知識，不知道",
-                "r": "plain"
+                "t": "醫學知識，"
               },
               {
-                "t": "一隻微小的跳蚤怎麼能在幾週內傳播致命疾病並感染整座城鎮。",
-                "r": "clause"
+                "t": "不知道",
+                "host": [
+                  "n1"
+                ]
+              },
+              {
+                "r": "noun",
+                "id": "n1",
+                "t": "一隻微小的跳蚤怎麼能在幾週內傳播致命疾病並感染整座城鎮。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當介系詞 of 的受詞 O",
+                "body": "整包 how 子句當介系詞 of 的受詞（關於「小小跳蚤如何傳播致命疾病」的知識），拿掉句子會不完整。"
+              }
+            }
           },
           {
             "id": "S5",
             "text": "Feverish patients lay on wet pillows with sharp pain in every organ, while wild rumors continued to confuse terrified families.",
             "zh": "發燒的病患躺在潮濕枕頭上，每個器官都劇痛難耐，同時荒誕謠言不斷讓飽受驚嚇的家庭陷入混亂。",
             "syntax": "前半句：Feverish patients lay ... with sharp pain｜對比／同時 while｜後半句：wild rumors continued to confuse terrified families。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Feverish ",
                 "r": "mod"
               },
               {
                 "t": "patients",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "lay",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": " on wet pillows with sharp pain in every organ,",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "while",
-                "r": "conn",
-                "l": "同時對比"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "wild ",
-                "r": "mod"
-              },
-              {
-                "t": "rumors",
-                "r": "s",
-                "l": "後半主詞 S"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "continued to confuse",
-                "r": "v",
-                "l": "動詞 V"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "terrified ",
-                "r": "mod"
-              },
-              {
-                "t": "families.",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "while",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "t": "wild ",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "rumors continued to confuse "
+                  },
+                  {
+                    "t": "terrified ",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "families."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "發燒的",
                 "r": "mod"
@@ -2317,87 +2341,103 @@
               },
               {
                 "t": "躺在",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "潮濕枕頭上，每個器官都劇痛難耐，",
                 "r": "mod"
               },
               {
-                "t": "同時",
-                "r": "conn"
-              },
-              {
-                "t": "荒誕",
-                "r": "mod"
-              },
-              {
-                "t": "謠言",
-                "r": "s"
-              },
-              {
-                "t": "不斷讓",
-                "r": "v"
-              },
-              {
-                "t": "飽受驚嚇的",
-                "r": "mod"
-              },
-              {
-                "t": "家庭陷入混亂。",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "同時",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "荒誕",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "謠言不斷讓"
+                  },
+                  {
+                    "t": "飽受驚嚇的",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "家庭陷入混亂。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（同時對比）｜同時謠言也在製造混亂",
+                "body": "while 連接同時發生的另一場面，讓病人肉體的痛苦與家屬心理的恐慌形成對比。"
+              }
+            }
           },
           {
             "id": "S6",
             "text": "Many people picture medieval doctors in a peculiar coat with a long bird beak filled with dried plants, yet that sinister look actually belonged to later European outbreaks centuries after the fourteenth-century Black Death.",
             "zh": "許多人常想像中世紀醫師穿著奇特長袍、戴著塞滿乾燥植物的長鳥嘴面具，但那副陰森造型其實屬於十四世紀黑死病數百年後的較晚期歐洲疫情。",
             "syntax": "前半句：Many people picture A in B（想像某人穿著某裝扮）｜轉折 yet｜後半句：that sinister look belonged to later outbreaks（糾正時代迷思）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Many people",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "picture",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " medieval doctors ",
-                "r": "plain"
+                "t": " medieval doctors"
               },
               {
-                "t": "in a peculiar coat with a long bird beak filled with dried plants,",
+                "t": " in a peculiar coat with a long ",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": "bird beak",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "pill": "形分詞(被)",
+                "t": "filled with dried plants"
+              },
+              {
+                "t": ", "
               },
               {
                 "t": "yet",
-                "r": "conn",
-                "l": "轉折（關鍵澄清）"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "that sinister look",
-                "r": "s",
-                "l": "後半主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "actually ",
@@ -2405,38 +2445,57 @@
               },
               {
                 "t": "belonged to",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " later European outbreaks ",
-                "r": "plain"
+                "t": " later European outbreaks"
               },
               {
-                "t": "centuries after the fourteenth-century Black Death.",
+                "t": " centuries after the fourteenth-century Black Death.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "許多人",
                 "r": "s"
               },
               {
                 "t": "常",
-                "r": "plain"
+                "r": "mod"
               },
               {
                 "t": "想像",
                 "r": "v"
               },
               {
-                "t": "中世紀醫師",
-                "r": "plain"
+                "t": "中世紀醫師"
               },
               {
-                "t": "穿著奇特長袍、戴著塞滿乾燥植物的長鳥嘴面具，",
+                "t": "穿著奇特長袍、戴著",
                 "r": "mod"
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "t": "塞滿乾燥植物的"
+              },
+              {
+                "t": "長",
+                "r": "mod"
+              },
+              {
+                "t": "鳥嘴",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "t": "面具",
+                "r": "mod"
+              },
+              {
+                "t": "，"
               },
               {
                 "t": "但",
@@ -2459,34 +2518,41 @@
                 "r": "mod"
               },
               {
-                "t": "較晚期歐洲疫情。",
-                "r": "plain"
+                "t": "較晚期歐洲疫情。"
               }
-            ]
+            ],
+            "tips": {
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞・過去分詞片語（被動）｜修飾 bird beak（鳥嘴）",
+                "body": "為什麼用過去分詞 filled？因為「長鳥嘴」不是自己去塞，而是「被塞滿乾燥植物」（＝ which was filled with... 簡化，不是主要動詞）。"
+              }
+            }
           },
           {
             "id": "S7",
             "text": "Worn to combat the invisible danger, the strange mask often seemed to terrify rather than comfort the ill.",
             "zh": "這款原本為了對抗無形危險而戴上的怪異面具，往往沒能安撫病人，反而讓他們更恐懼。",
             "syntax": "過去分詞構句（被動）：Worn to combat ...（被戴來對抗……）｜主句：the strange mask seemed to terrify rather than comfort the ill（寧可說是嚇壞而非安撫）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Worn to combat the invisible danger,",
-                "r": "clause",
-                "l": "過去分詞構句（被動：被戴上用來對抗威脅）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(被)",
+                "t": "Worn to combat the invisible danger,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "the strange mask",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "often ",
@@ -2494,43 +2560,44 @@
               },
               {
                 "t": "seemed to terrify",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "rather than",
-                "r": "conn",
-                "l": "而非"
+                "r": "conn"
               },
               {
-                "t": " comfort the ill.",
-                "r": "plain"
+                "t": " comfort the ill."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "這款原本為了對抗無形危險而戴上的",
-                "r": "clause"
+                "t": "這款"
+              },
+              {
+                "r": "adv",
+                "id": "adv1",
+                "t": "原本為了對抗無形危險而戴上的"
               },
               {
                 "t": "怪異面具",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
                 "t": "往往",
                 "r": "mod"
               },
               {
-                "t": "沒能安撫病人，",
-                "r": "plain"
+                "t": "沒能安撫病人，"
               },
               {
                 "t": "反而",
@@ -2541,51 +2608,99 @@
                 "r": "v"
               },
               {
-                "t": "。",
-                "r": "plain"
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・過去分詞構句（被動）｜對應主詞 the strange mask（怪異面具）",
+                "body": "為什麼用過去分詞 Worn 而不是 Wearing？因為「怪異面具」不是自己去戴，而是「被戴上來對抗危險的」！主動做動作才用 V-ing，被動承受動作就用 p.p.。"
+              }
+            }
           },
           {
             "id": "S8",
             "text": "Meanwhile, city leaders set drastic rules: harbors blocked arriving ships, streets emptied after dark, and local trade began to collapse.",
             "zh": "與此同時，城市領袖頒布嚴厲禁令：港口封鎖入港船隻、天黑後街道空無一人、地方貿易也開始崩潰。",
             "syntax": "冒號前總說：city leaders set drastic rules｜冒號後三個並列子句具體舉例：harbors blocked ...、streets emptied ...、and local trade began to collapse。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Meanwhile,",
-                "r": "conn",
-                "l": "與此同時"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "city leaders",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "set",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " drastic rules: ",
-                "r": "plain"
+                "t": " drastic rules: "
               },
               {
-                "t": "harbors blocked arriving ships, streets emptied after dark, and local trade began to collapse.",
-                "r": "clause",
-                "l": "冒號後三個並列子句（具體說明嚴厲管制）"
+                "t": "harbors",
+                "r": "s"
+              },
+              {
+                "t": " "
+              },
+              {
+                "t": "blocked",
+                "r": "v"
+              },
+              {
+                "t": " arriving ships, "
+              },
+              {
+                "t": "streets",
+                "r": "s"
+              },
+              {
+                "t": " "
+              },
+              {
+                "t": "emptied",
+                "r": "v"
+              },
+              {
+                "t": " after dark",
+                "r": "mod"
+              },
+              {
+                "t": ", "
+              },
+              {
+                "t": "and",
+                "r": "conn"
+              },
+              {
+                "t": " "
+              },
+              {
+                "t": "local trade",
+                "r": "s"
+              },
+              {
+                "t": " "
+              },
+              {
+                "t": "began to collapse",
+                "r": "v"
+              },
+              {
+                "t": "."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "與此同時，",
                 "r": "conn"
@@ -2599,14 +2714,50 @@
                 "r": "v"
               },
               {
-                "t": "嚴厲禁令：",
-                "r": "plain"
+                "t": "嚴厲禁令："
               },
               {
-                "t": "港口封鎖入港船隻、天黑後街道空無一人、地方貿易也開始崩潰。",
-                "r": "clause"
+                "t": "港口",
+                "r": "s"
+              },
+              {
+                "t": "封鎖",
+                "r": "v"
+              },
+              {
+                "t": "入港船隻、"
+              },
+              {
+                "t": "天黑後",
+                "r": "mod"
+              },
+              {
+                "t": "街道",
+                "r": "s"
+              },
+              {
+                "t": "空無一人",
+                "r": "v"
+              },
+              {
+                "t": "、"
+              },
+              {
+                "t": "地方貿易",
+                "r": "s"
+              },
+              {
+                "t": "也"
+              },
+              {
+                "t": "開始崩潰",
+                "r": "v"
+              },
+              {
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {}
           }
         ],
         [
@@ -2615,19 +2766,17 @@
             "text": "Human reactions to such a historic shock also followed a familiar social phenomenon.",
             "zh": "人類面對這場歷史性衝擊的反應，也呈現出熟悉的社會現象。",
             "syntax": "主詞 Human reactions (to such a historic shock) + 動詞 followed + 受詞 a familiar social phenomenon（本段主題句）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Human reactions",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
                 "t": " to such a historic shock",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "also ",
@@ -2635,23 +2784,20 @@
               },
               {
                 "t": "followed",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "familiar ",
                 "r": "mod"
               },
               {
-                "t": "social phenomenon.",
-                "r": "plain"
+                "t": "social phenomenon."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "人類",
                 "r": "s"
@@ -2665,8 +2811,7 @@
                 "r": "s"
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
                 "t": "也",
@@ -2681,90 +2826,75 @@
                 "r": "mod"
               },
               {
-                "t": "社會現象。",
-                "r": "plain"
+                "t": "社會現象。"
               }
-            ]
+            ],
+            "tips": {}
           },
           {
             "id": "S10",
             "text": "Some people ran away into the countryside to save themselves; others searched for spiritual comfort in faith and quiet prayer; still others remained faithful to their neighbors, bringing food and water to locked doors.",
             "zh": "有些人逃往鄉間自保；另一些人在信仰與靜默祈禱中尋求心靈慰藉；還有些人始終忠誠守望鄰里，把食物和水送到緊閉的門前。",
             "syntax": "三組並列對照句型：Some people ... ; others ... ; still others ...（＋分詞構句 bringing food and water 表伴隨善行）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Some people",
-                "r": "s",
-                "l": "第一類人"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "ran away",
-                "r": "v",
-                "l": "動詞"
+                "r": "v"
               },
               {
-                "t": " into the countryside to save themselves;",
+                "t": " into the countryside to save themselves; ",
                 "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
               },
               {
                 "t": "others",
-                "r": "s",
-                "l": "第二類人"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "searched for",
-                "r": "v",
-                "l": "動詞"
+                "r": "v"
               },
               {
-                "t": " spiritual comfort ",
-                "r": "plain"
+                "t": " spiritual comfort"
               },
               {
-                "t": "in faith and quiet prayer;",
+                "t": " in faith and quiet prayer; ",
                 "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
               },
               {
                 "t": "still others",
                 "r": "s",
-                "l": "第三類人"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "remained faithful",
-                "r": "v",
-                "l": "動詞"
+                "r": "v"
               },
               {
-                "t": " to their neighbors, ",
-                "r": "plain"
+                "t": " to their neighbors, "
               },
               {
-                "t": "bringing food and water to locked doors.",
-                "r": "clause",
-                "l": "分詞構句（伴隨動作：送物資到門外）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(主)",
+                "t": "bringing food and water to locked doors."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "有些人",
                 "r": "s"
@@ -2790,118 +2920,131 @@
                 "r": "v"
               },
               {
-                "t": "心靈慰藉；",
-                "r": "plain"
+                "t": "心靈慰藉；"
               },
               {
                 "t": "還有些人",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "始終忠誠守望",
                 "r": "v"
               },
               {
-                "t": "鄰里，",
-                "r": "plain"
+                "t": "鄰里，"
               },
               {
-                "t": "把食物和水送到緊閉的門前。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "把食物和水送到緊閉的門前。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・現在分詞構句（主動）｜對應主詞 still others（還有些人）",
+                "body": "為什麼用主動 V-ing（bringing）？因為是主詞「還有些人」主動把食物和水送到鄰居門外，伴隨 remained faithful 一起發生。"
+              }
+            }
           },
           {
             "id": "S11",
             "text": "Even when medicines failed to fight off the infection, towns worked hard to retain their spirit and hold together.",
             "zh": "即使藥物無法擊退感染，城鎮居民仍努力保有凝聚力、彼此扶持撐住。",
             "syntax": "讓步子句 Even when medicines failed to ...｜主句：towns worked hard to retain ... and hold together。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Even when",
-                "r": "conn",
-                "l": "即使當…時"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "Even when",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " medicines failed to fight off the infection,"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "medicines",
-                "r": "s",
-                "l": "讓步主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "failed to fight off",
-                "r": "v",
-                "l": "讓步動詞"
-              },
-              {
-                "t": " the infection, ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "towns",
-                "r": "s",
-                "l": "主要主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "worked hard",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "to retain their spirit and hold together.",
-                "r": "clause",
-                "l": "不定詞（目的：保持信念並團結）"
+                "r": "adv",
+                "id": "adv2",
+                "pill": "副片語",
+                "t": "to retain their spirit and hold together."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "即使",
-                "r": "conn"
-              },
-              {
-                "t": "藥物",
-                "r": "s"
-              },
-              {
-                "t": "無法擊退",
-                "r": "v"
-              },
-              {
-                "t": "感染，",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "即使",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "藥物無法擊退感染，"
+                  }
+                ]
               },
               {
                 "t": "城鎮居民",
                 "r": "s"
               },
               {
-                "t": "仍",
-                "r": "plain"
+                "t": "仍"
               },
               {
                 "t": "努力",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
-                "t": "保有凝聚力、彼此扶持撐住。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv2",
+                "t": "保有凝聚力、彼此扶持撐住。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（讓步）｜即使藥物無法擊退感染",
+                "body": "Even when 引導讓步條件，凸顯即使醫療無力，城鎮依然展現凝聚力。"
+              },
+              "adv2": {
+                "fam": "adv",
+                "title": "副詞片語（目的不定詞）｜說明努力的目的",
+                "body": "to retain... and hold together 說明 worked hard 的目的（為了保有信念並撐在一起）。"
+              }
+            }
           }
         ],
         [
@@ -2910,39 +3053,34 @@
             "text": "Today, humanity stands on far firmer ground.",
             "zh": "如今，人類已站在穩固得多的基礎上。",
             "syntax": "時間副詞 Today｜主詞 humanity + 動詞 stands on far firmer ground（far 修飾比較級 firmer，表「穩固得多」）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Today, ",
                 "r": "mod"
               },
               {
                 "t": "humanity",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "stands",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " on ",
-                "r": "plain"
+                "t": " on "
               },
               {
                 "t": "far firmer ",
                 "r": "mod"
               },
               {
-                "t": "ground.",
-                "r": "plain"
+                "t": "ground."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "如今，",
                 "r": "mod"
@@ -2952,8 +3090,7 @@
                 "r": "s"
               },
               {
-                "t": "已",
-                "r": "plain"
+                "t": "已"
               },
               {
                 "t": "站在",
@@ -2964,95 +3101,61 @@
                 "r": "mod"
               },
               {
-                "t": "基礎上。",
-                "r": "plain"
+                "t": "基礎上。"
               }
-            ]
+            ],
+            "tips": {}
           },
           {
             "id": "S13",
             "text": "Global health organizations share open data quickly so doctors everywhere can catch up on new patterns of transmission and treat an infection before it turns fatal.",
             "zh": "全球衛生組織迅速分享公開數據，讓世界各地的醫師能掌握最新傳播模式，並在感染演變致命前及時治療。",
             "syntax": "主句：Global health organizations share open data quickly｜結果／目的 so：doctors can catch up on ... and treat ... before it turns fatal。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Global health organizations",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "share",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " open data ",
-                "r": "plain"
+                "t": " open data "
               },
               {
                 "t": "quickly ",
                 "r": "mod"
               },
               {
-                "t": "so",
-                "r": "conn",
-                "l": "以便（目的）"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "doctors",
-                "r": "s",
-                "l": "後半主詞"
-              },
-              {
-                "t": " everywhere",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "can catch up on",
-                "r": "v",
-                "l": "動詞 V1"
-              },
-              {
-                "t": " new patterns of transmission ",
-                "r": "plain"
-              },
-              {
-                "t": "and",
-                "r": "conn",
-                "l": "連接"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "treat",
-                "r": "v",
-                "l": "動詞 V2"
-              },
-              {
-                "t": " an infection ",
-                "r": "plain"
-              },
-              {
-                "t": "before it turns fatal.",
-                "r": "clause",
-                "l": "before 時間子句（趁它還沒致命前）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "so",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " doctors"
+                  },
+                  {
+                    "t": " everywhere",
+                    "r": "mod"
+                  },
+                  {
+                    "t": " can catch up on new patterns of transmission and treat an infection before it turns fatal."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "全球衛生組織",
                 "r": "s"
@@ -3063,131 +3166,120 @@
               },
               {
                 "t": "分享",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "公開數據，",
-                "r": "plain"
+                "t": "公開數據，"
               },
               {
-                "t": "讓",
-                "r": "conn"
-              },
-              {
-                "t": "世界各地的",
-                "r": "mod"
-              },
-              {
-                "t": "醫師",
-                "r": "s"
-              },
-              {
-                "t": "能掌握",
-                "r": "v"
-              },
-              {
-                "t": "最新傳播模式，",
-                "r": "plain"
-              },
-              {
-                "t": "並",
-                "r": "conn"
-              },
-              {
-                "t": "在感染演變致命前",
-                "r": "clause"
-              },
-              {
-                "t": "及時治療",
-                "r": "v"
-              },
-              {
-                "t": "。",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "讓",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "世界各地的",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "醫師能掌握最新傳播模式，並在感染演變致命前及時治療。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（目的：so...）｜說明分享公開數據的目的",
+                "body": "so (that) 引導目的副詞子句，裡面再套了一個 before 時間子句，說明「以便醫師及時掌握並治療」。"
+              }
+            }
           },
           {
             "id": "S14",
             "text": "Instead of burning objects out of blind fear, scientists study the exact cause of illness, build safer tools, and empower people to respond with calm confidence.",
             "zh": "科學家不再出於盲目恐懼去焚燒物品，而是研究確切病因、打造更安全的工具，並讓人們有能力以冷靜的信心因應。",
             "syntax": "對比片語 Instead of burning ...｜主詞 scientists + 三個並列動詞：study ...、build ...、and empower people to respond ...。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Instead of burning objects out of blind fear,",
-                "r": "clause",
-                "l": "對比片語（不再出於盲目恐懼）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "Instead of burning objects out of blind fear,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "scientists",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "study",
                 "r": "v",
-                "l": "動詞 V1"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " the exact cause ",
-                "r": "plain"
+                "t": " the exact cause"
               },
               {
-                "t": "of illness,",
+                "t": " of illness",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": ", "
               },
               {
                 "t": "build",
                 "r": "v",
-                "l": "動詞 V2"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " safer tools, ",
-                "r": "plain"
+                "t": " safer tools, "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "empower",
                 "r": "v",
-                "l": "動詞 V3"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " people to respond ",
-                "r": "plain"
+                "t": " people to respond"
               },
               {
-                "t": "with calm confidence.",
+                "t": " with calm confidence.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "科學家",
                 "r": "s"
               },
               {
-                "t": "不再出於盲目恐懼去焚燒物品，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "不再出於盲目恐懼去焚燒物品，"
               },
               {
                 "t": "而是",
@@ -3195,19 +3287,23 @@
               },
               {
                 "t": "研究",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "確切病因、",
-                "r": "plain"
+                "t": "確切病因、"
               },
               {
                 "t": "打造",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "更安全的工具，",
-                "r": "plain"
+                "t": "更安全的工具，"
               },
               {
                 "t": "並",
@@ -3215,66 +3311,126 @@
               },
               {
                 "t": "讓人們有能力",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "以冷靜的信心",
                 "r": "mod"
               },
               {
-                "t": "因應。",
-                "r": "plain"
+                "t": "因應。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（對比：Instead of + V-ing）",
+                "body": "對比中世紀的盲目恐懼與現代科學家的三個理性行動（study / build / empower）。"
+              }
+            }
           },
           {
             "id": "S15",
             "text": "Looking back at historical records reminds us that while pandemics may return, shared knowledge and steady courage remain our strongest defense.",
             "zh": "回顧歷史紀錄提醒我們：雖然大流行可能捲土重來，但共享知識與沉著勇氣始終是我們最強大的防線。",
             "syntax": "動名詞當主詞：Looking back at historical records + 動詞 reminds us + that 子句（while 讓步子句 + shared knowledge and steady courage remain ...）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Looking back at historical records",
-                "r": "s",
-                "l": "動名詞主詞 S"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名片語",
+                "t": "Looking back at historical records"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "reminds",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1",
+                  "n2"
+                ]
               },
               {
-                "t": " us ",
-                "r": "plain"
+                "t": " us "
               },
               {
-                "t": "that while pandemics may return, shared knowledge and steady courage remain our strongest defense.",
-                "r": "clause",
-                "l": "that 名詞子句（內含 while 雖然轉折）"
+                "r": "noun",
+                "id": "n2",
+                "pill": "名子句",
+                "c": [
+                  {
+                    "t": "that "
+                  },
+                  {
+                    "r": "adv",
+                    "id": "adv1",
+                    "pill": "副子句",
+                    "t": "while pandemics may return,"
+                  },
+                  {
+                    "t": " shared knowledge and steady courage remain our strongest defense."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "回顧歷史紀錄",
-                "r": "s"
+                "r": "noun",
+                "id": "n1",
+                "t": "回顧歷史紀錄"
               },
               {
                 "t": "提醒",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1",
+                  "n2"
+                ]
               },
               {
-                "t": "我們：",
-                "r": "plain"
+                "t": "我們："
               },
               {
-                "t": "雖然大流行可能捲土重來，但共享知識與沉著勇氣始終是我們最強大的防線。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n2",
+                "c": [
+                  {
+                    "r": "adv",
+                    "id": "adv1",
+                    "t": "雖然大流行可能捲土重來，"
+                  },
+                  {
+                    "t": "但",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "共享知識與沉著勇氣始終是我們最強大的防線。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞片語（動名詞）｜當 reminds 的主詞 S",
+                "body": "動名詞片語「回顧歷史紀錄」整包當整句主詞 S（單數，接 reminds）。"
+              },
+              "n2": {
+                "fam": "noun",
+                "title": "名詞子句｜當 reminds 的受詞 O（第1個 that 可省・完整句 ✓）",
+                "body": "整包 that 子句當動詞 reminds 的受詞；裡面先插了一個 while 讓步副詞子句，真正核心是 shared knowledge and steady courage remain our strongest defense。"
+              },
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（讓步）｜雖然大流行可能捲土重來",
+                "body": "嵌在名詞子句內的 while 讓步副詞子句，按「只看骨幹」會自動退淡，讓紫框核心主張更清楚！"
+              }
+            }
           }
         ]
       ]
@@ -5128,120 +5284,129 @@
             "text": "Almost anyone who starts a new workout routine knows the surprise of waking up the next morning with legs too stiff to climb the stairs.",
             "zh": "幾乎任何剛開始新運動計畫的人，都體會過隔天早上醒來雙腿僵硬到爬不動樓梯的驚訝。",
             "syntax": "主詞 Almost anyone (who starts a new workout routine) + 動詞 knows the surprise｜too stiff to climb（太僵硬以致於爬不動）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Almost anyone",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "who starts a new workout routine",
-                "r": "clause",
-                "l": "who 關係子句（開始新運動習慣）"
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "t": "who "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "補主詞 S"
+                  },
+                  {
+                    "t": "starts a new workout routine"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "knows",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " the surprise ",
-                "r": "plain"
+                "t": " the surprise"
               },
               {
-                "t": "of waking up the next morning ",
+                "t": " of waking up the next morning with legs too stiff to climb the stairs.",
                 "r": "mod"
-              },
-              {
-                "t": "with legs too stiff to climb the stairs.",
-                "r": "clause",
-                "l": "too...to...（僵硬到爬不動樓梯）"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "幾乎任何",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": "剛開始新運動計畫的",
-                "r": "clause"
+                "r": "adj",
+                "id": "a1",
+                "t": "剛開始新運動計畫的"
               },
               {
                 "t": "人",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": "，都",
-                "r": "plain"
+                "t": "，都"
               },
               {
                 "t": "體會過",
                 "r": "v"
               },
               {
-                "t": "隔天早上醒來",
+                "t": "隔天早上醒來雙腿僵硬到爬不動樓梯的",
                 "r": "mod"
               },
               {
-                "t": "雙腿僵硬到爬不動樓梯",
-                "r": "clause"
-              },
-              {
-                "t": "的驚訝。",
-                "r": "plain"
+                "t": "驚訝。"
               }
-            ]
+            ],
+            "tips": {
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 anyone（任何人）｜缺主詞 S（who 不可省）",
+                "body": "who 代替 anyone 補上子句主詞 S，修飾主詞 Almost anyone，不可省略。"
+              }
+            }
           },
           {
             "id": "S2",
             "text": "This familiar ache is called delayed onset muscle soreness, and it often follows unfamiliar or heavy exercise, peaking one to two days later.",
             "zh": "這種熟悉的痠痛稱為延遲性肌肉痠痛，常出現在不熟悉或高強度的運動之後，並在一到兩天後達到高峰。",
             "syntax": "兩個並列子句：This ache is called ... and it often follows ...｜分詞構句 peaking one to two days later（補充說明高峰時間）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "This familiar ache",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "is called",
-                "r": "v",
-                "l": "被動動詞 V"
+                "r": "v"
               },
               {
-                "t": " delayed onset muscle soreness, ",
-                "r": "plain"
+                "t": " delayed onset muscle soreness, "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "it",
                 "r": "s",
-                "l": "後半主詞 S"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "often ",
@@ -5249,28 +5414,26 @@
               },
               {
                 "t": "follows",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "unfamiliar or heavy ",
                 "r": "mod"
               },
               {
-                "t": "exercise, ",
-                "r": "plain"
+                "t": "exercise, "
               },
               {
-                "t": "peaking one to two days later.",
-                "r": "clause",
-                "l": "分詞構句（補充：一兩天後達高峰）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(主)",
+                "t": "peaking one to two days later."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "這種熟悉的痠痛",
                 "r": "s"
@@ -5280,8 +5443,7 @@
                 "r": "v"
               },
               {
-                "t": "延遲性肌肉痠痛，",
-                "r": "plain"
+                "t": "延遲性肌肉痠痛，"
               },
               {
                 "t": "常",
@@ -5296,100 +5458,146 @@
                 "r": "mod"
               },
               {
-                "t": "運動之後，",
-                "r": "plain"
+                "t": "運動之後，"
               },
               {
                 "t": "並",
                 "r": "conn"
               },
               {
-                "t": "在一到兩天後達到高峰。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "在一到兩天後達到高峰。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・現在分詞構句（主動）｜對應主詞 it（這種痠痛）",
+                "body": "為什麼用主動 V-ing（peaking）？因為 peak 是不及物動詞「達到高峰」，是痠痛本身主動達到高峰，補充說明時間點。"
+              }
+            }
           },
           {
             "id": "S3",
             "text": "Many beginners worry that the discomfort means they have hurt themselves, yet sports science offers a calmer view.",
             "zh": "許多新手擔心這種不適代表自己受傷了，但運動科學提供了更冷靜客觀的觀點。",
             "syntax": "Many beginners worry + that 子句（擔心不適代表受傷）｜轉折 yet｜sports science offers a calmer view。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Many beginners",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "worry",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "that the discomfort means they have hurt themselves,",
-                "r": "clause",
-                "l": "that 名詞子句（擔心自己受傷了）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "c": [
+                  {
+                    "t": "that the discomfort "
+                  },
+                  {
+                    "t": "means",
+                    "host": [
+                      "n2"
+                    ]
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "noun",
+                    "t": "省 that",
+                    "id": "n2"
+                  },
+                  {
+                    "r": "noun",
+                    "id": "n2",
+                    "pill": "名子句",
+                    "t": "they have hurt themselves"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": ", "
               },
               {
                 "t": "yet",
-                "r": "conn",
-                "l": "轉折"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "sports science",
-                "r": "s",
-                "l": "後半主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "offers",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "calmer ",
                 "r": "mod"
               },
               {
-                "t": "view.",
-                "r": "plain"
+                "t": "view."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "許多新手",
                 "r": "s"
               },
               {
                 "t": "擔心",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "這種不適代表自己受傷了，",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "c": [
+                  {
+                    "t": "這種不適"
+                  },
+                  {
+                    "t": "代表",
+                    "host": [
+                      "n2"
+                    ]
+                  },
+                  {
+                    "r": "noun",
+                    "id": "n2",
+                    "t": "自己受傷了"
+                  }
+                ]
+              },
+              {
+                "t": "，"
               },
               {
                 "t": "但",
@@ -5408,86 +5616,97 @@
                 "r": "mod"
               },
               {
-                "t": "觀點。",
-                "r": "plain"
+                "t": "觀點。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "外層名詞子句｜當 worry 的受詞 O（第1個 that 可省・完整句 ✓）",
+                "body": "整包 that 子句當動詞 worry（擔心）的受詞；因為是第一個受詞 that 可省略，但若同動詞接第二個並列受詞 and that... 則不可省。"
+              },
+              "n2": {
+                "fam": "noun",
+                "title": "內層名詞子句｜當 means 的受詞 O（已省略 that・完整句 ✓）",
+                "body": "動詞 means（代表）後面其實省略了一個受詞 that（means [that] they have hurt themselves），整句完整不缺主詞或受詞！"
+              }
+            }
           },
           {
             "id": "S4",
             "text": "Usually, this dull soreness stems from normal stress in muscle tissue as your body adapts to new demands, though soreness alone cannot show whether a real tear has happened.",
             "zh": "通常，這種隱隱的痠痛源自於身體適應新負荷時肌肉組織承受的正常壓力，不過單靠痠痛本身無法判斷肌肉是否真的撕裂。",
             "syntax": "主句：this dull soreness stems from normal stress｜時間 as ...｜讓步 though：soreness alone cannot show whether ...（無法單靠它判斷是否真的撕裂）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Usually, ",
                 "r": "mod"
               },
               {
                 "t": "this dull soreness",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "stems from",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
-                "t": " normal stress ",
-                "r": "plain"
+                "t": " normal stress"
               },
               {
-                "t": "in muscle tissue ",
+                "t": " in muscle tissue",
                 "r": "mod"
               },
               {
-                "t": "as your body adapts to new demands,",
-                "r": "clause",
-                "l": "as 時間／原因子句（當身體適應新強度）"
+                "t": " "
               },
               {
-                "t": " ",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "t": "as your body adapts to new demands,"
               },
               {
-                "t": "though",
-                "r": "conn",
-                "l": "雖然（謹慎補充）"
+                "t": " "
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "soreness alone",
-                "r": "s",
-                "l": "讓步主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "cannot show",
-                "r": "v",
-                "l": "讓步動詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "whether a real tear has happened.",
-                "r": "clause",
-                "l": "whether 名詞子句（是否真的拉傷）"
+                "r": "adv",
+                "id": "adv2",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "though",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " soreness alone cannot "
+                  },
+                  {
+                    "t": "show",
+                    "host": [
+                      "n1"
+                    ]
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "r": "noun",
+                    "id": "n1",
+                    "pill": "名子句",
+                    "t": "whether a real tear has happened."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "通常，",
                 "r": "mod"
@@ -5498,37 +5717,66 @@
               },
               {
                 "t": "源自於",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
-                "t": "身體適應新負荷時",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "身體適應新負荷時"
               },
               {
                 "t": "肌肉組織承受的",
                 "r": "mod"
               },
               {
-                "t": "正常壓力，",
-                "r": "plain"
+                "t": "正常壓力，"
               },
               {
-                "t": "不過",
-                "r": "conn"
-              },
-              {
-                "t": "單靠痠痛本身",
-                "r": "s"
-              },
-              {
-                "t": "無法判斷",
-                "r": "v"
-              },
-              {
-                "t": "肌肉是否真的撕裂。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv2",
+                "c": [
+                  {
+                    "t": "不過",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "單靠痠痛本身"
+                  },
+                  {
+                    "t": "無法判斷",
+                    "host": [
+                      "n1"
+                    ]
+                  },
+                  {
+                    "r": "noun",
+                    "id": "n1",
+                    "t": "肌肉是否真的撕裂。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間／原因）｜當身體適應新負荷時",
+                "body": "as 引導背景說明，拿掉後主句 this dull soreness stems from normal stress 依然完整。"
+              },
+              "adv2": {
+                "fam": "adv",
+                "title": "副詞子句（讓步）｜不過單靠痠痛無法判斷",
+                "body": "though 引導謹慎的醫學補充，裡面再套了一個 whether 名詞子句。"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 show 的受詞 O（完整句 ✓）",
+                "body": "whether 引導的名詞子句當動詞 show（顯示／判斷）的受詞，表示「是否真的撕裂」。"
+              }
+            }
           }
         ],
         [
@@ -5537,230 +5785,206 @@
             "text": "Still, knowing the difference between normal soreness and a real injury is vital.",
             "zh": "儘管如此，分清楚正常痠痛與真正受傷之間的差別至關重要。",
             "syntax": "動名詞當主詞：knowing the difference (between A and B) + 單數動詞 is vital。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Still,",
-                "r": "conn",
-                "l": "然而"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "knowing the difference",
-                "r": "s",
-                "l": "動名詞主詞 S"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名片語",
+                "c": [
+                  {
+                    "t": "knowing the difference"
+                  },
+                  {
+                    "t": " between normal soreness and a real injury",
+                    "r": "mod"
+                  }
+                ]
               },
               {
-                "t": " between normal soreness and a real injury",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "is",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " vital.",
-                "r": "plain"
+                "t": " vital."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "儘管如此，",
                 "r": "conn"
               },
               {
-                "t": "分清楚",
-                "r": "s"
-              },
-              {
-                "t": "正常痠痛與真正受傷之間的",
-                "r": "mod"
-              },
-              {
-                "t": "差別",
-                "r": "s"
+                "r": "noun",
+                "id": "n1",
+                "c": [
+                  {
+                    "t": "分清楚"
+                  },
+                  {
+                    "t": "正常痠痛與真正受傷之間的",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "差別"
+                  }
+                ]
               },
               {
                 "t": "至關重要",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "。",
-                "r": "plain"
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞片語（動名詞）｜當 is 的主詞 S",
+                "body": "動名詞片語「分清楚正常痠痛與真正受傷的差別」整包當主詞 S（視為單數，接 is）。"
+              }
+            }
           },
           {
             "id": "S6",
             "text": "If sudden, sharp pain strikes a joint or an ankle begins to swell, stop exercising right away and see a doctor; pushing through pain can worsen the damage and result in weeks away from training.",
             "zh": "如果關節突然劇痛或腳踝開始腫脹，請立刻停止運動並就醫；硬撐著痛繼續練只會讓傷勢惡化，導致好幾週無法訓練。",
             "syntax": "條件句 If ... + 祈使句 stop ... and see a doctor｜分號後解釋後果：pushing through pain（動名詞主詞）can worsen ... and result in ...。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "If",
-                "r": "conn",
-                "l": "如果（條件）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "If",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " sudden, sharp pain strikes a joint or an ankle begins to swell,"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "sudden, sharp pain",
-                "r": "s",
-                "l": "條件主詞 1"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "strikes",
-                "r": "v",
-                "l": "動詞"
-              },
-              {
-                "t": " a joint ",
-                "r": "plain"
-              },
-              {
-                "t": "or",
-                "r": "conn",
-                "l": "或者"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "an ankle",
-                "r": "s",
-                "l": "條件主詞 2"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "begins to swell",
-                "r": "v",
-                "l": "動詞"
-              },
-              {
-                "t": ", ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "stop",
                 "r": "v",
-                "l": "祈使動詞 1"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " exercising right away ",
-                "r": "plain"
+                "t": " exercising "
+              },
+              {
+                "t": "right away ",
+                "r": "mod"
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "see",
                 "r": "v",
-                "l": "祈使動詞 2"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " a doctor; ",
-                "r": "plain"
+                "t": " a doctor; "
               },
               {
-                "t": "pushing through pain",
-                "r": "s",
-                "l": "分號後動名詞主詞"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名片語",
+                "t": "pushing through pain"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "can worsen",
                 "r": "v",
-                "l": "動詞 V1"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " the damage ",
-                "r": "plain"
+                "t": " the damage "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "result in",
                 "r": "v",
-                "l": "動詞 V2"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " weeks away from training.",
-                "r": "plain"
+                "t": " weeks away from training."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "如果",
-                "r": "conn"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "如果",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "關節突然劇痛"
+                  },
+                  {
+                    "t": "或",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "腳踝開始腫脹，"
+                  }
+                ]
               },
               {
-                "t": "關節",
-                "r": "s"
-              },
-              {
-                "t": "突然",
-                "r": "plain"
-              },
-              {
-                "t": "劇痛",
-                "r": "v"
-              },
-              {
-                "t": "或",
-                "r": "conn"
-              },
-              {
-                "t": "腳踝",
-                "r": "s"
-              },
-              {
-                "t": "開始腫脹",
-                "r": "v"
-              },
-              {
-                "t": "，請立刻",
-                "r": "plain"
+                "t": "請立刻"
               },
               {
                 "t": "停止",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "運動",
-                "r": "plain"
+                "t": "運動"
               },
               {
                 "t": "並",
@@ -5768,197 +5992,216 @@
               },
               {
                 "t": "就醫",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "；",
-                "r": "plain"
+                "t": "；"
               },
               {
-                "t": "硬撐著痛繼續練",
-                "r": "s"
+                "r": "noun",
+                "id": "n1",
+                "t": "硬撐著痛繼續練"
               },
               {
-                "t": "只會",
-                "r": "plain"
+                "t": "只會"
               },
               {
                 "t": "讓傷勢惡化",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
                 "t": "導致",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "好幾週無法訓練。",
-                "r": "plain"
+                "t": "好幾週無法訓練。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（條件）｜如果關節劇痛或腳踝腫脹",
+                "body": "If 引導假設條件，主句用祈使句 stop... and see... 直接給出行動建議。"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞片語（動名詞）｜當分號後的主詞 S",
+                "body": "pushing through pain（硬撐著痛繼續練）整包當主詞 S，後接兩個並列動詞 can worsen 和 result in。"
+              }
+            }
           },
           {
             "id": "S7",
             "text": "Instead of treating a possible injury yourself, ask for medical advice before using a bandage for light compression or raising the hurt area for elevation.",
             "zh": "與其自行處理疑似傷勢，在使用繃帶輕度加壓或墊高受傷部位之前，應先徵詢醫療建議。",
             "syntax": "Instead of V-ing｜主句祈使句：ask for medical advice｜before + 兩個並列 V-ing（using ... or raising ...）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Instead of treating a possible injury yourself,",
-                "r": "clause",
-                "l": "對比片語（別自己亂處理疑似傷害）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "Instead of treating a possible injury yourself,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "ask for",
                 "r": "v",
-                "l": "祈使動詞 V"
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
-                "t": " medical advice ",
-                "r": "plain"
+                "t": " medical advice "
               },
               {
-                "t": "before using a bandage for light compression or raising the hurt area for elevation.",
-                "r": "clause",
-                "l": "before + V-ing（先問醫師再加壓或抬高）"
+                "r": "adv",
+                "id": "adv2",
+                "pill": "副片語",
+                "t": "before using a bandage for light compression or raising the hurt area for elevation."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "與其自行處理疑似傷勢，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "與其自行處理疑似傷勢，"
               },
               {
-                "t": "在使用繃帶輕度加壓或墊高受傷部位之前，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv2",
+                "t": "在使用繃帶輕度加壓或墊高受傷部位之前，"
               },
               {
-                "t": "應先",
-                "r": "plain"
+                "t": "應先"
               },
               {
                 "t": "徵詢",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
-                "t": "醫療建議。",
-                "r": "plain"
+                "t": "醫療建議。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（對比：Instead of + V-ing）",
+                "body": "先排除錯誤做法（自行處理），真正祈使主句是 ask for medical advice。"
+              },
+              "adv2": {
+                "fam": "adv",
+                "title": "副詞片語（時間：before + V-ing）",
+                "body": "before 這裡當介系詞，後面並列兩個動名詞 using... 和 raising...，強調「先問醫護再動作」。"
+              }
+            }
           },
           {
             "id": "S8",
             "text": "When a doctor suggests rest and a wrap to compress light swelling gently—never tightly enough to block blood flow—proper care helps the body heal safely.",
             "zh": "當醫師建議休息並以繃帶輕柔加壓消腫時——切記絕不能纏緊到阻斷血流——適當的照護就能幫助身體安全復原。",
             "syntax": "時間子句 When a doctor suggests ...（破折號內補充提醒：絕不可緊到阻斷血流）｜主句：proper care helps the body heal safely。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "When",
-                "r": "conn",
-                "l": "當…時"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "a doctor",
-                "r": "s",
-                "l": "時間主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "suggests",
-                "r": "v",
-                "l": "時間動詞"
-              },
-              {
-                "t": " rest and a wrap ",
-                "r": "plain"
-              },
-              {
-                "t": "to compress light swelling gently—never tightly enough to block blood flow—",
-                "r": "mod"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "When",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " a doctor suggests rest and a wrap to compress light swelling gently—never tightly enough to block blood flow—"
+                  }
+                ]
               },
               {
                 "t": "proper care",
-                "r": "s",
-                "l": "主要主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "helps",
                 "r": "v",
-                "l": "主要動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " the body heal ",
-                "r": "plain"
+                "t": " the body heal"
               },
               {
-                "t": "safely.",
+                "t": " safely.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "當",
-                "r": "conn"
-              },
-              {
-                "t": "醫師",
-                "r": "s"
-              },
-              {
-                "t": "建議",
-                "r": "v"
-              },
-              {
-                "t": "休息並以繃帶",
-                "r": "plain"
-              },
-              {
-                "t": "輕柔加壓消腫時——切記絕不能纏緊到阻斷血流——",
-                "r": "mod"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "當",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "醫師建議休息並以繃帶輕柔加壓消腫時——切記絕不能纏緊到阻斷血流——"
+                  }
+                ]
               },
               {
                 "t": "適當的照護",
                 "r": "s"
               },
               {
-                "t": "就能",
-                "r": "plain"
+                "t": "就能"
               },
               {
                 "t": "幫助",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "身體",
-                "r": "plain"
+                "t": "身體"
               },
               {
                 "t": "安全",
                 "r": "mod"
               },
               {
-                "t": "復原。",
-                "r": "plain"
+                "t": "復原。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間條件）｜當醫師建議休息與輕柔加壓時",
+                "body": "整個超長 When 子句（含破折號補充叮嚀）都是前提背景；按「只看骨幹」將它淡化後，主句 proper care helps the body heal 立刻浮出來！"
+              }
+            }
           }
         ],
         [
@@ -5967,167 +6210,192 @@
             "text": "When athletes prepare for hard competition, they look for safe ways to shorten recovery time and relieve tightness.",
             "zh": "運動員備戰艱苦賽事時，都會尋找安全的方法來縮短恢復時間並緩解緊繃感。",
             "syntax": "When athletes prepare ...｜主句：they look for safe ways to shorten ... and relieve ...（不定詞修飾 ways）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "When",
-                "r": "conn",
-                "l": "當…時"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "When",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " athletes prepare"
+                  },
+                  {
+                    "t": " for hard competition,",
+                    "r": "mod"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "athletes",
-                "r": "s",
-                "l": "時間主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "prepare",
-                "r": "v",
-                "l": "時間動詞"
-              },
-              {
-                "t": " for hard competition,",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "they",
-                "r": "s",
-                "l": "主要主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "look for",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " safe ways ",
-                "r": "plain"
+                "t": " safe "
               },
               {
-                "t": "to shorten recovery time and relieve tightness.",
-                "r": "clause",
-                "l": "不定詞（修飾 ways：縮短恢復、舒緩緊繃）"
+                "t": "ways",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "pill": "形片語",
+                "t": "to shorten recovery time and relieve tightness."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "運動員",
-                "r": "s"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "運動員備戰"
+                  },
+                  {
+                    "t": "艱苦賽事",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "時，",
+                    "r": "conn"
+                  }
+                ]
               },
               {
-                "t": "備戰",
-                "r": "v"
-              },
-              {
-                "t": "艱苦賽事",
-                "r": "mod"
-              },
-              {
-                "t": "時，",
-                "r": "conn"
-              },
-              {
-                "t": "都會",
-                "r": "plain"
+                "t": "都會"
               },
               {
                 "t": "尋找",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "安全的方法",
-                "r": "plain"
+                "t": "安全的"
               },
               {
-                "t": "來縮短恢復時間並緩解緊繃感。",
-                "r": "clause"
+                "t": "方法",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "t": "來縮短恢復時間並緩解緊繃感。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間）｜當運動員備戰艱苦賽事時",
+                "body": "When 引導時間背景，拿掉後主句 they look for safe ways 依然完整。"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞片語（後位不定詞）｜修飾 ways（方法）",
+                "body": "to shorten... and relieve... 放在名詞 ways 後面說明「用來縮短恢復時間並緩解緊繃的方法」。"
+              }
+            }
           },
           {
             "id": "S10",
             "text": "Beyond Western methods like ice baths and light stretching, ancient Eastern practices have drawn wide attention on the global stage.",
             "zh": "除了冰浴和輕度伸展等西方做法外，古老的東方療法也在國際舞台上備受矚目。",
             "syntax": "介系詞片語 Beyond Western methods ...（除了西方方法之外）｜主句：ancient Eastern practices have drawn wide attention。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Beyond Western methods",
-                "r": "clause",
-                "l": "介系詞片語（除了西方療法之外）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "c": [
+                  {
+                    "t": "Beyond Western methods"
+                  },
+                  {
+                    "t": " like ice baths and light stretching,",
+                    "r": "mod"
+                  }
+                ]
               },
               {
-                "t": " like ice baths and light stretching,",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "ancient Eastern practices",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "have drawn",
                 "r": "v",
-                "l": "完成式動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "wide ",
                 "r": "mod"
               },
               {
-                "t": "attention ",
-                "r": "plain"
+                "t": "attention"
               },
               {
-                "t": "on the global stage.",
+                "t": " on the global stage.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "除了",
-                "r": "clause"
-              },
-              {
-                "t": "冰浴和輕度伸展等",
-                "r": "mod"
-              },
-              {
-                "t": "西方做法外，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "除了"
+                  },
+                  {
+                    "t": "冰浴和輕度伸展等",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "西方做法外，"
+                  }
+                ]
               },
               {
                 "t": "古老的東方療法",
                 "r": "s"
               },
               {
-                "t": "也",
-                "r": "plain"
+                "t": "也"
               },
               {
                 "t": "在國際舞台上",
@@ -6135,61 +6403,69 @@
               },
               {
                 "t": "備受矚目",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "。",
-                "r": "plain"
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（範圍補充：Beyond...）",
+                "body": "交代「除了冰浴、伸展等西方做法之外」的背景，真正主詞是 ancient Eastern practices。"
+              }
+            }
           },
           {
             "id": "S11",
             "text": "In acupuncture, a skilled specialist will insert a hair-thin needle into chosen body points to stimulate nerves and ease discomfort.",
             "zh": "在針灸中，熟練的專業人員會將細如髮絲的針扎入特定穴位，以刺激神經並減輕不適。",
             "syntax": "主詞 a skilled specialist + 動詞 will insert A into B + 目的不定詞 to stimulate ... and ease ...。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "In acupuncture, ",
                 "r": "mod"
               },
               {
                 "t": "a skilled specialist",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "will insert",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "hair-thin ",
                 "r": "mod"
               },
               {
-                "t": "needle ",
-                "r": "plain"
+                "t": "needle"
               },
               {
-                "t": "into chosen body points ",
+                "t": " into chosen body points ",
                 "r": "mod"
               },
               {
-                "t": "to stimulate nerves and ease discomfort.",
-                "r": "clause",
-                "l": "不定詞（目的：刺激神經、緩解不適）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "to stimulate nerves and ease discomfort."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "在針灸中，",
                 "r": "mod"
@@ -6199,37 +6475,46 @@
                 "r": "s"
               },
               {
-                "t": "會將",
-                "r": "plain"
+                "t": "會將"
               },
               {
                 "t": "細如髮絲的",
                 "r": "mod"
               },
               {
-                "t": "針",
-                "r": "plain"
+                "t": "針"
               },
               {
                 "t": "扎入",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "特定穴位，",
                 "r": "mod"
               },
               {
-                "t": "以刺激神經並減輕不適。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "以刺激神經並減輕不適。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（目的不定詞）｜說明扎針的目的",
+                "body": "to stimulate... and ease... 修飾動詞 insert，說明「為了刺激神經並減輕不適」。"
+              }
+            }
           },
           {
             "id": "S12",
             "text": "In cupping, special cups suck air away from the skin, lifting the tissue in hopes of speeding up circulation and leaving recognizable circular marks behind.",
             "zh": "而在拔罐中，特製罐子會把皮膚上的空氣吸走、將組織向上吸起，希望能加快血液循環，並留下明顯的圓形印記。",
             "syntax": "主句：special cups suck air away ...｜兩個並列分詞構句表伴隨動作與結果：lifting the tissue ... and leaving circular marks behind。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "In cupping, ",
                 "r": "mod"
@@ -6237,53 +6522,62 @@
               {
                 "t": "special cups",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "suck",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " air away from the skin, ",
-                "r": "plain"
+                "t": " air away from the skin, "
               },
               {
-                "t": "lifting the tissue in hopes of speeding up circulation and leaving recognizable circular marks behind.",
-                "r": "clause",
-                "l": "分詞構句（並列兩個伴隨作用與結果）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(主)",
+                "t": "lifting the tissue in hopes of speeding up circulation and leaving recognizable circular marks behind."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "而在拔罐中，",
                 "r": "mod"
               },
               {
                 "t": "特製罐子",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "會把皮膚上的空氣",
-                "r": "plain"
+                "t": "會把皮膚上的空氣"
               },
               {
                 "t": "吸走",
                 "r": "v"
               },
               {
-                "t": "、",
-                "r": "plain"
+                "t": "、"
               },
               {
-                "t": "將組織向上吸起，希望能加快血液循環，並留下明顯的圓形印記。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "將組織向上吸起，希望能加快血液循環，並留下明顯的圓形印記。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・現在分詞構句（主動）｜對應主詞 special cups（特製罐子）",
+                "body": "為什麼用主動 V-ing（lifting 和 leaving）？因為是主詞「特製罐子」主動把組織吸起並留下圓形印記，表示伴隨吸氣而發生的動作與結果。"
+              }
+            }
           }
         ],
         [
@@ -6292,79 +6586,86 @@
             "text": "Researchers are still studying how well these Eastern practices work for different conditions, and some express doubt about whether cupping brings relief through better circulation or mainly through a mental effect.",
             "zh": "研究人員仍在探討這些東方療法對不同狀況究竟有多有效，有些人也質疑拔罐帶來舒緩究竟是靠促進循環，還是主要來自心理作用。",
             "syntax": "前半句：Researchers are studying + how well 子句｜後半句：some express doubt about + whether ... or ...（質疑究竟是前者還是後者）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Researchers",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "are still studying",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "how well these Eastern practices work for different conditions,",
-                "r": "clause",
-                "l": "how 名詞子句（研究成效如何）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "how well these Eastern practices work for different conditions,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "some",
-                "r": "s",
-                "l": "後半主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "express",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " doubt about ",
-                "r": "plain"
+                "t": " doubt "
               },
               {
-                "t": "whether cupping brings relief through better circulation or mainly through a mental effect.",
-                "r": "clause",
-                "l": "whether...or... 名詞子句（是靠循環還是心理作用）"
+                "t": "about",
+                "host": [
+                  "n2"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "noun",
+                "id": "n2",
+                "pill": "名子句",
+                "t": "whether cupping brings relief through better circulation or mainly through a mental effect."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "研究人員",
                 "r": "s"
               },
               {
                 "t": "仍在探討",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "這些東方療法對不同狀況究竟有多有效，",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "t": "這些東方療法對不同狀況究竟有多有效，"
               },
               {
                 "t": "有些人",
@@ -6376,144 +6677,159 @@
               },
               {
                 "t": "質疑",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n2"
+                ]
               },
               {
-                "t": "拔罐帶來舒緩究竟是靠促進循環，還是主要來自心理作用。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n2",
+                "t": "拔罐帶來舒緩究竟是靠促進循環，還是主要來自心理作用。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 studying 的受詞 O",
+                "body": "how well... 引導間接問句名詞子句，當動詞 studying（研究）的受詞。"
+              },
+              "n2": {
+                "fam": "noun",
+                "title": "名詞子句｜當介系詞 about 的受詞 O（完整句 ✓）",
+                "body": "whether...or... 引導名詞子句當介系詞 about 的受詞，表達質疑「究竟是靠循環還是心理作用」。"
+              }
+            }
           },
           {
             "id": "S14",
             "text": "Even when scientists remain doubtful, many competitive runners and swimmers report that they perform with greater ease after these treatments.",
             "zh": "即使科學家仍持保留態度，許多競技跑者與游泳選手仍表示，接受這些療法後比賽表現更輕鬆自在。",
             "syntax": "讓步子句 Even when scientists remain doubtful｜主句：many runners and swimmers report + that 子句。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Even when",
-                "r": "conn",
-                "l": "即使當…時"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "Even when",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " scientists remain doubtful,"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "scientists",
-                "r": "s",
-                "l": "讓步主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "remain doubtful",
-                "r": "v",
-                "l": "讓步動詞"
-              },
-              {
-                "t": ", ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "many competitive runners and swimmers",
-                "r": "s",
-                "l": "主要主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "report",
                 "r": "v",
-                "l": "主要動詞 V"
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "that they perform with greater ease after these treatments.",
-                "r": "clause",
-                "l": "that 名詞子句（回報的自身感受）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "that they perform with greater ease after these treatments."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "即使",
-                "r": "conn"
-              },
-              {
-                "t": "科學家",
-                "r": "s"
-              },
-              {
-                "t": "仍持保留態度",
-                "r": "v"
-              },
-              {
-                "t": "，",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "即使",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "科學家仍持保留態度，"
+                  }
+                ]
               },
               {
                 "t": "許多競技跑者與游泳選手",
                 "r": "s"
               },
               {
-                "t": "仍",
-                "r": "plain"
+                "t": "仍"
               },
               {
                 "t": "表示",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
-                "t": "接受這些療法後比賽表現更輕鬆自在。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "t": "接受這些療法後比賽表現更輕鬆自在。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（讓步）｜即使科學家仍持保留態度",
+                "body": "Even when 引導讓步對比，拿掉後主句 many runners and swimmers report that... 依然完整。"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 report 的受詞 O（第1個 that 可省・完整句 ✓）",
+                "body": "整包 that 子句當動詞 report（表示／回報）的受詞，子句內完整不缺字；受詞第 1 個 that 可省略。"
+              }
+            }
           },
           {
             "id": "S15",
             "text": "In the end, top athletic performance does not come from one magic trick alone.",
             "zh": "說到底，頂尖的運動表現從來不是靠單一神奇妙招就能達成。",
             "syntax": "轉折總結 In the end｜主詞 top athletic performance + does not come from one magic trick alone。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "In the end, ",
                 "r": "mod"
               },
               {
                 "t": "top athletic performance",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "does not come from",
-                "r": "v",
-                "l": "否定動詞 V"
+                "r": "v"
               },
               {
-                "t": " one magic trick ",
-                "r": "plain"
+                "t": " one magic trick"
               },
               {
-                "t": "alone.",
+                "t": " alone.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "說到底，",
                 "r": "mod"
@@ -6527,62 +6843,64 @@
                 "r": "v"
               },
               {
-                "t": "單一神奇妙招",
-                "r": "plain"
+                "t": "單一神奇妙招"
               },
               {
                 "t": "就能達成。",
                 "r": "mod"
               }
-            ]
+            ],
+            "tips": {}
           },
           {
             "id": "S16",
             "text": "Whether you compete for medals or simply jog in the park, the wisest strategy is to strike a balance between challenging workouts and patient recovery—with enough sleep, water, and careful attention to your own body.",
             "zh": "不論你是為了奪牌而競技，還是單純在公園慢跑，最聰明的策略都是在高強度訓練與耐心恢復之間取得平衡——搭配充足睡眠、水分以及對自己身體的細心傾聽。",
             "syntax": "讓步子句 Whether you A or B（不論你是 A 還是 B）｜主句：the wisest strategy is to strike a balance between X and Y。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Whether you compete for medals or simply jog in the park,",
-                "r": "clause",
-                "l": "Whether...or... 讓步子句（無論比賽或慢跑）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "t": "Whether you compete for medals or simply jog in the park,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "the wisest strategy",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "is",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "to strike a balance between challenging workouts and patient recovery",
-                "r": "clause",
-                "l": "不定詞作主詞補語（在訓練與恢復間取平衡）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名片語",
+                "t": "to strike a balance between challenging workouts and patient recovery"
               },
               {
                 "t": "—with enough sleep, water, and careful attention to your own body.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "不論你是為了奪牌而競技，還是單純在公園慢跑，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "不論你是為了奪牌而競技，還是單純在公園慢跑，"
               },
               {
                 "t": "最聰明的策略",
@@ -6590,17 +6908,34 @@
               },
               {
                 "t": "都是",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": "在高強度訓練與耐心恢復之間取得平衡",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "t": "在高強度訓練與耐心恢復之間取得平衡"
               },
               {
                 "t": "——搭配充足睡眠、水分以及對自己身體的細心傾聽。",
                 "r": "mod"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（讓步：Whether...or...）｜無論你是哪種跑者",
+                "body": "注意這裡的 Whether...or... 放在句首當「無論…還是…」的讓步副詞子句（拿掉後主句依然完整），跟當受詞用的名詞子句不同！"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞片語（不定詞）｜當 is 的主詞補語 SC",
+                "body": "to strike a balance... 整包當 be 動詞 is 的主詞補語，說明「最聰明的策略就是『取得平衡』」，拿掉句子不完整！"
+              }
+            }
           }
         ]
       ]

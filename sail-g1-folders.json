@@ -1497,28 +1497,24 @@
             "text": "Every December, shops decorate streets with bright decorations and play joyful carols, yet Charles Dickens's classic tale A Christmas Carol reminds us that holiday warmth does not reach every heart.",
             "zh": "每年十二月，商店都會用明亮的飾品佈置街道、播放歡樂的耶誕頌歌，但狄更斯的經典故事《小氣財神》提醒我們，節日的溫暖並沒有照進每一顆心。",
             "syntax": "前半句：shops（主詞）decorate ... and play ...｜轉折 yet｜後半句：classic tale（主詞）reminds us + that 名詞子句（提醒的內容）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Every December, ",
                 "r": "mod"
               },
               {
                 "t": "shops",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "decorate",
-                "r": "v",
-                "l": "動詞 V1"
+                "r": "v"
               },
               {
-                "t": " streets ",
-                "r": "plain"
+                "t": " streets "
               },
               {
                 "t": "with bright decorations ",
@@ -1526,38 +1522,31 @@
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "play",
-                "r": "v",
-                "l": "動詞 V2"
+                "r": "v"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "joyful ",
                 "r": "mod"
               },
               {
-                "t": "carols, ",
-                "r": "plain"
+                "t": "carols, "
               },
               {
                 "t": "yet",
-                "r": "conn",
-                "l": "轉折"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "Charles Dickens's ",
@@ -1565,33 +1554,33 @@
               },
               {
                 "t": "classic tale",
-                "r": "s",
-                "l": "後半主詞 S"
+                "r": "s"
               },
               {
                 "t": " A Christmas Carol",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "reminds",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " us ",
-                "r": "plain"
+                "t": " us "
               },
               {
-                "t": "that holiday warmth does not reach every heart.",
-                "r": "clause",
-                "l": "that 名詞子句（提醒的內容）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "that holiday warmth does not reach every heart."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "每年十二月，",
                 "r": "mod"
@@ -1601,8 +1590,7 @@
                 "r": "s"
               },
               {
-                "t": "都會",
-                "r": "plain"
+                "t": "都會"
               },
               {
                 "t": "用明亮的飾品",
@@ -1613,8 +1601,7 @@
                 "r": "v"
               },
               {
-                "t": "街道",
-                "r": "plain"
+                "t": "街道"
               },
               {
                 "t": "、",
@@ -1629,8 +1616,7 @@
                 "r": "mod"
               },
               {
-                "t": "耶誕頌歌，",
-                "r": "plain"
+                "t": "耶誕頌歌，"
               },
               {
                 "t": "但",
@@ -1650,61 +1636,85 @@
               },
               {
                 "t": "提醒",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "我們，",
-                "r": "plain"
+                "t": "我們，"
               },
               {
-                "t": "節日的溫暖並沒有照進每一顆心。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "t": "節日的溫暖並沒有照進每一顆心。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 reminds 的受詞 O（第1個 that 可省・完整句 ✓）",
+                "body": "整包 that 子句當動詞 reminds（提醒）的受詞，表示提醒我們「這件事」。子句內主詞 warmth + 動詞 does not reach + 受詞 every heart 完整不缺字；受詞第 1 個 that 可省略，但若有第 2 個並列受詞 that 則不可省。"
+              }
+            }
           },
           {
             "id": "S2",
             "text": "Its main character, Scrooge, is a stingy businessman who grumbles at cheerful wishes, calls Christmas \"nonsense,\" and views every holiday party as a wasteful habit.",
             "zh": "主角史顧己是個吝嗇的商人，他會對歡快的祝福發牢騷、稱耶誕節是「胡說八道」，並把每場節日派對都看作浪費的習慣。",
             "syntax": "主詞 Scrooge + is a stingy businessman｜who 關係子句一口氣接三個並列動詞：grumbles ...、calls ...、and views ... as ...（描寫他有多小氣）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Its main character, ",
                 "r": "mod"
               },
               {
                 "t": "Scrooge",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": ", ",
-                "r": "plain"
+                "t": ", "
               },
               {
                 "t": "is",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "stingy ",
                 "r": "mod"
               },
               {
-                "t": "businessman ",
-                "r": "plain"
+                "t": "businessman",
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": "who grumbles at cheerful wishes, calls Christmas \"nonsense,\" and views every holiday party as a wasteful habit.",
-                "r": "clause",
-                "l": "who 關係子句（並列三個壞習慣）"
+                "t": " "
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "t": "who "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "補主詞 S"
+                  },
+                  {
+                    "t": "grumbles at cheerful wishes, calls Christmas \"nonsense,\" and views every holiday party as a wasteful habit."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "主角",
                 "r": "mod"
@@ -1722,99 +1732,156 @@
                 "r": "mod"
               },
               {
-                "t": "商人，",
-                "r": "plain"
+                "t": "商人",
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": "他會對歡快的祝福發牢騷、稱耶誕節是「胡說八道」，並把每場節日派對都看作浪費的習慣。",
-                "r": "clause"
+                "t": "，"
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "t": "他會對歡快的祝福發牢騷、稱耶誕節是「胡說八道」，並把每場節日派對都看作浪費的習慣。"
               }
-            ]
+            ],
+            "tips": {
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 businessman（商人）｜缺主詞 S（who 不可省）",
+                "body": "整個綠框像大形容詞修飾先行詞 businessman。關代 who 已經替子句當了主詞 S，所以後面直接接三個並列動詞 grumbles / calls / views，不能再重複寫 he，且主格關代不可省略。"
+              }
+            }
           },
           {
             "id": "S3",
             "text": "To him, counting riches in a cold office matters more than noticing a poor beggar who begs outside his door.",
             "zh": "對他而言，在冰冷的辦公室裡數錢，比注意門外行乞的窮苦乞丐重要得多。",
             "syntax": "動名詞當主詞：counting riches（數錢）+ 動詞 matters more than + noticing a poor beggar（比注意乞丐更重要）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "To him, ",
                 "r": "mod"
               },
               {
-                "t": "counting riches",
-                "r": "s",
-                "l": "動名詞主詞 S"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名片語",
+                "c": [
+                  {
+                    "t": "counting riches"
+                  },
+                  {
+                    "t": " in a cold office",
+                    "r": "mod"
+                  }
+                ]
               },
               {
-                "t": " in a cold office",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "matters",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " more than noticing a "
               },
               {
-                "t": "more than noticing a poor beggar",
-                "r": "clause",
-                "l": "比較對象（勝過關心乞丐）"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "who begs outside his door.",
+                "t": "poor ",
                 "r": "mod"
+              },
+              {
+                "t": "beggar",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "t": "who "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "補主詞 S"
+                  },
+                  {
+                    "t": "begs outside his door."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "對他而言，",
                 "r": "mod"
               },
               {
-                "t": "在冰冷的辦公室裡",
+                "r": "noun",
+                "id": "n1",
+                "c": [
+                  {
+                    "t": "在冰冷的辦公室裡",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "數錢"
+                  }
+                ]
+              },
+              {
+                "t": "，比注意"
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "t": "門外行乞的"
+              },
+              {
+                "t": "窮苦",
                 "r": "mod"
               },
               {
-                "t": "數錢",
-                "r": "s"
-              },
-              {
-                "t": "，",
-                "r": "plain"
-              },
-              {
-                "t": "比注意",
-                "r": "clause"
-              },
-              {
-                "t": "門外行乞的",
-                "r": "mod"
-              },
-              {
-                "t": "窮苦乞丐",
-                "r": "clause"
+                "t": "乞丐",
+                "host": [
+                  "a1"
+                ]
               },
               {
                 "t": "重要",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "得多。",
-                "r": "plain"
+                "t": "得多。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞片語（動名詞）｜當 matters 的主詞 S",
+                "body": "動詞 count 加上 -ing 變成動名詞片語「數錢」，整包當整句的主詞 S（視為單數，所以動詞用 matters）。拿掉它句子就沒有主詞！"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 beggar（乞丐）｜缺主詞 S（who 不可省）",
+                "body": "who 代替前面的先行詞 beggar 並擔任子句的主詞，後面直接接動詞 begs，不可省略 who。"
+              }
+            }
           }
         ],
         [
@@ -1823,79 +1890,77 @@
             "text": "On Christmas Eve, Scrooge receives a sudden shock when the spirit of his dead business partner, Marley, appears in heavy iron chains to warn him about his awful attitude.",
             "zh": "平安夜那晚，史顧己受到突如其來的驚嚇——他已故的商業夥伴馬利的亡靈拖著沉重鐵鍊現身，警告他那糟糕透頂的態度。",
             "syntax": "主句：Scrooge receives a sudden shock｜時間子句 when：the spirit (of ..., Marley)（主詞）appears ... to warn him（現身目的是警告他）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "On Christmas Eve, ",
                 "r": "mod"
               },
               {
                 "t": "Scrooge",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "receives",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "sudden ",
                 "r": "mod"
               },
               {
-                "t": "shock ",
-                "r": "plain"
+                "t": "shock "
               },
               {
-                "t": "when",
-                "r": "conn",
-                "l": "時間"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "the spirit",
-                "r": "s",
-                "l": "子句主詞 S"
-              },
-              {
-                "t": " of his dead business partner, Marley,",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "appears",
-                "r": "v",
-                "l": "子句動詞 V"
-              },
-              {
-                "t": " in heavy iron chains",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "to warn him about his awful attitude.",
-                "r": "clause",
-                "l": "不定詞（目的：警告他）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "when",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " the spirit"
+                  },
+                  {
+                    "t": " of his dead business partner, Marley,",
+                    "r": "mod"
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "t": "appears",
+                    "host": [
+                      "adv2"
+                    ]
+                  },
+                  {
+                    "t": " in heavy iron chains",
+                    "r": "mod"
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "r": "adv",
+                    "id": "adv2",
+                    "pill": "副片語",
+                    "t": "to warn him about his awful attitude."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "平安夜那晚，",
                 "r": "mod"
@@ -1906,69 +1971,91 @@
               },
               {
                 "t": "受到",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "突如其來的",
                 "r": "mod"
               },
               {
-                "t": "驚嚇",
-                "r": "plain"
+                "t": "驚嚇"
               },
               {
-                "t": "——",
-                "r": "conn"
-              },
-              {
-                "t": "他已故的商業夥伴馬利的",
-                "r": "mod"
-              },
-              {
-                "t": "亡靈",
-                "r": "s"
-              },
-              {
-                "t": "拖著沉重鐵鍊",
-                "r": "mod"
-              },
-              {
-                "t": "現身",
-                "r": "v"
-              },
-              {
-                "t": "，",
-                "r": "plain"
-              },
-              {
-                "t": "警告他那糟糕透頂的態度。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "——",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "他已故的商業夥伴馬利的",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "亡靈"
+                  },
+                  {
+                    "t": "拖著沉重鐵鍊",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "現身",
+                    "host": [
+                      "adv2"
+                    ]
+                  },
+                  {
+                    "t": "，"
+                  },
+                  {
+                    "r": "adv",
+                    "id": "adv2",
+                    "t": "警告他那糟糕透頂的態度。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間）｜說明受到驚嚇的時間背景",
+                "body": "由 when 引導的時間副詞子句，交代「什麼時候」受到驚嚇；拿掉整個青色區塊，主句 Scrooge receives a sudden shock 文法依然完整。"
+              },
+              "adv2": {
+                "fam": "adv",
+                "title": "副詞片語（目的不定詞）｜說明 appears（現身）的目的",
+                "body": "to warn... 表示「為了要警告他」，修飾動詞 appears 的目的；按「只看骨幹」會一起退淡。"
+              }
+            }
           },
           {
             "id": "S5",
             "text": "Having shared a greedy partnership with Scrooge in life, Marley now bears a miserable fate and urges his old friend to change before his own soul meets the same end.",
             "zh": "馬利生前與史顧己曾是貪婪的合夥關係，如今背負悲慘的命運，因此力勸老友趁自己的靈魂落得同樣下場之前趕快改變。",
             "syntax": "分詞構句（表原因）：Having shared ...（因為生前曾共同貪婪）｜主句：Marley（主詞）bears ... and urges his old friend to change（承受命運並力勸改變）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Having shared a greedy partnership with Scrooge in life,",
-                "r": "clause",
-                "l": "完成分詞構句（因為生前曾合夥）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(主)",
+                "t": "Having shared a greedy partnership with Scrooge in life,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "Marley",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "now ",
@@ -1976,53 +2063,54 @@
               },
               {
                 "t": "bears",
-                "r": "v",
-                "l": "動詞 V1"
+                "r": "v"
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "miserable ",
                 "r": "mod"
               },
               {
-                "t": "fate ",
-                "r": "plain"
+                "t": "fate "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "urges",
                 "r": "v",
-                "l": "動詞 V2"
+                "host": [
+                  "adv2"
+                ]
               },
               {
-                "t": " his old friend to change ",
-                "r": "plain"
+                "t": " his old friend to change "
               },
               {
-                "t": "before his own soul meets the same end.",
-                "r": "clause",
-                "l": "before 時間子句（免得步上後塵）"
+                "r": "adv",
+                "id": "adv2",
+                "pill": "副子句",
+                "t": "before his own soul meets the same end."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "馬利",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "生前與史顧己曾是貪婪的合夥關係，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "生前與史顧己曾是貪婪的合夥關係，"
               },
               {
                 "t": "如今",
@@ -2037,8 +2125,7 @@
                 "r": "mod"
               },
               {
-                "t": "命運，",
-                "r": "plain"
+                "t": "命運，"
               },
               {
                 "t": "因此",
@@ -2046,28 +2133,42 @@
               },
               {
                 "t": "力勸",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv2"
+                ]
               },
               {
-                "t": "老友",
-                "r": "plain"
+                "t": "老友"
               },
               {
-                "t": "趁自己的靈魂落得同樣下場之前",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv2",
+                "t": "趁自己的靈魂落得同樣下場之前"
               },
               {
-                "t": "趕快改變。",
-                "r": "plain"
+                "t": "趕快改變。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・完成分詞構句（主動）｜對應主詞 Marley（馬利）",
+                "body": "為什麼用主動 V-ing（Having shared）而不是過去分詞？因為「曾與他合夥」是主詞 Marley 主動做過的動作，且發生在主句之前，所以用完成分詞 Having + p.p.。"
+              },
+              "adv2": {
+                "fam": "adv",
+                "title": "副詞子句（時間）｜說明趕快改變的期限",
+                "body": "由 before 引導的時間副詞子句，交代「在靈魂落得同樣下場之前」。"
+              }
+            }
           },
           {
             "id": "S6",
             "text": "In a flash, three more spirits shoot through the dark night, carrying Scrooge across vivid scenes of his past, present, and future.",
             "zh": "轉瞬間，另外三個精靈劃過漆黑夜空，帶著史顧己穿梭於他過去、現在與未來的生動場景。",
             "syntax": "主句：three more spirits（主詞）shoot through ...｜分詞構句（表伴隨動作）：carrying Scrooge across ...（帶著他穿梭各場景）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "In a flash, ",
                 "r": "mod"
@@ -2075,39 +2176,42 @@
               {
                 "t": "three more spirits",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "shoot",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
                 "t": " through the dark night,",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "carrying Scrooge across vivid scenes of his past, present, and future.",
-                "r": "clause",
-                "l": "現在分詞（伴隨動作：帶他看見）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(主)",
+                "t": "carrying Scrooge across vivid scenes of his past, present, and future."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "轉瞬間，",
                 "r": "mod"
               },
               {
                 "t": "另外三個精靈",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "劃過",
@@ -2118,186 +2222,182 @@
                 "r": "mod"
               },
               {
-                "t": "帶著史顧己穿梭於他過去、現在與未來的生動場景。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "帶著史顧己穿梭於他過去、現在與未來的生動場景。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・現在分詞構句（主動）｜對應主詞 three more spirits（三個精靈）",
+                "body": "為什麼用主動 V-ing（carrying）？因為是主詞「三個精靈」主動帶著史顧己穿梭，表示伴隨主要動詞 shoot 同時發生的動作。"
+              }
+            }
           },
           {
             "id": "S7",
             "text": "As Scrooge watches his underpaid clerk Bob Cratchit share a simple dinner full of love and laughter, he feels a sharp stab of regret and grows deeply concerned about the family's sick child.",
             "zh": "當史顧己看著薪水微薄的職員包柏‧克萊奇特一家共享充滿愛與笑聲的簡樸晚餐時，他心頭湧起一陣劇烈的懊悔，也對這家人生病的孩子深感憂慮。",
             "syntax": "時間子句 As：Scrooge watches + 受詞（clerk）+ 原形動詞 share（感官動詞用法）｜主句：he feels ... and grows concerned about ...。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "As",
-                "r": "conn",
-                "l": "當…時"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "As",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " Scrooge watches his "
+                  },
+                  {
+                    "t": "underpaid ",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "clerk Bob Cratchit share a simple "
+                  },
+                  {
+                    "t": "dinner",
+                    "host": [
+                      "a1"
+                    ]
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "r": "adj",
+                    "id": "a1",
+                    "pill": "形片語",
+                    "t": "full of love and laughter,"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "Scrooge",
-                "r": "s",
-                "l": "子句主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "watches",
-                "r": "v",
-                "l": "感官動詞"
-              },
-              {
-                "t": " his ",
-                "r": "plain"
-              },
-              {
-                "t": "underpaid ",
-                "r": "mod"
-              },
-              {
-                "t": "clerk Bob Cratchit ",
-                "r": "plain"
-              },
-              {
-                "t": "share a simple dinner",
-                "r": "clause",
-                "l": "受詞補語（原形動詞）"
-              },
-              {
-                "t": " full of love and laughter,",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "he",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "feels",
                 "r": "v",
-                "l": "動詞 V1"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "sharp ",
                 "r": "mod"
               },
               {
-                "t": "stab of regret ",
-                "r": "plain"
+                "t": "stab of regret "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "grows",
                 "r": "v",
-                "l": "動詞 V2"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "deeply ",
                 "r": "mod"
               },
               {
-                "t": "concerned about the family's sick child.",
-                "r": "plain"
+                "t": "concerned about the family's sick child."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "當",
-                "r": "conn"
-              },
-              {
-                "t": "史顧己",
-                "r": "s"
-              },
-              {
-                "t": "看著",
-                "r": "v"
-              },
-              {
-                "t": "薪水微薄的",
-                "r": "mod"
-              },
-              {
-                "t": "職員包柏‧克萊奇特一家",
-                "r": "plain"
-              },
-              {
-                "t": "共享",
-                "r": "clause"
-              },
-              {
-                "t": "充滿愛與笑聲的",
-                "r": "mod"
-              },
-              {
-                "t": "簡樸晚餐",
-                "r": "clause"
-              },
-              {
-                "t": "時，",
-                "r": "conn"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "當",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "史顧己看著"
+                  },
+                  {
+                    "t": "薪水微薄的",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "職員包柏‧克萊奇特一家共享"
+                  },
+                  {
+                    "r": "adj",
+                    "id": "a1",
+                    "t": "充滿愛與笑聲的"
+                  },
+                  {
+                    "t": "簡樸"
+                  },
+                  {
+                    "t": "晚餐",
+                    "host": [
+                      "a1"
+                    ]
+                  },
+                  {
+                    "t": "時，",
+                    "r": "conn"
+                  }
+                ]
               },
               {
                 "t": "他",
                 "r": "s"
               },
               {
-                "t": "心頭",
-                "r": "plain"
+                "t": "心頭"
               },
               {
                 "t": "湧起",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "一陣",
-                "r": "plain"
+                "t": "一陣"
               },
               {
                 "t": "劇烈的",
                 "r": "mod"
               },
               {
-                "t": "懊悔，",
-                "r": "plain"
+                "t": "懊悔，"
               },
               {
                 "t": "也",
                 "r": "conn"
               },
               {
-                "t": "對這家人生病的孩子",
-                "r": "plain"
+                "t": "對這家人生病的孩子"
               },
               {
                 "t": "深感",
@@ -2305,13 +2405,27 @@
               },
               {
                 "t": "憂慮",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "。",
-                "r": "plain"
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間）｜當他看著職員一家吃晚餐時",
+                "body": "由 As 引導的時間副詞子句（內含感官動詞 watches + 受詞 + 原形動詞 share）；拿掉後，主句 he feels... and grows... 依然完整。"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞片語（後位修飾）｜修飾 dinner（晚餐）",
+                "body": "英文中較長的形容詞片語（full of...）會放在名詞 dinner 後面修飾它（＝ which is full of...）。"
+              }
+            }
           }
         ],
         [
@@ -2320,39 +2434,34 @@
             "text": "By Christmas morning, Scrooge's icy fear begins to fade into joyful action.",
             "zh": "到了耶誕節早晨，史顧己冰冷的恐懼開始消散，化為歡喜的善行。",
             "syntax": "時間片語 By Christmas morning｜主詞 Scrooge's icy fear + 動詞 begins to fade into joyful action（從恐懼轉化為行動）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "By Christmas morning, ",
                 "r": "mod"
               },
               {
                 "t": "Scrooge's icy fear",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "begins to fade",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " into ",
-                "r": "plain"
+                "t": " into "
               },
               {
                 "t": "joyful ",
                 "r": "mod"
               },
               {
-                "t": "action.",
-                "r": "plain"
+                "t": "action."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "到了耶誕節早晨，",
                 "r": "mod"
@@ -2366,101 +2475,126 @@
                 "r": "v"
               },
               {
-                "t": "，化為",
-                "r": "plain"
+                "t": "，化為"
               },
               {
                 "t": "歡喜的",
                 "r": "mod"
               },
               {
-                "t": "善行。",
-                "r": "plain"
+                "t": "善行。"
               }
-            ]
+            ],
+            "tips": {}
           },
           {
             "id": "S9",
             "text": "Instead of treating kindness as a waste of money, he sends a huge turkey to Bob Cratchit's home, raises his clerk's pay, and asks pardon from the relatives he once turned away.",
             "zh": "他不再把行善當成浪費錢，而是送了一隻大火雞到包柏‧克萊奇特家、替職員加薪，並向過去被他拒於門外的親戚請求原諒。",
             "syntax": "對比片語 Instead of ...｜主詞 he + 三個並列動詞：sends ...、raises ...、and asks pardon from the relatives (whom) he once turned away。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Instead of treating kindness as a waste of money,",
-                "r": "clause",
-                "l": "對比片語（不再視善意為浪費）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "Instead of treating kindness as a waste of money,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "he",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "sends",
                 "r": "v",
-                "l": "動詞 V1"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " a huge turkey ",
-                "r": "plain"
+                "t": " a huge turkey "
               },
               {
                 "t": "to Bob Cratchit's home,",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "raises",
                 "r": "v",
-                "l": "動詞 V2"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " his clerk's pay, ",
-                "r": "plain"
+                "t": " his clerk's pay, "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "asks",
                 "r": "v",
-                "l": "動詞 V3"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " pardon from the relatives ",
-                "r": "plain"
+                "t": " pardon from "
               },
               {
-                "t": "he once turned away.",
-                "r": "clause",
-                "l": "省略關係代名詞子句（曾趕走的親戚）"
+                "t": "the relatives",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "省關代"
+                  },
+                  {
+                    "t": "he once turned away"
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "＿ 缺受詞 O"
+                  },
+                  {
+                    "t": "."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "他",
                 "r": "s"
               },
               {
-                "t": "不再把行善當成浪費錢，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "不再把行善當成浪費錢，"
               },
               {
                 "t": "而是",
@@ -2468,11 +2602,13 @@
               },
               {
                 "t": "送了",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "一隻大火雞",
-                "r": "plain"
+                "t": "一隻大火雞"
               },
               {
                 "t": "到包柏‧克萊奇特家、",
@@ -2480,90 +2616,100 @@
               },
               {
                 "t": "替職員加薪",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
                 "t": "並",
                 "r": "conn"
               },
               {
-                "t": "向",
-                "r": "plain"
+                "t": "向"
               },
               {
-                "t": "過去被他拒於門外的",
-                "r": "clause"
+                "r": "adj",
+                "id": "a1",
+                "t": "過去被他拒於門外的"
               },
               {
                 "t": "親戚",
-                "r": "plain"
+                "host": [
+                  "a1"
+                ]
               },
               {
                 "t": "請求原諒",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "。",
-                "r": "plain"
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（對比）｜不再把善意當浪費",
+                "body": "Instead of + V-ing 作對比背景說明，拿掉後主句三個並列動作（sends / raises / asks）依然完整。"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 relatives（親戚）｜省略受格關代・缺受詞 O",
+                "body": "為什麼 turned away 後面空空的？因為受詞就是前面的先行詞 relatives（he once turned away the relatives）。受格關代（whom/that）常直接省略！"
+              }
+            }
           },
           {
             "id": "S10",
             "text": "Now he is willing to provide help to the poor and bless everyone around him with honest care.",
             "zh": "現在他樂意伸手幫助窮人，並以真誠的關懷祝福身邊的每一個人。",
             "syntax": "主詞 he + is willing to + 兩個並列原形動詞：provide help ... and bless everyone ...。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Now ",
                 "r": "mod"
               },
               {
                 "t": "he",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "is willing to provide",
-                "r": "v",
-                "l": "動詞 V1"
+                "r": "v"
               },
               {
-                "t": " help to the poor ",
-                "r": "plain"
+                "t": " help to the poor "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "bless",
-                "r": "v",
-                "l": "動詞 V2"
+                "r": "v"
               },
               {
-                "t": " everyone ",
-                "r": "plain"
+                "t": " everyone "
               },
               {
                 "t": "around him with honest care.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "現在",
                 "r": "mod"
@@ -2577,8 +2723,7 @@
                 "r": "v"
               },
               {
-                "t": "窮人，",
-                "r": "plain"
+                "t": "窮人，"
               },
               {
                 "t": "並",
@@ -2597,65 +2742,57 @@
                 "r": "mod"
               },
               {
-                "t": "每一個人。",
-                "r": "plain"
+                "t": "每一個人。"
               }
-            ]
+            ],
+            "tips": {}
           },
           {
             "id": "S11",
             "text": "A chilling ghost story thus turns into a moving portrait of spiritual rebirth.",
             "zh": "一則令人發毛的鬼故事，就這樣蛻變成一幅動人的心靈重生寫照。",
             "syntax": "主詞 A chilling ghost story + 副詞 thus（因此）+ 動詞 turns into（轉變成）+ a moving portrait。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "A chilling ghost story",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "thus",
-                "r": "conn",
-                "l": "因此"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "turns into",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "moving ",
                 "r": "mod"
               },
               {
-                "t": "portrait ",
-                "r": "plain"
+                "t": "portrait"
               },
               {
-                "t": "of spiritual rebirth.",
+                "t": " of spiritual rebirth.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "一則令人發毛的鬼故事",
                 "r": "s"
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
                 "t": "就這樣",
@@ -2666,18 +2803,17 @@
                 "r": "v"
               },
               {
-                "t": "一幅",
-                "r": "plain"
+                "t": "一幅"
               },
               {
                 "t": "動人的心靈重生",
                 "r": "mod"
               },
               {
-                "t": "寫照。",
-                "r": "plain"
+                "t": "寫照。"
               }
-            ]
+            ],
+            "tips": {}
           }
         ],
         [
@@ -2686,24 +2822,23 @@
             "text": "Modern readers may still wonder why Dickens's story, written nearly two hundred years ago, continues to concern them.",
             "zh": "現代讀者或許仍會好奇，為什麼狄更斯近兩百年前寫下的故事至今仍與自己息息相關。",
             "syntax": "主句：Modern readers may wonder + why 間接問句｜插入語 written nearly two hundred years ago 修飾 story｜continues to concern them（持續關乎他們）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Modern readers",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "may",
                 "r": "v",
-                "l": "助動詞"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "still ",
@@ -2712,26 +2847,53 @@
               {
                 "t": "wonder",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "why Dickens's story, written nearly two hundred years ago, continues to concern them.",
-                "r": "clause",
-                "l": "why 名詞子句（內含過去分詞補充說明）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "c": [
+                  {
+                    "t": "why Dickens's "
+                  },
+                  {
+                    "t": "story",
+                    "host": [
+                      "a1"
+                    ]
+                  },
+                  {
+                    "t": ", "
+                  },
+                  {
+                    "r": "adj",
+                    "id": "a1",
+                    "pill": "形分詞(被)",
+                    "t": "written nearly two hundred years ago"
+                  },
+                  {
+                    "t": ", continues to concern them."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "現代讀者",
                 "r": "s"
               },
               {
                 "t": "或許",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
                 "t": "仍",
@@ -2739,72 +2901,95 @@
               },
               {
                 "t": "會好奇",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
-                "t": "為什麼狄更斯近兩百年前寫下的故事至今仍與自己息息相關。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "c": [
+                  {
+                    "t": "為什麼"
+                  },
+                  {
+                    "r": "adj",
+                    "id": "a1",
+                    "t": "狄更斯近兩百年前寫下的"
+                  },
+                  {
+                    "t": "故事",
+                    "host": [
+                      "a1"
+                    ]
+                  },
+                  {
+                    "t": "至今仍與自己息息相關。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 wonder 的受詞 O",
+                "body": "整包 why 子句打包成一件事，當動詞 wonder（好奇）的受詞；拿掉它句子會殘缺，所以按「只看骨幹」會保持亮著。"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞・過去分詞片語（被動）｜修飾 story（故事）",
+                "body": "為什麼用過去分詞 written 而不是 writing？因為「故事」不是自己去寫，而是「被」寫下來的（＝ which was written 簡化）。注意它不是動詞，真正動詞是後面的 continues！"
+              }
+            }
           },
           {
             "id": "S13",
             "text": "Few people today openly admit to being as stingy as Scrooge, yet fast city life can still push us to guard our time and money so tightly that human connection quietly fades.",
             "zh": "今天很少有人會公開承認自己像史顧己一樣吝嗇，但快節奏的都市生活依然可能逼得我們把時間與金錢守得太緊，讓人與人之間的連結悄悄淡去。",
             "syntax": "Few people（否定含義：幾乎沒有人）admit to + V-ing｜轉折 yet｜so tightly that ...（如此緊密以致於人際連結消退）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Few people",
-                "r": "s",
-                "l": "主詞 S（幾乎沒人）"
+                "r": "s"
               },
               {
                 "t": " today openly",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "admit",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " to being as stingy as Scrooge, ",
-                "r": "plain"
+                "t": " to being as stingy as Scrooge, "
               },
               {
                 "t": "yet",
-                "r": "conn",
-                "l": "轉折"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "fast city life",
-                "r": "s",
-                "l": "後半主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "can",
-                "r": "v",
-                "l": "助動詞"
+                "r": "v"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "still ",
@@ -2813,19 +2998,21 @@
               {
                 "t": "push",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " us to guard our time and money ",
-                "r": "plain"
+                "t": " us to guard our time and money "
               },
               {
-                "t": "so tightly that human connection quietly fades.",
-                "r": "clause",
-                "l": "so...that...（如此…以致於）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "t": "so tightly that human connection quietly fades."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "今天",
                 "r": "mod"
@@ -2835,8 +3022,7 @@
                 "r": "s"
               },
               {
-                "t": "會",
-                "r": "plain"
+                "t": "會"
               },
               {
                 "t": "公開",
@@ -2847,8 +3033,7 @@
                 "r": "v"
               },
               {
-                "t": "自己像史顧己一樣吝嗇，",
-                "r": "plain"
+                "t": "自己像史顧己一樣吝嗇，"
               },
               {
                 "t": "但",
@@ -2868,58 +3053,89 @@
               },
               {
                 "t": "逼得",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "我們把時間與金錢守得",
-                "r": "plain"
+                "t": "我們把時間與金錢守得"
               },
               {
-                "t": "太緊，讓人與人之間的連結悄悄淡去。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "太緊，讓人與人之間的連結悄悄淡去。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（結果）｜so...that...（如此…以致於）",
+                "body": "由 so + 副詞 + that 引導的結果副詞子句，說明「把時間金錢守得太緊」所帶來的結果。"
+              }
+            }
           },
           {
             "id": "S14",
             "text": "Dickens invites us to ponder a lasting truth: true treasure is not locked inside a cold safe, but shared through everyday warmth and care.",
             "zh": "狄更斯邀請我們思索一個永恆的真理：真正的財富不是鎖在冰冷的保險箱裡，而是透過日常的溫暖與關懷去分享。",
             "syntax": "冒號後是核心真理：true treasure（主詞）+ is not locked ... but (is) shared ...（not A but B：不是 A，而是 B）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Dickens",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "invites",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " us to ponder a lasting truth: ",
-                "r": "plain"
+                "t": " us to ponder a lasting truth: "
               },
               {
                 "t": "true treasure",
-                "r": "s",
-                "l": "說明主詞 S"
+                "r": "s"
               },
               {
-                "t": " is ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "not locked inside a cold safe, but shared through everyday warmth and care.",
-                "r": "clause",
-                "l": "not A, but B（不是鎖在保險箱，而是日常分享）"
+                "t": "is",
+                "r": "v"
+              },
+              {
+                "t": " "
+              },
+              {
+                "t": "not",
+                "r": "conn"
+              },
+              {
+                "t": " locked "
+              },
+              {
+                "t": "inside a cold safe",
+                "r": "mod"
+              },
+              {
+                "t": ", "
+              },
+              {
+                "t": "but",
+                "r": "conn"
+              },
+              {
+                "t": " shared "
+              },
+              {
+                "t": "through everyday warmth and care.",
+                "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "狄更斯",
                 "r": "s"
@@ -2929,99 +3145,131 @@
                 "r": "v"
               },
               {
-                "t": "我們思索一個永恆的真理：",
-                "r": "plain"
+                "t": "我們思索一個永恆的真理："
               },
               {
                 "t": "真正的財富",
                 "r": "s"
               },
               {
-                "t": "不是鎖在冰冷的保險箱裡，而是透過日常的溫暖與關懷去分享。",
-                "r": "clause"
+                "t": "不是",
+                "r": "conn"
+              },
+              {
+                "t": "鎖",
+                "r": "v"
+              },
+              {
+                "t": "在冰冷的保險箱裡",
+                "r": "mod"
+              },
+              {
+                "t": "，"
+              },
+              {
+                "t": "而是",
+                "r": "conn"
+              },
+              {
+                "t": "透過日常的溫暖與關懷去",
+                "r": "mod"
+              },
+              {
+                "t": "分享",
+                "r": "v"
+              },
+              {
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {}
           },
           {
             "id": "S15",
             "text": "By choosing kindness before regret arrives, we keep the living spirit of the season bright all year long.",
             "zh": "只要在遺憾來臨前選擇善良，我們就能讓這個節日的鮮活精神一整年都保持明亮。",
             "syntax": "方式片語 By + V-ing（藉由選擇善良）｜主句：we keep + 受詞（the living spirit）+ 受詞補語 bright（讓它保持明亮）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "By choosing kindness before regret arrives,",
-                "r": "clause",
-                "l": "By + V-ing（方法手段）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "By choosing kindness before regret arrives,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "we",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "keep",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " the living spirit ",
-                "r": "plain"
+                "t": " the living spirit"
               },
               {
-                "t": "of the season ",
+                "t": " of the season",
                 "r": "mod"
               },
               {
-                "t": "bright ",
-                "r": "plain"
+                "t": " bright"
               },
               {
-                "t": "all year long.",
+                "t": " all year long.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "只要在遺憾來臨前選擇善良，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "只要在遺憾來臨前選擇善良，"
               },
               {
                 "t": "我們",
                 "r": "s"
               },
               {
-                "t": "就能",
-                "r": "plain"
+                "t": "就能"
               },
               {
                 "t": "讓",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "這個節日的",
                 "r": "mod"
               },
               {
-                "t": "鮮活精神",
-                "r": "plain"
+                "t": "鮮活精神"
               },
               {
                 "t": "一整年都",
                 "r": "mod"
               },
               {
-                "t": "保持明亮。",
-                "r": "plain"
+                "t": "保持明亮。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（方式：By + V-ing）｜說明達成的方法",
+                "body": "By + V-ing 表示「藉由做某事」，交代我們「如何」讓節日精神常保明亮，拿掉後主句 we keep... 依然完整。"
+              }
+            }
           }
         ]
       ]
@@ -4992,44 +5240,43 @@
             "text": "Every morning, millions of people brew a hot cup of coffee without thinking about the long journey behind that familiar product.",
             "zh": "每天早上，數百萬人沖泡一杯熱咖啡，卻很少想到這個熟悉產品背後的漫長旅程。",
             "syntax": "主詞 millions of people + 動詞 brew a hot cup of coffee｜介系詞片語 without thinking about ...（沒有想到背後的旅程）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Every morning, ",
                 "r": "mod"
               },
               {
                 "t": "millions of people",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "brew",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " a ",
-                "r": "plain"
+                "t": " a "
               },
               {
                 "t": "hot ",
                 "r": "mod"
               },
               {
-                "t": "cup of coffee ",
-                "r": "plain"
+                "t": "cup of coffee "
               },
               {
-                "t": "without thinking about the long journey behind that familiar product.",
-                "r": "clause",
-                "l": "without + V-ing（沒有想到背後旅程）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "without thinking about the long journey behind that familiar product."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "每天早上，",
                 "r": "mod"
@@ -5040,84 +5287,92 @@
               },
               {
                 "t": "沖泡",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "一杯",
-                "r": "plain"
+                "t": "一杯"
               },
               {
                 "t": "熱",
                 "r": "mod"
               },
               {
-                "t": "咖啡，",
-                "r": "plain"
+                "t": "咖啡，"
               },
               {
-                "t": "卻很少想到這個熟悉產品背後的漫長旅程。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "卻很少想到這個熟悉產品背後的漫長旅程。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（伴隨狀態：without + V-ing）",
+                "body": "without + V-ing 修飾主句動作 brew，說明「沖泡咖啡時卻沒有想到背後旅程」。"
+              }
+            }
           },
           {
             "id": "S2",
             "text": "Although global coffee brands earn huge profits at retail shops, the smallholder farmers who actually produce the beans often struggle simply to survive.",
             "zh": "雖然跨國咖啡品牌在零售門市賺取暴利，但真正種植咖啡豆的小農往往光是要維生就苦苦掙扎。",
             "syntax": "讓步子句 Although ...（大品牌賺暴利）｜主句：the smallholder farmers（主詞）+ who 關係子句 + struggle simply to survive（苦苦掙扎只求溫飽）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Although",
-                "r": "conn",
-                "l": "雖然（讓步）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "Although",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " global coffee brands earn huge profits"
+                  },
+                  {
+                    "t": " at retail shops,",
+                    "r": "mod"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "global coffee brands",
-                "r": "s",
-                "l": "讓步主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "earn",
-                "r": "v",
-                "l": "讓步動詞"
-              },
-              {
-                "t": " huge profits ",
-                "r": "plain"
-              },
-              {
-                "t": "at retail shops,",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "the smallholder farmers",
                 "r": "s",
-                "l": "主要主詞 S"
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "who actually produce the beans",
-                "r": "clause",
-                "l": "who 關係子句（修飾小農）"
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "t": "who "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "補主詞 S"
+                  },
+                  {
+                    "t": "actually produce the beans"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "often ",
@@ -5126,118 +5381,132 @@
               {
                 "t": "struggle",
                 "r": "v",
-                "l": "主要動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "simply ",
                 "r": "mod"
               },
               {
-                "t": "to survive.",
-                "r": "plain"
+                "t": "to survive."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "雖然",
-                "r": "conn"
-              },
-              {
-                "t": "跨國咖啡品牌",
-                "r": "s"
-              },
-              {
-                "t": "在零售門市",
-                "r": "mod"
-              },
-              {
-                "t": "賺取",
-                "r": "v"
-              },
-              {
-                "t": "暴利，",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "雖然",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "跨國咖啡品牌"
+                  },
+                  {
+                    "t": "在零售門市",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "賺取暴利，"
+                  }
+                ]
               },
               {
                 "t": "但",
                 "r": "conn"
               },
               {
-                "t": "真正種植咖啡豆的",
-                "r": "clause"
+                "r": "adj",
+                "id": "a1",
+                "t": "真正種植咖啡豆的"
               },
               {
                 "t": "小農",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "a1"
+                ]
               },
               {
                 "t": "往往",
                 "r": "mod"
               },
               {
-                "t": "光是",
-                "r": "plain"
-              },
-              {
-                "t": "要維生就",
-                "r": "plain"
+                "t": "光是要維生就"
               },
               {
                 "t": "苦苦掙扎",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "。",
-                "r": "plain"
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（讓步）｜雖然大品牌賺暴利",
+                "body": "Although 引導的讓步副詞子句，跟後半主要子句形成強烈對比。英文中 Although 與 but 不能同時出現！"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 smallholder farmers（小農）｜缺主詞 S（who 不可省）",
+                "body": "關代 who 代替先行詞 farmers 並補上子句主詞 S，後面直接接動詞 produce，不可省略。"
+              }
+            }
           },
           {
             "id": "S3",
             "text": "In many growing regions, these hardworking families remain trapped in poverty despite working long hours under tough conditions.",
             "zh": "在許多產區裡，儘管在艱困條件下長時間工作，這些辛勤的農戶依然受困於貧窮。",
             "syntax": "主詞 these hardworking families + 連綴動詞 remain + 補語 trapped in poverty｜despite + V-ing（儘管長時間工作）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "In many growing regions, ",
                 "r": "mod"
               },
               {
                 "t": "these hardworking families",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "remain trapped",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " in poverty ",
-                "r": "plain"
+                "t": " in poverty "
               },
               {
-                "t": "despite working long hours under tough conditions.",
-                "r": "clause",
-                "l": "despite + V-ing（儘管工時長又辛苦）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "despite working long hours under tough conditions."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "在許多產區裡，",
                 "r": "mod"
               },
               {
-                "t": "儘管在艱困條件下長時間工作，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "儘管在艱困條件下長時間工作，"
               },
               {
                 "t": "這些辛勤的農戶",
@@ -5245,13 +5514,22 @@
               },
               {
                 "t": "依然受困於",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "貧窮。",
-                "r": "plain"
+                "t": "貧窮。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（讓步：despite + V-ing）",
+                "body": "despite 是介系詞，後面直接接名詞或 V-ing（不能接完整子句），表達「儘管辛苦工作」。"
+              }
+            }
           }
         ],
         [
@@ -5260,69 +5538,93 @@
             "text": "The root problem lies in how the conventional coffee economy functions.",
             "zh": "根本問題出在傳統咖啡經濟的運作方式。",
             "syntax": "主詞 The root problem + 動詞 lies in（在於）+ how 引導的名詞子句（傳統咖啡經濟如何運作）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "The root problem",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "lies in",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "how the conventional coffee economy functions.",
-                "r": "clause",
-                "l": "how 名詞子句（傳統咖啡經濟如何運作）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "how the conventional coffee economy functions."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "根本問題",
                 "r": "s"
               },
               {
                 "t": "出在",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "傳統咖啡經濟的運作方式。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "t": "傳統咖啡經濟的運作方式。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當介系詞 in 的受詞 O",
+                "body": "整包 how 子句當成介系詞 in 的受詞（lies in「這件事」），所以是不可或缺的名詞子句，按「只看骨幹」維持全亮。"
+              }
+            }
           },
           {
             "id": "S5",
             "text": "Small growers who cannot afford trucks or safe dry rooms and lack direct links to overseas buyers often have to sell their crop to a local middleman at whatever low price is offered.",
             "zh": "買不起卡車或安全乾燥室、又缺乏海外買家直接管道的小農，往往只能照對方開出的任何低價，把收成賣給當地中間商。",
             "syntax": "主詞 Small growers + 長關係子句（who cannot afford ... and lack ...）+ 主要動詞 have to sell their crop to a local middleman（不得不賣給中間商）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Small growers",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "who cannot afford trucks or safe dry rooms and lack direct links to overseas buyers",
-                "r": "clause",
-                "l": "who 關係子句（說明小農缺乏資源）"
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "t": "who "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "補主詞 S"
+                  },
+                  {
+                    "t": "cannot afford trucks or safe dry rooms and lack direct links to overseas buyers"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "often ",
@@ -5330,31 +5632,42 @@
               },
               {
                 "t": "have to sell",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " their crop to a local middleman ",
-                "r": "plain"
+                "t": " their crop to a local middleman "
               },
               {
-                "t": "at whatever low price is offered.",
-                "r": "clause",
-                "l": "whatever 名詞子句（無論被開多低的價）"
+                "t": "at",
+                "host": [
+                  "n1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "whatever low price is offered."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "買不起卡車或安全乾燥室、又缺乏海外買家直接管道的",
-                "r": "clause"
+                "r": "adj",
+                "id": "a1",
+                "t": "買不起卡車或安全乾燥室、又缺乏海外買家直接管道的"
               },
               {
                 "t": "小農",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": "，",
-                "r": "plain"
+                "t": "，"
               },
               {
                 "t": "往往",
@@ -5365,109 +5678,105 @@
                 "r": "v"
               },
               {
-                "t": "照對方開出的任何低價，",
-                "r": "clause"
+                "t": "照",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "把收成",
-                "r": "plain"
+                "r": "noun",
+                "id": "n1",
+                "t": "對方開出的任何低價"
+              },
+              {
+                "t": "，把收成"
               },
               {
                 "t": "賣給",
                 "r": "v"
               },
               {
-                "t": "當地中間商。",
-                "r": "plain"
+                "t": "當地中間商。"
               }
-            ]
+            ],
+            "tips": {
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 Small growers（小農）｜缺主詞 S（who 不可省）",
+                "body": "長長的 who 子句全部都在修飾主詞 Small growers，裡面並列兩個動詞 cannot afford 和 lack。按「只看骨幹」把它淡化，就能立刻看到真正的主詞 Small growers 對應動詞 have to sell！"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當介系詞 at 的受詞 O",
+                "body": "whatever 引導名詞子句當介系詞 at 的受詞（以「無論被開出的任何低價」出售）。"
+              }
+            }
           },
           {
             "id": "S6",
             "text": "When world market prices drop, a producer may earn too little to cover basic survival, let alone improve bean quality.",
             "zh": "當國際市場價格下跌時，生產者賺到的錢可能連基本溫飽都付不起，更不用說提升咖啡豆品質。",
             "syntax": "too ... to ...（太少以致於無法負擔基本維生）+ let alone + 原形動詞 improve（更別說提升品質）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "When",
-                "r": "conn",
-                "l": "當…時"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "c": [
+                  {
+                    "t": "When",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " world market prices drop,"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "world market prices",
-                "r": "s",
-                "l": "時間主詞"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "drop",
-                "r": "v",
-                "l": "時間動詞"
-              },
-              {
-                "t": ", ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "a producer",
-                "r": "s",
-                "l": "主要主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "may earn",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "too little to cover basic survival,",
-                "r": "clause",
-                "l": "too...to...（少到連溫飽都不夠）"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " too little to cover basic survival, "
               },
               {
                 "t": "let alone",
-                "r": "conn",
-                "l": "更不用說"
+                "r": "conn"
               },
               {
-                "t": " improve bean quality.",
-                "r": "plain"
+                "t": " improve bean quality."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "當",
-                "r": "conn"
-              },
-              {
-                "t": "國際市場價格",
-                "r": "s"
-              },
-              {
-                "t": "下跌",
-                "r": "v"
-              },
-              {
-                "t": "時，",
-                "r": "conn"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "當",
+                    "r": "conn"
+                  },
+                  {
+                    "t": "國際市場價格下跌"
+                  },
+                  {
+                    "t": "時，",
+                    "r": "conn"
+                  }
+                ]
               },
               {
                 "t": "生產者",
@@ -5475,45 +5784,51 @@
               },
               {
                 "t": "賺到的錢可能",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "連基本溫飽都付不起，",
-                "r": "clause"
+                "t": "連基本溫飽都付不起，"
               },
               {
                 "t": "更不用說",
                 "r": "conn"
               },
               {
-                "t": "提升咖啡豆品質。",
-                "r": "plain"
+                "t": "提升咖啡豆品質。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間）｜當國際市價下跌時",
+                "body": "由 When 引導的時間條件背景，拿掉後主句 a producer may earn too little... 依然完整。"
+              }
+            }
           },
           {
             "id": "S7",
             "text": "Moreover, hoping to force a bigger yield from tired soil, worried growers sometimes spray heavy pesticides, locking their land and families into a vicious circle of debt, poor health, and worsening economic conditions.",
             "zh": "此外，為了硬從貧瘠的土地擠出更高產量，焦急的農夫有時會大量噴灑農藥，結果把土地與家人都鎖進負債、健康惡化與經濟每況愈下的惡性循環。",
             "syntax": "前面分詞構句（目的）：hoping to force ...｜主句：worried growers spray heavy pesticides｜後面分詞構句（結果）：locking ... into a vicious circle（鎖進惡性循環）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Moreover,",
-                "r": "conn",
-                "l": "此外"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "hoping to force a bigger yield from tired soil,",
-                "r": "clause",
-                "l": "分詞構句（原因：為了逼出產量）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(主)",
+                "t": "hoping to force a bigger yield from tired soil,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "worried ",
@@ -5522,11 +5837,13 @@
               {
                 "t": "growers",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "sometimes ",
@@ -5534,27 +5851,27 @@
               },
               {
                 "t": "spray",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " heavy pesticides, ",
-                "r": "plain"
+                "t": " heavy pesticides, "
               },
               {
-                "t": "locking their land and families into a vicious circle of debt, poor health, and worsening economic conditions.",
-                "r": "clause",
-                "l": "分詞構句（結果：鎖進惡性循環）"
+                "r": "adv",
+                "id": "adv2",
+                "pill": "副分詞(主)",
+                "t": "locking their land and families into a vicious circle of debt, poor health, and worsening economic conditions."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "此外，",
                 "r": "conn"
               },
               {
-                "t": "為了硬從貧瘠的土地擠出更高產量，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "為了硬從貧瘠的土地擠出更高產量，"
               },
               {
                 "t": "焦急的",
@@ -5562,29 +5879,44 @@
               },
               {
                 "t": "農夫",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "adv1",
+                  "adv2"
+                ]
               },
               {
                 "t": "有時",
                 "r": "mod"
               },
               {
-                "t": "會",
-                "r": "plain"
+                "t": "會"
               },
               {
                 "t": "大量噴灑",
                 "r": "v"
               },
               {
-                "t": "農藥，",
-                "r": "plain"
+                "t": "農藥，"
               },
               {
-                "t": "結果把土地與家人都鎖進負債、健康惡化與經濟每況愈下的惡性循環。",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv2",
+                "t": "結果把土地與家人都鎖進負債、健康惡化與經濟每況愈下的惡性循環。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・現在分詞構句（主動・原因）｜對應主詞 growers（農夫）",
+                "body": "為什麼用主動 V-ing（hoping）？因為「希望能逼出更高產量」是主詞 growers 主動抱持的想法。"
+              },
+              "adv2": {
+                "fam": "adv",
+                "title": "副詞・現在分詞構句（主動・結果）｜大量噴藥造成的結果",
+                "body": "逗號後面的 V-ing（locking）說明前面噴灑農藥「主動導致」的後果，把土地與家人鎖進惡性循環。"
+              }
+            }
           }
         ],
         [
@@ -5593,47 +5925,47 @@
             "text": "Seeking a fairer solution, organizations such as Fairtrade work to reshape coffee production from the ground up.",
             "zh": "為了尋找更公平的解方，像公平貿易這樣的組織致力於從根本徹底重塑咖啡生產體系。",
             "syntax": "分詞構句 Seeking a fairer solution（尋求解方）｜主詞 organizations (such as Fairtrade) + 動詞 work to reshape ... from the ground up。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Seeking a fairer solution,",
-                "r": "clause",
-                "l": "分詞構句（目的：尋求更公平解方）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副分詞(主)",
+                "t": "Seeking a fairer solution,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "organizations",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": " such as Fairtrade",
                 "r": "mod"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "work",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " to reshape coffee production ",
-                "r": "plain"
+                "t": " to reshape coffee production"
               },
               {
-                "t": "from the ground up.",
+                "t": " from the ground up.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "為了尋找更公平的解方，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "為了尋找更公平的解方，"
               },
               {
                 "t": "像公平貿易這樣的",
@@ -5641,7 +5973,10 @@
               },
               {
                 "t": "組織",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "致力於",
@@ -5652,63 +5987,72 @@
                 "r": "mod"
               },
               {
-                "t": "重塑咖啡生產體系。",
-                "r": "plain"
+                "t": "重塑咖啡生產體系。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞・現在分詞構句（主動）｜對應主詞 organizations（組織）",
+                "body": "為什麼用主動 V-ing（Seeking）？因為是主詞「像公平貿易這樣的組織」主動去尋找更公平的解方。"
+              }
+            }
           },
           {
             "id": "S9",
             "text": "By setting a fair base price, the system helps ensure that member growers receive a steady return of at least that set price on Fairtrade sales whenever the world market price falls below it.",
             "zh": "透過訂定合理的保障底價，這套制度有助於確保每當國際市價跌破這個底價時，成員農夫在公平貿易銷售上仍能獲得至少該底價的穩定收益。",
             "syntax": "方式 By setting a fair base price｜主句：the system helps ensure + that 子句（農夫拿到至少該底價）+ whenever 時間子句（每當市價跌破它）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "By setting a fair base price,",
-                "r": "clause",
-                "l": "By + V-ing（方法：設定合理底價）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "t": "By setting a fair base price,"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "the system",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "helps ensure",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "that member growers receive a steady return of at least that set price on Fairtrade sales",
-                "r": "clause",
-                "l": "that 名詞子句（確保穩定收益）"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "whenever the world market price falls below it.",
-                "r": "clause",
-                "l": "whenever 時間子句（每當市價跌破底價）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "c": [
+                  {
+                    "t": "that member growers receive a steady return of at least that set price on Fairtrade sales "
+                  },
+                  {
+                    "r": "adv",
+                    "id": "adv2",
+                    "pill": "副子句",
+                    "t": "whenever the world market price falls below it."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "透過訂定合理的保障底價，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "透過訂定合理的保障底價，"
               },
               {
                 "t": "這套制度",
@@ -5716,32 +6060,57 @@
               },
               {
                 "t": "有助於確保",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1",
+                  "n1"
+                ]
               },
               {
-                "t": "每當國際市價跌破這個底價時，",
-                "r": "clause"
-              },
-              {
-                "t": "成員農夫在公平貿易銷售上仍能獲得至少該底價的穩定收益。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "c": [
+                  {
+                    "r": "adv",
+                    "id": "adv2",
+                    "t": "每當國際市價跌破這個底價時，"
+                  },
+                  {
+                    "t": "成員農夫在公平貿易銷售上仍能獲得至少該底價的穩定收益。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（方式：By + V-ing）｜透過訂定保障底價",
+                "body": "交代這套制度運用的方法，拿掉後主句 the system helps ensure that... 依然成立。"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 ensure 的受詞 O（第1個 that 可省・完整句 ✓）",
+                "body": "整包 that 子句當動詞 ensure（確保）的受詞，子句內主詞 member growers + 動詞 receive + 受詞 steady return 完整不缺字。"
+              },
+              "adv2": {
+                "fam": "adv",
+                "title": "副詞子句（時間）｜每當國際市價跌破底價時",
+                "body": "whenever 引導的時間副詞子句，交代啟動保障底價的時機。"
+              }
+            }
           },
           {
             "id": "S10",
             "text": "Extra community funds also benefit whole villages by paying for clean water, safer roads, and other local infrastructure, as well as educational programs that widen children's access to education.",
             "zh": "額外的社區基金也造福整個村莊，用於支應乾淨水源、更安全的道路與其他地方基礎建設，以及擴大孩童受教機會的教育計畫。",
             "syntax": "主詞 Extra community funds + 動詞 benefit whole villages｜by paying for A, B, and C, as well as D（that 子句修飾教育計畫）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Extra community funds",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "also ",
@@ -5750,37 +6119,59 @@
               {
                 "t": "benefit",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " whole villages ",
-                "r": "plain"
+                "t": " whole villages "
               },
               {
-                "t": "by paying for clean water, safer roads, and other local infrastructure,",
-                "r": "clause",
-                "l": "by + V-ing（建設基礎設施）"
-              },
-              {
-                "t": " ",
-                "r": "plain"
-              },
-              {
-                "t": "as well as",
-                "r": "conn",
-                "l": "以及"
-              },
-              {
-                "t": " educational programs ",
-                "r": "plain"
-              },
-              {
-                "t": "that widen children's access to education.",
-                "r": "clause",
-                "l": "that 關係子句（擴大孩子受教機會）"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副片語",
+                "c": [
+                  {
+                    "t": "by paying for clean water, safer roads, and other local infrastructure, "
+                  },
+                  {
+                    "t": "as well as",
+                    "r": "conn"
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "t": "educational programs",
+                    "host": [
+                      "a1"
+                    ]
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "r": "adj",
+                    "id": "a1",
+                    "pill": "形子句",
+                    "c": [
+                      {
+                        "t": "that "
+                      },
+                      {
+                        "r": "gap",
+                        "fam": "adj",
+                        "t": "補主詞 S"
+                      },
+                      {
+                        "t": "widen children's access to education."
+                      }
+                    ]
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "額外的社區基金",
                 "r": "s"
@@ -5791,53 +6182,91 @@
               },
               {
                 "t": "造福",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "整個村莊，",
-                "r": "plain"
+                "t": "整個村莊，"
               },
               {
-                "t": "用於支應乾淨水源、更安全的道路與其他地方基礎建設，",
-                "r": "clause"
-              },
-              {
-                "t": "以及",
-                "r": "conn"
-              },
-              {
-                "t": "擴大孩童受教機會的",
-                "r": "clause"
-              },
-              {
-                "t": "教育計畫。",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "c": [
+                  {
+                    "t": "用於支應乾淨水源、更安全的道路與其他地方基礎建設，"
+                  },
+                  {
+                    "t": "以及",
+                    "r": "conn"
+                  },
+                  {
+                    "r": "adj",
+                    "id": "a1",
+                    "t": "擴大孩童受教機會的"
+                  },
+                  {
+                    "t": "教育計畫",
+                    "host": [
+                      "a1"
+                    ]
+                  },
+                  {
+                    "t": "。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞片語（方式：by + V-ing）｜說明如何造福村莊",
+                "body": "by paying for... 補充說明社區基金「透過什麼方式」造福全村。"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 educational programs（教育計畫）｜缺主詞 S（that 不可省）",
+                "body": "關代 that 代替 programs 並擔任子句的主詞，後面直接接動詞 widen，不可省略。"
+              }
+            }
           },
           {
             "id": "S11",
             "text": "Growers who turn to organic farming further protect their soil and receive higher pay for cleaner beans.",
             "zh": "轉向有機耕作的農夫更能保護土壤，也能因為咖啡豆更純淨而拿到較高報酬。",
             "syntax": "主詞 Growers (who turn to organic farming) + 兩個並列動詞：protect their soil and receive higher pay。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Growers",
                 "r": "s",
-                "l": "主詞 S"
+                "host": [
+                  "a1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "who turn to organic farming",
-                "r": "clause",
-                "l": "who 關係子句（轉向有機耕作）"
+                "r": "adj",
+                "id": "a1",
+                "pill": "形子句",
+                "c": [
+                  {
+                    "t": "who "
+                  },
+                  {
+                    "r": "gap",
+                    "fam": "adj",
+                    "t": "補主詞 S"
+                  },
+                  {
+                    "t": "turn to organic farming"
+                  }
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "further ",
@@ -5845,44 +6274,42 @@
               },
               {
                 "t": "protect",
-                "r": "v",
-                "l": "動詞 V1"
+                "r": "v"
               },
               {
-                "t": " their soil ",
-                "r": "plain"
+                "t": " their soil "
               },
               {
                 "t": "and",
-                "r": "conn",
-                "l": "連接"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "receive",
-                "r": "v",
-                "l": "動詞 V2"
+                "r": "v"
               },
               {
-                "t": " higher pay ",
-                "r": "plain"
+                "t": " higher pay"
               },
               {
-                "t": "for cleaner beans.",
+                "t": " for cleaner beans.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "轉向有機耕作的",
-                "r": "clause"
+                "r": "adj",
+                "id": "a1",
+                "t": "轉向有機耕作的"
               },
               {
                 "t": "農夫",
-                "r": "s"
+                "r": "s",
+                "host": [
+                  "a1"
+                ]
               },
               {
                 "t": "更",
@@ -5893,8 +6320,7 @@
                 "r": "v"
               },
               {
-                "t": "土壤，",
-                "r": "plain"
+                "t": "土壤，"
               },
               {
                 "t": "也能",
@@ -5909,10 +6335,16 @@
                 "r": "v"
               },
               {
-                "t": "較高報酬。",
-                "r": "plain"
+                "t": "較高報酬。"
               }
-            ]
+            ],
+            "tips": {
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞子句｜修飾 Growers（農夫）｜缺主詞 S（who 不可省）",
+                "body": "關代 who 補上子句主詞 S，修飾主詞 Growers；按「只看骨幹」把它淡化，立刻看出 Growers protect... and receive...！"
+              }
+            }
           }
         ],
         [
@@ -5921,55 +6353,53 @@
             "text": "Fairtrade cannot solve every challenge at once, especially when joining fees are too high for small producers, yet it still changes how we look at daily shopping.",
             "zh": "公平貿易無法一下子解決所有難題，特別是當加入費用對小農而言過高時，但它依然改變了我們看待日常消費的方式。",
             "syntax": "先讓步點出限制：Fairtrade cannot solve ...（especially when ...）｜轉折 yet｜主主張：it still changes how we look at daily shopping。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "Fairtrade",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "cannot solve",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": " every challenge ",
-                "r": "plain"
+                "t": " every challenge"
               },
               {
-                "t": "at once, ",
+                "t": " at once",
                 "r": "mod"
               },
               {
-                "t": "especially when joining fees are too high for small producers,",
-                "r": "clause",
-                "l": "條件補充（尤其加盟費過高時）"
+                "t": ", "
               },
               {
-                "t": " ",
-                "r": "plain"
+                "r": "adv",
+                "id": "adv1",
+                "pill": "副子句",
+                "t": "especially when joining fees are too high for small producers,"
+              },
+              {
+                "t": " "
               },
               {
                 "t": "yet",
-                "r": "conn",
-                "l": "轉折"
+                "r": "conn"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "it",
-                "r": "s",
-                "l": "後半主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "still ",
@@ -5978,26 +6408,31 @@
               {
                 "t": "changes",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "how we look at daily shopping.",
-                "r": "clause",
-                "l": "how 名詞子句（我們看待日常消費的方式）"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "t": "how we look at daily shopping."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "公平貿易",
                 "r": "s"
               },
               {
                 "t": "無法",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
                 "t": "一下子",
@@ -6005,15 +6440,18 @@
               },
               {
                 "t": "解決",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "adv1"
+                ]
               },
               {
-                "t": "所有難題，",
-                "r": "plain"
+                "t": "所有難題，"
               },
               {
-                "t": "特別是當加入費用對小農而言過高時，",
-                "r": "clause"
+                "r": "adv",
+                "id": "adv1",
+                "t": "特別是當加入費用對小農而言過高時，"
               },
               {
                 "t": "但",
@@ -6029,109 +6467,188 @@
               },
               {
                 "t": "改變了",
-                "r": "v"
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": "我們看待日常消費的方式。",
-                "r": "clause"
+                "r": "noun",
+                "id": "n1",
+                "t": "我們看待日常消費的方式。"
               }
-            ]
+            ],
+            "tips": {
+              "adv1": {
+                "fam": "adv",
+                "title": "副詞子句（時間條件）｜特別是加盟費過高時",
+                "body": "由 when 引導的補充條件，拿掉後前後兩主句對比依然完整。"
+              },
+              "n1": {
+                "fam": "noun",
+                "title": "名詞子句｜當 changes 的受詞 O",
+                "body": "how 引導的名詞子句當動詞 changes（改變）的受詞，表示改變了「我們看待日常消費的方式」。"
+              }
+            }
           },
           {
             "id": "S13",
             "text": "Paying a little more at retail is not just an extra cost, but a practical way to support fairer working conditions and cleaner land.",
             "zh": "在零售端多付一點錢不只是額外開銷，更是支持更公平勞動條件與更潔淨土地的務實做法。",
             "syntax": "動名詞當主詞 Paying a little more + is not just A, but B（不只是 A，更是 B）。",
-            "chunks": [
+            "enTree": [
               {
-                "t": "Paying a little more",
-                "r": "s",
-                "l": "動名詞主詞 S"
+                "r": "noun",
+                "id": "n1",
+                "pill": "名片語",
+                "c": [
+                  {
+                    "t": "Paying a little more"
+                  },
+                  {
+                    "t": " at retail",
+                    "r": "mod"
+                  }
+                ]
               },
               {
-                "t": " at retail",
-                "r": "mod"
-              },
-              {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "is",
                 "r": "v",
-                "l": "動詞 V"
+                "host": [
+                  "n1"
+                ]
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "not just an extra cost, but a practical way to support fairer working conditions and cleaner land.",
-                "r": "clause",
-                "l": "not just A, but B（不只是多花錢，而是實際支持）"
+                "t": "not just",
+                "r": "conn"
+              },
+              {
+                "t": " an extra cost, "
+              },
+              {
+                "t": "but",
+                "r": "conn"
+              },
+              {
+                "t": " a practical "
+              },
+              {
+                "t": "way",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "pill": "形片語",
+                "t": "to support fairer working conditions and cleaner land."
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
-                "t": "在零售端",
-                "r": "mod"
+                "r": "noun",
+                "id": "n1",
+                "c": [
+                  {
+                    "t": "在零售端",
+                    "r": "mod"
+                  },
+                  {
+                    "t": "多付一點錢"
+                  }
+                ]
               },
               {
-                "t": "多付一點錢",
-                "r": "s"
+                "t": "不只是",
+                "r": "conn"
               },
               {
-                "t": "不只是額外開銷，更是支持更公平勞動條件與更潔淨土地的務實做法。",
-                "r": "clause"
+                "t": "額外開銷，"
+              },
+              {
+                "t": "更是",
+                "r": "conn"
+              },
+              {
+                "r": "adj",
+                "id": "a1",
+                "t": "支持更公平勞動條件與更潔淨土地的"
+              },
+              {
+                "t": "務實"
+              },
+              {
+                "t": "做法",
+                "host": [
+                  "a1"
+                ]
+              },
+              {
+                "t": "。"
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "名詞片語（動名詞）｜當 is 的主詞 S",
+                "body": "動名詞片語「在零售端多付一點錢」整包當主詞 S（單數，接 is）。"
+              },
+              "a1": {
+                "fam": "adj",
+                "title": "形容詞片語（後位不定詞）｜修飾 way（做法）",
+                "body": "to support... 放在名詞 way 後面說明是「怎樣的務實做法」。"
+              }
+            }
           },
           {
             "id": "S14",
             "text": "A simple morning choice can help turn struggling survivors of an unfair market into hopeful partners in a healthier situation.",
             "zh": "一個簡單的早晨選擇，就能幫忙把不公平市場裡苦撐的倖存者，轉變為更健康處境中充滿希望的夥伴。",
             "syntax": "主詞 A simple morning choice + 動詞 can help turn A into B（把 A 轉變成 B）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "A simple morning choice",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "can help turn",
-                "r": "v",
-                "l": "動詞 V（把 A 變成 B）"
+                "r": "v"
               },
               {
-                "t": " struggling survivors ",
-                "r": "plain"
+                "t": " struggling survivors"
               },
               {
-                "t": "of an unfair market ",
+                "t": " of an unfair market",
                 "r": "mod"
               },
               {
-                "t": "into hopeful partners",
-                "r": "clause",
-                "l": "turn A into B（轉變為有希望的夥伴）"
+                "t": " into hopeful partners"
               },
               {
                 "t": " in a healthier situation.",
                 "r": "mod"
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "一個簡單的早晨選擇",
                 "r": "s"
               },
               {
-                "t": "，就能",
-                "r": "plain"
+                "t": "，就能"
               },
               {
                 "t": "幫忙把",
@@ -6142,62 +6659,92 @@
                 "r": "mod"
               },
               {
-                "t": "苦撐的倖存者，",
-                "r": "plain"
-              },
-              {
-                "t": "轉變為",
-                "r": "clause"
+                "t": "苦撐的倖存者，轉變為"
               },
               {
                 "t": "更健康處境中",
                 "r": "mod"
               },
               {
-                "t": "充滿希望的夥伴",
-                "r": "clause"
-              },
-              {
-                "t": "。",
-                "r": "plain"
+                "t": "充滿希望的夥伴。"
               }
-            ]
+            ],
+            "tips": {}
           },
           {
             "id": "S15",
             "text": "In the end, lasting fairness depends not only on big brands, but on whether everyday drinkers care enough to ask who paid the real price for their cup.",
             "zh": "說到底，長久的公平不只取決於大品牌，更取決於日常喝咖啡的人是否足夠關心、願意去問是誰替這杯咖啡付出了真正的代價。",
             "syntax": "主詞 lasting fairness + depends not only on A, but on whether 子句（日常消費者是否關心並追問）。",
-            "chunks": [
+            "enTree": [
               {
                 "t": "In the end, ",
                 "r": "mod"
               },
               {
                 "t": "lasting fairness",
-                "r": "s",
-                "l": "主詞 S"
+                "r": "s"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
                 "t": "depends",
-                "r": "v",
-                "l": "動詞 V"
+                "r": "v"
               },
               {
-                "t": " ",
-                "r": "plain"
+                "t": " "
               },
               {
-                "t": "not only on big brands, but on whether everyday drinkers care enough to ask who paid the real price for their cup.",
-                "r": "clause",
-                "l": "not only...but... + whether/who 名詞子句"
+                "t": "not only",
+                "r": "conn"
+              },
+              {
+                "t": " on big brands, "
+              },
+              {
+                "t": "but",
+                "r": "conn"
+              },
+              {
+                "t": " "
+              },
+              {
+                "t": "on",
+                "host": [
+                  "n1"
+                ]
+              },
+              {
+                "t": " "
+              },
+              {
+                "r": "noun",
+                "id": "n1",
+                "pill": "名子句",
+                "c": [
+                  {
+                    "t": "whether everyday drinkers care enough to "
+                  },
+                  {
+                    "t": "ask",
+                    "host": [
+                      "n2"
+                    ]
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "r": "noun",
+                    "id": "n2",
+                    "pill": "名子句",
+                    "t": "who paid the real price for their cup."
+                  }
+                ]
               }
             ],
-            "zhChunks": [
+            "zhTree": [
               {
                 "t": "說到底，",
                 "r": "mod"
@@ -6207,10 +6754,60 @@
                 "r": "s"
               },
               {
-                "t": "不只取決於大品牌，更取決於日常喝咖啡的人是否足夠關心、願意去問是誰替這杯咖啡付出了真正的代價。",
-                "r": "clause"
+                "t": "不只",
+                "r": "conn"
+              },
+              {
+                "t": "取決於",
+                "r": "v"
+              },
+              {
+                "t": "大品牌，"
+              },
+              {
+                "t": "更",
+                "r": "conn"
+              },
+              {
+                "t": "取決於",
+                "r": "v",
+                "host": [
+                  "n1"
+                ]
+              },
+              {
+                "r": "noun",
+                "id": "n1",
+                "c": [
+                  {
+                    "t": "日常喝咖啡的人是否足夠關心、願意去"
+                  },
+                  {
+                    "t": "問",
+                    "host": [
+                      "n2"
+                    ]
+                  },
+                  {
+                    "r": "noun",
+                    "id": "n2",
+                    "t": "是誰替這杯咖啡付出了真正的代價。"
+                  }
+                ]
               }
-            ]
+            ],
+            "tips": {
+              "n1": {
+                "fam": "noun",
+                "title": "外層名詞子句｜當介系詞 on 的受詞 O（完整句 ✓）",
+                "body": "whether 引導的名詞子句當介系詞 on 的受詞（取決於「是否足夠關心」），與前面的 big brands 對稱。"
+              },
+              "n2": {
+                "fam": "noun",
+                "title": "內層名詞子句｜當動詞 ask 的受詞 O",
+                "body": "who paid... 是間接問句名詞子句，當動詞 ask（去問）的受詞。"
+              }
+            }
           }
         ]
       ]
