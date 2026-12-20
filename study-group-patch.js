@@ -16,7 +16,9 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261220-teacher-remember-v1';
+  var DATA_VER = '20261220-teacher-preview-v1';
+  var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
+  var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
   var G1_VOCAB_PASS_KEY = 'kmz-g1-vocab-pass-v1';
   var G1_QUIZ_STATE_KEY = 'kmz-g1-quiz-progress-v1';
@@ -1395,12 +1397,22 @@
     var bar = el('div', 'kmzG1Bar');
     var home = el('button', 'kmzG1NavBtn', '回主頁');
     home.type = 'button';
-    home.addEventListener('click', function () { activePortalTag = null; closeSGWindow(false); });
+    home.addEventListener('click', function () {
+      if (TEACHER_PREVIEW) setTeacherPreview(false);
+      activePortalTag = null;
+      closeSGWindow(false);
+    });
     var heading = el('h2', 'kmzG1Heading', title);
     bar.append(home, heading);
     var stu = currentSailStudent();
     var routeGrade = ACTIVE_G1_ROUTE && ACTIVE_G1_ROUTE.grade;
-    if (stu && stu.name && (!routeGrade || stu.grade === routeGrade)) {
+    if (TEACHER_PREVIEW) {
+      var teacherChip = el('span', 'kmzG1StudentChip', '教師預覽');
+      var backAdminBtn = el('button', 'kmzG1NavBtn', '回教師後台');
+      backAdminBtn.type = 'button';
+      backAdminBtn.addEventListener('click', function () { returnToTeacherAdmin(); });
+      bar.append(teacherChip, backAdminBtn);
+    } else if (stu && stu.name && (!routeGrade || stu.grade === routeGrade)) {
       var who = el('span', 'kmzG1StudentChip', sailStudentLabel(stu));
       var switchBtn = el('button', 'kmzG1NavBtn', '切換學生');
       switchBtn.type = 'button';
@@ -1926,8 +1938,37 @@
   }
 
   function g1ScopedStorageKey(baseKey) {
+    if (TEACHER_PREVIEW) return baseKey + '::teacher-preview';
     var stu = currentSailStudent();
     return stu && stu.id ? (baseKey + '::' + stu.id) : (baseKey + '::guest');
+  }
+
+  function setTeacherPreview(on) {
+    TEACHER_PREVIEW = !!on;
+    try {
+      if (TEACHER_PREVIEW) sessionStorage.setItem(TEACHER_PREVIEW_KEY, '1');
+      else sessionStorage.removeItem(TEACHER_PREVIEW_KEY);
+    } catch (e) {}
+  }
+
+  function teacherPreviewSaved() {
+    try { return sessionStorage.getItem(TEACHER_PREVIEW_KEY) === '1'; } catch (e) { return false; }
+  }
+
+  function returnToTeacherAdmin() {
+    setTeacherPreview(false);
+    var pin = (typeof ADMIN_STATE !== 'undefined' && ADMIN_STATE.pin) || loadSavedTeacherPin();
+    var grade = (typeof ADMIN_STATE !== 'undefined' && ADMIN_STATE.grade) || 'g1';
+    if (!pin) {
+      openTeacherAdmin();
+      return;
+    }
+    var cached = ADMIN_STATE.cache[grade];
+    if (cached && cached.ok) {
+      renderAdminDashboard(pin, grade, 'matrix', cached);
+      return;
+    }
+    openTeacherAdmin();
   }
 
   function sailHydrateCleanProgress(records) {
@@ -1946,17 +1987,21 @@
           lastCorrect: Number(prevPass.lastCorrect) || 0,
           total: Number(prevPass.total) || 0,
           attempts: Number(prevPass.attempts) || 1,
-          passedAt: prevPass.passedAt || Date.now()
+          passedAt: prevPass.passedAt || Date.now(),
+          lastWrongWords: Array.isArray(rec.unknownVocab) ? rec.unknownVocab.slice() : (prevPass.lastWrongWords || [])
         };
       }
       if (rec.examDone || rec.clearDone || (rec.answers && Object.keys(rec.answers).length)) {
         var prevRead = readMap[missionId] || {};
+        var cloudCheck = rec.errorReasons && rec.errorReasons.selfCheck;
         readMap[missionId] = {
           answers: rec.answers && Object.keys(rec.answers).length ? rec.answers : (prevRead.answers || {}),
           submitted: !!(rec.examDone || prevRead.submitted),
           correctCount: rec.examDone ? (Number(rec.correctCount) || 0) : (Number(prevRead.correctCount) || 0),
           total: Number(rec.totalCount) || Number(prevRead.total) || 5,
           completedReview: !!(rec.clearDone || prevRead.completedReview),
+          selfCheck: cloudCheck || prevRead.selfCheck || null,
+          wrongIds: Array.isArray(rec.wrongIds) && rec.wrongIds.length ? rec.wrongIds.slice() : (prevRead.wrongIds || []),
           updatedAt: Date.now()
         };
       }
@@ -1966,6 +2011,7 @@
   }
 
   function sailSyncFolderProgress(folderId) {
+    if (TEACHER_PREVIEW) return;
     var stu = currentSailStudent();
     if (!stu || !folderId) return;
     var pass = g1LoadVocabPassMap()[folderId] || {};
@@ -1985,8 +2031,58 @@
       correctCount: correct,
       totalCount: total,
       clearDone: !!read.completedReview,
-      answers: read.answers || {}
+      answers: read.answers || {},
+      wrongIds: read.wrongIds || [],
+      unknownVocab: Array.isArray(pass.lastWrongWords) ? pass.lastWrongWords : [],
+      errorReasons: { selfCheck: read.selfCheck || null }
     }).catch(function () {});
+  }
+
+  function sailWrongReadingIds(folder, answers) {
+    var ids = [];
+    (folder && folder.questions || []).forEach(function (q, i) {
+      var picked = answers ? (answers[i] || answers[String(i)] || '') : '';
+      if (picked && picked !== q.answer) ids.push(String(i));
+    });
+    return ids;
+  }
+
+  function sailSelfCheckOf(rec) {
+    var reasons = rec && rec.errorReasons;
+    if (reasons && reasons.selfCheck) return reasons.selfCheck;
+    if (rec && rec.selfCheck) return rec.selfCheck;
+    return null;
+  }
+
+  function sailReadingCheckItem(selfCheck, index) {
+    var reading = selfCheck && selfCheck.reading;
+    if (!reading) return null;
+    return reading[index] || reading[String(index)] || null;
+  }
+
+  function sailSelfCheckItemDone(item) {
+    return !!(item && typeof item.know === 'boolean' && typeof item.needExplain === 'boolean');
+  }
+
+  function sailSelfCheckReady(folder, answers, selfCheck, wrongWords) {
+    var ids = sailWrongReadingIds(folder, answers);
+    for (var i = 0; i < ids.length; i++) {
+      if (!sailSelfCheckItemDone(sailReadingCheckItem(selfCheck, ids[i]))) return false;
+    }
+    if (wrongWords && wrongWords.length && !sailSelfCheckItemDone(selfCheck && selfCheck.vocab)) return false;
+    return true;
+  }
+
+  function sailRecordNeedsHelp(rec) {
+    var selfCheck = sailSelfCheckOf(rec);
+    if (!selfCheck) return false;
+    var reading = selfCheck.reading || {};
+    var keys = Object.keys(reading);
+    for (var i = 0; i < keys.length; i++) {
+      var item = reading[keys[i]];
+      if (item && (item.know === false || item.needExplain === true)) return true;
+    }
+    return !!(selfCheck.vocab && (selfCheck.vocab.know === false || selfCheck.vocab.needExplain === true));
   }
 
   function sailSessionRejected(res) {
@@ -2026,7 +2122,7 @@
     return total >= G1_QUIZ_TARGET_COUNT ? G1_QUIZ_PASS_CORRECT : Math.ceil(total * 0.9);
   }
 
-  function g1RecordVocabAttempt(folderId, score, correct, total) {
+  function g1RecordVocabAttempt(folderId, score, correct, total, wrongWords) {
     var map = g1LoadVocabPassMap();
     var prev = map[folderId] || {};
     var passNeed = g1PassThresholdOf(total);
@@ -2041,7 +2137,8 @@
       lastCorrect: correct,
       total: total,
       attempts: (Number(prev.attempts) || 0) + 1,
-      passedAt: (prev.passed ? prev.passedAt : (passedNow ? Date.now() : 0))
+      passedAt: (prev.passed ? prev.passedAt : (passedNow ? Date.now() : 0)),
+      lastWrongWords: Array.isArray(wrongWords) ? wrongWords.slice() : (prev.lastWrongWords || [])
     };
     try { localStorage.setItem(g1ScopedStorageKey(G1_VOCAB_PASS_KEY), JSON.stringify(map)); } catch (e) {}
     sailSyncFolderProgress(folderId);
@@ -2726,7 +2823,7 @@
   function openG1CleanFolders(routeMode, grade) {
     var g = sailNormGrade(grade);
     var sess = currentSailStudent();
-    if (!sess || sess.grade !== g || !sess.pin) {
+    if (!TEACHER_PREVIEW && (!sess || sess.grade !== g || !sess.pin)) {
       openSailCleanLogin(g, function () { openG1CleanFolders(routeMode, g); });
       return;
     }
@@ -2736,6 +2833,9 @@
       view.body.replaceChildren();
       loadG1CleanData(g).then(function (gData) {
         view.body.replaceChildren();
+        if (TEACHER_PREVIEW) {
+          view.body.appendChild(el('p', 'kmzSGNotice', '教師預覽：可以看單字四選一、閱讀、解析和自評。閱讀不用先答完 50 題。這裡的操作不會寫進學生紀錄。'));
+        }
         var passMap = g1LoadVocabPassMap();
         var readMap = g1LoadReadProgMap();
         var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
@@ -2810,7 +2910,7 @@
           actionRow.appendChild(quizBtn);
         }
 
-        if (passInfo && passInfo.passed) {
+        if (TEACHER_PREVIEW || (passInfo && passInfo.passed)) {
           var goReadBtn = el('button', 'kmzG1EnterReadBtn', '進入閱讀測驗 →');
           goReadBtn.type = 'button';
           goReadBtn.addEventListener('click', function () {
@@ -2873,7 +2973,7 @@
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
 
-      var priorPass = !!(g1LoadVocabPassMap()[folder.id] && g1LoadVocabPassMap()[folder.id].passed);
+      var priorPass = TEACHER_PREVIEW || !!(g1LoadVocabPassMap()[folder.id] && g1LoadVocabPassMap()[folder.id].passed);
       if (priorPass) {
         var skipToReadBtn = el('button', 'kmzG1EnterReadBtn kmzG1BarReadBtn', '進入閱讀測驗 →');
         skipToReadBtn.type = 'button';
@@ -2938,7 +3038,7 @@
             var passNeed = g1PassThresholdOf(total);
             var passed = correctCount >= passNeed;
             if (!state.recorded) {
-              g1RecordVocabAttempt(folder.id, score, correctCount, total);
+              g1RecordVocabAttempt(folder.id, score, correctCount, total, wrongItems.map(function (wi) { return wi.q.word; }));
               state.recorded = true;
               g1SaveQuizSession(state);
             }
@@ -2950,7 +3050,7 @@
             resTop.appendChild(el('div', 'kmzG1QuizVerdict ' + (passed ? 'isPass' : 'isFail'), passed ? '✓ 已通過，可以進入閱讀測驗' : '未達 ' + passNeed + ' 題標準，請全部重考'));
 
             var resBtns = el('div', 'kmzG1QuizResultBtns');
-            var canEnterReading = passed || !!(g1LoadVocabPassMap()[folder.id] && g1LoadVocabPassMap()[folder.id].passed);
+            var canEnterReading = TEACHER_PREVIEW || passed || !!(g1LoadVocabPassMap()[folder.id] && g1LoadVocabPassMap()[folder.id].passed);
             if (canEnterReading) {
               var enterReadBtn = el('button', 'kmzG1EnterReadBtn', '進入閱讀測驗 →');
               enterReadBtn.type = 'button';
@@ -3161,7 +3261,16 @@
       var userAnswers = (savedRead && savedRead.answers && typeof savedRead.answers === 'object') ? Object.assign({}, savedRead.answers) : {};
       var submitted = !!(savedRead && savedRead.submitted);
       var completedReview = !!(savedRead && savedRead.completedReview);
+      var selfCheck = (savedRead && savedRead.selfCheck && typeof savedRead.selfCheck === 'object')
+        ? JSON.parse(JSON.stringify(savedRead.selfCheck))
+        : { reading: {}, vocab: null };
+      if (!selfCheck.reading) selfCheck.reading = {};
       var activeInspect = null; // { qi, letter } — starts collapsed until student taps an option
+
+      function currentWrongWords() {
+        var pass = g1LoadVocabPassMap()[folder.id] || {};
+        return Array.isArray(pass.lastWrongWords) ? pass.lastWrongWords : [];
+      }
 
       function persistReadState() {
         var qs = folder.questions || [];
@@ -3173,8 +3282,40 @@
           correctCount: cc,
           total: qs.length,
           completedReview: completedReview,
+          selfCheck: selfCheck,
+          wrongIds: submitted ? sailWrongReadingIds(folder, userAnswers) : [],
           updatedAt: Date.now()
         });
+      }
+
+      function makeSelfChoice(label, on, onPick) {
+        var btn = el('button', 'kmzG1SelfBtn' + (on ? ' isOn' : ''), label);
+        btn.type = 'button';
+        btn.addEventListener('click', onPick);
+        return btn;
+      }
+
+      function renderSelfCheckBlock(title, item, onChange) {
+        var box = el('div', 'kmzG1SelfCheck');
+        box.appendChild(el('div', 'kmzG1SelfCheckTitle', title));
+        var knowRow = el('div', 'kmzG1SelfCheckRow');
+        knowRow.appendChild(el('span', 'kmzG1SelfCheckAsk', '我知道自己錯在哪裡了嗎？'));
+        knowRow.appendChild(makeSelfChoice('我知道', item && item.know === true, function () {
+          onChange({ know: true, needExplain: item && typeof item.needExplain === 'boolean' ? item.needExplain : null });
+        }));
+        knowRow.appendChild(makeSelfChoice('我還不知道', item && item.know === false, function () {
+          onChange({ know: false, needExplain: item && typeof item.needExplain === 'boolean' ? item.needExplain : null });
+        }));
+        var helpRow = el('div', 'kmzG1SelfCheckRow');
+        helpRow.appendChild(el('span', 'kmzG1SelfCheckAsk', '需不需要老師再解釋？'));
+        helpRow.appendChild(makeSelfChoice('需要老師再解釋', item && item.needExplain === true, function () {
+          onChange({ know: item && typeof item.know === 'boolean' ? item.know : null, needExplain: true });
+        }));
+        helpRow.appendChild(makeSelfChoice('我自己看懂了', item && item.needExplain === false, function () {
+          onChange({ know: item && typeof item.know === 'boolean' ? item.know : null, needExplain: false });
+        }));
+        box.append(knowRow, helpRow);
+        return box;
       }
 
       function renderReading() {
@@ -3368,8 +3509,27 @@
             optsWrap.appendChild(optWrap);
           });
           qBox.appendChild(optsWrap);
+          if (submitted && userAnswers[qi] && userAnswers[qi] !== q.answer) {
+            qBox.appendChild(renderSelfCheckBlock('第 ' + (qi + 1) + ' 題自評', sailReadingCheckItem(selfCheck, qi), function (next) {
+              selfCheck.reading[String(qi)] = next;
+              persistReadState();
+              renderReading();
+            }));
+          }
           qCard.appendChild(qBox);
         });
+
+        var wrongWords = currentWrongWords();
+        if (submitted && wrongWords.length) {
+          var vocabBox = el('div', 'kmzG1SelfCheck isVocab');
+          vocabBox.appendChild(el('div', 'kmzG1SelfCheckTitle', '這次沒過的單字：' + wrongWords.join('、')));
+          vocabBox.appendChild(renderSelfCheckBlock('單字自評', selfCheck.vocab, function (next) {
+            selfCheck.vocab = next;
+            persistReadState();
+            renderReading();
+          }));
+          qCard.appendChild(vocabBox);
+        }
 
         var footer = el('div', 'kmzG1ReadFooter');
         if (!submitted) {
@@ -3384,11 +3544,15 @@
           });
           footer.appendChild(submitBtnRef);
         } else {
-          var doneBtn = el('button', completedReview ? 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn isDone' : 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn', completedReview ? '✓ 已完成本篇檢討' : '完成本篇檢討');
+          var selfReady = completedReview || sailSelfCheckReady(folder, userAnswers, selfCheck, wrongWords);
+          var doneBtn = el('button', completedReview ? 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn isDone' : 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn', completedReview ? '✓ 已完成本篇檢討' : (selfReady ? '完成本篇檢討' : '請先完成自評'));
           doneBtn.type = 'button';
+          doneBtn.disabled = !completedReview && !selfReady;
           doneBtn.addEventListener('click', function () {
+            if (!sailSelfCheckReady(folder, userAnswers, selfCheck, currentWrongWords()) && !completedReview) return;
             completedReview = true;
             persistReadState();
+            doneBtn.disabled = false;
             doneBtn.textContent = '✓ 已完成本篇檢討';
             doneBtn.classList.add('isDone');
           });
@@ -3397,6 +3561,8 @@
           retryBtn.addEventListener('click', function () {
             userAnswers = {};
             submitted = false;
+            completedReview = false;
+            selfCheck = { reading: {}, vocab: null };
             activeInspect = null;
             persistReadState();
             renderReading();
@@ -6123,7 +6289,17 @@
         ADMIN_STATE.cacheAt = {};
         closeSGWindow();
       });
-      view.bar.append(g1Btn, g2Btn, g3Btn, refBtn, outBtn);
+      var previewBtn = el('button', 'kmzSGSubBtn', '👀 學生頁面');
+      previewBtn.type = 'button';
+      previewBtn.addEventListener('click', function () {
+        if (grade !== 'g1' && grade !== 'g2') {
+          setAdminBusy('請先選高一或高二，再進入學生頁面。');
+          return;
+        }
+        setTeacherPreview(true);
+        openG1CleanFolders('push', grade);
+      });
+      view.bar.append(g1Btn, g2Btn, g3Btn, previewBtn, refBtn, outBtn);
 
       var tabs = el('div', 'kmzSGAdminTabs');
       [
@@ -6265,9 +6441,116 @@
       }
     });
 
-    container.appendChild(el('p', 'kmzSGMuted', '這裡顯示目前「' + (gradeInfo.label || '') + '」學生登入後的完成狀況：單字關、閱讀交卷、完成本篇檢討。'));
+    container.appendChild(el('p', 'kmzSGMuted', '這裡顯示目前「' + (gradeInfo.label || '') + '」學生登入後的完成狀況。點一位學生的一篇，可看單字分數、閱讀分數、檢討、錯題和自評。'));
+
+    var needHelpOnly = false;
+    var filterRow = el('div', 'kmzSGActionRow');
+    var filterBtn = el('button', 'kmzSGMiniBtn', '只看需要老師解釋');
+    filterBtn.type = 'button';
+    filterRow.appendChild(filterBtn);
+    container.appendChild(filterRow);
+    var detailBox = el('div', '');
+    container.appendChild(detailBox);
+
+    function sailAnswerOf(answers, index) {
+      if (!answers) return '';
+      return answers[index] || answers[String(index)] || '';
+    }
+
+    function sailOptionText(question, letter) {
+      var opts = (question && question.options) || [];
+      for (var i = 0; i < opts.length; i++) {
+        if (String(opts[i]).indexOf('(' + letter + ')') === 0) return opts[i];
+      }
+      return letter || '未作答';
+    }
+
+    function sailCheckLabel(item) {
+      if (!sailSelfCheckItemDone(item)) return '尚未自評';
+      return (item.know ? '知道自己錯在哪裡' : '還不知道自己錯在哪裡') + '；' + (item.needExplain ? '需要老師再解釋' : '自己看懂了');
+    }
+
+    function paintStudentArticleDetail(stu, folder, rec) {
+      detailBox.replaceChildren();
+      var card = el('div', 'kmzSGCard kmzSGDetailCard');
+      var backBtn = el('button', 'kmzSGMiniBtn', '回全組進度總表');
+      backBtn.type = 'button';
+      backBtn.addEventListener('click', function () { detailBox.replaceChildren(); });
+      card.appendChild(backBtn);
+      card.appendChild(el('h3', '', sailStudentLabel(stu) + '｜第' + folder.num + '篇 ' + (folder.title || folder.label || '')));
+
+      var vocabScore = rec && rec.reviewDone ? ((Number(rec.reviewAccuracy) || 0) + ' 分') : '尚未完成';
+      var readScore = rec && rec.examDone ? ((rec.examScore != null ? rec.examScore : 0) + ' 分（答對 ' + (rec.correctCount || 0) + '/' + (rec.totalCount || 0) + '）') : '尚未交卷';
+      var reviewText = rec && rec.clearDone ? '已完成' : '未完成';
+      card.appendChild(el('p', '', '單字：' + vocabScore));
+      card.appendChild(el('p', '', '閱讀：' + readScore));
+      card.appendChild(el('p', '', '檢討：' + reviewText));
+
+      var selfCheck = sailSelfCheckOf(rec);
+      var wrongWords = rec && Array.isArray(rec.unknownVocab) ? rec.unknownVocab : [];
+      var needLines = [];
+      var answers = (rec && rec.answers) || {};
+      var questions = folder.questions || [];
+      var wrongCount = 0;
+      questions.forEach(function (q, i) {
+        var picked = sailAnswerOf(answers, i);
+        if (!picked || picked === q.answer) return;
+        wrongCount += 1;
+        var item = sailReadingCheckItem(selfCheck, i);
+        if (item && (item.know === false || item.needExplain === true)) {
+          needLines.push('第 ' + (i + 1) + ' 題');
+        }
+      });
+      if (selfCheck && selfCheck.vocab && (selfCheck.vocab.know === false || selfCheck.vocab.needExplain === true)) {
+        needLines.push('沒過的單字');
+      }
+      if (!rec || (!rec.reviewDone && !rec.examDone)) {
+        card.appendChild(el('p', 'kmzSGMuted', '這一篇還沒有作答紀錄。'));
+      } else if (!selfCheck) {
+        card.appendChild(el('p', 'kmzSGNotice', rec.clearDone ? '這篇已完成檢討，但還沒有自評。' : '學生還沒完成自評。'));
+      } else if (needLines.length) {
+        card.appendChild(el('p', 'kmzSGNotice', '需要老師再看：' + needLines.join('、') + '。'));
+      } else {
+        card.appendChild(el('p', 'kmzSGNotice', '學生表示已看懂，不需要額外解釋。'));
+      }
+
+      card.appendChild(el('h3', '', '閱讀錯題'));
+      if (!rec || !rec.examDone) {
+        card.appendChild(el('p', 'kmzSGMuted', '尚未交卷，還沒有閱讀錯題。'));
+      } else if (!wrongCount) {
+        card.appendChild(el('p', '', '閱讀 5 題都答對。'));
+      } else {
+        questions.forEach(function (q, i) {
+          var picked = sailAnswerOf(answers, i);
+          if (!picked || picked === q.answer) return;
+          var block = el('div', 'kmzSGWrongBlock');
+          block.appendChild(el('p', '', '第 ' + (i + 1) + ' 題：' + (q.prompt || '')));
+          block.appendChild(el('p', '', '學生選：' + sailOptionText(q, picked)));
+          block.appendChild(el('p', '', '正解：' + sailOptionText(q, q.answer)));
+          var analysis = q.optionAnalysis && q.optionAnalysis[picked];
+          block.appendChild(el('p', 'kmzSGMuted', '錯在哪裡：' + ((analysis && analysis.reason) || '這個選項不符合原文。')));
+          block.appendChild(el('p', '', '自評：' + sailCheckLabel(sailReadingCheckItem(selfCheck, i))));
+          card.appendChild(block);
+        });
+      }
+
+      card.appendChild(el('h3', '', '單字錯字'));
+      if (!rec || !rec.reviewDone) {
+        card.appendChild(el('p', 'kmzSGMuted', '單字關尚未完成。'));
+      } else if (!wrongWords.length) {
+        card.appendChild(el('p', '', '最近一次單字測驗沒有留下錯字。舊紀錄若只有分數，這裡也會是空的。'));
+      } else {
+        card.appendChild(el('p', '', wrongWords.join('、')));
+        card.appendChild(el('p', '', '自評：' + sailCheckLabel(selfCheck && selfCheck.vocab)));
+      }
+      detailBox.appendChild(card);
+      detailBox.scrollIntoView({ block: 'nearest' });
+    }
 
     function paintCleanMatrix(gData) {
+      Array.prototype.slice.call(container.querySelectorAll('.kmzSGKpiGrid, .kmzSGTableWrap')).forEach(function (node) {
+        node.remove();
+      });
       var folders = gData.folders || [];
       var readyFolders = folders.filter(function (f) { return f.ready; });
       var folderIds = {};
@@ -6315,16 +6598,24 @@
             td.appendChild(el('span', 'kmzSGMuted', '尚未開放'));
           } else {
             var r = recMap[stu.id + '::' + folder.id];
-            if (!r || (!r.reviewDone && !r.examDone && !r.clearDone)) {
+            var needsHelp = sailRecordNeedsHelp(r);
+            if (needHelpOnly && !needsHelp) {
+              td.appendChild(el('span', 'kmzSGMuted', '—'));
+            } else if (!r || (!r.reviewDone && !r.examDone && !r.clearDone)) {
               td.appendChild(el('span', 'kmzSGMuted', '⬜ 未開始'));
-            } else if (r.clearDone) {
-              td.appendChild(el('span', '', '✅ 已完成' + (r.examDone && r.examScore != null ? ('｜閱測 ' + r.examScore + ' 分') : '')));
-            } else if (r.examDone) {
-              td.appendChild(el('span', '', '✍️ 已交卷 ' + (r.examScore != null ? (r.examScore + ' 分') : '') + '｜檢討未完成'));
-            } else if (r.reviewDone) {
-              td.appendChild(el('span', '', '📖 單字已通過｜尚未交卷'));
             } else {
-              td.appendChild(el('span', 'kmzSGMuted', '進行中'));
+              var label = '';
+              if (r.clearDone) label = '✅ 已完成' + (r.examDone && r.examScore != null ? ('｜閱測 ' + r.examScore + ' 分') : '');
+              else if (r.examDone) label = '✍️ 已交卷 ' + (r.examScore != null ? (r.examScore + ' 分') : '') + '｜檢討未完成';
+              else if (r.reviewDone) label = '📖 單字已通過｜尚未交卷';
+              else label = '進行中';
+              if (needsHelp) label += '｜需老師解釋';
+              var openBtn = el('button', 'kmzSGCellBtn' + (needsHelp ? ' isRush' : (r.clearDone ? ' isAllDone' : '')), label);
+              openBtn.type = 'button';
+              openBtn.addEventListener('click', function () {
+                paintStudentArticleDetail(stu, folder, r);
+              });
+              td.appendChild(openBtn);
             }
           }
           tr.appendChild(td);
@@ -6337,8 +6628,17 @@
     }
 
     var cachedFolders = SAIL_CLEAN_DATA[sailNormGrade(grade)];
-    if (cachedFolders) paintCleanMatrix(cachedFolders);
-    else loadG1CleanData(grade).then(paintCleanMatrix).catch(function () {
+    function startMatrix(gData) {
+      filterBtn.addEventListener('click', function () {
+        needHelpOnly = !needHelpOnly;
+        filterBtn.textContent = needHelpOnly ? '顯示全部進度' : '只看需要老師解釋';
+        detailBox.replaceChildren();
+        paintCleanMatrix(gData);
+      });
+      paintCleanMatrix(gData);
+    }
+    if (cachedFolders) startMatrix(cachedFolders);
+    else loadG1CleanData(grade).then(startMatrix).catch(function () {
       container.appendChild(el('p', 'kmzSGError', '篇目資料載入失敗，請重新整理後再試。'));
     });
   }
@@ -7257,6 +7557,15 @@
     '.kmzG1ReadQOpt.isWrong,.kmzG1ReadQOpt.isWrong:hover{border-color:#f43f5e!important;background:rgba(244,63,94,.2)!important;color:#ffe4e6!important;box-shadow:none!important}',
     '.kmzG1ReadQOpt:disabled{cursor:default}',
     '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:2px}',
+    '.kmzG1SelfCheck{display:grid;gap:8px;margin-top:8px;padding:10px;border:1px solid #4c6494;border-radius:10px;background:rgba(15,23,42,.45)}',
+    '.kmzG1SelfCheck.isVocab{margin:8px 0}',
+    '.kmzG1SelfCheckTitle{font-size:14px;font-weight:800;color:#fde68a}',
+    '.kmzG1SelfCheckRow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
+    '.kmzG1SelfCheckAsk{font-size:14px;font-weight:700;color:#f8fafc}',
+    '.kmzG1SelfBtn{min-height:34px!important;padding:5px 10px!important;border-radius:8px!important;border:1px solid #64748b!important;background:#1b2944!important;color:#f8fafc!important;font-size:14px!important}',
+    '.kmzG1SelfBtn.isOn{border-color:#7dd3fc!important;background:rgba(125,211,252,.24)!important}',
+    '.kmzSGDetailCard{display:grid;gap:8px}',
+    '.kmzSGWrongBlock{display:grid;gap:4px;padding:8px 10px;border:1px solid #4c6494;border-radius:10px}',
     '.kmzG1ReadSubmitBtn{min-height:38px!important;padding:7px 16px!important;font-size:15px!important}',
     '@media(max-width:900px){.kmzG1Window.isReadingMode{padding:6px 8px 8px}.kmzG1Window.isReadingMode .kmzG1Inner{gap:6px}.kmzG1ReadLayout{grid-template-columns:1fr;grid-template-rows:minmax(0,3fr) minmax(0,2fr);gap:8px}.kmzG1ReadPassage{padding:10px 12px!important;gap:10px}.kmzG1ReadEnTitle{font-size:17px}.kmzG1ReadPara{font-size:16px;line-height:1.72}.kmzG1ReadQuestions{padding:8px 10px!important;gap:10px}.kmzG1ReadQOpt{padding:5px 9px!important;font-size:15px!important;line-height:1.3!important}}',
     '.kmzG1QuizRuleNote{font-size:15px;font-weight:700;color:var(--ink,#f4f7ff);opacity:.9}',
@@ -7323,6 +7632,13 @@
       return;
     }
     var g = sailNormGrade(saved.grade || (saved.id && saved.id.indexOf('G2-') === 0 ? 'g2' : 'g1'));
+    if (teacherPreviewSaved() && loadSavedTeacherPin()) {
+      setTeacherPreview(true);
+      ACTIVE_G1_ROUTE = { grade: g, view: saved.view, id: saved.id || '' };
+      G1_RESTORING = true;
+      restoreG1RouteAfterProgress(saved, g);
+      return;
+    }
     var sess = currentSailStudent();
     if (!sess || sess.grade !== g || !sess.pin) {
       openSailCleanLogin(g, function () { restoreG1RouteIfNeeded(isInitialLoad); });
