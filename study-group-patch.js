@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261229-a03-a10-upgraded-v1';
+  var DATA_VER = '20261229-a03-a10-upgraded-v2';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
@@ -3398,17 +3398,24 @@
             var oldBadge = sp.querySelector('.kmzG1StepBadge');
             if (oldBadge) oldBadge.remove();
           });
-          if (!analysis || !Array.isArray(analysis.evidence) || !analysis.evidence.length) return;
+          var evList = (analysis && Array.isArray(analysis.evidence) && analysis.evidence.length)
+            ? analysis.evidence
+            : ((analysis && Array.isArray(analysis.sids) && analysis.sids.length) ? analysis.sids : []);
+          if (!evList.length) return;
           var hlCls = analysis.kind === 'correct'
             ? 'isHlCorrect'
             : (analysis.kind === 'true_fact' ? 'isHlTrueFact' : 'isHlConflict');
+          var circled = ['①', '②', '③', '④', '⑤', '⑥'];
           var firstEl = null;
-          analysis.evidence.forEach(function (sid) {
+          evList.forEach(function (sid, idx) {
             var sp = sentElById[sid];
             if (!sp) return;
             sp.classList.add(hlCls);
-            if (analysis.steps && analysis.steps[sid]) {
-              var badge = el('span', 'kmzG1StepBadge', analysis.steps[sid]);
+            var stepLbl = (analysis.steps && analysis.steps[sid])
+              ? analysis.steps[sid]
+              : (analysis.ordered ? (circled[idx] || String(idx + 1)) : '');
+            if (stepLbl) {
+              var badge = el('span', 'kmzG1StepBadge', stepLbl);
               sp.insertBefore(badge, sp.firstChild);
             }
             if (!firstEl) firstEl = sp;
@@ -3508,8 +3515,9 @@
                   ? '✗ 原文為真（題目問不符合／未提及）'
                   : (analysis.kind === 'unmentioned' ? '✗ 原文未提及' : '✗ 與原文不符'));
               expBox.appendChild(el('div', 'kmzG1OptExpTag', badgeText));
-              if (analysis.locateTip) {
-                expBox.appendChild(el('div', 'kmzG1OptExpTip', '🔎 找線索：' + analysis.locateTip));
+              var clueText = analysis.locateTip || analysis.tip || '';
+              if (clueText) {
+                expBox.appendChild(el('div', 'kmzG1OptExpTip', '🔎 找線索：' + clueText));
               }
               if (analysis.reason) {
                 expBox.appendChild(el('div', 'kmzG1OptExpReason', analysis.reason));
