@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261229-a03-a10-upgraded-v2';
+  var DATA_VER = '20261229-selfcheck-lock-v3';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
@@ -2592,7 +2592,8 @@
               }
             }
             if (!isZh && nd.pill) {
-              wrap.appendChild(el('span', 'kmzG1MiniPill is-' + r, nd.pill));
+              var pillCls = 'kmzG1MiniPill is-' + r + (nd.pill === 'S 主詞' ? ' is-subj' : '');
+              wrap.appendChild(el('span', pillCls, nd.pill));
             }
             if (Array.isArray(nd.c)) {
               renderTreeNodes(nd.c, isZh, wrap);
@@ -2826,6 +2827,16 @@
     return !!(TEACHER_PREVIEW && folder.teacherReady);
   }
 
+  function findPendingReviewFolders(gData) {
+    if (TEACHER_PREVIEW || !gData) return [];
+    var readMap = g1LoadReadProgMap();
+    return (gData.folders || []).filter(function (f) {
+      if (!f || !f.ready) return false;
+      var rp = readMap[f.id];
+      return !!(rp && rp.submitted && !rp.completedReview);
+    });
+  }
+
   function openG1CleanFolders(routeMode, grade) {
     var g = sailNormGrade(grade);
     var sess = currentSailStudent();
@@ -2839,8 +2850,23 @@
       view.body.replaceChildren();
       loadG1CleanData(g).then(function (gData) {
         view.body.replaceChildren();
+        var pendingList = findPendingReviewFolders(gData);
+        var pendingMap = {};
+        pendingList.forEach(function (pf) { pendingMap[pf.id] = true; });
         if (TEACHER_PREVIEW) {
           view.body.appendChild(el('p', 'kmzSGNotice', '教師預覽：第 3 到第 10 篇目前只開放給教師測試，學生仍看不到。可以看單字四選一、閱讀、解析和自評。閱讀不用先答完 50 題。這裡的操作不會寫進學生紀錄。'));
+        } else if (pendingList.length) {
+          var firstPending = pendingList[0];
+          var numsText = pendingList.map(function (pf) { return '第' + pf.num + '篇'; }).join('、');
+          var warnBox = el('div', 'kmzG1PendingBanner');
+          warnBox.appendChild(el('span', '', '💡 提醒：' + numsText + '還沒完成檢討與自評，確實檢討才能真正進步！'));
+          var goPendingBtn = el('button', 'kmzG1EnterReadBtn kmzG1PendingGoBtn', '回第' + firstPending.num + '篇檢討 →');
+          goPendingBtn.type = 'button';
+          goPendingBtn.addEventListener('click', function () {
+            openG1CleanReading(firstPending, 'push', g);
+          });
+          warnBox.appendChild(goPendingBtn);
+          view.body.appendChild(warnBox);
         }
         var passMap = g1LoadVocabPassMap();
         var readMap = g1LoadReadProgMap();
@@ -2848,19 +2874,28 @@
         (gData.folders || []).forEach(function (folder) {
           var open = folderOpenForViewer(folder);
           var teacherOnly = !!(TEACHER_PREVIEW && folder.teacherReady && !folder.ready);
-          var btn = el('button', 'kmzG1FolderItem' + (folder.ready ? ' isReady' : (teacherOnly ? ' isTeacherReady' : ' isPending')));
-          btn.type = 'button';
-          btn.appendChild(el('span', 'kmzG1FolderLabel', folder.label));
           var rp = readMap[folder.id];
           var st = passMap[folder.id];
+          var isThisPending = !!pendingMap[folder.id];
+          var itemCls = 'kmzG1FolderItem'
+            + (isThisPending ? ' isReviewPending' : (folder.ready ? ' isReady' : (teacherOnly ? ' isTeacherReady' : ' isPending')));
+          var btn = el('button', itemCls);
+          btn.type = 'button';
+          btn.appendChild(el('span', 'kmzG1FolderLabel', folder.label));
           if (teacherOnly) {
             btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '教師測試'));
+          } else if (isThisPending) {
+            btn.appendChild(el('span', 'kmzG1FolderPassTag isNeedReview', '待檢討自評'));
           } else if (folder.ready && rp && rp.completedReview) {
             btn.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 已完成'));
           } else if (folder.ready && st && st.passed) {
             btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '✓ 單字已通過'));
           }
-          if (open) {
+          if (isThisPending) {
+            btn.addEventListener('click', function () {
+              openG1CleanReading(folder, 'push', g);
+            });
+          } else if (open) {
             btn.addEventListener('click', function () {
               openG1CleanArticleVocab(folder, 'push', g);
             });
@@ -3310,33 +3345,29 @@
         });
       }
 
-      function makeSelfChoice(label, on, onPick) {
-        var btn = el('button', 'kmzG1SelfBtn' + (on ? ' isOn' : ''), label);
+      function makeSelfChoice(label, on, clsExtra, onPick) {
+        var btn = el('button', 'kmzG1SelfBtn' + (clsExtra ? (' ' + clsExtra) : '') + (on ? ' isOn' : ''), label);
         btn.type = 'button';
         btn.addEventListener('click', onPick);
         return btn;
       }
 
-      function renderSelfCheckBlock(title, item, onChange) {
+      function renderSelfCheckBlock(title, subHint, item, onChange) {
         var box = el('div', 'kmzG1SelfCheck');
-        box.appendChild(el('div', 'kmzG1SelfCheckTitle', title));
-        var knowRow = el('div', 'kmzG1SelfCheckRow');
-        knowRow.appendChild(el('span', 'kmzG1SelfCheckAsk', '我知道自己錯在哪裡了嗎？'));
-        knowRow.appendChild(makeSelfChoice('我知道', item && item.know === true, function () {
-          onChange({ know: true, needExplain: item && typeof item.needExplain === 'boolean' ? item.needExplain : null });
+        var headRow = el('div', 'kmzG1SelfCheckHead');
+        headRow.appendChild(el('span', 'kmzG1SelfCheckTitle', title));
+        if (subHint) headRow.appendChild(el('span', 'kmzG1SelfCheckHint', subHint));
+        box.appendChild(headRow);
+        var pickedSelf = !!(item && item.know === true && item.needExplain === false);
+        var pickedHelp = !!(item && (item.needExplain === true || item.know === false));
+        var row = el('div', 'kmzG1SelfCheckRow');
+        row.appendChild(makeSelfChoice('✓ 我自己了解了，不需老師解釋', pickedSelf, 'isOkChoice', function () {
+          onChange({ know: true, needExplain: false });
         }));
-        knowRow.appendChild(makeSelfChoice('我還不知道', item && item.know === false, function () {
-          onChange({ know: false, needExplain: item && typeof item.needExplain === 'boolean' ? item.needExplain : null });
+        row.appendChild(makeSelfChoice('🙋 還不太懂，需要老師解釋', pickedHelp, 'isHelpChoice', function () {
+          onChange({ know: false, needExplain: true });
         }));
-        var helpRow = el('div', 'kmzG1SelfCheckRow');
-        helpRow.appendChild(el('span', 'kmzG1SelfCheckAsk', '需不需要老師再解釋？'));
-        helpRow.appendChild(makeSelfChoice('需要老師再解釋', item && item.needExplain === true, function () {
-          onChange({ know: item && typeof item.know === 'boolean' ? item.know : null, needExplain: true });
-        }));
-        helpRow.appendChild(makeSelfChoice('我自己看懂了', item && item.needExplain === false, function () {
-          onChange({ know: item && typeof item.know === 'boolean' ? item.know : null, needExplain: false });
-        }));
-        box.append(knowRow, helpRow);
+        box.appendChild(row);
         return box;
       }
 
@@ -3439,7 +3470,7 @@
           qs.forEach(function (q, qi) { if (userAnswers[qi] === q.answer) correctCount++; });
           var reviewTop = el('div', 'kmzG1ReviewBanner');
           reviewTop.appendChild(el('strong', '', '答對 ' + correctCount + ' / ' + qs.length + ' 題'));
-          reviewTop.appendChild(el('span', '', '點任一選項（A–D）會在文章亮出證據；點句末「譯」看單句中文'));
+          reviewTop.appendChild(el('span', '', '點任一選項（A–D）看解析亮原文、點句末「譯」看結構；確實檢討才能真正進步！'));
           qCard.appendChild(reviewTop);
         }
 
@@ -3540,11 +3571,16 @@
           });
           qBox.appendChild(optsWrap);
           if (submitted && userAnswers[qi] && userAnswers[qi] !== q.answer) {
-            qBox.appendChild(renderSelfCheckBlock('第 ' + (qi + 1) + ' 題自評', sailReadingCheckItem(selfCheck, qi), function (next) {
-              selfCheck.reading[String(qi)] = next;
-              persistReadState();
-              renderReading();
-            }));
+            qBox.appendChild(renderSelfCheckBlock(
+              '第 ' + (qi + 1) + ' 題自評',
+              '先點上面選項看解析，再勾選',
+              sailReadingCheckItem(selfCheck, qi),
+              function (next) {
+                selfCheck.reading[String(qi)] = next;
+                persistReadState();
+                renderReading();
+              }
+            ));
           }
           qCard.appendChild(qBox);
         });
@@ -3552,8 +3588,19 @@
         var wrongWords = currentWrongWords();
         if (submitted && wrongWords.length) {
           var vocabBox = el('div', 'kmzG1SelfCheck isVocab');
-          vocabBox.appendChild(el('div', 'kmzG1SelfCheckTitle', '這次沒過的單字：' + wrongWords.join('、')));
-          vocabBox.appendChild(renderSelfCheckBlock('單字自評', selfCheck.vocab, function (next) {
+          vocabBox.appendChild(el('div', 'kmzG1SelfCheckTitle', '這次沒過的單字（點單字可再複習並點星收藏）'));
+          var chipsRow = el('div', 'kmzG1WrongChipRow');
+          wrongWords.forEach(function (ww) {
+            var chip = el('button', 'kmzG1WrongChip', ww);
+            chip.type = 'button';
+            chip.addEventListener('click', function () {
+              var ent = g1FindEntryForToken(ww);
+              if (ent) openG1RelatedDialog(ent, null);
+            });
+            chipsRow.appendChild(chip);
+          });
+          vocabBox.appendChild(chipsRow);
+          vocabBox.appendChild(renderSelfCheckBlock('單字自評', '', selfCheck.vocab, function (next) {
             selfCheck.vocab = next;
             persistReadState();
             renderReading();
@@ -3606,6 +3653,7 @@
 
         passageCard.scrollTop = passTop;
         qCard.scrollTop = qTop;
+        if (submitted && activeInspect) syncReviewExpansion();
       }
 
       waitForNativeGloss(renderReading);
@@ -6497,6 +6545,8 @@
 
     function sailCheckLabel(item) {
       if (!sailSelfCheckItemDone(item)) return '尚未自評';
+      if (item.needExplain === true) return '🙋 還不太懂，需要老師解釋';
+      if (item.know === true && item.needExplain === false) return '✓ 自己了解了，不需老師解釋';
       return (item.know ? '知道自己錯在哪裡' : '還不知道自己錯在哪裡') + '；' + (item.needExplain ? '需要老師再解釋' : '自己看懂了');
     }
 
@@ -7534,6 +7584,7 @@
     '.kmzG1FamAdv.isSelected{background:rgba(148,163,184,.28);box-shadow:0 0 0 1.5px #cbd5e1}',
     '.kmzG1MiniPill{display:inline-block;font-size:11px;font-weight:900;line-height:1.25;padding:0 5px;margin-right:4px;border-radius:4px;vertical-align:1px;letter-spacing:.01em}',
     '.kmzG1MiniPill.is-noun{background:#c084fc;color:#2e1065}',
+    '.kmzG1MiniPill.is-noun.is-subj{background:#38bdf8;color:#082f49}',
     '.kmzG1MiniPill.is-adj{background:#4ade80;color:#052e16}',
     '.kmzG1MiniPill.is-adv{background:#94a3b8;color:#0f172a}',
     '.kmzG1GapBadge{display:inline-block;font-size:11px;font-weight:800;line-height:1.2;padding:0 4px;margin:0 3px;border-radius:4px;vertical-align:1px;border:1px dashed #ef4444;color:#fecaca;background:rgba(239,68,68,.24)}',
@@ -7587,13 +7638,21 @@
     '.kmzG1ReadQOpt.isWrong,.kmzG1ReadQOpt.isWrong:hover{border-color:#f43f5e!important;background:rgba(244,63,94,.2)!important;color:#ffe4e6!important;box-shadow:none!important}',
     '.kmzG1ReadQOpt:disabled{cursor:default}',
     '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:2px}',
-    '.kmzG1SelfCheck{display:grid;gap:8px;margin-top:8px;padding:10px;border:1px solid #4c6494;border-radius:10px;background:rgba(15,23,42,.45)}',
+    '.kmzG1SelfCheck{display:grid;gap:7px;margin-top:8px;padding:9px 10px;border:1px solid #4c6494;border-radius:10px;background:rgba(15,23,42,.48)}',
     '.kmzG1SelfCheck.isVocab{margin:8px 0}',
-    '.kmzG1SelfCheckTitle{font-size:14px;font-weight:800;color:#fde68a}',
+    '.kmzG1SelfCheckHead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px}',
+    '.kmzG1SelfCheckTitle{font-size:13.5px;font-weight:800;color:#fde68a}',
+    '.kmzG1SelfCheckHint{font-size:12px;font-weight:600;color:#94a3b8}',
     '.kmzG1SelfCheckRow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
-    '.kmzG1SelfCheckAsk{font-size:14px;font-weight:700;color:#f8fafc}',
-    '.kmzG1SelfBtn{min-height:34px!important;padding:5px 10px!important;border-radius:8px!important;border:1px solid #64748b!important;background:#1b2944!important;color:#f8fafc!important;font-size:14px!important}',
-    '.kmzG1SelfBtn.isOn{border-color:#7dd3fc!important;background:rgba(125,211,252,.24)!important}',
+    '.kmzG1SelfBtn{min-height:34px!important;padding:5px 11px!important;border-radius:8px!important;border:1px solid #64748b!important;background:#1b2944!important;color:#f8fafc!important;font-size:13.5px!important;font-weight:700!important;cursor:pointer}',
+    '.kmzG1SelfBtn.isOkChoice.isOn{border-color:#4ade80!important;background:rgba(34,197,94,.24)!important;color:#dcfce7!important}',
+    '.kmzG1SelfBtn.isHelpChoice.isOn{border-color:#fb7185!important;background:rgba(244,63,94,.24)!important;color:#ffe4e6!important}',
+    '.kmzG1WrongChipRow{display:flex;flex-wrap:wrap;gap:6px}',
+    '.kmzG1WrongChip{min-height:0!important;padding:3px 9px!important;border-radius:999px!important;border:1px solid rgba(251,113,133,.55)!important;background:rgba(244,63,94,.14)!important;color:#fecdd3!important;font:inherit;font-size:13px!important;font-weight:700!important;cursor:pointer}',
+    '.kmzG1PendingBanner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;border:1px solid rgba(251,191,36,.55);background:rgba(251,191,36,.12);color:#fef3c7;font-size:14px;font-weight:700}',
+    '.kmzG1PendingGoBtn{min-height:32px!important;padding:4px 12px!important;font-size:13px!important}',
+    '.kmzG1FolderItem.isReviewPending{border-color:#fbbf24;background:rgba(251,191,36,.10)}',
+    '.kmzG1FolderPassTag.isNeedReview{background:rgba(251,191,36,.2);border-color:rgba(251,191,36,.6);color:#fde68a}',
     '.kmzSGDetailCard{display:grid;gap:8px}',
     '.kmzSGWrongBlock{display:grid;gap:4px;padding:8px 10px;border:1px solid #4c6494;border-radius:10px}',
     '.kmzG1ReadSubmitBtn{min-height:38px!important;padding:7px 16px!important;font-size:15px!important}',
