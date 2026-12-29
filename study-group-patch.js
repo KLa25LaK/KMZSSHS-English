@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261220-teacher-preview-v1';
+  var DATA_VER = '20261229-a03-a10-upgraded-v1';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
@@ -2820,6 +2820,12 @@
     openSailCleanLogin(g, afterLogin);
   }
 
+  function folderOpenForViewer(folder) {
+    if (!folder) return false;
+    if (folder.ready) return true;
+    return !!(TEACHER_PREVIEW && folder.teacherReady);
+  }
+
   function openG1CleanFolders(routeMode, grade) {
     var g = sailNormGrade(grade);
     var sess = currentSailStudent();
@@ -2834,23 +2840,27 @@
       loadG1CleanData(g).then(function (gData) {
         view.body.replaceChildren();
         if (TEACHER_PREVIEW) {
-          view.body.appendChild(el('p', 'kmzSGNotice', '教師預覽：可以看單字四選一、閱讀、解析和自評。閱讀不用先答完 50 題。這裡的操作不會寫進學生紀錄。'));
+          view.body.appendChild(el('p', 'kmzSGNotice', '教師預覽：第 3 到第 10 篇目前只開放給教師測試，學生仍看不到。可以看單字四選一、閱讀、解析和自評。閱讀不用先答完 50 題。這裡的操作不會寫進學生紀錄。'));
         }
         var passMap = g1LoadVocabPassMap();
         var readMap = g1LoadReadProgMap();
         var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
         (gData.folders || []).forEach(function (folder) {
-          var btn = el('button', 'kmzG1FolderItem' + (folder.ready ? ' isReady' : ' isPending'));
+          var open = folderOpenForViewer(folder);
+          var teacherOnly = !!(TEACHER_PREVIEW && folder.teacherReady && !folder.ready);
+          var btn = el('button', 'kmzG1FolderItem' + (folder.ready ? ' isReady' : (teacherOnly ? ' isTeacherReady' : ' isPending')));
           btn.type = 'button';
           btn.appendChild(el('span', 'kmzG1FolderLabel', folder.label));
           var rp = readMap[folder.id];
           var st = passMap[folder.id];
-          if (folder.ready && rp && rp.completedReview) {
+          if (teacherOnly) {
+            btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '教師測試'));
+          } else if (folder.ready && rp && rp.completedReview) {
             btn.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 已完成'));
           } else if (folder.ready && st && st.passed) {
             btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '✓ 單字已通過'));
           }
-          if (folder.ready) {
+          if (open) {
             btn.addEventListener('click', function () {
               openG1CleanArticleVocab(folder, 'push', g);
             });
@@ -2868,6 +2878,10 @@
 
   function openG1CleanArticleVocab(folder, routeMode, grade) {
     var g = sailNormGrade(grade || folder);
+    if (!folderOpenForViewer(folder)) {
+      openG1CleanFolders(routeMode || 'replace', g);
+      return;
+    }
     var gTitle = sailGradeTitle(g);
     saveG1Route({ grade: g, view: 'article', id: folder.id }, routeMode || 'push');
     openG1CleanWindow(folder.label, function (view) {
@@ -2955,6 +2969,10 @@
 
   function openG1CleanVocabQuiz(folder, routeMode, forceFresh, grade) {
     var g = sailNormGrade(grade || folder);
+    if (!folderOpenForViewer(folder)) {
+      openG1CleanFolders(routeMode || 'replace', g);
+      return;
+    }
     var gTitle = sailGradeTitle(g);
     saveG1Route({ grade: g, view: 'quiz', id: folder.id }, routeMode || 'push');
     openG1CleanWindow(folder.label + '｜單字四選一', function (view) {
@@ -3224,6 +3242,10 @@
 
   function openG1CleanReading(folder, routeMode, grade) {
     var g = sailNormGrade(grade || folder);
+    if (!folderOpenForViewer(folder)) {
+      openG1CleanFolders(routeMode || 'replace', g);
+      return;
+    }
     var gTitle = sailGradeTitle(g);
     saveG1Route({ grade: g, view: 'reading', id: folder.id }, routeMode || 'push');
     openG1CleanWindow('', function (view) {
@@ -7603,6 +7625,8 @@
     '.kmzG1WrongHeading{margin:6px 0 0;font-size:16px;font-weight:800;color:#fda4af}',
     '.kmzG1WrongWordBtn{border-color:rgba(244,63,94,.55)!important}',
     '.kmzG1FolderItem.isReady:hover,.kmzG1FolderItem.isReady:focus-visible{border-color:var(--teal,#7dd3fc);background:var(--teal-soft,rgba(125,211,252,.12))}',
+    '.kmzG1FolderItem.isTeacherReady{border-color:#fbbf24;background:rgba(251,191,36,.10)}',
+    '.kmzG1FolderItem.isTeacherReady:hover,.kmzG1FolderItem.isTeacherReady:focus-visible{border-color:#fcd34d;background:rgba(251,191,36,.18)}',
     '.kmzG1FolderItem.isPending{opacity:.42;cursor:not-allowed}',
     '.kmzG1VocabViewer{padding:16px!important}',
     '.kmzG1RelatedOverlay{z-index:10050!important}',
@@ -7667,7 +7691,7 @@
       loadG1CleanData(g).then(function (gData) {
         G1_RESTORING = false;
         if (!ACTIVE_G1_ROUTE) return;
-        var found = (gData.folders || []).filter(function (f) { return f.id === saved.id && f.ready; })[0];
+        var found = (gData.folders || []).filter(function (f) { return f.id === saved.id && folderOpenForViewer(f); })[0];
         if (found) {
           if (saved.view === 'quiz') openG1CleanVocabQuiz(found, 'replace', false, g);
           else if (saved.view === 'reading') openG1CleanReading(found, 'replace', g);
