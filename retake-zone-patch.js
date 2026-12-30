@@ -507,7 +507,7 @@
   }
   // 「115-1補充教材 / 第三次段考」區塊已移除；僅保留共用視窗樣式與首頁區塊隱藏規則。
   var style = document.createElement('style');
-  style.textContent = '#retake-zone{display:none!important}';
+  style.textContent = '#retake-zone,#vocabulary .roundGrid button:nth-child(n+14){display:none!important}';
   style.textContent += 'body.kmzE3Lock{overflow:hidden}.kmzE3Window{position:fixed;inset:0;z-index:1000;background:#0b1220;color:#f3f6ff;overflow:auto;padding:18px 16px 56px}.kmzE3WindowInner{max-width:920px;margin:0 auto}.kmzE3WindowBar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;position:sticky;top:0;background:#0b1220;padding:4px 0 14px;z-index:2}.kmzE3WindowBar h2{margin:0;font-size:28px;flex:1 1 200px}.kmzE3Window button{font:inherit;cursor:pointer;border-radius:12px;border:1px solid #d99f45;background:#fff5dc;color:#533b20;font-weight:700}.kmzE3Home{background:#182234!important;color:#f3f6ff!important;border-color:#7f93b8!important;min-height:52px;padding:10px 18px;font-size:18px}.kmzE3WindowBar>button:not(.kmzE3Home){min-height:52px;padding:10px 18px;font-size:18px}.kmzE3WindowBody{display:flex;flex-direction:column;gap:12px}.kmzE3WindowBody>button,.kmzE3WindowActions button{min-height:56px;padding:12px 16px;font-size:18px}.kmzE3WindowActions{display:flex;flex-wrap:wrap;gap:12px}.kmzE3WindowActions button{flex:1 1 180px}.kmzWrongTable{width:100%;border-collapse:collapse}.kmzWrongTable th,.kmzWrongTable td{padding:12px 8px;border-bottom:1px solid #445578;text-align:left;vertical-align:top;overflow-wrap:anywhere}.kmzE3Window .kmzWrongTable th{color:#ffb6c8;font-size:18px}#midterm-practice,#quick-scan,#gsat-practice,#writing-exemplars,#official-gsat-archive{display:none!important}';
   document.head.appendChild(style);
 })();
