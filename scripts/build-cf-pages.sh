@@ -8,7 +8,7 @@ mkdir -p "$SUB"
 
 for item in *; do
   case "$item" in
-    cf-dist|scripts|google-apps-script|._*) continue ;;
+    cf-dist|scripts|google-apps-script|functions|._*) continue ;;
   esac
   cp -R "$item" "$SUB/"
 done

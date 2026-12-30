@@ -804,9 +804,236 @@
     };
   }
 
+  // === 16kHz PCM WAV Recorder & Azure Prosody/Stress Client ===
+  var AZURE_QUOTA_KEY = 'kmz-g1-azure-quota-v1';
+  var AZURE_DAILY_LIMIT = 4; // per student per day on shared F0 free tier
+  var AZURE_MAX_SEC = 55; // hard safety cap (< 60s Azure REST API limit)
+  var azureStatusCache = null;
+
+  var wavRecState = {
+    active: false,
+    stream: null,
+    ctx: null,
+    processor: null,
+    source: null,
+    chunks: [],
+    sampleRate: 48000,
+    startedAt: 0,
+    timerId: null,
+    onTick: null,
+    onComplete: null,
+    lastBlobUrl: null
+  };
+
+  function todayIsoLocal() {
+    var d = new Date();
+    var m = d.getMonth() + 1;
+    var day = d.getDate();
+    return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
+  }
+
+  function azureQuotaStorageKey() {
+    var b = bridge();
+    return (b && b.g1ScopedStorageKey) ? b.g1ScopedStorageKey(AZURE_QUOTA_KEY) : AZURE_QUOTA_KEY;
+  }
+
+  function getAzureDailyUsed() {
+    try {
+      var raw = localStorage.getItem(azureQuotaStorageKey());
+      var parsed = raw ? JSON.parse(raw) : null;
+      if (parsed && parsed.date === todayIsoLocal()) return Number(parsed.used) || 0;
+    } catch (e) {}
+    return 0;
+  }
+
+  function incAzureDailyUsed() {
+    var used = getAzureDailyUsed() + 1;
+    try {
+      localStorage.setItem(azureQuotaStorageKey(), JSON.stringify({ date: todayIsoLocal(), used: used }));
+    } catch (e) {}
+    return used;
+  }
+
+  function checkAzureBackendStatus() {
+    if (azureStatusCache) return Promise.resolve(azureStatusCache);
+    return fetch('/api/pron-assess', { method: 'GET', cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (j) {
+      azureStatusCache = j && j.ok ? j : { ok: false, classConfigured: false, sonConfigured: false };
+      return azureStatusCache;
+    }).catch(function () {
+      azureStatusCache = { ok: false, classConfigured: false, sonConfigured: false };
+      return azureStatusCache;
+    });
+  }
+
+  function encodeWav16k(floatChunks, inSampleRate) {
+    var totalLen = 0;
+    floatChunks.forEach(function (c) { totalLen += c.length; });
+    var merged = new Float32Array(totalLen);
+    var offset = 0;
+    floatChunks.forEach(function (c) {
+      merged.set(c, offset);
+      offset += c.length;
+    });
+
+    var targetRate = 16000;
+    var samples;
+    if (inSampleRate === targetRate) {
+      samples = merged;
+    } else {
+      var ratio = inSampleRate / targetRate;
+      var newLen = Math.max(1, Math.round(merged.length / ratio));
+      samples = new Float32Array(newLen);
+      for (var i = 0; i < newLen; i++) {
+        var pos = i * ratio;
+        var idx = Math.floor(pos);
+        var frac = pos - idx;
+        var s0 = merged[idx] || 0;
+        var s1 = merged[Math.min(idx + 1, merged.length - 1)] || 0;
+        samples[i] = s0 + (s1 - s0) * frac;
+      }
+    }
+
+    var buf = new ArrayBuffer(44 + samples.length * 2);
+    var view = new DataView(buf);
+    function writeStr(off, s) {
+      for (var j = 0; j < s.length; j++) view.setUint8(off + j, s.charCodeAt(j));
+    }
+    writeStr(0, 'RIFF');
+    view.setUint32(4, 36 + samples.length * 2, true);
+    writeStr(8, 'WAVE');
+    writeStr(12, 'fmt ');
+    view.setUint32(16, 16, true); // PCM
+    view.setUint16(20, 1, true);  // linear PCM
+    view.setUint16(22, 1, true);  // mono
+    view.setUint32(24, targetRate, true);
+    view.setUint32(28, targetRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    writeStr(36, 'data');
+    view.setUint32(40, samples.length * 2, true);
+
+    var pOff = 44;
+    for (var k = 0; k < samples.length; k++) {
+      var v = Math.max(-1, Math.min(1, samples[k]));
+      view.setInt16(pOff, v < 0 ? v * 0x8000 : v * 0x7FFF, true);
+      pOff += 2;
+    }
+    return new Blob([buf], { type: 'audio/wav' });
+  }
+
+  function stopWavRec(deliverBlob) {
+    if (wavRecState.timerId) {
+      window.clearInterval(wavRecState.timerId);
+      wavRecState.timerId = null;
+    }
+    var wasActive = wavRecState.active;
+    wavRecState.active = false;
+    var chunks = wavRecState.chunks.slice();
+    var sr = wavRecState.sampleRate || 48000;
+    var cb = wavRecState.onComplete;
+    wavRecState.chunks = [];
+    wavRecState.onTick = null;
+    wavRecState.onComplete = null;
+
+    if (wavRecState.processor) {
+      try { wavRecState.processor.disconnect(); } catch (e) {}
+      wavRecState.processor.onaudioprocess = null;
+      wavRecState.processor = null;
+    }
+    if (wavRecState.source) {
+      try { wavRecState.source.disconnect(); } catch (e) {}
+      wavRecState.source = null;
+    }
+    if (wavRecState.ctx) {
+      try { wavRecState.ctx.close(); } catch (e) {}
+      wavRecState.ctx = null;
+    }
+    if (wavRecState.stream) {
+      try { wavRecState.stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+      wavRecState.stream = null;
+    }
+    if (deliverBlob && wasActive && cb) {
+      var wavBlob = encodeWav16k(chunks, sr);
+      if (wavRecState.lastBlobUrl) {
+        try { URL.revokeObjectURL(wavRecState.lastBlobUrl); } catch (e) {}
+      }
+      wavRecState.lastBlobUrl = URL.createObjectURL(wavBlob);
+      cb(wavBlob, wavRecState.lastBlobUrl);
+    }
+  }
+
+  function startWavRec(opts) {
+    opts = opts || {};
+    stopAudio();
+    stopSTT(false);
+    stopWavRec(false);
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      return Promise.reject(new Error('此瀏覽器不支援麥克風錄音'));
+    }
+    return navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+      var AudioCtx = window.AudioContext || window.webkitAudioContext;
+      var ctx = new AudioCtx();
+      var src = ctx.createMediaStreamSource(stream);
+      var proc = ctx.createScriptProcessor(4096, 1, 1);
+      wavRecState.stream = stream;
+      wavRecState.ctx = ctx;
+      wavRecState.source = src;
+      wavRecState.processor = proc;
+      wavRecState.chunks = [];
+      wavRecState.sampleRate = ctx.sampleRate || 48000;
+      wavRecState.active = true;
+      wavRecState.startedAt = Date.now();
+      wavRecState.onTick = opts.onTick || null;
+      wavRecState.onComplete = opts.onComplete || null;
+
+      proc.onaudioprocess = function (ev) {
+        if (!wavRecState.active) return;
+        var input = ev.inputBuffer.getChannelData(0);
+        wavRecState.chunks.push(new Float32Array(input));
+      };
+      src.connect(proc);
+      proc.connect(ctx.destination);
+
+      wavRecState.timerId = window.setInterval(function () {
+        if (!wavRecState.active) return;
+        var sec = Math.floor((Date.now() - wavRecState.startedAt) / 1000);
+        if (wavRecState.onTick) wavRecState.onTick(sec);
+        if (sec >= AZURE_MAX_SEC) {
+          stopWavRec(true);
+        }
+      }, 250);
+      return true;
+    });
+  }
+
+  function toBase64Utf8Browser(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+
+  function sendAzureAssessment(wavBlob, referenceText, profile) {
+    var url = '/api/pron-assess?profile=' + encodeURIComponent(profile || 'class');
+    return fetch(url, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'audio/wav',
+        'X-Reference-Text-B64': toBase64Utf8Browser(referenceText)
+      },
+      body: wavBlob
+    }).then(function (r) {
+      return r.json();
+    });
+  }
+
   function cleanupAll() {
     stopAudio();
     stopSTT(false);
+    stopWavRec(false);
     stopMic();
   }
 
@@ -915,9 +1142,14 @@
 
         // Read-aloud state for Step 3 (short 6-sent) & Step 4 (full 15-sent)
         var readUI = {
-          3: { subMode: 'sentence', showZh: true, activeSentId: '', playingAll: false, sentResults: {}, fullEval: null, fullTranscript: '', isListeningSent: '', isListeningFull: false, statusMsg: '', errMsg: '', inspectMsg: '' },
-          4: { subMode: 'sentence', showZh: true, activeSentId: '', playingAll: false, sentResults: {}, fullEval: null, fullTranscript: '', isListeningSent: '', isListeningFull: false, statusMsg: '', errMsg: '', inspectMsg: '' }
+          3: { subMode: 'sentence', showZh: true, activeSentId: '', playingAll: false, sentResults: {}, fullEval: null, fullTranscript: '', isListeningSent: '', isListeningFull: false, statusMsg: '', errMsg: '', inspectMsg: '', azureParaIdx: 0, azureRec: false, azureSec: 0, azureBusy: false, azureRes: null, azureErr: '', azureAudioUrl: '', azureInspect: '' },
+          4: { subMode: 'sentence', showZh: true, activeSentId: '', playingAll: false, sentResults: {}, fullEval: null, fullTranscript: '', isListeningSent: '', isListeningFull: false, statusMsg: '', errMsg: '', inspectMsg: '', azureParaIdx: 0, azureRec: false, azureSec: 0, azureBusy: false, azureRes: null, azureErr: '', azureAudioUrl: '', azureInspect: '' }
         };
+        var azureBackend = { checked: false, classConfigured: false };
+        checkAzureBackendStatus().then(function (st) {
+          azureBackend = { checked: true, classConfigured: !!(st && st.classConfigured) };
+          if (activeStep === 3 || activeStep === 4) renderAll();
+        });
 
         function resetS2For(idx) {
           s2Idx = idx;
@@ -950,6 +1182,9 @@
             sb.addEventListener('click', function () {
               stopAudio();
               stopSTT(false);
+              stopWavRec(false);
+              readUI[3].azureRec = false;
+              readUI[4].azureRec = false;
               readUI[3].playingAll = false;
               readUI[3].isListeningSent = '';
               readUI[3].isListeningFull = false;
@@ -1906,6 +2141,230 @@
             box.appendChild(el('div', 'kmzLInspectBar', ui.inspectMsg));
           }
 
+          // === Azure AI Stress & Prosody Assessment Panel (Class F0 with graceful fallback) ===
+          var azureBox = el('div', 'kmzLAzureBox');
+          var azHead = el('div', 'kmzLAzureHead');
+          azHead.appendChild(el('div', 'kmzLAzureTitle', '✨ 進階：AI 重音＋語調精評（Azure 專業評分）'));
+          var usedToday = getAzureDailyUsed();
+          var remainToday = Math.max(0, AZURE_DAILY_LIMIT - usedToday);
+          var azStatusTxt = !azureBackend.checked
+            ? '檢查連線中…'
+            : (azureBackend.classConfigured
+              ? (isTeacher ? '👩‍🏫 教師預覽不限次（F0 已連線）' : ('今日剩餘 ' + remainToday + ' / ' + AZURE_DAILY_LIMIT + ' 次（滿額自動改免費版）'))
+              : '⚙️ 待老師於 Cloudflare 填入 Azure F0 金鑰即可啟用');
+          azHead.appendChild(el('span', 'kmzLAzurePill' + (azureBackend.classConfigured ? ' isReady' : ''), azStatusTxt));
+          azureBox.appendChild(azHead);
+
+          var targetParaSents = paragraphs.length > 1 ? (paragraphs[ui.azureParaIdx] || paragraphs[0]) : allSents;
+          var targetRefText = targetParaSents.map(function (s) { return s.text; }).join(' ');
+
+          if (paragraphs.length > 1) {
+            var pSelRow = el('div', 'kmzLBtnRow');
+            pSelRow.appendChild(el('span', 'kmzLSpeedLabel', '選擇要精評的段落（每段約 30 秒，防超時）：'));
+            paragraphs.forEach(function (para, pi) {
+              var pb = el('button', 'kmzLSpeedBtn' + (ui.azureParaIdx === pi ? ' isActive' : ''), '第 ' + (pi + 1) + ' 段（' + para.length + ' 句）');
+              pb.type = 'button';
+              pb.disabled = ui.azureRec || ui.azureBusy;
+              pb.addEventListener('click', function () {
+                ui.azureParaIdx = pi;
+                ui.azureRes = null;
+                ui.azureInspect = '';
+                renderAll();
+              });
+              pSelRow.appendChild(pb);
+            });
+            azureBox.appendChild(pSelRow);
+          }
+
+          var azCtrlRow = el('div', 'kmzLBtnRow');
+          var azBtnLabel = ui.azureBusy
+            ? '⏳ AI 正在分析重音與語調…'
+            : (ui.azureRec
+              ? ('⏹ 唸完了，送出 AI 精評（' + ui.azureSec + 's / ' + AZURE_MAX_SEC + 's）')
+              : (paragraphs.length > 1 ? ('✨ 錄第 ' + (ui.azureParaIdx + 1) + ' 段做 AI 重音＋語調精評') : '✨ 錄整篇做 AI 重音＋語調精評'));
+          var azBtn = el('button', ui.azureRec ? 'kmzLRecStopBtn' : 'kmzLAzureBtn', azBtnLabel);
+          azBtn.type = 'button';
+          azBtn.disabled = ui.azureBusy || (!isTeacher && remainToday <= 0 && !ui.azureRec);
+          azBtn.addEventListener('click', function () {
+            if (ui.azureRec) {
+              stopWavRec(true);
+              return;
+            }
+            if (!isTeacher && getAzureDailyUsed() >= AZURE_DAILY_LIMIT) {
+              ui.azureErr = '今天的免費 AI 精評次數已用完，請直接用上方的「🎤 免費逐字判讀」無限次練習！';
+              renderAll();
+              return;
+            }
+            ui.azureErr = '';
+            ui.azureInspect = '';
+            ui.azureSec = 0;
+            ui.azureRec = true;
+            ui.isListeningFull = false;
+            ui.playingAll = false;
+            renderAll();
+
+            startWavRec({
+              onTick: function (sec) {
+                ui.azureSec = sec;
+                var liveBtn = view.body.querySelector('.kmzLAzureBox .kmzLRecStopBtn');
+                if (liveBtn) liveBtn.textContent = '⏹ 唸完了，送出 AI 精評（' + sec + 's / ' + AZURE_MAX_SEC + 's）';
+              },
+              onComplete: function (wavBlob, blobUrl) {
+                ui.azureRec = false;
+                ui.azureBusy = true;
+                ui.azureAudioUrl = blobUrl;
+                renderAll();
+
+                sendAzureAssessment(wavBlob, targetRefText, 'class').then(function (res) {
+                  ui.azureBusy = false;
+                  if (!res || !res.ok) {
+                    ui.azureErr = (res && res.message) || 'AI 精評暫時無法使用，請改用上方的「免費逐字判讀」繼續練習！';
+                    renderAll();
+                    return;
+                  }
+                  if (!isTeacher) incAzureDailyUsed();
+                  ui.azureRes = res;
+                  var sc = res.scores || {};
+                  var mainRate = Number(sc.pronScore || sc.accuracy || 0);
+                  if (mainRate > 0) {
+                    stepProg.lastRate = mainRate;
+                    stepProg.bestRate = Math.max(Number(stepProg.bestRate) || 0, mainRate);
+                    if (mainRate >= 80 && (sc.completeness === null || sc.completeness >= 75)) {
+                      stepProg.passed = true;
+                      stepProg.done = true;
+                      if (stepNum === 4) prog.completed = true;
+                    }
+                    saveUnitProg(unit.id, prog, true);
+                  }
+                  renderAll();
+                }).catch(function () {
+                  ui.azureBusy = false;
+                  ui.azureErr = '無法連線至 AI 精評服務（請確認已部署至 Cloudflare Pages），可先使用上方「免費逐字判讀」！';
+                  renderAll();
+                });
+              }
+            }).catch(function () {
+              ui.azureRec = false;
+              ui.azureErr = '未取得麥克風權限，請允許麥克風後再試一次。';
+              renderAll();
+            });
+          });
+          azCtrlRow.appendChild(azBtn);
+
+          if (ui.azureAudioUrl && !ui.azureRec) {
+            var playSelfAz = el('button', 'kmzG1NavBtn', '▶ 聽我剛才的錄音');
+            playSelfAz.type = 'button';
+            playSelfAz.addEventListener('click', function () {
+              stopAudio();
+              var a = ensureAudio();
+              a.src = ui.azureAudioUrl;
+              a.playbackRate = 1.0;
+              a.play().catch(function () {});
+            });
+            azCtrlRow.appendChild(playSelfAz);
+          }
+          azureBox.appendChild(azCtrlRow);
+
+          if (ui.azureErr) {
+            azureBox.appendChild(el('div', 'kmzLWarnBox', '⚠️ ' + ui.azureErr));
+          }
+
+          if (ui.azureRes && ui.azureRes.ok) {
+            var ar = ui.azureRes;
+            var sc = ar.scores || {};
+            var metricGrid = el('div', 'kmzLAzMetrics');
+            [
+              { icon: '🎯', label: '發音準確', val: sc.accuracy },
+              { icon: '🎵', label: '語調韻律', val: sc.prosody },
+              { icon: '⚡', label: '流暢度', val: sc.fluency },
+              { icon: '📋', label: '完整度', val: sc.completeness }
+            ].forEach(function (m) {
+              var mc = el('div', 'kmzLAzMetricCard');
+              mc.appendChild(el('span', 'kmzLAzMetricLbl', m.icon + ' ' + m.label));
+              var vNum = m.val !== null && m.val !== undefined ? m.val : '--';
+              var clsV = 'kmzLAzMetricVal' + (typeof m.val === 'number' ? (m.val >= 80 ? ' isGood' : (m.val >= 65 ? ' isMid' : ' isLow')) : '');
+              mc.appendChild(el('strong', clsV, typeof m.val === 'number' ? (vNum + ' 分') : '--'));
+              metricGrid.appendChild(mc);
+            });
+            azureBox.appendChild(metricGrid);
+
+            // Auto Prosody & Syllable Stress Diagnosis
+            var diagNotes = [];
+            var hasMonotone = false;
+            var hasUnexpBreak = false;
+            var hasMissBreak = false;
+            var weakSyllWords = [];
+
+            (ar.words || []).forEach(function (w) {
+              if ((w.intonationErrors || []).indexOf('Monotone') !== -1) hasMonotone = true;
+              if ((w.breakErrors || []).indexOf('UnexpectedBreak') !== -1) hasUnexpBreak = true;
+              if ((w.breakErrors || []).indexOf('MissingBreak') !== -1) hasMissBreak = true;
+              if (w.errorType !== 'Omission' && Array.isArray(w.syllables) && w.syllables.length >= 2) {
+                var lowSy = w.syllables.some(function (sy) { return sy.score < 70; });
+                if (lowSy && weakSyllWords.length < 5) {
+                  var breakdown = w.syllables.map(function (sy) {
+                    return sy.grapheme + '(' + sy.score + (sy.score < 70 ? '⚠️' : '') + ')';
+                  }).join(' · ');
+                  weakSyllWords.push(w.word + ' → ' + breakdown);
+                }
+              }
+            });
+
+            if (hasMonotone || (typeof sc.prosody === 'number' && sc.prosody < 75)) {
+              diagNotes.push('🎵 語調提醒：語氣偏平淡，唸到重點字與問句時試著拉出高低起伏！');
+            }
+            if (hasUnexpBreak) {
+              diagNotes.push('⏸️ 斷句提醒：標記 ⏸️ 的地方停頓太久，試著把前後字連起來唸順。');
+            }
+            if (hasMissBreak) {
+              diagNotes.push('⏩ 停頓提醒：標記 ⏩ 的地方漏了標點停頓，遇到逗號句號記得換氣。');
+            }
+            if (weakSyllWords.length) {
+              diagNotes.push('🔤 重音／音節補強：' + weakSyllWords.join(' ｜ '));
+            }
+            if (!diagNotes.length) {
+              diagNotes.push('✨ 太棒了！發音、重音與語調起伏都非常自然！');
+            }
+            var diagBox = el('div', 'kmzLAzDiag');
+            diagNotes.forEach(function (line) { diagBox.appendChild(el('div', '', line)); });
+            azureBox.appendChild(diagBox);
+
+            // Word-by-word clickable Azure stress/prosody flow
+            var azWordsFlow = el('div', 'kmzLAzWordsFlow');
+            (ar.words || []).forEach(function (w) {
+              var isOmit = w.errorType === 'Omission';
+              var isIns = w.errorType === 'Insertion';
+              if (isIns) return;
+              var hasProsodyFlag = (w.intonationErrors && w.intonationErrors.length) || (w.breakErrors && w.breakErrors.length);
+              var isLow = !isOmit && w.accuracy < 65;
+              var isWarn = !isOmit && !isLow && (w.accuracy < 80 || hasProsodyFlag);
+              var tagIcon = '';
+              if ((w.breakErrors || []).indexOf('UnexpectedBreak') !== -1) tagIcon = ' ⏸️';
+              else if ((w.breakErrors || []).indexOf('MissingBreak') !== -1) tagIcon = ' ⏩';
+              else if ((w.intonationErrors || []).indexOf('Monotone') !== -1) tagIcon = ' 🎵';
+
+              var clsW = isOmit || isLow ? 'kmzLAzW isMiss' : (isWarn ? 'kmzLAzW isWarn' : 'kmzLAzW isHit');
+              var wb = el('button', clsW, w.word + tagIcon);
+              wb.type = 'button';
+              wb.addEventListener('click', function () {
+                var syInfo = (w.syllables && w.syllables.length)
+                  ? ('｜音節：' + w.syllables.map(function (sy) { return sy.grapheme + '(' + sy.score + ')'; }).join('·'))
+                  : '';
+                var errTxt = isOmit ? '漏唸' : ('準確度 ' + w.accuracy + ' 分');
+                ui.azureInspect = '🔎 「' + w.word + '」' + errTxt + syInfo + (tagIcon ? ('｜語調／停頓提醒' + tagIcon) : '') + ' — 已慢速唸一次！';
+                speakFallback(w.word, 0.8);
+                renderAll();
+              });
+              azWordsFlow.appendChild(wb);
+            });
+            azureBox.appendChild(azWordsFlow);
+
+            if (ui.azureInspect) {
+              azureBox.appendChild(el('div', 'kmzLInspectBar', ui.azureInspect));
+            }
+          }
+          box.appendChild(azureBox);
+
           // Full Readable Passage (grouped by paragraphs)
           var passageBox = el('div', 'kmzLRFullPassage');
           paragraphs.forEach(function (para, pIdx) {
@@ -2101,6 +2560,28 @@
     '.kmzLWordMiss:hover{background:rgba(244,63,94,.42)}',
     '.kmzLMissChip{min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid rgba(251,113,133,.6);background:rgba(244,63,94,.18);color:#ffe4e6;font:inherit;font-size:14.5px;font-weight:800;cursor:pointer}',
     '.kmzLMissChip:hover{background:rgba(244,63,94,.34)}',
+    '.kmzLAzureBox{padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,rgba(99,102,241,.16),rgba(14,165,233,.12));border:1px solid rgba(165,180,252,.45);display:grid;gap:10px}',
+    '.kmzLAzureHead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}',
+    '.kmzLAzureTitle{font-size:15.5px;font-weight:900;color:#e0e7ff}',
+    '.kmzLAzurePill{font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:rgba(15,23,42,.65);border:1px solid rgba(148,163,184,.4);color:#cbd5e1}',
+    '.kmzLAzurePill.isReady{border-color:rgba(74,222,128,.55);color:#bbf7d0;background:rgba(20,83,45,.35)}',
+    '.kmzLAzureBtn{min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid #a5b4fc;background:linear-gradient(135deg,#4f46e5,#6366f1);color:#ffffff;font:inherit;font-size:15px;font-weight:900;cursor:pointer;transition:filter .14s}',
+    '.kmzLAzureBtn:hover:not(:disabled){filter:brightness(1.1)}',
+    '.kmzLAzureBtn:disabled{opacity:.5;cursor:not-allowed}',
+    '.kmzLAzMetrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}',
+    '.kmzLAzMetricCard{padding:10px;border-radius:10px;background:rgba(15,23,42,.78);border:1px solid rgba(148,163,184,.28);display:grid;gap:4px;text-align:center}',
+    '.kmzLAzMetricLbl{font-size:12.5px;font-weight:800;color:#cbd5e1}',
+    '.kmzLAzMetricVal{font-size:20px;font-weight:900;color:#f8fafc}',
+    '.kmzLAzMetricVal.isGood{color:#4ade80}',
+    '.kmzLAzMetricVal.isMid{color:#fbbf24}',
+    '.kmzLAzMetricVal.isLow{color:#fb7185}',
+    '.kmzLAzDiag{padding:10px 12px;border-radius:10px;background:rgba(15,23,42,.72);border:1px solid rgba(165,180,252,.35);display:grid;gap:5px;font-size:14px;font-weight:700;color:#e0e7ff;line-height:1.5}',
+    '.kmzLAzWordsFlow{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,.68);border:1px solid rgba(148,163,184,.25)}',
+    '.kmzLAzW{padding:3px 8px;border-radius:7px;border:1px solid transparent;font:inherit;font-size:15px;font-weight:800;cursor:pointer}',
+    '.kmzLAzW.isHit{background:rgba(34,197,94,.16);border-color:rgba(74,222,128,.35);color:#bbf7d0}',
+    '.kmzLAzW.isWarn{background:rgba(245,158,11,.22);border-color:rgba(251,191,36,.6);color:#fef3c7}',
+    '.kmzLAzW.isMiss{background:rgba(244,63,94,.24);border-color:rgba(251,113,133,.65);color:#ffe4e6}',
+    '@media(max-width:680px){.kmzLAzMetrics{grid-template-columns:repeat(2,minmax(0,1fr))}}',
     '@media(max-width:680px){.kmzLCard{padding:12px}.kmzLDictSent{font-size:16px}.kmzLEchoCard{grid-template-columns:auto minmax(0,1fr)}.kmzLEchoCard .kmzLSpeedBtn{grid-column:1/-1;justify-self:end}}'
   ].join('');
   document.head.appendChild(style);
