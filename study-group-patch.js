@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261230-all30-complete-v7';
+  var DATA_VER = '20261230-qtabs-light-exp-v8';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
@@ -3388,6 +3388,8 @@
         : { reading: {}, vocab: null };
       if (!selfCheck.reading) selfCheck.reading = {};
       var activeInspect = null; // { qi, letter } — starts collapsed until student taps an option
+      var activeQIdx = 0; // single-question tab index (0..qs.length-1 or 'vocab')
+      var resetQScroll = false;
 
       function currentWrongWords() {
         var pass = g1LoadVocabPassMap()[folder.id] || {};
@@ -3526,33 +3528,110 @@
 
         var qCard = el('section', 'vocabularyViewer kmzG1ReadQuestions');
         var qs = folder.questions || [];
+        var wrongWords = currentWrongWords();
         var answeredCount = 0;
         var correctCount = 0;
+        qs.forEach(function (q, qi) {
+          if (userAnswers[qi]) answeredCount++;
+          if (submitted && userAnswers[qi] === q.answer) correctCount++;
+        });
+
+        var tabKeys = [];
+        qs.forEach(function (_q, qi) { tabKeys.push(qi); });
+        if (submitted && wrongWords.length) tabKeys.push('vocab');
+        if (tabKeys.indexOf(activeQIdx) === -1) activeQIdx = tabKeys.length ? tabKeys[0] : 0;
+
         var submitBtnRef = null;
         var reviewOptNodes = [];
+        var tabBtnByKey = {};
 
         if (submitted) {
-          qs.forEach(function (q, qi) { if (userAnswers[qi] === q.answer) correctCount++; });
           var reviewTop = el('div', 'kmzG1ReviewBanner');
           reviewTop.appendChild(el('strong', '', '答對 ' + correctCount + ' / ' + qs.length + ' 題'));
-          reviewTop.appendChild(el('span', '', '點任一選項（A–D）看解析亮原文、點句末「譯」看結構；確實檢討才能真正進步！'));
+          reviewTop.appendChild(el('span', '', '點任一選項看解析並亮原文 · 點句末「譯」看結構'));
           qCard.appendChild(reviewTop);
         }
 
+        // Single-question tab bar (keeps passage always visible alongside one clean question)
+        var tabsBar = el('div', 'kmzG1QTabs');
+        tabKeys.forEach(function (tKey) {
+          var isAct = activeQIdx === tKey;
+          var btnCls = 'kmzG1QTab';
+          var label = '';
+          if (tKey === 'vocab') {
+            var vDone = sailSelfCheckItemDone(selfCheck.vocab);
+            label = vDone ? '單字 ✓' : '單字';
+            btnCls += ' isVocabTab' + (vDone ? ' isHit' : ' isNeedSelf');
+          } else {
+            var qRef = qs[tKey];
+            if (!submitted) {
+              label = String(tKey + 1);
+              if (userAnswers[tKey]) btnCls += ' isAnswered';
+            } else {
+              var hitT = userAnswers[tKey] === qRef.answer;
+              var needSelfT = !hitT && !sailSelfCheckItemDone(sailReadingCheckItem(selfCheck, tKey));
+              label = (tKey + 1) + (hitT ? ' ✓' : ' ✗');
+              btnCls += hitT ? ' isHit' : ' isMiss';
+              if (needSelfT) btnCls += ' isNeedSelf';
+            }
+          }
+          if (isAct) btnCls += ' isActive';
+          var tBtn = el('button', btnCls, label);
+          tBtn.type = 'button';
+          tBtn.addEventListener('click', function () {
+            if (activeQIdx === tKey) return;
+            activeQIdx = tKey;
+            activeInspect = null;
+            resetQScroll = true;
+            renderReading();
+          });
+          tabBtnByKey[String(tKey)] = tBtn;
+          tabsBar.appendChild(tBtn);
+        });
+        qCard.appendChild(tabsBar);
+
         function syncReviewExpansion() {
           var activeAnalysis = null;
+          var openedBox = null;
           reviewOptNodes.forEach(function (item) {
             var isAct = !!(activeInspect && activeInspect.qi === item.qi && activeInspect.letter === item.letter);
             item.btn.classList.toggle('isInspecting', isAct);
             item.box.style.display = isAct ? 'grid' : 'none';
-            if (isAct) activeAnalysis = item.analysis;
+            if (isAct) {
+              activeAnalysis = item.analysis;
+              openedBox = item.box;
+            }
           });
           applyPassageHighlight(activeAnalysis);
+          if (openedBox && typeof openedBox.scrollIntoView === 'function') {
+            try { openedBox.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (_e) {}
+          }
         }
 
-        qs.forEach(function (q, qi) {
+        if (activeQIdx === 'vocab' && submitted && wrongWords.length) {
+          var vocabBox = el('div', 'kmzG1SelfCheck isVocab');
+          vocabBox.appendChild(el('div', 'kmzG1SelfCheckTitle', '這次沒過的單字（點單字可再複習並點星收藏）'));
+          var chipsRow = el('div', 'kmzG1WrongChipRow');
+          wrongWords.forEach(function (ww) {
+            var chip = el('button', 'kmzG1WrongChip', ww);
+            chip.type = 'button';
+            chip.addEventListener('click', function () {
+              var ent = g1FindEntryForToken(ww);
+              if (ent) openG1RelatedDialog(ent, null);
+            });
+            chipsRow.appendChild(chip);
+          });
+          vocabBox.appendChild(chipsRow);
+          vocabBox.appendChild(renderSelfCheckBlock('單字自評', '', selfCheck.vocab, function (next) {
+            selfCheck.vocab = next;
+            persistReadState();
+            renderReading();
+          }));
+          qCard.appendChild(vocabBox);
+        } else if (qs[activeQIdx]) {
+          var qi = activeQIdx;
+          var q = qs[qi];
           var chosen = userAnswers[qi] || '';
-          if (chosen) answeredCount++;
 
           var qBox = el('div', 'kmzG1ReadQItem');
           var stemRow = el('div', 'kmzG1ReadQStemRow');
@@ -3590,6 +3669,7 @@
                 rowBtns.forEach(function (btnEl, idx) {
                   btnEl.classList.toggle('isSelected', idx === oi);
                 });
+                if (tabBtnByKey[String(qi)]) tabBtnByKey[String(qi)].classList.add('isAnswered');
                 if (submitBtnRef) {
                   var cnt = Object.keys(userAnswers).filter(function (k) { return !!userAnswers[k]; }).length;
                   submitBtnRef.textContent = '交卷（' + cnt + ' / ' + qs.length + '）';
@@ -3648,32 +3728,34 @@
             ));
           }
           qCard.appendChild(qBox);
-        });
-
-        var wrongWords = currentWrongWords();
-        if (submitted && wrongWords.length) {
-          var vocabBox = el('div', 'kmzG1SelfCheck isVocab');
-          vocabBox.appendChild(el('div', 'kmzG1SelfCheckTitle', '這次沒過的單字（點單字可再複習並點星收藏）'));
-          var chipsRow = el('div', 'kmzG1WrongChipRow');
-          wrongWords.forEach(function (ww) {
-            var chip = el('button', 'kmzG1WrongChip', ww);
-            chip.type = 'button';
-            chip.addEventListener('click', function () {
-              var ent = g1FindEntryForToken(ww);
-              if (ent) openG1RelatedDialog(ent, null);
-            });
-            chipsRow.appendChild(chip);
-          });
-          vocabBox.appendChild(chipsRow);
-          vocabBox.appendChild(renderSelfCheckBlock('單字自評', '', selfCheck.vocab, function (next) {
-            selfCheck.vocab = next;
-            persistReadState();
-            renderReading();
-          }));
-          qCard.appendChild(vocabBox);
         }
 
         var footer = el('div', 'kmzG1ReadFooter');
+        var curTabPos = tabKeys.indexOf(activeQIdx);
+        var navGroup = el('div', 'kmzG1ReadNavGroup');
+        var prevQBtn = el('button', 'kmzG1NavBtn', '← 上一題');
+        prevQBtn.type = 'button';
+        prevQBtn.disabled = curTabPos <= 0;
+        prevQBtn.addEventListener('click', function () {
+          if (curTabPos <= 0) return;
+          activeQIdx = tabKeys[curTabPos - 1];
+          activeInspect = null;
+          resetQScroll = true;
+          renderReading();
+        });
+        var nextQBtn = el('button', 'kmzG1NavBtn', (curTabPos + 1 < tabKeys.length && tabKeys[curTabPos + 1] === 'vocab') ? '看單字 →' : '下一題 →');
+        nextQBtn.type = 'button';
+        nextQBtn.disabled = curTabPos < 0 || curTabPos >= tabKeys.length - 1;
+        nextQBtn.addEventListener('click', function () {
+          if (curTabPos < 0 || curTabPos >= tabKeys.length - 1) return;
+          activeQIdx = tabKeys[curTabPos + 1];
+          activeInspect = null;
+          resetQScroll = true;
+          renderReading();
+        });
+        navGroup.append(prevQBtn, nextQBtn);
+        footer.appendChild(navGroup);
+
         if (!submitted) {
           submitBtnRef = el('button', 'kmzG1EnterReadBtn kmzG1ReadSubmitBtn', '交卷（' + answeredCount + ' / ' + qs.length + '）');
           submitBtnRef.type = 'button';
@@ -3681,6 +3763,8 @@
           submitBtnRef.addEventListener('click', function () {
             submitted = true;
             activeInspect = null;
+            activeQIdx = 0;
+            resetQScroll = true;
             persistReadState();
             renderReading();
           });
@@ -3698,18 +3782,7 @@
             doneBtn.textContent = '✓ 已完成本篇檢討';
             doneBtn.classList.add('isDone');
           });
-          var retryBtn = el('button', 'kmzG1NavBtn', '重新作答');
-          retryBtn.type = 'button';
-          retryBtn.addEventListener('click', function () {
-            userAnswers = {};
-            submitted = false;
-            completedReview = false;
-            selfCheck = { reading: {}, vocab: null };
-            activeInspect = null;
-            persistReadState();
-            renderReading();
-          });
-          footer.append(doneBtn, retryBtn);
+          footer.appendChild(doneBtn);
         }
         qCard.appendChild(footer);
 
@@ -3717,7 +3790,8 @@
         view.body.appendChild(wrap);
 
         passageCard.scrollTop = passTop;
-        qCard.scrollTop = qTop;
+        qCard.scrollTop = resetQScroll ? 0 : qTop;
+        resetQScroll = false;
         if (submitted && activeInspect) syncReviewExpansion();
       }
 
@@ -7592,24 +7666,33 @@
     '.kmzG1EnterReadBtn:hover:not(:disabled){background:rgba(34,197,94,.32)}',
     '.kmzG1EnterReadBtn:disabled{opacity:.45;cursor:not-allowed}',
     '.kmzG1BarReadBtn{margin-left:auto;min-height:40px;padding:6px 14px;font-size:15px}',
+    '.kmzG1Window,.kmzG1Window *{box-sizing:border-box}',
     '.kmzG1Window.isReadingMode{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:8px 12px 10px}',
-    '.kmzG1Window.isReadingMode .kmzG1Inner{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:8px;max-width:1240px;width:100%}',
-    '.kmzG1Window.isReadingMode .kmzG1Bar{position:relative;flex:0 0 auto;flex-wrap:nowrap;gap:6px;padding-bottom:6px;min-width:0}',
+    '.kmzG1Window.isReadingMode .kmzG1Inner{flex:1 1 auto;min-height:0;min-width:0;display:flex;flex-direction:column;gap:8px;max-width:1240px;width:100%}',
+    '.kmzG1Window.isReadingMode .kmzG1Bar{position:relative;flex:0 0 auto;flex-wrap:wrap;gap:6px;padding-bottom:6px;min-width:0;width:100%}',
     '.kmzG1Window.isReadingMode .kmzG1NavBtn{flex:0 0 auto;white-space:nowrap;min-height:32px;padding:4px 10px;font-size:13px}',
     '.kmzG1ReadNumChip{margin-left:auto;flex:0 0 auto;white-space:nowrap;min-height:32px;padding:4px 10px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--muted,#cbd5e1);font:inherit;font-size:14px;font-weight:800;cursor:pointer}',
     '.kmzG1ReadNumChip:hover{color:var(--ink,#f4f7ff);border-color:var(--line,#4a6085)}',
     '.kmzG1TitlePop{position:absolute;top:calc(100% + 4px);right:0;z-index:20;max-width:min(92vw,460px);padding:8px 12px;border-radius:8px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:var(--ink,#f4f7ff);font-size:14px;font-weight:700;line-height:1.45;box-shadow:0 10px 28px rgba(0,0,0,.45)}',
     '.kmzG1ReadPassage .relatedWordWrap{white-space:nowrap}',
-    '.kmzG1Window.isReadingMode .kmzG1Body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}',
-    '.kmzG1ReadLayout{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:minmax(0,1fr);gap:12px}',
-    '.kmzG1ReadPassage{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;gap:12px;align-content:start;padding:14px 16px!important}',
+    '.kmzG1Window.isReadingMode .kmzG1Body{flex:1 1 auto;min-height:0;min-width:0;display:flex;flex-direction:column;overflow:hidden}',
+    '.kmzG1ReadLayout{flex:1 1 auto;min-height:0;min-width:0;width:100%;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);grid-template-rows:minmax(0,1fr);gap:12px}',
+    '.kmzG1ReadPassage{height:100%;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;gap:12px;align-content:start;padding:14px 16px!important}',
     '.kmzG1ReadPassage .relatedWord{border-bottom:0!important;text-decoration:none!important;color:inherit!important;background:transparent!important;box-shadow:none!important;padding:0!important;font:inherit!important;line-height:inherit!important}',
     '.kmzG1ReadPassage .relatedWord:hover,.kmzG1ReadPassage .relatedWord:focus{border-bottom:0!important;background:transparent!important;color:inherit!important;box-shadow:none!important;outline:none!important}',
     '@media(hover:hover) and (pointer:fine){.kmzG1ReadPassage .relatedWord:hover{background:rgba(125,211,252,.16)!important;border-radius:3px}}',
     '.kmzG1ReadEnTitle{margin:0;font-size:19px;font-weight:900;color:var(--ink,#f4f7ff);line-height:1.35}',
     '.kmzG1ReadPara{margin:0;font-size:17px;line-height:1.8;color:var(--ink,#f4f7ff)}',
-    '.kmzG1ReadQuestions{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;gap:12px;align-content:start;padding:10px 12px!important}',
-    '.kmzG1ReadQItem{display:grid;gap:5px}',
+    '.kmzG1ReadQuestions{height:100%;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;display:grid;gap:10px;align-content:start;padding:10px 12px!important}',
+    '.kmzG1QTabs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-bottom:6px;border-bottom:1px solid rgba(148,163,184,.22)}',
+    '.kmzG1QTab{position:relative;min-height:32px!important;min-width:40px;padding:4px 11px!important;border-radius:8px!important;border:1px solid var(--line,#4a6085)!important;background:rgba(15,23,42,.72)!important;color:#cbd5e1!important;font:inherit;font-size:13.5px!important;font-weight:800!important;line-height:1.2!important;cursor:pointer;box-shadow:none!important;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s,color .15s}',
+    '.kmzG1QTab.isAnswered{border-color:rgba(125,211,252,.55)!important;background:rgba(56,189,248,.16)!important;color:#e0f2fe!important}',
+    '.kmzG1QTab.isHit{border-color:rgba(34,197,94,.55)!important;background:rgba(34,197,94,.16)!important;color:#bbf7d0!important}',
+    '.kmzG1QTab.isMiss{border-color:rgba(244,63,94,.55)!important;background:rgba(244,63,94,.16)!important;color:#fecdd3!important}',
+    '.kmzG1QTab.isVocabTab{padding:4px 12px!important}',
+    '.kmzG1QTab.isNeedSelf::after{content:"";position:absolute;top:-3px;right:-3px;width:9px;height:9px;border-radius:999px;background:#fbbf24;border:1.5px solid #0d1526}',
+    '.kmzG1QTab.isActive,.kmzG1QTab.isActive:hover{border-color:#ffffff!important;background:#f8fafc!important;color:#0f172a!important;box-shadow:0 0 0 2px rgba(255,255,255,.28)!important}',
+    '.kmzG1ReadQItem{min-width:0;display:grid;gap:7px}',
     '.kmzG1ReadQStem{margin:0;font-size:15px;font-weight:800;line-height:1.4;color:var(--ink,#f4f7ff)}',
     '.kmzG1ReadQOpts{display:grid;gap:5px}',
     '.kmzG1SentSpan{border-radius:5px;padding:1px 2px;transition:background .2s,box-shadow .2s}',
@@ -7697,24 +7780,26 @@
     '.kmzG1OptUserTag.isWrong{background:rgba(244,63,94,.28);color:#fecdd3}',
     '.kmzG1OptUserTag.isRight{background:rgba(34,197,94,.28);color:#bbf7d0}',
     '.kmzG1ReadQOpt.isInspecting,.kmzG1ReadQOpt.isInspecting:hover,.kmzG1ReadQOpt.isInspecting:focus{box-shadow:0 0 0 2px #ffe08a!important}',
-    '.kmzG1OptExplain{display:grid;gap:4px;padding:8px 10px;border-radius:6px;background:#0e1729;border-left:3px solid #94a3b8;font-size:13.5px;line-height:1.55;color:#e2e8f0}',
-    '.kmzG1OptExplain.is-correct{border-left-color:#22c55e;background:rgba(20,83,45,.22)}',
-    '.kmzG1OptExplain.is-conflict{border-left-color:#f43f5e;background:rgba(136,19,55,.2)}',
-    '.kmzG1OptExplain.is-true_fact{border-left-color:#38bdf8;background:rgba(12,74,110,.22)}',
-    '.kmzG1OptExplain.is-unmentioned{border-left-color:#94a3b8;background:rgba(30,41,59,.45)}',
-    '.kmzG1OptExpTag{font-size:12px;font-weight:900;color:#ffe08a}',
-    '.kmzG1OptExplain.is-correct .kmzG1OptExpTag{color:#86efac}',
-    '.kmzG1OptExplain.is-conflict .kmzG1OptExpTag{color:#fda4af}',
-    '.kmzG1OptExplain.is-true_fact .kmzG1OptExpTag{color:#7dd3fc}',
-    '.kmzG1OptExpTip{font-size:13px;font-weight:700;color:#fde68a}',
-    '.kmzG1OptExpReason{font-size:13.5px;color:#f1f5f9}',
+    '.kmzG1OptExplain{display:grid;gap:6px;margin:2px 0 4px;padding:10px 12px;border-radius:8px;background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #64748b;box-shadow:0 6px 16px rgba(0,0,0,.32);font-size:14px;line-height:1.6;color:#0f172a}',
+    '.kmzG1OptExplain.is-correct{background:#f0fdf4;border-color:#86efac;border-left-color:#16a34a}',
+    '.kmzG1OptExplain.is-conflict{background:#fff1f2;border-color:#fda4af;border-left-color:#e11d48}',
+    '.kmzG1OptExplain.is-true_fact{background:#f0f9ff;border-color:#7dd3fc;border-left-color:#0284c7}',
+    '.kmzG1OptExplain.is-unmentioned{background:#f8fafc;border-color:#cbd5e1;border-left-color:#64748b}',
+    '.kmzG1OptExpTag{font-size:12.5px;font-weight:900;color:#475569}',
+    '.kmzG1OptExplain.is-correct .kmzG1OptExpTag{color:#15803d}',
+    '.kmzG1OptExplain.is-conflict .kmzG1OptExpTag{color:#be123c}',
+    '.kmzG1OptExplain.is-true_fact .kmzG1OptExpTag{color:#0369a1}',
+    '.kmzG1OptExpTip{font-size:13px;font-weight:800;color:#92400e;background:#fef3c7;border-radius:6px;padding:4px 8px}',
+    '.kmzG1OptExpReason{font-size:14px;font-weight:600;color:#0f172a}',
     '.kmzG1ReadSubmitBtn.isDone{background:rgba(34,197,94,.32)!important;border-color:#4ade80!important}',
     '.kmzG1ReadQOpt:hover:not(.isSelected):not(.isCorrect):not(.isWrong),.kmzG1ReadQOpt:focus:not(.isSelected):not(.isCorrect):not(.isWrong){border-color:var(--line,#4a6085)!important;background:var(--panel-2,#1a2740)!important;color:var(--ink,#f4f7ff)!important;box-shadow:none!important;outline:none!important}',
     '.kmzG1ReadQOpt.isSelected,.kmzG1ReadQOpt.isSelected:hover,.kmzG1ReadQOpt.isSelected:focus{border-color:#7dd3fc!important;background:rgba(125,211,252,.24)!important;color:#f8fafc!important;box-shadow:inset 0 0 0 1px rgba(125,211,252,.55)!important;outline:none!important}',
     '.kmzG1ReadQOpt.isCorrect,.kmzG1ReadQOpt.isCorrect:hover{border-color:#22c55e!important;background:rgba(34,197,94,.2)!important;color:#dcfce7!important;box-shadow:none!important}',
     '.kmzG1ReadQOpt.isWrong,.kmzG1ReadQOpt.isWrong:hover{border-color:#f43f5e!important;background:rgba(244,63,94,.2)!important;color:#ffe4e6!important;box-shadow:none!important}',
     '.kmzG1ReadQOpt:disabled{cursor:default}',
-    '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:2px}',
+    '.kmzG1ReadFooter{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid rgba(148,163,184,.2)}',
+    '.kmzG1ReadNavGroup{display:flex;align-items:center;gap:6px}',
+    '.kmzG1ReadNavGroup .kmzG1NavBtn:disabled{opacity:.38;cursor:not-allowed}',
     '.kmzG1SelfCheck{display:grid;gap:7px;margin-top:8px;padding:9px 10px;border:1px solid #4c6494;border-radius:10px;background:rgba(15,23,42,.48)}',
     '.kmzG1SelfCheck.isVocab{margin:8px 0}',
     '.kmzG1SelfCheckHead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px}',
@@ -7734,7 +7819,7 @@
     '.kmzSGTeacherDirectWrap{display:grid;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(148,163,184,.28)}',
     '.kmzSGWrongBlock{display:grid;gap:4px;padding:8px 10px;border:1px solid #4c6494;border-radius:10px}',
     '.kmzG1ReadSubmitBtn{min-height:38px!important;padding:7px 16px!important;font-size:15px!important}',
-    '@media(max-width:900px){.kmzG1Window.isReadingMode{padding:6px 8px 8px}.kmzG1Window.isReadingMode .kmzG1Inner{gap:6px}.kmzG1ReadLayout{grid-template-columns:1fr;grid-template-rows:minmax(0,3fr) minmax(0,2fr);gap:8px}.kmzG1ReadPassage{padding:10px 12px!important;gap:10px}.kmzG1ReadEnTitle{font-size:17px}.kmzG1ReadPara{font-size:16px;line-height:1.72}.kmzG1ReadQuestions{padding:8px 10px!important;gap:10px}.kmzG1ReadQOpt{padding:5px 9px!important;font-size:15px!important;line-height:1.3!important}}',
+    '@media(max-width:900px){.kmzG1Window.isReadingMode{padding:6px 8px 8px}.kmzG1Window.isReadingMode .kmzG1Inner{gap:6px}.kmzG1ReadLayout{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,3fr) minmax(0,2fr);gap:8px}.kmzG1ReadPassage{padding:10px 12px!important;gap:10px}.kmzG1ReadEnTitle{font-size:17px}.kmzG1ReadPara{font-size:16px;line-height:1.72}.kmzG1ReadQuestions{padding:8px 10px!important;gap:8px}.kmzG1ReviewBanner{padding:5px 8px;font-size:12px;gap:6px}.kmzG1QTabs{gap:5px;padding-bottom:5px}.kmzG1QTab{min-height:28px!important;min-width:34px;padding:3px 9px!important;font-size:13px!important}.kmzG1ReadQOpt{padding:5px 9px!important;font-size:15px!important;line-height:1.3!important}.kmzG1OptExplain{padding:8px 10px;font-size:13.5px}}',
     '.kmzG1QuizRuleNote{font-size:15px;font-weight:700;color:var(--ink,#f4f7ff);opacity:.9}',
     '.kmzG1QuizRuleInline{font-size:13px;font-weight:700;color:var(--teal,#7dd3fc)}',
     '.kmzG1PassBadge{font-size:14px;font-weight:800;color:#86efac;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.45);border-radius:999px;padding:5px 12px}',
