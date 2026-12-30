@@ -3,268 +3,519 @@
   "num": 1,
   "label": "第 01 回：日常英文裡的莎士比亞金句",
   "enTitle": "Shakespeare in Everyday Speech",
-  "relatedReading": "對應高一閱讀第 5 篇（4U 12月核心字）",
-  "estimatedMin": 12,
-  "step1_earVocab": [
+  "relatedReading": "對應高一閱讀第 5 篇（4U 12月核心字與片語）",
+  "estimatedMin": 15,
+  "vocabBank": [
     {
-      "id": "v1",
-      "word": "be credited with",
-      "pos": "phr.",
-      "zh": "被認為對……有功；歸功於",
-      "sentence": "Shakespeare is credited with creating hundreds of everyday phrases.",
-      "sentenceZh": "莎士比亞被認為創造了數百個日常用語。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L01/v1.mp3",
-      "prompt": "仔細聽例句，這句話主要在表達莎士比亞與日常用語之間的什麼關係？",
-      "options": [
-        {
-          "key": "A",
-          "text": "被認為對……有功；歸功於"
-        },
-        {
-          "key": "B",
-          "text": "使用信用卡支付費用"
-        },
-        {
-          "key": "C",
-          "text": "拒絕別人的邀請或提議"
-        },
-        {
-          "key": "D",
-          "text": "嚴格禁止他人進入"
-        }
-      ],
-      "answer": "A",
-      "tip": "聽到 credited 別反射想到 credit card！be credited with V-ing 是「被歸功於……」。"
-    },
-    {
-      "id": "v2",
-      "word": "turn down",
-      "pos": "phr.",
-      "zh": "拒絕（提議或請求）",
-      "sentence": "I'm sorry, but I have to turn down your offer this weekend.",
-      "sentenceZh": "抱歉，我這個週末不得不拒絕你的提議。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L01/v2.mp3",
-      "prompt": "仔細聽例句，說話者對這個週末的提議做出什麼決定？",
-      "options": [
-        {
-          "key": "A",
-          "text": "打開電源開關"
-        },
-        {
-          "key": "B",
-          "text": "拒絕（提議或邀請）"
-        },
-        {
-          "key": "C",
-          "text": "在路口向左轉彎"
-        },
-        {
-          "key": "D",
-          "text": "把東西還給朋友"
-        }
-      ],
-      "answer": "B",
-      "tip": "turn down 除了「調低音量」，在對話考題裡最常考的是「拒絕某人／某個提議」。"
-    },
-    {
-      "id": "v3",
-      "word": "opportunity",
-      "pos": "n.",
-      "zh": "機會",
-      "sentence": "This summer camp gives students a great opportunity to speak English.",
-      "sentenceZh": "這個夏令營給了學生說英文的好機會。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L01/v3.mp3",
-      "prompt": "仔細聽例句，這個夏令營給了學生什麼？",
-      "options": [
-        {
-          "key": "A",
-          "text": "反對意見"
-        },
-        {
-          "key": "B",
-          "text": "歷史起源"
-        },
-        {
-          "key": "C",
-          "text": "機會"
-        },
-        {
-          "key": "D",
-          "text": "嚴格規定"
-        }
-      ],
-      "answer": "C",
-      "tip": "常與 chance 互換（paraphrase），聽力選項常把 opportunity 換成 chance。"
-    },
-    {
-      "id": "v4",
-      "word": "sleeve",
-      "pos": "n.",
-      "zh": "袖子",
-      "sentence": "Wait, you have some chocolate sauce on your right sleeve.",
-      "sentenceZh": "等等，你的右邊袖子上沾到一點巧克力醬了。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L01/v4.mp3",
-      "prompt": "仔細聽例句，說話者提醒對方哪裡沾到巧克力醬了？",
-      "options": [
-        {
-          "key": "A",
-          "text": "湯匙"
-        },
-        {
-          "key": "B",
-          "text": "袖子"
-        },
-        {
-          "key": "C",
-          "text": "長劍"
-        },
-        {
-          "key": "D",
-          "text": "鞋子"
-        }
-      ],
-      "answer": "B",
-      "tip": "注意長母音 /sliːv/ 與尾音 v，別聽成 sleep 或 leaf。"
-    },
-    {
-      "id": "v5",
-      "word": "strictly",
+      "id": "vb01",
+      "w": "strictly",
+      "type": "word",
       "pos": "adv.",
       "zh": "完全地；嚴格地",
-      "sentence": "This quiet reading room is strictly for students preparing for exams.",
-      "sentenceZh": "這間安靜的閱覽室完全只給準備考試的學生使用。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L01/v5.mp3",
-      "prompt": "仔細聽例句，關於這間閱覽室的使用規定，說話者強調的是？",
-      "options": [
-        {
-          "key": "A",
-          "text": "偶爾地；隨機地"
-        },
-        {
-          "key": "B",
-          "text": "悄悄地；偷偷地"
-        },
-        {
-          "key": "C",
-          "text": "緩慢地；逐步地"
-        },
-        {
-          "key": "D",
-          "text": "完全地；嚴格地"
-        }
-      ],
-      "answer": "D",
-      "tip": "小心不要和 street（街道）搞混！strictly 常搭配 only / for 表示嚴格限定。"
+      "colloc": "strictly for ...（完全只給……）",
+      "ex": "This quiet room is strictly for students studying for exams.",
+      "exZh": "這間安靜的教室完全只給準備考試的學生使用。"
     },
     {
-      "id": "v6",
-      "word": "refer to",
-      "pos": "phr.",
-      "zh": "意指……；指的是……",
-      "sentence": "In this talk, the word addiction refers to spending too much time on phones.",
-      "sentenceZh": "在這場短講裡，addiction 這個字指的是花太多時間滑手機。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L01/v6.mp3",
-      "prompt": "仔細聽例句，這句話說明該單字與過度滑手機之間是什麼關係？",
-      "options": [
-        {
-          "key": "A",
-          "text": "意指……；指的是……"
-        },
-        {
-          "key": "B",
-          "text": "拒絕接受……"
-        },
-        {
-          "key": "C",
-          "text": "偏好……勝過……"
-        },
-        {
-          "key": "D",
-          "text": "出發前往……"
-        }
-      ],
-      "answer": "A",
-      "tip": "注意 refer to（意指）與 prefer（偏好）只差一個字首音，在句子中聽清楚重音！"
+      "id": "vb02",
+      "w": "author",
+      "type": "word",
+      "pos": "n.",
+      "zh": "作家；作者",
+      "colloc": "a famous author（著名作家）",
+      "ex": "Few authors have shaped everyday English like Shakespeare.",
+      "exZh": "很少有作家像莎士比亞一樣深深影響日常英文。"
     },
     {
-      "id": "v7",
-      "word": "origin",
+      "id": "vb03",
+      "w": "poetry",
+      "type": "word",
+      "pos": "n.",
+      "zh": "詩；詩篇",
+      "colloc": "read poetry（讀詩）",
+      "ex": "Many readers admire the musical rhythm of his poetry.",
+      "exZh": "許多讀者欣賞他詩篇裡如音樂般的節奏。"
+    },
+    {
+      "id": "vb04",
+      "w": "phrase",
+      "type": "word",
+      "pos": "n.",
+      "zh": "片語；固定用語",
+      "colloc": "a catchy phrase（朗朗上口的用語）",
+      "ex": "We repeat clever phrases from old plays every day.",
+      "exZh": "我們每天都在重複古老戲劇裡的精妙用語。"
+    },
+    {
+      "id": "vb05",
+      "w": "tongue",
+      "type": "word",
+      "pos": "n.",
+      "zh": "語言；舌頭",
+      "colloc": "daily tongue（日常語言）",
+      "ex": "Hundreds of stage lines entered our everyday tongue.",
+      "exZh": "數百句舞臺台詞進入了我們的日常語言。"
+    },
+    {
+      "id": "vb06",
+      "w": "motivational",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "激勵人心的；鼓舞人的",
+      "colloc": "a motivational speech（激勵演講）",
+      "ex": "Graduates often hear motivational lines at their ceremony.",
+      "exZh": "畢業生在典禮上常聽到鼓舞人心的金句。"
+    },
+    {
+      "id": "vb07",
+      "w": "origin",
+      "type": "word",
       "pos": "n.",
       "zh": "起源；由來",
-      "sentence": "Do you know the origin of the saying break the ice?",
-      "sentenceZh": "你知道「打破僵局」這句說法的由來嗎？",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L01/v7.mp3",
-      "prompt": "仔細聽例句，說話者正在詢問這句俗語的什麼資訊？",
-      "options": [
-        {
-          "key": "A",
-          "text": "柳橙汁"
-        },
-        {
-          "key": "B",
-          "text": "觀眾群"
-        },
-        {
-          "key": "C",
-          "text": "起源；由來"
-        },
-        {
-          "key": "D",
-          "text": "娛樂節目"
-        }
-      ],
-      "answer": "C",
-      "tip": "origin 重音在第一音節 /ˈɔːrədʒɪn/，常被換句話說成 where it came from / history。",
-      "phraseNote": "break the ice（打破僵局）：指說點輕鬆的話或做點事，緩和初次見面或尷尬的氣氛。"
+      "colloc": "trace the origin of（追溯……的由來）",
+      "ex": "Do you know the origin of this famous saying?",
+      "exZh": "你知道這句知名俗語的由來嗎？"
     },
     {
-      "id": "v8",
-      "word": "audience",
+      "id": "vb08",
+      "w": "stage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "舞臺；階段",
+      "colloc": "on stage（在舞臺上）",
+      "ex": "The young actor felt nervous before stepping on stage.",
+      "exZh": "這位年輕演員走上舞臺前感到很緊張。"
+    },
+    {
+      "id": "vb09",
+      "w": "dramatic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "戲劇性的；引人注目的",
+      "colloc": "a dramatic change（戲劇性的轉變）",
+      "ex": "Some cheerful sayings actually have a dramatic past.",
+      "exZh": "有些開朗的俗語其實有著戲劇性的過往。"
+    },
+    {
+      "id": "vb10",
+      "w": "oyster",
+      "type": "word",
+      "pos": "n.",
+      "zh": "牡蠣",
+      "colloc": "an oyster shell（牡蠣殼）",
+      "ex": "The saying compares a world of choices to a closed oyster.",
+      "exZh": "這句話把充滿選擇的世界比喻成一顆緊閉的牡蠣。"
+    },
+    {
+      "id": "vb11",
+      "w": "sword",
+      "type": "word",
+      "pos": "n.",
+      "zh": "劍；刀",
+      "colloc": "a silver sword（銀劍）",
+      "ex": "In the play, the hero raises a silver sword.",
+      "exZh": "在劇中，主角舉起了一把銀劍。"
+    },
+    {
+      "id": "vb12",
+      "w": "endless",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "無窮的；無盡的",
+      "colloc": "endless chances（無盡的機會）",
+      "ex": "Graduates feel excited about the endless chances ahead.",
+      "exZh": "畢業生對前方無盡的機會感到興奮。"
+    },
+    {
+      "id": "vb13",
+      "w": "opportunity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "機會",
+      "colloc": "grab an opportunity（抓住機會）",
+      "ex": "This camp gives students a great opportunity to speak English.",
+      "exZh": "這個營隊給學生開口說英文的好機會。"
+    },
+    {
+      "id": "vb14",
+      "w": "pearl",
+      "type": "word",
+      "pos": "n.",
+      "zh": "珍珠",
+      "colloc": "a bright pearl（明亮的珍珠）",
+      "ex": "People picture a bright pearl waiting inside a shell.",
+      "exZh": "人們想像一顆明亮珍珠正等在貝殼裡。"
+    },
+    {
+      "id": "vb15",
+      "w": "sleeve",
+      "type": "word",
+      "pos": "n.",
+      "zh": "袖子",
+      "colloc": "on one's sleeve（在袖子上）",
+      "ex": "Watch out! You got soy sauce on your white sleeve.",
+      "exZh": "小心！你的白袖子沾到醬油了。"
+    },
+    {
+      "id": "vb16",
+      "w": "image",
+      "type": "word",
+      "pos": "n.",
+      "zh": "意象；畫面；形象",
+      "colloc": "a vivid image（鮮明的畫面）",
+      "ex": "A sharp image helps a line stay in people's minds.",
+      "exZh": "鮮明的畫面能讓一句台詞留在人們心中。"
+    },
+    {
+      "id": "vb17",
+      "w": "peck",
+      "type": "word",
+      "pos": "v.",
+      "zh": "啄；啄食",
+      "colloc": "peck at seeds（啄食種子）",
+      "ex": "Hungry pigeons gathered to peck at bread crumbs.",
+      "exZh": "飢餓的鴿子聚在一起啄食麵包屑。"
+    },
+    {
+      "id": "vb18",
+      "w": "addiction",
+      "type": "word",
+      "pos": "n.",
+      "zh": "成癮；沉迷",
+      "colloc": "phone addiction（手機成癮）",
+      "ex": "Today, addiction usually suggests an unhealthy habit.",
+      "exZh": "如今，成癮通常指一種不健康的習慣。"
+    },
+    {
+      "id": "vb19",
+      "w": "alcohol",
+      "type": "word",
+      "pos": "n.",
+      "zh": "酒；酒精飲料",
+      "colloc": "avoid alcohol（避免飲酒）",
+      "ex": "Doctors warn teenagers about the harm of alcohol.",
+      "exZh": "醫生警告青少年酒精帶來的危害。"
+    },
+    {
+      "id": "vb20",
+      "w": "entertainment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "娛樂；消遣",
+      "colloc": "family entertainment（家庭娛樂）",
+      "ex": "Live theater offered lively entertainment for everyone.",
+      "exZh": "現場戲劇為每個人帶來生動的娛樂。"
+    },
+    {
+      "id": "vb21",
+      "w": "audience",
+      "type": "word",
       "pos": "n.",
       "zh": "觀眾；聽眾",
-      "sentence": "The whole audience clapped loudly when the school play ended.",
-      "sentenceZh": "當學校戲劇落幕時，全場觀眾熱烈鼓掌。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L01/v8.mp3",
-      "prompt": "仔細聽例句，學校戲劇落幕時熱烈鼓掌的是誰？",
-      "options": [
-        {
-          "key": "A",
-          "text": "劇本作家"
-        },
-        {
-          "key": "B",
-          "text": "觀眾；聽眾"
-        },
-        {
-          "key": "C",
-          "text": "木造舞臺"
-        },
-        {
-          "key": "D",
-          "text": "古老詩篇"
-        }
-      ],
-      "answer": "B",
-      "tip": "字根 audi- 就是「聽」，audience 是看表演或聽演講的觀眾／聽眾。"
+      "colloc": "the whole audience（全場觀眾）",
+      "ex": "The whole audience clapped loudly after the final scene.",
+      "exZh": "最後一幕結束後，全場觀眾熱烈鼓掌。"
+    },
+    {
+      "id": "vb22",
+      "w": "spread",
+      "type": "word",
+      "pos": "v.",
+      "zh": "傳播；流傳；蔓延",
+      "colloc": "spread quickly（迅速流傳）",
+      "ex": "Catchy sayings spread quickly from theaters to busy streets.",
+      "exZh": "朗朗上口的說法從劇院迅速傳遍熱鬧街道。"
+    },
+    {
+      "id": "vb23",
+      "w": "historian",
+      "type": "word",
+      "pos": "n.",
+      "zh": "歷史學家",
+      "colloc": "become a historian（成為歷史學家）",
+      "ex": "My sister wants to study history and become a historian.",
+      "exZh": "我姊姊想讀歷史並成為一位歷史學家。"
+    },
+    {
+      "id": "vb24",
+      "w": "political",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "政治的",
+      "colloc": "a political party（政黨）",
+      "ex": "Few young voters knew about the new political party.",
+      "exZh": "很少有年輕選民認識這個新政黨。"
+    },
+    {
+      "id": "vb25",
+      "w": "policy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "政策；方針",
+      "colloc": "a school policy（學校規定／政策）",
+      "ex": "The school announced a new phone policy this term.",
+      "exZh": "學校這學期公布了新的手機使用政策。"
+    },
+    {
+      "id": "vb26",
+      "w": "bitter",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "刺骨寒冷的；苦的；痛苦的",
+      "colloc": "bitter wind（刺骨寒風）",
+      "ex": "The weather turned bitter, so we canceled the hike.",
+      "exZh": "天氣變得刺骨寒冷，所以我們取消了健行。"
+    },
+    {
+      "id": "vb27",
+      "w": "cheerful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "開朗的；愉快的",
+      "colloc": "a cheerful smile（開朗的笑容）",
+      "ex": "Her cheerful voice made everyone in the room relax.",
+      "exZh": "她開朗的聲音讓房間裡每個人都放鬆下來。"
+    },
+    {
+      "id": "vb28",
+      "w": "familiar",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟悉的",
+      "colloc": "be familiar with（熟悉……）",
+      "ex": "Are you familiar with any of Shakespeare's comedies?",
+      "exZh": "你熟悉莎士比亞的任何喜劇嗎？"
+    },
+    {
+      "id": "vb29",
+      "w": "debate",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "爭論；辯論",
+      "colloc": "still debate whether（至今仍爭論是否）",
+      "ex": "Scholars still debate whether he invented every word himself.",
+      "exZh": "學者至今仍爭論他是否親自創造了每個字。"
+    },
+    {
+      "id": "vb30",
+      "w": "comedy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "喜劇",
+      "colloc": "a classic comedy（經典喜劇）",
+      "ex": "That funny quote first appeared in a classic comedy.",
+      "exZh": "那句幽默名言最早出現在一齣經典喜劇裡。"
+    },
+    {
+      "id": "vb31",
+      "w": "reshape",
+      "type": "word",
+      "pos": "v.",
+      "zh": "重塑；改造",
+      "colloc": "reshape meanings（重塑語意）",
+      "ex": "Modern speakers often reshape old words for daily life.",
+      "exZh": "現代使用者常為了日常生活重塑舊詞彙。"
+    },
+    {
+      "id": "vb32",
+      "w": "adapt",
+      "type": "word",
+      "pos": "v.",
+      "zh": "適應；改編",
+      "colloc": "adapt to changes（適應變化）",
+      "ex": "Living languages adapt quickly as society changes.",
+      "exZh": "活的語言會隨著社會變遷迅速適應。"
+    },
+    {
+      "id": "vb33",
+      "w": "echo",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "呼應；迴響",
+      "colloc": "echo a voice（呼應一個聲音）",
+      "ex": "When you use that phrase, you echo a 400-year-old voice.",
+      "exZh": "當你說出那句話，你正呼應四百年前的聲音。"
+    },
+    {
+      "id": "vb34",
+      "w": "hardly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "幾乎不（否定副詞）",
+      "colloc": "hardly ever（幾乎從不）",
+      "ex": "He hardly helped with the poster, so he shouldn't get the prize.",
+      "exZh": "他幾乎沒幫忙做海報，所以不該領獎。"
+    },
+    {
+      "id": "vb35",
+      "w": "barely",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "幾乎不；勉強才",
+      "colloc": "barely finish（勉強完成）",
+      "ex": "She barely caught the early train to school.",
+      "exZh": "她差點就沒趕上早班上學火車。"
+    },
+    {
+      "id": "vb36",
+      "w": "be credited with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "被認為對……有功；歸功於",
+      "colloc": "be credited with V-ing",
+      "ex": "Mia should be credited with organizing the class drama.",
+      "exZh": "籌辦班級戲劇的功勞應該歸給 Mia。"
+    },
+    {
+      "id": "vb37",
+      "w": "turn ... down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "拒絕（某人或提議）",
+      "colloc": "turn sb/sth down",
+      "ex": "I'm afraid I have to turn down your invitation tonight.",
+      "exZh": "恐怕今晚我必須拒絕你的邀請。"
+    },
+    {
+      "id": "vb38",
+      "w": "refer to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "意指……；指的是……",
+      "colloc": "refer to sth as ...",
+      "ex": "In modern speech, this word refers to a harmful habit.",
+      "exZh": "在現代口語中，這個字指的是有害的習慣。"
+    },
+    {
+      "id": "vb39",
+      "w": "come from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "來自……；出自……",
+      "colloc": "come from a play",
+      "ex": "That hopeful saying actually comes from a funny scene.",
+      "exZh": "那句充滿希望的說法其實出自一場搞笑戲。"
+    },
+    {
+      "id": "vb40",
+      "w": "come to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "逐漸（變得／開始）……",
+      "colloc": "come to + V",
+      "ex": "Over time, people came to use the phrase in a warmer way.",
+      "exZh": "隨著時間推移，人們逐漸以更溫暖的方式使用這句話。"
+    },
+    {
+      "id": "vb41",
+      "w": "break the ice",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "打破僵局；緩和尷尬氣氛",
+      "colloc": "help break the ice",
+      "ex": "Telling a light joke is a good way to break the ice.",
+      "exZh": "講個輕鬆笑話是打破僵局的好方法。"
+    },
+    {
+      "id": "vb42",
+      "w": "wear one's heart on one's sleeve",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "把情感表露無遺（喜怒全寫在臉上）",
+      "colloc": "wear your heart on your sleeve",
+      "ex": "Leo wears his heart on his sleeve, so we always know his mood.",
+      "exZh": "Leo 總是把情緒表露無遺，所以我們都知道他的心情。"
+    },
+    {
+      "id": "vb43",
+      "w": "the world is your oyster",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "世界任你闖蕩（充滿機會）",
+      "colloc": "say the world is your oyster",
+      "ex": "You just graduated—the world is your oyster now!",
+      "exZh": "你剛畢業，現在整個世界任你闖蕩！"
+    },
+    {
+      "id": "vb44",
+      "w": "no longer",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "不再……",
+      "colloc": "can no longer + V",
+      "ex": "The bookstore is no longer open after eight o'clock.",
+      "exZh": "這家書店八點以後就不再營業了。"
+    },
+    {
+      "id": "vb45",
+      "w": "stand out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "顯眼；突出；出眾",
+      "colloc": "stand out on the poster",
+      "ex": "The bright yellow letters really stand out on the dark poster.",
+      "exZh": "亮黃色字體在深色海報上非常顯眼。"
+    },
+    {
+      "id": "vb46",
+      "w": "in return",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "作為回報；回禮",
+      "colloc": "give sth in return",
+      "ex": "She lent me her notes, so I bought her tea in return.",
+      "exZh": "她借我筆記，所以我買了杯茶當作回報。"
+    },
+    {
+      "id": "vb47",
+      "w": "pick up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "自然學會；拾起；順路買",
+      "colloc": "pick up a phrase",
+      "ex": "Students quickly pick up natural phrases by listening daily.",
+      "exZh": "學生每天聽英文就能很快學會自然用語。"
+    },
+    {
+      "id": "vb48",
+      "w": "play it safe",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "安全起見；保守行事",
+      "colloc": "better play it safe",
+      "ex": "Let's play it safe and leave twenty minutes early.",
+      "exZh": "為了安全起見，我們提早二十分鐘出發吧。"
+    },
+    {
+      "id": "vb49",
+      "w": "keep in mind",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "牢記在心；記得",
+      "colloc": "keep in mind that ...",
+      "ex": "Keep in mind that word meanings can change over time.",
+      "exZh": "請牢記字詞的意思會隨時間演變。"
+    },
+    {
+      "id": "vb50",
+      "w": "still in style",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "依然流行；不過時",
+      "colloc": "stay / be still in style",
+      "ex": "Four hundred years later, his catchy lines are still in style.",
+      "exZh": "四百年後，他朗朗上口的台詞依然不過時。"
     }
   ],
-  "step2_dictation": [
+  "step1_cloze": [
     {
-      "id": "d1",
-      "text": "This famous writer is credited with bringing lively phrases into daily English.",
-      "zh": "這位著名作家被認為將許多生動用語帶入日常英文中。",
+      "id": "c01",
+      "text": "This famous author is credited with bringing lively phrases into daily English.",
+      "zh": "這位著名作家被認為將生動用語帶入日常英文中。",
       "voice": "female",
-      "audio": "sail-listening/audio/G1-L01/d1.mp3",
+      "audio": "sail-listening/audio/G1-L01/c01.mp3",
       "tokens": [
-        "This famous writer is ",
+        "This famous author is ",
         {
           "blank": "credited"
         },
@@ -282,15 +533,15 @@
         "buying",
         "created"
       ],
-      "tip": "注意 is credited with + V-ing：尾音 -ed 與後面的 with 連唸時很輕，容易誤聽成 credit。",
-      "phraseNote": "be credited with + V-ing（被歸功於……；被認為對……有功）：常用於介紹作家、科學家或某人的重要貢獻。"
+      "phraseNote": "be credited with + V-ing（被歸功於……）：別把 credited 和 credit card 混淆。",
+      "tip": "注意 credited 尾音 -ed 與後面的 with 連音時較輕，要靠語境與文法一起抓。"
     },
     {
-      "id": "d2",
+      "id": "c02",
       "text": "I really want to join, but I have to turn him down tonight.",
       "zh": "我真的很想參加，但今晚我得拒絕他。",
       "voice": "male",
-      "audio": "sail-listening/audio/G1-L01/d2.mp3",
+      "audio": "sail-listening/audio/G1-L01/c02.mp3",
       "tokens": [
         "I really want to join, but I have to ",
         {
@@ -310,15 +561,15 @@
         "up",
         "town"
       ],
-      "tip": "連音重點：turn him down 的 h 常會弱化，聽起來很像 turn-im down！",
-      "phraseNote": "turn sb/sth down（拒絕某人／某個提議）：注意當受詞是代名詞（him / her / it）時，一定要放在 turn 和 down 中間。"
+      "phraseNote": "turn sb down（拒絕某人）：代名詞 him 必須放在 turn 和 down 中間。",
+      "tip": "連音重點：turn him down 唸快時 h 會弱化，聽起來像 turn-im down。"
     },
     {
-      "id": "d3",
+      "id": "c03",
       "text": "She wears her heart on her sleeve, so everyone knows how she feels.",
-      "zh": "她總是把感情表露無遺，所以每個人都知道她的感受。",
+      "zh": "她把情感表露無遺，所以每個人都知道她的感受。",
       "voice": "female",
-      "audio": "sail-listening/audio/G1-L01/d3.mp3",
+      "audio": "sail-listening/audio/G1-L01/c03.mp3",
       "tokens": [
         "She wears her heart on her ",
         {
@@ -338,44 +589,45 @@
         "falls",
         "fills"
       ],
-      "tip": "長母音辨識：sleeve（袖子）vs sleep（睡覺）；feels（感受）vs fills（裝滿）。",
-      "phraseNote": "wear one's heart on one's sleeve（把心戴在袖子上 → 把情感表露無遺）：英文常見慣用語，比喻一個人喜怒哀樂全寫在臉上、毫不隱藏心事。"
+      "phraseNote": "wear one's heart on one's sleeve（把情感表露無遺）：比喻喜怒哀樂全寫在臉上。",
+      "tip": "注意長母音 sleeve /sliːv/ 與 sleep 尾音不同；feels 也別聽成 fills。"
     },
     {
-      "id": "d4",
-      "text": "That movie is not strictly for kids; adults enjoy its humor, too.",
-      "zh": "那部電影並不完全只是給小孩看的；大人也喜歡它的幽默。",
+      "id": "c04",
+      "text": "That quiet room is not strictly for teachers; students can use it too.",
+      "zh": "那間安靜教室不只給老師用，學生也能使用。",
       "voice": "male",
-      "audio": "sail-listening/audio/G1-L01/d4.mp3",
+      "audio": "sail-listening/audio/G1-L01/c04.mp3",
       "tokens": [
-        "That movie is ",
+        "That quiet room is ",
         {
           "blank": "not"
         },
-        " strictly for kids; adults ",
+        " strictly for teachers; students can ",
         {
-          "blank": "enjoy"
+          "blank": "use"
         },
-        " its humor, too."
+        " it too."
       ],
       "choices": [
         "not",
         "now",
         "no",
-        "enjoy",
-        "avoid",
-        "join"
+        "use",
+        "choose",
+        "lose"
       ],
-      "tip": "否定陷阱：not 緊接著 strictly 唸得很快，漏聽 not 整句意思會完全相反！"
+      "phraseNote": "not strictly for ...（並非完全只限於……）：注意句首否定轉折。",
+      "tip": "否定詞 not 緊接 strictly 時唸得很快，漏聽就會把意思完全反過來。"
     },
     {
-      "id": "d5",
-      "text": "The museum opens at nine fifteen and closes before six o'clock.",
-      "zh": "這座博物館早上九點十五分開門，並在六點前閉館。",
+      "id": "c05",
+      "text": "The theater opens at nine fifteen and closes before six o'clock.",
+      "zh": "這座劇院早上九點十五分開門，並在六點前閉館。",
       "voice": "female",
-      "audio": "sail-listening/audio/G1-L01/d5.mp3",
+      "audio": "sail-listening/audio/G1-L01/c05.mp3",
       "tokens": [
-        "The museum opens at nine ",
+        "The theater opens at nine ",
         {
           "blank": "fifteen"
         },
@@ -393,14 +645,15 @@
         "after",
         "at"
       ],
-      "tip": "數字與時間陷阱：fifteen（重音在後 -teen）vs fifty（重音在前 fif-），以及 before / after 方向。"
+      "phraseNote": "",
+      "tip": "時間數字經典陷阱：fifteen（重音在後 -teen）vs fifty（重音在前 fif-）。"
     },
     {
-      "id": "d6",
+      "id": "c06",
       "text": "Catchy sayings spread quickly from wooden theaters to busy streets.",
-      "zh": "朗朗上口的說法從木造劇院迅速傳播到熱鬧的街道上。",
+      "zh": "朗朗上口的說法從木造劇院迅速傳遍熱鬧街道。",
       "voice": "male",
-      "audio": "sail-listening/audio/G1-L01/d6.mp3",
+      "audio": "sail-listening/audio/G1-L01/c06.mp3",
       "tokens": [
         "Catchy sayings ",
         {
@@ -420,174 +673,2026 @@
         "easy",
         "noisy"
       ],
-      "tip": "子音群注意：spread（傳播）常被聽成 spend（花費），前後文搭配 quickly 就能確認。"
+      "phraseNote": "",
+      "tip": "子音群辨識：spread（傳播）常被誤聽成 spend（花費），看 quickly 就更確定。"
+    },
+    {
+      "id": "c07",
+      "text": "Telling a light joke is a great way to break the ice.",
+      "zh": "講個輕鬆笑話是打破僵局的好方法。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/c07.mp3",
+      "tokens": [
+        "Telling a light joke is a great way to ",
+        {
+          "blank": "break"
+        },
+        " the ",
+        {
+          "blank": "ice"
+        },
+        "."
+      ],
+      "choices": [
+        "break",
+        "bring",
+        "bake",
+        "ice",
+        "eyes",
+        "rice"
+      ],
+      "phraseNote": "break the ice（打破僵局）：緩和初次見面或尷尬的氣氛。",
+      "tip": "ice /aɪs/ 是無聲子音 s 結尾，eyes /aɪz/ 是有聲 z 結尾，注意聽字尾！"
+    },
+    {
+      "id": "c08",
+      "text": "My cousin hopes to study history and become a historian some day.",
+      "zh": "我表哥希望攻讀歷史，有朝一日成為歷史學家。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/c08.mp3",
+      "tokens": [
+        "My cousin hopes to study history and become a ",
+        {
+          "blank": "historian"
+        },
+        " some ",
+        {
+          "blank": "day"
+        },
+        "."
+      ],
+      "choices": [
+        "historian",
+        "history",
+        "story",
+        "day",
+        "way",
+        "date"
+      ],
+      "phraseNote": "",
+      "tip": "重音提醒：his-TO-ri-an 重音在第二音節，跟 HIS-to-ry 重音位置不同！"
+    },
+    {
+      "id": "c09",
+      "text": "The bright yellow title really stands out on the dark poster.",
+      "zh": "亮黃色標題在深色海報上非常顯眼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/c09.mp3",
+      "tokens": [
+        "The bright yellow title really ",
+        {
+          "blank": "stands"
+        },
+        " out on the dark ",
+        {
+          "blank": "poster"
+        },
+        "."
+      ],
+      "choices": [
+        "stands",
+        "starts",
+        "stays",
+        "poster",
+        "post",
+        "pasta"
+      ],
+      "phraseNote": "stand out（顯眼；出眾）：形容在畫面或人群中特別突出。",
+      "tip": "stands out 連唸起來像 stan-zout，不要聽成 starts out。"
+    },
+    {
+      "id": "c10",
+      "text": "The weather turned bitter, so we decided to cancel our camping trip.",
+      "zh": "天氣變得刺骨寒冷，所以我們決定取消露營行程。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/c10.mp3",
+      "tokens": [
+        "The weather turned ",
+        {
+          "blank": "bitter"
+        },
+        ", so we decided to ",
+        {
+          "blank": "cancel"
+        },
+        " our camping trip."
+      ],
+      "choices": [
+        "bitter",
+        "better",
+        "butter",
+        "cancel",
+        "council",
+        "castle"
+      ],
+      "phraseNote": "turn bitter（天氣轉為刺骨寒冷）：bitter 除了苦味，也常形容刺骨寒風。",
+      "tip": "超強近音陷阱：bitter（刺骨的）vs better（更好的），一定要聽後面是 cancel！"
+    },
+    {
+      "id": "c11",
+      "text": "She lent me her English notes, so I bought her tea in return.",
+      "zh": "她借我英文筆記，所以我買了一杯茶當作回報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/c11.mp3",
+      "tokens": [
+        "She lent me her English notes, so I bought her tea ",
+        {
+          "blank": "in"
+        },
+        " ",
+        {
+          "blank": "return"
+        },
+        "."
+      ],
+      "choices": [
+        "in",
+        "on",
+        "at",
+        "return",
+        "turn",
+        "retire"
+      ],
+      "phraseNote": "in return（作為回報；回禮）：常見於朋友互助對話。",
+      "tip": "in return 連音唸很快，容易只聽到 turn 而漏掉前面的 in re-。"
+    },
+    {
+      "id": "c12",
+      "text": "This bookstore is no longer open after December fifteenth.",
+      "zh": "這家書店在十二月十五日之後就不再營業了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/c12.mp3",
+      "tokens": [
+        "This bookstore is ",
+        {
+          "blank": "no"
+        },
+        " longer open after ",
+        {
+          "blank": "December"
+        },
+        " fifteenth."
+      ],
+      "choices": [
+        "no",
+        "not",
+        "now",
+        "December",
+        "November",
+        "September"
+      ],
+      "phraseNote": "no longer（不再……）：等同 not ... anymore。",
+      "tip": "no longer 是否定關鍵片語，漏聽 no 就會誤以為「之後還會繼續開」。"
+    },
+    {
+      "id": "c13",
+      "text": "In modern speech, addiction usually refers to an unhealthy habit.",
+      "zh": "在現代口語中，成癮通常指一種不健康的習慣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/c13.mp3",
+      "tokens": [
+        "In modern speech, addiction usually ",
+        {
+          "blank": "refers"
+        },
+        " to an ",
+        {
+          "blank": "unhealthy"
+        },
+        " habit."
+      ],
+      "choices": [
+        "refers",
+        "prefers",
+        "offers",
+        "unhealthy",
+        "healthy",
+        "heavy"
+      ],
+      "phraseNote": "refer to（意指……；指的是……）：別和 prefer（較喜歡）聽混。",
+      "tip": "unhealthy 字首 un- 很短，仔細聽否定前綴才不會把「不健康」聽成「健康」。"
+    },
+    {
+      "id": "c14",
+      "text": "Few students are familiar with the new school policy yet.",
+      "zh": "目前還很少學生熟悉這項新的學校規定。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/c14.mp3",
+      "tokens": [
+        "Few students are ",
+        {
+          "blank": "familiar"
+        },
+        " with the new school ",
+        {
+          "blank": "policy"
+        },
+        " yet."
+      ],
+      "choices": [
+        "familiar",
+        "family",
+        "similar",
+        "policy",
+        "police",
+        "polite"
+      ],
+      "phraseNote": "be familiar with（熟悉……）；句首 Few 代表「幾乎沒有（否定）」。",
+      "tip": "近音雙殺：familiar vs family；policy（政策，重音在前）vs police（警察，重音在後）！"
+    },
+    {
+      "id": "c15",
+      "text": "Let's play it safe and leave twenty minutes before the show.",
+      "zh": "為了安全起見，我們在開演前二十分鐘就出發吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/c15.mp3",
+      "tokens": [
+        "Let's ",
+        {
+          "blank": "play"
+        },
+        " it safe and leave ",
+        {
+          "blank": "twenty"
+        },
+        " minutes before the show."
+      ],
+      "choices": [
+        "play",
+        "pay",
+        "pray",
+        "twenty",
+        "twelve",
+        "plenty"
+      ],
+      "phraseNote": "play it safe（安全起見；保守起見）：口語對話非常常出現。",
+      "tip": "play it safe 連唸像 play-it-safe，且 twenty 別和 twelve 或 plenty 混淆。"
+    },
+    {
+      "id": "c16",
+      "text": "He hardly helped with the project, so he felt guilty later.",
+      "zh": "他幾乎沒幫忙做這份報告，所以後來覺得很內疚。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/c16.mp3",
+      "tokens": [
+        "He ",
+        {
+          "blank": "hardly"
+        },
+        " helped with the project, so he felt ",
+        {
+          "blank": "guilty"
+        },
+        " later."
+      ],
+      "choices": [
+        "hardly",
+        "hard",
+        "heart",
+        "guilty",
+        "busy",
+        "lucky"
+      ],
+      "phraseNote": "hardly（幾乎不）：本身是否定副詞，不是「很努力地（hard）」！",
+      "tip": "考場頭號陷阱：work hard（努力）vs hardly work（幾乎不工作），意思完全相反！"
+    },
+    {
+      "id": "c17",
+      "text": "That hopeful quote first came from a funny comedy on stage.",
+      "zh": "那句充滿希望的名言最早出自舞臺上的一齣喜劇。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/c17.mp3",
+      "tokens": [
+        "That hopeful quote first ",
+        {
+          "blank": "came"
+        },
+        " from a funny ",
+        {
+          "blank": "comedy"
+        },
+        " on stage."
+      ],
+      "choices": [
+        "came",
+        "comes",
+        "became",
+        "comedy",
+        "company",
+        "community"
+      ],
+      "phraseNote": "come from（出自……；來自……）。",
+      "tip": "comedy（喜劇）重音在第一音節 COM-e-dy，別誤聽成 company（公司）。"
+    },
+    {
+      "id": "c18",
+      "text": "The whole audience stood up and clapped after the final scene.",
+      "zh": "最後一幕結束後，全場觀眾起身熱烈鼓掌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/c18.mp3",
+      "tokens": [
+        "The whole ",
+        {
+          "blank": "audience"
+        },
+        " stood up and clapped after the ",
+        {
+          "blank": "final"
+        },
+        " scene."
+      ],
+      "choices": [
+        "audience",
+        "author",
+        "office",
+        "final",
+        "fine",
+        "first"
+      ],
+      "phraseNote": "",
+      "tip": "audience（觀眾）與 author（作者）字首 au- 很像，聽後面的 stood up and clapped 即可區分。"
+    },
+    {
+      "id": "c19",
+      "text": "Graduates feel excited about the endless opportunities waiting ahead.",
+      "zh": "畢業生對前方等著他們的無盡機會感到非常興奮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/c19.mp3",
+      "tokens": [
+        "Graduates feel excited about the ",
+        {
+          "blank": "endless"
+        },
+        " opportunities waiting ",
+        {
+          "blank": "ahead"
+        },
+        "."
+      ],
+      "choices": [
+        "endless",
+        "less",
+        "unless",
+        "ahead",
+        "a head",
+        "behind"
+      ],
+      "phraseNote": "",
+      "tip": "endless（無盡的）和 unless（除非）發音近似，注意聽開頭的 en-。"
+    },
+    {
+      "id": "c20",
+      "text": "Please keep in mind that spoken phrases adapt over time.",
+      "zh": "請牢記，口語片語會隨著時間演變適應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/c20.mp3",
+      "tokens": [
+        "Please ",
+        {
+          "blank": "keep"
+        },
+        " in mind that spoken phrases ",
+        {
+          "blank": "adapt"
+        },
+        " over time."
+      ],
+      "choices": [
+        "keep",
+        "sleep",
+        "cheap",
+        "adapt",
+        "adopt",
+        "accept"
+      ],
+      "phraseNote": "keep in mind that ...（牢記……）。",
+      "tip": "adapt（適應，母音 /æ/）與 adopt（領養／採用，母音 /ɑː/）是高中必考近音字！"
     }
   ],
-  "step3_shortRead": {
-    "title": "The Story Behind 'The World Is Your Oyster'",
-    "zhTitle": "第 01 回：日常英文裡的莎士比亞金句（精簡短文版）",
-    "voice": "male",
-    "passRate": 85,
-    "paragraphs": [
-      [
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "be credited with",
+      "sentence": "Shakespeare is credited with bringing hundreds of lively phrases into everyday English.",
+      "sentenceZh": "莎士比亞被認為將數百個生動用語帶入日常英文之中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m01.mp3",
+      "prompt": "聽完這句話，說話者對莎士比亞與日常英文的關係抱持什麼看法？",
+      "options": [
         {
-          "id": "s1",
-          "text": "Have you ever heard the saying, 'the world is your oyster'?",
-          "zh": "你聽過「世界是你的牡蠣」這句俗語嗎？",
-          "audio": "sail-listening/audio/G1-L01/s1.mp3"
+          "key": "A",
+          "text": "認為他對豐富日常英文用語貢獻極大"
         },
         {
-          "id": "s2",
-          "text": "Today, people use it to encourage graduates to grab every new opportunity.",
-          "zh": "如今，人們用它來鼓勵畢業生抓住每一個新機會。",
-          "audio": "sail-listening/audio/G1-L01/s2.mp3"
+          "key": "B",
+          "text": "認為他用信用卡買了很多英文書"
         },
         {
-          "id": "s3",
-          "text": "It makes us picture a bright pearl waiting inside a shell.",
-          "zh": "它讓我們想像一顆明亮的珍珠正等在貝殼裡。",
-          "audio": "sail-listening/audio/G1-L01/s3.mp3"
+          "key": "C",
+          "text": "認為他的作品太難，現代人已經不用了"
         },
         {
-          "id": "s4",
-          "text": "However, this famous phrase has a very different origin.",
-          "zh": "然而，這句知名用語卻有著截然不同的起源。",
-          "audio": "sail-listening/audio/G1-L01/s4.mp3"
-        },
-        {
-          "id": "s5",
-          "text": "It first appeared in a Shakespeare comedy over four hundred years ago.",
-          "zh": "它最早出現在四百多年前的一齣莎士比亞喜劇中。",
-          "audio": "sail-listening/audio/G1-L01/s5.mp3"
-        },
-        {
-          "id": "s6",
-          "text": "Back then, a bold character joked about opening the world with his sword.",
-          "zh": "當時，一名大膽的角色開玩笑說要用他的劍把世界劈開。",
-          "audio": "sail-listening/audio/G1-L01/s6.mp3"
-        }
-      ]
-    ]
-  },
-  "step4_fullRead": {
-    "title": "Still in Style: How Shakespeare's Words Shaped Everyday English",
-    "zhTitle": "高一閱讀第 5 篇原文：四百年不過時：藏在日常英文裡的莎士比亞金句",
-    "voice": "female",
-    "passRate": 85,
-    "paragraphs": [
-      [
-        {
-          "id": "p1",
-          "text": "Many students think William Shakespeare belongs strictly to old textbooks and poetry, yet we use his words almost daily without realizing it.",
-          "zh": "許多學生以為威廉‧莎士比亞完全只屬於古老課本與詩篇，然而我們幾乎每天都在不知不覺中使用他的詞句。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p1.mp3"
-        },
-        {
-          "id": "p2",
-          "text": "This famous English author is credited with bringing hundreds of lively phrases into our daily tongue, from casual chats to motivational speeches.",
-          "zh": "這位著名的英國作家被認為對將數百個生動用語帶入日常語言功不可沒，從輕鬆閒聊到激勵人心的演講都看得到它們的蹤影。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p2.mp3"
-        },
-        {
-          "id": "p3",
-          "text": "Expressions that sound completely fresh today often trace their origin to the noisy London stage more than four hundred years ago.",
-          "zh": "今天聽起來完全新鮮的說法，往往能追溯起源至四百多年前喧鬧的倫敦舞臺。",
-          "syntax": "主詞 Expressions (that 關代修飾) + trace their origin to...",
-          "audio": "sail-listening/audio/G1-L01/p3.mp3"
+          "key": "D",
+          "text": "認為他反對大家使用日常口語"
         }
       ],
-      [
+      "answer": "A",
+      "stanceNote": "聽到 is credited with（歸功於）就知道說話者在肯定他的重大貢獻。",
+      "phraseNote": "be credited with + V-ing（被歸功於……）",
+      "tip": "不要聽到 credit 就聯想到信用卡（credit card）！"
+    },
+    {
+      "id": "m02",
+      "targetWord": "turn ... down",
+      "sentence": "I'd love to come to your movie night, but I have to turn you down because of tomorrow's quiz.",
+      "sentenceZh": "我很想去你的電影之夜，但因為明天小考，我只好拒絕你了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m02.mp3",
+      "prompt": "說話者對這場電影之夜的最後決定是什麼？",
+      "options": [
         {
-          "id": "p4",
-          "text": "Take a closer look at a few familiar sayings, and their dramatic past may surprise you.",
-          "zh": "仔細看看幾句耳熟能詳的說法，它們戲劇性的過往可能會讓你大吃一驚。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p4.mp3"
+          "key": "A",
+          "text": "會準時到場並幫忙把音量調小"
         },
         {
-          "id": "p5",
-          "text": "When people say \"the world is your oyster,\" the line comes from a comic scene where a proud man promises to cut the world open with his sword—not simply enjoy endless opportunity and hidden pearls.",
-          "zh": "當人們說「世界是你的牡蠣（世界任你闖蕩）」時，這句台詞其實出自一場喜劇場景，劇中一名自負男子發誓要用劍劈開世界——而不只是單純享受無盡機會與藏於其中的珍珠。",
-          "syntax": "[When 時間子句] + 主句 + [where 關係副詞子句修飾 scene] + 破折號對比",
-          "audio": "sail-listening/audio/G1-L01/p5.mp3"
+          "key": "B",
+          "text": "因為要準備考試，婉拒了這次邀請"
         },
         {
-          "id": "p6",
-          "text": "In the same way, \"wear your heart on your sleeve\" first painted a dark image of a false friend warning that open feelings invite a daw to peck at them.",
-          "zh": "同樣地，「把心戴在袖子上（表露真情）」最初描繪的是一個陰暗意象：虛偽的友人警告，公開展露情感會引來寒鴉啄食。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p6.mp3"
+          "key": "C",
+          "text": "決定提早考完試再去參加"
         },
         {
-          "id": "p7",
-          "text": "Even \"addiction,\" which now refers to harmful drugs or alcohol habits, was used by a bishop simply for a strong taste, while witches and kings gave rich entertainment to every audience.",
-          "zh": "就連如今意指毒品或酒精有害習慣的「addiction（成癮）」，原本也只是被一位主教用來形容強烈嗜好；而巫婆與國王則為各類觀眾帶來豐富娛樂。",
-          "syntax": "主詞 Even \"addiction\" (, which 非限定關代補充) + 被動動詞 was used..., while 對比子句",
-          "audio": "sail-listening/audio/G1-L01/p7.mp3"
+          "key": "D",
+          "text": "建議把電影之夜改到下週"
         }
       ],
-      [
+      "answer": "B",
+      "stanceNote": "先禮貌說 I'd love to，接著用 but 轉折說 turn you down（拒絕你），這就是典型委婉拒絕。",
+      "phraseNote": "turn sb down（拒絕某人）",
+      "tip": "聽力遇到 but 後面的句子才是真正決定！"
+    },
+    {
+      "id": "m03",
+      "targetWord": "strictly",
+      "sentence": "Please remember that the third floor of the library is strictly for quiet self-study.",
+      "sentenceZh": "請記得，圖書館三樓完全只供安靜自習使用。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m03.mp3",
+      "prompt": "說話者對圖書館三樓的使用規定是什麼立場？",
+      "options": [
         {
-          "id": "p8",
-          "text": "Why did these particular lines spread so widely while other writers' poems quietly faded?",
-          "zh": "為什麼這些特定的台詞流傳如此廣泛，而其他作家的詩作卻悄悄淡出？",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p8.mp3"
+          "key": "A",
+          "text": "允許大家在三樓小聲討論分組報告"
         },
         {
-          "id": "p9",
-          "text": "Shakespeare had a rare gift for turning ordinary objects into sharp pictures that stayed easily within a listener's mind.",
-          "zh": "莎士比亞擁有一種罕見的天賦，能把平凡事物化為鮮明畫面，輕易留在聽眾心中。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p9.mp3"
+          "key": "B",
+          "text": "嚴格限定三樓只能安靜自習，不可交談"
         },
         {
-          "id": "p10",
-          "text": "Over time, speakers came to reshape his words to fit their own daily universe—borrowing bright oyster images for student cards, or using sharp style when they turn a friend down.",
-          "zh": "隨著時間推移，使用者逐漸重塑他的詞語以契合日常生活世界——借用亮眼的牡蠣意象寫在給學生的卡片上，或在拒絕朋友時運用鮮明的風格。",
-          "syntax": "came to reshape... + 破折號後並列兩組分詞舉例 (borrowing... or using...)",
-          "audio": "sail-listening/audio/G1-L01/p10.mp3"
+          "key": "C",
+          "text": "三樓今天正在整修，不對外開放"
         },
         {
-          "id": "p11",
-          "text": "Living language never stays frozen; it grows whenever people pick up a bright phrase and give it fresh meaning.",
-          "zh": "活生生的語言從不停滯不前；每當人們拾起一句鮮明用語並賦予它新意時，語言便隨之成長。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p11.mp3"
+          "key": "D",
+          "text": "只有老師才能進入三樓閱讀"
         }
       ],
-      [
+      "answer": "B",
+      "stanceNote": "strictly for quiet self-study 語氣明確、沒有例外空間。",
+      "phraseNote": "strictly for ...（嚴格／完全限定給……）",
+      "tip": "聽到 strictly 就要立刻聯想「毫無例外、只能這樣」。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "hardly",
+      "sentence": "Ben hardly helped with the drama poster, yet he acted like he did all the work.",
+      "sentenceZh": "Ben 幾乎沒幫忙做戲劇海報，卻表現得好像全都是他做的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m04.mp3",
+      "prompt": "說話者對這位同學的態度與立場是什麼？",
+      "options": [
         {
-          "id": "p12",
-          "text": "While scholars still debate whether Shakespeare invented every term himself or simply caught lively street talk on paper, his lasting power is clear.",
-          "zh": "雖然學者至今仍爭論莎士比亞究竟是親自創造了每個詞彙，抑或只是把活潑的街頭口語記錄在紙上，但他歷久彌新的影響力無庸置疑。",
-          "syntax": "[While 讓步子句 + whether A or B 名詞子句] + 主句 his lasting power is clear",
-          "audio": "sail-listening/audio/G1-L01/p12.mp3"
+          "key": "A",
+          "text": "稱讚他非常努力完成了整張海報"
         },
         {
-          "id": "p13",
-          "text": "What begins as a spoken line in a wooden theater can travel across ages and still shape how millions express hope, anger, and love.",
-          "zh": "起初只是木造劇院裡的一句台詞，卻能穿越時代，至今仍塑造著數百萬人表達希望、憤怒與愛的方式。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p13.mp3"
+          "key": "B",
+          "text": "對他幾乎沒出力卻愛攬功感到不滿"
         },
         {
-          "id": "p14",
-          "text": "Exploring the roots of everyday sayings is not just a study of old books, but a window into how human speech adapts and breathes.",
-          "zh": "探索日常用語的根源不只是鑽研古書，更是一扇看見人類語言如何適應與呼吸的窗。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p14.mp3"
+          "key": "C",
+          "text": "感謝他幫大家買了海報材料"
         },
         {
-          "id": "p15",
-          "text": "Next time you hear a catchy phrase, you may be echoing a voice still in style after four hundred years.",
-          "zh": "下次當你聽到一句朗朗上口的說法時，你或許正呼應著一個四百年後依然時髦的聲音。",
-          "syntax": "",
-          "audio": "sail-listening/audio/G1-L01/p15.mp3"
+          "key": "D",
+          "text": "擔心他做海報太累需要休息"
         }
-      ]
-    ]
-  }
+      ],
+      "answer": "B",
+      "stanceNote": "hardly（幾乎不）加上轉折詞 yet（卻），明顯帶有抱怨與不以為然的語氣。",
+      "phraseNote": "hardly（幾乎不，否定副詞）",
+      "tip": "最容易誤聽的字：hardly 不是「很努力（hard）」，而是「幾乎沒有」！"
+    },
+    {
+      "id": "m05",
+      "targetWord": "wear one's heart on one's sleeve",
+      "sentence": "Mia always wears her heart on her sleeve, so you can tell right away when she is upset.",
+      "sentenceZh": "Mia 總是把情感表露無遺，所以她難過時你一眼就看得出來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m05.mp3",
+      "prompt": "這句話主要在形容這位女生是怎樣性格的人？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她很愛買袖子上有愛心圖案的衣服"
+        },
+        {
+          "key": "B",
+          "text": "她情緒藏不住，開心或難過都全寫在臉上"
+        },
+        {
+          "key": "C",
+          "text": "她非常神秘，從不讓別人知道她的心事"
+        },
+        {
+          "key": "D",
+          "text": "她喜歡在難過時自己一個人待著"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "後半句 so you can tell right away when she is upset 直接印證慣用語的意思。",
+      "phraseNote": "wear one's heart on one's sleeve（把情感表露無遺）",
+      "tip": "遇到不熟的慣用語時，緊抓後面 so 引導的結果子句就能聽懂！"
+    },
+    {
+      "id": "m06",
+      "targetWord": "bitter",
+      "sentence": "The mountain wind has turned really bitter; we should have started our hike two hours earlier.",
+      "sentenceZh": "山風變得非常刺骨寒冷；我們早該提早兩小時開始爬山的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m06.mp3",
+      "prompt": "說話者現在對這趟爬山的感覺與想法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得天氣太冷了，有點後悔沒早點出發"
+        },
+        {
+          "key": "B",
+          "text": "覺得天氣變暖和了，很適合繼續慢慢走"
+        },
+        {
+          "key": "C",
+          "text": "覺得帶來的咖啡太苦，不想再喝了"
+        },
+        {
+          "key": "D",
+          "text": "很高興他們比預定時間早兩小時出發"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "turned really bitter（變得刺骨）加上 should have started（早該……卻沒做）表達後悔。",
+      "phraseNote": "should have + p.p.（當時早該……卻沒有）",
+      "tip": "bitter 形容天氣是「刺骨寒冷」，不是「咖啡很苦」喔！"
+    },
+    {
+      "id": "m07",
+      "targetWord": "no longer",
+      "sentence": "Since the new online store opened, locals can no longer visit the old market after Friday.",
+      "sentenceZh": "自從新網路商店開張後，當地人週五過後就再也不能逛那間老市集了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m07.mp3",
+      "prompt": "關於這間老市集，聽完這句話能確定什麼事實？",
+      "options": [
+        {
+          "key": "A",
+          "text": "老市集從下週一開始會延長營業時間"
+        },
+        {
+          "key": "B",
+          "text": "週五結束後，老市集就無法再去逛了"
+        },
+        {
+          "key": "C",
+          "text": "網路商店與老市集每週五一起特價"
+        },
+        {
+          "key": "D",
+          "text": "當地人只喜歡在週五晚上逛網路商店"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "can no longer visit ... after Friday 明確指出週五之後就關閉不能去了。",
+      "phraseNote": "no longer（不再……）",
+      "tip": "考題常把 no longer 換句話說成「關閉、無法再去」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "play it safe",
+      "sentence": "The sky looks dark and heavy, so let's play it safe and move the performance indoors.",
+      "sentenceZh": "天空看起來烏雲密布，所以為了安全起見，我們把表演移到室內吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m08.mp3",
+      "prompt": "說話者提出這項建議的出發點是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "想趁下雨前趕快在戶外玩遊戲"
+        },
+        {
+          "key": "B",
+          "text": "擔心可能會下雨，決定保守一點改去室內"
+        },
+        {
+          "key": "C",
+          "text": "覺得室內燈光太暗，希望改到戶外演"
+        },
+        {
+          "key": "D",
+          "text": "打算直接取消今天的演出"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "play it safe（安全起見）搭配 move ... indoors，代表提早避開淋雨風險。",
+      "phraseNote": "play it safe（安全起見；不冒險）",
+      "tip": "聽到 play it safe 不要字面想成「玩遊戲」，意思是「穩妥行事、不要冒險」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "break the ice",
+      "sentence": "Our English teacher started with a funny two-minute game to help new classmates break the ice.",
+      "sentenceZh": "我們的英文老師先用一個兩分鐘的搞笑小遊戲，幫新同學打破僵局。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m09.mp3",
+      "prompt": "老師一開始玩小遊戲的目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "教大家怎麼在冬天安全鑿開冰塊"
+        },
+        {
+          "key": "B",
+          "text": "讓剛認識的同學放鬆自在、不再尷尬"
+        },
+        {
+          "key": "C",
+          "text": "測驗新同學的英文單字背了多少"
+        },
+        {
+          "key": "D",
+          "text": "消耗多餘的上課時間以免提早下課"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "針對 new classmates（新同學）用小遊戲 break the ice，就是為了暖場、拉近距離。",
+      "phraseNote": "break the ice（打破僵局；暖場）",
+      "tip": "這個片語在人物剛見面、派對、開學第一天情境最常考！"
+    },
+    {
+      "id": "m10",
+      "targetWord": "refer to",
+      "sentence": "Four hundred years ago, the word addiction simply referred to a strong interest, not a dangerous habit.",
+      "sentenceZh": "四百年前，addiction 這個字單純指強烈的興趣，而不是危險的習慣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m10.mp3",
+      "prompt": "這句話主要想向聽眾傳達什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "四百年前的人比現代人更容易沉迷於危險習慣"
+        },
+        {
+          "key": "B",
+          "text": "這個字過去的意思其實很單純，和今天不太一樣"
+        },
+        {
+          "key": "C",
+          "text": "四百年來這個字的意思從來沒有改變過"
+        },
+        {
+          "key": "D",
+          "text": "現代人不應該對任何事情產生強烈興趣"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "透過 Four hundred years ago + simply ... not ... 對比古今詞義變化。",
+      "phraseNote": "refer to（意指……）",
+      "tip": "聽到 not 後面的對比項目，就能瞬間抓準說話者的立場。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "the world is your oyster",
+      "sentence": "You worked hard for three years—now you've graduated, and the world is your oyster!",
+      "sentenceZh": "你努力了三年——現在畢業了，整個世界任你闖蕩！",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m11.mp3",
+      "prompt": "說話者講這句話時的語氣與用意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鼓勵對方畢業後充滿無限機會，勇敢追夢"
+        },
+        {
+          "key": "B",
+          "text": "提醒對方畢業後要趕快去海邊打工"
+        },
+        {
+          "key": "C",
+          "text": "警告對方出社會後會遇到很多困難"
+        },
+        {
+          "key": "D",
+          "text": "稱讚對方煮的牡蠣料理非常好吃"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "在畢業情境說 the world is your oyster，是非常正向的祝福與鼓舞。",
+      "phraseNote": "the world is your oyster（世界任你闖蕩、前途充滿機會）",
+      "tip": "切記不要被 oyster（牡蠣）的字面意思騙去選海鮮！"
+    },
+    {
+      "id": "m12",
+      "targetWord": "in return",
+      "sentence": "Leo drove me to the station in the pouring rain, so I want to treat him to dinner in return.",
+      "sentenceZh": "Leo 在傾盆大雨中開車載我去車站，所以我想請他吃頓晚餐作為回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m12.mp3",
+      "prompt": "說話者為什麼想請這位朋友吃晚餐？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為對方忘記帶錢包沒錢吃飯"
+        },
+        {
+          "key": "B",
+          "text": "想報答對方大雨中載他去車站的幫忙"
+        },
+        {
+          "key": "C",
+          "text": "為了慶祝對方買了新車"
+        },
+        {
+          "key": "D",
+          "text": "因為他把對方的雨傘弄丟了要道歉"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "前半句交代受人幫助，後半句 so ... in return 表達「投桃報李、感謝回報」。",
+      "phraseNote": "in return（作為回報；回禮）",
+      "tip": "in return 幾乎總是和「感謝、報答對方先前的幫忙」綁在一起考。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "barely",
+      "sentence": "We barely made it to our seats before the stage lights went dark.",
+      "sentenceZh": "舞臺燈暗下來之前，我們才勉強趕上坐到座位。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m13.mp3",
+      "prompt": "這句話描繪他們進場時的情況是如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他們提早了半小時悠閒地找到座位"
+        },
+        {
+          "key": "B",
+          "text": "他們差一點就遲到了，在最後一刻才坐下"
+        },
+        {
+          "key": "C",
+          "text": "他們太晚到了，被工作人員擋在門外"
+        },
+        {
+          "key": "D",
+          "text": "他們在黑暗中完全找不到自己的座位"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "barely made it（勉強趕上）代表驚險在最後一刻成功，並不是沒趕上。",
+      "phraseNote": "barely make it（勉強趕上／差點來不及）",
+      "tip": "區分 barely made it（勉強趕上，有成功）vs didn't make it（沒趕上）。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "debate",
+      "sentence": "While scholars still debate whether he invented every phrase, no one doubts his lasting influence.",
+      "sentenceZh": "雖然學者至今仍在爭論他是否自創了每個片語，但沒人懷疑他長遠的影響力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m14.mp3",
+      "prompt": "說話者對這位作家的最終評價立場是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為他其實沒有寫過任何有名的句子"
+        },
+        {
+          "key": "B",
+          "text": "認為不管詞彙是不是全由他原創，他的影響力都無庸置疑"
+        },
+        {
+          "key": "C",
+          "text": "認為學者已經停止討論他的作品了"
+        },
+        {
+          "key": "D",
+          "text": "認為他的影響力在現代已經完全消失"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "While（雖然）後面是讓步背景，逗號後的 no one doubts（沒人懷疑）才是作者真正立場！",
+      "phraseNote": "While A, B（雖然 A，但更重要的是 B）",
+      "tip": "聽到 While 開頭的句子，答案十之八九藏在後半句！"
+    },
+    {
+      "id": "m15",
+      "targetWord": "stand out",
+      "sentence": "With so many dark posters on the hallway wall, your bright blue design really stands out.",
+      "sentenceZh": "走廊牆上貼了這麼多深色海報，你這張亮藍色設計真的非常搶眼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m15.mp3",
+      "prompt": "說話者對對方的海報設計抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議對方把海報改成深色比較統一"
+        },
+        {
+          "key": "B",
+          "text": "稱讚對方的海報配色很醒目、一眼就能看到"
+        },
+        {
+          "key": "C",
+          "text": "認為海報貼得太外面容易掉下來"
+        },
+        {
+          "key": "D",
+          "text": "覺得走廊牆壁已經沒有空間再貼海報了"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "對比其他 dark posters，稱讚亮藍色設計 stands out（脫穎而出、很顯眼）。",
+      "phraseNote": "stand out（顯眼；脫穎而出）",
+      "tip": "別把 stand out 字面翻成「站在外面」喔！"
+    },
+    {
+      "id": "m16",
+      "targetWord": "familiar",
+      "sentence": "Only a few people support this new policy because most citizens aren't familiar with it yet.",
+      "sentenceZh": "只有少數人支持這項新政策，因為多數市民對它還不熟悉。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m16.mp3",
+      "prompt": "根據這句話，新政策目前支持度不高的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為大家非常了解它，而且強烈反對"
+        },
+        {
+          "key": "B",
+          "text": "因為多數民眾對這項政策還不夠認識"
+        },
+        {
+          "key": "C",
+          "text": "因為政府已經決定下個月取消這項政策"
+        },
+        {
+          "key": "D",
+          "text": "因為這項政策只針對少數家庭實施"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "because 後面直接交代原因：most citizens aren't familiar with it yet（還不熟）。",
+      "phraseNote": "be familiar with（熟悉……）",
+      "tip": "聽到 because 就要豎起耳朵，因果題的答案就在它後面！"
+    },
+    {
+      "id": "m17",
+      "targetWord": "opportunity",
+      "sentence": "Saturday's concert is completely sold out, so Sunday afternoon is your last opportunity to go.",
+      "sentenceZh": "週六的演唱會已經完全售罄，所以週日下午是你最後的機會了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m17.mp3",
+      "prompt": "說話者在提醒對方什麼訊息？",
+      "options": [
+        {
+          "key": "A",
+          "text": "週六下午還有最後幾張票可以搶"
+        },
+        {
+          "key": "B",
+          "text": "想去聽的話只能買週日下午場，且要把握機會"
+        },
+        {
+          "key": "C",
+          "text": "週六跟週日兩場演唱會都已經賣光了"
+        },
+        {
+          "key": "D",
+          "text": "演唱會因為售票不佳改期到週日"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "先排除週六（sold out），再指出週日下午是 last opportunity（最後機會）。",
+      "phraseNote": "sold out（售罄）；last opportunity（最後機會）",
+      "tip": "時間／場次題最愛考「先說一個已經不行，再說另一個還可以」。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "reshape",
+      "sentence": "Living language never stays frozen; people reshape old phrases to fit modern life.",
+      "sentenceZh": "活生生的語言從不停滯；人們會重塑舊片語來貼合現代生活。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m18.mp3",
+      "prompt": "說話者認為語言具有什麼特質？",
+      "options": [
+        {
+          "key": "A",
+          "text": "語言規則一經寫進書本就永遠不該改變"
+        },
+        {
+          "key": "B",
+          "text": "語言是有生命力的，會隨時代不斷演變翻新"
+        },
+        {
+          "key": "C",
+          "text": "現代人應該徹底忘記古老的英文片語"
+        },
+        {
+          "key": "D",
+          "text": "在寒冷地區語言的變化速度會特別慢"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "never stays frozen + reshape to fit modern life 都在強調語言是活的、會演變。",
+      "phraseNote": "stay frozen（停滯不動）；reshape（重塑）",
+      "tip": "不要被 frozen 字面聯想到寒冷天氣，這裡是比喻「僵化不變」。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "keep in mind",
+      "sentence": "Keep in mind that hearing a word ten times beats staring at a word list in silence.",
+      "sentenceZh": "請記住，把一個字聽上十遍，勝過安靜盯著單字表看。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/m19.mp3",
+      "prompt": "說話者最推薦哪一種學英文單字的方法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "安靜坐著反覆盯看單字表拼字"
+        },
+        {
+          "key": "B",
+          "text": "多用耳朵反覆聽單字的聲音來記憶"
+        },
+        {
+          "key": "C",
+          "text": "一次只要聽一遍就夠了，不用聽十遍"
+        },
+        {
+          "key": "D",
+          "text": "完全不要背單字，直接猜文章就好"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "A beats B 表示「A 勝過 B」，因此說話者推崇的是「多聽聲音」。",
+      "phraseNote": "Keep in mind that ...（請牢記……）；A beats B（A 勝過 B）",
+      "tip": "動詞 beat 在口語裡常表示「勝過、比……好得多」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "still in style",
+      "sentence": "Even after four hundred years, Shakespeare's sharp sayings are still in style across the world.",
+      "sentenceZh": "即使過了四百年，莎士比亞精妙的俗語在世界各地依然不過時。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/m20.mp3",
+      "prompt": "說話者想表達的核心意思是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "莎士比亞的用語歷經數百年至今仍廣為流行"
+        },
+        {
+          "key": "B",
+          "text": "現代人只喜歡穿著四百年前風格的衣服"
+        },
+        {
+          "key": "C",
+          "text": "這些俗語目前只在英國少數地區還有人用"
+        },
+        {
+          "key": "D",
+          "text": "四百年後的語句已經徹底過時沒人懂了"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "still in style（依然流行、不過時）搭配 across the world 強調持久魅力。",
+      "phraseNote": "still in style（依然流行；不過時）",
+      "tip": "in style 除了衣服時尚，也常形容說法、概念「依然時髦受歡迎」。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Don't you think Mia should be credited with organizing the class play?",
+      "stemZh": "你不覺得籌辦班級戲劇應該歸功於 Mia 嗎？",
+      "stemAudio": "sail-listening/audio/G1-L01/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, she paid for the tickets with her credit card.",
+          "zh": "是的，她用信用卡付了門票錢。",
+          "audio": "sail-listening/audio/G1-L01/r01_a.mp3",
+          "trap": "同字陷阱：聽到 credited 就反射掉進 credit card！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, she worked late every single day to plan it.",
+          "zh": "對啊，她每天都留到很晚籌劃。",
+          "audio": "sail-listening/audio/G1-L01/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't seen the play yet.",
+          "zh": "還沒，我還沒看過那齣戲。",
+          "audio": "sail-listening/audio/G1-L01/r01_c.mp3",
+          "trap": "答非所問：只抓到 play，沒回應功勞歸屬。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can return the book next Friday.",
+          "zh": "沒問題，你下週五再還書就好。",
+          "audio": "sail-listening/audio/G1-L01/r01_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "be credited with organizing ↔ worked late every single day to plan it",
+      "explanation": "be credited with 表「功勞歸於」，(B) 回應「她每天留很晚籌劃」最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did you turn down Ben's invitation to the movie?",
+      "stemZh": "你為什麼拒絕 Ben 去看電影的邀請？",
+      "stemAudio": "sail-listening/audio/G1-L01/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the theater sound was turned way too loud.",
+          "zh": "因為戲院的聲音開得太吵了。",
+          "audio": "sail-listening/audio/G1-L01/r02_a.mp3",
+          "trap": "一詞多義陷阱：把 turn down（拒絕）誤當成調低音量！"
+        },
+        {
+          "key": "B",
+          "text": "I turned left at the corner near the library.",
+          "zh": "我在圖書館附近的轉角向左轉。",
+          "audio": "sail-listening/audio/G1-L01/r02_b.mp3",
+          "trap": "同字陷阱：聽到 turn 聯想轉彎。"
+        },
+        {
+          "key": "C",
+          "text": "I have to study for tomorrow's math quiz instead.",
+          "zh": "我得改唸書準備明天的數學小考。",
+          "audio": "sail-listening/audio/G1-L01/r02_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I really enjoyed watching it with him.",
+          "zh": "對啊，我跟他一起看得很開心。",
+          "audio": "sail-listening/audio/G1-L01/r02_d.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且語意相反。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why did you turn down（為何拒絕）↔ I have to study ... instead",
+      "explanation": "turn down an invitation 是「拒絕邀請」，回答 Why 必須說明不去的原因，選 (C)。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "The school library says the third floor is strictly for quiet study.",
+      "stemZh": "學校圖書館規定三樓完全只供安靜自習用。",
+      "stemAudio": "sail-listening/audio/G1-L01/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Great! Then let's practice our loud group speech there.",
+          "zh": "太棒了！那我們去那裡大聲練小組演講吧。",
+          "audio": "sail-listening/audio/G1-L01/r03_a.mp3",
+          "trap": "語意相反：沒聽懂 strictly for quiet study。"
+        },
+        {
+          "key": "B",
+          "text": "Got it. We should go to the courtyard to discuss our project.",
+          "zh": "了解，那我們改去中庭討論報告吧。",
+          "audio": "sail-listening/audio/G1-L01/r03_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Really? I didn't know the street was closed today.",
+          "zh": "真的嗎？我不知道這條街今天封路。",
+          "audio": "sail-listening/audio/G1-L01/r03_c.mp3",
+          "trap": "近音陷阱：把 strictly 誤聽成 street！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the floor looks much cleaner than yesterday.",
+          "zh": "對啊，地板看起來比昨天乾淨多了。",
+          "audio": "sail-listening/audio/G1-L01/r03_d.mp3",
+          "trap": "字面陷阱：聽到 floor 聯想地板乾淨。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "strictly for quiet study ↔ go to the courtyard to discuss",
+      "explanation": "三樓只能安靜自習，不能討論報告，因此回答改去中庭 (B) 最合理。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "I want to switch my major and become a historian.",
+      "stemZh": "我想轉系，將來成為一位歷史學家。",
+      "stemAudio": "sail-listening/audio/G1-L01/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nice! I want to study computer science, too.",
+          "zh": "太棒了！我也想念資訊工程。",
+          "audio": "sail-listening/audio/G1-L01/r04_a.mp3",
+          "trap": "答非所問：沒聽懂 historian。"
+        },
+        {
+          "key": "B",
+          "text": "It's really cool to study people and events from the past.",
+          "zh": "研究過去的人物與事件真的很酷耶。",
+          "audio": "sail-listening/audio/G1-L01/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Wow, I didn't know you loved painting animals.",
+          "zh": "哇，我不知道你喜歡畫動物。",
+          "audio": "sail-listening/audio/G1-L01/r04_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's read that science story tonight.",
+          "zh": "好啊，我們今晚來讀那個科幻故事吧。",
+          "audio": "sail-listening/audio/G1-L01/r04_d.mp3",
+          "trap": "近音陷阱：聽到 historian 誤抓 story。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "become a historian ↔ study people and events from the past",
+      "explanation": "historian（歷史學家）換句話說就是研究過去的人事物，故選 (B)。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Only a few students support this new club policy right now.",
+      "stemZh": "目前只有少數學生支持這項新的社團規定。",
+      "stemAudio": "sail-listening/audio/G1-L01/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Right, I heard almost everyone voted for it.",
+          "zh": "對啊，我聽說幾乎每個人都投贊成票。",
+          "audio": "sail-listening/audio/G1-L01/r05_a.mp3",
+          "trap": "語意相反：漏聽 Only a few！"
+        },
+        {
+          "key": "B",
+          "text": "Maybe most people just aren't familiar with it yet.",
+          "zh": "也許大家只是對它還不夠熟悉而已。",
+          "audio": "sail-listening/audio/G1-L01/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the police officer arrived five minutes ago.",
+          "zh": "是的，警察五分鐘前就到了。",
+          "audio": "sail-listening/audio/G1-L01/r05_c.mp3",
+          "trap": "近音陷阱：把 policy（政策）誤聽成 police（警察）！"
+        },
+        {
+          "key": "D",
+          "text": "No, I don't know where the birthday party is.",
+          "zh": "不，我不知道生日派對在哪。",
+          "audio": "sail-listening/audio/G1-L01/r05_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Only a few support ↔ most people aren't familiar with it yet",
+      "explanation": "針對「支持的人很少」，推測「也許大家還不熟」(B) 最合乎對話邏輯。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "How can I break the ice with my new teammates today?",
+      "stemZh": "我今天該怎麼跟新隊友打破僵局呢？",
+      "stemAudio": "sail-listening/audio/G1-L01/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Just use a warm towel to melt the ice faster.",
+          "zh": "用熱毛巾就能讓冰塊融得比較快。",
+          "audio": "sail-listening/audio/G1-L01/r06_a.mp3",
+          "trap": "字面陷阱：把 break the ice 當成真的敲冰塊！"
+        },
+        {
+          "key": "B",
+          "text": "Ask them about their favorite music or weekend hobbies.",
+          "zh": "聊聊他們喜歡的音樂或週末興趣吧。",
+          "audio": "sail-listening/audio/G1-L01/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Be careful not to break the glass on the table.",
+          "zh": "小心別把桌上的玻璃杯打破了。",
+          "audio": "sail-listening/audio/G1-L01/r06_c.mp3",
+          "trap": "同字陷阱：抓到 break。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the ice cream shop opens at noon.",
+          "zh": "對啊，冰淇淋店中午十二點開門。",
+          "audio": "sail-listening/audio/G1-L01/r06_d.mp3",
+          "trap": "同字陷阱：抓到 ice。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "break the ice with new teammates ↔ Ask them about favorite music or hobbies",
+      "explanation": "break the ice 是「暖場、讓氣氛熱絡」，(B) 建議聊音樂與興趣最對題。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Look! You got some tomato sauce on your white sleeve.",
+      "stemZh": "你看！你的白袖子上沾到一點番茄醬了。",
+      "stemAudio": "sail-listening/audio/G1-L01/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oh no! Let me wash it off in the restroom right away.",
+          "zh": "天啊！我馬上進洗手間洗掉。",
+          "audio": "sail-listening/audio/G1-L01/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Thanks, I actually slept really well last night.",
+          "zh": "謝謝，我昨晚其實睡得非常好。",
+          "audio": "sail-listening/audio/G1-L01/r07_b.mp3",
+          "trap": "近音陷阱：把 sleeve（袖子）誤聽成 sleep！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the green leaves look beautiful in autumn.",
+          "zh": "對啊，綠葉在秋天看起來真美。",
+          "audio": "sail-listening/audio/G1-L01/r07_c.mp3",
+          "trap": "近音陷阱：把 sleeve 誤聽成 leaves！"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll buy two more bottles of juice.",
+          "zh": "好啊，我會再多買兩瓶果汁。",
+          "audio": "sail-listening/audio/G1-L01/r07_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "tomato sauce on your white sleeve ↔ wash it off in the restroom",
+      "explanation": "對方提醒袖子沾到醬，立刻回應要去洗掉 (A) 最自然。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Do you know the origin of the saying 'the world is your oyster'?",
+      "stemZh": "你知道「世界任你闖蕩」這句俗語的由來嗎？",
+      "stemAudio": "sail-listening/audio/G1-L01/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I prefer orange juice over apple juice.",
+          "zh": "對，比起蘋果汁我更喜歡柳橙汁。",
+          "audio": "sail-listening/audio/G1-L01/r08_a.mp3",
+          "trap": "近音陷阱：把 origin 誤聽成 orange！"
+        },
+        {
+          "key": "B",
+          "text": "Yeah, it actually first appeared in a Shakespeare play.",
+          "zh": "知道喔，它其實最早出現在莎士比亞的劇本裡。",
+          "audio": "sail-listening/audio/G1-L01/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I never eat seafood at night.",
+          "zh": "不，我晚上從來不吃海鮮。",
+          "audio": "sail-listening/audio/G1-L01/r08_c.mp3",
+          "trap": "字面陷阱：抓到 oyster 誤聯想海鮮！"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the world map is hanging in Room 202.",
+          "zh": "當然，世界地圖掛在 202 教室。",
+          "audio": "sail-listening/audio/G1-L01/r08_d.mp3",
+          "trap": "同字陷阱：只抓到 world。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "origin of the saying ↔ first appeared in a Shakespeare play",
+      "explanation": "問俗語的「由來（origin）」，回答它最早出自哪裡 (B) 最精準。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "The weather outside has turned really bitter this afternoon.",
+      "stemZh": "今天下午外面的天氣變得非常刺骨寒冷。",
+      "stemAudio": "sail-listening/audio/G1-L01/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Then you should add some sugar to your coffee.",
+          "zh": "那你應該在咖啡裡加點糖。",
+          "audio": "sail-listening/audio/G1-L01/r09_a.mp3",
+          "trap": "一詞多義陷阱：把形容天氣的 bitter 誤當成「苦味」！"
+        },
+        {
+          "key": "B",
+          "text": "That's great! I'm glad it's getting better now.",
+          "zh": "太好了！真高興天氣變好了。",
+          "audio": "sail-listening/audio/G1-L01/r09_b.mp3",
+          "trap": "近音陷阱：把 bitter 誤聽成 better！"
+        },
+        {
+          "key": "C",
+          "text": "Good thing I brought my thick winter coat today.",
+          "zh": "還好我今天有帶厚冬衣出門。",
+          "audio": "sail-listening/audio/G1-L01/r09_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the butter is still in the fridge.",
+          "zh": "是的，奶油還在冰箱裡。",
+          "audio": "sail-listening/audio/G1-L01/r09_d.mp3",
+          "trap": "近音陷阱：把 bitter 誤聽成 butter！"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "weather turned really bitter ↔ brought my thick winter coat",
+      "explanation": "天氣變得刺骨寒冷（bitter），回應「還好帶了厚外套」(C) 最合理。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Is the school bookstore still open after six o'clock?",
+      "stemZh": "學校書店六點以後還有營業嗎？",
+      "stemAudio": "sail-listening/audio/G1-L01/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, it is no longer open after five thirty this month.",
+          "zh": "沒有喔，這個月起五點半後就不再營業了。",
+          "audio": "sail-listening/audio/G1-L01/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the books are much longer than last year.",
+          "zh": "是的，今年的書比去年厚多了。",
+          "audio": "sail-listening/audio/G1-L01/r10_b.mp3",
+          "trap": "同字陷阱：把 no longer 混成 longer！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I read six chapters yesterday evening.",
+          "zh": "當然，我昨晚讀了六個章節。",
+          "audio": "sail-listening/audio/G1-L01/r10_c.mp3",
+          "trap": "答非所問：抓到 six。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't bought my lunch yet.",
+          "zh": "還沒，我還沒買午餐。",
+          "audio": "sail-listening/audio/G1-L01/r10_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "still open after six ↔ no longer open after five thirty",
+      "explanation": "詢問六點後是否營業，(A) 明確告知五點半後就不再營業（no longer open）。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Did the audience enjoy your drama club's performance last night?",
+      "stemZh": "昨晚觀眾喜歡你們戲劇社的演出嗎？",
+      "stemAudio": "sail-listening/audio/G1-L01/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the author signed fifty books after class.",
+          "zh": "是的，作者下課後簽了五十本書。",
+          "audio": "sail-listening/audio/G1-L01/r11_a.mp3",
+          "trap": "近音陷阱：把 audience 誤聽成 author！"
+        },
+        {
+          "key": "B",
+          "text": "They loved it! Everyone stood up and clapped at the end.",
+          "zh": "他們超喜歡的！最後全部起立鼓掌。",
+          "audio": "sail-listening/audio/G1-L01/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the office was closed on Saturday night.",
+          "zh": "沒有，辦公室週六晚上關門了。",
+          "audio": "sail-listening/audio/G1-L01/r11_c.mp3",
+          "trap": "近音陷阱：把 audience 誤聽成 office。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's watch a movie tomorrow afternoon.",
+          "zh": "好啊，我們明天下午去看電影吧。",
+          "audio": "sail-listening/audio/G1-L01/r11_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Did the audience enjoy ↔ They loved it! Everyone stood up and clapped",
+      "explanation": "回應觀眾（audience）的反應，(B) 說大家起立鼓掌最貼切。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Thank you so much for lending me your umbrella yesterday!",
+      "stemZh": "昨天真的非常謝謝你借我雨傘！",
+      "stemAudio": "sail-listening/audio/G1-L01/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No problem! You don't have to give me anything in return.",
+          "zh": "別客氣！你不用特別回禮啦。",
+          "audio": "sail-listening/audio/G1-L01/r12_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, please turn right at the next traffic light.",
+          "zh": "好的，請在下個紅綠燈右轉。",
+          "audio": "sail-listening/audio/G1-L01/r12_b.mp3",
+          "trap": "近音陷阱：把 return 混成 turn right。"
+        },
+        {
+          "key": "C",
+          "text": "No, it didn't rain at all this morning.",
+          "zh": "沒有，今天早上完全沒下雨。",
+          "audio": "sail-listening/audio/G1-L01/r12_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I lost my yellow umbrella on the bus.",
+          "zh": "當然，我在公車上弄丟了黃雨傘。",
+          "audio": "sail-listening/audio/G1-L01/r12_d.mp3",
+          "trap": "語意不合。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Thank you for lending ↔ No problem! You don't have to give anything in return",
+      "explanation": "對感謝最自然的禮貌回應就是「別客氣、不用回禮」(A)。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Which poster catches your eye first on this wall?",
+      "stemZh": "這面牆上哪一張海報最先吸引你的目光？",
+      "stemAudio": "sail-listening/audio/G1-L01/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The red one—its big white letters really stand out.",
+          "zh": "紅色那張——上面的白色大字真的很顯眼。",
+          "audio": "sail-listening/audio/G1-L01/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Please stand outside until the bell rings.",
+          "zh": "請先站在外面直到打鐘。",
+          "audio": "sail-listening/audio/G1-L01/r13_b.mp3",
+          "trap": "字面陷阱：把 stand out 誤當成 stand outside！"
+        },
+        {
+          "key": "C",
+          "text": "My eyes feel a little tired after reading.",
+          "zh": "看書之後我的眼睛有點累。",
+          "audio": "sail-listening/audio/G1-L01/r13_c.mp3",
+          "trap": "同字陷阱：只抓到 eye。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't post any photos online.",
+          "zh": "不，我沒有在網路上貼任何照片。",
+          "audio": "sail-listening/audio/G1-L01/r13_d.mp3",
+          "trap": "近音陷阱：把 poster 混成 post。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "catches your eye first ↔ big white letters really stand out",
+      "explanation": "catches your eye（吸引目光）與 stand out（顯眼突出）完美同義呼應，選 (A)。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Should we leave now, or wait another fifteen minutes for the bus?",
+      "stemZh": "我們應該現在出發，還是再等十五分鐘搭下一班公車？",
+      "stemAudio": "sail-listening/audio/G1-L01/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let's play it safe and leave right now so we won't be late.",
+          "zh": "為了安全起見現在就走吧，這樣才不會遲到。",
+          "audio": "sail-listening/audio/G1-L01/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I really enjoy playing basketball after school.",
+          "zh": "對啊，我放學後很喜歡打籃球。",
+          "audio": "sail-listening/audio/G1-L01/r14_b.mp3",
+          "trap": "字面陷阱：聽到 play 就想到打球！"
+        },
+        {
+          "key": "C",
+          "text": "No, the bus ticket costs fifty dollars.",
+          "zh": "不，公車票要五十元。",
+          "audio": "sail-listening/audio/G1-L01/r14_c.mp3",
+          "trap": "近音陷阱：把 fifteen 誤聽成 fifty！"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll save a seat for you in the library.",
+          "zh": "沒問題，我會在圖書館幫你佔位。",
+          "audio": "sail-listening/audio/G1-L01/r14_d.mp3",
+          "trap": "近音陷阱：把 safe 混成 save。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "leave now or wait ↔ play it safe and leave right now",
+      "explanation": "二選一問句不能答 Yes/No，(A) 提出保守不遲到的建議最合邏輯。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Wait—what does the word 'addiction' refer to in this article?",
+      "stemZh": "等等——這篇文章裡 addiction 這個字指的是什麼？",
+      "stemAudio": "sail-listening/audio/G1-L01/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Actually, I prefer reading short stories over poems.",
+          "zh": "其實比起詩，我更喜歡讀短篇故事。",
+          "audio": "sail-listening/audio/G1-L01/r15_a.mp3",
+          "trap": "近音陷阱：把 refer to 誤聽成 prefer！"
+        },
+        {
+          "key": "B",
+          "text": "Here, it refers to checking social media nonstop every hour.",
+          "zh": "這裡指的是每小時停不下來狂滑社群媒體。",
+          "audio": "sail-listening/audio/G1-L01/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, we don't need to add any more salt.",
+          "zh": "不用，我們不需要再多加鹽了。",
+          "audio": "sail-listening/audio/G1-L01/r15_c.mp3",
+          "trap": "近音陷阱：把 addiction 混成 add！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I finished reading the article last night.",
+          "zh": "對，我昨晚就讀完這篇文章了。",
+          "audio": "sail-listening/audio/G1-L01/r15_d.mp3",
+          "trap": "答非所問：What 問句不能只答 Yes。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "what does ... refer to ↔ Here, it refers to checking social media nonstop",
+      "explanation": "詢問某個字在文中的意思（refer to），直接給出定義的 (B) 為正解。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "How did you learn so many natural English phrases?",
+      "stemZh": "你是怎麼學到這麼多自然英文片語的？",
+      "stemAudio": "sail-listening/audio/G1-L01/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I picked them up by listening to short talks every morning.",
+          "zh": "我每天早上聽英文短講慢慢自然學會的。",
+          "audio": "sail-listening/audio/G1-L01/r16_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Sure, I can pick you up at the train station at seven.",
+          "zh": "好啊，我七點可以去火車站載你。",
+          "audio": "sail-listening/audio/G1-L01/r16_b.mp3",
+          "trap": "一詞多義陷阱：把 pick up（學會）誤當成「開車接人」！"
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't break any plates in the kitchen.",
+          "zh": "不，我沒打破廚房裡的盤子。",
+          "audio": "sail-listening/audio/G1-L01/r16_c.mp3",
+          "trap": "近音陷阱：把 phrases 誤聽成 plates。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the praise from my teacher made me happy.",
+          "zh": "對，老師的稱讚讓我很開心。",
+          "audio": "sail-listening/audio/G1-L01/r16_d.mp3",
+          "trap": "近音陷阱：把 phrases 誤聽成 praise。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How did you learn ↔ picked them up by listening every morning",
+      "explanation": "pick up a language/phrase 是「自然學會」，回答 How 的 (A) 最正確。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Are you sure Sam isn't upset about losing the speech contest?",
+      "stemZh": "你確定 Sam 沒有因為輸掉演講比賽而難過嗎？",
+      "stemAudio": "sail-listening/audio/G1-L01/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He wears his heart on his sleeve, and he's smiling widely right now.",
+          "zh": "他情緒全寫在臉上，現在笑得超開心，一定沒事。",
+          "audio": "sail-listening/audio/G1-L01/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, his shirt has really long sleeves.",
+          "zh": "對啊，他的襯衫袖子非常長。",
+          "audio": "sail-listening/audio/G1-L01/r17_b.mp3",
+          "trap": "字面陷阱：把 sleeve 當成襯衫袖子。"
+        },
+        {
+          "key": "C",
+          "text": "No, the speech starts at three thirty.",
+          "zh": "不，演講三點半才開始。",
+          "audio": "sail-listening/audio/G1-L01/r17_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll lend him my notes tomorrow.",
+          "zh": "當然，我明天會借他筆記。",
+          "audio": "sail-listening/audio/G1-L01/r17_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "isn't upset ↔ wears his heart on his sleeve, and he's smiling widely",
+      "explanation": "用「他藏不住情緒＋現在正笑著」來證明他真的沒難過，(A) 超道地！"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Why didn't you ask Leo to join our study group?",
+      "stemZh": "你怎麼沒找 Leo 加入我們的讀書會？",
+      "stemAudio": "sail-listening/audio/G1-L01/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I did ask him, but he turned me down because he's busy.",
+          "zh": "我有問他啊，但他因為太忙拒絕我了。",
+          "audio": "sail-listening/audio/G1-L01/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the music was turned up too high.",
+          "zh": "因為音樂開得太大聲了。",
+          "audio": "sail-listening/audio/G1-L01/r18_b.mp3",
+          "trap": "一詞多義陷阱：混用 turn up 音量。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, he lives near the downtown library.",
+          "zh": "對，他住在市中心圖書館附近。",
+          "audio": "sail-listening/audio/G1-L01/r18_c.mp3",
+          "trap": "Why 問句不能答 Yes。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's meet in the study room at four.",
+          "zh": "好啊，我們四點在自習室見。",
+          "audio": "sail-listening/audio/G1-L01/r18_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why didn't you ask ↔ I did ask him, but he turned me down",
+      "explanation": "對方以為你沒問，澄清「我有問，但他拒絕了（turned me down）」(A) 最自然。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Do you think this free listening camp is a good chance for freshmen?",
+      "stemZh": "你覺得這個免費聽力營對高一生來說是好機會嗎？",
+      "stemAudio": "sail-listening/audio/G1-L01/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely! It's a wonderful opportunity to train their ears.",
+          "zh": "絕對是！這是訓練聽力的絕佳機會。",
+          "audio": "sail-listening/audio/G1-L01/r19_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the camping tent is too heavy to carry.",
+          "zh": "不，露營帳篷太重了搬不動。",
+          "audio": "sail-listening/audio/G1-L01/r19_b.mp3",
+          "trap": "字面陷阱：把學習營（camp）誤當成露營帳篷。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I prefer fresh fruit over snacks.",
+          "zh": "對，比起零食我更喜歡新鮮水果。",
+          "audio": "sail-listening/audio/G1-L01/r19_c.mp3",
+          "trap": "近音陷阱：把 freshmen（高一生）混成 fresh！"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I'm not free this Friday evening.",
+          "zh": "抱歉，我這週五晚上沒空。",
+          "audio": "sail-listening/audio/G1-L01/r19_d.mp3",
+          "trap": "同字陷阱：抓到 free。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "good chance ↔ wonderful opportunity",
+      "explanation": "chance 與 opportunity 是英聽最高頻的同義換句話說，選 (A)。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Wait—does the hero in that play really fight with a wooden stick?",
+      "stemZh": "等等——那齣戲的主角真的拿木棍戰鬥嗎？",
+      "stemAudio": "sail-listening/audio/G1-L01/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Actually, look closer—it's a shiny silver sword!",
+          "zh": "其實仔細看——那是一把閃亮的銀劍啦！",
+          "audio": "sail-listening/audio/G1-L01/r20_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, he wrote down every single word carefully.",
+          "zh": "是的，他仔細寫下了每一個字。",
+          "audio": "sail-listening/audio/G1-L01/r20_b.mp3",
+          "trap": "近音陷阱：把 sword 誤聽成 word！"
+        },
+        {
+          "key": "C",
+          "text": "No, the wooden bridge is closed for repair.",
+          "zh": "沒有，木橋正在整修封閉中。",
+          "audio": "sail-listening/audio/G1-L01/r20_c.mp3",
+          "trap": "同字陷阱：只抓到 wooden。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's stick the poster on the door.",
+          "zh": "好啊，我們把海報貼在門上吧。",
+          "audio": "sail-listening/audio/G1-L01/r20_d.mp3",
+          "trap": "一詞多義陷阱：把名詞 stick 混成動詞「黏貼」。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "wooden stick ↔ Actually, it's a shiny silver sword",
+      "explanation": "對話考題常出現 Actually 更正誤會，(A) 精準修正成 silver sword！"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Have you ever heard the saying, the world is your oyster?",
+      "zh": "你聽過「世界任你闖蕩」這句俗語嗎？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd01.mp3",
+      "hint": "注意句首的現在完成式問句，以及句尾那個比喻「充滿機會」的慣用語。",
+      "phraseNote": "the world is your oyster（世界任你闖蕩）",
+      "tip": "ever heard 與 the world is 連音流暢，留意 heard 結尾的 d 音。"
+    },
+    {
+      "id": "fd02",
+      "text": "People use it to encourage students to grab every new opportunity.",
+      "zh": "人們用它來鼓勵學生抓住每一個新機會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd02.mp3",
+      "hint": "聽清楚動詞 encourage 後面接著「誰」以及要去做什麼事。",
+      "phraseNote": "grab an opportunity（抓住機會）",
+      "tip": "opportunity 有五個音節 op-por-TU-ni-ty，打字時留意雙 p。"
+    },
+    {
+      "id": "fd03",
+      "text": "However, this famous phrase has a very different origin.",
+      "zh": "然而，這句知名用語有著截然不同的起源。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd03.mp3",
+      "hint": "句首有一個轉折副詞，句尾的名詞意思是「起源、由來」。",
+      "phraseNote": "",
+      "tip": "famous phrase 的 f/ph 連音唸得很快，origin 重音在第一音節。"
+    },
+    {
+      "id": "fd04",
+      "text": "It first appeared in a Shakespeare comedy over four hundred years ago.",
+      "zh": "它最早出現在四百多年前的一齣莎士比亞喜劇中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd04.mp3",
+      "hint": "留意時間片語：四百多年前（可用數字或英文拼出，注意 over）。",
+      "phraseNote": "",
+      "tip": "first appeared 的 t 與 a 連音，four hundred years ago 是一整組時間塊。"
+    },
+    {
+      "id": "fd05",
+      "text": "I am afraid I have to turn him down tonight.",
+      "zh": "恐怕我今晚得拒絕他了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd05.mp3",
+      "hint": "這句有一個表示「拒絕某人」的三字片語，中間夾著一個弱讀代名詞！",
+      "phraseNote": "turn sb down（拒絕某人）",
+      "tip": "turn him down 連唸時 him 的 h 會弱化，最容易被漏聽！"
+    },
+    {
+      "id": "fd06",
+      "text": "This quiet room is strictly for students preparing for exams.",
+      "zh": "這間安靜的教室完全只給準備考試的學生使用。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd06.mp3",
+      "hint": "留意 is 後面的副詞（完全地／嚴格地）以及句尾的複數名詞。",
+      "phraseNote": "strictly for ...（完全限定給……）",
+      "tip": "preparing for exams 連音流暢，別漏掉 for 與 exams 的 s。"
+    },
+    {
+      "id": "fd07",
+      "text": "Telling a funny joke can help new classmates break the ice.",
+      "zh": "講個好笑的笑話能幫新同學打破僵局。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd07.mp3",
+      "hint": "句尾是一個三字慣用語，意思是「緩和尷尬、暖場」。",
+      "phraseNote": "break the ice（打破僵局）",
+      "tip": "can help 弱讀很快，break the ice 別把 the 漏掉了。"
+    },
+    {
+      "id": "fd08",
+      "text": "She wears her heart on her sleeve every single day.",
+      "zh": "她每一天都把情感表露無遺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd08.mp3",
+      "hint": "注意這句裡有一個「把心戴在袖子上」的慣用語，兩個 her 都不要漏！",
+      "phraseNote": "wear one's heart on one's sleeve（把情感表露無遺）",
+      "tip": "wears her 與 on her 中的 h 常輕化，要靠文法結構補回兩個 her。"
+    },
+    {
+      "id": "fd09",
+      "text": "The whole audience clapped loudly when the school play ended.",
+      "zh": "當學校戲劇結束時，全場觀眾熱烈鼓掌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd09.mp3",
+      "hint": "注意主詞「全場觀眾」，以及兩個過去式動詞的字尾 -ed。",
+      "phraseNote": "",
+      "tip": "clapped 的 -ed 發無聲 /t/，ended 的 -ed 發 /ɪd/。"
+    },
+    {
+      "id": "fd10",
+      "text": "The bookstore is no longer open after five thirty today.",
+      "zh": "這家書店今天五點半過後就不再營業了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd10.mp3",
+      "hint": "is 後面有一個兩字否定片語，接著是開放狀態與時間。",
+      "phraseNote": "no longer（不再……）",
+      "tip": "no longer 連唸流暢，five thirty 別漏掉其中任何一個字。"
+    },
+    {
+      "id": "fd11",
+      "text": "The bright yellow letters really stand out on the dark poster.",
+      "zh": "亮黃色字體在深色海報上非常顯眼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd11.mp3",
+      "hint": "動詞片語表示「顯眼突出」，介系詞 on 後面接的是海報。",
+      "phraseNote": "stand out（顯眼；出眾）",
+      "tip": "stand out 連音像 stan-dout，留意複數名詞 letters 的 s。"
+    },
+    {
+      "id": "fd12",
+      "text": "Let us play it safe and leave twenty minutes early.",
+      "zh": "為了安全起見，我們提早二十分鐘出發吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd12.mp3",
+      "hint": "句中有一個三字慣用語「安全起見」，後半句有數字＋時間單位。",
+      "phraseNote": "play it safe（安全起見）",
+      "tip": "Let us 或 Let's 系統都會判對，twenty minutes 注意複數 s。"
+    },
+    {
+      "id": "fd13",
+      "text": "The weather turned really bitter, so we canceled the hike.",
+      "zh": "天氣變得非常刺骨寒冷，所以我們取消了健行。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd13.mp3",
+      "hint": "形容天氣「刺骨寒冷」的字別拼成 better，後半句注意過去式 canceled。",
+      "phraseNote": "turn bitter（天氣轉冷刺骨）",
+      "tip": "bitter 雙 t；canceled 尾音 d 唸得很輕。"
+    },
+    {
+      "id": "fd14",
+      "text": "Mia should be credited with organizing our class drama.",
+      "zh": "籌辦我們班級戲劇的功勞應該歸給 Mia。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd14.mp3",
+      "hint": "注意「被歸功於……」的被動三字片語，後面接著動名詞。",
+      "phraseNote": "be credited with + V-ing（被歸功於……）",
+      "tip": "credited with 連音快，organizing 注意字尾 -ing。"
+    },
+    {
+      "id": "fd15",
+      "text": "She lent me her notes, so I bought her tea in return.",
+      "zh": "她借我她的筆記，所以我買了茶給她當回報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd15.mp3",
+      "hint": "注意兩個過去式動詞（lent / bought）和句尾兩字片語「作為回報」。",
+      "phraseNote": "in return（作為回報）",
+      "tip": "bought her 的 h 弱讀像 bought-er，別漏掉 her！"
+    },
+    {
+      "id": "fd16",
+      "text": "Few young voters are familiar with this new political party.",
+      "zh": "很少有年輕選民熟悉這個新政黨。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd16.mp3",
+      "hint": "句首是表示「幾乎沒有」的字，中間是「熟悉……」的片語。",
+      "phraseNote": "be familiar with（熟悉……）",
+      "tip": "are familiar with 連音很快，political 注意拼字。"
+    },
+    {
+      "id": "fd17",
+      "text": "He hardly helped with the poster during the whole week.",
+      "zh": "整個星期他幾乎都沒幫忙做這張海報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd17.mp3",
+      "hint": "主詞後面的否定副詞意思是「幾乎不」，不是 hard 喔！",
+      "phraseNote": "hardly（幾乎不）",
+      "tip": "hardly helped 兩個 h 開頭的字連在一起，注意別漏聽過去式 -ed。"
+    },
+    {
+      "id": "fd18",
+      "text": "Students quickly pick up natural phrases by listening every day.",
+      "zh": "學生每天聽英文就能很快學會自然用語。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd18.mp3",
+      "hint": "動詞片語表示「自然學會」，by 後面接的是動名詞。",
+      "phraseNote": "pick up（自然學會）",
+      "tip": "pick up 連音像 pi-kup，phrases 是複數要加 s。"
+    },
+    {
+      "id": "fd19",
+      "text": "Keep in mind that spoken words adapt quickly over time.",
+      "zh": "請牢記，口語字詞會隨時間迅速演變適應。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/fd19.mp3",
+      "hint": "句首有一個三字祈使片語「牢記」，動詞是「適應」（別寫成 adopt）。",
+      "phraseNote": "keep in mind that ...（牢記……）",
+      "tip": "Keep in mind 連唸很快，in 容易弱讀被漏打。"
+    },
+    {
+      "id": "fd20",
+      "text": "Catchy sayings spread widely and stay in style for centuries.",
+      "zh": "朗朗上口的說法廣泛流傳，數世紀以來依然不過時。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/fd20.mp3",
+      "hint": "這句有兩個並列動詞（spread / stay），句尾是「數世紀」。",
+      "phraseNote": "stay in style（依然不過時）",
+      "tip": "in style 與 for centuries 的介系詞 in / for 唸得輕，要仔細補齊。"
+    }
+  ]
 }
