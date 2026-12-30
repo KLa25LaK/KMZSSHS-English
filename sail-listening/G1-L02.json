@@ -15,7 +15,7 @@
       "sentenceZh": "一頓平靜的早餐能為整個上午定下基調。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/v1.mp3",
-      "prompt": "聽例句，核心片語 set the tone 的意思是：",
+      "prompt": "仔細聽例句，一頓平靜的早餐對整個上午有什麼作用？",
       "options": [
         { "key": "A", "text": "定下基調" },
         { "key": "B", "text": "調高手機鈴聲" },
@@ -34,7 +34,7 @@
       "sentenceZh": "你覺得這份蛋餅的蒜香味怎麼樣？",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/v2.mp3",
-      "prompt": "聽例句，說話者在問蛋餅的什麼？",
+      "prompt": "仔細聽例句，說話者在詢問這份蛋餅的什麼？",
       "options": [
         { "key": "A", "text": "麵粉成分" },
         { "key": "B", "text": "價錢高低" },
@@ -53,7 +53,7 @@
       "sentenceZh": "在這家街角早餐店，你可以客製三明治加起司。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/v3.mp3",
-      "prompt": "聽例句，customize 的意思是：",
+      "prompt": "仔細聽例句，在這家街角早餐店，客人可以對三明治做什麼？",
       "options": [
         { "key": "A", "text": "排隊結帳" },
         { "key": "B", "text": "客製化；按需求調整" },
@@ -72,7 +72,7 @@
       "sentenceZh": "學生喜歡在上學路上隨手買早餐的彈性。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/v4.mp3",
-      "prompt": "聽例句，flexibility 的意思是：",
+      "prompt": "仔細聽例句，學生喜歡在上學路上買早餐的哪一項優點？",
       "options": [
         { "key": "A", "text": "體力勞動" },
         { "key": "B", "text": "嚴格規定" },
@@ -91,7 +91,7 @@
       "sentenceZh": "別急！第一節課前我們還有很多時間。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/v5.mp3",
-      "prompt": "聽例句，plenty of time 的意思是：",
+      "prompt": "仔細聽例句，第一節課開始前，他們的時間狀況如何？",
       "options": [
         { "key": "A", "text": "只剩二十分鐘" },
         { "key": "B", "text": "充足的；大量的時間" },
@@ -110,7 +110,7 @@
       "sentenceZh": "他們的週末早午餐菜單主打香脆培根與烤蘑菇。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/v6.mp3",
-      "prompt": "聽例句，features 在這裡的意思是：",
+      "prompt": "仔細聽例句，關於香脆培根與烤蘑菇，這份週末菜單怎麼介紹它們？",
       "options": [
         { "key": "A", "text": "以……為特色；主打" },
         { "key": "B", "text": "拍下……的照片" },
@@ -129,7 +129,7 @@
       "sentenceZh": "我點熱豆漿時總是會要求少糖。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/v7.mp3",
-      "prompt": "聽例句，ask for 的意思是：",
+      "prompt": "仔細聽例句，說話者點熱豆漿時總是會怎麼做？",
       "options": [
         { "key": "A", "text": "尋找失物" },
         { "key": "B", "text": "照顧別人" },
@@ -148,7 +148,7 @@
       "sentenceZh": "一頓悠閒的週末早午餐可以愉快地佔去一小時以上。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/v8.mp3",
-      "prompt": "聽例句，occupy 的意思是：",
+      "prompt": "仔細聽例句，一頓悠閒的週末早午餐對時間有什麼影響？",
       "options": [
         { "key": "A", "text": "迅速結束" },
         { "key": "B", "text": "佔用；佔據（時間）" },

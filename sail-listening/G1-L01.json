@@ -15,7 +15,7 @@
       "sentenceZh": "莎士比亞被認為創造了數百個日常用語。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/v1.mp3",
-      "prompt": "聽例句中的核心片語，選出最接近的意思：",
+      "prompt": "仔細聽例句，這句話主要在表達莎士比亞與日常用語之間的什麼關係？",
       "options": [
         { "key": "A", "text": "被認為對……有功；歸功於" },
         { "key": "B", "text": "使用信用卡支付費用" },
@@ -34,7 +34,7 @@
       "sentenceZh": "抱歉，我這個週末不得不拒絕你的提議。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/v2.mp3",
-      "prompt": "聽例句語氣，這句中的 turn down 意思是：",
+      "prompt": "仔細聽例句，說話者對這個週末的提議做出什麼決定？",
       "options": [
         { "key": "A", "text": "打開電源開關" },
         { "key": "B", "text": "拒絕（提議或邀請）" },
@@ -53,7 +53,7 @@
       "sentenceZh": "這個夏令營給了學生說英文的好機會。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/v3.mp3",
-      "prompt": "聽例句，選出畫線核心字 opportunity 的意思：",
+      "prompt": "仔細聽例句，這個夏令營給了學生什麼？",
       "options": [
         { "key": "A", "text": "反對意見" },
         { "key": "B", "text": "歷史起源" },
@@ -72,7 +72,7 @@
       "sentenceZh": "等等，你的右邊袖子上沾到一點巧克力醬了。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/v4.mp3",
-      "prompt": "聽例句，說話者提到沾到醬汁的地方是哪裡？",
+      "prompt": "仔細聽例句，說話者提醒對方哪裡沾到巧克力醬了？",
       "options": [
         { "key": "A", "text": "湯匙" },
         { "key": "B", "text": "袖子" },
@@ -91,7 +91,7 @@
       "sentenceZh": "這間安靜的閱覽室完全只給準備考試的學生使用。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/v5.mp3",
-      "prompt": "聽例句，strictly 在這裡的意思是：",
+      "prompt": "仔細聽例句，關於這間閱覽室的使用規定，說話者強調的是？",
       "options": [
         { "key": "A", "text": "偶爾地；隨機地" },
         { "key": "B", "text": "悄悄地；偷偷地" },
@@ -110,7 +110,7 @@
       "sentenceZh": "在這場短講裡，addiction 這個字指的是花太多時間滑手機。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/v6.mp3",
-      "prompt": "聽例句，refers to 的意思是：",
+      "prompt": "仔細聽例句，這句話說明該單字與過度滑手機之間是什麼關係？",
       "options": [
         { "key": "A", "text": "意指……；指的是……" },
         { "key": "B", "text": "拒絕接受……" },
@@ -129,7 +129,7 @@
       "sentenceZh": "你知道「打破僵局」這句說法的由來嗎？",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/v7.mp3",
-      "prompt": "聽例句，origin 的意思是：",
+      "prompt": "仔細聽例句，說話者正在詢問這句俗語的什麼資訊？",
       "options": [
         { "key": "A", "text": "柳橙汁" },
         { "key": "B", "text": "觀眾群" },
@@ -148,7 +148,7 @@
       "sentenceZh": "當學校戲劇落幕時，全場觀眾熱烈鼓掌。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/v8.mp3",
-      "prompt": "聽例句，audience 指的是：",
+      "prompt": "仔細聽例句，學校戲劇落幕時熱烈鼓掌的是誰？",
       "options": [
         { "key": "A", "text": "劇本作家" },
         { "key": "B", "text": "觀眾；聽眾" },

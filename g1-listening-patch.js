@@ -497,6 +497,7 @@
         // Step-local UI state
         var s1Idx = 0;
         var s1Picked = null;
+        var s1Played = false;
         var s2Idx = 0;
         var s2TypingMode = false;
         var s2Selected = [];
@@ -611,6 +612,7 @@
             retryBtn.addEventListener('click', function () {
               s1Idx = 0;
               s1Picked = null;
+              s1Played = false;
               prog.step1.answers = {};
               renderAll();
             });
@@ -628,10 +630,21 @@
           }
 
           var cur = items[s1Idx];
+          var mustPlayFirst = !isTeacher && !s1Played && !s1Picked;
           var audioBar = el('div', 'kmzLAudioHero');
           var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放例句音檔');
           playBtn.type = 'button';
           playBtn.addEventListener('click', function () {
+            var wasLocked = !s1Played;
+            s1Played = true;
+            if (wasLocked && !isTeacher) {
+              box.querySelectorAll('.kmzLOptBtn').forEach(function (btnEl) {
+                btnEl.disabled = false;
+                btnEl.classList.remove('isLockedOpt');
+              });
+              var hintNode = box.querySelector('.kmzLHideHint');
+              if (hintNode && !s1Picked) hintNode.textContent = '🎧 專心聽聲音，聽出答案直接點選（可重播）';
+            }
             playBtn.classList.add('isPlaying');
             playClip(cur.audio, {
               rate: rate,
@@ -640,21 +653,24 @@
             });
           });
           audioBar.appendChild(playBtn);
-          audioBar.appendChild(el('span', 'kmzLHideHint', s1Picked ? ('核心字：' + cur.word + ' (' + cur.pos + ')') : '🙈 英文拼字已隱藏，請專心聽聲音作答'));
+          var hideText = s1Picked
+            ? ('核心字：' + cur.word + ' (' + cur.pos + ')')
+            : (mustPlayFirst ? '👆 請先點左側「播放例句音檔」，聽完才能選答案！' : '🎧 專心聽聲音，聽出答案直接點選（可重播）');
+          audioBar.appendChild(el('span', 'kmzLHideHint', hideText));
           box.appendChild(audioBar);
 
           box.appendChild(el('p', 'kmzLPrompt', cur.prompt));
 
           var optGrid = el('div', 'kmzLOptGrid');
           cur.options.forEach(function (opt) {
-            var cls = 'kmzLOptBtn';
+            var cls = 'kmzLOptBtn' + (mustPlayFirst ? ' isLockedOpt' : '');
             if (s1Picked) {
               if (opt.key === cur.answer) cls += ' isHit';
               else if (opt.key === s1Picked) cls += ' isMiss';
             }
             var ob = el('button', cls);
             ob.type = 'button';
-            ob.disabled = !!s1Picked;
+            ob.disabled = !!s1Picked || mustPlayFirst;
             ob.appendChild(el('span', 'kmzLOptKey', opt.key));
             ob.appendChild(el('span', 'kmzLOptTxt', opt.text));
             ob.addEventListener('click', function () {
@@ -703,6 +719,7 @@
               stopAudio();
               s1Idx++;
               s1Picked = null;
+              s1Played = false;
               renderAll();
             });
             fbRow.append(replayBtn, nextQ);
@@ -1645,6 +1662,7 @@
     '.kmzLOptGrid{display:grid;gap:9px}',
     '.kmzLOptBtn{width:100%;display:flex;align-items:flex-start;gap:10px;text-align:left;min-height:50px;padding:11px 14px;border-radius:10px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:#f4f7ff;font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;transition:all .14s}',
     '.kmzLOptBtn:hover:not(:disabled){border-color:#7dd3fc;background:rgba(56,189,248,.16)}',
+    '.kmzLOptBtn.isLockedOpt{opacity:.48;cursor:not-allowed}',
     '.kmzLOptBtn.isPicked{border-color:#7dd3fc;background:rgba(56,189,248,.24);box-shadow:0 0 0 2px rgba(125,211,252,.22)}',
     '.kmzLOptBtn.isSpeaking{border-color:#fbbf24!important;box-shadow:0 0 0 2px rgba(251,191,36,.35)}',
     '.kmzLOptBtn.isHit{border-color:#22c55e!important;background:rgba(34,197,94,.22)!important;color:#dcfce7}',
