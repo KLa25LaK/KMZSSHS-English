@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-learning-system-v60-qtabs-light-exp";
+const CACHE_NAME = "english-learning-system-v61-g1-listening";
 const BASE = self.location.pathname.replace(/\/sw\.js$/, "").replace(/\/$/, "") || "";
 const STATIC_ASSETS = [`${BASE}/manifest.webmanifest`, `${BASE}/icon.svg`];
 
@@ -52,6 +52,7 @@ self.addEventListener("fetch", (event) => {
   const isCacheableStatic =
     url.pathname.includes("/_next/static/") ||
     url.pathname.includes("/sail-articles/") ||
+    (url.pathname.includes("/sail-listening/") && url.pathname.endsWith(".json")) ||
     url.pathname.endsWith(".js") ||
     url.pathname.endsWith(".css") ||
     url.pathname.endsWith(".woff2") ||

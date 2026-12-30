@@ -1,0 +1,378 @@
+{
+  "id": "G1-L01",
+  "num": 1,
+  "label": "第 01 回：日常英文裡的莎士比亞金句",
+  "enTitle": "Shakespeare in Everyday Speech",
+  "relatedReading": "對應高一閱讀第 5 篇（4U 12月核心字）",
+  "estimatedMin": 12,
+  "step1_earVocab": [
+    {
+      "id": "v1",
+      "word": "be credited with",
+      "pos": "phr.",
+      "zh": "被認為對……有功；歸功於",
+      "sentence": "Shakespeare is credited with creating hundreds of everyday phrases.",
+      "sentenceZh": "莎士比亞被認為創造了數百個日常用語。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/v1.mp3",
+      "prompt": "聽例句中的核心片語，選出最接近的意思：",
+      "options": [
+        { "key": "A", "text": "被認為對……有功；歸功於" },
+        { "key": "B", "text": "使用信用卡支付費用" },
+        { "key": "C", "text": "拒絕別人的邀請或提議" },
+        { "key": "D", "text": "嚴格禁止他人進入" }
+      ],
+      "answer": "A",
+      "tip": "聽到 credited 別反射想到 credit card！be credited with V-ing 是「被歸功於……」。"
+    },
+    {
+      "id": "v2",
+      "word": "turn down",
+      "pos": "phr.",
+      "zh": "拒絕（提議或請求）",
+      "sentence": "I'm sorry, but I have to turn down your offer this weekend.",
+      "sentenceZh": "抱歉，我這個週末不得不拒絕你的提議。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/v2.mp3",
+      "prompt": "聽例句語氣，這句中的 turn down 意思是：",
+      "options": [
+        { "key": "A", "text": "打開電源開關" },
+        { "key": "B", "text": "拒絕（提議或邀請）" },
+        { "key": "C", "text": "在路口向左轉彎" },
+        { "key": "D", "text": "把東西還給朋友" }
+      ],
+      "answer": "B",
+      "tip": "turn down 除了「調低音量」，在對話考題裡最常考的是「拒絕某人／某個提議」。"
+    },
+    {
+      "id": "v3",
+      "word": "opportunity",
+      "pos": "n.",
+      "zh": "機會",
+      "sentence": "This summer camp gives students a great opportunity to speak English.",
+      "sentenceZh": "這個夏令營給了學生說英文的好機會。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/v3.mp3",
+      "prompt": "聽例句，選出畫線核心字 opportunity 的意思：",
+      "options": [
+        { "key": "A", "text": "反對意見" },
+        { "key": "B", "text": "歷史起源" },
+        { "key": "C", "text": "機會" },
+        { "key": "D", "text": "嚴格規定" }
+      ],
+      "answer": "C",
+      "tip": "常與 chance 互換（paraphrase），聽力選項常把 opportunity 換成 chance。"
+    },
+    {
+      "id": "v4",
+      "word": "sleeve",
+      "pos": "n.",
+      "zh": "袖子",
+      "sentence": "Wait, you have some chocolate sauce on your right sleeve.",
+      "sentenceZh": "等等，你的右邊袖子上沾到一點巧克力醬了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/v4.mp3",
+      "prompt": "聽例句，說話者提到沾到醬汁的地方是哪裡？",
+      "options": [
+        { "key": "A", "text": "湯匙" },
+        { "key": "B", "text": "袖子" },
+        { "key": "C", "text": "長劍" },
+        { "key": "D", "text": "鞋子" }
+      ],
+      "answer": "B",
+      "tip": "注意長母音 /sliːv/ 與尾音 v，別聽成 sleep 或 leaf。"
+    },
+    {
+      "id": "v5",
+      "word": "strictly",
+      "pos": "adv.",
+      "zh": "完全地；嚴格地",
+      "sentence": "This quiet reading room is strictly for students preparing for exams.",
+      "sentenceZh": "這間安靜的閱覽室完全只給準備考試的學生使用。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/v5.mp3",
+      "prompt": "聽例句，strictly 在這裡的意思是：",
+      "options": [
+        { "key": "A", "text": "偶爾地；隨機地" },
+        { "key": "B", "text": "悄悄地；偷偷地" },
+        { "key": "C", "text": "緩慢地；逐步地" },
+        { "key": "D", "text": "完全地；嚴格地" }
+      ],
+      "answer": "D",
+      "tip": "小心不要和 street（街道）搞混！strictly 常搭配 only / for 表示嚴格限定。"
+    },
+    {
+      "id": "v6",
+      "word": "refer to",
+      "pos": "phr.",
+      "zh": "意指……；指的是……",
+      "sentence": "In this talk, the word addiction refers to spending too much time on phones.",
+      "sentenceZh": "在這場短講裡，addiction 這個字指的是花太多時間滑手機。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/v6.mp3",
+      "prompt": "聽例句，refers to 的意思是：",
+      "options": [
+        { "key": "A", "text": "意指……；指的是……" },
+        { "key": "B", "text": "拒絕接受……" },
+        { "key": "C", "text": "偏好……勝過……" },
+        { "key": "D", "text": "出發前往……" }
+      ],
+      "answer": "A",
+      "tip": "注意 refer to（意指）與 prefer（偏好）只差一個字首音，在句子中聽清楚重音！"
+    },
+    {
+      "id": "v7",
+      "word": "origin",
+      "pos": "n.",
+      "zh": "起源；由來",
+      "sentence": "Do you know the origin of the saying break the ice?",
+      "sentenceZh": "你知道「打破僵局」這句說法的由來嗎？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/v7.mp3",
+      "prompt": "聽例句，origin 的意思是：",
+      "options": [
+        { "key": "A", "text": "柳橙汁" },
+        { "key": "B", "text": "觀眾群" },
+        { "key": "C", "text": "起源；由來" },
+        { "key": "D", "text": "娛樂節目" }
+      ],
+      "answer": "C",
+      "tip": "origin 重音在第一音節 /ˈɔːrədʒɪn/，常被換句話說成 where it came from / history。"
+    },
+    {
+      "id": "v8",
+      "word": "audience",
+      "pos": "n.",
+      "zh": "觀眾；聽眾",
+      "sentence": "The whole audience clapped loudly when the school play ended.",
+      "sentenceZh": "當學校戲劇落幕時，全場觀眾熱烈鼓掌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/v8.mp3",
+      "prompt": "聽例句，audience 指的是：",
+      "options": [
+        { "key": "A", "text": "劇本作家" },
+        { "key": "B", "text": "觀眾；聽眾" },
+        { "key": "C", "text": "木造舞臺" },
+        { "key": "D", "text": "古老詩篇" }
+      ],
+      "answer": "B",
+      "tip": "字根 audi- 就是「聽」，audience 是看表演或聽演講的觀眾／聽眾。"
+    }
+  ],
+  "step2_dictation": [
+    {
+      "id": "d1",
+      "text": "This famous writer is credited with bringing lively phrases into daily English.",
+      "zh": "這位著名作家被認為將許多生動用語帶入日常英文中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/d1.mp3",
+      "tokens": ["This famous writer is ", { "blank": "credited" }, " with ", { "blank": "bringing" }, " lively phrases into daily English."],
+      "choices": ["credited", "credit", "bringing", "breaking", "buying", "created"],
+      "tip": "注意 is credited with + V-ing：尾音 -ed 與後面的 with 連唸時很輕，容易誤聽成 credit。"
+    },
+    {
+      "id": "d2",
+      "text": "I really want to join, but I have to turn him down tonight.",
+      "zh": "我真的很想參加，但今晚我得拒絕他。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/d2.mp3",
+      "tokens": ["I really want to join, but I have to ", { "blank": "turn" }, " him ", { "blank": "down" }, " tonight."],
+      "choices": ["turn", "return", "down", "on", "up", "town"],
+      "tip": "連音重點：turn him down 的 h 常會弱化，聽起來很像 turn-im down！"
+    },
+    {
+      "id": "d3",
+      "text": "She wears her heart on her sleeve, so everyone knows how she feels.",
+      "zh": "她總是把感情表露無遺，所以每個人都知道她的感受。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/d3.mp3",
+      "tokens": ["She wears her heart on her ", { "blank": "sleeve" }, ", so everyone knows how she ", { "blank": "feels" }, "."],
+      "choices": ["sleeve", "sleep", "leaves", "feels", "falls", "fills"],
+      "tip": "長母音辨識：sleeve（袖子）vs sleep（睡覺）；feels（感受）vs fills（裝滿）。"
+    },
+    {
+      "id": "d4",
+      "text": "That movie is not strictly for kids; adults enjoy its humor, too.",
+      "zh": "那部電影並不完全只是給小孩看的；大人也喜歡它的幽默。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/d4.mp3",
+      "tokens": ["That movie is ", { "blank": "not" }, " strictly for kids; adults ", { "blank": "enjoy" }, " its humor, too."],
+      "choices": ["not", "now", "no", "enjoy", "avoid", "join"],
+      "tip": "否定陷阱：not 緊接著 strictly 唸得很快，漏聽 not 整句意思會完全相反！"
+    },
+    {
+      "id": "d5",
+      "text": "The museum opens at nine fifteen and closes before six o'clock.",
+      "zh": "這座博物館早上九點十五分開門，並在六點前閉館。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L01/d5.mp3",
+      "tokens": ["The museum opens at nine ", { "blank": "fifteen" }, " and closes ", { "blank": "before" }, " six o'clock."],
+      "choices": ["fifteen", "fifty", "five", "before", "after", "at"],
+      "tip": "數字與時間陷阱：fifteen（重音在後 -teen）vs fifty（重音在前 fif-），以及 before / after 方向。"
+    },
+    {
+      "id": "d6",
+      "text": "Catchy sayings spread quickly from wooden theaters to busy streets.",
+      "zh": "朗朗上口的說法從木造劇院迅速傳播到熱鬧的街道上。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L01/d6.mp3",
+      "tokens": ["Catchy sayings ", { "blank": "spread" }, " quickly from wooden theaters to ", { "blank": "busy" }, " streets."],
+      "choices": ["spread", "spend", "speak", "busy", "easy", "noisy"],
+      "tip": "子音群注意：spread（傳播）常被聽成 spend（花費），前後文搭配 quickly 就能確認。"
+    }
+  ],
+  "step3_quiz": {
+    "partB": [
+      {
+        "id": "q1",
+        "partLabel": "Part B｜無字對答",
+        "voice": "female",
+        "stem": "Don't you think Mia should be credited with organizing the class play?",
+        "stemZh": "你不覺得籌辦班級戲劇應該歸功於 Mia 嗎？",
+        "stemAudio": "sail-listening/audio/G1-L01/q1_stem.mp3",
+        "options": [
+          { "key": "A", "text": "Yes, she paid for the tickets with her credit card.", "zh": "是的，她用信用卡付了門票錢。", "audio": "sail-listening/audio/G1-L01/q1_a.mp3", "trap": "同字陷阱：聽到 credited 就反射掉進 credit card！" },
+          { "key": "B", "text": "Yes, she worked late every single day to plan it.", "zh": "對啊，她每天都留到很晚籌劃。", "audio": "sail-listening/audio/G1-L01/q1_b.mp3", "trap": "" },
+          { "key": "C", "text": "No, I haven't seen the play yet.", "zh": "還沒，我還沒看過那齣戲。", "audio": "sail-listening/audio/G1-L01/q1_c.mp3", "trap": "答非所問：只抓到 play，沒回應誰的功勞。" },
+          { "key": "D", "text": "Sure, you can return the book next Friday.", "zh": "沒問題，你下週五再還書就好。", "audio": "sail-listening/audio/G1-L01/q1_d.mp3", "trap": "文意無關。" }
+        ],
+        "answer": "B",
+        "paraphrase": "be credited with organizing（功勞歸於她籌辦）↔ worked late every single day to plan it",
+        "explanation": "題幹問「籌辦班劇是不是該歸功於 Mia」，(B) 回應「對，她每天留很晚籌劃」最自然。(A) 是典型的 credit / credit card 同字陷阱。"
+      },
+      {
+        "id": "q2",
+        "partLabel": "Part B｜無字對答",
+        "voice": "male",
+        "stem": "Why did you turn down Ben's invitation to the movie?",
+        "stemZh": "你為什麼拒絕 Ben 去看電影的邀請？",
+        "stemAudio": "sail-listening/audio/G1-L01/q2_stem.mp3",
+        "options": [
+          { "key": "A", "text": "Because the theater sound was turned way too loud.", "zh": "因為戲院的聲音開得太吵了。", "audio": "sail-listening/audio/G1-L01/q2_a.mp3", "trap": "一詞多義陷阱：把 turn down（拒絕）誤當成調小音量！" },
+          { "key": "B", "text": "I turned left at the corner near the library.", "zh": "我在圖書館附近的轉角向左轉。", "audio": "sail-listening/audio/G1-L01/q2_b.mp3", "trap": "同字陷阱：聽到 turn 就誤聯想轉彎。" },
+          { "key": "C", "text": "I have to study for tomorrow's math quiz instead.", "zh": "我得改唸書準備明天的數學小考。", "audio": "sail-listening/audio/G1-L01/q2_c.mp3", "trap": "" },
+          { "key": "D", "text": "Yes, I really enjoyed watching it with him.", "zh": "對啊，我跟他一起看得很開心。", "audio": "sail-listening/audio/G1-L01/q2_d.mp3", "trap": "語意相反：Why 問句不能用 Yes 回答，且沒聽懂 turn down 是拒絕。" }
+        ],
+        "answer": "C",
+        "paraphrase": "Why did you turn down（為什麼拒絕）↔ I have to study ... instead（得唸書所以不能去）",
+        "explanation": "turn down an invitation 是「拒絕邀請」，回答 Why 必須給出不去的理由，因此選 (C)。"
+      },
+      {
+        "id": "q3",
+        "partLabel": "Part B｜無字對答",
+        "voice": "female",
+        "stem": "The school library says the third floor is strictly for quiet study.",
+        "stemZh": "學校圖書館規定三樓完全只給安靜自習用。",
+        "stemAudio": "sail-listening/audio/G1-L01/q3_stem.mp3",
+        "options": [
+          { "key": "A", "text": "Great! Then let's practice our loud group speech there.", "zh": "太棒了！那我們去那裡大聲練小組演講吧。", "audio": "sail-listening/audio/G1-L01/q3_a.mp3", "trap": "語意相反：沒聽出 strictly for quiet study。" },
+          { "key": "B", "text": "Got it. We should go to the courtyard to discuss our project.", "zh": "了解，那我們應該去中庭討論報告。", "audio": "sail-listening/audio/G1-L01/q3_b.mp3", "trap": "" },
+          { "key": "C", "text": "Really? I didn't know the street was closed today.", "zh": "真的嗎？我不知道這條街今天封路。", "audio": "sail-listening/audio/G1-L01/q3_c.mp3", "trap": "近音陷阱：把 strictly 誤聽成 street！" },
+          { "key": "D", "text": "Yes, the floor looks much cleaner than yesterday.", "zh": "對啊，地板看起來比昨天乾淨多了。", "audio": "sail-listening/audio/G1-L01/q3_d.mp3", "trap": "字面陷阱：抓到 floor 誤當成地板乾淨。" }
+        ],
+        "answer": "B",
+        "paraphrase": "strictly for quiet study（只能安靜自習）↔ go to the courtyard to discuss（改去中庭討論）",
+        "explanation": "三樓嚴格限安靜自習，不能討論報告，因此回答「改去中庭討論」(B) 最合理。"
+      }
+    ],
+    "partC": [
+      {
+        "id": "q4",
+        "partLabel": "Part C｜男女對話",
+        "turns": [
+          { "speaker": "W", "text": "Hey, Leo! Look at this poster for our drama club's new show.", "zh": "嘿 Leo！快看我們戲劇社新演出的海報。", "audio": "sail-listening/audio/G1-L01/q4_t1.mp3" },
+          { "speaker": "M", "text": "Wow, the hero is holding a giant wooden stick!", "zh": "哇，主角拿著一根超大木棍耶！", "audio": "sail-listening/audio/G1-L01/q4_t2.mp3" },
+          { "speaker": "W", "text": "Haha, that's actually a silver sword. He plays a brave knight.", "zh": "哈哈，那其實是一把銀劍啦，他演的是勇敢騎士。", "audio": "sail-listening/audio/G1-L01/q4_t3.mp3" },
+          { "speaker": "M", "text": "Oh, right! Are tickets still available for Saturday afternoon?", "zh": "喔對欸！週六下午還有票嗎？", "audio": "sail-listening/audio/G1-L01/q4_t4.mp3" },
+          { "speaker": "W", "text": "Saturday sold out, so Sunday morning is your only opportunity left.", "zh": "週六賣光了，所以週日早上是你最後的機會囉。", "audio": "sail-listening/audio/G1-L01/q4_t5.mp3" }
+        ],
+        "question": "What does the woman say about the show?",
+        "questionZh": "關於這場演出，女生說了什麼？",
+        "questionAudio": "sail-listening/audio/G1-L01/q4_q.mp3",
+        "options": [
+          { "key": "A", "text": "Tickets are still left for Saturday afternoon.", "trap": "漏聽轉折：Saturday sold out（週六已售完）。" },
+          { "key": "B", "text": "The hero uses a wooden stick on stage.", "trap": "漏聽修正：女生用 actually 更正說是 silver sword。" },
+          { "key": "C", "text": "The man can still get a ticket for Sunday morning.", "trap": "" },
+          { "key": "D", "text": "The drama club canceled the show this weekend.", "trap": "無中生有。" }
+        ],
+        "answer": "C",
+        "paraphrase": "Sunday morning is your only opportunity left ↔ can still get a ticket for Sunday morning",
+        "explanation": "最後一句女生明確說週六賣完了（sold out），週日早上是最後機會（only opportunity left），故選 (C)。"
+      },
+      {
+        "id": "q5",
+        "partLabel": "Part C｜男女對話",
+        "turns": [
+          { "speaker": "M", "text": "Are you reading a poem for English class, Amy?", "zh": "Amy，妳在看英文課要讀的詩嗎？", "audio": "sail-listening/audio/G1-L01/q5_t1.mp3" },
+          { "speaker": "W", "text": "Sort of. I'm tracing the origin of common English sayings.", "zh": "算是吧，我在查常見英文俗語的由來。", "audio": "sail-listening/audio/G1-L01/q5_t2.mp3" },
+          { "speaker": "M", "text": "Like what? Give me an example.", "zh": "像是哪一句？舉個例子吧。", "audio": "sail-listening/audio/G1-L01/q5_t3.mp3" },
+          { "speaker": "W", "text": "Well, 'addiction' today usually refers to bad habits like phone overuse.", "zh": "像 addiction 今天通常指過度滑手機這類壞習慣。", "audio": "sail-listening/audio/G1-L01/q5_t4.mp3" },
+          { "speaker": "M", "text": "Wait, didn't it always mean something harmful?", "zh": "等等，它不是一直都代表有害的東西嗎？", "audio": "sail-listening/audio/G1-L01/q5_t5.mp3" },
+          { "speaker": "W", "text": "Actually, four hundred years ago, it simply meant a strong interest in something.", "zh": "其實四百年前，它只是指對某件事有強烈的興趣而已。", "audio": "sail-listening/audio/G1-L01/q5_t6.mp3" }
+        ],
+        "question": "What did the word 'addiction' mean four hundred years ago?",
+        "questionZh": "四百年前 addiction 這個字是什麼意思？",
+        "questionAudio": "sail-listening/audio/G1-L01/q5_q.mp3",
+        "options": [
+          { "key": "A", "text": "Spending too much time on a phone.", "trap": "時空錯置：那是 today（現代）的意思！" },
+          { "key": "B", "text": "Having a strong interest in something.", "trap": "" },
+          { "key": "C", "text": "Writing short poems for an audience.", "trap": "拼湊開頭對話字詞。" },
+          { "key": "D", "text": "Turning down a friend's advice.", "trap": "無中生有。" }
+        ],
+        "answer": "B",
+        "paraphrase": "Actually, four hundred years ago, it simply meant a strong interest ↔ Having a strong interest",
+        "explanation": "聽對話特別要抓轉折詞 Actually！女生在最後一句說四百年前它只表示「對某事有強烈興趣」，選 (B)。"
+      }
+    ],
+    "partD": {
+      "partLabel": "Part D｜口語短講（抓關鍵資訊）",
+      "title": "The Story Behind 'The World Is Your Oyster'",
+      "voice": "male",
+      "noteHints": [
+        "現代用法：鼓勵畢業生抓住每一個 ___",
+        "真正起源：出現在 ___ 多年前莎士比亞的喜劇",
+        "原劇畫面：角色開玩笑說要用 ___ 劈開世界"
+      ],
+      "sentences": [
+        { "id": "s1", "text": "Have you ever heard the saying, 'the world is your oyster'?", "zh": "你聽過「世界是你的牡蠣」這句俗語嗎？", "audio": "sail-listening/audio/G1-L01/s1.mp3" },
+        { "id": "s2", "text": "Today, people use it to encourage graduates to grab every new opportunity.", "zh": "如今，人們用它來鼓勵畢業生抓住每一個新機會。", "audio": "sail-listening/audio/G1-L01/s2.mp3" },
+        { "id": "s3", "text": "It makes us picture a bright pearl waiting inside a shell.", "zh": "它讓我們想像一顆明亮的珍珠正等在貝殼裡。", "audio": "sail-listening/audio/G1-L01/s3.mp3" },
+        { "id": "s4", "text": "However, this famous phrase has a very different origin.", "zh": "然而，這句知名用語卻有著截然不同的起源。", "audio": "sail-listening/audio/G1-L01/s4.mp3" },
+        { "id": "s5", "text": "It first appeared in a Shakespeare comedy over four hundred years ago.", "zh": "它最早出現在四百多年前的一齣莎士比亞喜劇中。", "audio": "sail-listening/audio/G1-L01/s5.mp3" },
+        { "id": "s6", "text": "Back then, a bold character joked about opening the world with his sword.", "zh": "當時，一名大膽的角色開玩笑說要用他的劍把世界劈開。", "audio": "sail-listening/audio/G1-L01/s6.mp3" }
+      ],
+      "questions": [
+        {
+          "id": "q6",
+          "question": "How do people mainly use 'the world is your oyster' today?",
+          "questionZh": "今天人們主要怎麼使用這句說法？",
+          "questionAudio": "sail-listening/audio/G1-L01/q6_q.mp3",
+          "options": [
+            { "key": "A", "text": "To warn friends about dangerous swords.", "trap": "混淆古今：sword 是四百年前原劇裡的說法。" },
+            { "key": "B", "text": "To encourage others to enjoy new chances in life.", "trap": "" },
+            { "key": "C", "text": "To describe fresh seafood at a market.", "trap": "字面聯想陷阱：聽到 oyster 就想到海鮮。" },
+            { "key": "D", "text": "To complain about boring school textbooks.", "trap": "無中生有。" }
+          ],
+          "answer": "B",
+          "paraphrase": "encourage graduates to grab every new opportunity ↔ encourage others to enjoy new chances",
+          "explanation": "第 2 句明確說 Today 用來鼓勵人抓住每個新機會（new opportunity = new chances），選 (B)。"
+        },
+        {
+          "id": "q7",
+          "question": "Where did the phrase first come from?",
+          "questionZh": "這句用語最早來自哪裡？",
+          "questionAudio": "sail-listening/audio/G1-L01/q7_q.mp3",
+          "options": [
+            { "key": "A", "text": "A funny play written more than 400 years ago.", "trap": "" },
+            { "key": "B", "text": "A graduation speech given fourteen years ago.", "trap": "數字陷阱：把 four hundred 聽成 fourteen！" },
+            { "key": "C", "text": "A modern poem about ocean pearls.", "trap": "時空錯置。" },
+            { "key": "D", "text": "A history textbook from London.", "trap": "無中生有。" }
+          ],
+          "answer": "A",
+          "paraphrase": "a Shakespeare comedy over four hundred years ago ↔ a funny play written more than 400 years ago",
+          "explanation": "第 5 句說它最早出現在四百多年前的莎士比亞喜劇（comedy = funny play，over = more than），選 (A)。"
+        }
+      ]
+    }
+  }
+}

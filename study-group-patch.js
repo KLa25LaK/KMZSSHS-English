@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261230-qtabs-light-exp-v8';
+  var DATA_VER = '20261230-g1-listen-v1';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
@@ -1254,7 +1254,11 @@
       sessionStorage.setItem(G1_ROUTE_KEY, JSON.stringify(ACTIVE_G1_ROUTE));
       var prefix = '#sail-' + ACTIVE_G1_ROUTE.grade;
       var targetHash = prefix;
-      if (ACTIVE_G1_ROUTE.view === 'quiz' && ACTIVE_G1_ROUTE.id) {
+      if (ACTIVE_G1_ROUTE.view === 'listening-unit' && ACTIVE_G1_ROUTE.id) {
+        targetHash = prefix + '/listening/' + encodeURIComponent(ACTIVE_G1_ROUTE.id);
+      } else if (ACTIVE_G1_ROUTE.view === 'listening') {
+        targetHash = prefix + '/listening';
+      } else if (ACTIVE_G1_ROUTE.view === 'quiz' && ACTIVE_G1_ROUTE.id) {
         targetHash = prefix + '/' + encodeURIComponent(ACTIVE_G1_ROUTE.id) + '/quiz';
       } else if (ACTIVE_G1_ROUTE.view === 'reading' && ACTIVE_G1_ROUTE.id) {
         targetHash = prefix + '/' + encodeURIComponent(ACTIVE_G1_ROUTE.id) + '/reading';
@@ -1276,6 +1280,8 @@
       var g = mHash[1];
       var rest = String(mHash[2] || '').split('/').filter(Boolean);
       var id = decodeURIComponent(rest[0] || '');
+      if (id === 'listening' && rest[1]) return { grade: g, view: 'listening-unit', id: decodeURIComponent(rest[1]) };
+      if (id === 'listening') return { grade: g, view: 'listening', id: '' };
       if (id && rest[1] === 'quiz') return { grade: g, view: 'quiz', id: id };
       if (id && rest[1] === 'reading') return { grade: g, view: 'reading', id: id };
       if (id) return { grade: g, view: 'article', id: id };
@@ -1287,7 +1293,7 @@
       var raw = sessionStorage.getItem(G1_ROUTE_KEY);
       if (raw) {
         var parsed = JSON.parse(raw);
-        if (parsed && (parsed.view === 'folders' || ((parsed.view === 'article' || parsed.view === 'quiz' || parsed.view === 'reading') && parsed.id))) {
+        if (parsed && (parsed.view === 'folders' || parsed.view === 'listening' || ((parsed.view === 'article' || parsed.view === 'quiz' || parsed.view === 'reading' || parsed.view === 'listening-unit') && parsed.id))) {
           parsed.grade = sailNormGrade(parsed.grade || (parsed.id && parsed.id.indexOf('G2-') === 0 ? 'g2' : 'g1'));
           return parsed;
         }
@@ -1309,6 +1315,9 @@
   }
 
   function closeSGWindow(keepRoute) {
+    if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.cleanup) {
+      window.__KMZ_G1_LISTENING.cleanup();
+    }
     if (G1_QUIZ_ADV_TIMER) {
       window.clearTimeout(G1_QUIZ_ADV_TIMER);
       G1_QUIZ_ADV_TIMER = null;
@@ -1988,6 +1997,12 @@
     Object.keys(records || {}).forEach(function (missionId) {
       var rec = records[missionId];
       if (!rec || !missionId) return;
+      if (missionId.indexOf('G1-L') === 0) {
+        if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.hydrateRecord) {
+          window.__KMZ_G1_LISTENING.hydrateRecord(missionId, rec);
+        }
+        return;
+      }
       if (rec.reviewDone) {
         var prevPass = passMap[missionId] || {};
         passMap[missionId] = {
@@ -2902,77 +2917,137 @@
     });
   }
 
-  function openG1CleanFolders(routeMode, grade) {
+  function openG1CleanFolders(routeMode, grade, subTab) {
     var g = sailNormGrade(grade);
     var sess = currentSailStudent();
     if (!TEACHER_PREVIEW && (!sess || sess.grade !== g || !sess.pin)) {
-      openSailCleanLogin(g, function () { openG1CleanFolders(routeMode, g); });
+      openSailCleanLogin(g, function () { openG1CleanFolders(routeMode, g, subTab); });
       return;
     }
     var gTitle = sailGradeTitle(g);
-    saveG1Route({ grade: g, view: 'folders', id: '' }, routeMode || 'push');
+    var activeSub = (g === 'g1' && subTab === 'listening') ? 'listening' : 'reading';
+    saveG1Route({ grade: g, view: activeSub === 'listening' ? 'listening' : 'folders', id: '' }, routeMode || 'push');
     openG1CleanWindow(gTitle, function (view) {
       view.body.replaceChildren();
-      loadG1CleanData(g).then(function (gData) {
-        view.body.replaceChildren();
-        var pendingList = findPendingReviewFolders(gData);
-        var pendingMap = {};
-        pendingList.forEach(function (pf) { pendingMap[pf.id] = true; });
-        if (TEACHER_PREVIEW) {
-          view.body.appendChild(el('p', 'kmzSGNotice', '👩‍🏫 教師帳號模式：可直接點進任何已開放與教師測試（第 3～10 篇）文章的閱讀、解析與自評，不必強制考完 50 題單字；操作不會寫進學生紀錄。'));
-        } else if (pendingList.length) {
-          var firstPending = pendingList[0];
-          var numsText = pendingList.map(function (pf) { return '第' + pf.num + '篇'; }).join('、');
-          var warnBox = el('div', 'kmzG1PendingBanner');
-          warnBox.appendChild(el('span', '', '💡 提醒：' + numsText + '還沒完成檢討與自評，確實檢討才能真正進步！'));
-          var goPendingBtn = el('button', 'kmzG1EnterReadBtn kmzG1PendingGoBtn', '回第' + firstPending.num + '篇檢討 →');
-          goPendingBtn.type = 'button';
-          goPendingBtn.addEventListener('click', function () {
-            openG1CleanReading(firstPending, 'push', g);
-          });
-          warnBox.appendChild(goPendingBtn);
-          view.body.appendChild(warnBox);
+      var modeBar = null;
+      var contentHost = el('div', 'kmzG1Body');
+      if (g === 'g1') {
+        modeBar = el('div', 'kmzG1ModeTabs');
+        modeBar.setAttribute('role', 'tablist');
+        var readTabBtn = el('button', 'kmzG1ModeTabBtn' + (activeSub === 'reading' ? ' isActive' : ''));
+        readTabBtn.type = 'button';
+        readTabBtn.setAttribute('role', 'tab');
+        readTabBtn.append(el('span', '', '📖 閱讀練習'), el('span', 'kmzG1ModeTabCount', '30 篇'));
+        var listenTabBtn = el('button', 'kmzG1ModeTabBtn' + (activeSub === 'listening' ? ' isActive' : ''));
+        listenTabBtn.type = 'button';
+        listenTabBtn.setAttribute('role', 'tab');
+        listenTabBtn.append(el('span', '', '🎧 聽力練習'), el('span', 'kmzG1ModeTabCount', '2 篇'));
+
+        function syncTabButtons() {
+          readTabBtn.classList.toggle('isActive', activeSub === 'reading');
+          listenTabBtn.classList.toggle('isActive', activeSub === 'listening');
         }
-        var passMap = g1LoadVocabPassMap();
-        var readMap = g1LoadReadProgMap();
-        var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
-        (gData.folders || []).forEach(function (folder) {
-          var open = folderOpenForViewer(folder);
-          var teacherOnly = !!(TEACHER_PREVIEW && folder.teacherReady && !folder.ready);
-          var rp = readMap[folder.id];
-          var st = passMap[folder.id];
-          var isThisPending = !!pendingMap[folder.id];
-          var itemCls = 'kmzG1FolderItem'
-            + (isThisPending ? ' isReviewPending' : (folder.ready ? ' isReady' : (teacherOnly ? ' isTeacherReady' : ' isPending')));
-          var btn = el('button', itemCls);
-          btn.type = 'button';
-          btn.appendChild(el('span', 'kmzG1FolderLabel', folder.label));
-          if (teacherOnly) {
-            btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '教師測試'));
-          } else if (isThisPending) {
-            btn.appendChild(el('span', 'kmzG1FolderPassTag isNeedReview', '待檢討自評'));
-          } else if (folder.ready && rp && rp.completedReview) {
-            btn.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 已完成'));
-          } else if (folder.ready && st && st.passed) {
-            btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '✓ 單字已通過'));
-          }
-          if (isThisPending) {
-            btn.addEventListener('click', function () {
-              openG1CleanReading(folder, 'push', g);
-            });
-          } else if (open) {
-            btn.addEventListener('click', function () {
-              openG1CleanArticleVocab(folder, 'push', g);
-            });
-          } else {
-            btn.disabled = true;
-          }
-          grid.appendChild(btn);
+        readTabBtn.addEventListener('click', function () {
+          if (activeSub === 'reading') return;
+          activeSub = 'reading';
+          syncTabButtons();
+          saveG1Route({ grade: g, view: 'folders', id: '' }, 'replace');
+          renderReadingPane();
         });
-        view.body.appendChild(grid);
-      }).catch(function () {
-        view.body.appendChild(el('p', 'emptyFolderNote', '載入失敗，請重新整理頁面。'));
-      });
+        listenTabBtn.addEventListener('click', function () {
+          if (activeSub === 'listening') return;
+          activeSub = 'listening';
+          syncTabButtons();
+          saveG1Route({ grade: g, view: 'listening', id: '' }, 'replace');
+          renderListeningPane();
+        });
+        modeBar.append(readTabBtn, listenTabBtn);
+        view.body.append(modeBar, contentHost);
+      } else {
+        view.body.appendChild(contentHost);
+      }
+
+      function renderListeningPane() {
+        contentHost.replaceChildren();
+        if (TEACHER_PREVIEW) {
+          contentHost.appendChild(el('p', 'kmzSGNotice', '👩‍🏫 教師帳號模式：可直接切換各關卡並一鍵展開聽力原稿與陷阱解析，操作不會寫進學生紀錄。'));
+        }
+        var listenWrap = el('div', 'kmzG1Body');
+        contentHost.appendChild(listenWrap);
+        if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.renderUnitList) {
+          window.__KMZ_G1_LISTENING.renderUnitList(listenWrap);
+        } else {
+          listenWrap.appendChild(el('p', 'emptyFolderNote', '聽力模組尚未載入，請重新整理頁面。'));
+        }
+      }
+
+      function renderReadingPane() {
+        contentHost.replaceChildren();
+        loadG1CleanData(g).then(function (gData) {
+          if (g === 'g1' && activeSub !== 'reading') return;
+          contentHost.replaceChildren();
+          var pendingList = findPendingReviewFolders(gData);
+          var pendingMap = {};
+          pendingList.forEach(function (pf) { pendingMap[pf.id] = true; });
+          if (TEACHER_PREVIEW) {
+            contentHost.appendChild(el('p', 'kmzSGNotice', '👩‍🏫 教師帳號模式：可直接點進任何已開放與教師測試（第 3～10 篇）文章的閱讀、解析與自評，不必強制考完 50 題單字；操作不會寫進學生紀錄。'));
+          } else if (pendingList.length) {
+            var firstPending = pendingList[0];
+            var numsText = pendingList.map(function (pf) { return '第' + pf.num + '篇'; }).join('、');
+            var warnBox = el('div', 'kmzG1PendingBanner');
+            warnBox.appendChild(el('span', '', '💡 提醒：' + numsText + '還沒完成檢討與自評，確實檢討才能真正進步！'));
+            var goPendingBtn = el('button', 'kmzG1EnterReadBtn kmzG1PendingGoBtn', '回第' + firstPending.num + '篇檢討 →');
+            goPendingBtn.type = 'button';
+            goPendingBtn.addEventListener('click', function () {
+              openG1CleanReading(firstPending, 'push', g);
+            });
+            warnBox.appendChild(goPendingBtn);
+            contentHost.appendChild(warnBox);
+          }
+          var passMap = g1LoadVocabPassMap();
+          var readMap = g1LoadReadProgMap();
+          var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
+          (gData.folders || []).forEach(function (folder) {
+            var open = folderOpenForViewer(folder);
+            var teacherOnly = !!(TEACHER_PREVIEW && folder.teacherReady && !folder.ready);
+            var rp = readMap[folder.id];
+            var st = passMap[folder.id];
+            var isThisPending = !!pendingMap[folder.id];
+            var itemCls = 'kmzG1FolderItem'
+              + (isThisPending ? ' isReviewPending' : (folder.ready ? ' isReady' : (teacherOnly ? ' isTeacherReady' : ' isPending')));
+            var btn = el('button', itemCls);
+            btn.type = 'button';
+            btn.appendChild(el('span', 'kmzG1FolderLabel', folder.label));
+            if (teacherOnly) {
+              btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '教師測試'));
+            } else if (isThisPending) {
+              btn.appendChild(el('span', 'kmzG1FolderPassTag isNeedReview', '待檢討自評'));
+            } else if (folder.ready && rp && rp.completedReview) {
+              btn.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 已完成'));
+            } else if (folder.ready && st && st.passed) {
+              btn.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '✓ 單字已通過'));
+            }
+            if (isThisPending) {
+              btn.addEventListener('click', function () {
+                openG1CleanReading(folder, 'push', g);
+              });
+            } else if (open) {
+              btn.addEventListener('click', function () {
+                openG1CleanArticleVocab(folder, 'push', g);
+              });
+            } else {
+              btn.disabled = true;
+            }
+            grid.appendChild(btn);
+          });
+          contentHost.appendChild(grid);
+        }).catch(function () {
+          contentHost.appendChild(el('p', 'emptyFolderNote', '載入失敗，請重新整理頁面。'));
+        });
+      }
+
+      if (activeSub === 'listening') renderListeningPane();
+      else renderReadingPane();
     });
   }
 
@@ -7917,6 +7992,20 @@
       G1_RESTORING = false;
       return;
     }
+    if (g === 'g1' && saved.view === 'listening-unit' && saved.id) {
+      G1_RESTORING = false;
+      if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.openUnit) {
+        window.__KMZ_G1_LISTENING.openUnit(saved.id, 'replace');
+      } else {
+        openG1CleanFolders('replace', 'g1', 'listening');
+      }
+      return;
+    }
+    if (g === 'g1' && saved.view === 'listening') {
+      G1_RESTORING = false;
+      openG1CleanFolders('replace', 'g1', 'listening');
+      return;
+    }
     if ((saved.view === 'article' || saved.view === 'quiz' || saved.view === 'reading') && saved.id) {
       loadG1CleanData(g).then(function (gData) {
         G1_RESTORING = false;
@@ -7935,6 +8024,19 @@
       openG1CleanFolders('replace', g);
     }
   }
+
+  window.__KMZ_SAIL_BRIDGE = {
+    el: el,
+    scriptBaseUrl: scriptBaseUrl,
+    dataVer: function () { return DATA_VER; },
+    openG1CleanWindow: openG1CleanWindow,
+    openG1CleanFolders: openG1CleanFolders,
+    saveG1Route: saveG1Route,
+    currentSailStudent: currentSailStudent,
+    isTeacherPreview: function () { return !!TEACHER_PREVIEW; },
+    saveProgress: function (student, missionId, patch) { return api.saveProgress(student, missionId, patch); },
+    g1ScopedStorageKey: g1ScopedStorageKey
+  };
 
   function onGlossReady() {
     hydrateExtraGloss();
