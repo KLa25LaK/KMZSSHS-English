@@ -52,8 +52,8 @@
     return {
       step1: { done: false, correct: 0, total: 0, answers: {}, wrongWords: [] },
       step2: { done: false, correct: 0, total: 0, results: {} },
-      step3: { done: false, passed: false, bestRate: 0, lastRate: 0, sentDone: {}, missedWords: [] },
-      step4: { done: false, passed: false, bestRate: 0, lastRate: 0, sentDone: {}, missedWords: [] },
+      step3: { done: false, passed: false, bestRate: 0, freeBestRate: 0, lastRate: 0, sentDone: {}, missedWords: [] },
+      step4: { done: false, passed: false, bestRate: 0, freeBestRate: 0, lastRate: 0, sentDone: {}, missedWords: [] },
       completed: false,
       startedAt: Date.now(),
       updatedAt: Date.now()
@@ -2050,6 +2050,7 @@
                 var res = evaluateReadAloud(allSents, finalTxt);
                 ui.fullEval = res;
                 stepProg.lastRate = res.ratePct;
+                stepProg.freeBestRate = Math.max(Number(stepProg.freeBestRate) || 0, res.ratePct);
                 stepProg.bestRate = Math.max(Number(stepProg.bestRate) || 0, res.ratePct);
                 stepProg.missedWords = res.missedWords.slice(0, 20);
                 if (res.ratePct >= passRate) {
@@ -2059,8 +2060,10 @@
                 }
                 saveUnitProg(unit.id, prog, true);
                 ui.statusMsg = res.ratePct >= passRate
-                  ? ('🎉 恭喜過關！正確率 ' + res.ratePct + '%，已自動記錄存檔！')
-                  : ('🔄 本次正確率 ' + res.ratePct + '%，點文章紅字重聽發音後，再挑戰一次就能過關！');
+                  ? ('🎉 恭喜過關！正確率 ' + res.ratePct + '%，已解鎖下方「✨ AI 重音＋語調精評」並自動存檔！')
+                  : (res.ratePct >= 80
+                    ? ('🔓 免費逐字已達 ' + res.ratePct + '%，已解鎖下方「✨ AI 重音＋語調精評」！可繼續衝 85% 過關！')
+                    : ('🔄 本次正確率 ' + res.ratePct + '%（達 80% 解鎖 AI 重音語調精評），點文章紅字重聽再唸一次！'));
                 renderAll();
               },
               onError: function (code) {
@@ -2142,6 +2145,9 @@
           }
 
           // === Azure AI Stress & Prosody Assessment Panel (Class F0 with graceful fallback) ===
+          var AZURE_UNLOCK_RATE = 80;
+          var freeBest = Math.max(Number(stepProg.freeBestRate) || 0, Number(stepProg.bestRate) || 0);
+          var azureUnlocked = isTeacher || freeBest >= AZURE_UNLOCK_RATE;
           var azureBox = el('div', 'kmzLAzureBox');
           var azHead = el('div', 'kmzLAzureHead');
           azHead.appendChild(el('div', 'kmzLAzureTitle', '✨ 進階：AI 重音＋語調精評（Azure 專業評分）'));
@@ -2150,10 +2156,18 @@
           var azStatusTxt = !azureBackend.checked
             ? '檢查連線中…'
             : (azureBackend.classConfigured
-              ? (isTeacher ? '👩‍🏫 教師預覽不限次（F0 已連線）' : ('今日剩餘 ' + remainToday + ' / ' + AZURE_DAILY_LIMIT + ' 次（滿額自動改免費版）'))
+              ? (isTeacher
+                ? '👩‍🏫 教師預覽不限次（F0 已連線）'
+                : (azureUnlocked
+                  ? ('🔓 已解鎖｜今日剩餘 ' + remainToday + ' / ' + AZURE_DAILY_LIMIT + ' 次')
+                  : ('🔒 免費逐字達 80% 解鎖（目前 ' + freeBest + '%）')))
               : '⚙️ 待老師於 Cloudflare 填入 Azure F0 金鑰即可啟用');
-          azHead.appendChild(el('span', 'kmzLAzurePill' + (azureBackend.classConfigured ? ' isReady' : ''), azStatusTxt));
+          azHead.appendChild(el('span', 'kmzLAzurePill' + (azureBackend.classConfigured && azureUnlocked ? ' isReady' : ''), azStatusTxt));
           azureBox.appendChild(azHead);
+
+          if (!azureUnlocked) {
+            azureBox.appendChild(el('div', 'kmzLAzLockHint', '💡 請先按上方「🎤 開始自己唸整篇（免費逐字判讀）」練到 80% 以上（目前最佳：' + freeBest + '%），確認每個字都唸熟後，就會自動解鎖 AI 重音＋語調精評！'));
+          }
 
           var targetParaSents = paragraphs.length > 1 ? (paragraphs[ui.azureParaIdx] || paragraphs[0]) : allSents;
           var targetRefText = targetParaSents.map(function (s) { return s.text; }).join(' ');
@@ -2164,7 +2178,7 @@
             paragraphs.forEach(function (para, pi) {
               var pb = el('button', 'kmzLSpeedBtn' + (ui.azureParaIdx === pi ? ' isActive' : ''), '第 ' + (pi + 1) + ' 段（' + para.length + ' 句）');
               pb.type = 'button';
-              pb.disabled = ui.azureRec || ui.azureBusy;
+              pb.disabled = !azureUnlocked || ui.azureRec || ui.azureBusy;
               pb.addEventListener('click', function () {
                 ui.azureParaIdx = pi;
                 ui.azureRes = null;
@@ -2177,14 +2191,16 @@
           }
 
           var azCtrlRow = el('div', 'kmzLBtnRow');
-          var azBtnLabel = ui.azureBusy
-            ? '⏳ AI 正在分析重音與語調…'
-            : (ui.azureRec
-              ? ('⏹ 唸完了，送出 AI 精評（' + ui.azureSec + 's / ' + AZURE_MAX_SEC + 's）')
-              : (paragraphs.length > 1 ? ('✨ 錄第 ' + (ui.azureParaIdx + 1) + ' 段做 AI 重音＋語調精評') : '✨ 錄整篇做 AI 重音＋語調精評'));
+          var azBtnLabel = !azureUnlocked
+            ? ('🔒 先用免費逐字練到 80% 解鎖（目前 ' + freeBest + '%）')
+            : (ui.azureBusy
+              ? '⏳ AI 正在分析重音與語調…'
+              : (ui.azureRec
+                ? ('⏹ 唸完了，送出 AI 精評（' + ui.azureSec + 's / ' + AZURE_MAX_SEC + 's）')
+                : (paragraphs.length > 1 ? ('✨ 錄第 ' + (ui.azureParaIdx + 1) + ' 段做 AI 重音＋語調精評') : '✨ 錄整篇做 AI 重音＋語調精評')));
           var azBtn = el('button', ui.azureRec ? 'kmzLRecStopBtn' : 'kmzLAzureBtn', azBtnLabel);
           azBtn.type = 'button';
-          azBtn.disabled = ui.azureBusy || (!isTeacher && remainToday <= 0 && !ui.azureRec);
+          azBtn.disabled = !azureUnlocked || ui.azureBusy || (!isTeacher && remainToday <= 0 && !ui.azureRec);
           azBtn.addEventListener('click', function () {
             if (ui.azureRec) {
               stopWavRec(true);
@@ -2565,6 +2581,7 @@
     '.kmzLAzureTitle{font-size:15.5px;font-weight:900;color:#e0e7ff}',
     '.kmzLAzurePill{font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:rgba(15,23,42,.65);border:1px solid rgba(148,163,184,.4);color:#cbd5e1}',
     '.kmzLAzurePill.isReady{border-color:rgba(74,222,128,.55);color:#bbf7d0;background:rgba(20,83,45,.35)}',
+    '.kmzLAzLockHint{padding:9px 12px;border-radius:9px;background:rgba(15,23,42,.68);border:1px dashed rgba(165,180,252,.5);color:#e0e7ff;font-size:13.5px;font-weight:700;line-height:1.5}',
     '.kmzLAzureBtn{min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid #a5b4fc;background:linear-gradient(135deg,#4f46e5,#6366f1);color:#ffffff;font:inherit;font-size:15px;font-weight:900;cursor:pointer;transition:filter .14s}',
     '.kmzLAzureBtn:hover:not(:disabled){filter:brightness(1.1)}',
     '.kmzLAzureBtn:disabled{opacity:.5;cursor:not-allowed}',
