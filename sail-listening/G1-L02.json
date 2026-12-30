@@ -178,7 +178,8 @@
       "audio": "sail-listening/audio/G1-L02/d2.mp3",
       "tokens": ["Excuse me, could I ", { "blank": "ask" }, " for less ", { "blank": "sugar" }, " in my soybean milk?"],
       "choices": ["ask", "act", "answer", "sugar", "salt", "sauce"],
-      "tip": "ask for 連音時 k 音常輕化，聽起來很像 as-for。"
+      "tip": "ask for 連音時 k 音常輕化，聽起來很像 as-for。",
+      "phraseNote": "ask for + 名詞（要求……；點餐指定……）：日常點餐超常用，例如 ask for less sugar（少糖）、ask for less ice（少冰）。"
     },
     {
       "id": "d3",
@@ -188,7 +189,8 @@
       "audio": "sail-listening/audio/G1-L02/d3.mp3",
       "tokens": ["Relax! We still have ", { "blank": "plenty" }, " of time before the ", { "blank": "eight" }, " fifteen bus."],
       "choices": ["plenty", "twenty", "empty", "eight", "eighteen", "late"],
-      "tip": "近音＋時間雙重檢核：plenty（很多）別聽成 twenty，eight fifteen 別聽成 eighteen。"
+      "tip": "近音＋時間雙重檢核：plenty（很多）別聽成 twenty，eight fifteen 別聽成 eighteen。",
+      "phraseNote": "plenty of + 可數複數／不可數名詞（大量的、充足的）：如 plenty of time（充足時間）、plenty of protein（大量蛋白質）。"
     },
     {
       "id": "d4",
@@ -218,7 +220,8 @@
       "audio": "sail-listening/audio/G1-L02/d6.mp3",
       "tokens": ["", { "blank": "Few" }, " Britons eat a full fried breakfast on ", { "blank": "busy" }, " weekdays anymore."],
       "choices": ["Few", "Two", "True", "busy", "rainy", "lazy"],
-      "tip": "語氣關鍵字：Few 是否定詞「幾乎沒有」，搭配句尾 anymore，代表現在平日很少人這樣吃！"
+      "tip": "語氣關鍵字：Few 是否定詞「幾乎沒有」，搭配句尾 anymore，代表現在平日很少人這樣吃！",
+      "phraseNote": "Few + 複數名詞 ... anymore（如今幾乎很少人再……）：注意 few 前面沒有 a，本身就帶有強烈否定含義。"
     }
   ],
   "step3_quiz": {

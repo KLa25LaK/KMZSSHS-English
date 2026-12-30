@@ -501,7 +501,9 @@
         var s2Idx = 0;
         var s2TypingMode = false;
         var s2Selected = [];
-        var s2Checked = false;
+        var s2SlotState = []; // '' | 'hit' | 'miss'
+        var s2Status = 'idle'; // 'idle' | 'retry' | 'solved' | 'revealed'
+        var s2Attempts = 0;
         var s3TabIdx = 0;
         var s3RevealTeacher = false;
         var s4Mode = 'echo'; // 'echo' | 'shadow'
@@ -529,11 +531,13 @@
 
         function resetS2For(idx) {
           s2Idx = idx;
-          s2Checked = false;
+          s2Status = 'idle';
+          s2Attempts = 0;
           var item = unit.step2_dictation[idx];
           var blankCount = 0;
           (item.tokens || []).forEach(function (tk) { if (typeof tk === 'object' && tk.blank) blankCount++; });
           s2Selected = new Array(blankCount).fill('');
+          s2SlotState = new Array(blankCount).fill('');
         }
         resetS2For(0);
 
@@ -705,6 +709,7 @@
             fb.appendChild(el('p', 'kmzLRevealWord', cur.word + ' (' + cur.pos + ') — ' + cur.zh));
             fb.appendChild(el('p', 'kmzLRevealEn', cur.sentence));
             fb.appendChild(el('p', 'kmzLRevealZh', cur.sentenceZh));
+            if (cur.phraseNote) fb.appendChild(el('p', 'kmzLPhraseNote', '🧩 片語解析：' + cur.phraseNote));
             if (cur.tip) fb.appendChild(el('p', 'kmzLTip', '💡 聽力提醒：' + cur.tip));
 
             var fbRow = el('div', 'kmzLBtnRow');
@@ -775,6 +780,7 @@
           (cur.tokens || []).forEach(function (tk) {
             if (typeof tk === 'object' && tk.blank) blanks.push(tk.blank);
           });
+          var isDoneStep = s2Status === 'solved' || s2Status === 'revealed';
 
           var audioBar = el('div', 'kmzLAudioHero');
           var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放本句');
@@ -795,8 +801,9 @@
           audioBar.append(playBtn, slowBtn);
           box.appendChild(audioBar);
 
-          // Sentence with interactive blanks
+          // Sentence with interactive drop-target blanks
           var sentWrap = el('div', 'kmzLDictSent');
+          var slotNodes = [];
           var bIdx = 0;
           (cur.tokens || []).forEach(function (tk) {
             if (typeof tk === 'string') {
@@ -804,8 +811,8 @@
               return;
             }
             var slotIndex = bIdx++;
-            var expected = tk.blank;
             var val = s2Selected[slotIndex] || '';
+            var stFlag = s2SlotState[slotIndex] || '';
             if (s2TypingMode) {
               var inp = el('input', 'kmzLDictInput');
               inp.type = 'text';
@@ -813,91 +820,211 @@
               inp.placeholder = '空格 ' + (slotIndex + 1);
               inp.autocomplete = 'off';
               inp.spellcheck = false;
-              inp.disabled = s2Checked;
-              if (s2Checked) {
-                var okInp = val.trim().toLowerCase() === expected.toLowerCase();
-                inp.classList.add(okInp ? 'isHit' : 'isMiss');
-              }
+              inp.disabled = isDoneStep;
+              if (stFlag === 'hit') inp.classList.add('isHit');
+              else if (stFlag === 'miss') inp.classList.add('isMiss');
               inp.addEventListener('input', function () {
                 s2Selected[slotIndex] = inp.value;
+                if (s2SlotState[slotIndex]) {
+                  s2SlotState[slotIndex] = '';
+                  inp.classList.remove('isHit', 'isMiss');
+                }
               });
               sentWrap.appendChild(inp);
             } else {
-              var slotBtn = el('button', 'kmzLDictSlot' + (val ? ' isFilled' : ''), val || ('空格 ' + (slotIndex + 1)));
+              var slotBtn = el('button', 'kmzLDictSlot' + (val ? ' isFilled' : ''), val || ('拖到空格 ' + (slotIndex + 1)));
               slotBtn.type = 'button';
-              if (s2Checked) {
-                var okSlot = val.trim().toLowerCase() === expected.toLowerCase();
-                slotBtn.classList.add(okSlot ? 'isHit' : 'isMiss');
+              slotBtn.dataset.slotIndex = String(slotIndex);
+              if (stFlag === 'hit') slotBtn.classList.add('isHit');
+              else if (stFlag === 'miss') slotBtn.classList.add('isMiss');
+              if (isDoneStep) {
                 slotBtn.disabled = true;
               } else {
+                slotBtn.title = val ? '點一下可清空，或直接拖新字蓋掉' : '將下方字塊拖曳到此格';
                 slotBtn.addEventListener('click', function () {
                   if (s2Selected[slotIndex]) {
                     s2Selected[slotIndex] = '';
+                    s2SlotState[slotIndex] = '';
                     renderAll();
                   }
                 });
               }
+              slotNodes.push({ idx: slotIndex, el: slotBtn });
               sentWrap.appendChild(slotBtn);
             }
           });
           box.appendChild(sentWrap);
 
-          if (!s2TypingMode && !s2Checked) {
+          function setSlotWord(targetIdx, word) {
+            if (targetIdx < 0 || targetIdx >= blanks.length || isDoneStep) return;
+            s2Selected[targetIdx] = word;
+            s2SlotState[targetIdx] = '';
+            renderAll();
+          }
+
+          if (!s2TypingMode && !isDoneStep) {
             var bankWrap = el('div', 'kmzLChoiceBank');
-            bankWrap.appendChild(el('span', 'kmzLBankLabel', '點選聽到的字填入空格（含近音干擾字）：'));
+            bankWrap.appendChild(el('span', 'kmzLBankLabel', '✋ 把字塊「拖曳」進上方空格（重複拖新字可直接蓋掉；輕點字塊也可快填）：'));
             var bankRow = el('div', 'kmzLChipRow');
             (cur.choices || []).forEach(function (ch) {
               var used = s2Selected.indexOf(ch) !== -1;
               var cb = el('button', 'kmzLWordChip' + (used ? ' isUsed' : ''), ch);
               cb.type = 'button';
-              cb.addEventListener('click', function () {
-                var emptyPos = s2Selected.indexOf('');
-                if (emptyPos !== -1) {
-                  s2Selected[emptyPos] = ch;
-                } else {
-                  s2Selected[s2Selected.length - 1] = ch;
+
+              cb.addEventListener('pointerdown', function (ev) {
+                if (ev.button !== undefined && ev.button !== 0) return;
+                var startX = ev.clientX;
+                var startY = ev.clientY;
+                var moved = false;
+                var ghost = null;
+                var hoveredSlot = null;
+
+                function findDropSlot(cx, cy) {
+                  var pad = 12;
+                  for (var si = 0; si < slotNodes.length; si++) {
+                    var rect = slotNodes[si].el.getBoundingClientRect();
+                    if (cx >= rect.left - pad && cx <= rect.right + pad && cy >= rect.top - pad && cy <= rect.bottom + pad) {
+                      return slotNodes[si];
+                    }
+                  }
+                  return null;
                 }
-                renderAll();
+
+                function clearHover() {
+                  slotNodes.forEach(function (sn) { sn.el.classList.remove('isDropTarget'); });
+                  hoveredSlot = null;
+                }
+
+                function onMove(mv) {
+                  var dx = mv.clientX - startX;
+                  var dy = mv.clientY - startY;
+                  if (!moved && (dx * dx + dy * dy) > 36) {
+                    moved = true;
+                    ghost = el('div', 'kmzLDragGhost', ch);
+                    document.body.appendChild(ghost);
+                    cb.classList.add('isDraggingSrc');
+                  }
+                  if (!moved) return;
+                  mv.preventDefault();
+                  ghost.style.left = mv.clientX + 'px';
+                  ghost.style.top = mv.clientY + 'px';
+                  var hitSlot = findDropSlot(mv.clientX, mv.clientY);
+                  if (hitSlot !== hoveredSlot) {
+                    clearHover();
+                    if (hitSlot) {
+                      hoveredSlot = hitSlot;
+                      hitSlot.el.classList.add('isDropTarget');
+                    }
+                  }
+                }
+
+                function finish(upEv, cancelled) {
+                  window.removeEventListener('pointermove', onMove, { passive: false });
+                  window.removeEventListener('pointerup', onUp);
+                  window.removeEventListener('pointercancel', onCancel);
+                  cb.classList.remove('isDraggingSrc');
+                  if (ghost && ghost.parentNode) ghost.parentNode.removeChild(ghost);
+                  var droppedOn = !cancelled && moved ? (findDropSlot(upEv.clientX, upEv.clientY) || hoveredSlot) : null;
+                  clearHover();
+                  if (cancelled) return;
+                  if (moved) {
+                    if (droppedOn) setSlotWord(droppedOn.idx, ch);
+                  } else {
+                    // Quick tap fallback: prefer first wrong slot, then first empty slot, else overwrite last slot
+                    var missPos = s2SlotState.indexOf('miss');
+                    var emptyPos = s2Selected.indexOf('');
+                    var target = missPos !== -1 ? missPos : (emptyPos !== -1 ? emptyPos : (blanks.length - 1));
+                    setSlotWord(target, ch);
+                  }
+                }
+
+                function onUp(upEv) { finish(upEv, false); }
+                function onCancel(upEv) { finish(upEv, true); }
+
+                window.addEventListener('pointermove', onMove, { passive: false });
+                window.addEventListener('pointerup', onUp);
+                window.addEventListener('pointercancel', onCancel);
               });
+
               bankRow.appendChild(cb);
             });
             bankWrap.appendChild(bankRow);
             box.appendChild(bankWrap);
           }
 
-          if (!s2Checked) {
+          if (!isDoneStep) {
+            if (s2Status === 'retry') {
+              var retryHint = el('div', 'kmzLFeedback isMiss');
+              retryHint.appendChild(el('div', 'kmzLFeedbackTitle', '🔄 還有紅框空格不對喔！先不公布答案，再重聽一次並把新字拖過去蓋掉試試看！'));
+              retryHint.appendChild(el('p', 'kmzLTip', '💡 小技巧：點上方「🐢 慢速 0.85x」重聽一次，把紅框那格換成其他近音字再檢查。'));
+              box.appendChild(retryHint);
+            }
             var checkRow = el('div', 'kmzLBtnRow');
-            var checkBtn = el('button', 'kmzG1EnterReadBtn', '✓ 檢查本句');
+            var checkBtn = el('button', 'kmzG1EnterReadBtn', s2Status === 'retry' ? '✓ 再檢查一次' : '✓ 檢查本句');
             checkBtn.type = 'button';
             checkBtn.addEventListener('click', function () {
               var allOk = true;
+              s2Attempts++;
               for (var k = 0; k < blanks.length; k++) {
-                if ((s2Selected[k] || '').trim().toLowerCase() !== blanks[k].toLowerCase()) {
-                  allOk = false;
-                }
+                var okBlank = (s2Selected[k] || '').trim().toLowerCase() === blanks[k].toLowerCase();
+                s2SlotState[k] = okBlank ? 'hit' : 'miss';
+                if (!okBlank) allOk = false;
               }
-              s2Checked = true;
-              prog.step2.results[cur.id] = allOk;
-              var hitCount = 0;
-              items.forEach(function (it) { if (prog.step2.results[it.id]) hitCount++; });
-              prog.step2.correct = hitCount;
-              prog.step2.total = items.length;
-              if (Object.keys(prog.step2.results).length >= items.length) {
-                prog.step2.done = true;
-                saveUnitProg(unit.id, prog, true);
+              if (allOk) {
+                s2Status = 'solved';
+                prog.step2.results[cur.id] = true;
+                var hitCount = 0;
+                items.forEach(function (it) { if (prog.step2.results[it.id]) hitCount++; });
+                prog.step2.correct = hitCount;
+                prog.step2.total = items.length;
+                if (Object.keys(prog.step2.results).length >= items.length) {
+                  prog.step2.done = true;
+                  saveUnitProg(unit.id, prog, true);
+                } else {
+                  saveUnitProg(unit.id, prog, false);
+                }
               } else {
-                saveUnitProg(unit.id, prog, false);
+                s2Status = 'retry';
               }
               renderAll();
             });
             checkRow.appendChild(checkBtn);
+
+            if (s2Status === 'retry' || isTeacher) {
+              var revealBtn = el('button', 'kmzG1NavBtn', '👁️ 公布標準答案');
+              revealBtn.type = 'button';
+              revealBtn.addEventListener('click', function () {
+                s2Status = 'revealed';
+                for (var k = 0; k < blanks.length; k++) {
+                  var wasOk = (s2Selected[k] || '').trim().toLowerCase() === blanks[k].toLowerCase();
+                  s2Selected[k] = blanks[k];
+                  s2SlotState[k] = wasOk ? 'hit' : 'miss';
+                }
+                if (prog.step2.results[cur.id] === undefined) {
+                  prog.step2.results[cur.id] = false;
+                }
+                var hitCount = 0;
+                items.forEach(function (it) { if (prog.step2.results[it.id]) hitCount++; });
+                prog.step2.correct = hitCount;
+                prog.step2.total = items.length;
+                if (Object.keys(prog.step2.results).length >= items.length) {
+                  prog.step2.done = true;
+                  saveUnitProg(unit.id, prog, true);
+                } else {
+                  saveUnitProg(unit.id, prog, false);
+                }
+                renderAll();
+              });
+              checkRow.appendChild(revealBtn);
+            }
             box.appendChild(checkRow);
           } else {
-            var isPerfect = !!prog.step2.results[cur.id];
-            var fb = el('div', 'kmzLFeedback ' + (isPerfect ? 'isHit' : 'isMiss'));
-            fb.appendChild(el('div', 'kmzLFeedbackTitle', isPerfect ? '✅ 全部聽出來了！' : ('❌ 正確填空：' + blanks.join(' / '))));
+            var isPerfect = s2Status === 'solved';
+            var fb = el('div', 'kmzLFeedback ' + (isPerfect ? 'isHit' : 'isInfo'));
+            fb.appendChild(el('div', 'kmzLFeedbackTitle', isPerfect ? ('✅ 全部聽出來了！（嘗試 ' + Math.max(1, s2Attempts) + ' 次過關）') : ('📖 標準答案：' + blanks.join(' / '))));
             fb.appendChild(el('p', 'kmzLRevealEn', cur.text));
             fb.appendChild(el('p', 'kmzLRevealZh', cur.zh));
+            if (cur.phraseNote) fb.appendChild(el('p', 'kmzLPhraseNote', '🧩 片語解析：' + cur.phraseNote));
             if (cur.tip) fb.appendChild(el('p', 'kmzLTip', '💡 ' + cur.tip));
             var nextRow = el('div', 'kmzLBtnRow');
             var reBtn = el('button', 'kmzG1NavBtn', '🔊 再聽一次原句');
@@ -1684,6 +1811,7 @@
     '.kmzLRevealEn{margin:0;font-size:16px;font-weight:700;color:#f8fafc;line-height:1.55}',
     '.kmzLRevealZh{margin:0;font-size:14px;color:#cbd5e1;line-height:1.5}',
     '.kmzLParaLine{margin:0;font-size:14px;font-weight:800;color:#86efac;line-height:1.5}',
+    '.kmzLPhraseNote{margin:2px 0;padding:8px 11px;border-radius:8px;background:rgba(139,92,246,.18);border:1px solid rgba(196,181,253,.45);font-size:14px;font-weight:700;color:#ede9fe;line-height:1.55}',
     '.kmzLTip{margin:0;font-size:14px;color:#fde68a;line-height:1.55}',
     '.kmzLBtnRow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}',
     '.kmzLSummaryBox{padding:18px;border-radius:12px;background:rgba(30,41,59,.78);border:1px solid rgba(125,211,252,.4);display:grid;gap:12px}',
@@ -1691,17 +1819,21 @@
     '.kmzLWrongLine{margin:0;color:#fda4af;font-weight:700;line-height:1.55}',
     '.kmzLGoodLine{margin:0;color:#86efac;font-weight:700;line-height:1.55}',
     '.kmzLDictSent{padding:16px;border-radius:12px;background:rgba(30,41,59,.85);border:1px solid var(--line,#4a6085);font-size:18px;font-weight:700;line-height:2.1;color:#f8fafc}',
-    '.kmzLDictSlot{display:inline-flex;align-items:center;justify-content:center;min-width:96px;padding:2px 12px;margin:0 4px;border-radius:8px;border:2px dashed #7dd3fc;background:rgba(15,23,42,.85);color:#94a3b8;font:inherit;font-size:17px;font-weight:900;cursor:pointer;vertical-align:baseline}',
+    '.kmzLDictSlot{display:inline-flex;align-items:center;justify-content:center;min-width:110px;padding:3px 12px;margin:0 4px;border-radius:8px;border:2px dashed #7dd3fc;background:rgba(15,23,42,.85);color:#94a3b8;font:inherit;font-size:17px;font-weight:900;cursor:pointer;vertical-align:baseline;transition:transform .12s,border-color .12s,background .12s,box-shadow .12s}',
     '.kmzLDictSlot.isFilled{border-style:solid;color:#7dd3fc;background:rgba(56,189,248,.16)}',
+    '.kmzLDictSlot.isDropTarget{border-style:solid!important;border-color:#fbbf24!important;background:rgba(251,191,36,.24)!important;color:#fef3c7!important;transform:scale(1.06);box-shadow:0 0 0 3px rgba(251,191,36,.32)}',
     '.kmzLDictSlot.isHit,.kmzLDictInput.isHit{border-color:#22c55e!important;background:rgba(34,197,94,.22)!important;color:#bbf7d0!important}',
     '.kmzLDictSlot.isMiss,.kmzLDictInput.isMiss{border-color:#f43f5e!important;background:rgba(244,63,94,.22)!important;color:#fecdd3!important}',
     '.kmzLDictInput{width:128px;padding:3px 10px;margin:0 4px;border-radius:8px;border:2px solid #7dd3fc;background:#0f172a;color:#f8fafc;font:inherit;font-size:17px;font-weight:800}',
     '.kmzLChoiceBank{display:grid;gap:8px}',
     '.kmzLBankLabel{font-size:13.5px;font-weight:700;color:#cbd5e1}',
     '.kmzLChipRow{display:flex;flex-wrap:wrap;gap:8px}',
-    '.kmzLWordChip{min-height:42px;padding:8px 16px;border-radius:999px;border:1px solid #7dd3fc;background:rgba(56,189,248,.14);color:#e0f2fe;font:inherit;font-size:16px;font-weight:800;cursor:pointer}',
+    '.kmzLWordChip{min-height:42px;padding:8px 16px;border-radius:999px;border:1px solid #7dd3fc;background:rgba(56,189,248,.14);color:#e0f2fe;font:inherit;font-size:16px;font-weight:800;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}',
+    '.kmzLWordChip:active{cursor:grabbing}',
     '.kmzLWordChip:hover{background:rgba(56,189,248,.28)}',
-    '.kmzLWordChip.isUsed{opacity:.48}',
+    '.kmzLWordChip.isUsed{opacity:.52}',
+    '.kmzLWordChip.isDraggingSrc{opacity:.35}',
+    '.kmzLDragGhost{position:fixed;z-index:10100;pointer-events:none;transform:translate(-50%,-50%) scale(1.08);padding:9px 18px;border-radius:999px;border:2px solid #fbbf24;background:rgba(14,165,233,.95);color:#ffffff;font-size:17px;font-weight:900;box-shadow:0 10px 26px rgba(0,0,0,.48);white-space:nowrap}',
     '.kmzLScoreBanner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(34,197,94,.16);border:1px solid rgba(34,197,94,.5)}',
     '.kmzLScoreNum{font-size:17px;font-weight:900;color:#dcfce7}',
     '.kmzLQPanel{display:grid;gap:12px}',

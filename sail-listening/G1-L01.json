@@ -137,7 +137,8 @@
         { "key": "D", "text": "娛樂節目" }
       ],
       "answer": "C",
-      "tip": "origin 重音在第一音節 /ˈɔːrədʒɪn/，常被換句話說成 where it came from / history。"
+      "tip": "origin 重音在第一音節 /ˈɔːrədʒɪn/，常被換句話說成 where it came from / history。",
+      "phraseNote": "break the ice（打破僵局）：指說點輕鬆的話或做點事，緩和初次見面或尷尬的氣氛。"
     },
     {
       "id": "v8",
@@ -168,7 +169,8 @@
       "audio": "sail-listening/audio/G1-L01/d1.mp3",
       "tokens": ["This famous writer is ", { "blank": "credited" }, " with ", { "blank": "bringing" }, " lively phrases into daily English."],
       "choices": ["credited", "credit", "bringing", "breaking", "buying", "created"],
-      "tip": "注意 is credited with + V-ing：尾音 -ed 與後面的 with 連唸時很輕，容易誤聽成 credit。"
+      "tip": "注意 is credited with + V-ing：尾音 -ed 與後面的 with 連唸時很輕，容易誤聽成 credit。",
+      "phraseNote": "be credited with + V-ing（被歸功於……；被認為對……有功）：常用於介紹作家、科學家或某人的重要貢獻。"
     },
     {
       "id": "d2",
@@ -178,7 +180,8 @@
       "audio": "sail-listening/audio/G1-L01/d2.mp3",
       "tokens": ["I really want to join, but I have to ", { "blank": "turn" }, " him ", { "blank": "down" }, " tonight."],
       "choices": ["turn", "return", "down", "on", "up", "town"],
-      "tip": "連音重點：turn him down 的 h 常會弱化，聽起來很像 turn-im down！"
+      "tip": "連音重點：turn him down 的 h 常會弱化，聽起來很像 turn-im down！",
+      "phraseNote": "turn sb/sth down（拒絕某人／某個提議）：注意當受詞是代名詞（him / her / it）時，一定要放在 turn 和 down 中間。"
     },
     {
       "id": "d3",
@@ -188,7 +191,8 @@
       "audio": "sail-listening/audio/G1-L01/d3.mp3",
       "tokens": ["She wears her heart on her ", { "blank": "sleeve" }, ", so everyone knows how she ", { "blank": "feels" }, "."],
       "choices": ["sleeve", "sleep", "leaves", "feels", "falls", "fills"],
-      "tip": "長母音辨識：sleeve（袖子）vs sleep（睡覺）；feels（感受）vs fills（裝滿）。"
+      "tip": "長母音辨識：sleeve（袖子）vs sleep（睡覺）；feels（感受）vs fills（裝滿）。",
+      "phraseNote": "wear one's heart on one's sleeve（把心戴在袖子上 → 把情感表露無遺）：英文常見慣用語，比喻一個人喜怒哀樂全寫在臉上、毫不隱藏心事。"
     },
     {
       "id": "d4",
