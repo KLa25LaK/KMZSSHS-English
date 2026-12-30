@@ -45,9 +45,24 @@ def collect_jobs(unit_data: dict):
     for item in unit_data.get("step2_dictation", []):
         jobs.append((item["text"], item.get("voice", "female"), ROOT / item["audio"], RATE_DEFAULT))
 
-    quiz = unit_data.get("step3_quiz", {})
+    # Step 3: Short Read-Aloud (6 sentences)
+    sr = unit_data.get("step3_shortRead")
+    if sr:
+        v = sr.get("voice", "male")
+        for para in sr.get("paragraphs", []):
+            for s in para:
+                jobs.append((s["text"], v, ROOT / s["audio"], RATE_DEFAULT))
 
-    # Part B: Blind options
+    # Step 4: Full Passage Read-Aloud (15 sentences)
+    fr = unit_data.get("step4_fullRead")
+    if fr:
+        v = fr.get("voice", "female")
+        for para in fr.get("paragraphs", []):
+            for s in para:
+                jobs.append((s["text"], v, ROOT / s["audio"], RATE_DEFAULT))
+
+    # Legacy quiz support if present
+    quiz = unit_data.get("step3_quiz", {})
     for q in quiz.get("partB", []):
         v = q.get("voice", "female")
         jobs.append((q["stem"], v, ROOT / q["stemAudio"], RATE_DEFAULT))
@@ -55,14 +70,10 @@ def collect_jobs(unit_data: dict):
         for opt in q.get("options", []):
             spoken = f"{opt['key']}. {opt['text']}"
             jobs.append((spoken, opt_voice, ROOT / opt["audio"], RATE_DEFAULT))
-
-    # Part C: Dual-voice dialogues
     for q in quiz.get("partC", []):
         for turn in q.get("turns", []):
             jobs.append((turn["text"], turn.get("speaker", "W"), ROOT / turn["audio"], RATE_DEFAULT))
         jobs.append((f"Question: {q['question']}", "narrator", ROOT / q["questionAudio"], RATE_DEFAULT))
-
-    # Part D: Mini-talk
     pd = quiz.get("partD")
     if pd:
         v = pd.get("voice", "male")

@@ -52,8 +52,8 @@
     return {
       step1: { done: false, correct: 0, total: 0, answers: {}, wrongWords: [] },
       step2: { done: false, correct: 0, total: 0, results: {} },
-      step3: { done: false, submitted: false, answers: {}, correct: 0, total: 7, wrongIds: [] },
-      step4: { done: false, doneIds: [], speakSec: 0 },
+      step3: { done: false, passed: false, bestRate: 0, lastRate: 0, sentDone: {}, missedWords: [] },
+      step4: { done: false, passed: false, bestRate: 0, lastRate: 0, sentDone: {}, missedWords: [] },
       completed: false,
       startedAt: Date.now(),
       updatedAt: Date.now()
@@ -94,33 +94,46 @@
     var revTotal = (Number(s1.total) || 0) + (Number(s2.total) || 0);
     var revHit = (Number(s1.correct) || 0) + (Number(s2.correct) || 0);
     var revAcc = revTotal > 0 ? Math.round((revHit / revTotal) * 100) : 0;
-    var examTotal = Number(s3.total) || 7;
-    var examHit = Number(s3.correct) || 0;
-    var examScore = s3.submitted ? Math.round((examHit / examTotal) * 100) : null;
+    var s3Best = Number(s3.bestRate) || 0;
+    var s4Best = Number(s4.bestRate) || 0;
+    var hasReadScore = s3Best > 0 || s4Best > 0;
+    var mainScore = s4Best > 0 ? s4Best : (s3Best > 0 ? s3Best : null);
     var elapsedMin = Math.max(1, Math.round(((Date.now() - (prog.startedAt || Date.now())) / 60000)));
     if (elapsedMin > 45) elapsedMin = 12;
+
+    var mergedUnknown = [];
+    function pushUnique(arr) {
+      (arr || []).forEach(function (w) {
+        if (w && mergedUnknown.indexOf(w) === -1 && mergedUnknown.length < 25) mergedUnknown.push(w);
+      });
+    }
+    pushUnique(s1.wrongWords);
+    pushUnique(s3.missedWords);
+    pushUnique(s4.missedWords);
 
     b.saveProgress(stu, unitId, {
       reviewDone: !!(s1.done && s2.done),
       reviewMin: elapsedMin,
       reviewAccuracy: revAcc,
-      examDone: !!s3.submitted,
-      examScore: examScore,
-      correctCount: examHit,
-      totalCount: examTotal,
+      examDone: !!(s3.passed || s4.passed || hasReadScore),
+      examScore: mainScore,
+      correctCount: s4Best > 0 ? s4Best : s3Best,
+      totalCount: 100,
       clearDone: !!prog.completed,
-      answers: s3.answers || {},
-      wrongIds: s3.wrongIds || [],
-      unknownVocab: Array.isArray(s1.wrongWords) ? s1.wrongWords : [],
+      answers: { shortBest: s3Best, fullBest: s4Best },
+      wrongIds: (s4.missedWords && s4.missedWords.length) ? s4.missedWords.slice(0, 12) : (s3.missedWords || []).slice(0, 12),
+      unknownVocab: mergedUnknown,
       errorReasons: {
         listening: {
           step1Done: !!s1.done,
           step2Done: !!s2.done,
-          step4Done: !!s4.done,
-          speakSec: Math.round(Number(s4.speakSec) || 0)
+          step3Passed: !!s3.passed,
+          step3Best: s3Best,
+          step4Passed: !!s4.passed,
+          step4Best: s4Best
         }
       },
-      takeaway: prog.completed ? ('聽力練習完成｜開口 ' + Math.round(Number(s4.speakSec) || 0) + ' 秒') : ''
+      takeaway: (s3Best > 0 || s4Best > 0) ? ('短文朗讀 ' + s3Best + '%｜全文朗讀 ' + s4Best + '%') : ''
     }).catch(function () {});
   }
 
@@ -135,16 +148,10 @@
     if (extra) {
       if (extra.step1Done) prog.step1.done = true;
       if (extra.step2Done) prog.step2.done = true;
-      if (extra.step4Done) prog.step4.done = true;
-      if (extra.speakSec) prog.step4.speakSec = Math.max(prog.step4.speakSec || 0, Number(extra.speakSec) || 0);
-    }
-    if (rec.examDone) {
-      prog.step3.done = true;
-      prog.step3.submitted = true;
-      prog.step3.correct = Number(rec.correctCount) || 0;
-      prog.step3.total = Number(rec.totalCount) || 7;
-      if (rec.answers && Object.keys(rec.answers).length) prog.step3.answers = rec.answers;
-      if (Array.isArray(rec.wrongIds)) prog.step3.wrongIds = rec.wrongIds.slice();
+      if (extra.step3Passed) { prog.step3.passed = true; prog.step3.done = true; }
+      if (extra.step3Best) prog.step3.bestRate = Math.max(prog.step3.bestRate || 0, Number(extra.step3Best) || 0);
+      if (extra.step4Passed) { prog.step4.passed = true; prog.step4.done = true; }
+      if (extra.step4Best) prog.step4.bestRate = Math.max(prog.step4.bestRate || 0, Number(extra.step4Best) || 0);
     }
     if (rec.clearDone) prog.completed = true;
     if (Array.isArray(rec.unknownVocab) && rec.unknownVocab.length) {
@@ -398,8 +405,408 @@
     });
   }
 
+  // === Free Browser Speech Recognition + Word Alignment Engine ($0) ===
+  var SpeechRecCtor = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  var sttState = {
+    rec: null,
+    active: false,
+    continuous: false,
+    userStopped: false,
+    restartTimer: null,
+    finalParts: [],
+    latestTranscript: '',
+    onUpdate: null,
+    onDone: null,
+    onError: null
+  };
+
+  function stopSTT(invokeDone) {
+    sttState.userStopped = true;
+    if (sttState.restartTimer) {
+      window.clearTimeout(sttState.restartTimer);
+      sttState.restartTimer = null;
+    }
+    var rec = sttState.rec;
+    sttState.rec = null;
+    var wasActive = sttState.active;
+    sttState.active = false;
+    var doneCb = sttState.onDone;
+    var finalTxt = sttState.latestTranscript || sttState.finalParts.join(' ').trim();
+    sttState.onUpdate = null;
+    sttState.onDone = null;
+    sttState.onError = null;
+    if (rec) {
+      try {
+        rec.onresult = null;
+        rec.onerror = null;
+        rec.onend = null;
+        rec.stop();
+      } catch (e) {}
+    }
+    if (invokeDone && wasActive && doneCb) {
+      doneCb(finalTxt);
+    }
+  }
+
+  function startSTT(opts) {
+    opts = opts || {};
+    stopAudio();
+    stopSTT(false);
+    if (!SpeechRecCtor) {
+      if (opts.onError) opts.onError('unsupported');
+      return false;
+    }
+    sttState.active = true;
+    sttState.continuous = !!opts.continuous;
+    sttState.userStopped = false;
+    sttState.finalParts = [];
+    sttState.latestTranscript = '';
+    sttState.onUpdate = opts.onUpdate || null;
+    sttState.onDone = opts.onDone || null;
+    sttState.onError = opts.onError || null;
+
+    function launchSession() {
+      if (!sttState.active || sttState.userStopped) return;
+      var rec = new SpeechRecCtor();
+      rec.lang = 'en-US';
+      rec.interimResults = true;
+      rec.continuous = sttState.continuous;
+      rec.maxAlternatives = 3;
+      sttState.rec = rec;
+      var sessionFinal = '';
+
+      rec.onresult = function (ev) {
+        if (!sttState.active) return;
+        var finals = '';
+        var interim = '';
+        for (var i = 0; i < ev.results.length; i++) {
+          var res = ev.results[i];
+          var txt = (res[0] && res[0].transcript) ? res[0].transcript : '';
+          if (res.isFinal) finals += ' ' + txt;
+          else interim += ' ' + txt;
+        }
+        sessionFinal = finals.trim();
+        var combined = (sttState.finalParts.join(' ') + ' ' + sessionFinal + ' ' + interim).replace(/\s+/g, ' ').trim();
+        sttState.latestTranscript = combined;
+        if (sttState.onUpdate) sttState.onUpdate(combined, !!interim.trim());
+      };
+
+      rec.onerror = function (ev) {
+        var code = (ev && ev.error) || 'unknown';
+        if (code === 'no-speech' && sttState.continuous && !sttState.userStopped) {
+          return;
+        }
+        if (code === 'aborted' && sttState.userStopped) return;
+        var errCb = sttState.onError;
+        stopSTT(false);
+        if (errCb) errCb(code);
+      };
+
+      rec.onend = function () {
+        if (sessionFinal) {
+          sttState.finalParts.push(sessionFinal);
+          sessionFinal = '';
+        }
+        if (sttState.active && sttState.continuous && !sttState.userStopped) {
+          sttState.restartTimer = window.setTimeout(launchSession, 140);
+          return;
+        }
+        if (sttState.active) {
+          var finalTxt = (sttState.latestTranscript || sttState.finalParts.join(' ')).trim();
+          var doneCb = sttState.onDone;
+          sttState.active = false;
+          sttState.rec = null;
+          sttState.onUpdate = null;
+          sttState.onDone = null;
+          sttState.onError = null;
+          if (doneCb) doneCb(finalTxt);
+        }
+      };
+
+      try {
+        rec.start();
+      } catch (e) {
+        var errCb = sttState.onError;
+        stopSTT(false);
+        if (errCb) errCb('start-failed');
+      }
+    }
+
+    launchSession();
+    return true;
+  }
+
+  var CONTRACTIONS = {
+    "don't": 'do not', "doesn't": 'does not', "didn't": 'did not',
+    "can't": 'cannot', "won't": 'will not', "isn't": 'is not',
+    "aren't": 'are not', "wasn't": 'was not', "weren't": 'were not',
+    "haven't": 'have not', "hasn't": 'has not', "hadn't": 'had not',
+    "it's": 'it is', "that's": 'that is', "what's": 'what is',
+    "there's": 'there is', "he's": 'he is', "she's": 'she is',
+    "i'm": 'i am', "you're": 'you are', "we're": 'we are', "they're": 'they are',
+    "i've": 'i have', "you've": 'you have', "we've": 'we have', "they've": 'they have',
+    "i'll": 'i will', "you'll": 'you will', "we'll": 'we will', "they'll": 'they will',
+    "let's": 'let us', "wouldn't": 'would not', "couldn't": 'could not', "shouldn't": 'should not'
+  };
+
+  var NUM_MAP = {
+    '0': 'zero', '1': 'one', '2': 'two', '3': 'three', '4': 'four', '5': 'five',
+    '6': 'six', '7': 'seven', '8': 'eight', '9': 'nine', '10': 'ten',
+    '11': 'eleven', '12': 'twelve', '13': 'thirteen', '14': 'fourteen', '15': 'fifteen',
+    '20': 'twenty', '30': 'thirty', '40': 'forty', '50': 'fifty', '100': 'one hundred',
+    '400': 'four hundred', '108': 'one hundred eight'
+  };
+
+  var HOMOPHONE_GROUPS = [
+    ['their', 'there', 'theyre'],
+    ['to', 'too', 'two'],
+    ['for', 'four'],
+    ['our', 'hour'],
+    ['where', 'wear'],
+    ['hear', 'here'],
+    ['no', 'know'],
+    ['by', 'buy'],
+    ['right', 'write'],
+    ['soya', 'soy'],
+    ['britons', 'britains', 'britain'],
+    ['shakespeare', 'shakespeares'],
+    ['cafe', 'cafes'],
+    ['its', 'it'],
+    ['a', 'uh'],
+    ['an', 'and']
+  ];
+  var HOMOPHONE_ID = {};
+  HOMOPHONE_GROUPS.forEach(function (grp, gi) {
+    grp.forEach(function (w) { HOMOPHONE_ID[w] = gi + 1; });
+  });
+
+  var COMPOUND_MAP = {
+    'soy bean': 'soybean', 'week day': 'weekday', 'week days': 'weekdays',
+    'every day': 'everyday', 'some times': 'sometimes', 'text books': 'textbooks',
+    'text book': 'textbook', 'pan cake': 'pancake', 'pan cakes': 'pancakes',
+    'tea pot': 'teapot', 'break fast': 'breakfast', 'break fasts': 'breakfasts',
+    'with out': 'without', 'how ever': 'however', 'when ever': 'whenever',
+    'to day': 'today', 'some one': 'someone', 'every one': 'everyone',
+    'any more': 'anymore', 'on to': 'onto', 'in to': 'into', 'in side': 'inside',
+    'out side': 'outside', 'week end': 'weekend', 'week ends': 'weekends'
+  };
+
+  function normCleanWord(raw) {
+    var s = String(raw || '').toLowerCase()
+      .replace(/[’‘`]/g, "'")
+      .replace(/[^a-z0-9']/g, '');
+    if (s.endsWith("'s")) s = s.slice(0, -2);
+    s = s.replace(/'/g, '');
+    return s;
+  }
+
+  function normalizeSpokenWords(transcript) {
+    var txt = String(transcript || '').toLowerCase()
+      .replace(/[’‘`]/g, "'")
+      .replace(/[—–-]/g, ' ');
+    Object.keys(CONTRACTIONS).forEach(function (k) {
+      txt = txt.replace(new RegExp('\\b' + k.replace("'", "'") + '\\b', 'g'), CONTRACTIONS[k]);
+    });
+    var rawArr = txt.replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean);
+    var expanded = [];
+    rawArr.forEach(function (w) {
+      if (NUM_MAP[w]) {
+        NUM_MAP[w].split(' ').forEach(function (nw) { expanded.push(nw); });
+      } else {
+        expanded.push(normCleanWord(w));
+      }
+    });
+    // Merge common split compounds (e.g., "soy bean" -> "soybean")
+    var out = [];
+    for (var i = 0; i < expanded.length; i++) {
+      if (i + 1 < expanded.length) {
+        var pair = expanded[i] + ' ' + expanded[i + 1];
+        if (COMPOUND_MAP[pair]) {
+          out.push(COMPOUND_MAP[pair]);
+          i++;
+          continue;
+        }
+      }
+      if (expanded[i]) out.push(expanded[i]);
+    }
+    return out;
+  }
+
+  function tokenizeExpectedSentences(sentences) {
+    var tokens = [];
+    (sentences || []).forEach(function (sent, sIdx) {
+      // Split on whitespace or em-dash while keeping readable display words
+      var rawParts = String(sent.text || '').replace(/—/g, ' — ').split(/\s+/).filter(Boolean);
+      rawParts.forEach(function (part) {
+        if (part === '—' || /^[^A-Za-z0-9]+$/.test(part)) {
+          tokens.push({ display: part, isPunct: true, sentIdx: sIdx, sentId: sent.id });
+          return;
+        }
+        // Handle hyphenated words like brand-new by splitting into individual matchable words
+        if (part.indexOf('-') !== -1 && /[A-Za-z]-[A-Za-z]/.test(part)) {
+          var subs = part.split('-');
+          subs.forEach(function (sub, subI) {
+            var disp = subI < subs.length - 1 ? (sub + '-') : sub;
+            var low = sub.toLowerCase().replace(/[’‘`]/g, "'");
+            var norm = normCleanWord(low);
+            tokens.push({
+              display: disp,
+              isPunct: !norm,
+              norm: norm,
+              sentIdx: sIdx,
+              sentId: sent.id,
+              noSpaceAfter: subI < subs.length - 1
+            });
+          });
+          return;
+        }
+        var lowKey = part.toLowerCase().replace(/[’‘`]/g, "'").replace(/^[^a-z0-9]+|[^a-z0-9']+$/g, '');
+        if (CONTRACTIONS[lowKey]) {
+          tokens.push({
+            display: part,
+            isPunct: false,
+            norm: normCleanWord(lowKey),
+            altSeq: CONTRACTIONS[lowKey].split(' '),
+            sentIdx: sIdx,
+            sentId: sent.id
+          });
+          return;
+        }
+        var norm = normCleanWord(part);
+        tokens.push({
+          display: part,
+          isPunct: !norm,
+          norm: norm,
+          sentIdx: sIdx,
+          sentId: sent.id
+        });
+      });
+    });
+    return tokens;
+  }
+
+  function levenshtein(a, b) {
+    if (a === b) return 0;
+    if (Math.abs(a.length - b.length) > 2) return 3;
+    var prev = [];
+    for (var j = 0; j <= b.length; j++) prev[j] = j;
+    for (var i = 1; i <= a.length; i++) {
+      var cur = [i];
+      for (var k = 1; k <= b.length; k++) {
+        var cost = a[i - 1] === b[k - 1] ? 0 : 1;
+        cur[k] = Math.min(cur[k - 1] + 1, prev[k] + 1, prev[k - 1] + cost);
+      }
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+
+  function wordsMatch(expNorm, spkNorm) {
+    if (!expNorm || !spkNorm) return false;
+    if (expNorm === spkNorm) return true;
+    if (HOMOPHONE_ID[expNorm] && HOMOPHONE_ID[expNorm] === HOMOPHONE_ID[spkNorm]) return true;
+    // Allow minor possessive/plural or 1-char STT slip on longer words
+    if (expNorm.length >= 4 && (expNorm + 's' === spkNorm || spkNorm + 's' === expNorm)) return true;
+    if (expNorm.length >= 6 && spkNorm.length >= 6 && levenshtein(expNorm, spkNorm) <= 1) return true;
+    return false;
+  }
+
+  function evaluateReadAloud(sentences, spokenTranscript) {
+    var allTokens = tokenizeExpectedSentences(sentences);
+    var wordIndices = [];
+    allTokens.forEach(function (tk, i) {
+      if (!tk.isPunct) wordIndices.push(i);
+    });
+    var expWords = wordIndices.map(function (i) { return allTokens[i]; });
+    var spkWords = normalizeSpokenWords(spokenTranscript);
+
+    var n = expWords.length;
+    var m = spkWords.length;
+
+    // Order-preserving LCS DP
+    var dp = new Array(n + 1);
+    for (var i = 0; i <= n; i++) dp[i] = new Uint16Array(m + 1);
+
+    for (var r = 1; r <= n; r++) {
+      var ew = expWords[r - 1].norm;
+      var alt = expWords[r - 1].altSeq;
+      for (var c = 1; c <= m; c++) {
+        var sw = spkWords[c - 1];
+        var matched = wordsMatch(ew, sw);
+        if (!matched && alt && alt.length === 2 && c >= 2 && wordsMatch(alt[0], spkWords[c - 2]) && wordsMatch(alt[1], sw)) {
+          matched = true;
+        }
+        if (matched) {
+          dp[r][c] = dp[r - 1][c - 1] + 1;
+        } else {
+          dp[r][c] = dp[r - 1][c] >= dp[r][c - 1] ? dp[r - 1][c] : dp[r][c - 1];
+        }
+      }
+    }
+
+    // Backtrack matches
+    var matchSpkPos = new Array(n).fill(-1);
+    var ri = n;
+    var ci = m;
+    while (ri > 0 && ci > 0) {
+      var ew2 = expWords[ri - 1].norm;
+      var alt2 = expWords[ri - 1].altSeq;
+      var sw2 = spkWords[ci - 1];
+      var m2 = wordsMatch(ew2, sw2);
+      if (!m2 && alt2 && alt2.length === 2 && ci >= 2 && wordsMatch(alt2[0], spkWords[ci - 2]) && wordsMatch(alt2[1], sw2)) {
+        m2 = true;
+      }
+      if (m2 && dp[ri][ci] === dp[ri - 1][ci - 1] + 1) {
+        matchSpkPos[ri - 1] = ci - 1;
+        ri--;
+        ci--;
+      } else if (dp[ri - 1][ci] >= dp[ri][ci - 1]) {
+        ri--;
+      } else {
+        ci--;
+      }
+    }
+
+    var hitCount = 0;
+    var missedUnique = [];
+    for (var k = 0; k < n; k++) {
+      var tk = expWords[k];
+      if (matchSpkPos[k] !== -1) {
+        tk.status = 'hit';
+        hitCount++;
+      } else {
+        tk.status = 'miss';
+        // Find nearby unmatched spoken word as possible "heard as" hint
+        var prevSpk = -1;
+        for (var p = k - 1; p >= 0; p--) { if (matchSpkPos[p] !== -1) { prevSpk = matchSpkPos[p]; break; } }
+        var nextSpk = m;
+        for (var q = k + 1; q < n; q++) { if (matchSpkPos[q] !== -1) { nextSpk = matchSpkPos[q]; break; } }
+        var cand = [];
+        for (var s = prevSpk + 1; s < nextSpk && cand.length < 2; s++) {
+          cand.push(spkWords[s]);
+        }
+        tk.heard = cand.join(' ');
+        var cleanDisplay = tk.display.replace(/^[^A-Za-z]+|[^A-Za-z'-]+$/g, '');
+        if (cleanDisplay && missedUnique.indexOf(cleanDisplay) === -1) {
+          missedUnique.push(cleanDisplay);
+        }
+      }
+    }
+
+    var ratePct = n > 0 ? Math.round((hitCount / n) * 100) : 0;
+    return {
+      tokens: allTokens,
+      hitCount: hitCount,
+      totalWords: n,
+      ratePct: ratePct,
+      missedWords: missedUnique,
+      spokenCount: m
+    };
+  }
+
   function cleanupAll() {
     stopAudio();
+    stopSTT(false);
     stopMic();
   }
 
@@ -435,9 +842,10 @@
         var right = el('div', 'kmzLUnitRight');
         if (prog.completed) {
           right.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 已完成'));
-        } else if (prog.step3 && prog.step3.submitted) {
-          var sc = Math.round(((prog.step3.correct || 0) / (prog.step3.total || 7)) * 100);
-          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '實戰 ' + sc + ' 分'));
+        } else if (prog.step4 && prog.step4.bestRate > 0) {
+          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '全文 ' + prog.step4.bestRate + '%'));
+        } else if (prog.step3 && prog.step3.bestRate > 0) {
+          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '短文 ' + prog.step3.bestRate + '%'));
         } else if (prog.step1.done || prog.step2.done) {
           right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '進行中'));
         } else {
@@ -488,8 +896,8 @@
         var prog = getUnitProg(unit.id);
         var activeStep = 1;
         if (prog.step1.done && !prog.step2.done) activeStep = 2;
-        else if (prog.step1.done && prog.step2.done && !prog.step3.submitted) activeStep = 3;
-        else if (prog.step3.submitted && !prog.completed) activeStep = 4;
+        else if (prog.step1.done && prog.step2.done && !prog.step3.passed) activeStep = 3;
+        else if (prog.step3.passed && !prog.completed) activeStep = 4;
 
         var rate = 1.0;
         var isTeacher = !!(b.isTeacherPreview && b.isTeacherPreview());
@@ -504,30 +912,12 @@
         var s2SlotState = []; // '' | 'hit' | 'miss'
         var s2Status = 'idle'; // 'idle' | 'retry' | 'solved' | 'revealed'
         var s2Attempts = 0;
-        var s3TabIdx = 0;
-        var s3RevealTeacher = false;
-        var s4Mode = 'echo'; // 'echo' | 'shadow'
-        var s4TextMode = 'blind'; // 'blind' | 'zh' | 'en'
-        var s4ActiveIdx = -1;
-        var s4StatusMsg = '';
-        var s4MicErr = '';
-        var s4MicLevel = 0;
-        var s4AutoRunning = false;
 
-        // Flatten Step 3 items into 7 navigable questions
-        var s3Items = [];
-        (unit.step3_quiz.partB || []).forEach(function (q, i) {
-          s3Items.push({ kind: 'B', code: 'B' + (i + 1), q: q });
-        });
-        (unit.step3_quiz.partC || []).forEach(function (q, i) {
-          s3Items.push({ kind: 'C', code: 'C' + (i + 1), q: q });
-        });
-        var pd = unit.step3_quiz.partD;
-        if (pd && pd.questions) {
-          pd.questions.forEach(function (q, i) {
-            s3Items.push({ kind: 'D', code: 'D' + (i + 1), q: q, partD: pd });
-          });
-        }
+        // Read-aloud state for Step 3 (short 6-sent) & Step 4 (full 15-sent)
+        var readUI = {
+          3: { subMode: 'sentence', showZh: true, activeSentId: '', playingAll: false, sentResults: {}, fullEval: null, fullTranscript: '', isListeningSent: '', isListeningFull: false, statusMsg: '', errMsg: '', inspectMsg: '' },
+          4: { subMode: 'sentence', showZh: true, activeSentId: '', playingAll: false, sentResults: {}, fullEval: null, fullTranscript: '', isListeningSent: '', isListeningFull: false, statusMsg: '', errMsg: '', inspectMsg: '' }
+        };
 
         function resetS2For(idx) {
           s2Idx = idx;
@@ -551,15 +941,21 @@
           var stepsMeta = [
             { n: 1, title: '1. 聽音秒認', done: !!prog.step1.done },
             { n: 2, title: '2. 挖空精聽', done: !!prog.step2.done },
-            { n: 3, title: '3. 無字實戰', done: !!prog.step3.submitted },
-            { n: 4, title: '4. 遮字覆誦', done: !!prog.completed }
+            { n: 3, title: '3. 短文跟唸', done: !!prog.step3.passed },
+            { n: 4, title: '4. 全文朗讀', done: !!prog.step4.passed || !!prog.completed }
           ];
           stepsMeta.forEach(function (sm) {
             var sb = el('button', 'kmzLStepBtn' + (activeStep === sm.n ? ' isActive' : '') + (sm.done ? ' isDone' : ''), (sm.done ? '✓ ' : '') + sm.title);
             sb.type = 'button';
             sb.addEventListener('click', function () {
               stopAudio();
-              s4AutoRunning = false;
+              stopSTT(false);
+              readUI[3].playingAll = false;
+              readUI[3].isListeningSent = '';
+              readUI[3].isListeningFull = false;
+              readUI[4].playingAll = false;
+              readUI[4].isListeningSent = '';
+              readUI[4].isListeningFull = false;
               activeStep = sm.n;
               renderAll();
             });
@@ -762,7 +1158,7 @@
               resetS2For(0);
               renderAll();
             });
-            var go3 = el('button', 'kmzG1EnterReadBtn', '進入第 3 關：無字實戰測驗 →');
+            var go3 = el('button', 'kmzG1EnterReadBtn', '進入第 3 關：6 句短文跟唸判讀 →');
             go3.type = 'button';
             go3.addEventListener('click', function () {
               stopAudio();
@@ -1046,696 +1442,507 @@
           }
         }
 
-        // === STEP 3: Blind Exam Simulation (Part B / C / D) ===
-        function renderStep3(box) {
-          var submitted = !!prog.step3.submitted;
-          var showKey = submitted || s3RevealTeacher;
+        // === SHARED READ-ALOUD ENGINE FOR STEP 3 (6 sents) & STEP 4 (15 sents) ===
+        function renderReadAloudStep(box, stepNum, dataObj) {
+          if (!dataObj || !dataObj.paragraphs) {
+            box.appendChild(el('p', 'emptyFolderNote', '本關文章資料尚未就緒。'));
+            return;
+          }
+          var ui = readUI[stepNum];
+          var stepProg = stepNum === 3 ? prog.step3 : prog.step4;
+          var passRate = Number(dataObj.passRate) || 85;
+          var paragraphs = dataObj.paragraphs || [];
+          var allSents = [];
+          paragraphs.forEach(function (para, pi) {
+            para.forEach(function (s) {
+              allSents.push(Object.assign({}, s, { paraIdx: pi }));
+            });
+          });
 
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '🎧 第 3 關｜高一英聽實戰（Part B 無字對答 ＋ Part C 男女對話 ＋ Part D 短講）'));
-          if (isTeacher && !submitted) {
-            var tBtn = el('button', 'kmzLSpeedBtn' + (s3RevealTeacher ? ' isActive' : ''), s3RevealTeacher ? '👁️ 隱藏解析（學生視角）' : '👩‍🏫 教師直接看原稿與解析');
-            tBtn.type = 'button';
-            tBtn.addEventListener('click', function () {
-              s3RevealTeacher = !s3RevealTeacher;
-              renderAll();
-            });
-            header.appendChild(tBtn);
-          }
+          var titleText = stepNum === 3
+            ? ('🗣️ 第 3 關｜短文跟唸＋自己唸整篇（共 ' + allSents.length + ' 句，' + passRate + '% 過關）')
+            : ('📖 第 4 關｜完整文章跟唸＋自己唸整篇（共 ' + allSents.length + ' 句，' + passRate + '% 過關）');
+          header.appendChild(el('h3', 'kmzLCardTitle', titleText));
+          var badgeTxt = stepProg.passed
+            ? ('✓ 已過關（最佳 ' + (stepProg.bestRate || 0) + '%）')
+            : (stepProg.bestRate > 0 ? ('目前最佳 ' + stepProg.bestRate + '% / 過關 ' + passRate + '%') : ('過關門檻 ' + passRate + '%'));
+          header.appendChild(el('span', 'kmzLBadge' + (stepProg.passed ? ' isPassedBadge' : ''), badgeTxt));
           box.appendChild(header);
 
-          if (submitted) {
-            var sc = Math.round(((prog.step3.correct || 0) / s3Items.length) * 100);
-            var banner = el('div', 'kmzLScoreBanner');
-            banner.appendChild(el('span', 'kmzLScoreNum', '實戰成績：' + sc + ' 分（' + prog.step3.correct + ' / ' + s3Items.length + ' 題）'));
-            var go4 = el('button', 'kmzG1EnterReadBtn', '進入第 4 關：遮字覆誦收尾 →');
-            go4.type = 'button';
-            go4.addEventListener('click', function () {
-              stopAudio();
-              activeStep = 4;
-              renderAll();
-            });
-            var redo3 = el('button', 'kmzG1NavBtn', '重做本關');
-            redo3.type = 'button';
-            redo3.addEventListener('click', function () {
-              stopAudio();
-              prog.step3.submitted = false;
-              prog.step3.answers = {};
-              prog.step3.correct = 0;
-              prog.step3.wrongIds = [];
-              s3TabIdx = 0;
-              saveUnitProg(unit.id, prog, false);
-              renderAll();
-            });
-            var bActs = el('div', 'kmzLBtnRow');
-            bActs.append(redo3, go4);
-            banner.appendChild(bActs);
-            box.appendChild(banner);
+          // Article title strip
+          var artStrip = el('div', 'kmzLRTitleStrip');
+          artStrip.appendChild(el('div', 'kmzLREnTitle', dataObj.title || ''));
+          if (dataObj.zhTitle) artStrip.appendChild(el('div', 'kmzLRZhTitle', dataObj.zhTitle));
+          box.appendChild(artStrip);
+
+          // Sub-mode switcher + Chinese toggle
+          var subRow = el('div', 'kmzLRSubRow');
+          var subTabs = el('div', 'kmzLRSubTabs');
+          var tabSent = el('button', 'kmzLRSubBtn' + (ui.subMode === 'sentence' ? ' isActive' : ''), '① 看文章逐句跟唸');
+          tabSent.type = 'button';
+          tabSent.addEventListener('click', function () {
+            if (ui.subMode === 'sentence') return;
+            stopAudio();
+            stopSTT(false);
+            ui.playingAll = false;
+            ui.isListeningSent = '';
+            ui.isListeningFull = false;
+            ui.subMode = 'sentence';
+            renderAll();
+          });
+          var tabFull = el('button', 'kmzLRSubBtn' + (ui.subMode === 'full' ? ' isActive' : ''), '② 🎤 自己唸整篇（系統判讀）');
+          tabFull.type = 'button';
+          tabFull.addEventListener('click', function () {
+            if (ui.subMode === 'full') return;
+            stopAudio();
+            stopSTT(false);
+            ui.playingAll = false;
+            ui.isListeningSent = '';
+            ui.isListeningFull = false;
+            ui.subMode = 'full';
+            renderAll();
+          });
+          subTabs.append(tabSent, tabFull);
+
+          var zhToggle = el('button', 'kmzLSpeedBtn' + (ui.showZh ? ' isActive' : ''), ui.showZh ? '🇹🇼 中文翻譯：開' : '🇹🇼 中文翻譯：關');
+          zhToggle.type = 'button';
+          zhToggle.addEventListener('click', function () {
+            ui.showZh = !ui.showZh;
+            renderAll();
+          });
+          subRow.append(subTabs, zhToggle);
+          box.appendChild(subRow);
+
+          if (!SpeechRecCtor) {
+            box.appendChild(el('div', 'kmzLWarnBox', '⚠️ 目前的瀏覽器（例如 LINE 內建瀏覽器）不支援免費語音辨識。請改用 Chrome 或 Safari 開啟本網頁，即可啟用「自己唸、系統自動判讀對錯」功能！'));
+          }
+          if (ui.errMsg) {
+            box.appendChild(el('div', 'kmzLWarnBox', '⚠️ ' + ui.errMsg));
           }
 
-          // Question Tabs (B1 B2 B3 C1 C2 D1 D2)
-          var tabs = el('div', 'kmzG1QTabs');
-          s3Items.forEach(function (it, idx) {
-            var picked = prog.step3.answers[it.q.id];
-            var cls = 'kmzG1QTab';
-            if (idx === s3TabIdx) cls += ' isActive';
-            if (submitted) {
-              cls += picked === it.q.answer ? ' isHit' : ' isMiss';
-            } else if (picked) {
-              cls += ' isAnswered';
-            }
-            var tb = el('button', cls, it.code);
-            tb.type = 'button';
-            tb.addEventListener('click', function () {
-              stopAudio();
-              s3TabIdx = idx;
-              renderAll();
-            });
-            tabs.appendChild(tb);
-          });
-          box.appendChild(tabs);
+          function friendlySttErr(code) {
+            if (code === 'not-allowed' || code === 'service-not-allowed') return '未取得麥克風權限，請在瀏覽器網址列允許麥克風後再試一次。';
+            if (code === 'no-speech') return '剛才沒有收到聲音，請靠近麥克風、聲音大一點再唸一次！';
+            if (code === 'network') return '語音辨識連線暫時不穩，請再按一次麥克風重試。';
+            if (code === 'unsupported') return '目前瀏覽器不支援語音辨識，請改用 Chrome 或 Safari 開啟。';
+            return '語音辨識中斷，請再按一次麥克風重試。';
+          }
 
-          var curItem = s3Items[s3TabIdx];
-          var q = curItem.q;
-          var picked = prog.step3.answers[q.id] || '';
-
-          var qCard = el('div', 'kmzLQPanel');
-          qCard.appendChild(el('div', 'kmzLPartTag', q.partLabel || (curItem.partD && curItem.partD.partLabel) || ''));
-
-          // --- PART B: Blind Options ---
-          if (curItem.kind === 'B') {
-            var liveStatus = el('span', 'kmzLLiveTag', '點擊播放會依序唸出：題幹 → (A) → (B) → (C) → (D)');
-            var optBtnNodes = {};
-            var playAllB = el('button', 'kmzLPlayBigBtn', '▶ 播放本題（題幹＋A～D）');
-            playAllB.type = 'button';
-            playAllB.addEventListener('click', function () {
-              var seq = [{ key: 'STEM', audio: q.stemAudio, fallbackText: q.stem, pauseAfter: 500 }];
-              q.options.forEach(function (o) {
-                seq.push({ key: o.key, audio: o.audio, fallbackText: o.key + '. ' + o.text, pauseAfter: 420 });
-              });
-              playSequence(seq, {
-                rate: rate,
-                onItemStart: function (i, item) {
-                  Object.keys(optBtnNodes).forEach(function (k) { optBtnNodes[k].classList.remove('isSpeaking'); });
-                  if (item.key === 'STEM') {
-                    liveStatus.textContent = '🔊 正在播放題幹…';
-                  } else {
-                    liveStatus.textContent = '🔊 正在播放選項 (' + item.key + ')…';
-                    if (optBtnNodes[item.key]) optBtnNodes[item.key].classList.add('isSpeaking');
-                  }
-                },
-                onDone: function () {
-                  Object.keys(optBtnNodes).forEach(function (k) { optBtnNodes[k].classList.remove('isSpeaking'); });
-                  liveStatus.textContent = '✓ 播放完畢，請點選答案（可點各選項 🔊 單獨重聽）';
-                }
-              });
-            });
-            var playStemBtn = el('button', 'kmzG1NavBtn', '🔊 只重聽題幹');
-            playStemBtn.type = 'button';
-            playStemBtn.addEventListener('click', function () {
-              liveStatus.textContent = '🔊 重播題幹…';
-              playClip(q.stemAudio, {
-                rate: rate,
-                fallbackText: q.stem,
-                onEnd: function () { liveStatus.textContent = '✓ 題幹播放完畢'; }
-              });
-            });
-            var hero = el('div', 'kmzLAudioHero');
-            hero.append(playAllB, playStemBtn, liveStatus);
-            qCard.appendChild(hero);
-
-            if (showKey) {
-              var stemBox = el('div', 'kmzLScriptBox');
-              stemBox.appendChild(el('p', 'kmzLRevealEn', '題幹：' + q.stem));
-              stemBox.appendChild(el('p', 'kmzLRevealZh', q.stemZh));
-              qCard.appendChild(stemBox);
-            } else {
-              qCard.appendChild(el('p', 'kmzLHideHint', '🙈 模擬真實考場：交卷前不顯示題幹與四個選項文字，請純用耳朵選！'));
-            }
-
-            var optsWrap = el('div', 'kmzLOptGrid');
-            q.options.forEach(function (opt) {
-              var row = el('div', 'kmzLBlindRow');
-              var cls = 'kmzLOptBtn';
-              if (showKey) {
-                if (opt.key === q.answer) cls += ' isHit';
-                else if (picked === opt.key) cls += ' isMiss';
-              } else if (picked === opt.key) {
-                cls += ' isPicked';
+          function renderEvaluatedSentenceInline(sentObj, evalRes, onMissClick) {
+            var wrap = el('span', 'kmzLRWordFlow');
+            (evalRes.tokens || []).forEach(function (tk, ti) {
+              if (tk.sentId && tk.sentId !== sentObj.id) return;
+              if (tk.isPunct) {
+                wrap.appendChild(document.createTextNode(tk.display + ' '));
+                return;
               }
-              var ob = el('button', cls);
-              ob.type = 'button';
-              ob.disabled = submitted;
-              ob.appendChild(el('span', 'kmzLOptKey', opt.key));
-              var txtWrap = el('div', 'kmzLOptBody');
-              if (showKey) {
-                txtWrap.appendChild(el('div', 'kmzLOptTxt', opt.text));
-                txtWrap.appendChild(el('div', 'kmzLOptZh', opt.zh));
-                if (opt.trap) txtWrap.appendChild(el('div', 'kmzLTrapTag', '⚠️ ' + opt.trap));
+              if (tk.status === 'hit') {
+                wrap.appendChild(el('span', 'kmzLWordHit', tk.display));
               } else {
-                txtWrap.appendChild(el('div', 'kmzLOptTxt', '🎧 選項 (' + opt.key + ') — 聽音作答'));
-              }
-              ob.appendChild(txtWrap);
-              ob.addEventListener('click', function () {
-                if (submitted) return;
-                prog.step3.answers[q.id] = opt.key;
-                saveUnitProg(unit.id, prog, false);
-                renderAll();
-              });
-              optBtnNodes[opt.key] = ob;
-
-              var earBtn = el('button', 'kmzLMiniEarBtn', '🔊');
-              earBtn.type = 'button';
-              earBtn.title = '單獨重聽選項 ' + opt.key;
-              earBtn.addEventListener('click', function (ev) {
-                ev.stopPropagation();
-                liveStatus.textContent = '🔊 重聽選項 (' + opt.key + ')…';
-                playClip(opt.audio, {
-                  rate: rate,
-                  fallbackText: opt.key + '. ' + opt.text,
-                  onEnd: function () { liveStatus.textContent = '✓ 選項 (' + opt.key + ') 播放完畢'; }
+                var mb = el('button', 'kmzLWordMiss', tk.display);
+                mb.type = 'button';
+                mb.title = tk.heard ? ('系統聽到：' + tk.heard + '（點一下聽原音）') : '漏唸或模糊（點一下聽原音）';
+                mb.addEventListener('click', function () {
+                  if (onMissClick) onMissClick(tk, sentObj);
                 });
-              });
-
-              row.append(ob, earBtn);
-              optsWrap.appendChild(row);
-            });
-            qCard.appendChild(optsWrap);
-          }
-
-          // --- PART C: Dual-Voice Dialogue ---
-          if (curItem.kind === 'C') {
-            var spStatus = el('span', 'kmzLLiveTag', '👩 女聲 ＋ 👨 男聲雙聲道自然對話');
-            var turnNodes = [];
-            var playDlg = el('button', 'kmzLPlayBigBtn', '▶ 播放男女對話');
-            playDlg.type = 'button';
-            playDlg.addEventListener('click', function () {
-              var seq = (q.turns || []).map(function (t) {
-                return { speaker: t.speaker, audio: t.audio, fallbackText: t.text, pauseAfter: 360 };
-              });
-              if (q.questionAudio) {
-                seq.push({ speaker: 'Q', audio: q.questionAudio, fallbackText: 'Question: ' + q.question, pauseAfter: 0 });
+                wrap.appendChild(mb);
               }
-              playSequence(seq, {
-                rate: rate,
-                onItemStart: function (i, item) {
-                  turnNodes.forEach(function (n) { n.classList.remove('isSpeaking'); });
-                  if (item.speaker === 'W') spStatus.textContent = '👩 女聲說話中…';
-                  else if (item.speaker === 'M') spStatus.textContent = '👨 男聲說話中…';
-                  else spStatus.textContent = '🎙️ 播放問題…';
-                  if (turnNodes[i]) turnNodes[i].classList.add('isSpeaking');
-                },
-                onDone: function () {
-                  turnNodes.forEach(function (n) { n.classList.remove('isSpeaking'); });
-                  spStatus.textContent = '✓ 對話播放完畢，請選擇答案';
-                }
-              });
+              if (!tk.noSpaceAfter) wrap.appendChild(document.createTextNode(' '));
             });
-            var playQBtn = el('button', 'kmzG1NavBtn', '🔊 重聽問題');
-            playQBtn.type = 'button';
-            playQBtn.addEventListener('click', function () {
-              playClip(q.questionAudio, { rate: rate, fallbackText: q.question });
-            });
-            var heroC = el('div', 'kmzLAudioHero');
-            heroC.append(playDlg, playQBtn, spStatus);
-            qCard.appendChild(heroC);
-
-            if (showKey) {
-              var scriptC = el('div', 'kmzLScriptBox');
-              scriptC.appendChild(el('div', 'kmzLScriptHead', '📜 對話原文（點任一句可單獨重聽）'));
-              (q.turns || []).forEach(function (t) {
-                var line = el('button', 'kmzLTurnRow');
-                line.type = 'button';
-                line.appendChild(el('span', 'kmzLSpeakerChip ' + (t.speaker === 'M' ? 'isMale' : 'isFemale'), t.speaker === 'M' ? '👨 M' : '👩 W'));
-                var tx = el('div', 'kmzLTurnTxt');
-                tx.appendChild(el('div', 'kmzLRevealEn', t.text));
-                tx.appendChild(el('div', 'kmzLRevealZh', t.zh));
-                line.appendChild(tx);
-                line.addEventListener('click', function () {
-                  playClip(t.audio, { rate: rate, fallbackText: t.text });
-                });
-                turnNodes.push(line);
-                scriptC.appendChild(line);
-              });
-              qCard.appendChild(scriptC);
-            } else {
-              qCard.appendChild(el('p', 'kmzLHideHint', '🙈 作答時隱藏對話文字（注意轉折詞 Actually / Close / However），交卷後可逐句點聽！'));
-            }
-
-            qCard.appendChild(el('p', 'kmzLPrompt', 'Q: ' + q.question + (showKey && q.questionZh ? ('（' + q.questionZh + '）') : '')));
-            var optsC = el('div', 'kmzLOptGrid');
-            q.options.forEach(function (opt) {
-              var cls = 'kmzLOptBtn';
-              if (showKey) {
-                if (opt.key === q.answer) cls += ' isHit';
-                else if (picked === opt.key) cls += ' isMiss';
-              } else if (picked === opt.key) {
-                cls += ' isPicked';
-              }
-              var ob = el('button', cls);
-              ob.type = 'button';
-              ob.disabled = submitted;
-              ob.appendChild(el('span', 'kmzLOptKey', opt.key));
-              var body = el('div', 'kmzLOptBody');
-              body.appendChild(el('div', 'kmzLOptTxt', opt.text));
-              if (showKey && opt.trap) body.appendChild(el('div', 'kmzLTrapTag', '⚠️ ' + opt.trap));
-              ob.appendChild(body);
-              ob.addEventListener('click', function () {
-                if (submitted) return;
-                prog.step3.answers[q.id] = opt.key;
-                saveUnitProg(unit.id, prog, false);
-                renderAll();
-              });
-              optsC.appendChild(ob);
-            });
-            qCard.appendChild(optsC);
+            return wrap;
           }
 
-          // --- PART D: Mini-Talk ---
-          if (curItem.kind === 'D') {
-            var pdObj = curItem.partD;
-            var dStatus = el('span', 'kmzLLiveTag', '共 ' + pdObj.sentences.length + ' 句口語短講（共 2 題：D1、D2）');
-            var sentNodes = [];
-            var playTalk = el('button', 'kmzLPlayBigBtn', '▶ 播放口語短講（6 句）');
-            playTalk.type = 'button';
-            playTalk.addEventListener('click', function () {
-              var seq = pdObj.sentences.map(function (s) {
-                return { audio: s.audio, fallbackText: s.text, pauseAfter: 360 };
-              });
-              playSequence(seq, {
-                rate: rate,
-                onItemStart: function (i) {
-                  sentNodes.forEach(function (n) { n.classList.remove('isSpeaking'); });
-                  dStatus.textContent = '🔊 播放短講第 ' + (i + 1) + ' / ' + pdObj.sentences.length + ' 句…';
-                  if (sentNodes[i]) sentNodes[i].classList.add('isSpeaking');
-                },
-                onDone: function () {
-                  sentNodes.forEach(function (n) { n.classList.remove('isSpeaking'); });
-                  dStatus.textContent = '✓ 短講播放完畢，請作答';
-                }
-              });
-            });
-            var playDQ = el('button', 'kmzG1NavBtn', '🔊 聽本題題目');
-            playDQ.type = 'button';
-            playDQ.addEventListener('click', function () {
-              playClip(q.questionAudio, { rate: rate, fallbackText: q.question });
-            });
-            var heroD = el('div', 'kmzLAudioHero');
-            heroD.append(playTalk, playDQ, dStatus);
-            qCard.appendChild(heroD);
+          // ==========================================
+          // SUB-MODE 1: Sentence-by-sentence Echo + Check
+          // ==========================================
+          if (ui.subMode === 'sentence') {
+            var hero1 = el('div', 'kmzLAudioHero');
+            var playAllBtn = el('button', 'kmzLPlayBigBtn', ui.playingAll ? '⏹ 停止整篇原音' : '▶ 連續聽整篇原音');
+            playAllBtn.type = 'button';
+            var sentCardNodes = {};
+            var liveStatus1 = el('span', 'kmzLLiveTag', ui.statusMsg || '先點「🔊 聽這句」，再點「🎤 跟著唸這句」讓系統檢查發音！');
 
-            if (pdObj.noteHints && pdObj.noteHints.length) {
-              var noteBox = el('div', 'kmzLNoteBox');
-              noteBox.appendChild(el('div', 'kmzLScriptHead', '📝 聽前抓重點筆記提示（先看提示再聽短講！）'));
-              var ul = el('ul', 'kmzLNoteList');
-              pdObj.noteHints.forEach(function (h) { ul.appendChild(el('li', '', h)); });
-              noteBox.appendChild(ul);
-              qCard.appendChild(noteBox);
-            }
-
-            if (showKey) {
-              var scriptD = el('div', 'kmzLScriptBox');
-              scriptD.appendChild(el('div', 'kmzLScriptHead', '📜 短講原文（點任一句可單獨重聽）'));
-              pdObj.sentences.forEach(function (s, si) {
-                var row = el('button', 'kmzLTurnRow');
-                row.type = 'button';
-                row.appendChild(el('span', 'kmzLSpeakerChip isFemale', 'S' + (si + 1)));
-                var tx = el('div', 'kmzLTurnTxt');
-                tx.appendChild(el('div', 'kmzLRevealEn', s.text));
-                tx.appendChild(el('div', 'kmzLRevealZh', s.zh));
-                row.appendChild(tx);
-                row.addEventListener('click', function () {
-                  playClip(s.audio, { rate: rate, fallbackText: s.text });
-                });
-                sentNodes.push(row);
-                scriptD.appendChild(row);
-              });
-              qCard.appendChild(scriptD);
-            }
-
-            qCard.appendChild(el('p', 'kmzLPrompt', 'Q: ' + q.question + (showKey && q.questionZh ? ('（' + q.questionZh + '）') : '')));
-            var optsD = el('div', 'kmzLOptGrid');
-            q.options.forEach(function (opt) {
-              var cls = 'kmzLOptBtn';
-              if (showKey) {
-                if (opt.key === q.answer) cls += ' isHit';
-                else if (picked === opt.key) cls += ' isMiss';
-              } else if (picked === opt.key) {
-                cls += ' isPicked';
-              }
-              var ob = el('button', cls);
-              ob.type = 'button';
-              ob.disabled = submitted;
-              ob.appendChild(el('span', 'kmzLOptKey', opt.key));
-              var body = el('div', 'kmzLOptBody');
-              body.appendChild(el('div', 'kmzLOptTxt', opt.text));
-              if (showKey && opt.trap) body.appendChild(el('div', 'kmzLTrapTag', '⚠️ ' + opt.trap));
-              ob.appendChild(body);
-              ob.addEventListener('click', function () {
-                if (submitted) return;
-                prog.step3.answers[q.id] = opt.key;
-                saveUnitProg(unit.id, prog, false);
-                renderAll();
-              });
-              optsD.appendChild(ob);
-            });
-            qCard.appendChild(optsD);
-          }
-
-          if (showKey) {
-            var exp = el('div', 'kmzLFeedback ' + (!submitted ? 'isInfo' : (picked === q.answer ? 'isHit' : 'isMiss')));
-            var expTitle = !submitted
-              ? ('👩‍🏫 正解：(' + q.answer + ')')
-              : (picked === q.answer ? '✅ 答對了！' : ('❌ 正確答案是 (' + q.answer + ')'));
-            exp.appendChild(el('div', 'kmzLFeedbackTitle', expTitle));
-            if (q.paraphrase) exp.appendChild(el('p', 'kmzLParaLine', '🎯 換句話說對應：' + q.paraphrase));
-            if (q.explanation) exp.appendChild(el('p', 'kmzLTip', q.explanation));
-            qCard.appendChild(exp);
-          }
-
-          // Footer navigation & submit
-          var navRow = el('div', 'kmzLBtnRow kmzLNavFooter');
-          if (s3TabIdx > 0) {
-            var prevQ = el('button', 'kmzG1NavBtn', '← 上一題');
-            prevQ.type = 'button';
-            prevQ.addEventListener('click', function () {
-              stopAudio();
-              s3TabIdx--;
-              renderAll();
-            });
-            navRow.appendChild(prevQ);
-          }
-          if (s3TabIdx + 1 < s3Items.length) {
-            var nextQ = el('button', 'kmzG1StartQuizBtn', '下一題（' + s3Items[s3TabIdx + 1].code + '）→');
-            nextQ.type = 'button';
-            nextQ.addEventListener('click', function () {
-              stopAudio();
-              s3TabIdx++;
-              renderAll();
-            });
-            navRow.appendChild(nextQ);
-          }
-          if (!submitted) {
-            var ansCount = 0;
-            s3Items.forEach(function (it) { if (prog.step3.answers[it.q.id]) ansCount++; });
-            var subBtn = el('button', 'kmzG1EnterReadBtn', '交卷看成績與解析（已答 ' + ansCount + '/' + s3Items.length + '）');
-            subBtn.type = 'button';
-            subBtn.disabled = ansCount < s3Items.length;
-            subBtn.addEventListener('click', function () {
-              stopAudio();
-              var hit = 0;
-              var wrongIds = [];
-              s3Items.forEach(function (it) {
-                if (prog.step3.answers[it.q.id] === it.q.answer) hit++;
-                else wrongIds.push(it.code);
-              });
-              prog.step3.submitted = true;
-              prog.step3.done = true;
-              prog.step3.correct = hit;
-              prog.step3.total = s3Items.length;
-              prog.step3.wrongIds = wrongIds;
-              saveUnitProg(unit.id, prog, true);
-              s3TabIdx = 0;
-              renderAll();
-            });
-            navRow.appendChild(subBtn);
-          }
-          qCard.appendChild(navRow);
-          box.appendChild(qCard);
-        }
-
-        // === STEP 4: Echo / Shadowing + Local Mic Compare ===
-        function renderStep4(box) {
-          var sents = (unit.step3_quiz.partD && unit.step3_quiz.partD.sentences) || [];
-          var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '🗣️ 第 4 關｜遮字覆誦＆跟讀收尾（把耳朵反應速度拉上來）'));
-          header.appendChild(el('span', 'kmzLBadge', '已完成 ' + (prog.step4.doneIds || []).length + ' / ' + sents.length + ' 句'));
-          box.appendChild(header);
-
-          // Controls: Mode + Text Visibility
-          var ctrlBar = el('div', 'kmzLCtrlGrid');
-          var modeGrp = el('div', 'kmzLBtnRow');
-          [
-            { id: 'echo', label: '🔁 停頓覆誦 Echo（推薦：播完停 3.5 秒開口唸）' },
-            { id: 'shadow', label: '⚡ 同步跟讀 Shadowing（連續播放）' }
-          ].forEach(function (m) {
-            var bM = el('button', 'kmzLSpeedBtn' + (s4Mode === m.id ? ' isActive' : ''), m.label);
-            bM.type = 'button';
-            bM.addEventListener('click', function () {
-              stopAudio();
-              s4AutoRunning = false;
-              s4Mode = m.id;
-              renderAll();
-            });
-            modeGrp.appendChild(bM);
-          });
-          ctrlBar.appendChild(modeGrp);
-
-          var visGrp = el('div', 'kmzLBtnRow');
-          [
-            { id: 'blind', label: '🙈 全盲聽（最練耳朵）' },
-            { id: 'zh', label: '🇹🇼 只看中文提示' },
-            { id: 'en', label: '🔤 顯示英文字幕' }
-          ].forEach(function (v) {
-            var bV = el('button', 'kmzLSpeedBtn' + (s4TextMode === v.id ? ' isActive' : ''), v.label);
-            bV.type = 'button';
-            bV.addEventListener('click', function () {
-              s4TextMode = v.id;
-              renderAll();
-            });
-            visGrp.appendChild(bV);
-          });
-          ctrlBar.appendChild(visGrp);
-          box.appendChild(ctrlBar);
-
-          // Mic & Local Recording Compare Bar ($0 browser-local)
-          var micBox = el('div', 'kmzLMicBox');
-          var micBtn = el('button', 'kmzG1StartQuizBtn', micState.active ? '🎙️ 麥克風偵測中（點此關閉）' : '🎙️ 開啟麥克風偵測開口');
-          micBtn.type = 'button';
-          var meterFill = el('div', 'kmzLMicFill');
-          meterFill.style.width = s4MicLevel + '%';
-          var secLabel = el('span', 'kmzLMicSec', '有效開口：' + Math.round(prog.step4.speakSec || 0) + ' 秒');
-
-          micBtn.addEventListener('click', function () {
-            if (micState.active) {
-              stopMic();
-              s4MicLevel = 0;
-              renderAll();
-              return;
-            }
-            s4MicErr = '';
-            startMic(function (pct) {
-              s4MicLevel = pct;
-              meterFill.style.width = pct + '%';
-            }, function (dt) {
-              prog.step4.speakSec = (prog.step4.speakSec || 0) + dt;
-              secLabel.textContent = '有效開口：' + Math.round(prog.step4.speakSec) + ' 秒';
-            }).then(function () {
-              renderAll();
-            }).catch(function () {
-              s4MicErr = '未取得麥克風權限（沒關係，仍可直接跟唸並點選每句完成打卡！）';
-              renderAll();
-            });
-          });
-
-          var meterWrap = el('div', 'kmzLMicMeter');
-          meterWrap.appendChild(meterFill);
-
-          // Local record-and-compare button
-          var recBtn = el('button', 'kmzG1NavBtn', micState.recording ? '⏹ 停止錄音' : '⏺ 錄一句對比原音');
-          recBtn.type = 'button';
-          recBtn.addEventListener('click', function () {
-            if (micState.recording && micState.recorder) {
-              try { micState.recorder.stop(); } catch (e) {}
-              return;
-            }
-            startMic(function (pct) {
-              s4MicLevel = pct;
-              meterFill.style.width = pct + '%';
-            }, function (dt) {
-              prog.step4.speakSec = (prog.step4.speakSec || 0) + dt;
-              secLabel.textContent = '有效開口：' + Math.round(prog.step4.speakSec) + ' 秒';
-            }).then(function () {
-              if (typeof MediaRecorder === 'undefined' || !micState.stream) {
-                s4MicErr = '此裝置不支援瀏覽器本機錄音回放。';
+            playAllBtn.addEventListener('click', function () {
+              stopSTT(false);
+              ui.isListeningSent = '';
+              if (ui.playingAll) {
+                stopAudio();
+                ui.playingAll = false;
+                ui.activeSentId = '';
+                ui.statusMsg = '已停止播放。';
                 renderAll();
                 return;
               }
-              micState.chunks = [];
-              var rec = new MediaRecorder(micState.stream);
-              micState.recorder = rec;
-              micState.recording = true;
-              rec.ondataavailable = function (ev) {
-                if (ev.data && ev.data.size > 0) micState.chunks.push(ev.data);
-              };
-              rec.onstop = function () {
-                micState.recording = false;
-                if (micState.lastBlobUrl) {
-                  try { URL.revokeObjectURL(micState.lastBlobUrl); } catch (e) {}
+              ui.playingAll = true;
+              playAllBtn.textContent = '⏹ 停止整篇原音';
+              var seq = allSents.map(function (s) {
+                return { id: s.id, audio: s.audio, fallbackText: s.text, pauseAfter: 380 };
+              });
+              playSequence(seq, {
+                rate: rate,
+                onItemStart: function (i, item) {
+                  ui.activeSentId = item.id;
+                  Object.keys(sentCardNodes).forEach(function (k) {
+                    sentCardNodes[k].classList.toggle('isSpeaking', k === item.id);
+                  });
+                  liveStatus1.textContent = '🔊 播放第 ' + (i + 1) + ' / ' + allSents.length + ' 句…';
+                },
+                onDone: function () {
+                  ui.playingAll = false;
+                  ui.activeSentId = '';
+                  ui.statusMsg = '✓ 整篇播放完畢！可以開始逐句跟唸或直接挑戰「自己唸整篇」';
+                  renderAll();
                 }
-                if (micState.chunks.length) {
-                  var blob = new Blob(micState.chunks, { type: rec.mimeType || 'audio/webm' });
-                  micState.lastBlobUrl = URL.createObjectURL(blob);
-                }
-                renderAll();
-              };
-              rec.start();
-              renderAll();
-            }).catch(function () {
-              s4MicErr = '需要開啟麥克風才能使用本機錄音對比功能。';
-              renderAll();
+              });
             });
-          });
 
-          var micRow = el('div', 'kmzLBtnRow');
-          micRow.append(micBtn, recBtn);
-          if (micState.lastBlobUrl) {
-            var playMine = el('button', 'kmzG1EnterReadBtn', '▶ 聽我剛才的錄音');
-            playMine.type = 'button';
-            playMine.addEventListener('click', function () {
+            var jumpFullBtn = el('button', 'kmzG1EnterReadBtn', '練熟了 → 去自己唸整篇 🎤');
+            jumpFullBtn.type = 'button';
+            jumpFullBtn.addEventListener('click', function () {
               stopAudio();
-              var a = ensureAudio();
-              a.src = micState.lastBlobUrl;
-              a.playbackRate = 1.0;
-              a.play().catch(function () {});
+              stopSTT(false);
+              ui.playingAll = false;
+              ui.isListeningSent = '';
+              ui.subMode = 'full';
+              renderAll();
             });
-            micRow.appendChild(playMine);
-          }
-          micBox.append(micRow, meterWrap, secLabel);
-          if (s4MicErr) micBox.appendChild(el('p', 'kmzLTrapTag', s4MicErr));
-          box.appendChild(micBox);
+            hero1.append(playAllBtn, jumpFullBtn, liveStatus1);
+            box.appendChild(hero1);
 
-          // Auto-play all sentences button
-          var autoRow = el('div', 'kmzLAudioHero');
-          var autoBtn = el('button', 'kmzLPlayBigBtn', s4AutoRunning ? '⏹ 停止連續播放' : (s4Mode === 'echo' ? '▶ 從第 1 句開始自動停頓覆誦' : '▶ 從第 1 句連續同步跟讀'));
-          autoBtn.type = 'button';
-          var statusSpan = el('span', 'kmzLLiveTag', s4StatusMsg || '點下方任一句可單獨練習，或按左側按鈕一次跑完 6 句！');
-          var sentCards = [];
-
-          function markSentDone(sid) {
-            if (prog.step4.doneIds.indexOf(sid) === -1) {
-              prog.step4.doneIds.push(sid);
-              if (prog.step4.doneIds.length >= sents.length) prog.step4.done = true;
-              saveUnitProg(unit.id, prog, false);
+            if (ui.inspectMsg) {
+              box.appendChild(el('div', 'kmzLInspectBar', ui.inspectMsg));
             }
+
+            var sentGlobalNum = 0;
+            paragraphs.forEach(function (para, pIdx) {
+              if (paragraphs.length > 1) {
+                box.appendChild(el('div', 'kmzLRParaLabel', '第 ' + (pIdx + 1) + ' 段'));
+              }
+              var pList = el('div', 'kmzLRSentList');
+              para.forEach(function (s) {
+                sentGlobalNum++;
+                var numDisplay = sentGlobalNum;
+                var sEval = ui.sentResults[s.id] || null;
+                var savedRate = (stepProg.sentDone && stepProg.sentDone[s.id]) || 0;
+                var isListeningThis = ui.isListeningSent === s.id;
+
+                var card = el('div', 'kmzLRSentCard' + (ui.activeSentId === s.id ? ' isSpeaking' : '') + (savedRate >= passRate ? ' isDoneCard' : ''));
+                sentCardNodes[s.id] = card;
+
+                var topBar = el('div', 'kmzLRSentTop');
+                topBar.appendChild(el('span', 'kmzLRSentNum', '第 ' + numDisplay + ' 句'));
+                if (sEval) {
+                  topBar.appendChild(el('span', 'kmzLRSentScore ' + (sEval.ratePct >= passRate ? 'isPass' : 'isRetry'), (sEval.ratePct >= passRate ? '✓ ' : '🔄 ') + sEval.ratePct + '%（' + sEval.hitCount + '/' + sEval.totalWords + '字）'));
+                } else if (savedRate > 0) {
+                  topBar.appendChild(el('span', 'kmzLRSentScore ' + (savedRate >= passRate ? 'isPass' : 'isRetry'), '上次 ' + savedRate + '%'));
+                }
+                card.appendChild(topBar);
+
+                var enBox = el('div', 'kmzLRSentEn');
+                if (sEval) {
+                  enBox.appendChild(renderEvaluatedSentenceInline(s, sEval, function (tk) {
+                    var cleanW = tk.display.replace(/^[^A-Za-z]+|[^A-Za-z'-]+$/g, '');
+                    ui.inspectMsg = '🔎 單字「' + cleanW + '」' + (tk.heard ? ('（系統聽到：' + tk.heard + '）') : '（漏唸或模糊）') + ' — 已為你慢速唸一次！';
+                    speakFallback(cleanW, 0.8);
+                    renderAll();
+                  }));
+                } else {
+                  enBox.textContent = s.text;
+                }
+                card.appendChild(enBox);
+
+                if (ui.showZh && s.zh) {
+                  card.appendChild(el('div', 'kmzLRevealZh', s.zh));
+                }
+
+                var livePreview = el('div', 'kmzLRLiveHeard');
+                livePreview.style.display = isListeningThis ? 'block' : 'none';
+                livePreview.textContent = isListeningThis ? '🔴 正在聽你唸這一句…（唸完停頓一下會自動判讀）' : '';
+                card.appendChild(livePreview);
+
+                var btnRow = el('div', 'kmzLBtnRow');
+                var listenBtn = el('button', 'kmzG1NavBtn', '🔊 聽這句');
+                listenBtn.type = 'button';
+                listenBtn.addEventListener('click', function () {
+                  stopSTT(false);
+                  ui.playingAll = false;
+                  ui.isListeningSent = '';
+                  ui.activeSentId = s.id;
+                  Object.keys(sentCardNodes).forEach(function (k) {
+                    sentCardNodes[k].classList.toggle('isSpeaking', k === s.id);
+                  });
+                  playClip(s.audio, {
+                    rate: rate,
+                    fallbackText: s.text,
+                    onEnd: function () {
+                      ui.activeSentId = '';
+                      card.classList.remove('isSpeaking');
+                    }
+                  });
+                });
+
+                var speakBtn = el('button', isListeningThis ? 'kmzLRecStopBtn' : 'kmzG1StartQuizBtn', isListeningThis ? '⏹ 唸完了，看判讀' : '🎤 跟著唸這句');
+                speakBtn.type = 'button';
+                speakBtn.disabled = !SpeechRecCtor;
+                speakBtn.addEventListener('click', function () {
+                  if (isListeningThis) {
+                    stopSTT(true);
+                    return;
+                  }
+                  stopAudio();
+                  ui.playingAll = false;
+                  ui.errMsg = '';
+                  ui.inspectMsg = '';
+                  ui.isListeningSent = s.id;
+                  renderAll();
+                  // Note: re-find live preview node in DOM after renderAll is not needed if we start STT right here and update via querySelector
+                  startSTT({
+                    continuous: false,
+                    onUpdate: function (txt) {
+                      var node = view.body.querySelector('.kmzLRLiveHeard[data-sid="' + s.id + '"]');
+                      if (node) node.textContent = '🔴 聽到：' + txt;
+                    },
+                    onDone: function (finalTxt) {
+                      ui.isListeningSent = '';
+                      if (!finalTxt) {
+                        ui.errMsg = '沒有收到聲音，請靠近麥克風再唸一次第 ' + numDisplay + ' 句！';
+                        renderAll();
+                        return;
+                      }
+                      var res = evaluateReadAloud([s], finalTxt);
+                      ui.sentResults[s.id] = res;
+                      stepProg.sentDone = stepProg.sentDone || {};
+                      stepProg.sentDone[s.id] = Math.max(Number(stepProg.sentDone[s.id]) || 0, res.ratePct);
+                      saveUnitProg(unit.id, prog, false);
+                      renderAll();
+                    },
+                    onError: function (code) {
+                      ui.isListeningSent = '';
+                      ui.errMsg = friendlySttErr(code);
+                      renderAll();
+                    }
+                  });
+                });
+                livePreview.setAttribute('data-sid', s.id);
+
+                btnRow.append(listenBtn, speakBtn);
+                card.appendChild(btnRow);
+                pList.appendChild(card);
+              });
+              box.appendChild(pList);
+            });
+            return;
           }
 
-          autoBtn.addEventListener('click', function () {
-            if (s4AutoRunning) {
+          // ==========================================
+          // SUB-MODE 2: Read Entire Passage Aloud + Word Diff Grading
+          // ==========================================
+          var hero2 = el('div', 'kmzLAudioHero');
+          var fullRecBtn = el('button', ui.isListeningFull ? 'kmzLRecStopBtn' : 'kmzLPlayBigBtn', ui.isListeningFull ? '⏹ 唸完了，開始判讀！' : '🎤 開始自己唸整篇');
+          fullRecBtn.type = 'button';
+          fullRecBtn.disabled = !SpeechRecCtor;
+
+          var refAudioBtn = el('button', 'kmzG1NavBtn', ui.playingAll ? '⏹ 停止原音' : '🔊 先聽整篇原音');
+          refAudioBtn.type = 'button';
+          var status2 = el('span', 'kmzLLiveTag', ui.isListeningFull
+            ? '🔴 正在聽你唸整篇！請從第 1 句一路唸到最後，唸完按「唸完了，開始判讀！」'
+            : (ui.statusMsg || '看著下方整篇文章自己唸完，系統會自動標出哪幾個字讀對或漏唸！'));
+
+          var liveTicker = el('div', 'kmzLRFullTicker');
+          liveTicker.style.display = ui.isListeningFull ? 'block' : 'none';
+          liveTicker.textContent = ui.isListeningFull ? ('🔴 即時收音：' + (ui.fullTranscript || '請開始開口唸第一句…')) : '';
+
+          refAudioBtn.addEventListener('click', function () {
+            if (ui.isListeningFull) stopSTT(false);
+            ui.isListeningFull = false;
+            if (ui.playingAll) {
               stopAudio();
-              s4AutoRunning = false;
-              s4ActiveIdx = -1;
-              s4StatusMsg = '已停止播放。';
+              ui.playingAll = false;
               renderAll();
               return;
             }
-            s4AutoRunning = true;
-            var seq = sents.map(function (s) {
-              return {
-                id: s.id,
-                audio: s.audio,
-                fallbackText: s.text,
-                pauseAfter: s4Mode === 'echo' ? 3600 : 350
-              };
+            ui.playingAll = true;
+            refAudioBtn.textContent = '⏹ 停止原音';
+            var seq = allSents.map(function (s) {
+              return { id: s.id, audio: s.audio, fallbackText: s.text, pauseAfter: 360 };
             });
             playSequence(seq, {
               rate: rate,
               onItemStart: function (i) {
-                s4ActiveIdx = i;
-                sentCards.forEach(function (c, ci) { c.classList.toggle('isSpeaking', ci === i); });
-                statusSpan.textContent = '🔊 播放第 ' + (i + 1) + ' 句（仔細聽語調）…';
-              },
-              onItemPause: function (i, item, ms) {
-                markSentDone(item.id);
-                if (sentCards[i]) sentCards[i].classList.add('isDoneCard');
-                if (s4Mode === 'echo' && ms >= 1000) {
-                  statusSpan.textContent = '🎤 換你開口覆誦第 ' + (i + 1) + ' 句！（停頓 ' + (ms / 1000).toFixed(1) + ' 秒）';
-                }
+                status2.textContent = '🔊 播放原音第 ' + (i + 1) + ' / ' + allSents.length + ' 句…';
               },
               onDone: function () {
-                s4AutoRunning = false;
-                s4ActiveIdx = -1;
-                s4StatusMsg = '🎉 6 句全部跟完一輪了！覺得順了就按下方「完成打卡」吧！';
-                saveUnitProg(unit.id, prog, false);
+                ui.playingAll = false;
+                ui.statusMsg = '✓ 整篇原音播放完畢，輪到你按「🎤 開始自己唸整篇」囉！';
                 renderAll();
               }
             });
           });
-          autoRow.append(autoBtn, statusSpan);
-          box.appendChild(autoRow);
 
-          // 6 Sentence Cards
-          var list = el('div', 'kmzLEchoList');
-          sents.forEach(function (s, idx) {
-            var isDone = prog.step4.doneIds.indexOf(s.id) !== -1;
-            var card = el('div', 'kmzLEchoCard' + (isDone ? ' isDoneCard' : '') + (s4ActiveIdx === idx ? ' isSpeaking' : ''));
-            var playOne = el('button', 'kmzLMiniEarBtn', '🔊');
-            playOne.type = 'button';
-            playOne.title = '播放第 ' + (idx + 1) + ' 句';
-            playOne.addEventListener('click', function () {
-              s4AutoRunning = false;
-              s4ActiveIdx = idx;
-              sentCards.forEach(function (c, ci) { c.classList.toggle('isSpeaking', ci === idx); });
-              statusSpan.textContent = '🔊 播放第 ' + (idx + 1) + ' 句…';
-              playClip(s.audio, {
-                rate: rate,
-                fallbackText: s.text,
-                onEnd: function () {
-                  markSentDone(s.id);
-                  card.classList.add('isDoneCard');
-                  statusSpan.textContent = '🎤 換你開口覆誦第 ' + (idx + 1) + ' 句！';
+          fullRecBtn.addEventListener('click', function () {
+            if (ui.isListeningFull) {
+              stopSTT(true);
+              return;
+            }
+            stopAudio();
+            ui.playingAll = false;
+            ui.errMsg = '';
+            ui.inspectMsg = '';
+            ui.fullTranscript = '';
+            ui.isListeningFull = true;
+            renderAll();
+
+            startSTT({
+              continuous: true,
+              onUpdate: function (txt) {
+                ui.fullTranscript = txt;
+                var tkNode = view.body.querySelector('.kmzLRFullTicker');
+                if (tkNode) {
+                  var wordsCnt = txt ? txt.split(/\s+/).filter(Boolean).length : 0;
+                  var tail = txt.length > 110 ? ('…' + txt.slice(-110)) : txt;
+                  tkNode.textContent = '🔴 即時收音（已辨識 ' + wordsCnt + ' 字）：' + tail;
                 }
-              });
+              },
+              onDone: function (finalTxt) {
+                ui.isListeningFull = false;
+                ui.fullTranscript = finalTxt;
+                if (!finalTxt) {
+                  ui.errMsg = '沒有收到聲音，請確認麥克風已開啟，聲音清楚地再唸一次！';
+                  renderAll();
+                  return;
+                }
+                var res = evaluateReadAloud(allSents, finalTxt);
+                ui.fullEval = res;
+                stepProg.lastRate = res.ratePct;
+                stepProg.bestRate = Math.max(Number(stepProg.bestRate) || 0, res.ratePct);
+                stepProg.missedWords = res.missedWords.slice(0, 20);
+                if (res.ratePct >= passRate) {
+                  stepProg.passed = true;
+                  stepProg.done = true;
+                  if (stepNum === 4) prog.completed = true;
+                }
+                saveUnitProg(unit.id, prog, true);
+                ui.statusMsg = res.ratePct >= passRate
+                  ? ('🎉 恭喜過關！正確率 ' + res.ratePct + '%，已自動記錄存檔！')
+                  : ('🔄 本次正確率 ' + res.ratePct + '%，點文章紅字重聽發音後，再挑戰一次就能過關！');
+                renderAll();
+              },
+              onError: function (code) {
+                ui.isListeningFull = false;
+                ui.errMsg = friendlySttErr(code);
+                renderAll();
+              }
             });
+          });
 
-            var body = el('div', 'kmzLEchoBody');
-            var topLine = el('div', 'kmzLEchoTop', '第 ' + (idx + 1) + ' 句' + (isDone ? ' ✓ 已跟讀' : ''));
-            body.appendChild(topLine);
-            if (s4TextMode === 'blind') {
-              body.appendChild(el('div', 'kmzLHideHint', '🙈 盲聽模式（專心靠耳朵覆誦，想核對可切「中文提示」或「顯示英文」）'));
-            } else if (s4TextMode === 'zh') {
-              body.appendChild(el('div', 'kmzLRevealZh', s.zh));
+          hero2.append(fullRecBtn, refAudioBtn, status2);
+          box.appendChild(hero2);
+          box.appendChild(liveTicker);
+
+          // Full-passage grading result summary
+          if (ui.fullEval && !ui.isListeningFull) {
+            var ev = ui.fullEval;
+            var passedNow = ev.ratePct >= passRate;
+            var resBox = el('div', 'kmzLFeedback ' + (passedNow ? 'isHit' : 'isMiss'));
+            resBox.appendChild(el('div', 'kmzLFeedbackTitle', passedNow
+              ? ('🎉 恭喜過關！整篇唸讀正確率 ' + ev.ratePct + '%（' + ev.hitCount + ' / ' + ev.totalWords + ' 字讀對）')
+              : ('🔄 本次正確率 ' + ev.ratePct + '%（' + ev.hitCount + ' / ' + ev.totalWords + ' 字讀對｜過關需達 ' + passRate + '%）')));
+
+            if (ev.missedWords && ev.missedWords.length) {
+              var missTitle = el('p', 'kmzLWrongLine', '⚠️ 本次漏唸或辨識模糊的字（點單字聽慢速發音；點下方文章紅字聽整句原音）：');
+              resBox.appendChild(missTitle);
+              var chipWrap = el('div', 'kmzLChipRow');
+              ev.missedWords.slice(0, 18).forEach(function (mw) {
+                var mc = el('button', 'kmzLMissChip', '🔊 ' + mw);
+                mc.type = 'button';
+                mc.addEventListener('click', function () {
+                  speakFallback(mw, 0.8);
+                });
+                chipWrap.appendChild(mc);
+              });
+              resBox.appendChild(chipWrap);
             } else {
-              body.appendChild(el('div', 'kmzLRevealEn', s.text));
-              body.appendChild(el('div', 'kmzLRevealZh', s.zh));
+              resBox.appendChild(el('p', 'kmzLGoodLine', '✨ 太厲害了！每一個字都唸得清清楚楚！'));
             }
 
-            var checkOne = el('button', 'kmzLSpeedBtn' + (isDone ? ' isActive' : ''), isDone ? '✓ 已唸熟' : '標記唸熟');
-            checkOne.type = 'button';
-            checkOne.addEventListener('click', function () {
-              markSentDone(s.id);
+            var actRow = el('div', 'kmzLBtnRow');
+            if (stepNum === 3) {
+              var go4Btn = el('button', 'kmzG1EnterReadBtn', '進入第 4 關：挑戰 15 句完整精讀原文 →');
+              go4Btn.type = 'button';
+              go4Btn.addEventListener('click', function () {
+                stopAudio();
+                stopSTT(false);
+                activeStep = 4;
+                renderAll();
+              });
+              actRow.appendChild(go4Btn);
+            } else {
+              var finishBack = el('button', 'kmzG1EnterReadBtn', '🎉 完成本回！回高一聽力清單');
+              finishBack.type = 'button';
+              finishBack.addEventListener('click', function () {
+                cleanupAll();
+                if (!prog.completed) {
+                  prog.completed = true;
+                  saveUnitProg(unit.id, prog, true);
+                }
+                b.openG1CleanFolders('push', 'g1', 'listening');
+              });
+              actRow.appendChild(finishBack);
+            }
+            var backSentBtn = el('button', 'kmzG1NavBtn', '回「① 逐句跟唸」補強卡關句');
+            backSentBtn.type = 'button';
+            backSentBtn.addEventListener('click', function () {
+              stopAudio();
+              ui.subMode = 'sentence';
               renderAll();
             });
+            actRow.appendChild(backSentBtn);
+            resBox.appendChild(actRow);
+            box.appendChild(resBox);
+          }
 
-            card.append(playOne, body, checkOne);
-            sentCards.push(card);
-            list.appendChild(card);
-          });
-          box.appendChild(list);
+          if (ui.inspectMsg) {
+            box.appendChild(el('div', 'kmzLInspectBar', ui.inspectMsg));
+          }
 
-          // Final Finish & Check-in CTA
-          var finishBox = el('div', 'kmzLFinishBar');
-          var finishBtn = el('button', 'kmzG1EnterReadBtn', prog.completed ? '✓ 本回已完成打卡（點此更新存檔）' : '🎉 完成本回聽力練習並存檔打卡');
-          finishBtn.type = 'button';
-          finishBtn.addEventListener('click', function () {
-            stopAudio();
-            s4AutoRunning = false;
-            prog.step4.done = true;
-            prog.completed = true;
-            saveUnitProg(unit.id, prog, true);
-            s4StatusMsg = isTeacher
-              ? '👩‍🏫 教師模式預覽完成（不會寫入學生紀錄）。'
-              : '✅ 已成功打卡並同步至雲端紀錄！太棒了！';
-            renderAll();
+          // Full Readable Passage (grouped by paragraphs)
+          var passageBox = el('div', 'kmzLRFullPassage');
+          paragraphs.forEach(function (para, pIdx) {
+            var pBlock = el('div', 'kmzLRFullParaBlock');
+            if (paragraphs.length > 1) {
+              pBlock.appendChild(el('div', 'kmzLRParaLabel', '第 ' + (pIdx + 1) + ' 段'));
+            }
+            var pEn = el('p', 'kmzLRFullParaEn');
+            para.forEach(function (s, si) {
+              if (ui.fullEval && !ui.isListeningFull) {
+                pEn.appendChild(renderEvaluatedSentenceInline(s, ui.fullEval, function (tk, sentObj) {
+                  var cleanW = tk.display.replace(/^[^A-Za-z]+|[^A-Za-z'-]+$/g, '');
+                  ui.inspectMsg = '🔎 「' + cleanW + '」' + (tk.heard ? ('→ 系統聽到：' + tk.heard) : '→ 漏唸或發音模糊') + '｜🔊 正在播放該句原音…';
+                  renderAll();
+                  playClip(sentObj.audio, { rate: rate, fallbackText: sentObj.text });
+                }));
+              } else {
+                pEn.appendChild(document.createTextNode(s.text + (si + 1 < para.length ? ' ' : '')));
+              }
+            });
+            pBlock.appendChild(pEn);
+
+            if (ui.showZh) {
+              var zhAll = para.map(function (s) { return s.zh || ''; }).join('');
+              if (zhAll) pBlock.appendChild(el('p', 'kmzLRFullParaZh', zhAll));
+            }
+            passageBox.appendChild(pBlock);
           });
-          var backListBtn = el('button', 'kmzG1NavBtn', '回高一聽力清單');
-          backListBtn.type = 'button';
-          backListBtn.addEventListener('click', function () {
-            cleanupAll();
-            b.openG1CleanFolders('push', 'g1', 'listening');
-          });
-          finishBox.append(finishBtn, backListBtn);
-          box.appendChild(finishBox);
+          box.appendChild(passageBox);
+        }
+
+        function renderStep3(box) {
+          renderReadAloudStep(box, 3, unit.step3_shortRead);
+        }
+
+        function renderStep4(box) {
+          renderReadAloudStep(box, 4, unit.step4_fullRead);
         }
 
         renderAll();
@@ -1861,6 +2068,39 @@
     '.kmzLEchoBody{display:grid;gap:3px;min-width:0}',
     '.kmzLEchoTop{font-size:12.5px;font-weight:900;color:#94a3b8}',
     '.kmzLFinishBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;border-top:1px solid rgba(148,163,184,.25)}',
+    '.kmzLBadge.isPassedBadge{background:rgba(34,197,94,.22);border-color:rgba(74,222,128,.6);color:#bbf7d0}',
+    '.kmzLRTitleStrip{display:grid;gap:3px;padding:10px 14px;border-radius:10px;background:rgba(30,41,59,.65);border:1px solid rgba(148,163,184,.25)}',
+    '.kmzLREnTitle{font-size:17px;font-weight:900;color:#e0f2fe;line-height:1.35}',
+    '.kmzLRZhTitle{font-size:13.5px;font-weight:700;color:#94a3b8}',
+    '.kmzLRSubRow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}',
+    '.kmzLRSubTabs{display:flex;flex-wrap:wrap;gap:8px}',
+    '.kmzLRSubBtn{min-height:42px;padding:8px 16px;border-radius:10px;border:1px solid var(--line,#4a6085);background:rgba(15,23,42,.72);color:#cbd5e1;font:inherit;font-size:15px;font-weight:800;cursor:pointer;transition:all .14s}',
+    '.kmzLRSubBtn.isActive{border-color:#7dd3fc;background:rgba(56,189,248,.22);color:#ffffff;box-shadow:0 0 0 2px rgba(125,211,252,.2)}',
+    '.kmzLWarnBox{padding:11px 14px;border-radius:10px;border:1px solid rgba(251,191,36,.55);background:rgba(120,53,15,.35);color:#fef3c7;font-size:14px;font-weight:700;line-height:1.5}',
+    '.kmzLInspectBar{padding:9px 13px;border-radius:9px;border:1px solid rgba(125,211,252,.5);background:rgba(12,74,110,.38);color:#e0f2fe;font-size:14px;font-weight:800;line-height:1.45}',
+    '.kmzLRParaLabel{font-size:13px;font-weight:900;color:#7dd3fc;letter-spacing:.04em;margin-top:4px}',
+    '.kmzLRSentList{display:grid;gap:10px}',
+    '.kmzLRSentCard{padding:13px 15px;border-radius:12px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);display:grid;gap:8px;transition:border-color .15s,box-shadow .15s}',
+    '.kmzLRSentCard.isDoneCard{border-color:rgba(34,197,94,.55);background:rgba(20,83,45,.2)}',
+    '.kmzLRSentCard.isSpeaking{border-color:#fbbf24;box-shadow:0 0 0 2px rgba(251,191,36,.32)}',
+    '.kmzLRSentTop{display:flex;align-items:center;justify-content:space-between;gap:8px}',
+    '.kmzLRSentNum{font-size:12.5px;font-weight:900;color:#94a3b8}',
+    '.kmzLRSentScore{font-size:13px;font-weight:900;padding:2px 9px;border-radius:999px}',
+    '.kmzLRSentScore.isPass{background:rgba(34,197,94,.22);color:#86efac;border:1px solid rgba(74,222,128,.5)}',
+    '.kmzLRSentScore.isRetry{background:rgba(244,63,94,.2);color:#fda4af;border:1px solid rgba(251,113,133,.5)}',
+    '.kmzLRSentEn{font-size:17.5px;font-weight:700;line-height:1.75;color:#f8fafc}',
+    '.kmzLRLiveHeard{padding:8px 11px;border-radius:8px;background:rgba(15,23,42,.82);border:1px solid rgba(244,63,94,.55);color:#fecdd3;font-size:14px;font-weight:700;line-height:1.45}',
+    '.kmzLRecStopBtn{min-height:46px;padding:10px 18px;border-radius:10px;border:1px solid #fb7185;background:linear-gradient(135deg,#e11d48,#f43f5e);color:#ffffff;font:inherit;font-size:16px;font-weight:900;cursor:pointer;box-shadow:0 0 0 3px rgba(244,63,94,.28)}',
+    '.kmzLRFullTicker{padding:10px 14px;border-radius:10px;background:rgba(15,23,42,.9);border:1px solid rgba(244,63,94,.55);color:#fecdd3;font-size:14.5px;font-weight:700;line-height:1.5}',
+    '.kmzLRFullPassage{padding:16px 18px;border-radius:12px;background:rgba(30,41,59,.76);border:1px solid var(--line,#4a6085);display:grid;gap:14px}',
+    '.kmzLRFullParaBlock{display:grid;gap:6px}',
+    '.kmzLRFullParaEn{margin:0;font-size:18px;font-weight:700;line-height:1.95;color:#f8fafc}',
+    '.kmzLRFullParaZh{margin:0;font-size:14px;line-height:1.65;color:#94a3b8;padding-left:10px;border-left:2px solid rgba(148,163,184,.35)}',
+    '.kmzLWordHit{color:#86efac}',
+    '.kmzLWordMiss{display:inline;padding:1px 4px;margin:0 1px;border:0;border-bottom:2px solid #fb7185;border-radius:4px;background:rgba(244,63,94,.24);color:#ffe4e6;font:inherit;font-weight:900;cursor:pointer;line-height:inherit}',
+    '.kmzLWordMiss:hover{background:rgba(244,63,94,.42)}',
+    '.kmzLMissChip{min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid rgba(251,113,133,.6);background:rgba(244,63,94,.18);color:#ffe4e6;font:inherit;font-size:14.5px;font-weight:800;cursor:pointer}',
+    '.kmzLMissChip:hover{background:rgba(244,63,94,.34)}',
     '@media(max-width:680px){.kmzLCard{padding:12px}.kmzLDictSent{font-size:16px}.kmzLEchoCard{grid-template-columns:auto minmax(0,1fr)}.kmzLEchoCard .kmzLSpeedBtn{grid-column:1/-1;justify-self:end}}'
   ].join('');
   document.head.appendChild(style);

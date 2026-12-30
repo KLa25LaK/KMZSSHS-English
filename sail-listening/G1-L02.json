@@ -17,10 +17,22 @@
       "audio": "sail-listening/audio/G1-L02/v1.mp3",
       "prompt": "仔細聽例句，一頓平靜的早餐對整個上午有什麼作用？",
       "options": [
-        { "key": "A", "text": "定下基調" },
-        { "key": "B", "text": "調高手機鈴聲" },
-        { "key": "C", "text": "擺放餐具" },
-        { "key": "D", "text": "改變料理口味" }
+        {
+          "key": "A",
+          "text": "定下基調"
+        },
+        {
+          "key": "B",
+          "text": "調高手機鈴聲"
+        },
+        {
+          "key": "C",
+          "text": "擺放餐具"
+        },
+        {
+          "key": "D",
+          "text": "改變料理口味"
+        }
       ],
       "answer": "A",
       "tip": "tone 除了語氣，set the tone for ... 是「為……定下基調／氛圍」。"
@@ -36,10 +48,22 @@
       "audio": "sail-listening/audio/G1-L02/v2.mp3",
       "prompt": "仔細聽例句，說話者在詢問這份蛋餅的什麼？",
       "options": [
-        { "key": "A", "text": "麵粉成分" },
-        { "key": "B", "text": "價錢高低" },
-        { "key": "C", "text": "風味；味道" },
-        { "key": "D", "text": "盤子大小" }
+        {
+          "key": "A",
+          "text": "麵粉成分"
+        },
+        {
+          "key": "B",
+          "text": "價錢高低"
+        },
+        {
+          "key": "C",
+          "text": "風味；味道"
+        },
+        {
+          "key": "D",
+          "text": "盤子大小"
+        }
       ],
       "answer": "C",
       "tip": "別把 flavor（味道）和 flour（麵粉）或 favor（幫忙）聽混了！"
@@ -55,10 +79,22 @@
       "audio": "sail-listening/audio/G1-L02/v3.mp3",
       "prompt": "仔細聽例句，在這家街角早餐店，客人可以對三明治做什麼？",
       "options": [
-        { "key": "A", "text": "排隊結帳" },
-        { "key": "B", "text": "客製化；按需求調整" },
-        { "key": "C", "text": "取消訂單" },
-        { "key": "D", "text": "接待顧客" }
+        {
+          "key": "A",
+          "text": "排隊結帳"
+        },
+        {
+          "key": "B",
+          "text": "客製化；按需求調整"
+        },
+        {
+          "key": "C",
+          "text": "取消訂單"
+        },
+        {
+          "key": "D",
+          "text": "接待顧客"
+        }
       ],
       "answer": "B",
       "tip": "小心聽清字尾 -ize（動詞「客製化」），別和名詞 customer（顧客）混淆！"
@@ -74,10 +110,22 @@
       "audio": "sail-listening/audio/G1-L02/v4.mp3",
       "prompt": "仔細聽例句，學生喜歡在上學路上買早餐的哪一項優點？",
       "options": [
-        { "key": "A", "text": "體力勞動" },
-        { "key": "B", "text": "嚴格規定" },
-        { "key": "C", "text": "高蛋白食物" },
-        { "key": "D", "text": "彈性；靈活度" }
+        {
+          "key": "A",
+          "text": "體力勞動"
+        },
+        {
+          "key": "B",
+          "text": "嚴格規定"
+        },
+        {
+          "key": "C",
+          "text": "高蛋白食物"
+        },
+        {
+          "key": "D",
+          "text": "彈性；靈活度"
+        }
       ],
       "answer": "D",
       "tip": "flexibility 是 flexible（有彈性的）的名詞形，重音在第三音節 flex-i-BIL-i-ty。"
@@ -93,10 +141,22 @@
       "audio": "sail-listening/audio/G1-L02/v5.mp3",
       "prompt": "仔細聽例句，第一節課開始前，他們的時間狀況如何？",
       "options": [
-        { "key": "A", "text": "只剩二十分鐘" },
-        { "key": "B", "text": "充足的；大量的時間" },
-        { "key": "C", "text": "幾乎沒有時間" },
-        { "key": "D", "text": "浪費掉的時間" }
+        {
+          "key": "A",
+          "text": "只剩二十分鐘"
+        },
+        {
+          "key": "B",
+          "text": "充足的；大量的時間"
+        },
+        {
+          "key": "C",
+          "text": "幾乎沒有時間"
+        },
+        {
+          "key": "D",
+          "text": "浪費掉的時間"
+        }
       ],
       "answer": "B",
       "tip": "英聽高頻近音陷阱：plenty（很多）vs twenty（二十）vs empty（空的）！"
@@ -112,10 +172,22 @@
       "audio": "sail-listening/audio/G1-L02/v6.mp3",
       "prompt": "仔細聽例句，關於香脆培根與烤蘑菇，這份週末菜單怎麼介紹它們？",
       "options": [
-        { "key": "A", "text": "以……為特色；主打" },
-        { "key": "B", "text": "拍下……的照片" },
-        { "key": "C", "text": "預測未來的天氣" },
-        { "key": "D", "text": "免費贈送給客人" }
+        {
+          "key": "A",
+          "text": "以……為特色；主打"
+        },
+        {
+          "key": "B",
+          "text": "拍下……的照片"
+        },
+        {
+          "key": "C",
+          "text": "預測未來的天氣"
+        },
+        {
+          "key": "D",
+          "text": "免費贈送給客人"
+        }
       ],
       "answer": "A",
       "tip": "動詞 feature /ˈfiːtʃər/ 長母音 ee，別和 future（未來）或 picture（圖片）聽混。"
@@ -131,10 +203,22 @@
       "audio": "sail-listening/audio/G1-L02/v7.mp3",
       "prompt": "仔細聽例句，說話者點熱豆漿時總是會怎麼做？",
       "options": [
-        { "key": "A", "text": "尋找失物" },
-        { "key": "B", "text": "照顧別人" },
-        { "key": "C", "text": "要求……；點餐指定" },
-        { "key": "D", "text": "拒絕接受" }
+        {
+          "key": "A",
+          "text": "尋找失物"
+        },
+        {
+          "key": "B",
+          "text": "照顧別人"
+        },
+        {
+          "key": "C",
+          "text": "要求……；點餐指定"
+        },
+        {
+          "key": "D",
+          "text": "拒絕接受"
+        }
       ],
       "answer": "C",
       "tip": "ask for 連唸很快，常在餐廳點餐對話出現（ask for less ice / extra sauce）。"
@@ -150,10 +234,22 @@
       "audio": "sail-listening/audio/G1-L02/v8.mp3",
       "prompt": "仔細聽例句，一頓悠閒的週末早午餐對時間有什麼影響？",
       "options": [
-        { "key": "A", "text": "迅速結束" },
-        { "key": "B", "text": "佔用；佔據（時間）" },
-        { "key": "C", "text": "感到飢餓" },
-        { "key": "D", "text": "提早預訂" }
+        {
+          "key": "A",
+          "text": "迅速結束"
+        },
+        {
+          "key": "B",
+          "text": "佔用；佔據（時間）"
+        },
+        {
+          "key": "C",
+          "text": "感到飢餓"
+        },
+        {
+          "key": "D",
+          "text": "提早預訂"
+        }
       ],
       "answer": "B",
       "tip": "occupy 除了佔領空間，也常講「佔用一段時間」（take up time）。"
@@ -166,8 +262,25 @@
       "zh": "這家街角小店提供種類繁多的熱飲與點心。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/d1.mp3",
-      "tokens": ["This corner shop offers a huge ", { "blank": "selection" }, " of hot ", { "blank": "drinks" }, " and snacks."],
-      "choices": ["selection", "section", "station", "drinks", "dishes", "brings"],
+      "tokens": [
+        "This corner shop offers a huge ",
+        {
+          "blank": "selection"
+        },
+        " of hot ",
+        {
+          "blank": "drinks"
+        },
+        " and snacks."
+      ],
+      "choices": [
+        "selection",
+        "section",
+        "station",
+        "drinks",
+        "dishes",
+        "brings"
+      ],
       "tip": "注意音節數：selection（三音節，選擇）vs section（兩音節，區塊）。"
     },
     {
@@ -176,8 +289,25 @@
       "zh": "不好意思，我的豆漿可以少糖嗎？",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/d2.mp3",
-      "tokens": ["Excuse me, could I ", { "blank": "ask" }, " for less ", { "blank": "sugar" }, " in my soybean milk?"],
-      "choices": ["ask", "act", "answer", "sugar", "salt", "sauce"],
+      "tokens": [
+        "Excuse me, could I ",
+        {
+          "blank": "ask"
+        },
+        " for less ",
+        {
+          "blank": "sugar"
+        },
+        " in my soybean milk?"
+      ],
+      "choices": [
+        "ask",
+        "act",
+        "answer",
+        "sugar",
+        "salt",
+        "sauce"
+      ],
       "tip": "ask for 連音時 k 音常輕化，聽起來很像 as-for。",
       "phraseNote": "ask for + 名詞（要求……；點餐指定……）：日常點餐超常用，例如 ask for less sugar（少糖）、ask for less ice（少冰）。"
     },
@@ -187,8 +317,25 @@
       "zh": "放輕鬆！八點十五分的公車來之前我們還有很多時間。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/d3.mp3",
-      "tokens": ["Relax! We still have ", { "blank": "plenty" }, " of time before the ", { "blank": "eight" }, " fifteen bus."],
-      "choices": ["plenty", "twenty", "empty", "eight", "eighteen", "late"],
+      "tokens": [
+        "Relax! We still have ",
+        {
+          "blank": "plenty"
+        },
+        " of time before the ",
+        {
+          "blank": "eight"
+        },
+        " fifteen bus."
+      ],
+      "choices": [
+        "plenty",
+        "twenty",
+        "empty",
+        "eight",
+        "eighteen",
+        "late"
+      ],
       "tip": "近音＋時間雙重檢核：plenty（很多）別聽成 twenty，eight fifteen 別聽成 eighteen。",
       "phraseNote": "plenty of + 可數複數／不可數名詞（大量的、充足的）：如 plenty of time（充足時間）、plenty of protein（大量蛋白質）。"
     },
@@ -198,8 +345,25 @@
       "zh": "農民需要豐盛的餐點來支撐數小時的體力勞動。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/d4.mp3",
-      "tokens": ["Farm workers needed heavy meals for long hours of ", { "blank": "physical" }, " ", { "blank": "work" }, "."],
-      "choices": ["physical", "typical", "local", "work", "walk", "week"],
+      "tokens": [
+        "Farm workers needed heavy meals for long hours of ",
+        {
+          "blank": "physical"
+        },
+        " ",
+        {
+          "blank": "work"
+        },
+        "."
+      ],
+      "choices": [
+        "physical",
+        "typical",
+        "local",
+        "work",
+        "walk",
+        "week"
+      ],
       "tip": "work /wɜːrk/ 有捲舌音，walk /wɔːk/ 沒有，搭配 Farm workers 語境就不會選錯。"
     },
     {
@@ -208,8 +372,25 @@
       "zh": "這家咖啡館主打在熱奶油吐司旁搭配烤蘑菇。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/d5.mp3",
-      "tokens": ["The cafe ", { "blank": "features" }, " grilled ", { "blank": "mushrooms" }, " beside warm buttered toast."],
-      "choices": ["features", "pictures", "teachers", "mushrooms", "noodles", "sausages"],
+      "tokens": [
+        "The cafe ",
+        {
+          "blank": "features"
+        },
+        " grilled ",
+        {
+          "blank": "mushrooms"
+        },
+        " beside warm buttered toast."
+      ],
+      "choices": [
+        "features",
+        "pictures",
+        "teachers",
+        "mushrooms",
+        "noodles",
+        "sausages"
+      ],
       "tip": "features（主打）發音近似 pictures / teachers，注意長音 fee-。"
     },
     {
@@ -218,165 +399,194 @@
       "zh": "如今已很少有英國人在忙碌的平日吃一整盤油煎英式早餐。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/d6.mp3",
-      "tokens": ["", { "blank": "Few" }, " Britons eat a full fried breakfast on ", { "blank": "busy" }, " weekdays anymore."],
-      "choices": ["Few", "Two", "True", "busy", "rainy", "lazy"],
+      "tokens": [
+        "",
+        {
+          "blank": "Few"
+        },
+        " Britons eat a full fried breakfast on ",
+        {
+          "blank": "busy"
+        },
+        " weekdays anymore."
+      ],
+      "choices": [
+        "Few",
+        "Two",
+        "True",
+        "busy",
+        "rainy",
+        "lazy"
+      ],
       "tip": "語氣關鍵字：Few 是否定詞「幾乎沒有」，搭配句尾 anymore，代表現在平日很少人這樣吃！",
       "phraseNote": "Few + 複數名詞 ... anymore（如今幾乎很少人再……）：注意 few 前面沒有 a，本身就帶有強烈否定含義。"
     }
   ],
-  "step3_quiz": {
-    "partB": [
-      {
-        "id": "q1",
-        "partLabel": "Part B｜無字對答",
-        "voice": "male",
-        "stem": "What do you think of the flavor of this new soy sauce?",
-        "stemZh": "你覺得這款新醬油的味道怎麼樣？",
-        "stemAudio": "sail-listening/audio/G1-L02/q1_stem.mp3",
-        "options": [
-          { "key": "A", "text": "I like it. It's a bit salty, not too sweet.", "zh": "我喜歡，有一點鹹但不會太甜。", "audio": "sail-listening/audio/G1-L02/q1_a.mp3", "trap": "" },
-          { "key": "B", "text": "Yes, the white flour is on the top shelf.", "zh": "是的，白麵粉在最上層架子上。", "audio": "sail-listening/audio/G1-L02/q1_b.mp3", "trap": "近音陷阱：把 flavor（味道）誤聽成 flour（麵粉）！" },
-          { "key": "C", "text": "No, I didn't see the cook pour it.", "zh": "不，我沒看到廚師倒它。", "audio": "sail-listening/audio/G1-L02/q1_c.mp3", "trap": "答非所問：What do you think 問看法，不能答 No。" },
-          { "key": "D", "text": "Sure, let's buy two more paper cups.", "zh": "好啊，我們再多買兩個紙杯吧。", "audio": "sail-listening/audio/G1-L02/q1_d.mp3", "trap": "文意無關。" }
-        ],
-        "answer": "A",
-        "paraphrase": "flavor（味道）↔ a bit salty, not too sweet（描述口感味道）",
-        "explanation": "問醬油的味道（flavor），回答鹹甜感受的 (A) 最正確。(B) 是專門騙沒聽清 flavor / flour 的選項。"
-      },
-      {
-        "id": "q2",
-        "partLabel": "Part B｜無字對答",
-        "voice": "female",
-        "stem": "Can I customize my egg pancake with corn and extra cheese?",
-        "stemZh": "我的蛋餅可以客製加玉米跟雙倍起司嗎？",
-        "stemAudio": "sail-listening/audio/G1-L02/q2_stem.mp3",
-        "options": [
-          { "key": "A", "text": "No, that customer left five minutes ago.", "zh": "不，那位客人五分鐘前就離開了。", "audio": "sail-listening/audio/G1-L02/q2_a.mp3", "trap": "近音陷阱：聽到 customize 就誤當成 customer（客人）！" },
-          { "key": "B", "text": "Of course! Just mark both boxes on the order slip.", "zh": "當然可以！在點餐單上把那兩格都勾起來就好。", "audio": "sail-listening/audio/G1-L02/q2_b.mp3", "trap": "" },
-          { "key": "C", "text": "Yes, we close at ten o'clock on Sundays.", "zh": "是的，我們週日十點打烊。", "audio": "sail-listening/audio/G1-L02/q2_c.mp3", "trap": "答非所問。" },
-          { "key": "D", "text": "Sorry, we don't sell winter coats here.", "zh": "抱歉，我們這裡不賣冬衣。", "audio": "sail-listening/audio/G1-L02/q2_d.mp3", "trap": "文意無關。" }
-        ],
-        "answer": "B",
-        "paraphrase": "customize with corn and extra cheese ↔ mark both boxes on the order slip",
-        "explanation": "客人詢問是否能客製加兩種料，店員回「當然，在點餐單勾兩格即可」(B)。小心 (A) 的 customer 近音陷阱。"
-      },
-      {
-        "id": "q3",
-        "partLabel": "Part B｜無字對答",
-        "voice": "male",
-        "stem": "Hurry up! Are we going to miss the school bus?",
-        "stemZh": "快一點！我們是不是快錯過校車了？",
-        "stemAudio": "sail-listening/audio/G1-L02/q3_stem.mp3",
-        "options": [
-          { "key": "A", "text": "Don't worry. We still have plenty of time.", "zh": "別擔心，我們還有很多時間。", "audio": "sail-listening/audio/G1-L02/q3_a.mp3", "trap": "" },
-          { "key": "B", "text": "Yes, there are twenty buses on this street.", "zh": "對，這條街上有二十輛公車。", "audio": "sail-listening/audio/G1-L02/q3_b.mp3", "trap": "同字＋近音陷阱：抓到 bus 又把 plenty 混成 twenty。" },
-          { "key": "C", "text": "Actually, the plate is already empty.", "zh": "其實盤子已經空了。", "audio": "sail-listening/audio/G1-L02/q3_c.mp3", "trap": "文意無關。" },
-          { "key": "D", "text": "Sure, I'll buy a bus ticket tomorrow.", "zh": "好，我明天會買公車票。", "audio": "sail-listening/audio/G1-L02/q3_d.mp3", "trap": "時態與情境不合。" }
-        ],
-        "answer": "A",
-        "paraphrase": "Are we going to miss the bus? ↔ Don't worry. We still have plenty of time.",
-        "explanation": "對方焦急問是否會錯過校車，安撫說「別擔心，還有充足時間」(A) 最合邏輯。"
-      }
-    ],
-    "partC": [
-      {
-        "id": "q4",
-        "partLabel": "Part C｜男女對話",
-        "turns": [
-          { "speaker": "W", "text": "Morning, Sam! Did you get your usual sweet toast today?", "zh": "早安 Sam！你今天又買平常吃的甜吐司嗎？", "audio": "sail-listening/audio/G1-L02/q4_t1.mp3" },
-          { "speaker": "M", "text": "Not today. I wanted something warm and salty instead.", "zh": "今天沒有，我改想吃點熱騰騰鹹口味的。", "audio": "sail-listening/audio/G1-L02/q4_t2.mp3" },
-          { "speaker": "W", "text": "Let me guess—an egg pancake with garlic sauce?", "zh": "讓我猜——加蒜蓉醬的蛋餅？", "audio": "sail-listening/audio/G1-L02/q4_t3.mp3" },
-          { "speaker": "M", "text": "Close! I picked a tuna pancake and asked for less black pepper.", "zh": "很接近！我選了鮪魚蛋餅，還請老闆少放點黑胡椒。", "audio": "sail-listening/audio/G1-L02/q4_t4.mp3" },
-          { "speaker": "W", "text": "Nice choice! I'm grabbing soybean milk before the bell rings.", "zh": "不錯耶！我趁打鐘前去買杯豆漿。", "audio": "sail-listening/audio/G1-L02/q4_t5.mp3" },
-          { "speaker": "M", "text": "Better run! We only have five minutes left.", "zh": "那妳快跑！只剩五分鐘了。", "audio": "sail-listening/audio/G1-L02/q4_t6.mp3" }
-        ],
-        "question": "What did the man order for breakfast today?",
-        "questionZh": "男生今天早餐點了什麼？",
-        "questionAudio": "sail-listening/audio/G1-L02/q4_q.mp3",
-        "options": [
-          { "key": "A", "text": "Sweet toast with warm soybean milk.", "trap": "漏聽否定：男生一開始就說 Not today；豆漿是女生要買的。" },
-          { "key": "B", "text": "An egg pancake with garlic sauce.", "trap": "漏聽修正：那是女生猜的，男生回 Close!（差一點）代表不是這個。" },
-          { "key": "C", "text": "A salty tuna pancake with less pepper.", "trap": "" },
-          { "key": "D", "text": "Grilled sausages and baked beans.", "trap": "對話未提及。" }
-        ],
-        "answer": "C",
-        "paraphrase": "warm and salty + tuna pancake + asked for less black pepper",
-        "explanation": "點餐對話常有「猜錯→更正」的橋段！聽到 Close! 後面才是正解：鮪魚蛋餅少黑胡椒，選 (C)。"
-      },
-      {
-        "id": "q5",
-        "partLabel": "Part C｜男女對話",
-        "turns": [
-          { "speaker": "M", "text": "Are we still meeting at that British brunch cafe at nine?", "zh": "我們還是九點在那家英式早午餐店集合嗎？", "audio": "sail-listening/audio/G1-L02/q5_t1.mp3" },
-          { "speaker": "W", "text": "Actually, they don't open until nine thirty on Saturdays.", "zh": "其實他們週六要到九點半才開門。", "audio": "sail-listening/audio/G1-L02/q5_t2.mp3" },
-          { "speaker": "M", "text": "Oh! Good thing you checked. What do they feature on the menu?", "zh": "喔！還好妳有查。他們菜單主打什麼？", "audio": "sail-listening/audio/G1-L02/q5_t3.mp3" },
-          { "speaker": "W", "text": "A full English plate with sausages, grilled mushrooms, and hot tea.", "zh": "主打英式全餐，有香腸、烤蘑菇和熱茶。", "audio": "sail-listening/audio/G1-L02/q5_t4.mp3" },
-          { "speaker": "M", "text": "Sounds heavy! Do people in Britain eat that every morning?", "zh": "聽起來好豐盛！英國人每天早上都吃這個嗎？", "audio": "sail-listening/audio/G1-L02/q5_t5.mp3" },
-          { "speaker": "W", "text": "Hardly anymore. Most save it for a slow weekend meal.", "zh": "幾乎不會了，多數人都是留到悠閒的週末才吃。", "audio": "sail-listening/audio/G1-L02/q5_t6.mp3" }
-        ],
-        "question": "What is true about the British brunch cafe and its meal?",
-        "questionZh": "關於這家英式早午餐店與餐點，何者正確？",
-        "questionAudio": "sail-listening/audio/G1-L02/q5_q.mp3",
-        "options": [
-          { "key": "A", "text": "It opens at nine o'clock sharp on Saturdays.", "trap": "漏聽時間修正：don't open until nine thirty（九點半才開）。" },
-          { "key": "B", "text": "Most British people eat the full plate every weekday.", "trap": "漏聽否定：Hardly anymore（幾乎不再每天吃）。" },
-          { "key": "C", "text": "Its menu features sausages and grilled mushrooms, and it opens at 9:30.", "trap": "" },
-          { "key": "D", "text": "It only serves quick take-out coffee.", "trap": "與對話內容相反。" }
-        ],
-        "answer": "C",
-        "paraphrase": "don't open until nine thirty + features sausages, grilled mushrooms",
-        "explanation": "抓兩個關鍵資訊：週六九點半才開門（9:30），菜單主打香腸與烤蘑菇，完全符合 (C)。"
-      }
-    ],
-    "partD": {
-      "partLabel": "Part D｜口語短講（抓關鍵資訊）",
-      "title": "Taiwanese vs. British Morning Tables",
-      "voice": "female",
-      "noteHints": [
-        "臺灣早餐特色：速度、風味、彈性，不到 ___ 分鐘就能客製蛋餅",
-        "英式早餐起源：為了支撐數小時的 ___ 工作而堆滿蛋白質",
-        "現代英國習慣：平日幾乎不吃，改在 ___ 慢慢享用一小時"
-      ],
-      "sentences": [
-        { "id": "s1", "text": "Breakfast can set the tone for your entire day.", "zh": "早餐能為你的整天定下基調。", "audio": "sail-listening/audio/G1-L02/s1.mp3" },
-        { "id": "s2", "text": "In Taiwan, corner shops focus on speed, rich flavor, and flexibility.", "zh": "在臺灣，街角早餐店重視速度、豐富風味與彈性。", "audio": "sail-listening/audio/G1-L02/s2.mp3" },
-        { "id": "s3", "text": "Students can customize an egg pancake in under three minutes.", "zh": "學生不到三分鐘就能客製一份蛋餅。", "audio": "sail-listening/audio/G1-L02/s3.mp3" },
-        { "id": "s4", "text": "In Britain, however, the classic full breakfast grew out of farm life.", "zh": "然而在英國，經典英式全餐是從農耕生活發展出來的。", "audio": "sail-listening/audio/G1-L02/s4.mp3" },
-        { "id": "s5", "text": "It piled plenty of protein on one plate for hours of physical work.", "zh": "它在一個盤子上堆滿大量蛋白質，支撐數小時的體力工作。", "audio": "sail-listening/audio/G1-L02/s5.mp3" },
-        { "id": "s6", "text": "Today, few Britons eat it on weekdays, so it occupies a slow weekend hour instead.", "zh": "如今很少英國人在平日吃這頓大餐，而是改在悠閒的週末花上一小時享用。", "audio": "sail-listening/audio/G1-L02/s6.mp3" }
-      ],
-      "questions": [
+  "step3_shortRead": {
+    "title": "Taiwanese vs. British Morning Tables",
+    "zhTitle": "第 02 回：臺英早午餐與生活步調（精簡短文版）",
+    "voice": "female",
+    "passRate": 85,
+    "paragraphs": [
+      [
         {
-          "id": "q6",
-          "question": "Why did the classic British breakfast originally include so much protein?",
-          "questionZh": "傳統英式早餐最初為什麼包含這麼多蛋白質？",
-          "questionAudio": "sail-listening/audio/G1-L02/q6_q.mp3",
-          "options": [
-            { "key": "A", "text": "To help students finish breakfast in three minutes.", "trap": "張冠李戴：三分鐘蛋餅是臺灣早餐。" },
-            { "key": "B", "text": "To give farm workers energy for long physical work.", "trap": "" },
-            { "key": "C", "text": "Because British shops didn't sell warm drinks.", "trap": "無中生有。" },
-            { "key": "D", "text": "Because weekend brunches were cheaper than weekday meals.", "trap": "無中生有。" }
-          ],
-          "answer": "B",
-          "paraphrase": "grew out of farm life + for hours of physical work ↔ give farm workers energy for long physical work",
-          "explanation": "第 4–5 句說明英式全餐源自農耕生活，為了支撐長時間體力工作而放大量蛋白質，選 (B)。"
+          "id": "s1",
+          "text": "Breakfast can set the tone for your entire day.",
+          "zh": "早餐能為你的整天定下基調。",
+          "audio": "sail-listening/audio/G1-L02/s1.mp3"
         },
         {
-          "id": "q7",
-          "question": "When do most British people enjoy the full breakfast today?",
-          "questionZh": "現在多數英國人通常在什麼時候享用英式全餐？",
-          "questionAudio": "sail-listening/audio/G1-L02/q7_q.mp3",
-          "options": [
-            { "key": "A", "text": "Quickly on busy weekday mornings.", "trap": "漏聽否定：few Britons eat it on weekdays（平日很少吃）。" },
-            { "key": "B", "text": "Right after finishing farm work at night.", "trap": "混淆古今。" },
-            { "key": "C", "text": "During a relaxed hour on weekends.", "trap": "" },
-            { "key": "D", "text": "At three o'clock every afternoon.", "trap": "數字陷阱：把前面提到的 three minutes 拿來干擾。" }
-          ],
-          "answer": "C",
-          "paraphrase": "occupies a slow weekend hour ↔ During a relaxed hour on weekends",
-          "explanation": "第 6 句說現在平日很少吃，改在週末悠閒花一小時享用（slow weekend hour = relaxed hour on weekends），選 (C)。"
+          "id": "s2",
+          "text": "In Taiwan, corner shops focus on speed, rich flavor, and flexibility.",
+          "zh": "在臺灣，街角早餐店重視速度、豐富風味與彈性。",
+          "audio": "sail-listening/audio/G1-L02/s2.mp3"
+        },
+        {
+          "id": "s3",
+          "text": "Students can customize an egg pancake in under three minutes.",
+          "zh": "學生不到三分鐘就能客製一份蛋餅。",
+          "audio": "sail-listening/audio/G1-L02/s3.mp3"
+        },
+        {
+          "id": "s4",
+          "text": "In Britain, however, the classic full breakfast grew out of farm life.",
+          "zh": "然而在英國，經典英式全餐是從農耕生活發展出來的。",
+          "audio": "sail-listening/audio/G1-L02/s4.mp3"
+        },
+        {
+          "id": "s5",
+          "text": "It piled plenty of protein on one plate for hours of physical work.",
+          "zh": "它在一個盤子上堆滿大量蛋白質，支撐數小時的體力工作。",
+          "audio": "sail-listening/audio/G1-L02/s5.mp3"
+        },
+        {
+          "id": "s6",
+          "text": "Today, few Britons eat it on weekdays, so it occupies a slow weekend hour instead.",
+          "zh": "如今很少英國人在平日吃這頓大餐，而是改在悠閒的週末花上一小時享用。",
+          "audio": "sail-listening/audio/G1-L02/s6.mp3"
         }
       ]
-    }
+    ]
+  },
+  "step4_fullRead": {
+    "title": "Morning Plates: What Taiwanese and British Breakfasts Reveal About Culture",
+    "zhTitle": "高一閱讀第 6 篇原文：蛋餅配豆漿 vs. 培根烤豆：從早午餐看見臺英飲食文化",
+    "voice": "male",
+    "passRate": 85,
+    "paragraphs": [
+      [
+        {
+          "id": "p1",
+          "text": "Breakfast does far more than fill an empty stomach; it often sets the tone for the whole day.",
+          "zh": "早餐的作用遠不只填飽空空如也的肚子；它往往為整天定下基調。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p1.mp3"
+        },
+        {
+          "id": "p2",
+          "text": "If we take a look at a Taiwanese street corner and a quiet British dining room at eight in the morning, we see two entirely different worlds on a plate.",
+          "zh": "如果我們在早上八點瞧一瞧臺灣街角與安靜的英國餐廳，就會在餐盤上看見兩個截然不同的世界。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p2.mp3"
+        },
+        {
+          "id": "p3",
+          "text": "Beneath these tasty morning dishes lie clear clues about each society's history, daily pace, and cultural habits.",
+          "zh": "隱藏在這些美味早點之下的，是關於各自社會歷史、日常步調與文化習慣的清楚線索。",
+          "syntax": "地方副詞片語 (Beneath these tasty morning dishes) 置句首形成倒裝句：Beneath... + lie + 主詞 clear clues",
+          "audio": "sail-listening/audio/G1-L02/p3.mp3"
+        }
+      ],
+      [
+        {
+          "id": "p4",
+          "text": "In Taiwan, breakfast celebrates speed, rich flavor, and endless customization.",
+          "zh": "在臺灣，早餐講究速度、豐富風味以及無止盡的客製化。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p4.mp3"
+        },
+        {
+          "id": "p5",
+          "text": "Walking towards a corner shop—some people even in soft pajamas—diners face a wide selection of warm food cooked directly on a griddle or kept hot inside a rice cooker.",
+          "zh": "走向街角早餐店——有些人甚至穿著柔軟睡衣——顧客眼前是種類繁多的熱食，直接在鐵板上現煎，或放在電鍋裡保溫。",
+          "syntax": "[Walking towards... 分詞構句] + 破折號補充獨立分詞構句 + 過去分詞片語 (cooked... or kept...) 修飾 food",
+          "audio": "sail-listening/audio/G1-L02/p5.mp3"
+        },
+        {
+          "id": "p6",
+          "text": "Guests can customize a soft flour egg pancake with cheese, corn, or salty soy sauce, pair it with soybean milk—also called soya milk—and ask for less sugar.",
+          "zh": "客人可以客製一份軟嫩的麵粉蛋餅，加上起司、玉米或鹹香醬油，搭配豆漿，並要求少糖。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p6.mp3"
+        },
+        {
+          "id": "p7",
+          "text": "This great flexibility suits busy workers and students who grab a neat bundle of food on their way to work or a school cafeteria.",
+          "zh": "這種極佳的彈性非常適合忙碌的上班族與學生，他們能在趕往公司或學校餐廳的路上隨手帶走一包整齊的早餐。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p7.mp3"
+        }
+      ],
+      [
+        {
+          "id": "p8",
+          "text": "Across the ocean, the classic full English breakfast grew out of a very different way of life.",
+          "zh": "在海洋的另一端，經典的英式全餐早餐則發展自截然不同的生活方式。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p8.mp3"
+        },
+        {
+          "id": "p9",
+          "text": "Built to fuel hours of hard physical work, a traditional plate piles plenty of protein onto one dish—featuring crisp bacon, sausages, grilled mushrooms, beans, and sometimes a small steak—beside a steaming teapot.",
+          "zh": "為了支撐數小時繁重體力工作而設計，傳統英式餐盤會把大量蛋白質堆疊在同一個盤子上——主打香脆培根、香腸、烤蘑菇、烤豆，有時甚至附上一小塊牛排——一旁再配上一壺冒著熱氣的茶壺。",
+          "syntax": "[Built to... 過去分詞構句表背景] + 主句 + 破折號內 featuring... 舉例說明",
+          "audio": "sail-listening/audio/G1-L02/p9.mp3"
+        },
+        {
+          "id": "p10",
+          "text": "Rather than rushing out the door with a quick shot of coffee, people who sit down to this rich meal let breakfast occupy a slow, social hour on relaxed weekends.",
+          "zh": "相較於端著一杯快速濃縮咖啡就匆忙出門，坐下來享用這頓豐盛大餐的人，會讓早餐在悠閒週末佔據一段緩慢的社交時光。",
+          "syntax": "Rather than V-ing（與其……）+ 主詞 people (who 關代修飾) + let breakfast occupy...",
+          "audio": "sail-listening/audio/G1-L02/p10.mp3"
+        },
+        {
+          "id": "p11",
+          "text": "Although few Britons tear through a full fried plate on hurried weekdays anymore, the meal stays a proud symbol of comfort and warm company.",
+          "zh": "雖然如今已很少有英國人在匆忙的平日狼吞虎嚥一整盤炸烤全餐，但這頓料理仍是舒適與溫暖陪伴的驕傲象徵。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p11.mp3"
+        }
+      ],
+      [
+        {
+          "id": "p12",
+          "text": "Comparing these two morning tables reminds us that what we eat is never just about taste.",
+          "zh": "比較這兩張早晨餐桌提醒我們：我們吃下什麼，從來不只是口味問題。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p12.mp3"
+        },
+        {
+          "id": "p13",
+          "text": "Taiwanese breakfast reflects a fast city culture that values personal choice and speed, while the British tradition honors fullness and unhurried time together.",
+          "zh": "臺灣早餐反映出重視個人選擇與速度的快節奏城市文化，而英國傳統則珍視飽足感與從容共度的時光。",
+          "syntax": "對比結構：Taiwanese breakfast reflects... (that 關代修飾), while（然而）the British tradition honors...",
+          "audio": "sail-listening/audio/G1-L02/p13.mp3"
+        },
+        {
+          "id": "p14",
+          "text": "Upon closer look, both styles are blending in modern cities, where a bunch of brunch spots serve egg pancakes beside grilled sausages and hot tea.",
+          "zh": "仔細一看，這兩種風格正在現代城市中相互融合，許多早午餐店會在烤香腸與熱茶旁邊端出蛋餅。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p14.mp3"
+        },
+        {
+          "id": "p15",
+          "text": "What begins as a simple morning routine quietly shows how different societies balance work, rest, and joy at the start of every day.",
+          "zh": "起初只是簡單的早晨習慣，卻靜靜地展現出不同社會如何在每天一開始平衡工作、休息與歡樂。",
+          "syntax": "",
+          "audio": "sail-listening/audio/G1-L02/p15.mp3"
+        }
+      ]
+    ]
   }
 }
