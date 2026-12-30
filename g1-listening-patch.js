@@ -475,11 +475,6 @@
     loadIndex().then(function (idx) {
       container.replaceChildren();
 
-      var intro = el('div', 'kmzLIntroBox');
-      intro.appendChild(el('div', 'kmzLIntroTitle', '🎧 高一純聽力特訓｜50 字片語先背 ＋ 4 大關卡各 20 題'));
-      intro.appendChild(el('p', 'kmzLIntroSub', idx.subtitle || '每回先背 50 個單字與片語，再依序挑戰：1.拖曳挖空 → 2.聽句判立場 → 3.聽句找回答 → 4.整句聽寫抓漏（每做 5 題可自由決定是否續做！）'));
-      container.appendChild(intro);
-
       var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
       (idx.units || []).forEach(function (unit) {
         var prog = getUnitProg(unit.id);
@@ -512,8 +507,6 @@
         grid.appendChild(btn);
       });
       container.appendChild(grid);
-
-      container.appendChild(el('p', 'kmzLBottomNote', '💡 戴耳機就能練，不需要開口！每關題庫 20 題，每完成 5 題就會問你「要不要再做 5 題」，照自己的節奏練最有效。'));
     }).catch(function () {
       container.replaceChildren();
       container.appendChild(el('p', 'emptyFolderNote', '聽力清單載入失敗，請重新整理頁面。'));
