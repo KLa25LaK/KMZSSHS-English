@@ -1983,7 +1983,6 @@
         var s3Played = false;
         var s3Picked = null;
         var s3BlindOpts = true;
-        var s3AutoPlayStemOnce = false;
 
         // Step 4 (Full-sentence dictation) local state
         var s4Typed = '';
@@ -3176,11 +3175,7 @@
           toggleOptBtn.addEventListener('click', function () {
             stopAudio();
             clearS3PlayUI();
-            var revealing = s3BlindOpts;
             s3BlindOpts = !s3BlindOpts;
-            if (revealing && !s3Picked) {
-              s3AutoPlayStemOnce = true;
-            }
             renderAll();
           });
 
@@ -3198,11 +3193,6 @@
           if (s3BlindOpts) hero.append(toggleOptBtn, playAllBtn, stemBtn, buildInlineSpeedControl(), liveTag);
           else hero.append(toggleOptBtn, stemBtn, buildInlineSpeedControl(), liveTag);
           box.appendChild(hero);
-
-          if (s3AutoPlayStemOnce) {
-            s3AutoPlayStemOnce = false;
-            runPlayStem();
-          }
 
           if (s3Picked) {
             var stemBox = el('div', 'kmzLScriptBox');
