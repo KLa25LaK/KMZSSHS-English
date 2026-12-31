@@ -6789,7 +6789,7 @@
       var s4Hit = Number(v2.s4Hit) || 0, s4Done = Number(v2.s4Done) || 0;
       var totalHit = s1Hit + s2Hit + s3Hit + s4Hit;
       var totalDone = s1Done + s2Done + s3Done + s4Done;
-      var partsPassed = (vReviewed || vSpoken >= 50 ? 1 : 0)
+      var partsPassed = (vSpoken >= 50 ? 1 : 0)
         + (s1Hit >= 5 ? 1 : 0)
         + (s2Hit >= 5 ? 1 : 0)
         + (s3Hit >= 5 ? 1 : 0)
@@ -6802,7 +6802,7 @@
         s4Hit: s4Hit, s4Done: s4Done,
         totalHit: totalHit, totalDone: totalDone,
         partsPassed: partsPassed,
-        started: vReviewed || vSpoken > 0 || totalDone > 0 || totalHit > 0
+        started: vSpoken > 0 || totalDone > 0 || totalHit > 0
       };
     }
 
@@ -6826,7 +6826,7 @@
       card.appendChild(el('h3', '', sailStudentLabel(stu) + '｜' + unit.label));
 
       var rows = [
-        { name: '第 1 部分｜50 字詞預習', val: st.vReviewed ? ('已完成（口說通過 ' + st.vSpoken + ' / 50 字）') : ('口說通過 ' + st.vSpoken + ' / 50 字'), filled: st.vReviewed ? 10 : Math.min(10, Math.round((st.vSpoken / 50) * 10)), total: 10, done: st.vReviewed || st.vSpoken >= 50 },
+        { name: '第 1 部分｜50 字詞預習', val: '例句通過 ' + st.vSpoken + ' / 50 句', filled: Math.min(10, Math.round((st.vSpoken / 50) * 10)), total: 10, done: st.vSpoken >= 50 },
         { name: '第 2 部分｜拖曳挖空', val: '通過 ' + st.s1Hit + ' / 20 題（已做 ' + st.s1Done + ' 題）', filled: Math.min(20, st.s1Hit), total: 20, done: st.s1Hit >= 5 },
         { name: '第 3 部分｜聽句判意', val: '通過 ' + st.s2Hit + ' / 20 題（已做 ' + st.s2Done + ' 題）', filled: Math.min(20, st.s2Hit), total: 20, done: st.s2Hit >= 5 },
         { name: '第 4 部分｜聽句找回答', val: '通過 ' + st.s3Hit + ' / 20 題（已做 ' + st.s3Done + ' 題）', filled: Math.min(20, st.s3Hit), total: 20, done: st.s3Hit >= 5 },

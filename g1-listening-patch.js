@@ -84,13 +84,16 @@
 
   function countVocabPassed(prog) {
     var spokenMap = (prog && prog.vocab && prog.vocab.spoken) || {};
+    var keys = Object.keys(spokenMap);
     var seen = {};
-    Object.keys(spokenMap).forEach(function (k) {
-      if (spokenMap[k]) seen[k.split(':')[0]] = true;
+    keys.forEach(function (k) {
+      // Only example-sentence passes (:ex) count toward Part 1 progress (single words are warm-up only)
+      if (spokenMap[k] && k.slice(-3) === ':ex') seen[k.split(':')[0]] = true;
     });
     var fromMap = Object.keys(seen).length;
+    if (keys.length > 0) return Math.min(50, fromMap);
     var fromCloud = Number(prog && prog.vocab && prog.vocab.spokenCount) || 0;
-    return Math.min(50, Math.max(fromMap, fromCloud));
+    return Math.min(50, fromCloud);
   }
 
   function saveUnitProg(unitId, prog, syncCloud) {
@@ -179,7 +182,7 @@
           s4Done: s4.doneCount || 0, s4Hit: s4.hitCount || 0, s4Results: s4.results || {}
         }
       },
-      takeaway: '字詞 ' + (vReviewed ? '完成' : (vSpoken + '/50')) + '｜挖空 ' + (s1.hitCount || 0) + '/20｜判意 ' + (s2.hitCount || 0) + '/20｜回答 ' + (s3.hitCount || 0) + '/20｜聽寫 ' + (s4.hitCount || 0) + '/20'
+      takeaway: '例句 ' + vSpoken + '/50｜挖空 ' + (s1.hitCount || 0) + '/20｜判意 ' + (s2.hitCount || 0) + '/20｜回答 ' + (s3.hitCount || 0) + '/20｜聽寫 ' + (s4.hitCount || 0) + '/20'
     }).catch(function () {});
   }
 
@@ -1756,10 +1759,10 @@
 
   function buildMiniUnitEnergyStrip(prog) {
     var vPassed = countVocabPassed(prog);
-    var vDone = !!(prog.vocab && prog.vocab.reviewed) || vPassed >= 50;
+    var vDone = vPassed >= 50;
     var vCells = vDone ? 4 : (vPassed > 0 ? Math.max(1, Math.min(4, Math.ceil((vPassed / 50) * 4))) : 0);
     var parts = [
-      { label: '字詞', filled: vCells, total: 4, done: vDone },
+      { label: '例句', filled: vCells, total: 4, done: vDone },
       { label: '挖空', filled: Math.min(4, Math.ceil(((prog.step1 && prog.step1.hitCount) || 0) / 5)), total: 4, done: ((prog.step1 && prog.step1.hitCount) || 0) >= 5 },
       { label: '判意', filled: Math.min(4, Math.ceil(((prog.step2 && prog.step2.hitCount) || 0) / 5)), total: 4, done: ((prog.step2 && prog.step2.hitCount) || 0) >= 5 },
       { label: '回答', filled: Math.min(4, Math.ceil(((prog.step3 && prog.step3.hitCount) || 0) / 5)), total: 4, done: ((prog.step3 && prog.step3.hitCount) || 0) >= 5 },
@@ -1806,10 +1809,8 @@
           right.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 通過 ' + hitTotal + '/80 題'));
         } else if (hitTotal > 0) {
           right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '通過 ' + hitTotal + '/80 題'));
-        } else if (prog.vocab && prog.vocab.reviewed) {
-          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '字詞已完成'));
         } else if (vPassed > 0) {
-          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '字詞 ' + vPassed + '/50'));
+          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '例句 ' + vPassed + '/50'));
         } else {
           right.appendChild(el('span', 'kmzLStartChip', '開始 →'));
         }
@@ -1863,7 +1864,7 @@
         var vAutoPlaying = false;
         var vActiveId = '';
         var vSpeechResults = {};
-        var RATES = [1.0, 0.85, 0.75];
+        var RATES = [1.0, 0.85, 0.75, 0.5];
 
         function rateShortLabel(r) {
           return r === 1.0 ? '1.0x' : (r + 'x');
@@ -1889,7 +1890,7 @@
         function buildInlineSpeedControl() {
           var grp = el('div', 'kmzLInlineSpeed');
           grp.appendChild(el('span', 'kmzLSpeedLabel', '語速'));
-          [0.75, 0.85, 1.0].forEach(function (r) {
+          [0.5, 0.75, 0.85, 1.0].forEach(function (r) {
             var spBtn = el('button', 'kmzLSpeedBtn kmzLInlineSpeedBtn' + (rate === r ? ' isActive' : ''), r === 1.0 ? '1.0x' : (r + 'x'));
             spBtn.type = 'button';
             spBtn.dataset.rate = String(r);
@@ -2050,10 +2051,10 @@
         function getStepsMeta() {
           var vocabTotal = (unit.vocabBank || []).length || 50;
           var vPassed = countVocabPassed(prog);
-          var vCount = prog.vocab.reviewed ? vocabTotal : Math.min(vocabTotal, vPassed);
-          var vCellsFilled = prog.vocab.reviewed ? 10 : (vCount > 0 ? Math.max(1, Math.min(10, Math.round((vCount / vocabTotal) * 10))) : 0);
+          var vCount = Math.min(vocabTotal, vPassed);
+          var vCellsFilled = vCount >= vocabTotal ? 10 : (vCount > 0 ? Math.max(1, Math.min(10, Math.round((vCount / vocabTotal) * 10))) : 0);
 
-          var s0Done = !!prog.vocab.reviewed || vPassed >= vocabTotal;
+          var s0Done = vPassed >= vocabTotal;
           var s1Hit = Math.min(20, prog.step1.hitCount || 0);
           var s2Hit = Math.min(20, prog.step2.hitCount || 0);
           var s3Hit = Math.min(20, prog.step3.hitCount || 0);
@@ -2067,7 +2068,7 @@
               n: 0, num: 1, icon: '📚', shortTitle: '50字詞預習',
               title: '第 1 部分｜50 字詞預習',
               cellsTotal: 10, cellsFilled: vCellsFilled, groupSize: 5,
-              countText: '通過 ' + vCount + ' / ' + vocabTotal + ' 字',
+              countText: '通過 ' + vCount + ' / ' + vocabTotal + ' 句',
               done: s0Done
             },
             {
@@ -2442,7 +2443,7 @@
 
             var rateW = el('button', 'kmzLRatePill' + (rate < 1.0 ? ' isSlow' : ''), rateShortLabel(rate));
             rateW.type = 'button';
-            rateW.title = '切換播放語速（1.0x / 0.85x / 0.75x）';
+            rateW.title = '切換播放語速（1.0x / 0.85x / 0.75x / 0.5x）';
             rateW.addEventListener('click', cycleRate);
 
             wordActs.append(spW, micW, rateW);
@@ -2516,7 +2517,7 @@
 
             var rateE = el('button', 'kmzLRatePill' + (rate < 1.0 ? ' isSlow' : ''), rateShortLabel(rate));
             rateE.type = 'button';
-            rateE.title = '切換播放語速（1.0x / 0.85x / 0.75x）';
+            rateE.title = '切換播放語速（1.0x / 0.85x / 0.75x / 0.5x）';
             rateE.addEventListener('click', cycleRate);
 
             exActs.append(spE, micE, rateE);
