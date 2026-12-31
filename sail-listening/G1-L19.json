@@ -1,0 +1,3095 @@
+{
+  "id": "G1-L19",
+  "num": 19,
+  "label": "第 19 回：旋律的力量：音樂如何串起不同世代的共鳴",
+  "enTitle": "The Power of Melody: How Music Connects Minds Across Generations",
+  "relatedReading": "對應高一閱讀第 19 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "musician",
+      "type": "word",
+      "pos": "n.",
+      "zh": "音樂家；樂手",
+      "colloc": "a street musician（街頭樂手）",
+      "ex": "A talented street musician played the guitar near the subway.",
+      "exZh": "一位才華洋溢的街頭樂手在地鐵站附近彈吉他。",
+      "audioW": "sail-listening/audio/G1-L19/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "melody",
+      "type": "word",
+      "pos": "n.",
+      "zh": "旋律；曲調",
+      "colloc": "a gentle melody（溫柔的旋律）",
+      "ex": "That simple melody stayed in my mind all afternoon.",
+      "exZh": "那段簡單的旋律整個下午都在我腦海中盤旋。",
+      "audioW": "sail-listening/audio/G1-L19/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "rush",
+      "type": "word",
+      "pos": "v.",
+      "zh": "衝；匆忙趕往",
+      "colloc": "rush to catch a train（趕火車）",
+      "ex": "Commuters often rush past street performers during busy mornings.",
+      "exZh": "通勤族在忙碌的早晨常常匆匆走過街頭表演者身旁。",
+      "audioW": "sail-listening/audio/G1-L19/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "single",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "單一的；獨一的",
+      "colloc": "a single note（單一音符）",
+      "ex": "Sometimes a single warm note can brighten a dark day.",
+      "exZh": "有時候一個溫暖的音符就能點亮陰鬱的一天。",
+      "audioW": "sail-listening/audio/G1-L19/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "musical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "音樂的；有音樂天分的",
+      "colloc": "musical taste（音樂品味）",
+      "ex": "My grandfather and I share a very similar musical taste.",
+      "exZh": "我爺爺和我有非常相似的音樂品味。",
+      "audioW": "sail-listening/audio/G1-L19/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "phrase",
+      "type": "word",
+      "pos": "n.",
+      "zh": "樂句；片語；措辭",
+      "colloc": "a musical phrase（一段樂句）",
+      "ex": "The violinist repeated the soft musical phrase with deep feeling.",
+      "exZh": "小提琴手帶著深厚的情感重複了那段輕柔的樂句。",
+      "audioW": "sail-listening/audio/G1-L19/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "comfort",
+      "type": "word",
+      "pos": "n.",
+      "zh": "安慰；舒適；慰藉",
+      "colloc": "find comfort in music（在音樂中找到慰藉）",
+      "ex": "Many students find great comfort in listening to familiar songs.",
+      "exZh": "許多學生在聆聽熟悉的歌曲時獲得莫大的慰藉。",
+      "audioW": "sail-listening/audio/G1-L19/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "organ",
+      "type": "word",
+      "pos": "n.",
+      "zh": "風琴；器官",
+      "colloc": "a church organ（教堂管風琴）",
+      "ex": "The rich sound of the pipe organ filled the hall.",
+      "exZh": "管風琴渾厚的樂聲充滿了整座大廳。",
+      "audioW": "sail-listening/audio/G1-L19/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "concert",
+      "type": "word",
+      "pos": "n.",
+      "zh": "音樂會；演唱會",
+      "colloc": "attend a live concert（參加現場音樂會）",
+      "ex": "Our whole class went to a classical concert last Friday.",
+      "exZh": "我們全班上週五去聽了一場古典音樂會。",
+      "audioW": "sail-listening/audio/G1-L19/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "roof",
+      "type": "word",
+      "pos": "n.",
+      "zh": "屋頂；頂部",
+      "colloc": "under one roof（在同一屋簷下）",
+      "ex": "Rain tapped gently on the roof while Mia practiced piano.",
+      "exZh": "Mia 練鋼琴時，雨點輕輕敲打在屋頂上。",
+      "audioW": "sail-listening/audio/G1-L19/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "whole",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "全部的；整個的",
+      "colloc": "the whole audience（全場觀眾）",
+      "ex": "The whole audience stood up and clapped after the show.",
+      "exZh": "演出結束後，全場觀眾起立鼓掌。",
+      "audioW": "sail-listening/audio/G1-L19/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "smooth",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "順暢的；柔和悅耳的",
+      "colloc": "a smooth rhythm（順暢流利的節奏）",
+      "ex": "The jazz band kept a smooth rhythm throughout the evening.",
+      "exZh": "這支爵士樂團整晚都維持著順暢悅耳的節奏。",
+      "audioW": "sail-listening/audio/G1-L19/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "twist",
+      "type": "word",
+      "pos": "n.",
+      "zh": "轉折；新變化；扭轉",
+      "colloc": "a fresh twist（耳目一新的改編）",
+      "ex": "The young singer gave an old folk song a fresh twist.",
+      "exZh": "這位年輕歌手為一首古老民謠帶來耳目一新的改編。",
+      "audioW": "sail-listening/audio/G1-L19/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "nearly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "幾乎；差不多",
+      "colloc": "nearly forgot the lyrics（差點忘了歌詞）",
+      "ex": "The hall was nearly full ten minutes before the concert.",
+      "exZh": "音樂會開始前十分鐘，音樂廳就幾乎坐滿了。",
+      "audioW": "sail-listening/audio/G1-L19/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "aside",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "到一旁；撇開",
+      "colloc": "step aside（讓到一旁）",
+      "ex": "He stepped aside so the children could watch the drummer.",
+      "exZh": "他讓到一旁，好讓孩子們能夠看鼓手表演。",
+      "audioW": "sail-listening/audio/G1-L19/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "scientist",
+      "type": "word",
+      "pos": "n.",
+      "zh": "科學家",
+      "colloc": "a brain scientist（腦科學家）",
+      "ex": "Scientists study how rhythm shapes human memory and mood.",
+      "exZh": "科學家研究節奏如何影響人類的記憶與情緒。",
+      "audioW": "sail-listening/audio/G1-L19/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "sensitive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "敏感的；敏銳的",
+      "colloc": "sensitive ears（敏銳的雙耳）",
+      "ex": "Young children are often very sensitive to changes in tone.",
+      "exZh": "年幼的孩子通常對音調的變化非常敏銳。",
+      "audioW": "sail-listening/audio/G1-L19/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "zh": "模式；規律；圖樣",
+      "colloc": "a rhythmic pattern（節奏規律）",
+      "ex": "Our ears quickly recognize a repeated pattern in a chorus.",
+      "exZh": "我們的耳朵很快就能辨識副歌中重複出現的規律。",
+      "audioW": "sail-listening/audio/G1-L19/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "respond",
+      "type": "word",
+      "pos": "v.",
+      "zh": "回應；產生反應",
+      "colloc": "respond warmly（熱情回應）",
+      "ex": "Even shy listeners respond warmly to a lively drumbeat.",
+      "exZh": "就連害羞的聽眾也會對輕快的鼓聲做出熱情反應。",
+      "audioW": "sail-listening/audio/G1-L19/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "assist",
+      "type": "word",
+      "pos": "v.",
+      "zh": "協助；幫助",
+      "colloc": "assist the conductor（協助指揮）",
+      "ex": "Two older students will assist the teacher during band rehearsal.",
+      "exZh": "兩位學長姐將在樂團排練時協助老師。",
+      "audioW": "sail-listening/audio/G1-L19/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "brain",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大腦；頭腦",
+      "colloc": "train the brain（訓練大腦）",
+      "ex": "Learning a new instrument keeps the human brain active.",
+      "exZh": "學習一項新樂器能讓人類大腦保持活躍。",
+      "audioW": "sail-listening/audio/G1-L19/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "stress",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；緊張",
+      "colloc": "daily stress（日常壓力）",
+      "ex": "A quiet piano piece helps me forget my exam stress.",
+      "exZh": "一首安靜的鋼琴曲能幫我忘掉考試壓力。",
+      "audioW": "sail-listening/audio/G1-L19/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "broadcast",
+      "type": "word",
+      "pos": "v.",
+      "zh": "廣播；播送",
+      "colloc": "broadcast a concert live（現場轉播音樂會）",
+      "ex": "The radio station will broadcast the youth orchestra tonight.",
+      "exZh": "電台今晚將播送這場青年管弦樂團的演出。",
+      "audioW": "sail-listening/audio/G1-L19/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "youth",
+      "type": "word",
+      "pos": "n.",
+      "zh": "青年；青春時期",
+      "colloc": "a youth orchestra（青年管弦樂團）",
+      "ex": "My grandmother still hums the songs from her youth.",
+      "exZh": "我奶奶到現在仍會哼唱她青春時期的歌曲。",
+      "audioW": "sail-listening/audio/G1-L19/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "digital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "數位的；數字的",
+      "colloc": "digital playlists（數位播放清單）",
+      "ex": "Digital apps make sharing playlists across cities effortless.",
+      "exZh": "數位應用程式讓跨城市分享播放清單變得輕鬆無比。",
+      "audioW": "sail-listening/audio/G1-L19/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "throughout",
+      "type": "word",
+      "pos": "prep.",
+      "zh": "遍及；貫穿；整個……期間",
+      "colloc": "throughout the night（整晚）",
+      "ex": "Cheerful guitar music echoed throughout the small coastal town.",
+      "exZh": "輕快的吉他樂聲迴盪在整座海濱小鎮。",
+      "audioW": "sail-listening/audio/G1-L19/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "critic",
+      "type": "word",
+      "pos": "n.",
+      "zh": "評論家；批評者",
+      "colloc": "a music critic（樂評人）",
+      "ex": "Every music critic praised the teenager for her clear voice.",
+      "exZh": "每位樂評人都稱讚這位青少女清澈的歌聲。",
+      "audioW": "sail-listening/audio/G1-L19/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "endless",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "無盡的；沒完沒了的",
+      "colloc": "endless playlists（聽不完的歌單）",
+      "ex": "Online platforms offer endless tracks for every mood.",
+      "exZh": "線上平台為各種心情提供數不盡的曲目。",
+      "audioW": "sail-listening/audio/G1-L19/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "background",
+      "type": "word",
+      "pos": "n.",
+      "zh": "背景；出身經歷",
+      "colloc": "different backgrounds（不同的背景）",
+      "ex": "Players from different backgrounds unite inside a symphony orchestra.",
+      "exZh": "來自不同背景的樂手在交響樂團中凝聚在一起。",
+      "audioW": "sail-listening/audio/G1-L19/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "track",
+      "type": "word",
+      "pos": "n.",
+      "zh": "曲目；音軌；軌道",
+      "colloc": "a favorite track（最愛的曲目）",
+      "ex": "Please replay the third track on that jazz album.",
+      "exZh": "請再重播那張爵士專輯裡的第三首曲目。",
+      "audioW": "sail-listening/audio/G1-L19/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "excitement",
+      "type": "word",
+      "pos": "n.",
+      "zh": "興奮；激動",
+      "colloc": "feel the excitement（感受興奮之情）",
+      "ex": "You could feel the excitement right before the curtain rose.",
+      "exZh": "布幕升起前那一刻，你能感受到全場的興奮氣氛。",
+      "audioW": "sail-listening/audio/G1-L19/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "soft",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "輕柔的；柔和的",
+      "colloc": "a soft tune（輕柔的曲調）",
+      "ex": "She hummed a soft lullaby to help her niece sleep.",
+      "exZh": "她輕哼一首溫柔的搖籃曲，好讓小外甥女入睡。",
+      "audioW": "sail-listening/audio/G1-L19/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "private",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "私人的；私密的",
+      "colloc": "a private space（私密空間）",
+      "ex": "Music turns a noisy bus ride into a private world.",
+      "exZh": "音樂能把吵雜的公車車程變成一個私密小世界。",
+      "audioW": "sail-listening/audio/G1-L19/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "possibility",
+      "type": "word",
+      "pos": "n.",
+      "zh": "可能性；機會",
+      "colloc": "new possibilities（新的可能性）",
+      "ex": "Mixing folk flutes with rock opens exciting new possibilities.",
+      "exZh": "把民謠笛聲和搖滾結合，開啟了令人興奮的新可能。",
+      "audioW": "sail-listening/audio/G1-L19/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "fade",
+      "type": "word",
+      "pos": "v.",
+      "zh": "逐漸消失；減弱；褪色",
+      "colloc": "slowly fade（緩緩淡出）",
+      "ex": "The final violin note faded slowly into complete silence.",
+      "exZh": "最後一個小提琴音符緩緩淡出，歸於一片寂靜。",
+      "audioW": "sail-listening/audio/G1-L19/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "set aside",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "暫時擱下；撥出（時間）",
+      "colloc": "set aside worries（暫時放下煩惱）",
+      "ex": "Let us set aside our phones and enjoy the show.",
+      "exZh": "讓我們暫時放下手機，專心享受這場演出吧。",
+      "audioW": "sail-listening/audio/G1-L19/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "respond to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……做出反應；回應",
+      "colloc": "respond to a rhythm（對節奏有反應）",
+      "ex": "Human brains naturally respond to steady and clear beats.",
+      "exZh": "人類的大腦會自然對穩定且清晰的節拍產生反應。",
+      "audioW": "sail-listening/audio/G1-L19/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "be sensitive to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……敏感；能敏銳察覺",
+      "colloc": "be sensitive to sound（對聲音敏感）",
+      "ex": "A skilled conductor is deeply sensitive to every quiet instrument.",
+      "exZh": "經驗豐富的指揮家對每一項輕聲樂器都極為敏銳。",
+      "audioW": "sail-listening/audio/G1-L19/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "in a rush",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "匆匆忙忙；趕時間",
+      "colloc": "always in a rush（總是來去匆匆）",
+      "ex": "People in a rush rarely pause to hear street songs.",
+      "exZh": "匆匆忙忙的路人很少停下來聆聽街頭音樂。",
+      "audioW": "sail-listening/audio/G1-L19/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "shut out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "隔絕；將……擋在門外",
+      "colloc": "shut out the noise（隔絕噪音）",
+      "ex": "Ben wears earphones on the train to shut out traffic noise.",
+      "exZh": "Ben 在火車上戴著耳機，好隔絕外頭的交通噪音。",
+      "audioW": "sail-listening/audio/G1-L19/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "fade away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "逐漸消逝；慢慢淡去",
+      "colloc": "memories fade away（記憶逐漸淡去）",
+      "ex": "Good songs never truly fade away across changing times.",
+      "exZh": "好聽的歌曲不會隨著時代更迭而真正消逝。",
+      "audioW": "sail-listening/audio/G1-L19/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "be worth listening to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "值得一聽",
+      "colloc": "definitely worth listening to（絕對值得一聽）",
+      "ex": "My uncle's old vinyl records are truly worth listening to.",
+      "exZh": "我叔叔珍藏的老黑膠唱片真的非常值得一聽。",
+      "audioW": "sail-listening/audio/G1-L19/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "in the background",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在背景中；作為背景聲音",
+      "colloc": "play in the background（在背景中播放）",
+      "ex": "Soft jazz played in the background while we studied.",
+      "exZh": "我們讀書時，輕柔的爵士樂在背景中播放著。",
+      "audioW": "sail-listening/audio/G1-L19/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "relieve stress",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "紓解壓力；放鬆心情",
+      "colloc": "relieve stress with music（用音樂紓壓）",
+      "ex": "Singing with friends is my favorite way to relieve stress.",
+      "exZh": "和朋友一起唱歌是我最喜歡的紓壓方式。",
+      "audioW": "sail-listening/audio/G1-L19/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "put on headphones",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "戴上耳機",
+      "colloc": "put on headphones right away（立刻戴上耳機）",
+      "ex": "I put on headphones whenever I need to focus deeply.",
+      "exZh": "每當我需要高度專心時，我就會戴上耳機。",
+      "audioW": "sail-listening/audio/G1-L19/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "under the same roof",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在同一個屋簷下",
+      "colloc": "live under the same roof（住在同一屋簷下）",
+      "ex": "Three generations under the same roof shared one classic song.",
+      "exZh": "住在同一屋簷下的三代人分享著同一首經典老歌。",
+      "audioW": "sail-listening/audio/G1-L19/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "cultural ambassador",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "文化大使",
+      "colloc": "act as a cultural ambassador（扮演文化大使）",
+      "ex": "That touring choir serves as a warm cultural ambassador abroad.",
+      "exZh": "那個巡迴合唱團在海外扮演著溫暖的文化大使角色。",
+      "audioW": "sail-listening/audio/G1-L19/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "throughout history",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "縱觀歷史；貫穿歷史",
+      "colloc": "popular throughout history（歷久不衰）",
+      "ex": "People throughout history have used songs to tell stories.",
+      "exZh": "縱觀歷史，人們一直用歌曲來講述故事。",
+      "audioW": "sail-listening/audio/G1-L19/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "rather than",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；與其……不如",
+      "colloc": "rather than compete（而不是互相競爭）",
+      "ex": "We should listen to each other rather than argue.",
+      "exZh": "我們應該傾聽彼此，而不是互相爭執。",
+      "audioW": "sail-listening/audio/G1-L19/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "remain popular",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "依然受歡迎；保持人氣",
+      "colloc": "remain popular for decades（數十年來人氣不減）",
+      "ex": "Why do those simple folk melodies still remain popular today?",
+      "exZh": "為什麼那些樸實的民謠旋律直到今天依然受歡迎呢？",
+      "audioW": "sail-listening/audio/G1-L19/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L19/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "A street musician played a gentle melody while busy commuters rushed past.",
+      "zh": "一位街頭樂手彈奏著溫柔旋律，而忙碌的通勤族則匆匆走過。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c01.mp3",
+      "tokens": [
+        "A street ",
+        {
+          "blank": "musician"
+        },
+        " played a ",
+        {
+          "blank": "gentle"
+        },
+        " ",
+        {
+          "blank": "melody"
+        },
+        " while busy ",
+        {
+          "blank": "commuters"
+        },
+        " ",
+        {
+          "blank": "rushed"
+        },
+        " past."
+      ],
+      "choices": [
+        "commuters",
+        "musician",
+        "rushed",
+        "magician",
+        "computers",
+        "memory",
+        "crushed",
+        "gentle",
+        "melody"
+      ],
+      "phraseNote": "rush past（匆匆經過）：常描寫街頭忙碌的人群。",
+      "tip": "留意 musician 與 magician 僅一音之差，rushed 結尾的 -ed 唸清音 /t/。"
+    },
+    {
+      "id": "c02",
+      "text": "Even a single warm phrase on the piano can bring deep comfort.",
+      "zh": "即便是鋼琴上短短一段溫暖樂句，也能帶來深層慰藉。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c02.mp3",
+      "tokens": [
+        "Even a ",
+        {
+          "blank": "single"
+        },
+        " warm ",
+        {
+          "blank": "phrase"
+        },
+        " on the ",
+        {
+          "blank": "piano"
+        },
+        " can ",
+        {
+          "blank": "bring"
+        },
+        " deep ",
+        {
+          "blank": "comfort"
+        },
+        "."
+      ],
+      "choices": [
+        "bring",
+        "signal",
+        "piano",
+        "single",
+        "phrase",
+        "place",
+        "comfortable",
+        "comfort",
+        "spring"
+      ],
+      "phraseNote": "a musical phrase（一段樂句）：phrase 在音樂語境中指完整樂句，也指日常片語。",
+      "tip": "注意 single 與 signal 的母音與重音差異，phrase 字尾的 s 唸濁音 /z/。"
+    },
+    {
+      "id": "c03",
+      "text": "Our whole family attended an exciting concert under the bright glass roof.",
+      "zh": "我們全家人去聽了一場在明亮玻璃屋頂下舉行的精彩音樂會。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c03.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "whole"
+        },
+        " family ",
+        {
+          "blank": "attended"
+        },
+        " an ",
+        {
+          "blank": "exciting"
+        },
+        " ",
+        {
+          "blank": "concert"
+        },
+        " under the bright glass ",
+        {
+          "blank": "roof"
+        },
+        "."
+      ],
+      "choices": [
+        "whole",
+        "intended",
+        "room",
+        "contest",
+        "hole",
+        "concert",
+        "exciting",
+        "roof",
+        "attended"
+      ],
+      "phraseNote": "attend a concert（參加音樂會）：比 go to a concert 更道地。",
+      "tip": "whole 與 hole 同音，必須靠前後文判斷；concert 與 contest 結尾音要聽清。"
+    },
+    {
+      "id": "c04",
+      "text": "The young singer gave an old folk tune a smooth modern twist.",
+      "zh": "這位年輕歌手為一首古老民謠注入了順暢又現代的新變化。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c04.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "young"
+        },
+        " singer gave an old ",
+        {
+          "blank": "folk"
+        },
+        " ",
+        {
+          "blank": "tune"
+        },
+        " a ",
+        {
+          "blank": "smooth"
+        },
+        " modern ",
+        {
+          "blank": "twist"
+        },
+        "."
+      ],
+      "choices": [
+        "folk",
+        "young",
+        "smooth",
+        "twist",
+        "tone",
+        "youth",
+        "tune",
+        "twice",
+        "fork"
+      ],
+      "phraseNote": "give ... a fresh/modern twist（賦予……耳目一新的改編）。",
+      "tip": "注意 folk 的 l 不發音，tune 與 tone 的母音差異非常關鍵。"
+    },
+    {
+      "id": "c05",
+      "text": "Nearly every seat was full before the grand organ began to play.",
+      "zh": "在宏偉的管風琴開始演奏前，幾乎每個座位都坐滿了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c05.mp3",
+      "tokens": [
+        {
+          "blank": "Nearly"
+        },
+        " ",
+        {
+          "blank": "every"
+        },
+        " seat was ",
+        {
+          "blank": "full"
+        },
+        " before the grand ",
+        {
+          "blank": "organ"
+        },
+        " ",
+        {
+          "blank": "began"
+        },
+        " to play."
+      ],
+      "choices": [
+        "fill",
+        "Nearly",
+        "began",
+        "every",
+        "full",
+        "organ",
+        "origin",
+        "begin",
+        "Clearly"
+      ],
+      "phraseNote": "grand organ / pipe organ（大型管風琴）：常用於音樂廳或教堂。",
+      "tip": "注意 Nearly 與 Clearly 開頭子音，以及 organ 與 origin 音節數的不同。"
+    },
+    {
+      "id": "c06",
+      "text": "Brain scientists say humans naturally respond to a clear rhythmic pattern.",
+      "zh": "腦科學家表示，人類會自然地對清晰且有節奏的規律做出反應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c06.mp3",
+      "tokens": [
+        "Brain ",
+        {
+          "blank": "scientists"
+        },
+        " say humans ",
+        {
+          "blank": "naturally"
+        },
+        " ",
+        {
+          "blank": "respond"
+        },
+        " to a ",
+        {
+          "blank": "clear"
+        },
+        " rhythmic ",
+        {
+          "blank": "pattern"
+        },
+        "."
+      ],
+      "choices": [
+        "science",
+        "naturally",
+        "pattern",
+        "clear",
+        "scientists",
+        "respond",
+        "respect",
+        "partner",
+        "clean"
+      ],
+      "phraseNote": "respond to（對……做出反應）：後面記得搭配介系詞 to。",
+      "tip": "留意 respond 與 respect 的第二音節，以及 pattern 與 partner 的尾音差異。"
+    },
+    {
+      "id": "c07",
+      "text": "Children with sensitive ears can hear soft changes throughout a song.",
+      "zh": "擁有敏銳雙耳的孩子能聽出一首歌裡貫穿全曲的細微變化。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c07.mp3",
+      "tokens": [
+        "Children with ",
+        {
+          "blank": "sensitive"
+        },
+        " ",
+        {
+          "blank": "ears"
+        },
+        " can hear ",
+        {
+          "blank": "soft"
+        },
+        " ",
+        {
+          "blank": "changes"
+        },
+        " ",
+        {
+          "blank": "throughout"
+        },
+        " a song."
+      ],
+      "choices": [
+        "changes",
+        "sensitive",
+        "sensible",
+        "sort",
+        "through",
+        "years",
+        "soft",
+        "throughout",
+        "ears"
+      ],
+      "phraseNote": "be sensitive to / sensitive ears（對聲音敏銳）：常考 sensitive 與 sensible 的區別。",
+      "tip": "ears 與 years 連音時容易混淆，throughout 則比 through 多一個音節。"
+    },
+    {
+      "id": "c08",
+      "text": "Please set aside your phone and listen closely to the live broadcast.",
+      "zh": "請暫時放下手機，仔細聆聽這場現場轉播。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c08.mp3",
+      "tokens": [
+        "Please set ",
+        {
+          "blank": "aside"
+        },
+        " your ",
+        {
+          "blank": "phone"
+        },
+        " and ",
+        {
+          "blank": "listen"
+        },
+        " ",
+        {
+          "blank": "closely"
+        },
+        " to the live ",
+        {
+          "blank": "broadcast"
+        },
+        "."
+      ],
+      "choices": [
+        "aside",
+        "inside",
+        "listen",
+        "lesson",
+        "broadband",
+        "broadcast",
+        "closely",
+        "phone",
+        "mostly"
+      ],
+      "phraseNote": "set aside（暫時擱下；撥出時間）：口語極常見片語。",
+      "tip": "set aside 連音唸起來像 se-ta-side，broadcast 注意重音在第一音節。"
+    },
+    {
+      "id": "c09",
+      "text": "Listening to quiet tracks in the background helps students relieve daily stress.",
+      "zh": "讀書時在背景播放輕柔曲目，有助於學生紓解日常壓力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c09.mp3",
+      "tokens": [
+        "Listening to ",
+        {
+          "blank": "quiet"
+        },
+        " ",
+        {
+          "blank": "tracks"
+        },
+        " in the ",
+        {
+          "blank": "background"
+        },
+        " helps students ",
+        {
+          "blank": "relieve"
+        },
+        " daily ",
+        {
+          "blank": "stress"
+        },
+        "."
+      ],
+      "choices": [
+        "relieve",
+        "stress",
+        "quiet",
+        "stretch",
+        "tracks",
+        "trucks",
+        "background",
+        "quite",
+        "believe"
+      ],
+      "phraseNote": "in the background（當作背景聲音）；relieve stress（紓解壓力）。",
+      "tip": "仔細分辨 tracks 與 trucks 的母音，以及 relieve 與 believe 的開頭子音。"
+    },
+    {
+      "id": "c10",
+      "text": "Older band members gladly assist younger players from different musical backgrounds.",
+      "zh": "年長的樂團成員很樂意協助來自不同音樂背景的年輕樂手。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c10.mp3",
+      "tokens": [
+        "Older band members ",
+        {
+          "blank": "gladly"
+        },
+        " ",
+        {
+          "blank": "assist"
+        },
+        " ",
+        {
+          "blank": "younger"
+        },
+        " players from ",
+        {
+          "blank": "different"
+        },
+        " musical ",
+        {
+          "blank": "backgrounds"
+        },
+        "."
+      ],
+      "choices": [
+        "sadly",
+        "backgrounds",
+        "younger",
+        "insist",
+        "different",
+        "assist",
+        "gladly",
+        "youth",
+        "backyards"
+      ],
+      "phraseNote": "assist someone（協助某人）：比 help 稍正式，聽力測驗常出現。",
+      "tip": "注意 assist 與 insist 僅開頭音不同，backgrounds 結尾複數 s 音別漏聽。"
+    },
+    {
+      "id": "c11",
+      "text": "Digital streaming platforms now offer endless possibilities for sharing creative music.",
+      "zh": "數位串流平台如今為分享創意音樂提供了無盡的可能性。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c11.mp3",
+      "tokens": [
+        {
+          "blank": "Digital"
+        },
+        " streaming ",
+        {
+          "blank": "platforms"
+        },
+        " now offer ",
+        {
+          "blank": "endless"
+        },
+        " ",
+        {
+          "blank": "possibilities"
+        },
+        " for sharing ",
+        {
+          "blank": "creative"
+        },
+        " music."
+      ],
+      "choices": [
+        "platforms",
+        "abilities",
+        "possibilities",
+        "creative",
+        "endless",
+        "useless",
+        "Typical",
+        "Digital",
+        "performs"
+      ],
+      "phraseNote": "endless possibilities（無盡的可能性）：高頻搭配詞。",
+      "tip": "possibilities 音節較長，重音在第三音節 -bi-，別跟 abilities 搞混。"
+    },
+    {
+      "id": "c12",
+      "text": "Two respected critics praised the youth orchestra for its fresh energy.",
+      "zh": "兩位備受敬重的評論家稱讚這支青年管弦樂團充滿嶄新活力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c12.mp3",
+      "tokens": [
+        "Two ",
+        {
+          "blank": "respected"
+        },
+        " ",
+        {
+          "blank": "critics"
+        },
+        " ",
+        {
+          "blank": "praised"
+        },
+        " the ",
+        {
+          "blank": "youth"
+        },
+        " orchestra for its fresh ",
+        {
+          "blank": "energy"
+        },
+        "."
+      ],
+      "choices": [
+        "energy",
+        "raised",
+        "expected",
+        "truth",
+        "youth",
+        "praised",
+        "critics",
+        "tickets",
+        "respected"
+      ],
+      "phraseNote": "a youth orchestra（青年管弦樂團）：youth 可作名詞或修飾語。",
+      "tip": "注意 praised 與 raised 開頭的 /p/ 音，以及 critics 的兩次 /k/ 音。"
+    },
+    {
+      "id": "c13",
+      "text": "Many teenagers put on headphones to shut out noisy city traffic.",
+      "zh": "許多青少年會戴上耳機，以隔絕吵雜的城市車流聲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c13.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "teenagers"
+        },
+        " put on ",
+        {
+          "blank": "headphones"
+        },
+        " to ",
+        {
+          "blank": "shut"
+        },
+        " out ",
+        {
+          "blank": "noisy"
+        },
+        " city ",
+        {
+          "blank": "traffic"
+        },
+        "."
+      ],
+      "choices": [
+        "shut",
+        "noisy",
+        "headphones",
+        "headaches",
+        "teachers",
+        "magic",
+        "traffic",
+        "shot",
+        "teenagers"
+      ],
+      "phraseNote": "put on headphones（戴上耳機）；shut out（隔絕）。",
+      "tip": "put on 與 shut out 都會連音，注意 shut 與 shot 的母音差別。"
+    },
+    {
+      "id": "c14",
+      "text": "I felt a sudden wave of excitement before the symphony began.",
+      "zh": "在交響樂團開演之前，我感受到一股突如其來的興奮浪潮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c14.mp3",
+      "tokens": [
+        "I felt a ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "wave"
+        },
+        " of ",
+        {
+          "blank": "excitement"
+        },
+        " ",
+        {
+          "blank": "before"
+        },
+        " the ",
+        {
+          "blank": "symphony"
+        },
+        " began."
+      ],
+      "choices": [
+        "certain",
+        "excitement",
+        "before",
+        "symphony",
+        "wave",
+        "simply",
+        "experiment",
+        "sudden",
+        "brave"
+      ],
+      "phraseNote": "a wave of excitement（一陣興奮感）：生動描寫開演前氣氛。",
+      "tip": "留意 excitement 與 experiment 音節數與中段子音的明顯差異。"
+    },
+    {
+      "id": "c15",
+      "text": "Even when trends change quickly, honest melodies rarely fade away completely.",
+      "zh": "即使潮流變化迅速，真摯的旋律也很少完全消逝。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c15.mp3",
+      "tokens": [
+        "Even when ",
+        {
+          "blank": "trends"
+        },
+        " change ",
+        {
+          "blank": "quickly"
+        },
+        ", ",
+        {
+          "blank": "honest"
+        },
+        " ",
+        {
+          "blank": "melodies"
+        },
+        " rarely ",
+        {
+          "blank": "fade"
+        },
+        " away completely."
+      ],
+      "choices": [
+        "melodies",
+        "fade",
+        "honest",
+        "quietly",
+        "made",
+        "harvest",
+        "quickly",
+        "trends",
+        "friends"
+      ],
+      "phraseNote": "fade away（逐漸消逝）：常搭配記憶、聲音或風潮使用。",
+      "tip": "honest 的 h 不發音；fade away 連音時聽起來像 fa-da-way。"
+    },
+    {
+      "id": "c16",
+      "text": "My grandpa prefers hearing live violins rather than loud digital tracks.",
+      "zh": "我爺爺偏愛聆聽現場小提琴演奏，而不是大聲的數位音軌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c16.mp3",
+      "tokens": [
+        "My grandpa ",
+        {
+          "blank": "prefers"
+        },
+        " ",
+        {
+          "blank": "hearing"
+        },
+        " live ",
+        {
+          "blank": "violins"
+        },
+        " ",
+        {
+          "blank": "rather"
+        },
+        " than loud digital ",
+        {
+          "blank": "tracks"
+        },
+        "."
+      ],
+      "choices": [
+        "rather",
+        "violins",
+        "gather",
+        "tracks",
+        "prefers",
+        "hearing",
+        "wearing",
+        "voices",
+        "prepares"
+      ],
+      "phraseNote": "prefer A rather than B（偏愛 A 勝過 B）：對比偏好時常考。",
+      "tip": "注意 prefers 與 prepares 的差異，以及 rather 開頭的捲舌 /r/ 音。"
+    },
+    {
+      "id": "c17",
+      "text": "Grandma says classic songs from her youth remain popular under our roof.",
+      "zh": "奶奶說她青春時期的經典老歌在我們家屋簷下依然很受歡迎。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c17.mp3",
+      "tokens": [
+        "Grandma says ",
+        {
+          "blank": "classic"
+        },
+        " songs from her ",
+        {
+          "blank": "youth"
+        },
+        " ",
+        {
+          "blank": "remain"
+        },
+        " ",
+        {
+          "blank": "popular"
+        },
+        " under our ",
+        {
+          "blank": "roof"
+        },
+        "."
+      ],
+      "choices": [
+        "popular",
+        "use",
+        "remind",
+        "classic",
+        "plastic",
+        "youth",
+        "proof",
+        "roof",
+        "remain"
+      ],
+      "phraseNote": "remain popular（依然受歡迎）；under one's roof（在某人家屋簷下）。",
+      "tip": "留意 remain 與 remind 結尾子音不同，classic 與 plastic 也要聽清字首。"
+    },
+    {
+      "id": "c18",
+      "text": "That touring choir acted as a warm cultural ambassador overseas.",
+      "zh": "那個巡迴合唱團在海外扮演著溫暖的文化大使角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c18.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "touring"
+        },
+        " ",
+        {
+          "blank": "choir"
+        },
+        " acted as a ",
+        {
+          "blank": "warm"
+        },
+        " ",
+        {
+          "blank": "cultural"
+        },
+        " ",
+        {
+          "blank": "ambassador"
+        },
+        " overseas."
+      ],
+      "choices": [
+        "touring",
+        "cultural",
+        "warm",
+        "quiet",
+        "warn",
+        "customer",
+        "ambassador",
+        "choir",
+        "pouring"
+      ],
+      "phraseNote": "act as a cultural ambassador（扮演文化大使）。",
+      "tip": "choir 發音像 /ˈkwaɪɚ/，千萬別用拼字直覺去猜它的讀音！"
+    },
+    {
+      "id": "c19",
+      "text": "Throughout history, simple folk rhythms have united people in hard times.",
+      "zh": "縱觀歷史，樸實的民謠節奏在艱難時期凝聚了人心。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Throughout"
+        },
+        " history, ",
+        {
+          "blank": "simple"
+        },
+        " folk ",
+        {
+          "blank": "rhythms"
+        },
+        " have ",
+        {
+          "blank": "united"
+        },
+        " people in ",
+        {
+          "blank": "hard"
+        },
+        " times."
+      ],
+      "choices": [
+        "simple",
+        "rhythms",
+        "heard",
+        "Without",
+        "reasons",
+        "Throughout",
+        "single",
+        "hard",
+        "united"
+      ],
+      "phraseNote": "throughout history（縱觀歷史）：文章與聽力開頭常見時間片語。",
+      "tip": "注意 Throughout 與 Without 語意完全不同，rhythms 的 h 不發音。"
+    },
+    {
+      "id": "c20",
+      "text": "These old concert tapes are private treasures that are worth listening to.",
+      "zh": "這些古老的音樂會錄音帶是值得細細聆聽的私藏寶貝。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/c20.mp3",
+      "tokens": [
+        "These old ",
+        {
+          "blank": "concert"
+        },
+        " tapes are ",
+        {
+          "blank": "private"
+        },
+        " ",
+        {
+          "blank": "treasures"
+        },
+        " that are ",
+        {
+          "blank": "worth"
+        },
+        " ",
+        {
+          "blank": "listening"
+        },
+        " to."
+      ],
+      "choices": [
+        "worth",
+        "pirate",
+        "measures",
+        "private",
+        "missing",
+        "concert",
+        "listening",
+        "content",
+        "treasures"
+      ],
+      "phraseNote": "be worth + V-ing（值得做……）：listening 後面記得保留介系詞 to。",
+      "tip": "注意 private 與 pirate 的音節拼讀差異，以及 worth 的咬舌音 /θ/。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "in a rush",
+      "sentence": "Most commuters are in such a rush that they walk right past the street violinist without noticing.",
+      "sentenceZh": "多數通勤族都太趕時間了，直接從街頭小提琴手旁走過卻渾然不覺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m01.mp3",
+      "prompt": "聽完這句話，說話者認為通勤族為什麼沒停下來聽街頭演奏？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為多數人腳步匆忙，無暇留意身旁的樂聲"
+        },
+        {
+          "key": "B",
+          "text": "因為街頭小提琴手的音量太小，在車站根本聽不見"
+        },
+        {
+          "key": "C",
+          "text": "因為通勤族大多不喜歡古典弦樂，偏好流行快歌"
+        },
+        {
+          "key": "D",
+          "text": "因為車站規定尖峰時段禁止行人停下來圍觀表演"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "聽到 in such a rush（如此匆忙）加上 without noticing（沒注意到），可知重點在於太趕時間。",
+      "phraseNote": "in a rush（匆匆忙忙；趕時間）",
+      "tip": "rush 與 walk right past 是解題線索，不要過度推論成車站規定。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "comfort",
+      "sentence": "Whenever life feels overwhelming, I find real comfort in playing the songs my mother loved.",
+      "sentenceZh": "每當生活讓人喘不過氣時，聽媽媽喜愛的歌曲總能帶給我真正的慰藉。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m02.mp3",
+      "prompt": "這句話最能說明音樂對說話者具有什麼樣的作用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能幫助說話者在比賽前迅速記熟複雜的樂譜"
+        },
+        {
+          "key": "B",
+          "text": "能在壓力沉重時撫慰心靈，帶來安心與陪伴感"
+        },
+        {
+          "key": "C",
+          "text": "能讓說話者徹底改變母親原本保守的音樂喜好"
+        },
+        {
+          "key": "D",
+          "text": "能替忙碌的日常生活省下不少交通與通勤時間"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "overwhelming（令人喘不過氣）搭配 find real comfort（找到真正的慰藉），明顯指情緒安撫。",
+      "phraseNote": "find comfort in + V-ing（在……之中找到慰藉）",
+      "tip": "留意 comfort 這裡當名詞表示「心靈安慰」，不是指家具很柔軟。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "twist",
+      "sentence": "I thought the old folk song sounded dull, until this band gave it a lively jazz twist.",
+      "sentenceZh": "我原本覺得這首老民謠聽起來有些平淡，直到這支樂團為它加入了活潑的爵士新變化。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m03.mp3",
+      "prompt": "聽完這句話，說話者對這支樂團改編老民謠的看法為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為樂團改動太多，破壞了民謠原本的莊嚴氣氛"
+        },
+        {
+          "key": "B",
+          "text": "覺得原曲本來就很精彩，其實不必再多做任何改編"
+        },
+        {
+          "key": "C",
+          "text": "非常讚賞樂團注入爵士元素，讓老歌變得生動有趣"
+        },
+        {
+          "key": "D",
+          "text": "懷疑年輕聽眾是否能接受爵士與民謠結合的風格"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "先說原本覺得平淡（dull），再用 until 轉折誇獎 lively jazz twist，立場為正面肯定。",
+      "phraseNote": "give ... a fresh/lively twist（為……帶來耳目一新的改編）",
+      "tip": "聽到 until 轉折詞時，真正的態度通常落在後半句！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "respond to",
+      "sentence": "Scientists noticed that even tiny babies naturally respond to a steady, gentle drumbeat.",
+      "sentenceZh": "科學家發現，就連年幼的小嬰兒也會自然地對穩定輕柔的鼓聲做出反應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m04.mp3",
+      "prompt": "這項科學觀察主要想強調什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "嬰兒必須經過多年專業訓練，才能分辨不同樂器的音色"
+        },
+        {
+          "key": "B",
+          "text": "只有大聲且快速的敲擊樂，才能吸引嬰兒轉頭注意"
+        },
+        {
+          "key": "C",
+          "text": "現代父母太常播放音樂，反而讓嬰兒感到焦躁不安"
+        },
+        {
+          "key": "D",
+          "text": "人類天生對規律柔和的節奏具有本能的感受與反應"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "even tiny babies（就連小嬰兒）加上 naturally respond to（自然做出反應），強調這是人類與生俱來的本能。",
+      "phraseNote": "respond to（對……產生反應）",
+      "tip": "even 是語氣加強詞，常暗示「連最基礎的對象都如此」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "set aside",
+      "sentence": "If we set aside our phones for just one hour, we might truly feel the power of a live concert.",
+      "sentenceZh": "如果我們只要把手機先放一旁一小時，或許就能真正感受到現場音樂會的震撼力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m05.mp3",
+      "prompt": "說話者在這句話中向聽眾提出了什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "暫時放下手機，全心投入去感受現場演出的魅力"
+        },
+        {
+          "key": "B",
+          "text": "善用手機全程錄影，回家後再反覆重播慢慢欣賞"
+        },
+        {
+          "key": "C",
+          "text": "選擇時間不到一小時的短場音樂會，避免中途疲倦"
+        },
+        {
+          "key": "D",
+          "text": "將門票存在手機裡，以便進場時節省排隊驗票時間"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "set aside our phones（把手機先擱一旁）與 truly feel（真正感受）呼應，鼓勵專心投入現場。",
+      "phraseNote": "set aside（暫時擱下；撥出）",
+      "tip": "別把 set aside 聽成 sit inside，留意兩字連音。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "sensitive",
+      "sentence": "As a choir conductor, Clara is remarkably sensitive to the slightest shift in her singers' tone.",
+      "sentenceZh": "身為合唱團指揮，Clara 對團員音色中最細微的變化都極為敏銳。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m06.mp3",
+      "prompt": "說話者用這句話稱讚 Clara 具備哪一種特質？",
+      "options": [
+        {
+          "key": "A",
+          "text": "遇到批評時很容易情緒低落，需要團員多加安慰"
+        },
+        {
+          "key": "B",
+          "text": "擁有極度敏銳的聽覺洞察力，能察覺細微音色變化"
+        },
+        {
+          "key": "C",
+          "text": "堅持所有團員都要用最大音量演唱，以展現氣勢"
+        },
+        {
+          "key": "D",
+          "text": "習慣在排練最後一刻臨時大幅更換整場演出的曲目"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "這裡的 sensitive 不是指「玻璃心」，而是搭配 shift in tone 表示「對聲音極度敏銳」。",
+      "phraseNote": "be sensitive to（對……敏銳／敏感）",
+      "tip": "sensitive 有「易受傷」與「敏銳察覺」兩義，一定要看後面的受詞！"
+    },
+    {
+      "id": "m07",
+      "targetWord": "shut out",
+      "sentence": "Putting on headphones on a crowded train lets me shut out the noise and enter my own quiet space.",
+      "sentenceZh": "在擁擠的火車上戴上耳機，能讓我隔絕外界噪音，進入屬於自己的安靜空間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m07.mp3",
+      "prompt": "說話者在通勤時戴上耳機的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "避免車廂裡的廣播提醒影響自己跟鄰座乘客聊天"
+        },
+        {
+          "key": "B",
+          "text": "測試新買耳機的通話品質是否能在人多處保持清晰"
+        },
+        {
+          "key": "C",
+          "text": "隔絕周遭的喧鬧聲，替自己創造一處寧靜私密空間"
+        },
+        {
+          "key": "D",
+          "text": "趁搭車時間練習把音樂開到最大聲，以提振精神"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "shut out the noise（隔絕噪音）與 my own quiet space（自己的安靜空間）直接點出目的。",
+      "phraseNote": "shut out（隔絕；關在門外）",
+      "tip": "shut out 連音聽起來像 shu-tout，不要誤聽成 shout out（大喊）。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "critic",
+      "sentence": "Although a few harsh critics doubted the young composer, the whole hall cheered for five full minutes.",
+      "sentenceZh": "雖然少數嚴苛的評論家質疑這位年輕作曲家，全場觀眾卻足足歡呼了五分鐘。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m08.mp3",
+      "prompt": "聽完這句話，這場演出在現場觀眾眼中的反響如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "觀眾普遍認同評論家的批評，中途便陸續離場"
+        },
+        {
+          "key": "B",
+          "text": "評論家在演出結束後立刻公開道歉，承認判斷失誤"
+        },
+        {
+          "key": "C",
+          "text": "因為音效設備出錯五分鐘，觀眾才鼓掌替樂團打氣"
+        },
+        {
+          "key": "D",
+          "text": "觀眾反應極為熱烈，完全不受少數負評影響"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Although 引導讓步，真正的重點在後半句 the whole hall cheered for five full minutes（全場歡呼五分鐘）。",
+      "phraseNote": "harsh critic（嚴苛的評論家）",
+      "tip": "遇到 Although / Though 句子時，重心一定在主要子句。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "relieve stress",
+      "sentence": "Instead of scrolling through my phone all night, playing the guitar for twenty minutes really relieves my stress.",
+      "sentenceZh": "比起整晚滑手機，彈二十分鐘吉他真的更能幫我紓解壓力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m09.mp3",
+      "prompt": "說話者認為哪種方式對自己放鬆心情最有效？",
+      "options": [
+        {
+          "key": "A",
+          "text": "撥出二十分鐘彈吉他，比熬夜滑手機更能有效紓壓"
+        },
+        {
+          "key": "B",
+          "text": "邊滑手機邊看吉他教學影片，能同時兼顧娛樂與學習"
+        },
+        {
+          "key": "C",
+          "text": "每天固定練習吉他超過兩小時，才看得出紓壓效果"
+        },
+        {
+          "key": "D",
+          "text": "徹底戒掉彈樂器與滑手機，改用早睡來面對課業壓力"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Instead of（而不是）排除整晚滑手機，強調 playing the guitar really relieves my stress。",
+      "phraseNote": "relieve stress（紓解壓力）",
+      "tip": "聽到 Instead of 要立刻標記後面接的是「不被推薦」的選項。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "fade away",
+      "sentence": "Fashion trends come and go quickly, yet a truly heartfelt melody never seems to fade away.",
+      "sentenceZh": "流行趨勢來得快去得也快，但一首真正觸動人心的旋律似乎永遠不會消逝。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m10.mp3",
+      "prompt": "說話者將流行趨勢與觸動人心的旋律相比，想表達什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "流行時尚與音樂一樣，都很難在幾年後被人記得"
+        },
+        {
+          "key": "B",
+          "text": "真正動人的旋律能超越短暫潮流，長久留存人心"
+        },
+        {
+          "key": "C",
+          "text": "現代人過於追逐時尚，已經不太在意旋律是否動聽"
+        },
+        {
+          "key": "D",
+          "text": "老歌必須搭配當紅服裝造型，才不會被聽眾遺忘"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "yet 帶出鮮明對比：時尚來去匆匆，但真摯旋律 never seems to fade away（永不消逝）。",
+      "phraseNote": "fade away（逐漸消逝）",
+      "tip": "come and go（來去匆匆）與 never fade away 形成漂亮對比。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "be worth listening to",
+      "sentence": "I know vinyl records look old-fashioned to you, but this classic jazz album is definitely worth listening to.",
+      "sentenceZh": "我知道黑膠唱片在你眼裡看起來很老派，但這張經典爵士專輯絕對值得一聽。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m11.mp3",
+      "prompt": "說話者說這句話的主要意圖是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提醒對方黑膠唱片價格昂貴，入手前要三思而後行"
+        },
+        {
+          "key": "B",
+          "text": "承認這張老專輯的音質已經模糊，不太適合年輕人聽"
+        },
+        {
+          "key": "C",
+          "text": "大力推薦這張經典爵士專輯，鼓勵對方放下偏見試聽"
+        },
+        {
+          "key": "D",
+          "text": "詢問對方家裡是否還有老舊的黑膠唱盤可以借用"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "I know ... but（我知道……但是）先同理對方看法，再以 definitely worth listening to 強力推薦。",
+      "phraseNote": "be worth listening to（值得一聽）",
+      "tip": "definitely 是強烈肯定的副詞，顯示說話者的推薦態度很明確。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "rather than",
+      "sentence": "In a symphony orchestra, musicians focus on blending their sounds rather than trying to outshine one another.",
+      "sentenceZh": "在交響樂團裡，樂手們專注於讓彼此的樂聲融為一體，而不是試圖搶走別人的風采。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m12.mp3",
+      "prompt": "根據這句話，交響樂團演出成功最看重什麼精神？",
+      "options": [
+        {
+          "key": "A",
+          "text": "每位樂手都應全力獨奏，展現最突出的個人技巧"
+        },
+        {
+          "key": "B",
+          "text": "弦樂部與管樂部輪流上台，避免聲音彼此重疊"
+        },
+        {
+          "key": "C",
+          "text": "指揮家在彩排時挑選音量最大的樂手擔任主角"
+        },
+        {
+          "key": "D",
+          "text": "樂手之間重視和諧融合與團隊默契，而非互相較勁"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "focus on blending their sounds（專注於融合聲音）搭配 rather than outshine（而非搶風頭），強調團隊和諧。",
+      "phraseNote": "rather than（而不是）",
+      "tip": "rather than 前面的項目才是說話者肯定與強調的重點。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "under the same roof",
+      "sentence": "Even though three generations live under the same roof, our Sunday guitar sessions always bring everyone together.",
+      "sentenceZh": "儘管三代人住在同一個屋簷下，我們週日的吉他彈唱時光總能把大家凝聚在一起。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m13.mp3",
+      "prompt": "聽完這句話，說話者對家裡週日的吉他時光抱持什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這段音樂時光能跨越年齡差距，讓全家人更親近"
+        },
+        {
+          "key": "B",
+          "text": "擔心晚上在家彈吉他聲音太大，會吵到長輩休息"
+        },
+        {
+          "key": "C",
+          "text": "覺得三代同堂生活習慣不同，很難找到共同的興趣"
+        },
+        {
+          "key": "D",
+          "text": "希望家人改去外面的音樂教室練習，不要擠在客廳"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Even though 暗示原本三代可能有代溝，但 Sunday guitar sessions always bring everyone together 呈現溫馨凝聚。",
+      "phraseNote": "under the same roof（在同一屋簷下）",
+      "tip": "bring everyone together 是「讓大家團聚、心更靠近」的常見說法。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "cultural ambassador",
+      "sentence": "When the youth choir toured Europe, their traditional island songs made them true cultural ambassadors.",
+      "sentenceZh": "當這支青年合唱團到歐洲巡迴演出時，他們的傳統島嶼歌謠讓他們成為名副其實的文化大使。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m14.mp3",
+      "prompt": "這句話最能表達說話者對這支青年合唱團的什麼評價？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為他們應該多唱歐洲當地流行歌，較容易拉近距離"
+        },
+        {
+          "key": "B",
+          "text": "高度肯定他們透過傳統歌謠向海外傳遞了家鄉文化"
+        },
+        {
+          "key": "C",
+          "text": "遺憾他們行程太趕，沒有時間拜訪歐洲各地的音樂廳"
+        },
+        {
+          "key": "D",
+          "text": "覺得團員年紀太輕，還無法勝任海外正式交流活動"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "true cultural ambassadors（名副其實的文化大使）是極高評價，肯定他們用歌聲促進文化交流。",
+      "phraseNote": "cultural ambassador（文化大使）",
+      "tip": "ambassador 重音在第二音節 -bas-，前面搭配 cultural 表示文化交流代表。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "endless",
+      "sentence": "With endless digital tracks just a tap away, it is surprisingly hard to choose just one song to play.",
+      "sentenceZh": "只需輕點一下就有數不盡的數位曲目可聽，反而讓人意外地很難只挑出一首歌來播放。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m15.mp3",
+      "prompt": "說話者提到數位曲目眾多時，流露出哪種真實感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對免費曲目數量太少感到不滿，打算換回實體唱片"
+        },
+        {
+          "key": "B",
+          "text": "覺得搜尋歌曲的操作介面過於複雜，長輩很難學會"
+        },
+        {
+          "key": "C",
+          "text": "覺得選擇太多反而帶來挑歌困難，感到有點哭笑不得"
+        },
+        {
+          "key": "D",
+          "text": "擔心手機儲存空間不足，無法把所有歌曲都下載完"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "endless digital tracks（無盡的數位曲目）對比 surprisingly hard to choose（意外地難以挑選），點出選擇過多的困擾。",
+      "phraseNote": "just a tap away（輕點一下即可取得）",
+      "tip": "surprisingly hard 語氣帶有一點幽默與無奈，並非批評軟體難用。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "background",
+      "sentence": "Leo likes soft piano music playing in the background, because complete silence actually makes him nervous.",
+      "sentenceZh": "Leo 喜歡在背景放點輕柔的鋼琴音樂，因為完全寂靜反而會讓他感到緊張。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m16.mp3",
+      "prompt": "為什麼 Leo 讀書或做事時習慣開著輕柔的背景音樂？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為他必須一邊讀書一邊背下這首鋼琴曲的指法"
+        },
+        {
+          "key": "B",
+          "text": "因為家裡附近施工太吵，必須開大聲音樂來蓋過噪音"
+        },
+        {
+          "key": "C",
+          "text": "因為老師規定全班複習考卷時都要播放同一首曲子"
+        },
+        {
+          "key": "D",
+          "text": "因為全然無聲的環境反而會讓他緊繃，輕音樂較安心"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "because complete silence actually makes him nervous 直接說明理由：太安靜反而緊張。",
+      "phraseNote": "in the background（在背景中）",
+      "tip": "留意 actually（其實／反而）常引出乎意料的真正原因。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "possibility",
+      "sentence": "Blending traditional bamboo flutes with digital beats opens up exciting new possibilities for young musicians.",
+      "sentenceZh": "把傳統竹笛和數位節拍融合在一起，為年輕音樂家開啟了令人振奮的新可能。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m17.mp3",
+      "prompt": "說話者對「傳統樂器結合數位節拍」的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "抱持樂觀期待，認為這種跨界結合能激發創作新可能"
+        },
+        {
+          "key": "B",
+          "text": "感到十分憂慮，擔心竹笛清亮的音色會被電子聲蓋過"
+        },
+        {
+          "key": "C",
+          "text": "持保留態度，覺得這種嘗試只適合在實驗室裡研究"
+        },
+        {
+          "key": "D",
+          "text": "認為年輕音樂家應該先把數位軟體學好，再學傳統樂器"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "opens up exciting new possibilities（開啟令人振奮的新可能）清楚展現積極且樂觀的態度。",
+      "phraseNote": "open up new possibilities（開啟新的可能性）",
+      "tip": "exciting 是明確的正向形容詞，可快速排除擔憂或保留的選項。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "nearly",
+      "sentence": "I nearly gave up learning the cello last winter, yet my teacher's patient encouragement kept me going.",
+      "sentenceZh": "去年冬天我差點就放棄學大提琴了，但老師耐心的鼓勵讓我堅持了下來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m18.mp3",
+      "prompt": "關於說話者學大提琴的經過，下列何者最符合句意？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為冬天手指太冰冷，說話者決定暫停課程一整個學期"
+        },
+        {
+          "key": "B",
+          "text": "說話者一度幾乎想放棄，幸虧老師耐心鼓勵才繼續堅持"
+        },
+        {
+          "key": "C",
+          "text": "老師認為大提琴太難，建議說話者改學較容易的樂器"
+        },
+        {
+          "key": "D",
+          "text": "說話者從頭到尾都學得非常順利，幾乎沒遇過任何瓶頸"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "nearly gave up（差點放棄）表示並未真的放棄，加上 kept me going（讓我繼續堅持）。",
+      "phraseNote": "nearly + 過去式動詞（差一點就……）",
+      "tip": "聽到 nearly 或 almost 時，代表那件事「差點發生但其實沒有發生」。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "assist",
+      "sentence": "Senior band members volunteered to assist the freshmen so everyone felt welcome before the first rehearsal.",
+      "sentenceZh": "高年級樂團成員自願協助高一新生，好讓大家在第一次排練前都感到備受歡迎。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/m19.mp3",
+      "prompt": "高年級學長姐主動協助新生，最主要是為了營造什麼氣氛？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓新生盡快明白樂團紀律嚴格，排練絕不能遲到"
+        },
+        {
+          "key": "B",
+          "text": "藉由分組競賽篩選出表現最優秀的幾位新生上台"
+        },
+        {
+          "key": "C",
+          "text": "讓剛加入的新生在正式排練前感到友善與融入團隊"
+        },
+        {
+          "key": "D",
+          "text": "減輕樂團指導老師整理樂器與搬運譜架的工作量"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "volunteered to assist（自願協助）搭配 so everyone felt welcome（讓每個人都感到受歡迎）。",
+      "phraseNote": "feel welcome（感到受歡迎／自在融入）",
+      "tip": "留意 so 引導的目的子句，常是題目直接詢問的焦點。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "remain popular",
+      "sentence": "More than fifty years after they were recorded, those honest acoustic tracks still remain popular among teens.",
+      "sentenceZh": "在錄製完成超過五十年後，那些真摯的不插電曲目在青少年之間依然相當受歡迎。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/m20.mp3",
+      "prompt": "說話者想藉這句話強調這些老錄音曲目的哪項特色？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為年代久遠且版本稀少，如今只有專業收藏家才買得到"
+        },
+        {
+          "key": "B",
+          "text": "當年在青少年之間反應平平，直到五十年後才突然爆紅"
+        },
+        {
+          "key": "C",
+          "text": "必須重新加入大量電子音效，才能吸引現代青少年收聽"
+        },
+        {
+          "key": "D",
+          "text": "歷經半個世紀考驗依然魅力不減，至今深受年輕世代喜愛"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "More than fifty years after（超過五十年後）搭配 still remain popular among teens（在青少年間依然受歡迎），強調跨越世代的長青魅力。",
+      "phraseNote": "remain popular（依然受歡迎）",
+      "tip": "still remain 加強「歷久不衰」的語氣，直接對應跨世代喜愛。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you stop to listen to that street musician outside the station?",
+      "stemZh": "你剛剛有停下來聽車站外那位街頭樂手演奏嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, his guitar melody was so warm that I missed my first bus.",
+          "zh": "有啊，他的吉他旋律太溫暖了，我還因此錯過第一班公車。",
+          "audio": "sail-listening/audio/G1-L19/r01_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the station has three different exits near the park.",
+          "zh": "沒有，車站靠近公園那邊有三個不同出口。",
+          "audio": "sail-listening/audio/G1-L19/r01_b.mp3",
+          "trap": "答非所問：只抓到 station，沒回答有沒有停下來聽。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can buy a ticket for the museum tomorrow.",
+          "zh": "沒問題，我明天可以去買博物館門票。",
+          "audio": "sail-listening/audio/G1-L19/r01_c.mp3",
+          "trap": "近音干擾：把 musician 誤聽成 museum。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I stopped at the bakery to grab a doughnut.",
+          "zh": "有，我在麵包店停下來買了個甜甜圈。",
+          "audio": "sail-listening/audio/G1-L19/r01_d.mp3",
+          "trap": "同字陷阱：重複 stop 但話題完全偏離街頭樂手。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "stop to listen to that street musician ↔ his guitar melody was so warm",
+      "explanation": "問句詢問是否有停下來聽街頭樂手演奏，(A) 回應吉他旋律很溫暖甚至錯過公車，語意最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why do you always put on headphones as soon as you board the train?",
+      "stemZh": "你為什麼一上火車就立刻戴上耳機啊？",
+      "stemAudio": "sail-listening/audio/G1-L19/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the train ticket costs less on weekday mornings.",
+          "zh": "因為平日早上的火車票比較便宜。",
+          "audio": "sail-listening/audio/G1-L19/r02_a.mp3",
+          "trap": "答非所問：抓到 train 但沒說明戴耳機的原因。"
+        },
+        {
+          "key": "B",
+          "text": "They help me shut out the noise and relax before class.",
+          "zh": "耳機可以幫我隔絕噪音，在上課前好好放鬆。",
+          "audio": "sail-listening/audio/G1-L19/r02_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I bought a new phone case last weekend.",
+          "zh": "對啊，我上週末買了一個新手機殼。",
+          "audio": "sail-listening/audio/G1-L19/r02_c.mp3",
+          "trap": "近音／字根陷阱：聽到 headphones 就聯想到 phone case。"
+        },
+        {
+          "key": "D",
+          "text": "No, the train usually arrives right on schedule.",
+          "zh": "不會啦，這班火車通常都很準時進站。",
+          "audio": "sail-listening/audio/G1-L19/r02_d.mp3",
+          "trap": "未回應 Why 問句，直接回答 No 不合邏輯。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why put on headphones ↔ help me shut out the noise and relax",
+      "explanation": "Why 問句詢問戴耳機的理由，(B) 說明能隔絕噪音並放鬆，完美承接語意。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Do you think this old folk album is still worth listening to?",
+      "stemZh": "你覺得這張老民謠專輯現在還值得一聽嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is worth about three hundred dollars at that shop.",
+          "zh": "它在那家店裡大約值三百塊錢。",
+          "audio": "sail-listening/audio/G1-L19/r03_a.mp3",
+          "trap": "一詞多義陷阱：把 worth listening to（值得一聽）誤解成問價錢。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I wrote my phone number in the photo album.",
+          "zh": "有，我把電話號碼寫在相簿裡了。",
+          "audio": "sail-listening/audio/G1-L19/r03_b.mp3",
+          "trap": "同字陷阱：album 這裡指音樂專輯，不是相簿。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely! The melodies are simple, honest, and truly comforting.",
+          "zh": "絕對值得！裡面的旋律樸實真摯，聽起來很療癒。",
+          "audio": "sail-listening/audio/G1-L19/r03_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't listened to the weather report yet.",
+          "zh": "還沒，我還沒聽氣象預報。",
+          "audio": "sail-listening/audio/G1-L19/r03_d.mp3",
+          "trap": "同字陷阱：只抓到 listen，卻扯到氣象預報。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "worth listening to ↔ Definitely! The melodies are simple, honest, and truly comforting",
+      "explanation": "問句詢問專輯是否值得一聽，(C) 以 Definitely 正面肯定並稱讚旋律動人，最切題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Could you assist me in setting up the speakers for tonight's concert?",
+      "stemZh": "你可以幫我架設今晚音樂會要用的音響嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the guest speaker gave a really inspiring talk.",
+          "zh": "是的，客座講者的演講非常鼓舞人心。",
+          "audio": "sail-listening/audio/G1-L19/r04_a.mp3",
+          "trap": "一詞多義陷阱：speaker 這裡指「音響／喇叭」，不是演講者。"
+        },
+        {
+          "key": "B",
+          "text": "I already bought two tickets for next month's show.",
+          "zh": "我已經買好下個月演出的兩張門票了。",
+          "audio": "sail-listening/audio/G1-L19/r04_b.mp3",
+          "trap": "答非所問：沒回應眼前的請求幫忙。"
+        },
+        {
+          "key": "C",
+          "text": "No, I insist that we take the subway instead.",
+          "zh": "不，我堅持我們改搭地鐵去。",
+          "audio": "sail-listening/audio/G1-L19/r04_c.mp3",
+          "trap": "近音陷阱：把 assist（協助）誤聽成 insist（堅持）。"
+        },
+        {
+          "key": "D",
+          "text": "Of course! Just tell me where you want them placed.",
+          "zh": "當然好啊！只要告訴我你想擺在哪裡就好。",
+          "audio": "sail-listening/audio/G1-L19/r04_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Could you assist me in setting up ↔ Of course! Just tell me where you want them placed",
+      "explanation": "Could you assist me...? 為禮貌請求協助，(D) 爽快答應並詢問擺放位置最得體。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "How do you usually relieve stress during final exam week?",
+      "stemZh": "期末考週的時候，你平常都怎麼紓解壓力？",
+      "stemAudio": "sail-listening/audio/G1-L19/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I play a few smooth jazz tracks while stretching in my room.",
+          "zh": "我會在房間拉拉筋，同時放幾首柔和的爵士曲目。",
+          "audio": "sail-listening/audio/G1-L19/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The math exam will be held on Thursday morning.",
+          "zh": "數學考試安排在星期四早上。",
+          "audio": "sail-listening/audio/G1-L19/r05_b.mp3",
+          "trap": "答非所問：只抓到 exam，沒回答紓壓方式。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I believe you should review chapter five tonight.",
+          "zh": "對，我覺得你今晚應該複習第五章。",
+          "audio": "sail-listening/audio/G1-L19/r05_c.mp3",
+          "trap": "近音陷阱：把 relieve（紓解）誤聽成 believe（相信）。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't stress the last word in that sentence.",
+          "zh": "沒有，我沒有重讀那句話的最後一個字。",
+          "audio": "sail-listening/audio/G1-L19/r05_d.mp3",
+          "trap": "一詞多義陷阱：stress 這裡指「壓力」，不是語音「重音」。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How do you relieve stress ↔ play a few smooth jazz tracks while stretching",
+      "explanation": "How 問句詢問紓壓方法，(A) 具體分享聽爵士樂並伸展身體，最自然貼切。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "What did the music critics say about our school's youth orchestra?",
+      "stemZh": "樂評人對我們學校青年管弦樂團的評價怎麼樣？",
+      "stemAudio": "sail-listening/audio/G1-L19/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The concert tickets sold out two weeks ago.",
+          "zh": "音樂會門票兩週前就賣光了。",
+          "audio": "sail-listening/audio/G1-L19/r06_a.mp3",
+          "trap": "近音陷阱：把 critics（評論家）誤聽成 tickets（門票）。"
+        },
+        {
+          "key": "B",
+          "text": "They praised our smooth rhythm and teamwork throughout the night.",
+          "zh": "他們稱讚我們整晚順暢的節奏與團隊默契。",
+          "audio": "sail-listening/audio/G1-L19/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Our school library stays open until nine on weekdays.",
+          "zh": "我們學校圖書館平日開放到晚上九點。",
+          "audio": "sail-listening/audio/G1-L19/r06_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I used to play basketball in my youth.",
+          "zh": "是啊，我年輕的時候常打籃球。",
+          "audio": "sail-listening/audio/G1-L19/r06_d.mp3",
+          "trap": "同字陷阱：抓到 youth 卻答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What did the music critics say ↔ They praised our smooth rhythm and teamwork",
+      "explanation": "詢問樂評人的評價，(B) 回答他們稱讚節奏順暢與團隊默契，直接呼應問句。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Do you mind if I play soft piano music in the background while we study?",
+      "stemZh": "我們讀書的時候，你介意我在背景放點輕柔的鋼琴音樂嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I love soft blankets when the weather gets cold.",
+          "zh": "對啊，天氣變冷時我很喜歡柔軟的毛毯。",
+          "audio": "sail-listening/audio/G1-L19/r07_a.mp3",
+          "trap": "同字陷阱：soft 這裡形容輕柔的聲音，不是毛毯。"
+        },
+        {
+          "key": "B",
+          "text": "He comes from a very interesting musical background.",
+          "zh": "他出身於一個非常有趣的音樂背景家庭。",
+          "audio": "sail-listening/audio/G1-L19/r07_b.mp3",
+          "trap": "一詞多義陷阱：background 這裡指「背景音樂」，不是出身經歷。"
+        },
+        {
+          "key": "C",
+          "text": "Not at all! Quiet music actually helps me focus better.",
+          "zh": "一點也不介意！安靜的音樂其實反而更能幫我專心。",
+          "audio": "sail-listening/audio/G1-L19/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I played the piano at my cousin's wedding last year.",
+          "zh": "我去年在表姊的婚禮上彈過鋼琴。",
+          "audio": "sail-listening/audio/G1-L19/r07_d.mp3",
+          "trap": "答非所問：沒回應對方是否介意的詢問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Do you mind if I play ... ↔ Not at all! Quiet music actually helps me focus better",
+      "explanation": "面對 Do you mind if...? 禮貌詢問，表示不介意時用 Not at all!（完全不介意）最道地，故選 (C)。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Will the radio station broadcast tonight's symphony concert live?",
+      "stemZh": "電台今晚會現場轉播那場交響樂音樂會嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The train station is only two blocks down the street.",
+          "zh": "火車站沿著這條街走兩個街區就到了。",
+          "audio": "sail-listening/audio/G1-L19/r08_a.mp3",
+          "trap": "同字陷阱：radio station 是「廣播電台」，不是火車站。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, my cousin lives right next to the city hall.",
+          "zh": "是的，我表哥就住在市政廳旁邊。",
+          "audio": "sail-listening/audio/G1-L19/r08_b.mp3",
+          "trap": "近音／同字陷阱：把 live /laɪv/（現場直播）誤解成 live /lɪv/（居住）。"
+        },
+        {
+          "key": "C",
+          "text": "No, the weather forecast looks sunny for the weekend.",
+          "zh": "不會，氣象預報說週末會是晴天。",
+          "audio": "sail-listening/audio/G1-L19/r08_c.mp3",
+          "trap": "近音陷阱：把 broadcast（廣播）誤聽成 forecast（預報）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, it starts at eight, so we can listen from home.",
+          "zh": "會喔，八點整開始，所以我們在家就能收聽。",
+          "audio": "sail-listening/audio/G1-L19/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "broadcast tonight's concert live ↔ Yes, it starts at eight, so we can listen from home",
+      "explanation": "詢問今晚是否現場轉播，(D) 確認八點開始並表示在家就能收聽，最符合語境。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Are you in a rush, or do you have time to hear this new track?",
+      "stemZh": "你現在趕時間嗎，還是有空聽一下這首新曲目？",
+      "stemAudio": "sail-listening/audio/G1-L19/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I have ten minutes before my bus, so let's play it now.",
+          "zh": "公車還有十分鐘才來，現在就放來聽聽看吧。",
+          "audio": "sail-listening/audio/G1-L19/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The running track behind the gym was just repainted.",
+          "zh": "體育館後面的跑道剛剛重新漆過。",
+          "audio": "sail-listening/audio/G1-L19/r09_b.mp3",
+          "trap": "一詞多義陷阱：track 這裡指「曲目／音軌」，不是操場跑道。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the brush is sitting on the art table.",
+          "zh": "對，畫筆就放在美術桌上。",
+          "audio": "sail-listening/audio/G1-L19/r09_c.mp3",
+          "trap": "近音陷阱：把 rush 誤聽成 brush。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't hear the alarm clock this morning.",
+          "zh": "沒有，我今天早上沒聽到鬧鐘響。",
+          "audio": "sail-listening/audio/G1-L19/r09_d.mp3",
+          "trap": "答非所問：只抓到 hear，與新曲目無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Are you in a rush, or do you have time ↔ I have ten minutes, so let's play it now",
+      "explanation": "選擇問句詢問趕不趕時間，(A) 回覆還有十分鐘可以馬上播放，回應自然完整。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why do your grandfather's favorite melodies still remain so popular today?",
+      "stemZh": "為什麼你爺爺最愛的那些旋律直到今天依然這麼受歡迎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please remind him to bring an umbrella this afternoon.",
+          "zh": "請提醒他今天下午要記得帶雨傘。",
+          "audio": "sail-listening/audio/G1-L19/r10_a.mp3",
+          "trap": "近音陷阱：把 remain（保持）誤聽成 remind（提醒）。"
+        },
+        {
+          "key": "B",
+          "text": "Because their warm feelings connect easily with every generation.",
+          "zh": "因為它們真摯溫暖的情感能輕鬆串起每個世代的共鳴。",
+          "audio": "sail-listening/audio/G1-L19/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "He lives in a quiet town near the ocean.",
+          "zh": "他住在靠近海邊的一座安靜小鎮。",
+          "audio": "sail-listening/audio/G1-L19/r10_c.mp3",
+          "trap": "答非所問：只聊爺爺住處，沒解釋歌曲歷久不衰的原因。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the park gets really crowded on sunny Sundays.",
+          "zh": "對啊，晴朗的星期天公園裡總是擠滿人。",
+          "audio": "sail-listening/audio/G1-L19/r10_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why do ... still remain so popular ↔ Because their warm feelings connect with every generation",
+      "explanation": "Why 問句探詢老旋律長紅的原因，(B) 用 Because 說明溫暖情感跨越世代共鳴，最為貼切。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Did you enjoy the fresh jazz twist on that classic folk song?",
+      "stemZh": "你喜歡那首經典民謠改編成清新爵士風的版本嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ouch, I twisted my ankle during gym class yesterday.",
+          "zh": "哎呀，我昨天體育課扭到腳踝了。",
+          "audio": "sail-listening/audio/G1-L19/r11_a.mp3",
+          "trap": "一詞多義陷阱：twist 這裡指「音樂改編的新意」，不是扭傷腳踝。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought fresh fruit at the morning market.",
+          "zh": "有啊，我在早市買了新鮮水果。",
+          "audio": "sail-listening/audio/G1-L19/r11_b.mp3",
+          "trap": "同字陷阱：只抓到 fresh 卻答成買水果。"
+        },
+        {
+          "key": "C",
+          "text": "I loved it! The smooth sax solo made it feel brand new.",
+          "zh": "超喜歡的！柔和的薩克斯風獨奏讓整首歌煥然一新。",
+          "audio": "sail-listening/audio/G1-L19/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the folk museum is closed on Mondays.",
+          "zh": "沒有，民俗博物館每週一公休。",
+          "audio": "sail-listening/audio/G1-L19/r11_d.mp3",
+          "trap": "同字陷阱：抓到 folk 卻誤答成博物館。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "enjoy the fresh jazz twist ↔ loved it! The smooth sax solo made it feel brand new",
+      "explanation": "詢問喜不喜歡老歌的爵士新改編，(C) 表示非常喜歡並指出薩克斯風獨奏令人耳目一新。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Can you set aside half an hour tonight to practice our choir phrase?",
+      "stemZh": "你今晚能撥出半小時一起練習我們合唱團的那段樂句嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let's sit inside because the evening breeze feels chilly.",
+          "zh": "我們坐裡面吧，晚風吹起來有點涼。",
+          "audio": "sail-listening/audio/G1-L19/r12_a.mp3",
+          "trap": "近音陷阱：把 set aside 誤聽成 sit inside。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, that English phrase is very useful in essays.",
+          "zh": "沒錯，那個英文片語在作文裡非常實用。",
+          "audio": "sail-listening/audio/G1-L19/r12_b.mp3",
+          "trap": "語境誤解：這裡是 choir phrase（合唱樂句），不是寫作片語。"
+        },
+        {
+          "key": "C",
+          "text": "The choir robes are hanging in the music room.",
+          "zh": "合唱團袍子掛在音樂教室裡。",
+          "audio": "sail-listening/audio/G1-L19/r12_c.mp3",
+          "trap": "答非所問：沒回答今晚能否挪出時間練習。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I will finish my math homework right after dinner.",
+          "zh": "沒問題，我吃完晚餐就會立刻寫完數學作業。",
+          "audio": "sail-listening/audio/G1-L19/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Can you set aside half an hour tonight ↔ Sure, I will finish my homework right after dinner",
+      "explanation": "對方邀約今晚撥出半小時練唱，(D) 爽快答應並安排好時間，完全合乎邏輯。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "How did the young audience respond to the pipe organ performance?",
+      "stemZh": "年輕觀眾對這場管風琴演奏的反應怎麼樣？",
+      "stemAudio": "sail-listening/audio/G1-L19/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They were amazed and clapped loudly for the whole team.",
+          "zh": "他們驚嘆不已，還為整個團隊大力鼓掌。",
+          "audio": "sail-listening/audio/G1-L19/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the heart is a vital organ in the human body.",
+          "zh": "是的，心臟是人體非常重要的器官。",
+          "audio": "sail-listening/audio/G1-L19/r13_b.mp3",
+          "trap": "一詞多義陷阱：organ 這裡指「管風琴」，不是人體器官。"
+        },
+        {
+          "key": "C",
+          "text": "The water pipe in the kitchen was fixed yesterday.",
+          "zh": "廚房的水管昨天已經修好了。",
+          "audio": "sail-listening/audio/G1-L19/r13_c.mp3",
+          "trap": "同字陷阱：pipe organ 是「管風琴」，不是廚房水管。"
+        },
+        {
+          "key": "D",
+          "text": "I will respond to your email as soon as I get home.",
+          "zh": "我一回到家就會回覆你的電子郵件。",
+          "audio": "sail-listening/audio/G1-L19/r13_d.mp3",
+          "trap": "同字陷阱：聽到 respond 就誤當成回信。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How did the audience respond ↔ They were amazed and clapped loudly",
+      "explanation": "詢問觀眾對演奏的反應，(A) 描述大家既驚嘆又大力鼓掌，最符合句意。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Isn't it amazing how music connects three generations under the same roof?",
+      "stemZh": "音樂能把同一個屋簷下的三代人串連起來，是不是很不可思議？",
+      "stemAudio": "sail-listening/audio/G1-L19/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the worker repaired the leaking roof this morning.",
+          "zh": "對啊，工人今天早上把漏水的屋頂修好了。",
+          "audio": "sail-listening/audio/G1-L19/r14_a.mp3",
+          "trap": "字面陷阱：under the same roof 指「同住一家」，不是修屋頂。"
+        },
+        {
+          "key": "B",
+          "text": "It really is. Even my shy grandpa sings along with us.",
+          "zh": "真的是耶，連平時害羞的爺爺都會跟著我們一起唱。",
+          "audio": "sail-listening/audio/G1-L19/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the museum holds three exhibitions every summer.",
+          "zh": "不是，這間博物館每年夏天會舉辦三場展覽。",
+          "audio": "sail-listening/audio/G1-L19/r14_c.mp3",
+          "trap": "答非所問：只抓到數字 three。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can connect your laptop to the school Wi-Fi.",
+          "zh": "當然，你可以把筆電連上學校的無線網路。",
+          "audio": "sail-listening/audio/G1-L19/r14_d.mp3",
+          "trap": "同字陷阱：connect 這裡指情感連結，不是連網路。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Isn't it amazing how music connects three generations ↔ It really is. Even my shy grandpa sings along",
+      "explanation": "反詰問句尋求認同，(B) 以 It really is 附和並舉爺爺跟著哼唱為例，最為自然。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Which digital playlist should we play during the class art show?",
+      "stemZh": "班級畫展進行的時候，我們應該播哪一份數位歌單？",
+      "stemAudio": "sail-listening/audio/G1-L19/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The school play will start at seven o'clock sharp.",
+          "zh": "學校戲劇演出會在七點整準時開始。",
+          "audio": "sail-listening/audio/G1-L19/r15_a.mp3",
+          "trap": "同字陷阱：把 playlist 誤當成舞台劇 play。"
+        },
+        {
+          "key": "B",
+          "text": "My digital watch stopped working after the swim meet.",
+          "zh": "我的電子錶在游泳比賽後就不動了。",
+          "audio": "sail-listening/audio/G1-L19/r15_b.mp3",
+          "trap": "同字陷阱：抓到 digital 卻離題。"
+        },
+        {
+          "key": "C",
+          "text": "Let's pick the gentle acoustic one so guests can still chat.",
+          "zh": "我們選那份輕柔不插電歌單吧，這樣賓客還能輕鬆聊天。",
+          "audio": "sail-listening/audio/G1-L19/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, Mia painted two bright landscapes for the show.",
+          "zh": "對啊，Mia 為這場展覽畫了兩幅明亮的風景畫。",
+          "audio": "sail-listening/audio/G1-L19/r15_d.mp3",
+          "trap": "未回答 Which 問句的選擇。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Which digital playlist should we play ↔ Let's pick the gentle acoustic one",
+      "explanation": "Which 問句詢問該挑選哪份歌單，(C) 提議選擇輕柔不插電歌單並說明理由，最合適。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Do you prefer practicing in a private room rather than in the busy hall?",
+      "stemZh": "你是不是比較喜歡在獨立琴房練習，而不是在人來人往的大廳？",
+      "stemAudio": "sail-listening/audio/G1-L19/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the pirates found treasure on a quiet island.",
+          "zh": "沒錯，海盜在一座安靜的小島上找到了寶藏。",
+          "audio": "sail-listening/audio/G1-L19/r16_a.mp3",
+          "trap": "近音陷阱：把 private（私密的）誤聽成 pirate（海盜）。"
+        },
+        {
+          "key": "B",
+          "text": "I left my umbrella in the hallway near the door.",
+          "zh": "我把雨傘忘在門口的走廊上了。",
+          "audio": "sail-listening/audio/G1-L19/r16_b.mp3",
+          "trap": "同字陷阱：只抓到 hall，答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "No, the weather today is rather warm for November.",
+          "zh": "不會啦，今天的天氣對十一月來說相當溫暖。",
+          "audio": "sail-listening/audio/G1-L19/r16_c.mp3",
+          "trap": "一詞多義陷阱：rather than（而不是）被誤拆成「相當」來聊氣候。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely. Fewer distractions let me hear every single note clearly.",
+          "zh": "當然。干擾變少才能讓我把每個音符都聽得清清楚楚。",
+          "audio": "sail-listening/audio/G1-L19/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "prefer practicing in a private room ↔ Definitely. Fewer distractions let me hear every note clearly",
+      "explanation": "問句詢問是否偏好獨立私密練習空間，(D) 肯定並說明減少干擾有助於聽清音符，最切題。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "What makes the touring youth choir such a great cultural ambassador?",
+      "stemZh": "是什麼讓這支巡迴青年合唱團成為這麼棒的文化大使？",
+      "stemAudio": "sail-listening/audio/G1-L19/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They share local stories through songs that touch audiences everywhere.",
+          "zh": "他們透過動人歌聲分享在地故事，打動世界各地的觀眾。",
+          "audio": "sail-listening/audio/G1-L19/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The airport is about forty minutes away by express bus.",
+          "zh": "搭快速公車到機場大約需要四十分鐘。",
+          "audio": "sail-listening/audio/G1-L19/r17_b.mp3",
+          "trap": "文意無關：聊到交通而非合唱團特質。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the classroom is much quieter after four o'clock.",
+          "zh": "對啊，四點過後教室安靜多了。",
+          "audio": "sail-listening/audio/G1-L19/r17_c.mp3",
+          "trap": "近音陷阱：把 choir（合唱團）誤聽成 quieter（更安靜）。"
+        },
+        {
+          "key": "D",
+          "text": "They bought three new microphones before the school fair.",
+          "zh": "他們在校園園遊會前買了三支新麥克風。",
+          "audio": "sail-listening/audio/G1-L19/r17_d.mp3",
+          "trap": "未說明成為文化大使的原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What makes the choir a great cultural ambassador ↔ share local stories through songs that touch audiences",
+      "explanation": "What 問句詢問成為優秀文化大使的原因，(A) 點出他們以歌聲傳遞在地故事打動海外觀眾。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Did you almost give up before the concert went smoothly?",
+      "stemZh": "在音樂會順利進行之前，你是不是差點就放棄了？",
+      "stemAudio": "sail-listening/audio/G1-L19/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the new highway feels very smooth after repairs.",
+          "zh": "對啊，新修好的高速公路開起來非常平順。",
+          "audio": "sail-listening/audio/G1-L19/r18_a.mp3",
+          "trap": "同字陷阱：smooth 這裡形容演出順利，不是路面平順。"
+        },
+        {
+          "key": "B",
+          "text": "Nearly, but my teammates encouraged me to keep trying.",
+          "zh": "差一點點，但我的團員鼓勵我繼續撐下去。",
+          "audio": "sail-listening/audio/G1-L19/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I gave my sister a birthday card this morning.",
+          "zh": "沒有，我今天早上送了姊姊一張生日卡片。",
+          "audio": "sail-listening/audio/G1-L19/r18_c.mp3",
+          "trap": "同字陷阱：只抓到 give 卻忽略片語 give up（放棄）。"
+        },
+        {
+          "key": "D",
+          "text": "The concert hall can hold nearly five hundred guests.",
+          "zh": "這座音樂廳幾乎可以容納五百位賓客。",
+          "audio": "sail-listening/audio/G1-L19/r18_d.mp3",
+          "trap": "答非所問：沒回應自己是否差點放棄。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Did you almost give up ↔ Nearly, but my teammates encouraged me to keep trying",
+      "explanation": "問句詢問是否差點放棄，(B) 用 Nearly 承認差一點並補上團員鼓勵自己堅持下去，極自然。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Have scientists discovered how music affects the human brain?",
+      "stemZh": "科學家發現音樂是如何影響人類大腦的嗎？",
+      "stemAudio": "sail-listening/audio/G1-L19/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the heavy rain stopped right before sunset.",
+          "zh": "對啊，大雨就在日落前剛好停了。",
+          "audio": "sail-listening/audio/G1-L19/r19_a.mp3",
+          "trap": "近音陷阱：把 brain（大腦）誤聽成 rain（雨水）。"
+        },
+        {
+          "key": "B",
+          "text": "My older brother wants to study chemistry in college.",
+          "zh": "我哥哥上大學後想主修化學。",
+          "audio": "sail-listening/audio/G1-L19/r19_b.mp3",
+          "trap": "答非所問：只聯想到科學相關科系。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, studies show steady rhythms can boost memory and calm nerves.",
+          "zh": "有喔，研究顯示穩定的節奏能提升記憶力並安撫緊繃情緒。",
+          "audio": "sail-listening/audio/G1-L19/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished painting the science poster yet.",
+          "zh": "還沒，我還沒畫完自然科海報。",
+          "audio": "sail-listening/audio/G1-L19/r19_d.mp3",
+          "trap": "同字陷阱：抓到 science 卻離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "discovered how music affects the human brain ↔ studies show steady rhythms boost memory and calm nerves",
+      "explanation": "詢問科學家對音樂影響大腦的研究發現，(C) 直接指出穩定節奏有助記憶與放鬆，最正確。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Isn't the sound of that final violin note fading away so peacefully?",
+      "stemZh": "那最後一個小提琴音符緩緩淡去的聲音，聽起來是不是好平靜？",
+      "stemAudio": "sail-listening/audio/G1-L19/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my blue jeans faded after too many washes.",
+          "zh": "對啊，我的牛仔褲洗太多次都褪色了。",
+          "audio": "sail-listening/audio/G1-L19/r20_a.mp3",
+          "trap": "一詞多義陷阱：fade 這裡指「聲音漸弱淡出」，不是衣物褪色。"
+        },
+        {
+          "key": "B",
+          "text": "I left a short note on your desk after lunch.",
+          "zh": "午飯後我在你桌上留了一張短字條。",
+          "audio": "sail-listening/audio/G1-L19/r20_b.mp3",
+          "trap": "一詞多義陷阱：note 這裡是「音符」，不是便條紙。"
+        },
+        {
+          "key": "C",
+          "text": "No, the final exam schedule hasn't been posted yet.",
+          "zh": "還沒，期末考時程表還沒公佈。",
+          "audio": "sail-listening/audio/G1-L19/r20_c.mp3",
+          "trap": "同字陷阱：只抓到 final 卻扯到考試。"
+        },
+        {
+          "key": "D",
+          "text": "It really is. The whole hall went completely silent for a moment.",
+          "zh": "真的好寧靜，全場有一瞬間完全鴉雀無聲。",
+          "audio": "sail-listening/audio/G1-L19/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "final violin note fading away so peacefully ↔ It really is. The whole hall went completely silent",
+      "explanation": "對方讚嘆最後音符淡出極為寧靜，(D) 附和並描述全場瞬間寂靜的餘韻，呼應最貼切。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "A street musician played a soft melody near the exit.",
+      "zh": "一位街頭樂手在出口附近彈奏著輕柔的旋律。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd01.mp3",
+      "hint": "注意表示「街頭樂手」的名詞，以及形容旋律柔和的詞。",
+      "phraseNote": "street musician（街頭樂手）；soft melody（輕柔旋律）",
+      "tip": "played a 連音流暢，soft 結尾的 t 在 melody 前常輕念。"
+    },
+    {
+      "id": "fd02",
+      "text": "Busy commuters in a rush rarely notice quiet street songs.",
+      "zh": "匆忙的通勤族很少注意到安靜的街頭樂聲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd02.mp3",
+      "hint": "聽清楚表示「趕時間」的三字片語，以及「很少」的副詞。",
+      "phraseNote": "in a rush（匆匆忙忙）",
+      "tip": "in a rush 連音唸成 i-na-rush，notice 尾音是輕聲 /s/。"
+    },
+    {
+      "id": "fd03",
+      "text": "Even a single warm note can bring deep comfort today.",
+      "zh": "即使是一個溫暖的音符，今天也能帶來深層慰藉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd03.mp3",
+      "hint": "留意句首加強語氣的副詞，以及表示「安慰」的名詞。",
+      "phraseNote": "a single note（單一音符）；bring comfort（帶來慰藉）",
+      "tip": "Even a 與 note can 語流自然，注意 comfort 的重音在第一音節。"
+    },
+    {
+      "id": "fd04",
+      "text": "Our whole class attended a lively concert under that roof.",
+      "zh": "我們全班在那座屋簷下參加了一場熱鬧的音樂會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd04.mp3",
+      "hint": "注意「整個班級」的形容詞拼法，以及表示「參加」的過去式。",
+      "phraseNote": "attend a concert（參加音樂會）",
+      "tip": "whole 的 w 不發音，attended 結尾的 -ed 要念出額外音節 /ɪd/。"
+    },
+    {
+      "id": "fd05",
+      "text": "The young singer gave that old song a fresh twist.",
+      "zh": "這位年輕歌手為那首老歌帶來耳目一新的改編。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd05.mp3",
+      "hint": "留意動詞過去式，以及句尾表示「新變化」的單字。",
+      "phraseNote": "give ... a fresh twist（為……注入新變化）",
+      "tip": "gave that 語速較快時 t 音輕收，fresh twist 兩個子音群要聽清楚。"
+    },
+    {
+      "id": "fd06",
+      "text": "Brain scientists say humans naturally respond to clear rhythmic patterns.",
+      "zh": "腦科學家說，人類會自然地對清晰節奏規律做出反應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd06.mp3",
+      "hint": "注意「科學家」的複數形，以及「對……有反應」的動詞片語。",
+      "phraseNote": "respond to（對……產生反應）",
+      "tip": "respond to 兩個相鄰的 d/t 音會合併，patterns 結尾複數 s 音別漏。"
+    },
+    {
+      "id": "fd07",
+      "text": "Children with sensitive ears hear soft changes throughout the song.",
+      "zh": "擁有敏銳雙耳的孩子能聽見貫穿整首歌的細微變化。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd07.mp3",
+      "hint": "聽清楚「敏銳的」形容詞，以及表示「貫穿整個」的介系詞。",
+      "phraseNote": "sensitive ears（敏銳的雙耳）；throughout the song（貫穿全曲）",
+      "tip": "changes 結尾有複數音節 /ɪz/，throughout 注意雙重咬舌音與母音變化。"
+    },
+    {
+      "id": "fd08",
+      "text": "Please set aside your phone and enjoy the live broadcast.",
+      "zh": "請暫時放下手機，享受這場現場轉播。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd08.mp3",
+      "hint": "注意句首祈使句中的「暫時擱下」片語與「現場轉播」。",
+      "phraseNote": "set aside（暫時放下）；live broadcast（現場轉播）",
+      "tip": "set aside 連音成 se-ta-side，live 在這裡念長音 /laɪv/。"
+    },
+    {
+      "id": "fd09",
+      "text": "Soft jazz in the background helps me relieve daily stress.",
+      "zh": "背景裡的輕柔爵士樂能幫我紓解日常壓力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd09.mp3",
+      "hint": "留意「在背景中」三字片語，以及「紓解壓力」的動賓搭配。",
+      "phraseNote": "in the background（在背景中）；relieve stress（紓解壓力）",
+      "tip": "helps me 的 s 音清脆，relieve 結尾 /v/ 接 stress 要聽準。"
+    },
+    {
+      "id": "fd10",
+      "text": "Older band members gladly assist beginners before each afternoon rehearsal.",
+      "zh": "年長的樂團成員在每次下午排練前都很樂意協助初學者。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd10.mp3",
+      "hint": "注意「協助」的動詞，以及表示「排練」的名詞。",
+      "phraseNote": "assist beginners（協助初學者）",
+      "tip": "gladly assist 連接流暢，before each 連音時 r 音與母音相接。"
+    },
+    {
+      "id": "fd11",
+      "text": "Digital apps offer endless possibilities for sharing playlists across cities.",
+      "zh": "數位應用程式為跨城市分享歌單提供了無盡的可能性。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd11.mp3",
+      "hint": "留意「數位的」、「無盡的」形容詞與「可能性」的複數形。",
+      "phraseNote": "endless possibilities（無盡的可能）",
+      "tip": "possibilities 音節較多，拼寫時記得 y 去字尾改 ies。"
+    },
+    {
+      "id": "fd12",
+      "text": "Every music critic praised the youth orchestra after the concert.",
+      "zh": "音樂會結束後，每位樂評人都稱讚了這支青年管弦樂團。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd12.mp3",
+      "hint": "注意「評論家」與「青年管弦樂團」兩個音樂核心詞。",
+      "phraseNote": "music critic（樂評人）；youth orchestra（青年管弦樂團）",
+      "tip": "praised 結尾念濁音 /d/，orchestra 的 ch 發 /k/ 音。"
+    },
+    {
+      "id": "fd13",
+      "text": "I put on headphones to shut out noisy city traffic.",
+      "zh": "我戴上耳機，以隔絕吵雜的城市車流聲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd13.mp3",
+      "hint": "本句包含「戴上耳機」與「隔絕」兩個高頻口語片語。",
+      "phraseNote": "put on headphones（戴上耳機）；shut out（隔絕）",
+      "tip": "put on 與 shut out 皆有子音接母音連音，聽寫時別把兩字黏在一起。"
+    },
+    {
+      "id": "fd14",
+      "text": "We felt strong excitement right before the grand organ played.",
+      "zh": "在宏偉的管風琴響起前那一刻，我們感到非常興奮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd14.mp3",
+      "hint": "留意表示「興奮」的名詞，以及句尾的樂器名稱。",
+      "phraseNote": "grand organ（大型管風琴）",
+      "tip": "felt strong 尾音 t 輕收，excitement 結尾的 -ment 音節較輕。"
+    },
+    {
+      "id": "fd15",
+      "text": "Honest melodies rarely fade away even when trends change fast.",
+      "zh": "即使潮流變化很快，真摯的旋律也很少逐漸消逝。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd15.mp3",
+      "hint": "注意句首不發音的字母 h，以及「逐漸消逝」的片語。",
+      "phraseNote": "fade away（逐漸消逝）",
+      "tip": "fade away 連音像 fa-da-way，melodies 注意複數拼法。"
+    },
+    {
+      "id": "fd16",
+      "text": "My grandpa prefers live violins rather than loud digital tracks.",
+      "zh": "我爺爺偏愛現場小提琴，而不是大聲的數位音軌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd16.mp3",
+      "hint": "注意表達偏好的動詞三單變化，以及「而不是」片語。",
+      "phraseNote": "prefer A rather than B（偏愛 A 勝過 B）",
+      "tip": "prefers 結尾 s 念濁音 /z/，rather than 連念時節奏很快。"
+    },
+    {
+      "id": "fd17",
+      "text": "Three generations under the same roof shared one classic song.",
+      "zh": "住在同一屋簷下的三代人分享了同一首經典歌曲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd17.mp3",
+      "hint": "留意「在同一個屋簷下」的四字片語與過去式動詞。",
+      "phraseNote": "under the same roof（在同一屋簷下）",
+      "tip": "shared one 連音緊密，generations 結尾複數音別遺漏。"
+    },
+    {
+      "id": "fd18",
+      "text": "That touring choir serves as a warm cultural ambassador abroad.",
+      "zh": "那個巡迴合唱團在海外扮演著溫暖的文化大使角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd18.mp3",
+      "hint": "注意「合唱團」的特殊拼法，以及「文化大使」的搭配。",
+      "phraseNote": "cultural ambassador（文化大使）",
+      "tip": "choir 讀音為 /ˈkwaɪɚ/，serves as 連音聽起來像 serv-zaz。"
+    },
+    {
+      "id": "fd19",
+      "text": "Throughout history, simple folk songs have united people in silence.",
+      "zh": "縱觀歷史，樸實的民謠歌曲在靜謐時刻凝聚了人心。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L19/fd19.mp3",
+      "hint": "注意句首的「縱觀歷史」時間片語與現在完成式。",
+      "phraseNote": "throughout history（縱觀歷史）",
+      "tip": "folk 的 l 不發音，have united 的 have 常弱讀。"
+    },
+    {
+      "id": "fd20",
+      "text": "These private concert tapes are truly worth listening to again.",
+      "zh": "這些私藏的音樂會錄音帶真的值得再聽一次。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L19/fd20.mp3",
+      "hint": "留意「私人的」形容詞，以及句尾「值得一聽」的完整片語。",
+      "phraseNote": "be worth listening to（值得一聽）",
+      "tip": "worth listening to 的介系詞 to 千萬別漏寫！"
+    }
+  ]
+}

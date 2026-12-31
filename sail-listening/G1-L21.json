@@ -1,0 +1,3095 @@
+{
+  "id": "G1-L21",
+  "num": 21,
+  "label": "第 21 回：看懂身體的日常健康訊號",
+  "enTitle": "Listening to Your Body: Everyday Signals of Health and Stress",
+  "relatedReading": "對應高一閱讀第 21 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden pain（突然的疼痛）",
+      "ex": "A sudden stomachache forced him to leave soccer practice early.",
+      "exZh": "一陣突然的肚子痛迫使他提早離開足球練習。",
+      "audioW": "sail-listening/audio/G1-L21/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "stomachache",
+      "type": "word",
+      "pos": "n.",
+      "zh": "胃痛；肚子痛",
+      "colloc": "have a stomachache（肚子痛）",
+      "ex": "Skipping breakfast often gives me a mild stomachache before noon.",
+      "exZh": "不吃早餐常讓我在中午前就有輕微的胃痛。",
+      "audioW": "sail-listening/audio/G1-L21/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "cough",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "咳嗽；咳聲",
+      "colloc": "a dry cough（乾咳）",
+      "ex": "Her dry cough lasted for almost a week after the cold.",
+      "exZh": "感冒過後，她的乾咳持續了將近一週。",
+      "audioW": "sail-listening/audio/G1-L21/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "sleepy",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "想睡的；困倦的",
+      "colloc": "feel sleepy（覺得想睡）",
+      "ex": "Everyone felt sleepy during the warm afternoon history class.",
+      "exZh": "在溫暖的下午歷史課上，每個人都覺得很想睡。",
+      "audioW": "sail-listening/audio/G1-L21/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "period",
+      "type": "word",
+      "pos": "n.",
+      "zh": "一段時間；時期",
+      "colloc": "a short period（短短一段時間）",
+      "ex": "Staying up for a long period can weaken your focus.",
+      "exZh": "長時間熬夜會削弱你的專注力。",
+      "audioW": "sail-listening/audio/G1-L21/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "awake",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "醒著的；清醒的",
+      "colloc": "wide awake（完全清醒）",
+      "ex": "Too much iced milk tea kept me awake until midnight.",
+      "exZh": "喝太多冰奶茶讓我一直清醒到半夜。",
+      "audioW": "sail-listening/audio/G1-L21/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "midnight",
+      "type": "word",
+      "pos": "n.",
+      "zh": "午夜；半夜",
+      "colloc": "after midnight（過午夜）",
+      "ex": "You should put your phone away well before midnight.",
+      "exZh": "你應該早在午夜之前就把手機收起來。",
+      "audioW": "sail-listening/audio/G1-L21/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "pillow",
+      "type": "word",
+      "pos": "n.",
+      "zh": "枕頭；靠墊",
+      "colloc": "a soft pillow（柔軟的枕頭）",
+      "ex": "Washing your pillow cover weekly helps prevent skin allergies.",
+      "exZh": "每週清洗枕頭套有助於預防皮膚過敏。",
+      "audioW": "sail-listening/audio/G1-L21/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "clinic",
+      "type": "word",
+      "pos": "n.",
+      "zh": "診所；門診",
+      "colloc": "visit a clinic（去看診所）",
+      "ex": "The neighborhood clinic stays open until nine on weeknights.",
+      "exZh": "社區附近的診所平日晚上開到九點。",
+      "audioW": "sail-listening/audio/G1-L21/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "pain",
+      "type": "word",
+      "pos": "n.",
+      "zh": "疼痛；痛苦",
+      "colloc": "chest pain（胸痛）",
+      "ex": "Never ignore sharp pain when you are working out.",
+      "exZh": "運動時千萬不要忽略劇烈的疼痛。",
+      "audioW": "sail-listening/audio/G1-L21/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "sensitive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "敏感的；易過敏的",
+      "colloc": "sensitive skin（敏感肌）",
+      "ex": "My eyes are very sensitive to dust and dry air.",
+      "exZh": "我的眼睛對灰塵和乾燥空氣非常敏感。",
+      "audioW": "sail-listening/audio/G1-L21/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "skin",
+      "type": "word",
+      "pos": "n.",
+      "zh": "皮膚；表皮",
+      "colloc": "dry skin（乾燥皮膚）",
+      "ex": "Cold winter wind often makes my hands and skin itchy.",
+      "exZh": "冬天冷風常讓我的手和皮膚發癢。",
+      "audioW": "sail-listening/audio/G1-L21/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "nerve",
+      "type": "word",
+      "pos": "n.",
+      "zh": "神經；緊張感",
+      "colloc": "calm your nerves（安定神經）",
+      "ex": "Taking slow breaths helps calm your nerves before exams.",
+      "exZh": "慢慢深呼吸有助於在考試前安定緊繃的神經。",
+      "audioW": "sail-listening/audio/G1-L21/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "chilly",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "涼颼颼的；寒冷的",
+      "colloc": "a chilly evening（涼颼颼的傍晚）",
+      "ex": "Bring a light jacket because the classroom gets chilly.",
+      "exZh": "帶件薄外套吧，因為教室裡會變得涼颼颼的。",
+      "audioW": "sail-listening/audio/G1-L21/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "rush",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "趕忙；匆促",
+      "colloc": "rush out（匆忙出門）",
+      "ex": "Do not rush your lunch or your stomach might hurt.",
+      "exZh": "別狼吞虎嚥趕著吃午餐，不然胃可能會不舒服。",
+      "audioW": "sail-listening/audio/G1-L21/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "chest",
+      "type": "word",
+      "pos": "n.",
+      "zh": "胸部；胸口",
+      "colloc": "a tight chest（胸口發悶）",
+      "ex": "He felt a tight chest after sprinting in cold air.",
+      "exZh": "在冷空氣中衝刺後，他覺得胸口有點發悶。",
+      "audioW": "sail-listening/audio/G1-L21/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "stretch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "伸展；拉筋",
+      "colloc": "stretch your legs（伸展雙腿）",
+      "ex": "Remember to stretch your shoulders after sitting for two hours.",
+      "exZh": "坐了兩個小時後，記得伸展一下肩膀。",
+      "audioW": "sail-listening/audio/G1-L21/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "ache",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "疼痛；隱隱作痛",
+      "colloc": "muscle aches（肌肉痠痛）",
+      "ex": "My lower back started to ache after carrying heavy books.",
+      "exZh": "搬完沉重的書之後，我的下背開始隱隱作痛。",
+      "audioW": "sail-listening/audio/G1-L21/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "toothache",
+      "type": "word",
+      "pos": "n.",
+      "zh": "牙痛",
+      "colloc": "a bad toothache（嚴重的牙痛）",
+      "ex": "A bad toothache made it hard to enjoy hot soup.",
+      "exZh": "嚴重的牙痛讓我連喝熱湯都很難受。",
+      "audioW": "sail-listening/audio/G1-L21/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "painful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "疼痛的；難受的",
+      "colloc": "a painful sore（疼痛的痠痛／傷處）",
+      "ex": "Swallowing felt painful when my throat became red and swollen.",
+      "exZh": "喉嚨紅腫時，連吞口水都覺得很痛。",
+      "audioW": "sail-listening/audio/G1-L21/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "medical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "醫療的；醫學的",
+      "colloc": "medical advice（醫療建議）",
+      "ex": "Always seek medical help if a high fever will not drop.",
+      "exZh": "如果高燒不退，務必尋求醫療協助。",
+      "audioW": "sail-listening/audio/G1-L21/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "treatment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "治療；療程",
+      "colloc": "early treatment（及早治療）",
+      "ex": "Early treatment can stop a small infection from getting worse.",
+      "exZh": "及早治療可以阻止小感染變得更嚴重。",
+      "audioW": "sail-listening/audio/G1-L21/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "breath",
+      "type": "word",
+      "pos": "n.",
+      "zh": "呼吸；氣息",
+      "colloc": "short of breath（喘不過氣）",
+      "ex": "Climb the stairs slowly if you feel short of breath.",
+      "exZh": "如果覺得喘不過氣，爬樓梯就放慢腳步。",
+      "audioW": "sail-listening/audio/G1-L21/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "wound",
+      "type": "word",
+      "pos": "n.",
+      "zh": "傷口；創傷",
+      "colloc": "clean a wound（清理傷口）",
+      "ex": "Wash the small wound gently with clean water and mild soap.",
+      "exZh": "用清水和溫和的肥皂輕輕清洗這個小傷口。",
+      "audioW": "sail-listening/audio/G1-L21/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "recover",
+      "type": "word",
+      "pos": "v.",
+      "zh": "恢復；康復",
+      "colloc": "recover quickly（迅速康復）",
+      "ex": "Plenty of water and rest helped her recover within days.",
+      "exZh": "充足的水分與休息讓她在幾天內就康復了。",
+      "audioW": "sail-listening/audio/G1-L21/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "smooth",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "光滑的；順利的",
+      "colloc": "a smooth recovery（順利康復）",
+      "ex": "Doctors hope the young runner has a smooth recovery.",
+      "exZh": "醫生希望這位年輕跑者能夠順利康復。",
+      "audioW": "sail-listening/audio/G1-L21/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "dose",
+      "type": "word",
+      "pos": "n.",
+      "zh": "劑量；一劑",
+      "colloc": "a small dose（小劑量）",
+      "ex": "Read the label carefully before taking your next dose.",
+      "exZh": "服用下一劑藥之前，請仔細閱讀標籤說明。",
+      "audioW": "sail-listening/audio/G1-L21/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "anxious",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "焦慮的；憂慮的",
+      "colloc": "feel anxious（感到焦慮）",
+      "ex": "Feeling anxious all week can easily upset your stomach.",
+      "exZh": "整週都處於焦慮狀態很容易讓你的腸胃不舒服。",
+      "audioW": "sail-listening/audio/G1-L21/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；壓迫",
+      "colloc": "school pressure（課業壓力）",
+      "ex": "Heavy exam pressure often leads to headaches and tight shoulders.",
+      "exZh": "沉重的考試壓力常會引發頭痛和肩膀緊繃。",
+      "audioW": "sail-listening/audio/G1-L21/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "patient",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "病人；有耐心的",
+      "colloc": "be patient with（對……有耐心）",
+      "ex": "The nurse spoke gently to every patient in the waiting room.",
+      "exZh": "護理師溫柔地和候診室裡的每一位病人說話。",
+      "audioW": "sail-listening/audio/G1-L21/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "physical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "身體的；生理的",
+      "colloc": "physical health（身體健康）",
+      "ex": "Lack of sleep harms both your mood and physical health.",
+      "exZh": "睡眠不足會同時傷害你的情緒與身體健康。",
+      "audioW": "sail-listening/audio/G1-L21/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "stress",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "壓力；強調",
+      "colloc": "manage stress（管理壓力）",
+      "ex": "Light jogging after school is my favorite way to reduce stress.",
+      "exZh": "放學後輕鬆慢跑是我最喜歡的紓壓方式。",
+      "audioW": "sail-listening/audio/G1-L21/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "emotional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "情緒的；情感上的",
+      "colloc": "emotional balance（情緒平衡）",
+      "ex": "Talking with close friends supports your emotional health too.",
+      "exZh": "和好朋友聊天也能支持你的情緒健康。",
+      "audioW": "sail-listening/audio/G1-L21/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "regular",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "規律的；定期的",
+      "colloc": "regular sleep（規律睡眠）",
+      "ex": "Keeping a regular bedtime makes waking up much easier.",
+      "exZh": "維持規律的上床時間會讓早上起床輕鬆許多。",
+      "audioW": "sail-listening/audio/G1-L21/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "protect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保護；防護",
+      "colloc": "protect your eyes（保護眼睛）",
+      "ex": "Wearing a mask on dusty days helps protect your lungs.",
+      "exZh": "灰塵多的日子戴口罩有助於保護你的肺部。",
+      "audioW": "sail-listening/audio/G1-L21/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "in the long run",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從長遠來看；終究",
+      "colloc": "pay off in the long run（長遠來看會值得）",
+      "ex": "Good sleep habits protect your memory in the long run.",
+      "exZh": "良好的睡眠習慣從長遠來看能保護你的記憶力。",
+      "audioW": "sail-listening/audio/G1-L21/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "stay awake",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "保持清醒；熬夜沒睡",
+      "colloc": "stay awake till late（熬夜到很晚）",
+      "ex": "Do not stay awake scrolling on your phone before a test.",
+      "exZh": "考試前別一直滑手機熬夜不睡。",
+      "audioW": "sail-listening/audio/G1-L21/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "take a deep breath",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "深吸一口氣",
+      "colloc": "take a deep breath first（先深吸一口氣）",
+      "ex": "Whenever your heart races, pause and take a deep breath.",
+      "exZh": "每當你心跳加速時，停下來深吸一口氣。",
+      "audioW": "sail-listening/audio/G1-L21/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "catch a chill",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "著涼；受寒",
+      "colloc": "easily catch a chill（容易著涼）",
+      "ex": "Dry your hair quickly so you will not catch a chill.",
+      "exZh": "趕快把頭髮吹乾，才不會著涼。",
+      "audioW": "sail-listening/audio/G1-L21/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "under pressure",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "承受壓力；在壓力下",
+      "colloc": "work under pressure（在壓力下工作）",
+      "ex": "Many teens get sudden headaches when they study under pressure.",
+      "exZh": "許多青少年在壓力下讀書時會突然頭痛。",
+      "audioW": "sail-listening/audio/G1-L21/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "pile up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "堆積；累積起來",
+      "colloc": "work piles up（工作堆積）",
+      "ex": "When homework piles up, students often skip meals and rest.",
+      "exZh": "當作業越堆越多時，學生常會略過吃飯和休息。",
+      "audioW": "sail-listening/audio/G1-L21/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "put aside",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "暫時放下；撇開",
+      "colloc": "put aside worries（暫時放下擔憂）",
+      "ex": "Try to put aside your worries for ten minutes and relax.",
+      "exZh": "試著把煩惱暫時放開十分鐘，好好放鬆一下。",
+      "audioW": "sail-listening/audio/G1-L21/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "recover from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從……中康復",
+      "colloc": "recover from a cold（從感冒康復）",
+      "ex": "It took him almost ten days to recover from the flu.",
+      "exZh": "他花了將近十天才從流感中康復。",
+      "audioW": "sail-listening/audio/G1-L21/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "sensitive to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……敏感；對……過敏",
+      "colloc": "be sensitive to pollen（對花粉過敏）",
+      "ex": "My sister is sensitive to certain soaps and scented lotions.",
+      "exZh": "我姊姊對某些肥皂和有香味的乳液很敏感。",
+      "audioW": "sail-listening/audio/G1-L21/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "in a rush",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "匆匆忙忙地；趕時間",
+      "colloc": "eat in a rush（匆忙吃飯）",
+      "ex": "Eating breakfast in a rush often leaves me with a stomachache.",
+      "exZh": "匆匆忙忙吃早餐常害我肚子痛。",
+      "audioW": "sail-listening/audio/G1-L21/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "burn out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "精疲力竭；過勞耗盡",
+      "colloc": "avoid burning out（避免過勞耗盡）",
+      "ex": "Take short breaks each night so you do not burn out.",
+      "exZh": "每晚都要安排短暫休息，才不會精疲力竭。",
+      "audioW": "sail-listening/audio/G1-L21/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "keep an eye on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "留意；密切觀察",
+      "colloc": "keep an eye on symptoms（留意症狀）",
+      "ex": "Please keep an eye on your cough over the weekend.",
+      "exZh": "週末期間請密切留意你的咳嗽狀況。",
+      "audioW": "sail-listening/audio/G1-L21/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take a break",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "休息一下",
+      "colloc": "take a short break（稍微休息一下）",
+      "ex": "Let us take a break and stretch before the next chapter.",
+      "exZh": "在讀下一章之前，我們先休息一下並拉拉筋吧。",
+      "audioW": "sail-listening/audio/G1-L21/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "ahead of time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "提前；預先",
+      "colloc": "prepare ahead of time（提前準備）",
+      "ex": "Reviewing ahead of time keeps you from staying up past midnight.",
+      "exZh": "提前複習能讓你不必熬夜過午夜。",
+      "audioW": "sail-listening/audio/G1-L21/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "worth a try",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "值得一試",
+      "colloc": "be definitely worth a try（絕對值得一試）",
+      "ex": "A warm shower before bed is definitely worth a try.",
+      "exZh": "睡前洗個熱水澡絕對值得一試。",
+      "audioW": "sail-listening/audio/G1-L21/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L21/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "A sudden stomachache stopped Leo from finishing his warm brunch this morning.",
+      "zh": "一陣突然的肚子痛讓 Leo 今天早上沒辦法吃完溫熱的早午餐。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c01.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "stomachache"
+        },
+        " ",
+        {
+          "blank": "stopped"
+        },
+        " Leo from ",
+        {
+          "blank": "finishing"
+        },
+        " his warm ",
+        {
+          "blank": "brunch"
+        },
+        " this morning."
+      ],
+      "choices": [
+        "certain",
+        "brunch",
+        "stomachache",
+        "dropped",
+        "finishing",
+        "branch",
+        "toothache",
+        "sudden",
+        "stopped"
+      ],
+      "phraseNote": "stop sb. from + V-ing（阻止某人做……）。",
+      "tip": "stomachache 裡的 ch 唸 /k/，不要和 toothache（牙痛）搞混；brunch 與 branch 母音不同。"
+    },
+    {
+      "id": "c02",
+      "text": "Her dry cough grew worse during the chilly evening walk back home.",
+      "zh": "在涼颼颼的傍晚走路回家時，她的乾咳變得更嚴重了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c02.mp3",
+      "tokens": [
+        "Her ",
+        {
+          "blank": "dry"
+        },
+        " ",
+        {
+          "blank": "cough"
+        },
+        " grew ",
+        {
+          "blank": "worse"
+        },
+        " during the ",
+        {
+          "blank": "chilly"
+        },
+        " ",
+        {
+          "blank": "evening"
+        },
+        " walk back home."
+      ],
+      "choices": [
+        "chilly",
+        "evening",
+        "worse",
+        "try",
+        "chili",
+        "dry",
+        "coffee",
+        "cough",
+        "worth"
+      ],
+      "phraseNote": "grow worse（變得更糟、惡化）。",
+      "tip": "cough 唸 /kɔf/，別誤聽成 coffee；worse 和 worth 尾音不同要注意分辨。"
+    },
+    {
+      "id": "c03",
+      "text": "Staying awake past midnight leaves almost every student sleepy the next morning.",
+      "zh": "熬夜過午夜幾乎會讓每個學生隔天早上都昏昏欲睡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c03.mp3",
+      "tokens": [
+        "Staying ",
+        {
+          "blank": "awake"
+        },
+        " past ",
+        {
+          "blank": "midnight"
+        },
+        " ",
+        {
+          "blank": "leaves"
+        },
+        " almost every student ",
+        {
+          "blank": "sleepy"
+        },
+        " the next ",
+        {
+          "blank": "morning"
+        },
+        "."
+      ],
+      "choices": [
+        "away",
+        "tonight",
+        "midnight",
+        "leaves",
+        "morning",
+        "lives",
+        "slippery",
+        "sleepy",
+        "awake"
+      ],
+      "phraseNote": "stay awake（保持清醒；熬夜沒睡）。",
+      "tip": "awake 尾音有 /k/，別聽成 away；sleepy 兩個音節，不同於 slippery（滑的）。"
+    },
+    {
+      "id": "c04",
+      "text": "Changing your pillow cover every week can protect sensitive skin from dust.",
+      "zh": "每週更換枕頭套可以保護敏感的皮膚免受灰塵刺激。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c04.mp3",
+      "tokens": [
+        "Changing your ",
+        {
+          "blank": "pillow"
+        },
+        " ",
+        {
+          "blank": "cover"
+        },
+        " every week can ",
+        {
+          "blank": "protect"
+        },
+        " ",
+        {
+          "blank": "sensitive"
+        },
+        " ",
+        {
+          "blank": "skin"
+        },
+        " from dust."
+      ],
+      "choices": [
+        "sensitive",
+        "skin",
+        "cover",
+        "color",
+        "prevent",
+        "protect",
+        "fellow",
+        "sensible",
+        "pillow"
+      ],
+      "phraseNote": "protect A from B（保護 A 免於 B 的傷害）。",
+      "tip": "sensitive（敏感的）與 sensible（明智的）開頭相同，要靠語境與後段音節分辨。"
+    },
+    {
+      "id": "c05",
+      "text": "Please visit the neighborhood clinic if your chest pain lasts all day.",
+      "zh": "如果你的胸痛持續一整天，請去社區附近的診所看診。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c05.mp3",
+      "tokens": [
+        "Please ",
+        {
+          "blank": "visit"
+        },
+        " the neighborhood ",
+        {
+          "blank": "clinic"
+        },
+        " if your ",
+        {
+          "blank": "chest"
+        },
+        " ",
+        {
+          "blank": "pain"
+        },
+        " ",
+        {
+          "blank": "lasts"
+        },
+        " all day."
+      ],
+      "choices": [
+        "clean",
+        "check",
+        "pain",
+        "visit",
+        "chest",
+        "plan",
+        "lists",
+        "lasts",
+        "clinic"
+      ],
+      "phraseNote": "chest pain（胸痛）；last all day（持續一整天）。",
+      "tip": "clinic 雙音節重音在前，別誤聽成 clean；chest 尾音 st 和 check 的 /k/ 不同。"
+    },
+    {
+      "id": "c06",
+      "text": "Remember to stretch your tired shoulders after a long period of studying.",
+      "zh": "讀了很長一段時間的書之後，記得伸展一下疲憊的肩膀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c06.mp3",
+      "tokens": [
+        "Remember to ",
+        {
+          "blank": "stretch"
+        },
+        " your ",
+        {
+          "blank": "tired"
+        },
+        " ",
+        {
+          "blank": "shoulders"
+        },
+        " after a long ",
+        {
+          "blank": "period"
+        },
+        " of ",
+        {
+          "blank": "studying"
+        },
+        "."
+      ],
+      "choices": [
+        "shoulders",
+        "soldiers",
+        "parade",
+        "tried",
+        "tired",
+        "studying",
+        "period",
+        "stress",
+        "stretch"
+      ],
+      "phraseNote": "a long period of（很長一段時間的……）。",
+      "tip": "stretch 尾音是 /tʃ/，和 stress 的 /s/ 不同；tired（疲倦的）別拼成 tried（嘗試）。"
+    },
+    {
+      "id": "c07",
+      "text": "A painful toothache kept Nina from eating crunchy apples at lunch today.",
+      "zh": "劇烈的牙痛讓 Nina 今天午餐沒辦法吃脆脆的蘋果。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c07.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "painful"
+        },
+        " ",
+        {
+          "blank": "toothache"
+        },
+        " kept Nina from ",
+        {
+          "blank": "eating"
+        },
+        " ",
+        {
+          "blank": "crunchy"
+        },
+        " apples at ",
+        {
+          "blank": "lunch"
+        },
+        " today."
+      ],
+      "choices": [
+        "heating",
+        "painful",
+        "eating",
+        "headache",
+        "crunchy",
+        "toothache",
+        "peaceful",
+        "bunch",
+        "lunch"
+      ],
+      "phraseNote": "keep sb. from + V-ing（讓某人無法做……）。",
+      "tip": "painful 重音在第一音節 /ˈpenfəl/，別跟 peaceful 混淆；toothache 留意雙 o 拼法。"
+    },
+    {
+      "id": "c08",
+      "text": "The doctor suggested early medical treatment to help the small wound heal.",
+      "zh": "醫生建議及早接受醫療處置，以幫助這個小傷口癒合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c08.mp3",
+      "tokens": [
+        "The doctor ",
+        {
+          "blank": "suggested"
+        },
+        " early ",
+        {
+          "blank": "medical"
+        },
+        " ",
+        {
+          "blank": "treatment"
+        },
+        " to help the small ",
+        {
+          "blank": "wound"
+        },
+        " ",
+        {
+          "blank": "heal"
+        },
+        "."
+      ],
+      "choices": [
+        "moment",
+        "treatment",
+        "magical",
+        "wound",
+        "medical",
+        "wind",
+        "suggested",
+        "heal",
+        "expected"
+      ],
+      "phraseNote": "medical treatment（醫療處置／治療）。",
+      "tip": "wound（傷口）唸 /wund/，和 wind（風）發音不同；heal（癒合）與 heel 同音要注意文意。"
+    },
+    {
+      "id": "c09",
+      "text": "She took a slow breath to calm her nerves before the interview.",
+      "zh": "面試開始前，她慢慢吸了一口氣來安定緊繃的神經。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c09.mp3",
+      "tokens": [
+        "She took a ",
+        {
+          "blank": "slow"
+        },
+        " ",
+        {
+          "blank": "breath"
+        },
+        " to ",
+        {
+          "blank": "calm"
+        },
+        " her ",
+        {
+          "blank": "nerves"
+        },
+        " before the ",
+        {
+          "blank": "interview"
+        },
+        "."
+      ],
+      "choices": [
+        "interview",
+        "nurses",
+        "come",
+        "breath",
+        "slow",
+        "nerves",
+        "calm",
+        "low",
+        "breathe"
+      ],
+      "phraseNote": "calm one's nerves（安定某人的神經、放鬆情緒）。",
+      "tip": "breath（名詞）唸 /brɛθ/，沒有 e 結尾；calm 裡的 l 不發音，別聽成 come。"
+    },
+    {
+      "id": "c10",
+      "text": "With plenty of rest, the young patient had a very smooth recovery.",
+      "zh": "有了充足的休息，這位年輕病人復原得非常順利。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c10.mp3",
+      "tokens": [
+        "With ",
+        {
+          "blank": "plenty"
+        },
+        " of ",
+        {
+          "blank": "rest"
+        },
+        ", the young ",
+        {
+          "blank": "patient"
+        },
+        " had a very ",
+        {
+          "blank": "smooth"
+        },
+        " ",
+        {
+          "blank": "recovery"
+        },
+        "."
+      ],
+      "choices": [
+        "patient",
+        "smart",
+        "plenty",
+        "parent",
+        "test",
+        "smooth",
+        "recovery",
+        "empty",
+        "rest"
+      ],
+      "phraseNote": "plenty of（充足的、大量的）；smooth recovery（順利康復）。",
+      "tip": "patient（病人）與 parent（父母）字首相同，聽中間的 /ʃ/ 音即可清楚區分。"
+    },
+    {
+      "id": "c11",
+      "text": "Check the label carefully before you take a second dose of medicine.",
+      "zh": "服用第二劑藥物之前，請先仔細核對藥袋上的標籤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c11.mp3",
+      "tokens": [
+        "Check the ",
+        {
+          "blank": "label"
+        },
+        " ",
+        {
+          "blank": "carefully"
+        },
+        " before you take a ",
+        {
+          "blank": "second"
+        },
+        " ",
+        {
+          "blank": "dose"
+        },
+        " of ",
+        {
+          "blank": "medicine"
+        },
+        "."
+      ],
+      "choices": [
+        "label",
+        "those",
+        "second",
+        "several",
+        "cheerfully",
+        "table",
+        "dose",
+        "carefully",
+        "medicine"
+      ],
+      "phraseNote": "take a dose of medicine（服用一劑藥）。",
+      "tip": "dose 唸 /dos/，開頭清音 /d/ 別誤聽成 those；label 和 table 只有首音不同。"
+    },
+    {
+      "id": "c12",
+      "text": "Feeling anxious about grades often brings physical symptoms like tight neck muscles.",
+      "zh": "對成績感到焦慮常會引發脖子肌肉緊繃等身體症狀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c12.mp3",
+      "tokens": [
+        "Feeling ",
+        {
+          "blank": "anxious"
+        },
+        " about ",
+        {
+          "blank": "grades"
+        },
+        " often brings ",
+        {
+          "blank": "physical"
+        },
+        " ",
+        {
+          "blank": "symptoms"
+        },
+        " like tight neck ",
+        {
+          "blank": "muscles"
+        },
+        "."
+      ],
+      "choices": [
+        "grapes",
+        "typical",
+        "active",
+        "physical",
+        "symptoms",
+        "grades",
+        "anxious",
+        "systems",
+        "muscles"
+      ],
+      "phraseNote": "physical symptoms（身體症狀）。",
+      "tip": "anxious 重音在第一音節 /ˈæŋkʃəs/；physical（身體的）別和 typical（典型的）搞混。"
+    },
+    {
+      "id": "c13",
+      "text": "Heavy exam pressure can harm both your emotional balance and daily energy.",
+      "zh": "沉重的考試壓力會同時傷害你的情緒平衡與日常精力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c13.mp3",
+      "tokens": [
+        "Heavy exam ",
+        {
+          "blank": "pressure"
+        },
+        " can ",
+        {
+          "blank": "harm"
+        },
+        " both your ",
+        {
+          "blank": "emotional"
+        },
+        " ",
+        {
+          "blank": "balance"
+        },
+        " and daily ",
+        {
+          "blank": "energy"
+        },
+        "."
+      ],
+      "choices": [
+        "national",
+        "energy",
+        "emotional",
+        "warm",
+        "balance",
+        "pleasure",
+        "memory",
+        "harm",
+        "pressure"
+      ],
+      "phraseNote": "emotional balance（情緒平衡）。",
+      "tip": "pressure（壓力）和 pleasure（愉悅）僅差一個子音，配合 harm 即可判斷語意。"
+    },
+    {
+      "id": "c14",
+      "text": "Dry your wet hair quickly so you will not catch a chill.",
+      "zh": "趕快把濕頭髮吹乾，這樣才不會著涼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c14.mp3",
+      "tokens": [
+        "Dry your ",
+        {
+          "blank": "wet"
+        },
+        " ",
+        {
+          "blank": "hair"
+        },
+        " ",
+        {
+          "blank": "quickly"
+        },
+        " so you will not ",
+        {
+          "blank": "catch"
+        },
+        " a ",
+        {
+          "blank": "chill"
+        },
+        "."
+      ],
+      "choices": [
+        "wet",
+        "quickly",
+        "catch",
+        "wait",
+        "quietly",
+        "chill",
+        "check",
+        "hair",
+        "air"
+      ],
+      "phraseNote": "catch a chill（著涼；受寒）。",
+      "tip": "quickly（快速地）與 quietly（安靜地）開頭相似，仔細聽中間的 /k/ 音。"
+    },
+    {
+      "id": "c15",
+      "text": "Do not rush your breakfast when you are already in a hurry.",
+      "zh": "就算你已經在趕時間了，也不要狼吞虎嚥急著吃早餐。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c15.mp3",
+      "tokens": [
+        "Do not ",
+        {
+          "blank": "rush"
+        },
+        " your ",
+        {
+          "blank": "breakfast"
+        },
+        " when you are ",
+        {
+          "blank": "already"
+        },
+        " ",
+        {
+          "blank": "in"
+        },
+        " a ",
+        {
+          "blank": "hurry"
+        },
+        "."
+      ],
+      "choices": [
+        "rush",
+        "always",
+        "already",
+        "hurry",
+        "brush",
+        "in",
+        "breakfast",
+        "break",
+        "on"
+      ],
+      "phraseNote": "in a hurry（趕時間、匆忙地）。",
+      "tip": "rush（匆忙）沒有開頭的 /b/，別聽成 brush（刷）；in a hurry 連唸很快像 in-a-hurry。"
+    },
+    {
+      "id": "c16",
+      "text": "When schoolwork piles up, many teens forget to drink enough clean water.",
+      "zh": "當課業堆積起來時，許多青少年會忘記喝足夠的乾淨開水。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c16.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "schoolwork"
+        },
+        " ",
+        {
+          "blank": "piles"
+        },
+        " up, many ",
+        {
+          "blank": "teens"
+        },
+        " ",
+        {
+          "blank": "forget"
+        },
+        " to drink ",
+        {
+          "blank": "enough"
+        },
+        " clean water."
+      ],
+      "choices": [
+        "schoolwork",
+        "miles",
+        "homework",
+        "teams",
+        "piles",
+        "forgive",
+        "enough",
+        "forget",
+        "teens"
+      ],
+      "phraseNote": "pile up（堆積如山；累積）。",
+      "tip": "piles up 連音像 pile-zup；teens（青少年）尾音是 /nz/，別誤聽成 teams。"
+    },
+    {
+      "id": "c17",
+      "text": "Try to put aside your phone and listen to quiet music instead.",
+      "zh": "試著把手機暫時放一邊，改聽輕柔的音樂吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c17.mp3",
+      "tokens": [
+        "Try to ",
+        {
+          "blank": "put"
+        },
+        " ",
+        {
+          "blank": "aside"
+        },
+        " your ",
+        {
+          "blank": "phone"
+        },
+        " and listen to ",
+        {
+          "blank": "quiet"
+        },
+        " music ",
+        {
+          "blank": "instead"
+        },
+        "."
+      ],
+      "choices": [
+        "quiet",
+        "indeed",
+        "push",
+        "phone",
+        "instead",
+        "tone",
+        "inside",
+        "put",
+        "aside"
+      ],
+      "phraseNote": "put aside（暫時放下、擱置）。",
+      "tip": "put aside 連唸像 pu-taside，別把 aside（到一旁）誤聽成 inside（在裡面）。"
+    },
+    {
+      "id": "c18",
+      "text": "Regular sleep protects your memory and helps your body recover every night.",
+      "zh": "規律的睡眠能保護你的記憶力，並幫助身體每晚恢復元氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c18.mp3",
+      "tokens": [
+        {
+          "blank": "Regular"
+        },
+        " sleep ",
+        {
+          "blank": "protects"
+        },
+        " your ",
+        {
+          "blank": "memory"
+        },
+        " and helps your ",
+        {
+          "blank": "body"
+        },
+        " ",
+        {
+          "blank": "recover"
+        },
+        " every night."
+      ],
+      "choices": [
+        "Popular",
+        "discover",
+        "memory",
+        "projects",
+        "protects",
+        "body",
+        "recover",
+        "member",
+        "Regular"
+      ],
+      "phraseNote": "regular sleep（規律睡眠）。",
+      "tip": "protects（保護）與 projects（計畫）發音接近；recover（恢復）別誤聽成 discover（發現）。"
+    },
+    {
+      "id": "c19",
+      "text": "Keep an eye on that ache and ask a nurse for help.",
+      "zh": "多留意那個隱隱作痛的地方，必要時請護理師幫忙。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Keep"
+        },
+        " an ",
+        {
+          "blank": "eye"
+        },
+        " on that ",
+        {
+          "blank": "ache"
+        },
+        " and ask a ",
+        {
+          "blank": "nurse"
+        },
+        " for ",
+        {
+          "blank": "help"
+        },
+        "."
+      ],
+      "choices": [
+        "Deep",
+        "Keep",
+        "nurse",
+        "nerve",
+        "ear",
+        "age",
+        "help",
+        "eye",
+        "ache"
+      ],
+      "phraseNote": "keep an eye on（留意；密切觀察）。",
+      "tip": "keep an eye on 連音非常緊密；ache 唸 /ek/，別跟 age（年齡）混淆。"
+    },
+    {
+      "id": "c20",
+      "text": "Preparing ahead of time saves your energy and pays off later on.",
+      "zh": "提前做好準備能節省你的精力，之後終究會有回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Preparing"
+        },
+        " ",
+        {
+          "blank": "ahead"
+        },
+        " of time ",
+        {
+          "blank": "saves"
+        },
+        " your ",
+        {
+          "blank": "energy"
+        },
+        " and pays off ",
+        {
+          "blank": "later"
+        },
+        " on."
+      ],
+      "choices": [
+        "later",
+        "ahead",
+        "letter",
+        "energy",
+        "saves",
+        "safes",
+        "Preparing",
+        "Repairing",
+        "behind"
+      ],
+      "phraseNote": "ahead of time（提前）；pay off（有回報、值得）。",
+      "tip": "ahead of time 的 of 常弱讀成 /əv/ 或 /ə/；later（較晚）與 letter（信件）母音不同。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "stomachache",
+      "sentence": "Whenever I eat lunch in a rush, my stomach complains all afternoon.",
+      "sentenceZh": "每當我匆匆忙忙吃午餐時，我的胃整個下午都會抗議不舒服。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m01.mp3",
+      "prompt": "說話者想表達什麼意思？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他習慣下午吃點心來避免胃部不適"
+        },
+        {
+          "key": "B",
+          "text": "吃午餐太趕會讓他整個下午胃都不舒服"
+        },
+        {
+          "key": "C",
+          "text": "學校午餐的分量太少讓他下午覺得餓"
+        },
+        {
+          "key": "D",
+          "text": "他只有在跳過午餐不吃時才會肚子痛"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "in a rush（匆忙地）搭配 stomach complains（胃抗議／不舒服）點出吃太快導致腸胃不適。",
+      "phraseNote": "eat in a rush（匆匆吃飯）；complain（在此擬人化指身體抗議不適）",
+      "tip": "口語常用身體部位加動詞「抗議」來生動形容痠痛或不舒服。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "stay awake",
+      "sentence": "Coffee might keep you awake tonight, yet you will pay for it tomorrow morning.",
+      "sentenceZh": "咖啡今晚或許能讓你保持清醒，但明天早上你就會付出代價。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m02.mp3",
+      "prompt": "說話者對喝咖啡熬夜的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不建議靠咖啡硬撐，因為隔天精神會更差"
+        },
+        {
+          "key": "B",
+          "text": "認為只要隔天多喝一杯咖啡就能補回體力"
+        },
+        {
+          "key": "C",
+          "text": "鼓勵晚上喝咖啡來提高準備考試的效率"
+        },
+        {
+          "key": "D",
+          "text": "覺得咖啡的價格太高，不適合每天購買"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "轉折詞 yet 後面的 pay for it（付出代價）清楚表達反對與警告的語氣。",
+      "phraseNote": "stay / keep awake（保持清醒）；pay for it（為此付出代價）",
+      "tip": "聽到 yet 或 but 後面的句子通常才是說話者真正的立場重點。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "sensitive to",
+      "sentence": "It is not a real cold; my nose is simply sensitive to spring dust.",
+      "sentenceZh": "這不是真的感冒，我的鼻子只是對春天的灰塵很敏感而已。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m03.mp3",
+      "prompt": "根據說話者的說明，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他因為春天天氣變化大而得了重感冒"
+        },
+        {
+          "key": "B",
+          "text": "他正在服用感冒藥來緩解流鼻水症狀"
+        },
+        {
+          "key": "C",
+          "text": "他打算整個春天都待在家裡避免出門"
+        },
+        {
+          "key": "D",
+          "text": "他的不適其實是過敏反應，而非感冒"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "It is not a real cold 直接否定感冒，接著用 sensitive to spring dust 點出是對灰塵敏感過敏。",
+      "phraseNote": "be sensitive to（對……敏感／過敏）",
+      "tip": "注意句首的否定句型與分號後的真正原因說明。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "clinic",
+      "sentence": "Your cough has lasted over a week, so visiting the clinic today makes good sense.",
+      "sentenceZh": "你的咳嗽已經持續超過一週了，所以今天去診所看醫生很合理。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m04.mp3",
+      "prompt": "說話者給對方的建議是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "再多觀察一週看看咳嗽會不會自己好"
+        },
+        {
+          "key": "B",
+          "text": "在家多喝溫水就好，暫時不必看醫生"
+        },
+        {
+          "key": "C",
+          "text": "既然咳了這麼久，今天就應該去診所就醫"
+        },
+        {
+          "key": "D",
+          "text": "立刻去藥局買上次剩餘的止咳糖漿來喝"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "makes good sense 表示「很有道理、明智」，委婉而明確地建議對方今天去看診所。",
+      "phraseNote": "last over a week（持續超過一週）；make sense（合理、有道理）",
+      "tip": "口語常用這件事很有道理的說法來給予溫和但肯定的建議。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "pillow",
+      "sentence": "Replacing my old pillow with a cleaner cover cleared up my itchy face.",
+      "sentenceZh": "把舊枕頭換上更乾淨的枕頭套之後，我臉部發癢的問題就好轉了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m05.mp3",
+      "prompt": "說話者覺得臉部發癢改善的原因是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "換了更乾淨的枕頭套減少了過敏原刺激"
+        },
+        {
+          "key": "B",
+          "text": "每天用昂貴的保養品加強臉部保濕"
+        },
+        {
+          "key": "C",
+          "text": "最近搬家換了空氣比較好的房間睡覺"
+        },
+        {
+          "key": "D",
+          "text": "減少熬夜時間讓皮膚自然恢復健康"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "cleared up 表示症狀好轉消失，主詞是更換乾淨枕頭套這件事。",
+      "phraseNote": "clear up（症狀好轉、消退）；replace A with B（用 B 取代 A）",
+      "tip": "先抓出句首動名詞片語當主詞的因果結構，就能迅速掌握原因。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "stretch",
+      "sentence": "Even a two-minute stretch between classes can save your shoulders from getting stiff.",
+      "sentenceZh": "即使只是下課間短短兩分鐘的伸展，也能避免你的肩膀變得僵硬。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m06.mp3",
+      "prompt": "說話者想強調什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只有每天運動滿一小時才能消除肩頸痠痛"
+        },
+        {
+          "key": "B",
+          "text": "下課時間太短，根本不適合做任何伸展活動"
+        },
+        {
+          "key": "C",
+          "text": "利用課間短短幾分鐘拉筋就對放鬆肩膀很有幫助"
+        },
+        {
+          "key": "D",
+          "text": "肩膀僵硬主要源自於書包太重而非久坐不動"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even a two-minute stretch 強調時間不必長，save ... from getting stiff 表達預防僵硬的效果。",
+      "phraseNote": "save A from + V-ing（讓 A 免於……）",
+      "tip": "句首的強調詞表示「即使只是這麼一點點」，通常用來凸顯小習慣的大效果。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "toothache",
+      "sentence": "I kept putting off the dentist until this sharp toothache left me no choice.",
+      "sentenceZh": "我一直拖延看牙醫，直到這陣劇烈的牙痛讓我別無選擇。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m07.mp3",
+      "prompt": "這句話透露出說話者現在的處境是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他因為定期檢查牙齒而提早發現蛀牙"
+        },
+        {
+          "key": "B",
+          "text": "他拖到牙齒劇痛難耐，現在非去看牙醫不可"
+        },
+        {
+          "key": "C",
+          "text": "他的牙痛已經自然減輕，打算取消預約"
+        },
+        {
+          "key": "D",
+          "text": "他決定先吃止痛藥撐過這個星期再說"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "putting off 是「拖延」，left me no choice 表示「讓我別無選擇」，意指現在不得不看牙醫。",
+      "phraseNote": "put off（拖延）；leave sb. no choice（讓某人別無選擇）",
+      "tip": "注意動詞片語「拖延」和「別無選擇」搭配，常帶有後悔沒早點處理的語氣。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "chilly",
+      "sentence": "The sun looks bright outside, yet the wind is still chilly enough to give you a cold.",
+      "sentenceZh": "外面陽光看起來很耀眼，但風依然涼到足以讓你感冒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m08.mp3",
+      "prompt": "說話者最可能想提醒對方做什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "太陽太大了，出門記得擦防曬乳並戴帽子"
+        },
+        {
+          "key": "B",
+          "text": "天氣已經回暖，穿短袖出門剛剛好"
+        },
+        {
+          "key": "C",
+          "text": "今天風平浪靜，非常適合去海邊散步"
+        },
+        {
+          "key": "D",
+          "text": "別被陽光騙了，出門還是多帶件保暖衣物"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "雖然陽光亮，但 yet 轉折指出風還是很冷、容易感冒，隱含提醒對方保暖。",
+      "phraseNote": "chilly enough to ...（冷到足以……）",
+      "tip": "聽力題常考「表面現象」與「轉折後的實際提醒」之間的反差。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "dose",
+      "sentence": "Taking twice the dose will not help you recover any faster; it only puts your body at risk.",
+      "sentenceZh": "吃兩倍劑量的藥並不會讓你更快康復，只會讓你的身體陷入風險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m09.mp3",
+      "prompt": "說話者對自行加倍藥量的看法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "症狀嚴重時可以偶爾加倍劑量加速復原"
+        },
+        {
+          "key": "B",
+          "text": "完全反對，這麼做既沒效又對身體有害"
+        },
+        {
+          "key": "C",
+          "text": "認為多吃藥只是浪費錢，對身體沒有影響"
+        },
+        {
+          "key": "D",
+          "text": "建議先試吃兩倍劑量看看身體有沒有反應"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "will not help ... any faster 否定加速康復的效果，puts your body at risk 強調危險性。",
+      "phraseNote": "put ... at risk（使……陷入危險）",
+      "tip": "聽到否定搭配「只會帶來風險」，即可確定說話者持強烈反對立場。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "take a deep breath",
+      "sentence": "Before you panic over the quiz, sit back and take a deep breath for ten seconds.",
+      "sentenceZh": "在為了小考慌張之前，先靠著椅背深呼吸十秒鐘吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m10.mp3",
+      "prompt": "說話者想幫助對方做到什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先透過深呼吸讓緊張的情緒平靜下來"
+        },
+        {
+          "key": "B",
+          "text": "利用最後十秒鐘快速背完剩下的單字"
+        },
+        {
+          "key": "C",
+          "text": "向老師申請把今天的小考延期到明天"
+        },
+        {
+          "key": "D",
+          "text": "回想上次小考失常的原因以免再犯錯"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Before you panic（在慌張之前）引導出 sit back and take a deep breath，重點在於先穩住情緒。",
+      "phraseNote": "panic over（對……感到驚慌）；take a deep breath（深吸一口氣）",
+      "tip": "祈使句搭配時間順序，明確點出說話者建議當下立刻採取的放鬆步驟。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "pile up",
+      "sentence": "Once unread chapters pile up, anxiety grows fast and sleep is the first thing to go.",
+      "sentenceZh": "一旦沒讀完的章節越堆越多，焦慮就會迅速升高，睡眠往往是最先被犧牲的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m11.mp3",
+      "prompt": "說話者想指出什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要保持充足睡眠就能自動把功課都寫完"
+        },
+        {
+          "key": "B",
+          "text": "學生通常會先放棄娛樂活動而不是放棄睡眠"
+        },
+        {
+          "key": "C",
+          "text": "焦慮感有助於學生更有效率地消化累積的章節"
+        },
+        {
+          "key": "D",
+          "text": "課業堆積會引發焦慮，進而讓人最先犧牲睡眠"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "the first thing to go 在口語中表示「最先被犧牲／捨棄的東西」。",
+      "phraseNote": "pile up（堆積起來）；the first thing to go（最先被犧牲的事物）",
+      "tip": "注意口語慣用語「第一個走掉的東西」，在健康與時間管理話題中常指被犧牲的睡眠或運動。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "burn out",
+      "sentence": "Studying nonstop until two in the morning is the fastest way to burn out before finals.",
+      "sentenceZh": "不間斷地讀書到凌晨兩點，是期末考前讓自己過勞耗盡最快的方式。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m12.mp3",
+      "prompt": "說話者認為連續讀到凌晨兩點會造成什麼結果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能讓自己在期末考前迅速搶得領先優勢"
+        },
+        {
+          "key": "B",
+          "text": "雖然有點累，但只要考完補眠就沒問題"
+        },
+        {
+          "key": "C",
+          "text": "會太快透支體力與心力，還沒考試就先撐不住"
+        },
+        {
+          "key": "D",
+          "text": "只會影響隔天早上的第一節課而已"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "burn out 指「身心耗盡、過勞崩潰」，the fastest way to 帶有明顯警示意味。",
+      "phraseNote": "study nonstop（不間斷地讀書）；burn out（精疲力竭、過勞）",
+      "tip": "留意片語動詞的比喻意義，在此不是真的燒掉，而是精力徹底燃燒殆盡。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "physical",
+      "sentence": "That constant neck ache might be your body turning emotional stress into a physical signal.",
+      "sentenceZh": "那個持續不斷的脖子痠痛，可能是你的身體正把情緒壓力轉化成生理訊號。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m13.mp3",
+      "prompt": "說話者推測脖子持續痠痛的原因可能是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "心理與情緒上的壓力反映到了身體症狀上"
+        },
+        {
+          "key": "B",
+          "text": "睡覺時枕頭高度不適合所造成的短期落枕"
+        },
+        {
+          "key": "C",
+          "text": "體育課熱身不足導致頸部肌肉輕微拉傷"
+        },
+        {
+          "key": "D",
+          "text": "天氣突然變冷讓血液循環變得比較緩慢"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "turning emotional stress into a physical signal 點出情緒壓力會轉化為身體的警訊。",
+      "phraseNote": "turn A into B（將 A 轉化為 B）；physical signal（生理訊號）",
+      "tip": "聽懂「情緒的」與「身體的」這組對比形容詞，就能準確掌握身心關聯。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "patient",
+      "sentence": "Healing takes time, so try to be patient with your body instead of rushing back to practice.",
+      "sentenceZh": "復原需要時間，所以試著對自己的身體有耐心，別急著馬上回到訓練場。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m14.mp3",
+      "prompt": "說話者給受傷者的建議是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "趁早回到練習場活動筋骨才能加速復原"
+        },
+        {
+          "key": "B",
+          "text": "給身體足夠的時間慢慢休養，不要操之過急"
+        },
+        {
+          "key": "C",
+          "text": "換一位更有耐心的復健師來安排課程"
+        },
+        {
+          "key": "D",
+          "text": "以後不要再參加任何高強度的校隊訓練"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "be patient with your body（對身體有耐心）對照 instead of rushing back（而非急著回去練習）。",
+      "phraseNote": "be patient with（對……有耐心）；instead of（而非、代替）",
+      "tip": "patient 當名詞是「病人」，當形容詞則是「有耐心的」，要從前面的動詞判斷詞性。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "put aside",
+      "sentence": "If your mind keeps racing at night, write your tasks down and put them aside till morning.",
+      "sentenceZh": "如果你晚上腦袋一直停不下來，把待辦事項寫下來並先放一邊，等到早上再處理。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m15.mp3",
+      "prompt": "說話者建議用什麼方法改善睡前想太多的問題？",
+      "options": [
+        {
+          "key": "A",
+          "text": "趁著思緒清楚把明天所有工作連夜做完"
+        },
+        {
+          "key": "B",
+          "text": "睡前反覆在腦中默背隔天要做的每一件事"
+        },
+        {
+          "key": "C",
+          "text": "先把事情記錄在紙上，暫時放下交給明天處理"
+        },
+        {
+          "key": "D",
+          "text": "直接放棄原訂計畫，隔天醒來再重新決定"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "write your tasks down（寫下來）與 put them aside till morning（暫放一邊到早上）提供具體做法。",
+      "phraseNote": "mind keeps racing（思緒飛轉停不下來）；put aside（暫時放下）",
+      "tip": "注意動詞搭配 till morning，代表「暫緩到隔天」，不是永久放棄。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "wound",
+      "sentence": "Do not cover a dirty scrape right away; wash the wound gently with soap and water first.",
+      "sentenceZh": "別急著把髒的擦傷直接蓋住，先用肥皂和清水輕輕把傷口洗乾淨。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m16.mp3",
+      "prompt": "說話者強調處理擦傷時的第一步應該是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻貼上防水透氣的紗布避免接觸空氣"
+        },
+        {
+          "key": "B",
+          "text": "用力擦拭傷口周圍並塗上厚厚的藥膏"
+        },
+        {
+          "key": "C",
+          "text": "直接冰敷十分鐘來減少紅腫與疼痛感"
+        },
+        {
+          "key": "D",
+          "text": "先用肥皂與清水溫和地清潔傷口再包紮"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Do not cover ... right away 否定直接包紮，接著明確指示 wash the wound gently ... first。",
+      "phraseNote": "right away（立刻、馬上）；wash ... gently（輕輕清洗）",
+      "tip": "聽力中出現「先不要做某事，先做另一件事」時，動作順序就是解題關鍵。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "keep an eye on",
+      "sentence": "A light headache is usually harmless, yet you should keep an eye on it if it comes back daily.",
+      "sentenceZh": "輕微的頭痛通常無害，但如果每天反覆發作，你就應該密切留意了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m17.mp3",
+      "prompt": "根據說話者的說法，什麼情況下需要提高警覺？",
+      "options": [
+        {
+          "key": "A",
+          "text": "頭痛雖然輕微，但天天都重複出現的時候"
+        },
+        {
+          "key": "B",
+          "text": "偶爾因為熬夜隔天醒來感到輕微頭暈的時候"
+        },
+        {
+          "key": "C",
+          "text": "只要吃過一次止痛藥就完全不再痛的時候"
+        },
+        {
+          "key": "D",
+          "text": "只有在伴隨發高燒與劇烈咳嗽的時候"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "if it comes back daily（如果每天反覆回來）明確點出需要 keep an eye on 的條件。",
+      "phraseNote": "keep an eye on（留意、觀察）；come back（復發、再度出現）",
+      "tip": "條件句 if 子句後面的內容往往決定了例外或警戒情況。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "ahead of time",
+      "sentence": "Starting your review ahead of time is the easiest way to protect both your grades and your sleep.",
+      "sentenceZh": "提前開始複習，是同時顧好成績與睡眠最簡單的方法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m18.mp3",
+      "prompt": "說話者認為提前複習帶來的好處是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以完全省去考前寫練習題的必要"
+        },
+        {
+          "key": "B",
+          "text": "讓自己有更多時間在週末熬夜追劇"
+        },
+        {
+          "key": "C",
+          "text": "雖然會犧牲一點睡眠，但能換取更高分數"
+        },
+        {
+          "key": "D",
+          "text": "能同時維持課業表現又不必犧牲睡眠品質"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "both your grades and your sleep 清楚點出兼顧成績與睡眠兩者的好處。",
+      "phraseNote": "ahead of time（提前、預先）；both A and B（A 與 B 兩者兼具）",
+      "tip": "聽到「兩者兼具」的結構時，選項中只強調單方面或說會犧牲其中一邊的都是干擾項。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "worth a try",
+      "sentence": "Switching to unscented soap did wonders for my dry hands, so it is definitely worth a try.",
+      "sentenceZh": "改用無香味的肥皂對我乾燥的雙手效果奇佳，所以絕對值得一試。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/m19.mp3",
+      "prompt": "說話者對無香味肥皂的評價如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "效果平平，只是比一般肥皂稍微溫和一點"
+        },
+        {
+          "key": "B",
+          "text": "價錢雖然偏高，但洗起來香氣非常迷人"
+        },
+        {
+          "key": "C",
+          "text": "非常推薦，因為它大幅改善了雙手乾燥的問題"
+        },
+        {
+          "key": "D",
+          "text": "只適合冬天使用，夏天用起來太過油膩"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "did wonders for（對……產生極佳效果）搭配 definitely worth a try 表達高度推薦。",
+      "phraseNote": "do wonders for（對……有奇效）；worth a try（值得一試）",
+      "tip": "片語「創造奇蹟」在口語裡常指某個方法「效果好得驚人」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "in the long run",
+      "sentence": "Trading sleep for one extra hour of study rarely pays off in the long run.",
+      "sentenceZh": "用睡眠去換多讀一小時的書，從長遠來看很少是划算的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/m20.mp3",
+      "prompt": "說話者想傳達的核心觀點是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "考前只要多熬一小時讀書，成績通常就會大幅進步"
+        },
+        {
+          "key": "B",
+          "text": "犧牲睡眠來換取多一點讀書時間，長遠來看並不划算"
+        },
+        {
+          "key": "C",
+          "text": "每天固定少睡一小時對青少年的健康幾乎沒有影響"
+        },
+        {
+          "key": "D",
+          "text": "長期維持早睡習慣反而會讓讀書時間變得不夠用"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "rarely（很少）具否定意味，搭配 pays off in the long run 表示長期下來並不划算。",
+      "phraseNote": "trade A for B（用 A 交換 B）；in the long run（從長遠來看）",
+      "tip": "否定副詞「很少」常考語意反轉，聽見時要立刻意識到整句其實偏向否定。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "You look really pale. Did you get a sudden stomachache?",
+      "stemZh": "你臉色看起來很蒼白。你突然肚子痛嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I painted the classroom wall light blue.",
+          "zh": "沒有，我把教室牆壁漆成淺藍色了。",
+          "audio": "sail-listening/audio/G1-L21/r01_a.mp3",
+          "trap": "發音混淆陷阱：把 pale（蒼白的）聽成 paint（油漆）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought a fresh sandwich from the shop.",
+          "zh": "對，我從店裡買了一個新鮮三明治。",
+          "audio": "sail-listening/audio/G1-L21/r01_b.mp3",
+          "trap": "答非所問：沒回應是否身體不適。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, I ate way too fast during our short break.",
+          "zh": "對啊，剛剛短暫下課時我吃太快了。",
+          "audio": "sail-listening/audio/G1-L21/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, the clinic closes at nine tonight.",
+          "zh": "當然，診所今晚九點關門。",
+          "audio": "sail-listening/audio/G1-L21/r01_d.mp3",
+          "trap": "話題跳躍：對方還在問症狀原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "sudden stomachache ↔ ate way too fast during our short break",
+      "explanation": "對方關心是不是突然肚子痛，(C) 回答「對啊，剛才下課吃太快了」最符合日常對話。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why do you sound so sleepy during our morning club meeting?",
+      "stemZh": "你在早上的社團會議上怎麼聽起來這麼想睡？",
+      "stemAudio": "sail-listening/audio/G1-L21/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I stayed awake past midnight finishing my science report.",
+          "zh": "我為了趕完自然科報告熬夜過了午夜。",
+          "audio": "sail-listening/audio/G1-L21/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the classroom floor felt pretty slippery.",
+          "zh": "對啊，教室地板摸起來滿滑的。",
+          "audio": "sail-listening/audio/G1-L21/r02_b.mp3",
+          "trap": "近音陷阱：把 sleepy（想睡的）誤聽成 slippery（滑的）。"
+        },
+        {
+          "key": "C",
+          "text": "No, our club usually meets on Friday afternoons.",
+          "zh": "沒有，我們社團通常週五下午開會。",
+          "audio": "sail-listening/audio/G1-L21/r02_c.mp3",
+          "trap": "答非所問：沒回答 Why 的原因。"
+        },
+        {
+          "key": "D",
+          "text": "I will bring extra snacks next time.",
+          "zh": "我下次會多帶一點點心來。",
+          "audio": "sail-listening/audio/G1-L21/r02_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "sound so sleepy ↔ stayed awake past midnight",
+      "explanation": "問句用 Why 問想睡的原因，(A) 說明「熬夜過午夜趕報告」直接合理。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "How long has your dry cough been bothering you?",
+      "stemZh": "你的乾咳困擾你多久了？",
+      "stemAudio": "sail-listening/audio/G1-L21/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I prefer hot black coffee without sugar.",
+          "zh": "我比較喜歡無糖的熱黑咖啡。",
+          "audio": "sail-listening/audio/G1-L21/r03_a.mp3",
+          "trap": "近音陷阱：把 cough（咳嗽）聽成 coffee（咖啡）。"
+        },
+        {
+          "key": "B",
+          "text": "It is about two blocks from the train station.",
+          "zh": "離火車站大概兩個街區。",
+          "audio": "sail-listening/audio/G1-L21/r03_b.mp3",
+          "trap": "疑問詞誤判：把 How long（多久）當成問距離 How far。"
+        },
+        {
+          "key": "C",
+          "text": "No, my brother is not bothering me at all.",
+          "zh": "沒有，我弟弟一點都沒煩我。",
+          "audio": "sail-listening/audio/G1-L21/r03_c.mp3",
+          "trap": "同字陷阱：聽到 bothering 就套回家人打擾。"
+        },
+        {
+          "key": "D",
+          "text": "Since Monday, so I am visiting the clinic after school.",
+          "zh": "從星期一開始，所以我放學後要去看診所。",
+          "audio": "sail-listening/audio/G1-L21/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How long ... bothering you ↔ Since Monday",
+      "explanation": "How long 問持續時間，(D) 用 Since Monday 回答並補充看診計畫最自然。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Is your skin sensitive to this new laundry soap?",
+      "stemZh": "你的皮膚對這款新的洗衣皂會過敏嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, he is a very sensible team leader.",
+          "zh": "是的，他是位非常明智的隊長。",
+          "audio": "sail-listening/audio/G1-L21/r04_a.mp3",
+          "trap": "字形近音陷阱：把 sensitive（敏感的）混成 sensible（明智的）。"
+        },
+        {
+          "key": "B",
+          "text": "A little bit; my arms turn red whenever I use it.",
+          "zh": "有一點喔，我只要一用，手臂就會發紅。",
+          "audio": "sail-listening/audio/G1-L21/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "We ran out of tomato soup yesterday.",
+          "zh": "我們昨天把番茄湯喝光了。",
+          "audio": "sail-listening/audio/G1-L21/r04_c.mp3",
+          "trap": "近音陷阱：把 soap（肥皂）聽成 soup（湯）。"
+        },
+        {
+          "key": "D",
+          "text": "No, the laundry room is on the second floor.",
+          "zh": "不是，洗衣間在二樓。",
+          "audio": "sail-listening/audio/G1-L21/r04_d.mp3",
+          "trap": "答非所問：只抓到 laundry 一字。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "skin sensitive to soap ↔ arms turn red whenever I use it",
+      "explanation": "問皮膚是否對洗衣皂敏感，(B) 具體描述「一用就發紅」回應最精準。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Should I bring a jacket for tonight's outdoor concert?",
+      "stemZh": "今晚的戶外演唱會我該帶件外套嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely, it gets pretty chilly once the sun goes down.",
+          "zh": "一定要，太陽一下山就會變得滿冷的。",
+          "audio": "sail-listening/audio/G1-L21/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I do not eat spicy chili peppers.",
+          "zh": "不了，我不吃辣的辣椒。",
+          "audio": "sail-listening/audio/G1-L21/r05_b.mp3",
+          "trap": "近音陷阱：把天氣冷 chilly 聯想到 chili（辣椒）的干擾語境。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the ticket office opened an hour ago.",
+          "zh": "是的，售票處一小時前開門了。",
+          "audio": "sail-listening/audio/G1-L21/r05_c.mp3",
+          "trap": "答非所問：沒回答要不要帶外套。"
+        },
+        {
+          "key": "D",
+          "text": "I bought this jacket online last winter.",
+          "zh": "這件外套是我去年冬天網購的。",
+          "audio": "sail-listening/audio/G1-L21/r05_d.mp3",
+          "trap": "偏離重點：對方是在徵詢意見。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "bring a jacket ↔ gets pretty chilly once the sun goes down",
+      "explanation": "對方詢問是否該帶外套，(A) 肯定建議並說明「太陽下山會變冷」最恰當。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "My shoulders ache after sitting at my desk all afternoon.",
+      "stemZh": "我整個下午都坐在書桌前，肩膀好痠痛。",
+      "stemAudio": "sail-listening/audio/G1-L21/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Congratulations on getting first place in the race.",
+          "zh": "恭喜你在賽跑中拿到第一名。",
+          "audio": "sail-listening/audio/G1-L21/r06_a.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "B",
+          "text": "I usually keep my desk near the window.",
+          "zh": "我通常把書桌擺在窗戶旁邊。",
+          "audio": "sail-listening/audio/G1-L21/r06_b.mp3",
+          "trap": "同字陷阱：只抓到 desk，沒關心對方的不適。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, she baked a chocolate cake this morning.",
+          "zh": "對啊，她今天早上烤了巧克力蛋糕。",
+          "audio": "sail-listening/audio/G1-L21/r06_c.mp3",
+          "trap": "近音陷阱：把 ache（疼痛）聽成 bake / cake。"
+        },
+        {
+          "key": "D",
+          "text": "Let us take a quick break and stretch for a few minutes.",
+          "zh": "我們先稍微休息一下，拉筋幾分鐘吧。",
+          "audio": "sail-listening/audio/G1-L21/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "shoulders ache ↔ take a quick break and stretch",
+      "explanation": "對方抱怨久坐肩膀痠痛，(D) 提議「休息一下並拉筋」最貼心自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "How are you feeling after taking that first dose of allergy medicine?",
+      "stemZh": "吃了第一劑過敏藥之後，你覺得怎麼樣？",
+      "stemAudio": "sail-listening/audio/G1-L21/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think those shoes look great on you.",
+          "zh": "我覺得那雙鞋穿在你腳上很好看。",
+          "audio": "sail-listening/audio/G1-L21/r07_a.mp3",
+          "trap": "近音陷阱：把 dose（劑量）誤聽成 those（那些）。"
+        },
+        {
+          "key": "B",
+          "text": "The pharmacy is right across from the bank.",
+          "zh": "藥局就在銀行正對面。",
+          "audio": "sail-listening/audio/G1-L21/r07_b.mp3",
+          "trap": "答非所問：沒回答身體感覺。"
+        },
+        {
+          "key": "C",
+          "text": "Much better, though it makes me a little sleepy.",
+          "zh": "好多了，不過讓我有點想睡覺。",
+          "audio": "sail-listening/audio/G1-L21/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I will take the bus to school tomorrow.",
+          "zh": "對，我明天會搭公車上學。",
+          "audio": "sail-listening/audio/G1-L21/r07_d.mp3",
+          "trap": "同字陷阱：只抓到 taking 就聯想到搭公車。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How are you feeling ↔ Much better, though a little sleepy",
+      "explanation": "問服藥後的身體感受，(C) 回覆「好多了但有點想睡」非常道地。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why did Ben cancel his basketball practice this evening?",
+      "stemZh": "Ben 為什麼取消了今晚的籃球練習？",
+      "stemAudio": "sail-listening/audio/G1-L21/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He always wears his lucky jersey on Fridays.",
+          "zh": "他星期五總是穿著他的幸運球衣。",
+          "audio": "sail-listening/audio/G1-L21/r08_a.mp3",
+          "trap": "答非所問：沒說明取消原因。"
+        },
+        {
+          "key": "B",
+          "text": "He still needs a few more days to recover from the flu.",
+          "zh": "他還需要再多幾天才能從流感中康復。",
+          "audio": "sail-listening/audio/G1-L21/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The gym roof was just painted last month.",
+          "zh": "體育館屋頂上個月才剛重新粉刷。",
+          "audio": "sail-listening/audio/G1-L21/r08_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, our team won by six points.",
+          "zh": "對啊，我們隊贏了六分。",
+          "audio": "sail-listening/audio/G1-L21/r08_d.mp3",
+          "trap": "離題：問的是取消練習的原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "cancel practice ↔ needs a few more days to recover from the flu",
+      "explanation": "Why 問取消練習的原因，(B) 說明他還在從流感中康復最合邏輯。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Are you feeling anxious about tomorrow's English speech?",
+      "stemZh": "你對明天的英文演講感到焦慮嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Honestly, yes, so I am practicing deep breaths to stay calm.",
+          "zh": "老實說會欸，所以我正在練習深呼吸讓自己冷靜。",
+          "audio": "sail-listening/audio/G1-L21/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the English classroom is on the third floor.",
+          "zh": "不是，英文教室在三樓。",
+          "audio": "sail-listening/audio/G1-L21/r09_b.mp3",
+          "trap": "答非所問：只抓到 English。"
+        },
+        {
+          "key": "C",
+          "text": "I gave my teacher a thank-you card yesterday.",
+          "zh": "我昨天送了老師一張感謝卡。",
+          "audio": "sail-listening/audio/G1-L21/r09_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the speech contest starts next month.",
+          "zh": "對，演講比賽下個月開始。",
+          "audio": "sail-listening/audio/G1-L21/r09_d.mp3",
+          "trap": "時間矛盾：題幹說的是明天。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "feeling anxious ↔ practicing deep breaths to stay calm",
+      "explanation": "問是否對演講感到焦慮，(A) 坦承會緊張並分享深呼吸放鬆的方法最自然。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Did the school nurse check the wound on your knee?",
+      "stemZh": "學校護理師有檢查你膝蓋上的傷口嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the wind blew really hard this afternoon.",
+          "zh": "對啊，今天下午風吹得超大。",
+          "audio": "sail-listening/audio/G1-L21/r10_a.mp3",
+          "trap": "近音陷阱：把 wound（傷口）誤聽成 wind（風）。"
+        },
+        {
+          "key": "B",
+          "text": "No, I need to buy a new pair of running shoes.",
+          "zh": "沒有，我需要買一雙新的慢跑鞋。",
+          "audio": "sail-listening/audio/G1-L21/r10_b.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can borrow my notebook after lunch.",
+          "zh": "沒問題，你午餐後可以借我的筆記本。",
+          "audio": "sail-listening/audio/G1-L21/r10_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, she cleaned it gently and put on a fresh bandage.",
+          "zh": "有，她輕輕清理乾淨並貼上新的繃帶。",
+          "audio": "sail-listening/audio/G1-L21/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "check the wound ↔ cleaned it gently and put on a fresh bandage",
+      "explanation": "問護理師有沒有檢查膝蓋傷口，(D) 回答「有，她清理並貼了繃帶」最符合情境。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Do you think I should see a dentist for this mild toothache?",
+      "stemZh": "你覺得我這個輕微的牙痛該去看牙醫嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I brushed my coat before leaving the house.",
+          "zh": "我出門前把外套刷乾淨了。",
+          "audio": "sail-listening/audio/G1-L21/r11_a.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "B",
+          "text": "Better safe than sorry; get it checked before it gets painful.",
+          "zh": "安全起見比較好，趁它還沒變劇痛前先檢查一下吧。",
+          "audio": "sail-listening/audio/G1-L21/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the weather feels very mild this morning.",
+          "zh": "對啊，今天早上的天氣非常溫和。",
+          "audio": "sail-listening/audio/G1-L21/r11_c.mp3",
+          "trap": "一詞多義陷阱：把 mild（輕微的）誤解成氣候溫和。"
+        },
+        {
+          "key": "D",
+          "text": "No, I already finished my math homework.",
+          "zh": "還沒，我已經寫完數學作業了。",
+          "audio": "sail-listening/audio/G1-L21/r11_d.mp3",
+          "trap": "語意矛盾且離題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "see a dentist for mild toothache ↔ get it checked before it gets painful",
+      "explanation": "對方詢問輕微牙痛是否要看牙醫，(B) 建議「安全起見，趁還沒變痛前先檢查」最合適。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "How do you handle all the exam pressure before midterms?",
+      "stemZh": "你在期中考前都怎麼處理這麼大的考試壓力？",
+      "stemAudio": "sail-listening/audio/G1-L21/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was my pleasure to help you carry those boxes.",
+          "zh": "幫你搬那些箱子是我的榮幸。",
+          "audio": "sail-listening/audio/G1-L21/r12_a.mp3",
+          "trap": "近音陷阱：把 pressure（壓力）誤聽成 pleasure（榮幸）。"
+        },
+        {
+          "key": "B",
+          "text": "Our midterm schedule will be posted on Monday.",
+          "zh": "我們的期中考程星期一會公佈。",
+          "audio": "sail-listening/audio/G1-L21/r12_b.mp3",
+          "trap": "答非所問：沒說如何減壓。"
+        },
+        {
+          "key": "C",
+          "text": "I go for a short jog after dinner to clear my head.",
+          "zh": "我晚餐後會去短跑一下讓腦袋清醒放鬆。",
+          "audio": "sail-listening/audio/G1-L21/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I pressed the elevator button twice.",
+          "zh": "對，我按了兩次電梯按鈕。",
+          "audio": "sail-listening/audio/G1-L21/r12_d.mp3",
+          "trap": "字根混淆陷阱：聽到 pressure 就聯想到 press（按）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "handle exam pressure ↔ go for a short jog to clear my head",
+      "explanation": "How 問處理考試壓力的方式，(C) 分享「晚餐後慢跑清思緒」最切題。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why did you dry your hair right after the shower?",
+      "stemZh": "你洗完澡怎麼馬上就把頭髮吹乾了？",
+      "stemAudio": "sail-listening/audio/G1-L21/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I do not want to catch a chill before bed.",
+          "zh": "我不想在睡前著涼感冒。",
+          "audio": "sail-listening/audio/G1-L21/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the shower curtain is brand new.",
+          "zh": "因為浴簾是全新的。",
+          "audio": "sail-listening/audio/G1-L21/r13_b.mp3",
+          "trap": "答非所問：只抓到 shower。"
+        },
+        {
+          "key": "C",
+          "text": "No, I rarely visit that barber shop.",
+          "zh": "沒有，我很少去那家理髮店。",
+          "audio": "sail-listening/audio/G1-L21/r13_c.mp3",
+          "trap": "離題：只抓到 hair 聯想到理髮。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I will wash the towels tomorrow morning.",
+          "zh": "對，我明天早上會洗毛巾。",
+          "audio": "sail-listening/audio/G1-L21/r13_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "dry your hair right after shower ↔ do not want to catch a chill",
+      "explanation": "問洗完澡立刻吹頭髮的原因，(A) 說「不想睡前著涼」最合理。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "What happens if you leave your schoolwork until the last minute?",
+      "stemZh": "如果你把課業都拖到最後一刻會怎樣？",
+      "stemAudio": "sail-listening/audio/G1-L21/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My watch is about five minutes fast.",
+          "zh": "我的手錶大概快了五分鐘。",
+          "audio": "sail-listening/audio/G1-L21/r14_a.mp3",
+          "trap": "同字陷阱：聽到 minute 就談手錶時間。"
+        },
+        {
+          "key": "B",
+          "text": "I left my umbrella on the school bus.",
+          "zh": "我把雨傘忘在校車上了。",
+          "audio": "sail-listening/audio/G1-L21/r14_b.mp3",
+          "trap": "同字陷阱：把 leave（拖延擱置）誤當成「遺忘物品」。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, let us meet outside the library at four.",
+          "zh": "好啊，我們四點在圖書館外面見。",
+          "audio": "sail-listening/audio/G1-L21/r14_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Everything piles up fast, and I end up feeling totally stressed.",
+          "zh": "所有事都會迅速堆積，最後我就會覺得壓力爆表。",
+          "audio": "sail-listening/audio/G1-L21/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "leave schoolwork till last minute ↔ piles up fast, feeling totally stressed",
+      "explanation": "問拖延課業的後果，(D) 回答「事情堆起來、壓力很大」完全切題。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Have you tried taking a warm bath to help you sleep better?",
+      "stemZh": "你有試過泡個溫水澡來幫助自己睡得更好嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bus path goes right past the park.",
+          "zh": "有啊，公車路線正好經過公園。",
+          "audio": "sail-listening/audio/G1-L21/r15_a.mp3",
+          "trap": "近音陷阱：把 bath（泡澡）聽成 path（路徑）。"
+        },
+        {
+          "key": "B",
+          "text": "Not yet, though everyone says it is really worth a try.",
+          "zh": "還沒耶，不過大家都說真的很值得一試。",
+          "audio": "sail-listening/audio/G1-L21/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I already turned off the classroom lights.",
+          "zh": "沒有，我已經把教室的燈關掉了。",
+          "audio": "sail-listening/audio/G1-L21/r15_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I usually wake up at six thirty every morning.",
+          "zh": "我平常每天早上六點半起床。",
+          "audio": "sail-listening/audio/G1-L21/r15_d.mp3",
+          "trap": "答非所問：沒回答有沒有試過泡澡。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Have you tried ... ↔ Not yet, though ... worth a try",
+      "explanation": "Have you tried 詢問經驗，(B) 用 Not yet 回答並呼應「大家說值得一試」最自然。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why are you putting your phone in another room tonight?",
+      "stemZh": "你今晚為什麼要把手機放到別的房間？",
+      "stemAudio": "sail-listening/audio/G1-L21/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I bought a new blue phone case yesterday.",
+          "zh": "我昨天買了一個新的藍色手機殼。",
+          "audio": "sail-listening/audio/G1-L21/r16_a.mp3",
+          "trap": "答非所問：只抓到 phone。"
+        },
+        {
+          "key": "B",
+          "text": "Because my room is right next to the kitchen.",
+          "zh": "因為我的房間就在廚房旁邊。",
+          "audio": "sail-listening/audio/G1-L21/r16_b.mp3",
+          "trap": "同字陷阱：只抓到 room，未解釋動機。"
+        },
+        {
+          "key": "C",
+          "text": "So I can put aside messages and keep a regular bedtime.",
+          "zh": "這樣我就能暫時放下訊息，維持規律的就寢時間。",
+          "audio": "sail-listening/audio/G1-L21/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, please call me back after dinner.",
+          "zh": "好的，晚餐後請回電給我。",
+          "audio": "sail-listening/audio/G1-L21/r16_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "putting phone in another room ↔ put aside messages and keep regular bedtime",
+      "explanation": "問把手機放別的房間的原因，(C) 回答「放下訊息、維持規律就寢」最合邏輯。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Do you think skipping sleep for extra review helps your memory?",
+      "stemZh": "你覺得少睡覺來多複習對你的記憶力有幫助嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I remember where I parked my bike.",
+          "zh": "記得啊，我記得我把腳踏車停在哪裡。",
+          "audio": "sail-listening/audio/G1-L21/r17_a.mp3",
+          "trap": "同字衍生陷阱：聽到 memory 就聯想到 remember 停車。"
+        },
+        {
+          "key": "B",
+          "text": "The movie got great reviews online.",
+          "zh": "這部電影在網路上獲得很棒的評價。",
+          "audio": "sail-listening/audio/G1-L21/r17_b.mp3",
+          "trap": "一詞多義陷阱：把 review（複習）誤解成影評。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can borrow my extra eraser.",
+          "zh": "沒問題，你可以借我多出來的橡皮擦。",
+          "audio": "sail-listening/audio/G1-L21/r17_c.mp3",
+          "trap": "同字陷阱：只抓到 extra。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all; losing sleep actually hurts my focus in the long run.",
+          "zh": "一點也不，睡眠不足從長遠來看其實會傷害我的專注力。",
+          "audio": "sail-listening/audio/G1-L21/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "skipping sleep helps memory ↔ Not at all; hurts focus in the long run",
+      "explanation": "詢問少睡多複習是否有助記憶，(D) 明確否定並指出長遠來看反而傷專注力，回應最恰當。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Did the doctor give you any medical advice for your tight chest?",
+      "stemZh": "醫生對你胸口發悶有沒有給你什麼醫療建議？",
+      "stemAudio": "sail-listening/audio/G1-L21/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She told me to rest well and keep an eye on my breathing.",
+          "zh": "她叫我好好休息，並密切留意自己的呼吸狀況。",
+          "audio": "sail-listening/audio/G1-L21/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I kept my old toys inside a wooden chest.",
+          "zh": "有啊，我把舊玩具收在一個木箱裡。",
+          "audio": "sail-listening/audio/G1-L21/r18_b.mp3",
+          "trap": "一詞多義陷阱：把 chest（胸部）誤當成「箱子」。"
+        },
+        {
+          "key": "C",
+          "text": "No, the hospital parking lot was completely full.",
+          "zh": "沒有，醫院停車場完全滿了。",
+          "audio": "sail-listening/audio/G1-L21/r18_c.mp3",
+          "trap": "答非所問：沒回答醫生的建議。"
+        },
+        {
+          "key": "D",
+          "text": "I checked the weather report before coming here.",
+          "zh": "我來這裡之前看過氣象預報了。",
+          "audio": "sail-listening/audio/G1-L21/r18_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "medical advice for tight chest ↔ told me to rest and keep an eye on breathing",
+      "explanation": "問醫生給了什麼醫療建議，(A) 轉述醫囑「多休息並留意呼吸」最準確。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "You have been studying nonstop for three hours. Aren't you exhausted?",
+      "stemZh": "你已經連續讀三個小時沒停了。你不覺得精疲力竭嗎？",
+      "stemAudio": "sail-listening/audio/G1-L21/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bookstore opens at ten every morning.",
+          "zh": "對，書店每天早上十點開門。",
+          "audio": "sail-listening/audio/G1-L21/r19_a.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "B",
+          "text": "You are right; I should take a break before I burn out.",
+          "zh": "你說得對，我應該趁還沒過勞耗盡前先休息一下。",
+          "audio": "sail-listening/audio/G1-L21/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, it only takes three minutes to walk there.",
+          "zh": "不，走路去那裡只需要三分鐘。",
+          "audio": "sail-listening/audio/G1-L21/r19_c.mp3",
+          "trap": "數字干擾陷阱：把 three hours 混成 three minutes。"
+        },
+        {
+          "key": "D",
+          "text": "I forgot to bring my umbrella today.",
+          "zh": "我今天忘了帶雨傘。",
+          "audio": "sail-listening/audio/G1-L21/r19_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "studying nonstop ... exhausted ↔ take a break before I burn out",
+      "explanation": "對方提醒連續讀太久很累，(B) 認同並決定先休息以免過勞最自然。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "How did you manage to finish your project without staying up late?",
+      "stemZh": "你怎麼做到不用熬夜就把專題報告完成了？",
+      "stemAudio": "sail-listening/audio/G1-L21/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I arrived ten minutes late because of heavy rain.",
+          "zh": "因為下大雨，我遲到了十分鐘。",
+          "audio": "sail-listening/audio/G1-L21/r20_a.mp3",
+          "trap": "同字陷阱：把 staying up late（熬夜）混成遲到 late。"
+        },
+        {
+          "key": "B",
+          "text": "The science project won a prize last year.",
+          "zh": "這個科學專題去年得過獎。",
+          "audio": "sail-listening/audio/G1-L21/r20_b.mp3",
+          "trap": "答非所問：沒說明怎麼避免熬夜。"
+        },
+        {
+          "key": "C",
+          "text": "I started a little bit every evening ahead of time.",
+          "zh": "我提前每天晚上都先做一點點。",
+          "audio": "sail-listening/audio/G1-L21/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I really enjoy working with my classmates.",
+          "zh": "對啊，我非常喜歡和同學合作。",
+          "audio": "sail-listening/audio/G1-L21/r20_d.mp3",
+          "trap": "答非所問：不是 yes/no 問句。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "finish without staying up late ↔ started a little bit every evening ahead of time",
+      "explanation": "How 問不用熬夜完成專題的方法，(C) 說明「提前每天做一點」最符合邏輯。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "A sudden stomachache made him leave soccer practice early.",
+      "zh": "一陣突然的肚子痛讓他提早離開足球練習。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd01.mp3",
+      "hint": "主詞是「突然的肚子痛」，注意複合名詞的拼法與過去式 made。",
+      "phraseNote": "sudden stomachache（突然的肚子痛）",
+      "tip": "stomachache 是一個字連寫，中間 ch 發 /k/ 音。"
+    },
+    {
+      "id": "fd02",
+      "text": "Her dry cough lasted for almost a whole week.",
+      "zh": "她的乾咳持續了將近整整一週。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd02.mp3",
+      "hint": "動詞是「持續」的過去式，句尾是「將近整整一週」。",
+      "phraseNote": "a dry cough（乾咳）",
+      "tip": "cough 拼成 c-o-u-g-h；lasted 的 -ed 要發成獨立音節 /ɪd/。"
+    },
+    {
+      "id": "fd03",
+      "text": "Do not stay awake past midnight before an exam.",
+      "zh": "考試前不要熬夜超過午夜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd03.mp3",
+      "hint": "句首為否定祈使句，中間有兩字片語「保持清醒」和時間「午夜」。",
+      "phraseNote": "stay awake（保持清醒；熬夜）",
+      "tip": "past midnight 連唸很快，注意 an exam 連音像 a-nexam。"
+    },
+    {
+      "id": "fd04",
+      "text": "Washing your pillow cover weekly protects sensitive skin.",
+      "zh": "每週清洗枕頭套能保護敏感的皮膚。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd04.mp3",
+      "hint": "動名詞片語當主詞，注意第三人稱單數動詞字尾 s。",
+      "phraseNote": "sensitive skin（敏感肌）",
+      "tip": "protects 尾音 ts 容易被後面 sensitive 的 s 吃掉，要記得補上 s。"
+    },
+    {
+      "id": "fd05",
+      "text": "Bring a light jacket because the classroom gets chilly.",
+      "zh": "帶件薄外套吧，因為教室會變得涼颼颼的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd05.mp3",
+      "hint": "句尾形容詞表示「涼颼颼的」，注意雙寫字母拼法。",
+      "phraseNote": "get chilly（變得涼颼颼的）",
+      "tip": "chilly 是雙 l 結尾加 y，別拼成辣椒 chili。"
+    },
+    {
+      "id": "fd06",
+      "text": "Please visit the clinic if your chest pain continues.",
+      "zh": "如果你的胸痛持續不停，請去診所看診。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd06.mp3",
+      "hint": "前半句是祈使句「請去看診所」，後半句注意第三人稱單數動詞。",
+      "phraseNote": "chest pain（胸痛）",
+      "tip": "clinic 裡是兩個 i（c-l-i-n-i-c），continues 別漏掉字尾 s。"
+    },
+    {
+      "id": "fd07",
+      "text": "Remember to stretch your shoulders after sitting too long.",
+      "zh": "坐太久之後記得伸展一下你的肩膀。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd07.mp3",
+      "hint": "動詞是「伸展拉筋」，shoulders 注意複數 s。",
+      "phraseNote": "stretch your shoulders（伸展肩膀）",
+      "tip": "stretch 開頭三個子音 str-，結尾是 tch。"
+    },
+    {
+      "id": "fd08",
+      "text": "My back started to ache after carrying heavy books.",
+      "zh": "搬完沉重的書之後，我的背開始隱隱作痛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd08.mp3",
+      "hint": "「隱隱作痛」拼法特別，after 後面接動名詞。",
+      "phraseNote": "start to ache（開始隱隱作痛）",
+      "tip": "ache 唸 /ek/，拼作 a-c-h-e；carrying 注意保留 y 加 -ing。"
+    },
+    {
+      "id": "fd09",
+      "text": "A painful toothache kept her from enjoying hot soup.",
+      "zh": "劇烈的牙痛讓她無法好好享用熱湯。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd09.mp3",
+      "hint": "注意「疼痛的」與「牙痛」的拼字，以及 keep ... from + V-ing 結構。",
+      "phraseNote": "keep sb. from + V-ing（讓某人無法做……）",
+      "tip": "kept her 的 h 常弱讀，聽起來像 kep-ter，別漏寫 her。"
+    },
+    {
+      "id": "fd10",
+      "text": "Early medical treatment helps a small wound heal smoothly.",
+      "zh": "及早醫療處置能幫助小傷口順利癒合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd10.mp3",
+      "hint": "句中有「醫療處置」、「傷口」與副詞「順利地」。",
+      "phraseNote": "medical treatment（醫療處置）",
+      "tip": "wound 唸 /wund/，別拼成 wind；smoothly 保留 e 不必變動直接加 ly。"
+    },
+    {
+      "id": "fd11",
+      "text": "Pause for a moment and take a deep breath.",
+      "zh": "暫停片刻，然後深吸一口氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd11.mp3",
+      "hint": "後半句是四字實用片語「深吸一口氣」，名詞字尾沒有 e。",
+      "phraseNote": "take a deep breath（深吸一口氣）",
+      "tip": "take a 連音像 ta-ka；breath（名詞）唸 /brɛθ/，別多寫字尾 e。"
+    },
+    {
+      "id": "fd12",
+      "text": "Always check the label before taking your next dose.",
+      "zh": "服用下一劑藥之前，務必先核對標籤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd12.mp3",
+      "hint": "句尾名詞意思是「一劑／劑量」，before 後面接動名詞。",
+      "phraseNote": "take a dose（服用一劑）",
+      "tip": "next dose 兩個尾首子音連在一起，t 常會唸得很輕。"
+    },
+    {
+      "id": "fd13",
+      "text": "Feeling anxious all week can easily upset your stomach.",
+      "zh": "整週感到焦慮很容易讓你的腸胃不舒服。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd13.mp3",
+      "hint": "主詞是動名詞片語「整週感到焦慮」，動詞 upset 指「使不適」。",
+      "phraseNote": "upset one's stomach（讓腸胃不適）",
+      "tip": "anxious 拼成 a-n-x-i-o-u-s；stomach 結尾是 ch 唸 /k/。"
+    },
+    {
+      "id": "fd14",
+      "text": "Be patient with your body while you recover slowly.",
+      "zh": "在你慢慢康復的過程中，對自己的身體有耐心點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd14.mp3",
+      "hint": "句首祈使句表示「對……有耐心」，後半句動詞是「康復」。",
+      "phraseNote": "be patient with（對……有耐心）",
+      "tip": "patient 這裡當形容詞「有耐心的」，注意 recover 拼法。"
+    },
+    {
+      "id": "fd15",
+      "text": "Heavy exam pressure harms both physical and emotional health.",
+      "zh": "沉重的考試壓力會同時傷害生理與情緒健康。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd15.mp3",
+      "hint": "注意並列結構 both A and B，以及「生理的」和「情緒的」兩個形容詞。",
+      "phraseNote": "physical and emotional health（身心健康）",
+      "tip": "pressure 雙 s；physical 裡的 ph 發 /f/ 音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Dry your wet hair quickly so you avoid chills.",
+      "zh": "趕快把濕頭髮吹乾，好避免著涼發冷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd16.mp3",
+      "hint": "注意副詞「快速地」與句尾複數名詞 chills。",
+      "phraseNote": "avoid chills（避免著涼）",
+      "tip": "quickly 中間有 c 和 k，別漏掉；chills 注意字尾 s。"
+    },
+    {
+      "id": "fd17",
+      "text": "Eating lunch in a rush often causes mild stomachaches.",
+      "zh": "匆匆忙忙吃午餐常會引起輕微的肚子痛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd17.mp3",
+      "hint": "句中有三字片語「匆忙地」，動詞注意第三人稱單數 s。",
+      "phraseNote": "in a rush（匆忙地）",
+      "tip": "in a rush 連唸很快；causes 的 -es 唸 /ɪz/，stomachaches 為複數。"
+    },
+    {
+      "id": "fd18",
+      "text": "Take short breaks during exam week to avoid burning out.",
+      "zh": "段考週安排短暫休息，以免精疲力竭。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd18.mp3",
+      "hint": "句尾動詞片語表示「過勞耗盡」，注意 avoid 後面加動名詞。",
+      "phraseNote": "burn out（精疲力竭；過勞）",
+      "tip": "breaks 複數加 s；burning out 連音像 bur-nin-gout。"
+    },
+    {
+      "id": "fd19",
+      "text": "Try to put aside your worries and rest tonight.",
+      "zh": "試著把煩惱暫時放下，今晚好好休息吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L21/fd19.mp3",
+      "hint": "句中有兩字片語「暫時放下」，worries 注意複數去 y 加 ies。",
+      "phraseNote": "put aside（暫時放下）",
+      "tip": "put aside 連唸像 pu-taside；worries 是複數名詞。"
+    },
+    {
+      "id": "fd20",
+      "text": "Regular sleep protects your memory in the long run.",
+      "zh": "從長遠來看，規律的睡眠能保護你的記憶力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L21/fd20.mp3",
+      "hint": "句尾是四字核心片語「從長遠來看」，動詞注意單數 s。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "Regular 重音在第一音節；in the long run 四個單字連唸節奏緊湊。"
+    }
+  ]
+}

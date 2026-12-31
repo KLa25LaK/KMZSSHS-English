@@ -1,0 +1,3098 @@
+{
+  "id": "G1-L23",
+  "num": 23,
+  "label": "第 23 回：毛小孩不是衝動禮物：領養幼犬與飼主責任的深思",
+  "enTitle": "More Than Cute: What Responsible Pet Adoption Truly Means",
+  "relatedReading": "對應高一閱讀第 23 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "puppy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "幼犬；小狗",
+      "colloc": "adopt a puppy（領養一隻幼犬）",
+      "ex": "Raising a young puppy takes patience, time, and steady care.",
+      "exZh": "飼養一隻年幼的小狗需要耐心、時間與穩定的照顧。",
+      "audioW": "sail-listening/audio/G1-L23/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "creature",
+      "type": "word",
+      "pos": "n.",
+      "zh": "生物；動物",
+      "colloc": "a living creature（有生命的生物）",
+      "ex": "A dog is a living creature, not a holiday toy.",
+      "exZh": "狗是有生命的生物，而不是節日玩具。",
+      "audioW": "sail-listening/audio/G1-L23/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "owner",
+      "type": "word",
+      "pos": "n.",
+      "zh": "飼主；主人",
+      "colloc": "a responsible owner（負責任的飼主）",
+      "ex": "Every pet owner should learn basic dog training early.",
+      "exZh": "每位寵物飼主都應該及早學習基本的狗狗訓練。",
+      "audioW": "sail-listening/audio/G1-L23/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "collar",
+      "type": "word",
+      "pos": "n.",
+      "zh": "項圈；衣領",
+      "colloc": "a dog collar（狗項圈）",
+      "ex": "Please check that the collar fits loosely around his neck.",
+      "exZh": "請確認項圈戴在牠脖子上時保持適度寬鬆。",
+      "audioW": "sail-listening/audio/G1-L23/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "responsible",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "負責任的；可靠的",
+      "colloc": "make a responsible choice（做出負責任的選擇）",
+      "ex": "Responsible families research pet care before visiting a shelter.",
+      "exZh": "負責任的家庭在造訪收容所前會先研究寵物照護。",
+      "audioW": "sail-listening/audio/G1-L23/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "responsibility",
+      "type": "word",
+      "pos": "n.",
+      "zh": "責任；職責",
+      "colloc": "a lifelong responsibility（一輩子的責任）",
+      "ex": "Bringing an animal home is a serious lifelong responsibility.",
+      "exZh": "把動物帶回家是一項嚴肅且一輩子的責任。",
+      "audioW": "sail-listening/audio/G1-L23/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "promise",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "承諾；答應",
+      "colloc": "make a promise（許下承諾）",
+      "ex": "Adoption is a promise to care through good and hard years.",
+      "exZh": "領養是一份無論順境逆境都要照顧牠的承諾。",
+      "audioW": "sail-listening/audio/G1-L23/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "trust",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "信任；信賴",
+      "colloc": "earn a dog's trust（贏得狗的信任）",
+      "ex": "Shy rescue dogs often need weeks to trust new people.",
+      "exZh": "害羞的救援犬通常需要好幾週才能信任新主人。",
+      "audioW": "sail-listening/audio/G1-L23/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "patient",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有耐心的",
+      "colloc": "stay calm and patient（保持冷靜與耐心）",
+      "ex": "Try to stay patient when your puppy makes a mess.",
+      "exZh": "當你的幼犬把家裡弄亂時，試著保持耐心。",
+      "audioW": "sail-listening/audio/G1-L23/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "clinic",
+      "type": "word",
+      "pos": "n.",
+      "zh": "診所；診療所",
+      "colloc": "an animal clinic（動物診所）",
+      "ex": "We took our new puppy to the clinic for shots.",
+      "exZh": "我們帶新領養的幼犬去診所打預防針。",
+      "audioW": "sail-listening/audio/G1-L23/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "assistant",
+      "type": "word",
+      "pos": "n.",
+      "zh": "助手；助理",
+      "colloc": "a vet assistant（獸醫助理）",
+      "ex": "The friendly assistant weighed the puppy and checked its collar.",
+      "exZh": "親切的助理替幼犬量體重，並檢查了牠的項圈。",
+      "audioW": "sail-listening/audio/G1-L23/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "educate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "教育；教導",
+      "colloc": "educate future owners（教育未來的飼主）",
+      "ex": "Animal shelters work hard to educate families before adoption.",
+      "exZh": "動物收容所努力在領養前先教導各個家庭。",
+      "audioW": "sail-listening/audio/G1-L23/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "naughty",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "頑皮的；淘氣的",
+      "colloc": "a naughty puppy（頑皮的小狗）",
+      "ex": "The naughty puppy hid my clean sneakers under the couch.",
+      "exZh": "那隻頑皮的小狗把我乾淨的球鞋藏到沙發底下。",
+      "audioW": "sail-listening/audio/G1-L23/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "chewing",
+      "type": "word",
+      "pos": "n.",
+      "zh": "啃咬；咀嚼",
+      "colloc": "heavy chewing（用力啃咬）",
+      "ex": "Safe rubber toys help stop puppies from chewing chair legs.",
+      "exZh": "安全的橡膠玩具能防止幼犬啃咬椅腳。",
+      "audioW": "sail-listening/audio/G1-L23/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "constant",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "持續的；不斷的",
+      "colloc": "constant attention（持續的關注）",
+      "ex": "Very young puppies require constant care during their first months.",
+      "exZh": "年紀還小的幼犬在頭幾個月需要持續的照顧。",
+      "audioW": "sail-listening/audio/G1-L23/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "motion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "動作；移動",
+      "colloc": "quick motion（快速的移動）",
+      "ex": "The energetic dog stays in motion from sunrise until bedtime.",
+      "exZh": "這隻精力充沛的狗從日出到睡前都動個不停。",
+      "audioW": "sail-listening/audio/G1-L23/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden noise（突然的聲響）",
+      "ex": "A sudden clap of thunder scared the puppy into hiding.",
+      "exZh": "一聲突如其來的雷聲把小狗嚇得躲了起來。",
+      "audioW": "sail-listening/audio/G1-L23/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "dash",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "猛衝；衝刺",
+      "colloc": "make a dash for（朝……猛衝）",
+      "ex": "Keep the front gate closed so the puppy cannot dash outside.",
+      "exZh": "請把大門關好，以免幼犬猛衝到馬路上。",
+      "audioW": "sail-listening/audio/G1-L23/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "remain",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保持；留下",
+      "colloc": "remain calm（保持冷靜）",
+      "ex": "Many grown dogs remain playful well into their senior years.",
+      "exZh": "許多成犬直到高齡階段依然保持愛玩的個性。",
+      "audioW": "sail-listening/audio/G1-L23/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "wild",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "野生的；狂野的",
+      "colloc": "wild animals（野生動物）",
+      "ex": "Dogs still share some sharp senses with their wild relatives.",
+      "exZh": "狗至今仍與牠們的野生近親保有某些敏銳的感官。",
+      "audioW": "sail-listening/audio/G1-L23/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "wolf",
+      "type": "word",
+      "pos": "n.",
+      "zh": "狼；野狼",
+      "colloc": "a pack of wolves（一群野狼）",
+      "ex": "Scientists say modern pet dogs evolved from ancient wild wolves.",
+      "exZh": "科學家指出，現代寵物犬是由古代野狼演化而來的。",
+      "audioW": "sail-listening/audio/G1-L23/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "soft",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "柔軟的；溫和的",
+      "colloc": "a soft voice（溫和的聲音）",
+      "ex": "Use a soft voice when calling a nervous shelter dog.",
+      "exZh": "呼喚緊張的收容所狗狗時，請用溫和的聲音。",
+      "audioW": "sail-listening/audio/G1-L23/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "tiny",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極小的；微小的",
+      "colloc": "a tiny paw（小小的腳掌）",
+      "ex": "That tiny puppy will grow much larger within one year.",
+      "exZh": "那隻小小的幼犬一年內就會長大許多。",
+      "audioW": "sail-listening/audio/G1-L23/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "pleasant",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "愉快的；友善的",
+      "colloc": "a pleasant walk（愉快的散步）",
+      "ex": "Morning walks become pleasant once a dog learns leash manners.",
+      "exZh": "一旦狗狗學會牽繩禮儀，晨間散步就會變得很愉快。",
+      "audioW": "sail-listening/audio/G1-L23/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "smooth",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "順利的；光滑的",
+      "colloc": "a smooth transition（順利的過渡）",
+      "ex": "A steady daily routine makes the puppy's first week smooth.",
+      "exZh": "穩定的日常作息能讓幼犬的第一週過得很順利。",
+      "audioW": "sail-listening/audio/G1-L23/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "rush",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "倉促行事；趕緊",
+      "colloc": "in a rush（匆忙之中）",
+      "ex": "Never choose a family pet in a holiday rush.",
+      "exZh": "千萬別在節日匆忙之中隨便挑選家庭寵物。",
+      "audioW": "sail-listening/audio/G1-L23/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "return",
+      "type": "word",
+      "pos": "v.",
+      "zh": "退回；歸還；返回",
+      "colloc": "return a pet to a shelter（把寵物退回收容所）",
+      "ex": "Sadly, some unprepared buyers return their puppies after two months.",
+      "exZh": "遺憾的是，有些沒做好準備的買家兩個月後就把幼犬退回。",
+      "audioW": "sail-listening/audio/G1-L23/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "excitement",
+      "type": "word",
+      "pos": "n.",
+      "zh": "興奮；激動",
+      "colloc": "initial excitement（最初的興奮）",
+      "ex": "Real care starts after the first week of excitement passes.",
+      "exZh": "真正的照護是在第一週的興奮感過去後才開始。",
+      "audioW": "sail-listening/audio/G1-L23/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "fade",
+      "type": "word",
+      "pos": "v.",
+      "zh": "逐漸消失；褪色",
+      "colloc": "slowly fade（慢慢消退）",
+      "ex": "Never let your love for a pet fade with age.",
+      "exZh": "千萬不要讓對寵物的愛隨著牠年老而漸漸消退。",
+      "audioW": "sail-listening/audio/G1-L23/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "passing",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "短暫的；一時的",
+      "colloc": "a passing trend（一時的潮流）",
+      "ex": "Adopting a dog must never be just a passing interest.",
+      "exZh": "領養一隻狗絕不能只是一時興起的興趣。",
+      "audioW": "sail-listening/audio/G1-L23/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "stage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "階段；時期",
+      "colloc": "the puppy stage（幼犬階段）",
+      "ex": "The cute puppy stage lasts only a few short months.",
+      "exZh": "可愛的幼犬階段只會持續短短幾個月。",
+      "audioW": "sail-listening/audio/G1-L23/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "burden",
+      "type": "word",
+      "pos": "n.",
+      "zh": "負擔；重擔",
+      "colloc": "a financial burden（經濟負擔）",
+      "ex": "Unexpected vet bills can feel like a burden without savings.",
+      "exZh": "沒有儲蓄的話，突如其來的獸醫費用可能會成為負擔。",
+      "audioW": "sail-listening/audio/G1-L23/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "cruel",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "殘忍的；殘酷的",
+      "colloc": "cruel treatment（殘忍的對待）",
+      "ex": "Leaving a loyal dog on the street is truly cruel.",
+      "exZh": "把忠心的狗遺棄在街頭實在太殘忍了。",
+      "audioW": "sail-listening/audio/G1-L23/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "population",
+      "type": "word",
+      "pos": "n.",
+      "zh": "族群；總數；人口",
+      "colloc": "the stray dog population（流浪犬族群）",
+      "ex": "Responsible adoption helps reduce the city's stray dog population.",
+      "exZh": "負責任的領養有助於減少城市的流浪犬數量。",
+      "audioW": "sail-listening/audio/G1-L23/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "measure",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "衡量；測量；措施",
+      "colloc": "measure daily food（量好每日飼料量）",
+      "ex": "The vet showed us how to measure the puppy's meals.",
+      "exZh": "獸醫教我們如何精準衡量幼犬每餐的份量。",
+      "audioW": "sail-listening/audio/G1-L23/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "rush into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "倉促投入；貿然決定",
+      "colloc": "rush into adoption（倉促決定領養）",
+      "ex": "Please do not rush into adopting a pet on impulse.",
+      "exZh": "請不要因為一時衝動就倉促領養寵物。",
+      "audioW": "sail-listening/audio/G1-L23/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "be responsible for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……負責",
+      "colloc": "be responsible for daily care（負責日常照護）",
+      "ex": "Every family member should be responsible for walking the dog.",
+      "exZh": "家中每位成員都應該共同分擔遛狗的責任。",
+      "audioW": "sail-listening/audio/G1-L23/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "keep a promise",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "信守承諾",
+      "colloc": "keep a promise to a pet（信守對寵物的承諾）",
+      "ex": "Good owners keep their promise even when life gets busy.",
+      "exZh": "好飼主就算生活忙碌，也會信守當初的承諾。",
+      "audioW": "sail-listening/audio/G1-L23/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "in constant motion",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "不停活動；動個不停",
+      "colloc": "stay in constant motion（一直動個不停）",
+      "ex": "Healthy puppies seem to be in constant motion all morning.",
+      "exZh": "健康的幼犬整個早上似乎都在動個不停。",
+      "audioW": "sail-listening/audio/G1-L23/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "be related to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……有關；有親緣關係",
+      "colloc": "be closely related to wolves（與狼有近親關係）",
+      "ex": "Even tiny house dogs are closely related to wild wolves.",
+      "exZh": "就連體型極小的家犬也與野狼有密切的親緣關係。",
+      "audioW": "sail-listening/audio/G1-L23/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "fade away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "逐漸消退；慢慢消失",
+      "colloc": "excitement fades away（興奮感逐漸消退）",
+      "ex": "Care must stay strong long after the novelty fades away.",
+      "exZh": "在新鮮感慢慢消退很久之後，照顧仍必須堅定如初。",
+      "audioW": "sail-listening/audio/G1-L23/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "a passing craze",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一時的熱潮",
+      "colloc": "not a passing craze（不只是三分鐘熱度）",
+      "ex": "Caring for a living animal is never a passing craze.",
+      "exZh": "照顧一條生命絕不是一時流行的熱潮。",
+      "audioW": "sail-listening/audio/G1-L23/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take under one's wing",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "照料；收留並保護",
+      "colloc": "take a stray under one's wing（收留並照顧流浪狗）",
+      "ex": "My aunt took a frightened stray puppy under her wing.",
+      "exZh": "我阿姨收留並細心照顧了一隻受驚的流浪幼犬。",
+      "audioW": "sail-listening/audio/G1-L23/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "grow tired of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……感到厭倦",
+      "colloc": "grow tired of chores（對雜務感到厭煩）",
+      "ex": "Some owners sadly grow tired of cleaning up every day.",
+      "exZh": "有些飼主遺憾地開始對每天清理環境感到厭煩。",
+      "audioW": "sail-listening/audio/G1-L23/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "be patient with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……有耐心",
+      "colloc": "be patient with training（對訓練保持耐心）",
+      "ex": "You must be patient with a puppy learning house rules.",
+      "exZh": "幼犬在學習家規時，你必須對牠保持耐心。",
+      "audioW": "sail-listening/audio/G1-L23/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "take measures",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "採取措施",
+      "colloc": "take safety measures（採取安全措施）",
+      "ex": "We took simple measures to hide loose wires at home.",
+      "exZh": "我們採取了簡單的措施，把家裡鬆散的電線收好。",
+      "audioW": "sail-listening/audio/G1-L23/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "build trust",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "建立信任",
+      "colloc": "build trust slowly（慢慢建立信任）",
+      "ex": "Gentle voices and regular meals help build trust with dogs.",
+      "exZh": "溫和的聲音和定時餵食有助於與狗狗建立信任。",
+      "audioW": "sail-listening/audio/G1-L23/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "a heavy burden",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "沉重的負擔",
+      "colloc": "feel like a heavy burden（感覺像沉重負擔）",
+      "ex": "Without a clear plan, pet care becomes a heavy burden.",
+      "exZh": "如果沒有清楚的規劃，照顧寵物會變成沉重的負擔。",
+      "audioW": "sail-listening/audio/G1-L23/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "bring back",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "把……退回；帶回",
+      "colloc": "bring a dog back（把狗退回）",
+      "ex": "It breaks our hearts when people bring adopted dogs back.",
+      "exZh": "當人們把領養的狗退回來時，我們都感到非常心碎。",
+      "audioW": "sail-listening/audio/G1-L23/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "think twice",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "三思而後行",
+      "colloc": "think twice before buying（購買前三思）",
+      "ex": "Everyone should think twice before giving a puppy as a gift.",
+      "exZh": "在把幼犬當作禮物送人之前，每個人都應該三思。",
+      "audioW": "sail-listening/audio/G1-L23/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L23/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Please think twice before you rush into adopting a tiny puppy.",
+      "zh": "在你倉促領養一隻小小幼犬之前，請務必三思。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c01.mp3",
+      "tokens": [
+        "Please ",
+        {
+          "blank": "think"
+        },
+        " ",
+        {
+          "blank": "twice"
+        },
+        " before you ",
+        {
+          "blank": "rush"
+        },
+        " into adopting a ",
+        {
+          "blank": "tiny"
+        },
+        " ",
+        {
+          "blank": "puppy"
+        },
+        "."
+      ],
+      "choices": [
+        "poppy",
+        "think",
+        "rush",
+        "push",
+        "thank",
+        "twice",
+        "tidy",
+        "tiny",
+        "puppy"
+      ],
+      "phraseNote": "think twice（三思）；rush into（倉促投入）",
+      "tip": "留意 think 與 thank、tiny 與 tidy 的母音與子音差異，聽清楚整個片語搭配。"
+    },
+    {
+      "id": "c02",
+      "text": "A living creature is a serious promise, not a passing craze.",
+      "zh": "有生命的生物是一份嚴肅的承諾，而不是一時的熱潮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c02.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "living"
+        },
+        " ",
+        {
+          "blank": "creature"
+        },
+        " is a serious ",
+        {
+          "blank": "promise"
+        },
+        ", not a ",
+        {
+          "blank": "passing"
+        },
+        " ",
+        {
+          "blank": "craze"
+        },
+        "."
+      ],
+      "choices": [
+        "leaving",
+        "craze",
+        "practice",
+        "crazy",
+        "passing",
+        "feature",
+        "promise",
+        "living",
+        "creature"
+      ],
+      "phraseNote": "a living creature（有生命的生物）；a passing craze（一時的熱潮）",
+      "tip": "注意 living（短母音 i）與 leaving（長母音 ee）以及 craze 結尾的 z 音。"
+    },
+    {
+      "id": "c03",
+      "text": "Every responsible owner must keep a promise to care daily.",
+      "zh": "每位負責任的飼主都必須信守每天照顧寵物的承諾。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c03.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "responsible"
+        },
+        " ",
+        {
+          "blank": "owner"
+        },
+        " must ",
+        {
+          "blank": "keep"
+        },
+        " a ",
+        {
+          "blank": "promise"
+        },
+        " to ",
+        {
+          "blank": "care"
+        },
+        " daily."
+      ],
+      "choices": [
+        "carry",
+        "response",
+        "care",
+        "honor",
+        "promise",
+        "deep",
+        "keep",
+        "responsible",
+        "owner"
+      ],
+      "phraseNote": "keep a promise（信守承諾）；responsible owner（負責任的飼主）",
+      "tip": "owner 開頭母音接近 /oʊ/，容易和 honor 混淆；聽重音與前後文判斷。"
+    },
+    {
+      "id": "c04",
+      "text": "The friendly assistant at the clinic checked the dog's soft collar.",
+      "zh": "診所裡親切的助理檢查了狗狗柔軟的項圈。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c04.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "friendly"
+        },
+        " ",
+        {
+          "blank": "assistant"
+        },
+        " at the ",
+        {
+          "blank": "clinic"
+        },
+        " checked the dog's ",
+        {
+          "blank": "soft"
+        },
+        " ",
+        {
+          "blank": "collar"
+        },
+        "."
+      ],
+      "choices": [
+        "sort",
+        "collar",
+        "clinic",
+        "assistant",
+        "friendly",
+        "clean",
+        "soft",
+        "assist",
+        "color"
+      ],
+      "phraseNote": "animal clinic（動物診所）；vet assistant（獸醫助理）",
+      "tip": "collar（項圈）和 color（顏色）在美式發音非常接近，務必結合語境區分！"
+    },
+    {
+      "id": "c05",
+      "text": "Young puppies often stay in constant motion and love chewing shoes.",
+      "zh": "年幼的小狗常常動個不停，而且很喜歡啃咬鞋子。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c05.mp3",
+      "tokens": [
+        "Young ",
+        {
+          "blank": "puppies"
+        },
+        " often stay in ",
+        {
+          "blank": "constant"
+        },
+        " ",
+        {
+          "blank": "motion"
+        },
+        " and love ",
+        {
+          "blank": "chewing"
+        },
+        " ",
+        {
+          "blank": "shoes"
+        },
+        "."
+      ],
+      "choices": [
+        "constant",
+        "choosing",
+        "shoes",
+        "puppies",
+        "chewing",
+        "shows",
+        "contest",
+        "mention",
+        "motion"
+      ],
+      "phraseNote": "in constant motion（動個不停）；chewing（啃咬）",
+      "tip": "注意 constant 與 contest 的字尾音節，以及 motion 和 mention 的母音差別。"
+    },
+    {
+      "id": "c06",
+      "text": "Try to remain patient when your naughty dog makes a sudden dash.",
+      "zh": "當你頑皮的狗狗突然猛衝出去時，試著保持耐心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c06.mp3",
+      "tokens": [
+        "Try to ",
+        {
+          "blank": "remain"
+        },
+        " ",
+        {
+          "blank": "patient"
+        },
+        " when your ",
+        {
+          "blank": "naughty"
+        },
+        " dog makes a ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "dash"
+        },
+        "."
+      ],
+      "choices": [
+        "dash",
+        "sudden",
+        "dish",
+        "parent",
+        "remind",
+        "naughty",
+        "remain",
+        "patient",
+        "noisy"
+      ],
+      "phraseNote": "remain patient（保持耐心）；make a sudden dash（突然猛衝）",
+      "tip": "remain（保持）與 remind（提醒）只差尾音，dash 與 dish 則差在母音 /æ/ 與 /ɪ/。"
+    },
+    {
+      "id": "c07",
+      "text": "Shelters educate new families so the first week stays calm and smooth.",
+      "zh": "收容所會先教導新家庭，好讓第一週保持平靜且順利。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c07.mp3",
+      "tokens": [
+        "Shelters ",
+        {
+          "blank": "educate"
+        },
+        " new ",
+        {
+          "blank": "families"
+        },
+        " so the first ",
+        {
+          "blank": "week"
+        },
+        " stays ",
+        {
+          "blank": "calm"
+        },
+        " and ",
+        {
+          "blank": "smooth"
+        },
+        "."
+      ],
+      "choices": [
+        "educate",
+        "smart",
+        "families",
+        "calm",
+        "week",
+        "education",
+        "weak",
+        "come",
+        "smooth"
+      ],
+      "phraseNote": "educate families（教導家庭）；smooth transition（順利過渡）",
+      "tip": "week（週）與 weak（虛弱）同音異字，要靠 first week 的語意來選字。"
+    },
+    {
+      "id": "c08",
+      "text": "Even gentle house dogs are closely related to wild wolves.",
+      "zh": "即使是溫馴的家犬，也與野狼有密切的親緣關係。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c08.mp3",
+      "tokens": [
+        "Even ",
+        {
+          "blank": "gentle"
+        },
+        " house dogs are ",
+        {
+          "blank": "closely"
+        },
+        " ",
+        {
+          "blank": "related"
+        },
+        " to ",
+        {
+          "blank": "wild"
+        },
+        " ",
+        {
+          "blank": "wolves"
+        },
+        "."
+      ],
+      "choices": [
+        "wolves",
+        "clearly",
+        "wild",
+        "closely",
+        "related",
+        "general",
+        "wide",
+        "gentle",
+        "relax"
+      ],
+      "phraseNote": "be closely related to（與……關係密切）",
+      "tip": "注意 wolves 是 wolf 的複數形，f 改成 ves，結尾發 /vz/ 音。"
+    },
+    {
+      "id": "c09",
+      "text": "Use a soft voice to build trust with a shy dog.",
+      "zh": "用溫和的聲音來和害羞的狗狗建立信任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c09.mp3",
+      "tokens": [
+        "Use a ",
+        {
+          "blank": "soft"
+        },
+        " ",
+        {
+          "blank": "voice"
+        },
+        " to ",
+        {
+          "blank": "build"
+        },
+        " ",
+        {
+          "blank": "trust"
+        },
+        " with a shy ",
+        {
+          "blank": "dog"
+        },
+        "."
+      ],
+      "choices": [
+        "soft",
+        "trust",
+        "choice",
+        "built",
+        "voice",
+        "truth",
+        "build",
+        "safe",
+        "dog"
+      ],
+      "phraseNote": "build trust（建立信任）；a soft voice（溫和的聲音）",
+      "tip": "build 與 built 尾音 d/t 連讀時容易模糊，不定詞 to 後面要選原形 build。"
+    },
+    {
+      "id": "c10",
+      "text": "After the first excitement fades away, real responsibility truly begins.",
+      "zh": "在最初的興奮感逐漸消退之後，真正的責任才正式開始。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c10.mp3",
+      "tokens": [
+        "After the first ",
+        {
+          "blank": "excitement"
+        },
+        " ",
+        {
+          "blank": "fades"
+        },
+        " ",
+        {
+          "blank": "away"
+        },
+        ", real ",
+        {
+          "blank": "responsibility"
+        },
+        " truly ",
+        {
+          "blank": "begins"
+        },
+        "."
+      ],
+      "choices": [
+        "brings",
+        "excited",
+        "away",
+        "excitement",
+        "fades",
+        "responsibility",
+        "always",
+        "faces",
+        "begins"
+      ],
+      "phraseNote": "fade away（逐漸消退）；initial excitement（最初的興奮）",
+      "tip": "fades away 連音像 fade-zaway，注意第三人稱單數 s 尾音。"
+    },
+    {
+      "id": "c11",
+      "text": "It is cruel to bring a loyal dog back after the cute stage ends.",
+      "zh": "在可愛階段結束後就把忠心的狗退回是非常殘忍的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c11.mp3",
+      "tokens": [
+        "It is ",
+        {
+          "blank": "cruel"
+        },
+        " to ",
+        {
+          "blank": "bring"
+        },
+        " a loyal dog ",
+        {
+          "blank": "back"
+        },
+        " after the cute ",
+        {
+          "blank": "stage"
+        },
+        " ",
+        {
+          "blank": "ends"
+        },
+        "."
+      ],
+      "choices": [
+        "bring",
+        "cool",
+        "stage",
+        "cruel",
+        "pack",
+        "ends",
+        "stay",
+        "break",
+        "back"
+      ],
+      "phraseNote": "bring ... back（把……退回）；the cute stage（可愛的階段）",
+      "tip": "cruel 有兩個音節 /ˈkruːəl/，別聽成單音節的 cool。"
+    },
+    {
+      "id": "c12",
+      "text": "We took simple measures to keep loose wires away from chewing teeth.",
+      "zh": "我們採取了簡單的措施，讓鬆散的電線遠離愛啃咬的牙齒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c12.mp3",
+      "tokens": [
+        "We ",
+        {
+          "blank": "took"
+        },
+        " simple ",
+        {
+          "blank": "measures"
+        },
+        " to keep ",
+        {
+          "blank": "loose"
+        },
+        " wires away from ",
+        {
+          "blank": "chewing"
+        },
+        " ",
+        {
+          "blank": "teeth"
+        },
+        "."
+      ],
+      "choices": [
+        "chewing",
+        "treasures",
+        "measures",
+        "talk",
+        "teach",
+        "loose",
+        "teeth",
+        "took",
+        "lose"
+      ],
+      "phraseNote": "take measures（採取措施）",
+      "tip": "loose（鬆散的，/s/）與 lose（失去，/z/）發音不同，這裡修飾名詞 wires 選 loose。"
+    },
+    {
+      "id": "c13",
+      "text": "My aunt took a lonely stray puppy under her warm wing.",
+      "zh": "我阿姨收留並細心照顧了一隻孤單的流浪幼犬。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c13.mp3",
+      "tokens": [
+        "My aunt ",
+        {
+          "blank": "took"
+        },
+        " a ",
+        {
+          "blank": "lonely"
+        },
+        " stray ",
+        {
+          "blank": "puppy"
+        },
+        " under her ",
+        {
+          "blank": "warm"
+        },
+        " ",
+        {
+          "blank": "wing"
+        },
+        "."
+      ],
+      "choices": [
+        "wing",
+        "lonely",
+        "lovely",
+        "stay",
+        "puppy",
+        "warm",
+        "took",
+        "warn",
+        "wind"
+      ],
+      "phraseNote": "take ... under one's wing（收留並照料某人或動物）",
+      "tip": "wing 結尾為鼻音 /ŋ/，與 wind（風）結尾的 /nd/ 不同，仔細分辨尾音。"
+    },
+    {
+      "id": "c14",
+      "text": "Some people sadly grow tired of daily walks and cleaning.",
+      "zh": "有些人遺憾地開始對每天的散步和清理感到厭煩。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c14.mp3",
+      "tokens": [
+        "Some ",
+        {
+          "blank": "people"
+        },
+        " sadly ",
+        {
+          "blank": "grow"
+        },
+        " ",
+        {
+          "blank": "tired"
+        },
+        " of daily ",
+        {
+          "blank": "walks"
+        },
+        " and ",
+        {
+          "blank": "cleaning"
+        },
+        "."
+      ],
+      "choices": [
+        "cleaning",
+        "tired",
+        "works",
+        "grow",
+        "glow",
+        "tried",
+        "clearing",
+        "people",
+        "walks"
+      ],
+      "phraseNote": "grow tired of（對……感到厭倦）",
+      "tip": "tired（疲倦的）和 tried（嘗試過）字母順序容易看錯，聽音節數就能區分。"
+    },
+    {
+      "id": "c15",
+      "text": "Without saving money, vet bills can quickly become a heavy burden.",
+      "zh": "如果沒有存錢，獸醫帳單很快就會變成沉重的負擔。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c15.mp3",
+      "tokens": [
+        "Without ",
+        {
+          "blank": "saving"
+        },
+        " money, vet ",
+        {
+          "blank": "bills"
+        },
+        " can quickly ",
+        {
+          "blank": "become"
+        },
+        " a ",
+        {
+          "blank": "heavy"
+        },
+        " ",
+        {
+          "blank": "burden"
+        },
+        "."
+      ],
+      "choices": [
+        "become",
+        "bills",
+        "bells",
+        "serving",
+        "button",
+        "begin",
+        "saving",
+        "heavy",
+        "burden"
+      ],
+      "phraseNote": "a heavy burden（沉重的負擔）",
+      "tip": "burden 重音在第一音節 /ˈbɜːrdən/，注意別和 button 混淆。"
+    },
+    {
+      "id": "c16",
+      "text": "Morning walks feel pleasant when owners are patient with training.",
+      "zh": "當飼主對訓練保持耐心時，早晨散步就會變得很愉快。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c16.mp3",
+      "tokens": [
+        "Morning ",
+        {
+          "blank": "walks"
+        },
+        " feel ",
+        {
+          "blank": "pleasant"
+        },
+        " when ",
+        {
+          "blank": "owners"
+        },
+        " are ",
+        {
+          "blank": "patient"
+        },
+        " with ",
+        {
+          "blank": "training"
+        },
+        "."
+      ],
+      "choices": [
+        "others",
+        "walks",
+        "patient",
+        "present",
+        "training",
+        "pleasant",
+        "owners",
+        "traveling",
+        "parent"
+      ],
+      "phraseNote": "be patient with（對……有耐心）；pleasant walk（愉快的散步）",
+      "tip": "pleasant（愉快的）與 present（禮物／現在）只差一個子音 l/r，要靠語境聽準。"
+    },
+    {
+      "id": "c17",
+      "text": "Good shelters help lower the city's stray dog population every year.",
+      "zh": "好的收容所每年都能協助降低城市的流浪犬總數。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c17.mp3",
+      "tokens": [
+        "Good ",
+        {
+          "blank": "shelters"
+        },
+        " help ",
+        {
+          "blank": "lower"
+        },
+        " the city's ",
+        {
+          "blank": "stray"
+        },
+        " dog ",
+        {
+          "blank": "population"
+        },
+        " every ",
+        {
+          "blank": "year"
+        },
+        "."
+      ],
+      "choices": [
+        "shelters",
+        "population",
+        "ear",
+        "slower",
+        "year",
+        "stray",
+        "pollution",
+        "lower",
+        "stay"
+      ],
+      "phraseNote": "stray dog population（流浪犬族群數量）",
+      "tip": "population（族群／人口）與 pollution（汙染）音節數與重音位置不同，仔細聽 pop-u-LA-tion。"
+    },
+    {
+      "id": "c18",
+      "text": "The vet showed us how to measure the right amount of food.",
+      "zh": "獸醫教我們如何量出正確份量的飼料。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c18.mp3",
+      "tokens": [
+        "The vet ",
+        {
+          "blank": "showed"
+        },
+        " us how to ",
+        {
+          "blank": "measure"
+        },
+        " the ",
+        {
+          "blank": "right"
+        },
+        " ",
+        {
+          "blank": "amount"
+        },
+        " of ",
+        {
+          "blank": "food"
+        },
+        "."
+      ],
+      "choices": [
+        "foot",
+        "amount",
+        "write",
+        "right",
+        "message",
+        "shout",
+        "showed",
+        "food",
+        "measure"
+      ],
+      "phraseNote": "measure the right amount（量出正確的份量）",
+      "tip": "showed 結尾 d 音與 us 連讀像 show-dus；food 結尾是 /d/ 不是 foot 的 /t/。"
+    },
+    {
+      "id": "c19",
+      "text": "Do not buy a dog in a rush just for a holiday surprise gift.",
+      "zh": "千萬別只為了節日驚喜禮物就倉促買一隻狗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/c19.mp3",
+      "tokens": [
+        "Do not ",
+        {
+          "blank": "buy"
+        },
+        " a dog in a ",
+        {
+          "blank": "rush"
+        },
+        " just for a ",
+        {
+          "blank": "holiday"
+        },
+        " ",
+        {
+          "blank": "surprise"
+        },
+        " ",
+        {
+          "blank": "gift"
+        },
+        "."
+      ],
+      "choices": [
+        "gift",
+        "supply",
+        "brush",
+        "by",
+        "holiday",
+        "surprise",
+        "buy",
+        "lift",
+        "rush"
+      ],
+      "phraseNote": "in a rush（匆忙地）；holiday surprise（節日驚喜）",
+      "tip": "rush（匆忙）開頭沒有 b 音，與 brush 區分；buy 和 by 同音，依助動詞 Do not 後接動詞原形判斷。"
+    },
+    {
+      "id": "c20",
+      "text": "Each family member should be responsible for feeding and walking the pet.",
+      "zh": "家中每位成員都應該共同負責餵食和遛寵物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/c20.mp3",
+      "tokens": [
+        "Each ",
+        {
+          "blank": "family"
+        },
+        " member should be ",
+        {
+          "blank": "responsible"
+        },
+        " for ",
+        {
+          "blank": "feeding"
+        },
+        " and ",
+        {
+          "blank": "walking"
+        },
+        " the ",
+        {
+          "blank": "pet"
+        },
+        "."
+      ],
+      "choices": [
+        "responsible",
+        "feeling",
+        "response",
+        "family",
+        "pet",
+        "walking",
+        "feeding",
+        "working",
+        "pat"
+      ],
+      "phraseNote": "be responsible for（對……負責）",
+      "tip": "feeding（餵食）與 feeling（感覺）只差中間的 d/l 音，walking 與 working 母音也不同。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "rush into",
+      "sentence": "I know those puppies at the shelter look adorable, but we shouldn't rush into bringing one home tonight.",
+      "sentenceZh": "我知道收容所裡那些幼犬看起來超可愛，但我們不該今晚就倉促帶一隻回家。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m01.mp3",
+      "prompt": "聽完這句話，說話者對領養幼犬抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為收容所的幼犬不夠健康，因此決定改去別處看看"
+        },
+        {
+          "key": "B",
+          "text": "雖然覺得幼犬很可愛，但主張先冷靜思考而非當場衝動領養"
+        },
+        {
+          "key": "C",
+          "text": "打算今晚先把幼犬帶回家試養幾天，之後再做決定"
+        },
+        {
+          "key": "D",
+          "text": "認為自己完全沒有能力養狗，決定從此放棄領養念頭"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "先承認可愛，再用 but 轉折說 shouldn't rush into（不該倉促投入），表示希望審慎評估再決定。",
+      "phraseNote": "rush into + V-ing（倉促投入某事）",
+      "tip": "聽力裡遇到 I know ..., but ... 結構時，真正的立場一定在 but 後面！"
+    },
+    {
+      "id": "m02",
+      "targetWord": "a passing craze",
+      "sentence": "Caring for a dog isn't a passing craze; it means showing up for walks even on rainy mornings.",
+      "sentenceZh": "照顧一隻狗不是一時的熱潮，它代表就算下雨的早晨也要出門遛狗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m02.mp3",
+      "prompt": "說話者舉「下雨天早晨遛狗」的例子，主要是想強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "狗非常喜歡在雨中奔跑，飼主應該多帶牠們淋雨運動"
+        },
+        {
+          "key": "B",
+          "text": "如果天氣不好，飼主可以偶爾取消散步讓狗在家休息"
+        },
+        {
+          "key": "C",
+          "text": "現在流行養狗的人太多，導致公園在早晨變得十分擁擠"
+        },
+        {
+          "key": "D",
+          "text": "養狗需要長久且穩定的付出，不能只憑一時的新鮮感"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "isn't a passing craze（不是一時熱潮）搭配 even on rainy mornings，強調的是長期不間斷的承諾。",
+      "phraseNote": "a passing craze（一時的熱潮／三分鐘熱度）",
+      "tip": "留意 isn't 否定語氣和分號後面的具體舉例，用來定義真正的責任。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "be patient with",
+      "sentence": "Don't get angry at the puppy for chewing your slipper—you just have to be patient with his training.",
+      "sentenceZh": "別為了小狗啃你的拖鞋而生氣——你只需要對牠的訓練保持耐心就好。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m03.mp3",
+      "prompt": "說話者正在給對方什麼樣的建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "面對幼犬的搗蛋行為應該放寬心，耐心地慢慢教導牠"
+        },
+        {
+          "key": "B",
+          "text": "應該立刻把拖鞋全部收起來，並且嚴厲處罰幼犬以示警告"
+        },
+        {
+          "key": "C",
+          "text": "認為這隻幼犬太難管教，建議直接送去專業訓練學校"
+        },
+        {
+          "key": "D",
+          "text": "覺得咬壞拖鞋是很嚴重的問題，應該帶去診所檢查牙齒"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Don't get angry 加上 be patient with his training，清楚表達「別生氣、要有耐心引導」的勸告。",
+      "phraseNote": "be patient with（對……有耐心）",
+      "tip": "注意句首的祈使句否定 Don't 與後段的 just have to，抓出說話者的溫和建議。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "fade away",
+      "sentence": "Once the holiday excitement fades away, many families realize they don't have enough time for a pet.",
+      "sentenceZh": "一旦節日的興奮感逐漸消退，許多家庭才發現自己沒有足夠的時間照顧寵物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m04.mp3",
+      "prompt": "根據說話者的說法，為什麼許多家庭在節日後會遇到養寵物的困難？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為節日期間動物診所大多休息，難以安排健康檢查"
+        },
+        {
+          "key": "B",
+          "text": "因為寵物在節日結束後變得比較不親人，難以相處"
+        },
+        {
+          "key": "C",
+          "text": "因為當初只憑一時興奮決定，熱度退去後才發現時間不夠"
+        },
+        {
+          "key": "D",
+          "text": "因為節日過後飼料和日用品的價格大幅上漲，超出預算"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "excitement fades away（興奮感消退）後才 realize they don't have enough time，點出衝動決定的後果。",
+      "phraseNote": "fade away（逐漸消退）",
+      "tip": "抓出關鍵連接詞 Once（一旦……），前後呈現「時間推移後的現實落差」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "in constant motion",
+      "sentence": "My cousin's new puppy is in constant motion, so someone always has to watch him in the yard.",
+      "sentenceZh": "我表哥的新幼犬一直動個不停，所以在院子裡總是得有人看著牠。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m05.mp3",
+      "prompt": "說話者提到這隻幼犬的行為，主要是想說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "幼犬精力非常旺盛，需要家人隨時在旁看顧以策安全"
+        },
+        {
+          "key": "B",
+          "text": "幼犬因為剛到新環境太過緊張，才會不停在院子裡發抖"
+        },
+        {
+          "key": "C",
+          "text": "表哥家的院子空間太狹窄，導致幼犬完全無法好好休息"
+        },
+        {
+          "key": "D",
+          "text": "幼犬最近生病了，需要有人全天候盯著牠按時吃藥"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "in constant motion 意為「不停活動、精力充沛」，因此後句說 always has to watch him（總要看著牠）。",
+      "phraseNote": "in constant motion（不停活動）",
+      "tip": "聽到因果連接詞 so，後面就是這項特質帶來的實際照護需求。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "a heavy burden",
+      "sentence": "We really want a dog, yet without a steady budget, vet visits could quickly turn into a heavy burden.",
+      "sentenceZh": "我們真的很想養狗，但如果沒有穩定的預算，看獸醫的開銷很快就會變成沉重的負擔。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m06.mp3",
+      "prompt": "說話者目前對養狗這件事的態度最接近下列何者？",
+      "options": [
+        {
+          "key": "A",
+          "text": "已經存夠了所有醫療費用，正準備這週末去領養"
+        },
+        {
+          "key": "B",
+          "text": "認為只要狗狗平時很健康，就完全不需要編列看診預算"
+        },
+        {
+          "key": "C",
+          "text": "雖然內心很渴望養狗，但擔心醫療花費會造成經濟壓力"
+        },
+        {
+          "key": "D",
+          "text": "打算先向朋友借錢買狗，等以後有空再慢慢規劃開銷"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "really want 接 yet 轉折，提到 without a steady budget ... heavy burden，顯示理性考量經濟負擔。",
+      "phraseNote": "a heavy burden（沉重的負擔）",
+      "tip": "注意轉折詞 yet 的功能等同於 but，後面的顧慮才是說話者猶豫的主因。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "take under one's wing",
+      "sentence": "Instead of ignoring the shivering stray outside our school, our teacher took the little dog under her wing.",
+      "sentenceZh": "老師沒有對校門外發抖的流浪狗視而不見，而是收留並細心照顧那隻小狗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m07.mp3",
+      "prompt": "根據這句話，老師對那隻流浪狗做了什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "請警衛立刻把狗趕離校門口，以免影響學生放學安全"
+        },
+        {
+          "key": "B",
+          "text": "拍下小狗的照片傳到網路上，但沒有親自靠近或幫忙"
+        },
+        {
+          "key": "C",
+          "text": "只給了小狗一點食物，接著就讓牠自己跑回巷子裡"
+        },
+        {
+          "key": "D",
+          "text": "主動伸出援手，親自收留並保護照顧那隻受寒的小狗"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Instead of ignoring（沒有忽視），而是 took ... under her wing（納入羽翼下照料保護），代表熱心收留照顧。",
+      "phraseNote": "take ... under one's wing（照料；收留並保護）",
+      "tip": "Instead of 後面接的是「沒做的事」，逗號後面才是真正發生的行動。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "build trust",
+      "sentence": "Don't reach out too quickly—if you speak in a soft voice, you'll build trust with the rescue dog much faster.",
+      "sentenceZh": "別太快伸手過去——如果你用溫和的聲音說話，你會更快和這隻救援犬建立信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m08.mp3",
+      "prompt": "說話者建議對方如何與這隻救援犬互動？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻大方擁抱狗狗，讓牠感受到滿滿的熱情與善意"
+        },
+        {
+          "key": "B",
+          "text": "先放慢動作並輕聲細語，讓狗狗逐漸卸下心防並信任自己"
+        },
+        {
+          "key": "C",
+          "text": "用響亮清楚的口令指揮狗狗坐下，立刻展現主人的威嚴"
+        },
+        {
+          "key": "D",
+          "text": "先完全不要和狗狗說話，等過了幾個月再開始互動"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Don't reach out too quickly 加上 soft voice、build trust，強調動作放緩、溫柔溝通。",
+      "phraseNote": "build trust（建立信任）；a soft voice（溫和的聲音）",
+      "tip": "抓住條件句 if you speak in a soft voice，對應「輕聲細語、建立信任」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "bring back",
+      "sentence": "It really upsets the clinic staff whenever owners bring a healthy dog back just because it grew too big.",
+      "sentenceZh": "每當飼主只因為狗長得太大就把健康的狗退回時，診所人員真的都非常難過。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m09.mp3",
+      "prompt": "說話者對這些退回狗狗的飼主抱持什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "理解大狗確實很難照顧，認為退回其實是不得已的好方法"
+        },
+        {
+          "key": "B",
+          "text": "認為診所人員應該事先把狗養大一點，才不會讓飼主失望"
+        },
+        {
+          "key": "C",
+          "text": "覺得大型犬應該只留在鄉下生活，不適合任何城市家庭"
+        },
+        {
+          "key": "D",
+          "text": "對僅因體型變大就輕易棄養退回的做法感到不滿與痛心"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "really upsets（讓人非常難過生氣）搭配 just because it grew too big（只因為長太大），明顯流露批評與心痛。",
+      "phraseNote": "bring ... back（把……退回）",
+      "tip": "注意副詞 just because 往往帶有「理由太薄弱、令人難以接受」的批判語氣。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "be related to",
+      "sentence": "Even though your little dog sleeps on a silk pillow, he is still closely related to wild wolves.",
+      "sentenceZh": "雖然你的小狗睡在絲質枕頭上，牠依然與野狼有密切的親緣關係。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m10.mp3",
+      "prompt": "說話者想透過這句話提醒聽者什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "再嬌小受寵的家犬，骨子裡仍保有源自野生祖先的天性"
+        },
+        {
+          "key": "B",
+          "text": "應該避免讓小型犬睡在太軟的枕頭上，以免影響脊椎發育"
+        },
+        {
+          "key": "C",
+          "text": "家犬的祖先其實性格溫順，和現代野狼已經毫無關聯"
+        },
+        {
+          "key": "D",
+          "text": "應該多帶小型犬去山林裡接觸野狼，才能激發牠的活力"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Even though 形成反差：外表嬌貴睡絲枕，本質上仍 closely related to wild wolves（與野狼近親）。",
+      "phraseNote": "be closely related to（與……有密切關聯）",
+      "tip": "Even though 帶出讓步條件，主要論點落在主句 he is still closely related to..."
+    },
+    {
+      "id": "m11",
+      "targetWord": "educate",
+      "sentence": "Before approving any adoption, our committee holds a short talk to educate families about daily pet care.",
+      "sentenceZh": "在核准任何領養申請之前，我們的委員會會舉辦一場簡短講座，教導家庭日常的寵物照護知識。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m11.mp3",
+      "prompt": "這個委員會舉辦講座的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "向領養家庭推銷高價的寵物用品與高級飼料品牌"
+        },
+        {
+          "key": "B",
+          "text": "在領養前先充實家庭的照護觀念，確保他們做好準備"
+        },
+        {
+          "key": "C",
+          "text": "測試申請者是否具備專業獸醫執照，否則拒絕領養"
+        },
+        {
+          "key": "D",
+          "text": "藉機籌募收容所的擴建經費，並招募新的志工加入"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Before approving any adoption（核准領養前）先 educate families about daily pet care，就是為了做好行前教育。",
+      "phraseNote": "educate sb about sth（教導某人關於某事）",
+      "tip": "聽清楚時間介系詞 Before，了解這項措施發生在「核准領養之前」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "grow tired of",
+      "sentence": "If you think you might grow tired of cleaning up hair every single day, wait before adopting a dog.",
+      "sentenceZh": "如果你覺得自己可能會對每天清理狗毛感到厭煩，領養前請先等等。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m12.mp3",
+      "prompt": "說話者給對方的核心提醒是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議挑選完全不會掉毛的玩具狗，以省去打掃麻煩"
+        },
+        {
+          "key": "B",
+          "text": "只要請家人幫忙掃地，就算討厭清理狗毛也能立刻養狗"
+        },
+        {
+          "key": "C",
+          "text": "若沒把握能承受日復一日的清潔雜務，就別急著領養"
+        },
+        {
+          "key": "D",
+          "text": "狗毛其實很容易清理，不必為此推遲領養的計畫"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "grow tired of（對……感到厭倦）搭配 wait before adopting，提醒對方先誠實評估自己能否耐煩。",
+      "phraseNote": "grow tired of + V-ing（對做某事感到厭倦）",
+      "tip": "抓住條件句 If ... wait before adopting，就是「先暫緩、別急著養」的務實建議。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "take measures",
+      "sentence": "Before bringing our puppy home, we took measures to lock the gate and put all electric cords out of reach.",
+      "sentenceZh": "把幼犬帶回家之前，我們採取了措施，把大門鎖好並把所有電線收到牠碰不到的地方。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m13.mp3",
+      "prompt": "說話者一家人為什麼要先做這些準備？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為家裡即將重新裝潢，必須暫時清空客廳所有物品"
+        },
+        {
+          "key": "B",
+          "text": "為了避免鄰居的小孩跑進院子裡隨便觸摸電器設備"
+        },
+        {
+          "key": "C",
+          "text": "為了預防好奇愛咬東西的幼犬發生走失或觸電等危險"
+        },
+        {
+          "key": "D",
+          "text": "因為收容所要求每個家庭都必須把電線全部拆除才給領養"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "lock the gate（防止衝出門）與 put electric cords out of reach（避免啃咬電線）都是為了保護幼犬安全。",
+      "phraseNote": "take measures to V（採取措施去做……）",
+      "tip": "結合前面學過的 dash（猛衝）與 chewing（啃咬），就能秒懂鎖門和收電線的安全考量。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "responsible",
+      "sentence": "A truly responsible owner plans for vacations in advance instead of leaving the dog alone for days.",
+      "sentenceZh": "真正負責任的飼主會提前規劃假期安排，而不是把狗單獨留在家裡好幾天。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m14.mp3",
+      "prompt": "說話者認為負責任的飼主在出遠門前應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提早安排好狗狗的照顧方式，絕不讓牠獨自在家多日"
+        },
+        {
+          "key": "B",
+          "text": "從養狗那天起就徹底取消所有旅遊計畫，永遠不出門"
+        },
+        {
+          "key": "C",
+          "text": "只要在家多放幾碗水和飼料，讓狗獨處幾天就沒問題"
+        },
+        {
+          "key": "D",
+          "text": "出遊當天再臨時把狗交給鄰居，不必事先溝通或規劃"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "plans for vacations in advance（提前規劃）對比 instead of leaving the dog alone，立場明確。",
+      "phraseNote": "in advance（提前）；instead of（而不是）",
+      "tip": "聽到 instead of 就知道後面是「不該做的負面行為」，前面才是正面示範。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "smooth",
+      "sentence": "Keeping meals and walks on a fixed schedule helped make our rescue dog's first month super smooth.",
+      "sentenceZh": "讓吃飯和散步維持固定時間表，幫助我們家救援犬的第一個月過得非常順利。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m15.mp3",
+      "prompt": "說話者分享這個經驗，主要是想說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "救援犬其實不需要任何訓練，只要隨意放養就能適應"
+        },
+        {
+          "key": "B",
+          "text": "第一個月應該盡量每天變換散步時間，才能給狗狗新鮮感"
+        },
+        {
+          "key": "C",
+          "text": "這隻救援犬剛來時完全不挑食，因此省下不少飼料費"
+        },
+        {
+          "key": "D",
+          "text": "建立規律的生活作息能幫助新領養的狗狗順利適應環境"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "fixed schedule（固定時間表）帶來 first month super smooth（第一個月非常順利），強調規律的重要性。",
+      "phraseNote": "a fixed schedule（固定作息表）；make ... smooth（使……順利）",
+      "tip": "注意主詞動名詞片語 Keeping meals and walks on a fixed schedule 是達成 smooth 的關鍵原因。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "cruel",
+      "sentence": "Giving a puppy as a surprise gift to someone who never asked for one can end up being cruel to the animal.",
+      "sentenceZh": "把幼犬當作驚喜禮物送給從沒要求養狗的人，最後可能會對動物造成殘忍的傷害。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m16.mp3",
+      "prompt": "說話者為什麼反對把幼犬當作驚喜禮物送人？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為幼犬在包裝盒裡太久容易睡著，會破壞驚喜氣氛"
+        },
+        {
+          "key": "B",
+          "text": "因為對方可能沒意願或沒準備好照顧，最終受苦的是動物"
+        },
+        {
+          "key": "C",
+          "text": "因為幼犬的領養費用太高，送禮者容易超出原本預算"
+        },
+        {
+          "key": "D",
+          "text": "因為法律明文規定不能把任何動物送給親朋好友飼養"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "someone who never asked for one（對方沒要求要養）加上 end up being cruel to the animal，說明未經同意送寵物會害了動物。",
+      "phraseNote": "end up + V-ing（最後落得……的下場）",
+      "tip": "聽懂關係子句 who never asked for one，就知道問題出在收禮者未必有意願或能力照顧。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "population",
+      "sentence": "When more people adopt instead of buying on impulse, we slowly reduce the city's stray population.",
+      "sentenceZh": "當更多人選擇領養而不是衝動購買時，我們就能慢慢減少城市的流浪動物數量。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m17.mp3",
+      "prompt": "說話者認為下列哪種做法有助於改善流浪動物問題？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鼓勵大眾以理性領養代替衝動購買，逐步降低流浪族群數量"
+        },
+        {
+          "key": "B",
+          "text": "禁止市民在寵物店購買任何飼料，藉此減少飼養意願"
+        },
+        {
+          "key": "C",
+          "text": "將市區所有的流浪動物全部集中送到外縣市野放"
+        },
+        {
+          "key": "D",
+          "text": "提高領養手續費，讓只有少數家庭能夠飼養寵物"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "adopt instead of buying on impulse（以領養代替衝動購買）能 reduce the city's stray population。",
+      "phraseNote": "on impulse（一時衝動）；stray population（流浪動物族群）",
+      "tip": "留意動詞 reduce（減少）搭配 stray population，呈現正向的因果關係。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "measure",
+      "sentence": "The clinic assistant warned me to measure each meal carefully because overfeeding harms a growing puppy.",
+      "sentenceZh": "診所助理提醒我要仔細量好每一餐的份量，因為餵食過量會傷害正在成長的幼犬。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m18.mp3",
+      "prompt": "診所助理給說話者這項提醒的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為這款幼犬飼料非常昂貴，少餵一點比較省錢"
+        },
+        {
+          "key": "B",
+          "text": "因為幼犬的胃口通常不好，必須強迫牠每餐吃光"
+        },
+        {
+          "key": "C",
+          "text": "因為幼犬只適合吃鮮食，不應該吃任何市售乾飼料"
+        },
+        {
+          "key": "D",
+          "text": "因為吃太多對發育中的幼犬有害，需要精準控制食量"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "warned me to measure each meal carefully 加上 because overfeeding harms a growing puppy，原因非常直接。",
+      "phraseNote": "overfeed（餵食過量）；measure carefully（仔細量取）",
+      "tip": "聽到連接詞 because，後面立刻點出「過度餵食有害健康」的核心理由。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "keep a promise",
+      "sentence": "Adopting a pet means keeping your promise even when the puppy turns into a slow, gray-haired senior dog.",
+      "sentenceZh": "領養寵物代表信守你的承諾，就算那隻幼犬長成行動緩慢、滿頭白毛的高齡老犬也是如此。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/m19.mp3",
+      "prompt": "說話者主要想傳達什麼樣的飼養理念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高齡老犬比幼犬更難訓練，因此建議只領養年輕的狗"
+        },
+        {
+          "key": "B",
+          "text": "等到狗狗長出白毛、行動變慢時，就應該交給專業安養院"
+        },
+        {
+          "key": "C",
+          "text": "領養是一輩子的責任，不論狗狗年幼可愛或年老遲緩都要不離不棄"
+        },
+        {
+          "key": "D",
+          "text": "狗狗變老後不需要再出門散步，只要待在家裡休息即可"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "keeping your promise even when ... gray-haired senior dog，強調從幼犬到老犬一輩子的不離不棄。",
+      "phraseNote": "keep one's promise（信守承諾）；senior dog（高齡犬）",
+      "tip": "抓住 even when（即使在……的時候）帶出的終老照護情境。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "think twice",
+      "sentence": "My brother thought twice after reading a column about yearly vet costs, and he decided to save up first.",
+      "sentenceZh": "我哥哥讀了一篇關於每年獸醫花費的專欄後三思了一番，決定先存點錢再說。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/m20.mp3",
+      "prompt": "聽完這句話，說話者的哥哥最後做了什麼決定？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得專欄內容太過誇張，決定明天就去領養一隻幼犬"
+        },
+        {
+          "key": "B",
+          "text": "意識到養狗的年度醫療開銷不小，決定先儲蓄做好財務準備"
+        },
+        {
+          "key": "C",
+          "text": "因為害怕自己不會寫專欄文章，決定放棄研究寵物資料"
+        },
+        {
+          "key": "D",
+          "text": "決定把原本存來旅遊的錢全數捐給當地的動物診所"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "thought twice（三思）搭配 decided to save up first（決定先存錢），展現理性延後、先做準備的態度。",
+      "phraseNote": "think twice（三思）；save up（存錢）",
+      "tip": "留意時態與順序：先讀專欄（after reading）→ 三思（thought twice）→ 決定先存錢（decided to save up first）。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Are you really going to buy a puppy as a surprise birthday gift for Leo?",
+      "stemZh": "你真的打算買一隻幼犬當作 Leo 的驚喜生日禮物嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, his birthday party starts at six this Saturday.",
+          "zh": "對啊，他的生日派對這週六六點開始。",
+          "audio": "sail-listening/audio/G1-L23/r01_a.mp3",
+          "trap": "答非所問：只抓到 birthday，沒回應是否買幼犬當禮物。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already wrapped the gift box with blue paper.",
+          "zh": "沒有，我已經用藍紙把禮盒包好了。",
+          "audio": "sail-listening/audio/G1-L23/r01_b.mp3",
+          "trap": "文意矛盾：說 No 卻說已經包好禮物，且未切題。"
+        },
+        {
+          "key": "C",
+          "text": "No, I thought twice—he should choose a pet himself when he's ready.",
+          "zh": "沒有，我三思過了——等他準備好時應該由他自己挑選寵物。",
+          "audio": "sail-listening/audio/G1-L23/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, puppies usually like playing in the park.",
+          "zh": "當然，幼犬通常很喜歡在公園玩。",
+          "audio": "sail-listening/audio/G1-L23/r01_d.mp3",
+          "trap": "文意無關：只附和幼犬習性，未正面回答決定。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "buy a puppy as a surprise gift（買幼犬當驚喜）↔ thought twice, choose himself when ready（三思後決定等他準備好再自己選）",
+      "explanation": "題幹問是否真的要買幼犬當驚喜，(C) 表示「三思後打消念頭，讓他準備好再自己決定」，最自然合理。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did the shelter ask our whole family to come in for a talk first?",
+      "stemZh": "收容所為什麼要我們全家先去聽一場說明會？",
+      "stemAudio": "sail-listening/audio/G1-L23/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They want to educate everyone about daily pet care before adoption.",
+          "zh": "他們想在領養前先教導每個人日常的寵物照護知識。",
+          "audio": "sail-listening/audio/G1-L23/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, my whole family enjoys talking together at dinner.",
+          "zh": "對啊，我們全家很喜歡晚餐時一起聊天。",
+          "audio": "sail-listening/audio/G1-L23/r02_b.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且把 talk 誤當閒聊。"
+        },
+        {
+          "key": "C",
+          "text": "Because the shelter closes at five on weekdays.",
+          "zh": "因為收容所平日五點關門。",
+          "audio": "sail-listening/audio/G1-L23/r02_c.mp3",
+          "trap": "答非所問：營業時間不能解釋為何要全家聽說明。"
+        },
+        {
+          "key": "D",
+          "text": "We walked past the animal clinic on our way home.",
+          "zh": "我們回家的路上經過了動物診所。",
+          "audio": "sail-listening/audio/G1-L23/r02_d.mp3",
+          "trap": "文意無關：未回答原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why ... ask family to come for a talk（為何要請全家聽說明）↔ educate everyone about daily pet care（教導日常照護）",
+      "explanation": "回答 Why 問句要說明目的，(A) 指出收容所想先進行領養前照護教育，完全呼應題意。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Do you think we should rush into adopting the first cute puppy we see?",
+      "stemZh": "你覺得我們應該倉促領養我們看到的第一隻可愛幼犬嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we should rush to catch the last bus home.",
+          "zh": "對，我們得趕緊去搭最後一班公車回家。",
+          "audio": "sail-listening/audio/G1-L23/r03_a.mp3",
+          "trap": "一詞多義陷阱：把 rush into（倉促決定）當成趕公車！"
+        },
+        {
+          "key": "B",
+          "text": "No, I haven't seen that movie yet.",
+          "zh": "沒有，我還沒看過那部電影。",
+          "audio": "sail-listening/audio/G1-L23/r03_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, the puppy is wearing a bright red collar.",
+          "zh": "當然，那隻小狗戴著一條亮紅色的項圈。",
+          "audio": "sail-listening/audio/G1-L23/r03_c.mp3",
+          "trap": "答非所問：只描述外表，未回應是否該倉促領養。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely not—we need to check our schedule and budget first.",
+          "zh": "絕對不要——我們得先確認自己的作息和預算。",
+          "audio": "sail-listening/audio/G1-L23/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "rush into adopting（倉促領養）↔ Definitely not, check schedule and budget first（絕不倉促，先確認作息與預算）",
+      "explanation": "題幹問應不應該倉促領養，(D) 明確反對並提出先確認時間與預算，回應最切題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How do I stop my naughty puppy from chewing on my backpack straps?",
+      "stemZh": "我要怎麼阻止我那隻頑皮的小狗啃我的背包背帶？",
+      "stemAudio": "sail-listening/audio/G1-L23/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He weighs about four kilograms right now.",
+          "zh": "牠現在大約四公斤重。",
+          "audio": "sail-listening/audio/G1-L23/r04_a.mp3",
+          "trap": "答非所問：回答體重而非解決辦法。"
+        },
+        {
+          "key": "B",
+          "text": "Give him a safe rubber toy whenever he starts chewing.",
+          "zh": "每當牠開始啃咬時，就給牠一個安全的橡膠玩具。",
+          "audio": "sail-listening/audio/G1-L23/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I bought this backpack at the mall last Sunday.",
+          "zh": "我上週日在購物中心買了這個背包。",
+          "audio": "sail-listening/audio/G1-L23/r04_c.mp3",
+          "trap": "同字陷阱：聽到 backpack 就聊購買地點。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, my puppy is very quiet in the morning.",
+          "zh": "對，我的小狗早上非常安靜。",
+          "audio": "sail-listening/audio/G1-L23/r04_d.mp3",
+          "trap": "How 問句不能用 Yes 回答，且文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How do I stop ... from chewing（如何阻止啃咬）↔ Give him a safe rubber toy（提供安全橡膠玩具轉移注意力）",
+      "explanation": "How 問句詢問具體解決方法，(B) 建議用安全橡膠玩具取代背包背帶，實用又自然。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Who will be responsible for walking the dog before school every morning?",
+      "stemZh": "每天早上上學前誰要負責遛狗？",
+      "stemAudio": "sail-listening/audio/G1-L23/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The school bus usually arrives at seven fifteen.",
+          "zh": "校車通常七點十五分到。",
+          "audio": "sail-listening/audio/G1-L23/r05_a.mp3",
+          "trap": "答非所問：只抓到 school 與 morning。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, he is a very friendly golden puppy.",
+          "zh": "對，牠是一隻非常友善的金色幼犬。",
+          "audio": "sail-listening/audio/G1-L23/r05_b.mp3",
+          "trap": "Who 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "We walked to the library after class yesterday.",
+          "zh": "我們昨天放學後走路去圖書館。",
+          "audio": "sail-listening/audio/G1-L23/r05_c.mp3",
+          "trap": "同字陷阱：聽到 walking 聯想到自己走路去圖書館。"
+        },
+        {
+          "key": "D",
+          "text": "My sister and I promised to take turns every weekday.",
+          "zh": "我姊姊和我答應平日每天輪流負責。",
+          "audio": "sail-listening/audio/G1-L23/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Who will be responsible for walking（誰負責遛狗）↔ My sister and I promised to take turns（我和姊姊答應輪流）",
+      "explanation": "Who 問句必須回答負責人，(D) 說明由姊姊和自己輪流負責，正確回應。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why is that rescue dog hiding behind the sofa?",
+      "stemZh": "那隻救援犬為什麼躲在沙發後面？",
+      "stemAudio": "sail-listening/audio/G1-L23/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The new sofa feels very soft and wide.",
+          "zh": "這張新沙發坐起來非常柔軟寬大。",
+          "audio": "sail-listening/audio/G1-L23/r06_a.mp3",
+          "trap": "同字陷阱：只抓到 sofa 就稱讚沙發。"
+        },
+        {
+          "key": "B",
+          "text": "He's still shy, so it'll take time to build trust.",
+          "zh": "牠還很害羞，所以需要時間建立信任。",
+          "audio": "sail-listening/audio/G1-L23/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I hid the snacks on the top shelf.",
+          "zh": "對，我把點心藏在最上層架子了。",
+          "audio": "sail-listening/audio/G1-L23/r06_c.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且把 hiding 誤接成藏零食。"
+        },
+        {
+          "key": "D",
+          "text": "Let's buy a bigger dog bed next weekend.",
+          "zh": "我們下週末買一張更大的狗床吧。",
+          "audio": "sail-listening/audio/G1-L23/r06_d.mp3",
+          "trap": "答非所問：未解釋躲起來的原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why is ... hiding（為何躲起來）↔ He's still shy, take time to build trust（還在害羞，需要時間建立信任）",
+      "explanation": "題幹問救援犬躲在沙發後的原因，(B) 說明牠還怕生、需要時間建立信任，最符合情境。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Could you check if the puppy's collar is too tight around his neck?",
+      "stemZh": "你可以幫我檢查看看小狗的項圈會不會勒得脖子太緊嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure—two fingers fit easily underneath, so it's just right.",
+          "zh": "沒問題——兩根手指可以輕鬆伸進去，所以剛剛好。",
+          "audio": "sail-listening/audio/G1-L23/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I prefer wearing shirts with a soft collar.",
+          "zh": "不，我比較喜歡穿軟領的襯衫。",
+          "audio": "sail-listening/audio/G1-L23/r07_b.mp3",
+          "trap": "一詞多義陷阱：把 dog collar（項圈）誤當成襯衫衣領！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I checked out two books from the library.",
+          "zh": "是的，我從圖書館借了兩本書。",
+          "audio": "sail-listening/audio/G1-L23/r07_c.mp3",
+          "trap": "同字陷阱：聽到 check 就接 check out books。"
+        },
+        {
+          "key": "D",
+          "text": "He loves running across the grass after lunch.",
+          "zh": "牠喜歡午飯後在草地上奔跑。",
+          "audio": "sail-listening/audio/G1-L23/r07_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "check if the collar is too tight（檢查項圈是否太緊）↔ two fingers fit underneath, just right（可伸入兩指、鬆緊剛好）",
+      "explanation": "請求協助檢查項圈鬆緊，(A) 實際確認後回覆「可輕鬆伸入兩指，剛剛好」，是最道地的回應。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "What did the clinic assistant say about feeding our growing puppy?",
+      "stemZh": "診所助理關於餵食正在成長的幼犬說了什麼？",
+      "stemAudio": "sail-listening/audio/G1-L23/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The clinic is right across from the post office.",
+          "zh": "診所就在郵局正對面。",
+          "audio": "sail-listening/audio/G1-L23/r08_a.mp3",
+          "trap": "答非所問：回答地點而非助理說的內容。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, she assisted me with my math homework.",
+          "zh": "對，她幫我寫數學作業。",
+          "audio": "sail-listening/audio/G1-L23/r08_b.mp3",
+          "trap": "What 問句不能用 Yes 回答，且把診所助理誤當課業小幫手。"
+        },
+        {
+          "key": "C",
+          "text": "She told us to measure each meal carefully and avoid overfeeding.",
+          "zh": "她告訴我們每餐都要仔細量份量，避免餵食過量。",
+          "audio": "sail-listening/audio/G1-L23/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "We should bring an umbrella because it might rain.",
+          "zh": "我們該帶把傘，因為可能會下雨。",
+          "audio": "sail-listening/audio/G1-L23/r08_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What did the assistant say about feeding（助理對餵食說了什麼）↔ told us to measure each meal carefully（叮嚀仔細量每餐份量）",
+      "explanation": "詢問診所助理的建議內容，(C) 完整轉述「仔細量份量、避免餵太飽」，最切合題幹。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Isn't it amazing how tiny house dogs are still related to wild wolves?",
+      "stemZh": "小小的家犬竟然還和野狼有親緣關係，這不是很神奇嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my relatives are visiting us this Friday.",
+          "zh": "沒有，我親戚這週五要來拜訪我們。",
+          "audio": "sail-listening/audio/G1-L23/r09_a.mp3",
+          "trap": "同根字陷阱：聽到 related 聯想到 relatives（親戚）！"
+        },
+        {
+          "key": "B",
+          "text": "It really is—that's why they still have such sharp instincts.",
+          "zh": "真的很神奇——這就是為什麼牠們依然保有這麼敏銳的本能。",
+          "audio": "sail-listening/audio/G1-L23/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the wolf documentary starts at eight tonight.",
+          "zh": "對，那部野狼紀錄片今晚八點播出。",
+          "audio": "sail-listening/audio/G1-L23/r09_c.mp3",
+          "trap": "答非所問：只抓到 wolf 就轉移到節目時間。"
+        },
+        {
+          "key": "D",
+          "text": "I think the house next door is painted white.",
+          "zh": "我覺得隔壁那棟房子漆成白色的。",
+          "audio": "sail-listening/audio/G1-L23/r09_d.mp3",
+          "trap": "同字陷阱：只抓到 house。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Isn't it amazing ... related to wild wolves（家犬與野狼有關真神奇）↔ It really is, sharp instincts（的確如此，難怪本能敏銳）",
+      "explanation": "對驚嘆式疑問句表達認同並延伸補充，(B) 呼應「的確很神奇，這也解釋了牠們敏銳的本能」，最自然。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why did you lock the front gate and move all the phone chargers?",
+      "stemZh": "你為什麼把大門鎖上，還把所有的手機充電器都收走了？",
+      "stemAudio": "sail-listening/audio/G1-L23/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My phone battery is almost full right now.",
+          "zh": "我的手機電量現在快滿了。",
+          "audio": "sail-listening/audio/G1-L23/r10_a.mp3",
+          "trap": "答非所問：只抓到 phone charger。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought a new lock at the hardware store.",
+          "zh": "對，我在五金行買了一把新鎖。",
+          "audio": "sail-listening/audio/G1-L23/r10_b.mp3",
+          "trap": "Why 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "The gate was painted dark green last summer.",
+          "zh": "這扇大門去年夏天漆成深綠色。",
+          "audio": "sail-listening/audio/G1-L23/r10_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I'm taking safety measures before we bring the puppy home.",
+          "zh": "在把幼犬帶回家之前，我正在採取安全措施。",
+          "audio": "sail-listening/audio/G1-L23/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "lock gate and move chargers（鎖門並收走充電器）↔ taking safety measures before bringing puppy home（帶幼犬回家前的安全措施）",
+      "explanation": "解釋鎖門防跑失、收電線防啃咬的原因，(D) 說明是為了迎接幼犬做的安全措施，完全吻合。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "How is your rescue dog adjusting to his first week at your house?",
+      "stemZh": "你家那隻救援犬第一週適應新環境的情況如何？",
+      "stemAudio": "sail-listening/audio/G1-L23/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pretty smoothly—a fixed meal and walk schedule really helped.",
+          "zh": "相當順利——固定的吃飯和散步作息真的幫了大忙。",
+          "audio": "sail-listening/audio/G1-L23/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "We moved to this neighborhood three years ago.",
+          "zh": "我們三年前搬到這個社區。",
+          "audio": "sail-listening/audio/G1-L23/r11_b.mp3",
+          "trap": "答非所問：回答自己搬家時間。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, he is the first dog on our street.",
+          "zh": "對，牠是我們這條街上第一隻狗。",
+          "audio": "sail-listening/audio/G1-L23/r11_c.mp3",
+          "trap": "How 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "I adjusted the chair height before starting my homework.",
+          "zh": "寫功課前我調整了椅子高度。",
+          "audio": "sail-listening/audio/G1-L23/r11_d.mp3",
+          "trap": "同字陷阱：把 adjust to（適應）當成調整椅子高度！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How is ... adjusting（適應得如何）↔ Pretty smoothly, fixed schedule helped（相當順利，規律作息有幫助）",
+      "explanation": "詢問狗狗適應狀況，(A) 回應「相當順利」並點出固定作息的幫助，切題又道地。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "What happened to that frightened stray puppy outside your aunt's bakery?",
+      "stemZh": "你阿姨麵包店外頭那隻受驚的流浪幼犬後來怎麼樣了？",
+      "stemAudio": "sail-listening/audio/G1-L23/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The bakery sells fresh apple pie every afternoon.",
+          "zh": "那間麵包店每天下午都賣現烤蘋果派。",
+          "audio": "sail-listening/audio/G1-L23/r12_a.mp3",
+          "trap": "同字陷阱：只抓到 bakery。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I felt a little frightened during the thunder.",
+          "zh": "對，打雷的時候我也覺得有點害怕。",
+          "audio": "sail-listening/audio/G1-L23/r12_b.mp3",
+          "trap": "What 問句不能用 Yes 回答，且主詞錯位。"
+        },
+        {
+          "key": "C",
+          "text": "My aunt took him under her wing and brought him to the vet.",
+          "zh": "我阿姨收留照顧了牠，還帶牠去看獸醫。",
+          "audio": "sail-listening/audio/G1-L23/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "It's about a ten-minute walk from the train station.",
+          "zh": "從火車站走過去大概十分鐘。",
+          "audio": "sail-listening/audio/G1-L23/r12_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What happened to the stray puppy（流浪幼犬後來怎樣）↔ took him under her wing and brought to vet（收留照顧並看獸醫）",
+      "explanation": "詢問流浪幼犬的下落，(C) 用片語 take ... under one's wing 說明阿姨收留並帶牠就醫，完全切題。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Do you think the puppy will always stay this tiny and quiet?",
+      "stemZh": "你覺得這隻幼犬會永遠保持這麼小又這麼安靜嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not at all—he'll double in size and be in constant motion soon.",
+          "zh": "一點也不會——牠很快就會長大一倍，而且動個不停。",
+          "audio": "sail-listening/audio/G1-L23/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I stayed at my grandparents' house last weekend.",
+          "zh": "對，我上週末待在爺爺奶奶家。",
+          "audio": "sail-listening/audio/G1-L23/r13_b.mp3",
+          "trap": "同字陷阱：把 stay tiny 誤當成借住某處。"
+        },
+        {
+          "key": "C",
+          "text": "Please keep your voice down in the reading room.",
+          "zh": "在閱覽室裡請放低音量。",
+          "audio": "sail-listening/audio/G1-L23/r13_c.mp3",
+          "trap": "文意無關：只抓到 quiet。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can give you a ride to the clinic.",
+          "zh": "沒問題，我可以順路載你去診所。",
+          "audio": "sail-listening/audio/G1-L23/r13_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "stay this tiny and quiet（一直這麼小又安靜）↔ Not at all, double in size and in constant motion（完全不會，很快會變大又好動）",
+      "explanation": "題幹問幼犬是否會一直嬌小安靜，(A) 務實提醒牠很快會長大且活力十足，最合理。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Isn't it heartbreaking when people return a dog after a few months?",
+      "stemZh": "人們養了幾個月就把狗退回，這不是很令人心碎嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I returned the library books before the deadline.",
+          "zh": "對，我在期限前把圖書館的書還了。",
+          "audio": "sail-listening/audio/G1-L23/r14_a.mp3",
+          "trap": "同字陷阱：把 return a dog 誤接成還書！"
+        },
+        {
+          "key": "B",
+          "text": "My dog usually sleeps for two hours in the afternoon.",
+          "zh": "我的狗下午通常會睡兩個小時。",
+          "audio": "sail-listening/audio/G1-L23/r14_b.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "It really is—adoption should be a lifelong promise, not a trial.",
+          "zh": "真的很心碎——領養應該是一輩子的承諾，而不是試用。",
+          "audio": "sail-listening/audio/G1-L23/r14_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the pet store opens again next Monday.",
+          "zh": "不，寵物店下週一會重新開門。",
+          "audio": "sail-listening/audio/G1-L23/r14_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "heartbreaking when people return a dog（把狗退回很心碎）↔ adoption should be a lifelong promise（領養該是一輩子的承諾）",
+      "explanation": "認同對方的感慨並補充核心觀點，(C) 強調領養是終身承諾而非試用，語氣連貫自然。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "You look exhausted today—did your new puppy keep you up again?",
+      "stemZh": "你今天看起來累壞了——你家新幼犬又害你整晚沒睡嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I kept my old notebooks in the closet.",
+          "zh": "對，我把舊筆記本收在衣櫃裡。",
+          "audio": "sail-listening/audio/G1-L23/r15_a.mp3",
+          "trap": "同字陷阱：把 keep sb up（使人睡不著）誤當成收東西。"
+        },
+        {
+          "key": "B",
+          "text": "Yeah, he cried twice at night, so I'm trying hard to stay patient.",
+          "zh": "是啊，牠半夜哭了兩次，所以我正努力保持耐心。",
+          "audio": "sail-listening/audio/G1-L23/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the movie ended before nine o'clock.",
+          "zh": "沒有，電影九點前就結束了。",
+          "audio": "sail-listening/audio/G1-L23/r15_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I think you should buy a brighter desk lamp.",
+          "zh": "我覺得你應該買一盞更亮的檯燈。",
+          "audio": "sail-listening/audio/G1-L23/r15_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "keep you up again（又讓你睡不著）↔ cried twice at night, trying to stay patient（半夜哭了兩次，努力保持耐心）",
+      "explanation": "關心對方疲憊是否與新幼犬有關，(B) 具體回應幼犬半夜哭鬧並表達努力保持耐心，非常自然。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why did Ben decide to wait another year before adopting a dog?",
+      "stemZh": "Ben 為什麼決定再等一年才領養狗？",
+      "stemAudio": "sail-listening/audio/G1-L23/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He waited at the corner for fifteen minutes.",
+          "zh": "他在轉角等了十五分鐘。",
+          "audio": "sail-listening/audio/G1-L23/r16_a.mp3",
+          "trap": "同字陷阱：只抓到 wait 就聊等車等人。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, Ben really likes reading animal magazines.",
+          "zh": "對，Ben 真的很喜歡看動物雜誌。",
+          "audio": "sail-listening/audio/G1-L23/r16_b.mp3",
+          "trap": "Why 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "The adoption fair is held in the city square.",
+          "zh": "領養博覽會在市民廣場舉辦。",
+          "audio": "sail-listening/audio/G1-L23/r16_c.mp3",
+          "trap": "答非所問：回答活動地點而非個人原因。"
+        },
+        {
+          "key": "D",
+          "text": "He wants to save enough money so vet bills won't become a burden.",
+          "zh": "他想存夠錢，好讓獸醫費用不會變成負擔。",
+          "audio": "sail-listening/audio/G1-L23/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why ... wait another year（為何多等一年）↔ save enough money so vet bills won't become a burden（先存錢避免醫療費成負擔）",
+      "explanation": "回答 Why 問句要說明延後領養的理由，(D) 提及先存醫療預備金避免成為負擔，精準切題。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "How can our student club help lower the local stray dog population?",
+      "stemZh": "我們學生社團要怎麼幫忙降低當地的流浪犬數量？",
+      "stemAudio": "sail-listening/audio/G1-L23/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The club meeting was moved to Room 204.",
+          "zh": "社團會議改到 204 教室了。",
+          "audio": "sail-listening/audio/G1-L23/r17_a.mp3",
+          "trap": "答非所問：只說開會地點。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the population of our town has grown quickly.",
+          "zh": "對，我們鎮上的人口成長得很快。",
+          "audio": "sail-listening/audio/G1-L23/r17_b.mp3",
+          "trap": "How 問句不能用 Yes 回答，且把 stray population 當人類人口。"
+        },
+        {
+          "key": "C",
+          "text": "We could run a booth to educate classmates about responsible adoption.",
+          "zh": "我們可以擺攤，向同學宣導負責任的領養觀念。",
+          "audio": "sail-listening/audio/G1-L23/r17_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I lowered the volume so you could hear better.",
+          "zh": "我把音量調低了，好讓你聽得更清楚。",
+          "audio": "sail-listening/audio/G1-L23/r17_d.mp3",
+          "trap": "一詞多義陷阱：把 lower（降低數量）誤當成調低音量！"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How can our club help lower stray population（社團如何協助減少流浪犬）↔ run a booth to educate classmates（擺攤宣導負責任領養）",
+      "explanation": "How 問句徵求具體行動方案，(C) 提議在校園擺攤教育同學領養觀念，完全符合高一情境。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Do you mind speaking in a softer voice? Sudden loud sounds scare the puppy.",
+      "stemZh": "你介意說話小聲溫和一點嗎？突如其來的大聲響會嚇到幼犬。",
+      "stemAudio": "sail-listening/audio/G1-L23/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oh, sorry about that—I'll keep my voice low around him.",
+          "zh": "喔，真抱歉——我在牠旁邊會放低音量的。",
+          "audio": "sail-listening/audio/G1-L23/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, this pillow feels much softer than the old one.",
+          "zh": "對，這顆枕頭摸起來比舊的軟多了。",
+          "audio": "sail-listening/audio/G1-L23/r18_b.mp3",
+          "trap": "一詞多義陷阱：把 soft voice（輕聲）誤當成柔軟枕頭！"
+        },
+        {
+          "key": "C",
+          "text": "No, I don't think the movie is scary at all.",
+          "zh": "不，我覺得那部電影一點也不恐怖。",
+          "audio": "sail-listening/audio/G1-L23/r18_c.mp3",
+          "trap": "同字陷阱：只抓到 scare 就聊恐怖片。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my pen anytime.",
+          "zh": "當然，你隨時可以借我的筆。",
+          "audio": "sail-listening/audio/G1-L23/r18_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "speaking in a softer voice（說話輕柔些）↔ sorry, I'll keep my voice low（抱歉，我會放低音量）",
+      "explanation": "面對禮貌請求降低音量，(A) 立刻致歉並配合放低聲音，是最得體的回應。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Are you worried that your little brother might grow tired of feeding the dog?",
+      "stemZh": "你會擔心你弟弟以後可能對餵狗感到厭煩嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He looks tired after playing basketball all afternoon.",
+          "zh": "他打了一整個下午的籃球後看起來很累。",
+          "audio": "sail-listening/audio/G1-L23/r19_a.mp3",
+          "trap": "字義混淆：把 grow tired of（對……厭煩）當成身體累！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the dog food bowl is next to the kitchen door.",
+          "zh": "對，狗飼料碗在廚房門旁邊。",
+          "audio": "sail-listening/audio/G1-L23/r19_b.mp3",
+          "trap": "答非所問：只抓到 feeding。"
+        },
+        {
+          "key": "C",
+          "text": "My brother grew three centimeters over the summer.",
+          "zh": "我弟弟暑假長高了三公分。",
+          "audio": "sail-listening/audio/G1-L23/r19_c.mp3",
+          "trap": "同字陷阱：聽到 grow 就聊長高！"
+        },
+        {
+          "key": "D",
+          "text": "A little, so our parents made a clear chore chart for all of us.",
+          "zh": "有一點，所以爸媽替我們全家人做了一張清楚的家事分工表。",
+          "audio": "sail-listening/audio/G1-L23/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "worried ... might grow tired of feeding（擔心對餵狗厭倦）↔ A little, made a clear chore chart for all（有點擔心，所以全家分工）",
+      "explanation": "回應對弟弟能否持續負責的擔憂，(D) 誠實表示有點擔心並說明全家分工的配套措施，最合理。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Have your morning walks with Rocky gotten any more pleasant lately?",
+      "stemZh": "你最近和 Rocky 晨間散步有變得比較愉快嗎？",
+      "stemAudio": "sail-listening/audio/G1-L23/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a pleasant birthday card for my mom.",
+          "zh": "對，我幫媽媽買了一張好看的生日卡片。",
+          "audio": "sail-listening/audio/G1-L23/r20_a.mp3",
+          "trap": "文意無關：只重複 pleasant。"
+        },
+        {
+          "key": "B",
+          "text": "Much better—he finally stopped making a sudden dash at every bird.",
+          "zh": "好多了——牠終於不再一見到鳥就突然猛衝過去了。",
+          "audio": "sail-listening/audio/G1-L23/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't finished reading the morning newspaper.",
+          "zh": "還沒，我還沒看完早報。",
+          "audio": "sail-listening/audio/G1-L23/r20_c.mp3",
+          "trap": "同字陷阱：只抓到 morning。"
+        },
+        {
+          "key": "D",
+          "text": "The rocky trail up the hill is closed for repairs.",
+          "zh": "上山那條佈滿岩石的步道正在整修封閉。",
+          "audio": "sail-listening/audio/G1-L23/r20_d.mp3",
+          "trap": "同音名陷阱：把狗狗名字 Rocky 當成佈滿岩石的步道！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "gotten any more pleasant（變得比較愉快嗎）↔ Much better, stopped making a sudden dash（好多了，不再突然暴衝）",
+      "explanation": "詢問遛狗體驗是否改善，(B) 回答「好多了」並說明狗狗不再追鳥暴衝，自然又貼切。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Please think twice before you rush into adopting a puppy.",
+      "zh": "在你倉促領養一隻幼犬之前，請務必三思。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd01.mp3",
+      "hint": "注意句首的祈使句片語，以及表「倉促投入」的動詞片語。",
+      "phraseNote": "think twice（三思）；rush into（倉促投入）",
+      "tip": "rush into 連讀時像 rush-into，adopting 結尾 -ing 要拼完整。"
+    },
+    {
+      "id": "fd02",
+      "text": "A living creature is a lifelong promise, not a toy.",
+      "zh": "有生命的生物是一輩子的承諾，而不是玩具。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd02.mp3",
+      "hint": "聽清楚主詞「有生命的生物」和後段對比的兩個名詞。",
+      "phraseNote": "a living creature（有生命的生物）",
+      "tip": "lifelong 是複合字不加連字號；creature 注意拼法 c-r-e-a-t-u-r-e。"
+    },
+    {
+      "id": "fd03",
+      "text": "Every responsible owner should keep a promise to their pet.",
+      "zh": "每位負責任的飼主都應該信守對寵物的承諾。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd03.mp3",
+      "hint": "留意主詞前的形容詞與助動詞後的固定片語。",
+      "phraseNote": "keep a promise（信守承諾）",
+      "tip": "responsible 有四個音節 re-SPON-si-ble，拼字時留意尾音是 -ible。"
+    },
+    {
+      "id": "fd04",
+      "text": "The clinic assistant checked the puppy's soft collar very carefully.",
+      "zh": "診所助理非常仔細地檢查了幼犬柔軟的項圈。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd04.mp3",
+      "hint": "注意主詞的職業稱呼，以及句尾修飾動作的副詞。",
+      "phraseNote": "clinic assistant（診所助理）",
+      "tip": "checked 過去式結尾發 /t/ 音；collar（項圈）別拼成 color。"
+    },
+    {
+      "id": "fd05",
+      "text": "Healthy puppies often stay in constant motion all morning long.",
+      "zh": "健康的幼犬整個早上常常都在動個不停。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd05.mp3",
+      "hint": "抓出形容「持續移動」的介系詞片語。",
+      "phraseNote": "in constant motion（不停活動）",
+      "tip": "constant 結尾的 t 音在快速口語中較輕，靠上下文拼準。"
+    },
+    {
+      "id": "fd06",
+      "text": "Try to be patient with your naughty puppy during training.",
+      "zh": "訓練期間，試著對你頑皮的小狗保持耐心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd06.mp3",
+      "hint": "留意表「對……有耐心」的片語與形容小狗個性的形容詞。",
+      "phraseNote": "be patient with（對……有耐心）",
+      "tip": "naughty 拼法為 n-a-u-g-h-t-y，其中 gh 不發音。"
+    },
+    {
+      "id": "fd07",
+      "text": "Safe rubber toys can stop puppies from chewing chair legs.",
+      "zh": "安全的橡膠玩具能防止幼犬啃咬椅腳。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd07.mp3",
+      "hint": "聽清楚動詞 stop 後面搭配的介系詞和動名詞。",
+      "phraseNote": "stop sb from V-ing（阻止某人做某事）",
+      "tip": "chewing 開頭 ch 發 /tʃ/ 音；puppies 是去 y 加 ies。"
+    },
+    {
+      "id": "fd08",
+      "text": "Keep the front gate closed so the dog cannot dash outside.",
+      "zh": "把大門關好，好讓狗不能猛衝到外面。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd08.mp3",
+      "hint": "注意前半句的祈使句結構與後半句表「猛衝」的動詞。",
+      "phraseNote": "dash outside（猛衝到外面）",
+      "tip": "closed 尾音 d 與 so 連音時容易弱化，要依文法寫出過去分詞 closed。"
+    },
+    {
+      "id": "fd09",
+      "text": "Even tiny house dogs are closely related to wild wolves.",
+      "zh": "就連體型極小的家犬，也與野狼有密切的親緣關係。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd09.mp3",
+      "hint": "注意句首的強調副詞，以及句尾動物名詞的複數變化。",
+      "phraseNote": "be closely related to（與……關係密切）",
+      "tip": "wolves 是 wolf 的複數形（去 f 加 ves），發音結尾有明顯的 /vz/。"
+    },
+    {
+      "id": "fd10",
+      "text": "Speak in a soft voice to build trust with shy dogs.",
+      "zh": "用溫和的聲音說話，與害羞的狗狗建立信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd10.mp3",
+      "hint": "抓出兩個實用片語：「用溫和的聲音」與「建立信任」。",
+      "phraseNote": "a soft voice（溫和的聲音）；build trust（建立信任）",
+      "tip": "Speak in a 連讀流暢像 spea-ki-na，build trust 注意別拼成 built。"
+    },
+    {
+      "id": "fd11",
+      "text": "Animal shelters work hard to educate families before every adoption.",
+      "zh": "動物收容所努力在每次領養前先教導各個家庭。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd11.mp3",
+      "hint": "留意不定詞後表「教育」的動詞與最後的時間片語。",
+      "phraseNote": "educate families（教導家庭）",
+      "tip": "educate 三音節 ed-u-cate；adoption 結尾 -tion 拼法要穩。"
+    },
+    {
+      "id": "fd12",
+      "text": "A steady daily routine makes the first week very smooth.",
+      "zh": "穩定的日常作息能讓第一週過得非常順利。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd12.mp3",
+      "hint": "注意主詞是單數名詞，聽清楚後面的三單動詞與結尾形容詞。",
+      "phraseNote": "daily routine（日常作息）",
+      "tip": "routine 重音在第二音節 rou-TINE，拼字時留意 ou 與 i。"
+    },
+    {
+      "id": "fd13",
+      "text": "Real care continues long after the first excitement fades away.",
+      "zh": "在最初的興奮感消退很久之後，真正的照顧仍會持續。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd13.mp3",
+      "hint": "注意表「逐漸消失」的片語動詞以及主詞的單複數。",
+      "phraseNote": "fade away（逐漸消退）",
+      "tip": "excitement 保留 e 再加 ment；fades away 連音像 fade-zaway。"
+    },
+    {
+      "id": "fd14",
+      "text": "Caring for a pet should never be a passing craze.",
+      "zh": "照顧寵物絕不應該只是一時的熱潮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd14.mp3",
+      "hint": "聽清楚句首的動名詞主詞與句尾表「一時熱潮」的名詞片語。",
+      "phraseNote": "a passing craze（一時的熱潮）",
+      "tip": "passing 雙寫 s；craze 結尾是 ze 不是 zy。"
+    },
+    {
+      "id": "fd15",
+      "text": "Without a clear plan, vet bills become a heavy burden.",
+      "zh": "如果沒有清楚的規劃，獸醫帳單會變成沉重的負擔。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd15.mp3",
+      "hint": "注意句首的介系詞片語，以及最後表「沉重負擔」的搭配。",
+      "phraseNote": "a heavy burden（沉重的負擔）",
+      "tip": "Without 單字合寫不拆開；burden 重音在第一音節。"
+    },
+    {
+      "id": "fd16",
+      "text": "It is truly cruel to leave a loyal dog outside.",
+      "zh": "把忠心的狗遺棄在外面實在太殘忍了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd16.mp3",
+      "hint": "注意虛主詞 It is ... to V 句型與形容詞「殘忍的」。",
+      "phraseNote": "be cruel to V（做某事很殘忍）",
+      "tip": "truly 拼寫要去 e（不是 truely），cruel 注意 u-e 順序。"
+    },
+    {
+      "id": "fd17",
+      "text": "My aunt took a lonely stray puppy under her wing.",
+      "zh": "我阿姨收留並細心照顧了一隻孤單的流浪幼犬。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd17.mp3",
+      "hint": "抓出表「收留保護」的慣用語，留意動詞為過去式。",
+      "phraseNote": "take ... under one's wing（收留並照料）",
+      "tip": "stray（流浪的）開頭三子音 str- 要聽清楚，別漏掉 r。"
+    },
+    {
+      "id": "fd18",
+      "text": "Some unprepared owners sadly grow tired of daily pet chores.",
+      "zh": "有些沒做好準備的飼主遺憾地對日常寵物雜務感到厭煩。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd18.mp3",
+      "hint": "留意形容詞「沒準備好的」以及表「感到厭倦」的片語。",
+      "phraseNote": "grow tired of（對……感到厭倦）",
+      "tip": "chores 發音接近 /tʃɔːrz/，記得加複數 s。"
+    },
+    {
+      "id": "fd19",
+      "text": "The vet showed us how to measure each puppy meal.",
+      "zh": "獸醫教我們如何精準量好每一餐幼犬的飼料。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L23/fd19.mp3",
+      "hint": "聽清楚疑問詞加不定詞 how to V 的結構與核心動詞。",
+      "phraseNote": "measure each meal（量好每一餐）",
+      "tip": "measure 中間是 ea 發短母音 /ɛ/，s 發 /ʒ/ 音，拼字別漏 a。"
+    },
+    {
+      "id": "fd20",
+      "text": "Responsible adoption helps reduce the city's stray dog population.",
+      "zh": "負責任的領養有助於減少城市的流浪犬族群數量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L23/fd20.mp3",
+      "hint": "注意主詞片語、所有格形式以及最後表「族群總數」的名詞。",
+      "phraseNote": "stray dog population（流浪犬族群）",
+      "tip": "city's 是所有格要加撇號與 s；population 拼字留意 pop-u-la-tion。"
+    }
+  ]
+}

@@ -1,0 +1,3098 @@
+{
+  "id": "G1-L17",
+  "num": 17,
+  "label": "第 17 回：極寒之地的 AI 資料中心：北歐的冷氣候算力時代",
+  "enTitle": "Powering AI in the Cold: Why Data Centers Are Heading North",
+  "relatedReading": "對應高一閱讀第 17 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "automated",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "自動化的；由電腦自動運作的",
+      "colloc": "an automated system（自動化系統）",
+      "ex": "The factory installed an automated system to check product quality.",
+      "exZh": "這座工廠安裝了自動化系統來檢查產品品質。",
+      "audioW": "sail-listening/audio/G1-L17/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "model",
+      "type": "word",
+      "pos": "n.",
+      "zh": "模型；模式",
+      "colloc": "a language model（語言模型）",
+      "ex": "Training a large AI model takes thousands of powerful computers.",
+      "exZh": "訓練一個大型人工智慧模型需要數千台高效能電腦。",
+      "audioW": "sail-listening/audio/G1-L17/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "database",
+      "type": "word",
+      "pos": "n.",
+      "zh": "資料庫；數據庫",
+      "colloc": "search a database（搜尋資料庫）",
+      "ex": "Our school library keeps every student record in a secure database.",
+      "exZh": "我們學校圖書館把每份學生紀錄都保存在安全的資料庫中。",
+      "audioW": "sail-listening/audio/G1-L17/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "chip",
+      "type": "word",
+      "pos": "n.",
+      "zh": "晶片；碎片",
+      "colloc": "a computer chip（電腦晶片）",
+      "ex": "Modern computer chips produce a lot of heat when running fast.",
+      "exZh": "現代電腦晶片在高速運作時會產生大量熱能。",
+      "audioW": "sail-listening/audio/G1-L17/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "require",
+      "type": "word",
+      "pos": "v.",
+      "zh": "需要；要求",
+      "colloc": "require steady power（需要穩定電力）",
+      "ex": "Large server rooms require steady power twenty-four hours a day.",
+      "exZh": "大型伺服器機房每天二十四小時都需要穩定的電力。",
+      "audioW": "sail-listening/audio/G1-L17/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "carbon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "碳；碳元素",
+      "colloc": "a carbon footprint（碳足跡）",
+      "ex": "Tech firms are working hard to shrink their overall carbon footprint.",
+      "exZh": "科技公司正努力縮減它們整體的碳足跡。",
+      "audioW": "sail-listening/audio/G1-L17/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "waste",
+      "type": "word",
+      "pos": "n.",
+      "zh": "浪費；廢棄物",
+      "colloc": "waste heat（廢熱）",
+      "ex": "Some cold cities use waste heat from servers to warm apartments.",
+      "exZh": "有些寒冷城市利用伺服器的廢熱來為公寓供暖。",
+      "audioW": "sail-listening/audio/G1-L17/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "northern",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "北方的；北部的",
+      "colloc": "northern Europe（北歐）",
+      "ex": "Many cloud companies are building huge centers in northern Europe.",
+      "exZh": "許多雲端企業正在北歐興建大型資料中心。",
+      "audioW": "sail-listening/audio/G1-L17/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "natural",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "自然的；天然的",
+      "colloc": "natural cooling（自然降溫）",
+      "ex": "Freezing outdoor air provides free natural cooling for hot machines.",
+      "exZh": "冰冷的戶外空氣能為發熱的機器提供免費的自然降溫。",
+      "audioW": "sail-listening/audio/G1-L17/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "freeze",
+      "type": "word",
+      "pos": "v.",
+      "zh": "結冰；冷凍",
+      "colloc": "freeze in winter（冬天結冰）",
+      "ex": "Lakes in this mountain town often freeze before December begins.",
+      "exZh": "這座山城裡的湖泊常常在十二月開始前就結冰了。",
+      "audioW": "sail-listening/audio/G1-L17/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "offer",
+      "type": "word",
+      "pos": "v.",
+      "zh": "提供；提出",
+      "colloc": "offer clean energy（提供潔淨能源）",
+      "ex": "Northern regions offer clean energy and plenty of open land.",
+      "exZh": "北方地區提供潔淨能源和充裕的空地。",
+      "audioW": "sail-listening/audio/G1-L17/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "plentiful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "豐富的；充裕的",
+      "colloc": "plentiful wind power（充沛的風力）",
+      "ex": "Wind and water power are plentiful along the windy coast.",
+      "exZh": "多風的海岸線沿途擁有充沛的風力與水力資源。",
+      "audioW": "sail-listening/audio/G1-L17/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "renewable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可再生的；可更新的",
+      "colloc": "renewable energy（再生能源）",
+      "ex": "More schools are switching to renewable energy to lower electric bills.",
+      "exZh": "越來越多學校改用再生能源來降低電費支出。",
+      "audioW": "sail-listening/audio/G1-L17/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "economic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "經濟的；有利可圖的",
+      "colloc": "economic growth（經濟成長）",
+      "ex": "Local mayors hope new tech projects will bring steady economic growth.",
+      "exZh": "當地市長希望新的科技計畫能帶來穩定的經濟成長。",
+      "audioW": "sail-listening/audio/G1-L17/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "village",
+      "type": "word",
+      "pos": "n.",
+      "zh": "村莊；小鎮",
+      "colloc": "a quiet village（寧靜的村莊）",
+      "ex": "A giant server hall soon changed life in the quiet village.",
+      "exZh": "一座巨型伺服器機房很快改變了這個寧靜村莊的生活。",
+      "audioW": "sail-listening/audio/G1-L17/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "facility",
+      "type": "word",
+      "pos": "n.",
+      "zh": "設施；場所",
+      "colloc": "a research facility（研究設施）",
+      "ex": "Engineers visited the new cooling facility before winter arrived.",
+      "exZh": "工程師在冬天來臨前參觀了這座全新的冷卻設施。",
+      "audioW": "sail-listening/audio/G1-L17/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "innovation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "創新；革新",
+      "colloc": "digital innovation（數位創新）",
+      "ex": "Smart cooling designs are a key part of green tech innovation.",
+      "exZh": "智慧冷卻設計是綠色科技創新的關鍵一環。",
+      "audioW": "sail-listening/audio/G1-L17/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "site",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地點；場址",
+      "colloc": "a building site（建築工地）",
+      "ex": "The company chose a flat site near a large river.",
+      "exZh": "這家公司選了一處靠近大河的平坦場址。",
+      "audioW": "sail-listening/audio/G1-L17/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "promise",
+      "type": "word",
+      "pos": "v.",
+      "zh": "承諾；保證",
+      "colloc": "promise new jobs（承諾提供新工作）",
+      "ex": "Developers often promise new jobs whenever they plan a big project.",
+      "exZh": "開發商每當規劃大型建案時，常會承諾帶來新工作機會。",
+      "audioW": "sail-listening/audio/G1-L17/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "tax",
+      "type": "word",
+      "pos": "n.",
+      "zh": "稅；稅收",
+      "colloc": "local tax income（地方稅收）",
+      "ex": "Extra tax income can help small towns repair their old roads.",
+      "exZh": "額外的稅收能幫助小鎮修繕老舊道路。",
+      "audioW": "sail-listening/audio/G1-L17/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "rapid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "迅速的；快速的",
+      "colloc": "rapid growth（快速成長）",
+      "ex": "Rapid growth in cloud services has raised demand for electricity.",
+      "exZh": "雲端服務的快速成長推升了對電力的需求。",
+      "audioW": "sail-listening/audio/G1-L17/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "expansion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "擴張；擴建",
+      "colloc": "tech expansion（科技擴張）",
+      "ex": "Residents are debating whether the rapid expansion helps everyone equally.",
+      "exZh": "居民正爭論這波快速擴張是否真的讓每個人同等受惠。",
+      "audioW": "sail-listening/audio/G1-L17/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "supply",
+      "type": "word",
+      "pos": "n.",
+      "zh": "供應；供給",
+      "colloc": "power supply（電力供應）",
+      "ex": "Heavy winter storms can sometimes interrupt the local power supply.",
+      "exZh": "強烈的冬季暴風雪有時會中斷當地的電力供應。",
+      "audioW": "sail-listening/audio/G1-L17/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；負荷",
+      "colloc": "under heavy pressure（承受沉重壓力）",
+      "ex": "Growing energy needs have placed older power lines under heavy pressure.",
+      "exZh": "不斷增加的能源需求讓老舊電線承受沉重壓力。",
+      "audioW": "sail-listening/audio/G1-L17/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "transmission",
+      "type": "word",
+      "pos": "n.",
+      "zh": "傳輸；輸送",
+      "colloc": "power transmission（電力輸送）",
+      "ex": "Upgrading long transmission lines usually takes several years to finish.",
+      "exZh": "升級長距離輸電線路通常需要花上好幾年才能完工。",
+      "audioW": "sail-listening/audio/G1-L17/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "substation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "變電所；配電站",
+      "colloc": "build a substation（興建變電所）",
+      "ex": "Workers must build a larger substation before adding more servers.",
+      "exZh": "工程人員必須先蓋一座更大的變電所，才能再增加伺服器。",
+      "audioW": "sail-listening/audio/G1-L17/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "pace",
+      "type": "word",
+      "pos": "n.",
+      "zh": "步調；速度",
+      "colloc": "a steady pace（穩定的步調）",
+      "ex": "Construction moved at a slow pace because of frozen ground.",
+      "exZh": "由於地面結冰，施工進度只能以緩慢的步調推進。",
+      "audioW": "sail-listening/audio/G1-L17/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden jump（突然飆升）",
+      "ex": "Families worried about a sudden jump in their monthly utility bills.",
+      "exZh": "許多家庭擔心每個月的水電帳單會突然飆升。",
+      "audioW": "sail-listening/audio/G1-L17/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "pose",
+      "type": "word",
+      "pos": "v.",
+      "zh": "造成（問題或風險）；提出",
+      "colloc": "pose a risk（構成風險）",
+      "ex": "Unplanned energy projects can pose serious problems for rural towns.",
+      "exZh": "缺乏規劃的能源專案可能會對鄉村小鎮造成嚴重問題。",
+      "audioW": "sail-listening/audio/G1-L17/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "ordinary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "普通的；一般的",
+      "colloc": "ordinary families（一般家庭）",
+      "ex": "Ordinary families should not have to pay for corporate power upgrades.",
+      "exZh": "一般家庭不應該替企業的電力升級買單。",
+      "audioW": "sail-listening/audio/G1-L17/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "rate",
+      "type": "word",
+      "pos": "n.",
+      "zh": "費率；比率",
+      "colloc": "electricity rate（電費費率）",
+      "ex": "The utility company announced a higher electricity rate for next summer.",
+      "exZh": "電力公司宣布明年夏天將調高電費費率。",
+      "audioW": "sail-listening/audio/G1-L17/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "nearby",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "附近的；鄰近的",
+      "colloc": "nearby farms（附近的農場）",
+      "ex": "Noise from giant cooling fans sometimes bothers people on nearby farms.",
+      "exZh": "巨型冷卻風扇的噪音有時會干擾附近農場的居民。",
+      "audioW": "sail-listening/audio/G1-L17/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "resident",
+      "type": "word",
+      "pos": "n.",
+      "zh": "居民；住戶",
+      "colloc": "local residents（當地居民）",
+      "ex": "Local residents asked city leaders to share clear energy plans.",
+      "exZh": "當地居民要求市議會與首長公開清楚的能源規劃。",
+      "audioW": "sail-listening/audio/G1-L17/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "complaint",
+      "type": "word",
+      "pos": "n.",
+      "zh": "抱怨；投訴",
+      "colloc": "file a complaint（提出投訴）",
+      "ex": "Several neighbors sent a formal complaint about the bright night lights.",
+      "exZh": "好幾位鄰居針對刺眼的夜間照明提出了正式投訴。",
+      "audioW": "sail-listening/audio/G1-L17/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "drain",
+      "type": "word",
+      "pos": "v.",
+      "zh": "耗盡；消耗",
+      "colloc": "drain local resources（耗盡當地資源）",
+      "ex": "Critics fear huge server parks could drain local water and power.",
+      "exZh": "批評者擔心巨型伺服器園區可能會耗盡當地的水電資源。",
+      "audioW": "sail-listening/audio/G1-L17/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "carbon emissions",
+      "type": "phrase",
+      "pos": "n. pl.",
+      "zh": "碳排放；二氧化碳排放量",
+      "colloc": "cut carbon emissions（減少碳排放）",
+      "ex": "Using cold outdoor air helps tech companies cut carbon emissions.",
+      "exZh": "利用寒冷的戶外空氣能幫助科技公司減少碳排放。",
+      "audioW": "sail-listening/audio/G1-L17/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "power grid",
+      "type": "phrase",
+      "pos": "n.",
+      "zh": "電網；電力輸送網",
+      "colloc": "upgrade the power grid（升級電網）",
+      "ex": "Engineers are racing to upgrade the regional power grid safely.",
+      "exZh": "工程師正加緊腳步，以安全的方式升級區域電網。",
+      "audioW": "sail-listening/audio/G1-L17/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "at a cost",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "付出代價；伴隨代價",
+      "colloc": "come at a cost（伴隨代價而來）",
+      "ex": "Fast digital progress often comes at a cost to local communities.",
+      "exZh": "快速的數位進步往往伴隨著地方社區必須承擔的代價。",
+      "audioW": "sail-listening/audio/G1-L17/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "be passed on to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "（費用或負擔）被轉嫁給……",
+      "colloc": "be passed on to customers（轉嫁給消費者）",
+      "ex": "Extra grid expenses may eventually be passed on to everyday users.",
+      "exZh": "額外的電網成本最終可能會被轉嫁給一般用戶。",
+      "audioW": "sail-listening/audio/G1-L17/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "cool down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "降溫；冷卻下來",
+      "colloc": "cool down hot chips（替發燙的晶片降溫）",
+      "ex": "Fresh arctic breezes can quickly cool down rows of hot servers.",
+      "exZh": "清涼的北極微風能迅速替成排發燙的伺服器降溫。",
+      "audioW": "sail-listening/audio/G1-L17/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "put pressure on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……造成壓力",
+      "colloc": "put pressure on the grid（對電網造成壓力）",
+      "ex": "Building five huge centers at once puts pressure on the grid.",
+      "exZh": "一次蓋五座大型資料中心會對電網造成龐大壓力。",
+      "audioW": "sail-listening/audio/G1-L17/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "at a snail's pace",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "極為緩慢地；像蝸牛一樣慢",
+      "colloc": "move at a snail's pace（進展極為緩慢）",
+      "ex": "Permits for new power lines often move at a snail's pace.",
+      "exZh": "新建輸電線路的許可審查往往進展得像蝸牛一樣慢。",
+      "audioW": "sail-listening/audio/G1-L17/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "pose a challenge",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "構成挑戰；帶來難題",
+      "colloc": "pose a serious challenge（帶來嚴峻挑戰）",
+      "ex": "Balancing tech growth and nature poses a challenge for small towns.",
+      "exZh": "在科技成長與自然保護之間取得平衡，對小鎮而言是一大挑戰。",
+      "audioW": "sail-listening/audio/G1-L17/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "weigh the pros and cons",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "權衡利弊得失",
+      "colloc": "weigh the pros and cons carefully（仔細權衡利弊）",
+      "ex": "Voters should weigh the pros and cons before approving the site.",
+      "exZh": "選民在批准這處場址前，應該先仔細權衡利弊得失。",
+      "audioW": "sail-listening/audio/G1-L17/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "rely on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "依賴；仰賴",
+      "colloc": "rely on clean power（仰賴潔淨電力）",
+      "ex": "Northern data centers rely on hydroelectric dams and cold outdoor air.",
+      "exZh": "北方的資料中心仰賴水力發電大壩與寒冷的戶外空氣。",
+      "audioW": "sail-listening/audio/G1-L17/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "cut down on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "減少；削減",
+      "colloc": "cut down on energy use（減少能源消耗）",
+      "ex": "Natural ventilation lets companies cut down on heavy air conditioning.",
+      "exZh": "自然通風讓企業能夠減少對耗電空調的依賴。",
+      "audioW": "sail-listening/audio/G1-L17/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "keep up with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "跟上；趕上",
+      "colloc": "keep up with rising demand（跟上不斷增加的需求）",
+      "ex": "Old power stations struggle to keep up with rising AI demand.",
+      "exZh": "老舊的發電站很難跟上不斷攀升的人工智慧用電需求。",
+      "audioW": "sail-listening/audio/G1-L17/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take advantage of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "善用；充分利用",
+      "colloc": "take advantage of cold winters（善用寒冷冬天）",
+      "ex": "Smart planners take advantage of cold winters to save electricity.",
+      "exZh": "聰明的規劃者會善用寒冷的冬天來節省電力。",
+      "audioW": "sail-listening/audio/G1-L17/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "run out of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "用完；耗盡",
+      "colloc": "run out of spare power（耗盡備用電力）",
+      "ex": "Without new lines, the town could run out of spare power.",
+      "exZh": "如果沒有新線路，這座城鎮可能會耗盡備用電力。",
+      "audioW": "sail-listening/audio/G1-L17/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "in the long run",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從長遠來看；長遠而言",
+      "colloc": "save money in the long run（長遠來看能省錢）",
+      "ex": "Smart cooling choices save local towns money in the long run.",
+      "exZh": "明智的冷卻選擇從長遠來看能幫當地城鎮省錢。",
+      "audioW": "sail-listening/audio/G1-L17/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L17/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Huge automated centers require massive power to run modern AI models.",
+      "zh": "龐大的自動化中心需要巨量電力來運作現代人工智慧模型。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c01.mp3",
+      "tokens": [
+        "Huge ",
+        {
+          "blank": "automated"
+        },
+        " centers ",
+        {
+          "blank": "require"
+        },
+        " massive ",
+        {
+          "blank": "power"
+        },
+        " to run ",
+        {
+          "blank": "modern"
+        },
+        " AI ",
+        {
+          "blank": "models"
+        },
+        "."
+      ],
+      "choices": [
+        "models",
+        "modes",
+        "tower",
+        "require",
+        "acquire",
+        "modern",
+        "power",
+        "automatic",
+        "automated"
+      ],
+      "phraseNote": "require + N + to V（需要……來做某事）：注意 automated 與 automatic 的字尾差異。",
+      "tip": "留意 models 結尾的 /z/ 音，以及 require 中間重音在第二音節。"
+    },
+    {
+      "id": "c02",
+      "text": "Engineers take advantage of freezing winter air to cool hot chips.",
+      "zh": "工程師善用冰冷的冬季空氣來替發燙的晶片降溫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c02.mp3",
+      "tokens": [
+        "Engineers ",
+        {
+          "blank": "take"
+        },
+        " ",
+        {
+          "blank": "advantage"
+        },
+        " of ",
+        {
+          "blank": "freezing"
+        },
+        " winter air to ",
+        {
+          "blank": "cool"
+        },
+        " hot ",
+        {
+          "blank": "chips"
+        },
+        "."
+      ],
+      "choices": [
+        "make",
+        "freezing",
+        "ships",
+        "advantage",
+        "advance",
+        "chips",
+        "frozen",
+        "cool",
+        "take"
+      ],
+      "phraseNote": "take advantage of（善用、充分利用）：後面接名詞或動名詞。",
+      "tip": "注意 chips（晶片）開頭是 /tʃ/，別跟 ships（船隻）/ʃ/ 搞混。"
+    },
+    {
+      "id": "c03",
+      "text": "Using natural cold air helps tech firms cut down on carbon.",
+      "zh": "利用天然冷空氣能幫助科技公司減少碳排放。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c03.mp3",
+      "tokens": [
+        "Using ",
+        {
+          "blank": "natural"
+        },
+        " cold air helps ",
+        {
+          "blank": "tech"
+        },
+        " firms ",
+        {
+          "blank": "cut"
+        },
+        " ",
+        {
+          "blank": "down"
+        },
+        " on ",
+        {
+          "blank": "carbon"
+        },
+        "."
+      ],
+      "choices": [
+        "put",
+        "test",
+        "natural",
+        "national",
+        "cut",
+        "down",
+        "tech",
+        "carbon",
+        "carton"
+      ],
+      "phraseNote": "cut down on（減少、削減）：口語常連唸成 cut-down-on。",
+      "tip": "留意 natural 與 national 發音相近，但 natural 第一音節是短母音 /æ/。"
+    },
+    {
+      "id": "c04",
+      "text": "Many northern towns offer plentiful clean energy and wide open land.",
+      "zh": "許多北方城鎮提供充裕的潔淨能源與寬廣的空地。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c04.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "northern"
+        },
+        " towns ",
+        {
+          "blank": "offer"
+        },
+        " ",
+        {
+          "blank": "plentiful"
+        },
+        " clean ",
+        {
+          "blank": "energy"
+        },
+        " and wide ",
+        {
+          "blank": "open"
+        },
+        " land."
+      ],
+      "choices": [
+        "offer",
+        "opened",
+        "open",
+        "northern",
+        "playful",
+        "order",
+        "plentiful",
+        "energy",
+        "southern"
+      ],
+      "phraseNote": "offer sth（提供某物）：plentiful 意為「充裕的、豐富的」。",
+      "tip": "plentiful 重音在第一音節 PLEN-ti-ful，聽力常與 playful 形成干擾。"
+    },
+    {
+      "id": "c05",
+      "text": "Cloud companies rely on renewable water power to keep bills low.",
+      "zh": "雲端公司仰賴可再生水力發電來維持低廉電費。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c05.mp3",
+      "tokens": [
+        "Cloud ",
+        {
+          "blank": "companies"
+        },
+        " ",
+        {
+          "blank": "rely"
+        },
+        " on ",
+        {
+          "blank": "renewable"
+        },
+        " water power to ",
+        {
+          "blank": "keep"
+        },
+        " bills ",
+        {
+          "blank": "low"
+        },
+        "."
+      ],
+      "choices": [
+        "companies",
+        "kept",
+        "keep",
+        "slow",
+        "readable",
+        "reply",
+        "renewable",
+        "low",
+        "rely"
+      ],
+      "phraseNote": "rely on（仰賴、依靠）：後面直接接受詞，不可漏掉 on。",
+      "tip": "rely（依靠）和 reply（回覆）只差一個 /p/ 音，聽的時候要抓清楚。"
+    },
+    {
+      "id": "c06",
+      "text": "The new facility promised steady tax income for the quiet village.",
+      "zh": "這座新設施承諾為這個寧靜的村莊帶來穩定的稅收。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c06.mp3",
+      "tokens": [
+        "The new ",
+        {
+          "blank": "facility"
+        },
+        " ",
+        {
+          "blank": "promised"
+        },
+        " steady ",
+        {
+          "blank": "tax"
+        },
+        " ",
+        {
+          "blank": "income"
+        },
+        " for the quiet ",
+        {
+          "blank": "village"
+        },
+        "."
+      ],
+      "choices": [
+        "task",
+        "facility",
+        "valley",
+        "faculty",
+        "promised",
+        "promote",
+        "tax",
+        "village",
+        "income"
+      ],
+      "phraseNote": "promise sth for sb（向某人承諾帶來某事物）：留意 tax（稅）與 task（任務）。",
+      "tip": "facility（設施）與 faculty（教職員）發音很像，要靠語境與第二音節 /sɪ/ 分辨。"
+    },
+    {
+      "id": "c07",
+      "text": "Some cities reuse waste heat from large servers to warm homes.",
+      "zh": "有些城市重複利用大型伺服器的廢熱來替住家供暖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c07.mp3",
+      "tokens": [
+        "Some ",
+        {
+          "blank": "cities"
+        },
+        " reuse ",
+        {
+          "blank": "waste"
+        },
+        " ",
+        {
+          "blank": "heat"
+        },
+        " from large ",
+        {
+          "blank": "servers"
+        },
+        " to warm ",
+        {
+          "blank": "homes"
+        },
+        "."
+      ],
+      "choices": [
+        "homes",
+        "heat",
+        "servers",
+        "waste",
+        "cities",
+        "hopes",
+        "hit",
+        "waist",
+        "services"
+      ],
+      "phraseNote": "waste heat（廢熱）：waste 在此當名詞修飾 heat，與 waist（腰部）同音。",
+      "tip": "heat（長音 /iː/）與 hit（短音 /ɪ/）母音長度不同，waste 與 waist 需靠上下文判斷。"
+    },
+    {
+      "id": "c08",
+      "text": "Rapid expansion can put heavy pressure on an old power grid.",
+      "zh": "快速擴張可能會對老舊電網造成沉重壓力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c08.mp3",
+      "tokens": [
+        "Rapid ",
+        {
+          "blank": "expansion"
+        },
+        " can ",
+        {
+          "blank": "put"
+        },
+        " heavy ",
+        {
+          "blank": "pressure"
+        },
+        " on an old ",
+        {
+          "blank": "power"
+        },
+        " ",
+        {
+          "blank": "grid"
+        },
+        "."
+      ],
+      "choices": [
+        "expansion",
+        "pressure",
+        "pull",
+        "pleasure",
+        "expression",
+        "power",
+        "put",
+        "grid",
+        "grade"
+      ],
+      "phraseNote": "put pressure on（對……造成壓力）：注意 expansion 與 expression 的字形字音。",
+      "tip": "pressure（壓力）的 /ʃ/ 與 pleasure（愉悅）的 /ʒ/ 非常接近，請仔細辨別。"
+    },
+    {
+      "id": "c09",
+      "text": "Building a new substation often moves at a snail's pace in winter.",
+      "zh": "在冬天興建新的變電所，進度往往像蝸牛一樣緩慢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c09.mp3",
+      "tokens": [
+        "Building a new ",
+        {
+          "blank": "substation"
+        },
+        " often ",
+        {
+          "blank": "moves"
+        },
+        " at a ",
+        {
+          "blank": "snail's"
+        },
+        " ",
+        {
+          "blank": "pace"
+        },
+        " in ",
+        {
+          "blank": "winter"
+        },
+        "."
+      ],
+      "choices": [
+        "windy",
+        "place",
+        "station",
+        "smiles",
+        "snail's",
+        "substation",
+        "moves",
+        "pace",
+        "winter"
+      ],
+      "phraseNote": "at a snail's pace（極為緩慢地）：固定慣用語，表進度拖延。",
+      "tip": "snail's pace 的 /s/ 連音容易滑過去，別把 pace（步調）聽成 place（地方）。"
+    },
+    {
+      "id": "c10",
+      "text": "Power transmission lines struggle to keep up with sudden AI demand.",
+      "zh": "電力輸送線路很難跟上突然湧現的人工智慧用電需求。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c10.mp3",
+      "tokens": [
+        "Power ",
+        {
+          "blank": "transmission"
+        },
+        " lines ",
+        {
+          "blank": "struggle"
+        },
+        " to ",
+        {
+          "blank": "keep"
+        },
+        " up with ",
+        {
+          "blank": "sudden"
+        },
+        " AI ",
+        {
+          "blank": "demand"
+        },
+        "."
+      ],
+      "choices": [
+        "tradition",
+        "demand",
+        "catch",
+        "keep",
+        "sudden",
+        "struggle",
+        "certain",
+        "transmission",
+        "command"
+      ],
+      "phraseNote": "keep up with（跟上、趕上）：常用於描述跟上速度或需求。",
+      "tip": "transmission 重音在第二音節 trans-MIS-sion，別與 tradition（傳統）混淆。"
+    },
+    {
+      "id": "c11",
+      "text": "Upgrading the grid comes at a cost that ordinary families may share.",
+      "zh": "升級電網伴隨著代價，而一般家庭可能得共同分擔。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c11.mp3",
+      "tokens": [
+        "Upgrading the ",
+        {
+          "blank": "grid"
+        },
+        " comes at a ",
+        {
+          "blank": "cost"
+        },
+        " that ",
+        {
+          "blank": "ordinary"
+        },
+        " ",
+        {
+          "blank": "families"
+        },
+        " may ",
+        {
+          "blank": "share"
+        },
+        "."
+      ],
+      "choices": [
+        "grid",
+        "familiar",
+        "ordinary",
+        "families",
+        "share",
+        "coast",
+        "spare",
+        "cost",
+        "orderly"
+      ],
+      "phraseNote": "come at a cost（伴隨代價而來）：cost（代價）與 coast（海岸）母音不同。",
+      "tip": "留意 comes at a 連音像 com-za-ta，ordinary 四音節在美式口語常壓成三音節。"
+    },
+    {
+      "id": "c12",
+      "text": "Higher utility costs could soon be passed on to local residents.",
+      "zh": "較高的水電成本很快可能會被轉嫁給當地居民。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c12.mp3",
+      "tokens": [
+        "Higher ",
+        {
+          "blank": "utility"
+        },
+        " costs could soon be ",
+        {
+          "blank": "passed"
+        },
+        " ",
+        {
+          "blank": "on"
+        },
+        " to ",
+        {
+          "blank": "local"
+        },
+        " ",
+        {
+          "blank": "residents"
+        },
+        "."
+      ],
+      "choices": [
+        "residents",
+        "out",
+        "local",
+        "passed",
+        "utility",
+        "vocal",
+        "on",
+        "presidents",
+        "past"
+      ],
+      "phraseNote": "be passed on to（被轉嫁給……）：被動語態中 passed 與 past 完全同音。",
+      "tip": "passed on 連音時 d 音會連到 on 上，resident 別漏聽開頭而誤聽成 president。"
+    },
+    {
+      "id": "c13",
+      "text": "Several nearby residents filed a complaint about the noisy cooling fans.",
+      "zh": "好幾位附近居民針對吵雜的冷卻風扇提出了投訴。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c13.mp3",
+      "tokens": [
+        "Several ",
+        {
+          "blank": "nearby"
+        },
+        " ",
+        {
+          "blank": "residents"
+        },
+        " filed a ",
+        {
+          "blank": "complaint"
+        },
+        " about the ",
+        {
+          "blank": "noisy"
+        },
+        " cooling ",
+        {
+          "blank": "fans"
+        },
+        "."
+      ],
+      "choices": [
+        "fans",
+        "nearby",
+        "complain",
+        "residents",
+        "vans",
+        "nearly",
+        "noisy",
+        "nose",
+        "complaint"
+      ],
+      "phraseNote": "file a complaint（提出正式投訴）：complaint 為名詞，動詞是 complain。",
+      "tip": "nearby（附近的）與 nearly（幾乎）只差尾音，complaint 字尾的 /t/ 輕但關鍵。"
+    },
+    {
+      "id": "c14",
+      "text": "Experts warn that giant sites might drain the town's water supply.",
+      "zh": "專家警告，巨型場址可能會耗盡這個城鎮的水資源供應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c14.mp3",
+      "tokens": [
+        "Experts warn that ",
+        {
+          "blank": "giant"
+        },
+        " ",
+        {
+          "blank": "sites"
+        },
+        " might ",
+        {
+          "blank": "drain"
+        },
+        " the town's ",
+        {
+          "blank": "water"
+        },
+        " ",
+        {
+          "blank": "supply"
+        },
+        "."
+      ],
+      "choices": [
+        "signs",
+        "apply",
+        "train",
+        "drain",
+        "giant",
+        "winter",
+        "water",
+        "sites",
+        "supply"
+      ],
+      "phraseNote": "drain sth（耗盡某資源）：原意是「排乾」，引申為消耗資源。",
+      "tip": "drain（/d/ 有聲）和 train（/t/ 無聲）子音對比明顯，sites 尾音 s 不可漏聽。"
+    },
+    {
+      "id": "c15",
+      "text": "Green innovation lets modern databases run faster while lowering carbon emissions.",
+      "zh": "綠色創新讓現代資料庫運作得更快，同時降低碳排放。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c15.mp3",
+      "tokens": [
+        "Green ",
+        {
+          "blank": "innovation"
+        },
+        " lets ",
+        {
+          "blank": "modern"
+        },
+        " ",
+        {
+          "blank": "databases"
+        },
+        " run faster while ",
+        {
+          "blank": "lowering"
+        },
+        " ",
+        {
+          "blank": "carbon"
+        },
+        " emissions."
+      ],
+      "choices": [
+        "invitation",
+        "modern",
+        "innovation",
+        "carbon",
+        "lowering",
+        "allowing",
+        "motions",
+        "carpet",
+        "databases"
+      ],
+      "phraseNote": "carbon emissions（碳排放）：emissions 常以複數出現。",
+      "tip": "innovation（創新）和 invitation（邀請）音節相同，要聽清楚第二音節 -no-。"
+    },
+    {
+      "id": "c16",
+      "text": "Officials hope the economic boom will serve the whole region well.",
+      "zh": "官員希望這波經濟繁榮能好好造福整個地區。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c16.mp3",
+      "tokens": [
+        "Officials ",
+        {
+          "blank": "hope"
+        },
+        " the ",
+        {
+          "blank": "economic"
+        },
+        " ",
+        {
+          "blank": "boom"
+        },
+        " will ",
+        {
+          "blank": "serve"
+        },
+        " the whole ",
+        {
+          "blank": "region"
+        },
+        " well."
+      ],
+      "choices": [
+        "region",
+        "hope",
+        "economic",
+        "room",
+        "serve",
+        "boom",
+        "save",
+        "reason",
+        "economical"
+      ],
+      "phraseNote": "economic（經濟的）vs. economical（節儉划算的）：高一核心易混淆字。",
+      "tip": "serve（服務、造福）是 /ɝː/，save（節省）是 /eɪ/，母音完全不同。"
+    },
+    {
+      "id": "c17",
+      "text": "Rising electricity rates can pose a serious challenge for small shops.",
+      "zh": "不斷上漲的電費費率可能會對小店家構成嚴峻挑戰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c17.mp3",
+      "tokens": [
+        "Rising ",
+        {
+          "blank": "electricity"
+        },
+        " ",
+        {
+          "blank": "rates"
+        },
+        " can ",
+        {
+          "blank": "pose"
+        },
+        " a ",
+        {
+          "blank": "serious"
+        },
+        " ",
+        {
+          "blank": "challenge"
+        },
+        " for small shops."
+      ],
+      "choices": [
+        "challenge",
+        "races",
+        "change",
+        "rates",
+        "pause",
+        "electricity",
+        "pose",
+        "serious",
+        "curious"
+      ],
+      "phraseNote": "pose a challenge（構成挑戰）：pose 在此作「造成、引發」，不是「擺姿勢」。",
+      "tip": "rates（/t/）和 races（/s/）尾音不同，pose（/oʊ/）與 pause（/ɔː/）要區分母音。"
+    },
+    {
+      "id": "c18",
+      "text": "Before signing the deal, leaders must weigh the pros and cons carefully.",
+      "zh": "在簽署協議前，領導人必須仔細權衡利弊得失。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c18.mp3",
+      "tokens": [
+        "Before ",
+        {
+          "blank": "signing"
+        },
+        " the deal, leaders must ",
+        {
+          "blank": "weigh"
+        },
+        " the ",
+        {
+          "blank": "pros"
+        },
+        " and ",
+        {
+          "blank": "cons"
+        },
+        " ",
+        {
+          "blank": "carefully"
+        },
+        "."
+      ],
+      "choices": [
+        "signing",
+        "pros",
+        "press",
+        "singing",
+        "carefully",
+        "weigh",
+        "cons",
+        "way",
+        "coins"
+      ],
+      "phraseNote": "weigh the pros and cons（權衡利弊得失）：weigh 與 way 同音。",
+      "tip": "pros and cons 中間的 and 常弱化成 /ən/，唸起來像 pros-n-cons。"
+    },
+    {
+      "id": "c19",
+      "text": "Without careful planning, the region could run out of spare power.",
+      "zh": "如果缺乏周全規劃，這個地區可能會耗盡備用電力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/c19.mp3",
+      "tokens": [
+        "Without ",
+        {
+          "blank": "careful"
+        },
+        " planning, the ",
+        {
+          "blank": "region"
+        },
+        " could ",
+        {
+          "blank": "run"
+        },
+        " ",
+        {
+          "blank": "out"
+        },
+        " of spare ",
+        {
+          "blank": "power"
+        },
+        "."
+      ],
+      "choices": [
+        "region",
+        "ran",
+        "cheerful",
+        "off",
+        "careful",
+        "out",
+        "power",
+        "run",
+        "powder"
+      ],
+      "phraseNote": "run out of（用完、耗盡）：助動詞 could 後面接原形動詞 run。",
+      "tip": "run out of 連音極快，常聽起來像 run-ou-da，要整組片語一起辨識。"
+    },
+    {
+      "id": "c20",
+      "text": "Clean cooling systems cost more today, yet save money in the long run.",
+      "zh": "潔淨冷卻系統今天花費較高，但長遠來看反而更省錢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/c20.mp3",
+      "tokens": [
+        "Clean ",
+        {
+          "blank": "cooling"
+        },
+        " ",
+        {
+          "blank": "systems"
+        },
+        " cost more today, yet ",
+        {
+          "blank": "save"
+        },
+        " money in the ",
+        {
+          "blank": "long"
+        },
+        " ",
+        {
+          "blank": "run"
+        },
+        "."
+      ],
+      "choices": [
+        "sun",
+        "safe",
+        "calling",
+        "long",
+        "systems",
+        "save",
+        "wrong",
+        "run",
+        "cooling"
+      ],
+      "phraseNote": "in the long run（從長遠來看）：常見轉折句尾片語，與 today 對比。",
+      "tip": "long（/l/）與 wrong（/r/）舌位不同，save（動詞）和 safe（形容詞）尾音有聲無聲有別。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "take advantage of",
+      "sentence": "By building near the Arctic Circle, tech companies can take advantage of freezing air instead of running giant air conditioners all year.",
+      "sentenceZh": "藉著在北極圈附近興建機房，科技公司可以善用冰冷空氣，不必全年運轉巨型冷氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m01.mp3",
+      "prompt": "說話者提到在北極圈附近設廠，主要想強調什麼優點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能善用當地的低溫氣候來節省大量冷卻空調耗電"
+        },
+        {
+          "key": "B",
+          "text": "能讓當地居民全年免費使用科技公司的冷氣設備"
+        },
+        {
+          "key": "C",
+          "text": "能避開夏季雷雨造成電腦設備進水故障的風險"
+        },
+        {
+          "key": "D",
+          "text": "能讓企業以較低成本直接向極地地區採購晶片"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "take advantage of freezing air instead of... 點出用天然冷空氣取代大型空調的節能優勢。",
+      "phraseNote": "take advantage of（善用、充分利用）",
+      "tip": "注意 instead of 後面接的是被取代的做法，別把前後關係聽反了。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "at a cost",
+      "sentence": "Bringing huge AI data centers to small northern towns creates exciting tech headlines, yet that rapid growth often comes at a cost to local residents.",
+      "sentenceZh": "把大型人工智慧資料中心引進北方小鎮會創造亮眼的科技新聞，但這種快速成長往往讓當地居民付出代價。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m02.mp3",
+      "prompt": "聽完這句話，說話者對資料中心進駐小鎮抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為小鎮居民全都因為登上科技新聞而感到驕傲"
+        },
+        {
+          "key": "B",
+          "text": "認為資料中心完全無法為北方地區帶來任何成長"
+        },
+        {
+          "key": "C",
+          "text": "提醒快速科技發展背後，當地居民往往得承擔代價"
+        },
+        {
+          "key": "D",
+          "text": "主張小鎮應該提高土地售價來吸引更多媒體報導"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "轉折詞 yet 後面加上 comes at a cost（伴隨代價），代表說話者採取審慎、提醒隱憂的立場。",
+      "phraseNote": "come at a cost（伴隨代價而來）",
+      "tip": "聽到 yet 或 but 時務必提高警覺，說話者真正的核心立場都在轉折之後。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "waste heat",
+      "sentence": "Instead of letting server heat disappear into the cold sky, our town pipes that waste heat straight into neighborhood apartments.",
+      "sentenceZh": "我們鎮上沒有讓伺服器的熱氣白白散失到冰冷天空，而是把那些廢熱直接輸送進社區公寓。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m03.mp3",
+      "prompt": "這座城鎮如何處理資料中心產生的廢熱？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了保護天空環境，要求機房在冬天暫停運轉"
+        },
+        {
+          "key": "B",
+          "text": "把伺服器產生的廢熱回收，直接導引到公寓供暖"
+        },
+        {
+          "key": "C",
+          "text": "在公寓頂樓加裝大型抽風扇，把熱氣排往郊區"
+        },
+        {
+          "key": "D",
+          "text": "向每戶住家收取額外費用，協助公司冷卻伺服器"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "pipes that waste heat straight into neighborhood apartments 清楚表示廢熱被有效回收作為社區暖氣。",
+      "phraseNote": "waste heat（廢熱）；pipe sth into（以管線輸送至）",
+      "tip": "這裡的 waste 不是「浪費掉了」，而是名詞「廢熱」，前面還有 instead of 表示已避免浪費。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "at a snail's pace",
+      "sentence": "Tech firms can build a massive server hall in less than two years, while upgrading the regional power lines moves at a snail's pace.",
+      "sentenceZh": "科技公司不到兩年就能蓋好一座巨型伺服器機房，然而升級區域輸電線路卻進展得像蝸牛一樣慢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m04.mp3",
+      "prompt": "說話者透過這組對比，主要想點出什麼問題？",
+      "options": [
+        {
+          "key": "A",
+          "text": "科技公司蓋機房的速度太慢，趕不上氣候變遷"
+        },
+        {
+          "key": "B",
+          "text": "當地野生動物常干擾輸電線路的日常維修作業"
+        },
+        {
+          "key": "C",
+          "text": "區域輸電線路已經升級完成，但機房還沒有動工"
+        },
+        {
+          "key": "D",
+          "text": "電力基礎設施升級的速度遠遠落後於機房興建速度"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "less than two years（不到兩年）對比 at a snail's pace（極其緩慢），凸顯電網建設跟不上機房擴張。",
+      "phraseNote": "at a snail's pace（極為緩慢地）",
+      "tip": "while 在此表「然而、對比」，前後兩邊速度一快一慢正是解題關鍵。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "be passed on to",
+      "sentence": "The utility company says we need brand-new substations, and I'm worried those billion-dollar bills will simply be passed on to ordinary households.",
+      "sentenceZh": "電力公司說我們需要全新的變電所，但我擔心這些數十億美元的費用最後只會被轉嫁到一般家庭身上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m05.mp3",
+      "prompt": "說話者對興建新變電所最擔心的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心新建的變電所無法供應足夠的冬季暖氣電力"
+        },
+        {
+          "key": "B",
+          "text": "擔心電力公司找不到足夠的工程師來操作設備"
+        },
+        {
+          "key": "C",
+          "text": "擔心龐大的建設成本最終會轉嫁由一般家庭負擔"
+        },
+        {
+          "key": "D",
+          "text": "擔心一般家庭被迫搬離變電所周圍的住宅區"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "I'm worried... be passed on to ordinary households 直接表達對費用轉嫁給普通民眾的憂慮。",
+      "phraseNote": "be passed on to（轉嫁給、轉交給）",
+      "tip": "留意 pass on to 在財經與民生新聞裡常指「把成本轉嫁給消費者」。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "rely on",
+      "sentence": "Unlike older server farms that burned coal for power, these northern sites rely heavily on clean hydro and wind energy.",
+      "sentenceZh": "不像過去靠燃煤發電的老舊伺服器園區，這些北方場址高度仰賴潔淨的水力與風力發電。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m06.mp3",
+      "prompt": "說話者將北方新場址與舊型園區比較時，傳達了什麼訊息？",
+      "options": [
+        {
+          "key": "A",
+          "text": "北方新場址改採潔淨的水力與風電，比舊園區更環保"
+        },
+        {
+          "key": "B",
+          "text": "北方地區因為缺乏煤炭資源，只好暫時關閉舊園區"
+        },
+        {
+          "key": "C",
+          "text": "水力與風力發電太不穩定，目前仍不如燃煤可靠"
+        },
+        {
+          "key": "D",
+          "text": "所有舊型伺服器園區都已經搬遷到北方沿海地區"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Unlike older... rely heavily on clean hydro and wind 明顯是在肯定北方新場址的潔淨能源優勢。",
+      "phraseNote": "rely heavily on（高度仰賴）",
+      "tip": "句首的 Unlike（不像……）專門用來帶出新舊做法的明顯差異。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "promise",
+      "sentence": "The developer promised hundreds of local jobs, yet once construction ended, only a small team of technicians stayed to run the automated building.",
+      "sentenceZh": "開發商當初承諾會帶來數百個在地工作機會，但工程一結束，只剩一小批技術人員留守運作這棟自動化大樓。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m07.mp3",
+      "prompt": "說話者對開發商的就業承諾抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "肯定開發商超額兌現承諾，讓全鎮居民都有工作"
+        },
+        {
+          "key": "B",
+          "text": "認為當地民眾不願意接受自動化大樓的技術訓練"
+        },
+        {
+          "key": "C",
+          "text": "表示工程還在進行中，未來仍會招募數百名建築工人"
+        },
+        {
+          "key": "D",
+          "text": "覺得實際留下的長期職缺遠比當初承諾的少得多"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "promised hundreds... yet only a small team stayed 點出「口頭承諾多、實際長期職缺很少」的落差。",
+      "phraseNote": "promise（承諾）；automated（自動化的）",
+      "tip": "注意 once construction ended（施工結束後）與 only a small team 的對比語氣。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "put pressure on",
+      "sentence": "When three massive data centers connect to the same small-town grid at once, it puts tremendous pressure on the entire power supply.",
+      "sentenceZh": "當三座巨型資料中心同時接上同一個小鎮的電網時，會對整個電力供應造成龐大壓力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m08.mp3",
+      "prompt": "說話者提到三座資料中心同時併網，主要是為了說明什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鎮電網因此變得更有彈性，也更容易降低電價"
+        },
+        {
+          "key": "B",
+          "text": "同時接入多座大型機房會讓當地電網承受過重負荷"
+        },
+        {
+          "key": "C",
+          "text": "三家公司決定共同出資替小鎮建造全新的水力大壩"
+        },
+        {
+          "key": "D",
+          "text": "小鎮居民因為用電量過大，導致資料中心被迫停機"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "puts tremendous pressure on the entire power supply 明確指出電力系統面臨沉重負荷。",
+      "phraseNote": "put pressure on（對……造成壓力）",
+      "tip": "tremendous（極大的）加強了 pressure 的程度，表示這不是輕微問題。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "weigh the pros and cons",
+      "sentence": "Before our council approves another server park, we really need to weigh the pros and cons instead of rushing into a quick decision.",
+      "sentenceZh": "在市議會批准另一座伺服器園區之前，我們真的應該先權衡利弊，而不是倉促做出決定。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m09.mp3",
+      "prompt": "說話者對市議會接下來的審查流程有什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議議會立刻通過申請，以免企業轉往其他城鎮"
+        },
+        {
+          "key": "B",
+          "text": "呼籲議會先仔細評估利弊得失，不要急著倉促定案"
+        },
+        {
+          "key": "C",
+          "text": "要求議會全面禁止所有科技設施進入這座城市"
+        },
+        {
+          "key": "D",
+          "text": "希望議會把園區交由開發商自行決定興建地點"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "weigh the pros and cons instead of rushing 清楚展現理性審慎、反對倉促拍板的立場。",
+      "phraseNote": "weigh the pros and cons（權衡利弊得失）",
+      "tip": "pros 代表優點、cons 代表缺點，加上 instead of rushing 更明確表達「別急著決定」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "complaint",
+      "sentence": "The town official brushed off our noise complaint as a minor issue, even though the cooling fans hum outside my window all night.",
+      "sentenceZh": "鎮上官員把我們對噪音的投訴當成小事輕輕帶過，即使冷卻風扇整晚都在我窗外嗡嗡作響。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m10.mp3",
+      "prompt": "說話者對鎮上官員的回應感到如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "非常滿意官員迅速派人修好了窗外的冷卻風扇"
+        },
+        {
+          "key": "B",
+          "text": "體諒官員公務繁忙，決定撤回先前的噪音投訴"
+        },
+        {
+          "key": "C",
+          "text": "同意噪音其實很輕微，不值得大費周章處理"
+        },
+        {
+          "key": "D",
+          "text": "對官員輕描淡寫敷衍處理居民的噪音困擾感到不滿"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "brushed off... as a minor issue, even though... all night 充滿對官方敷衍態度的不滿與無奈。",
+      "phraseNote": "brush off（輕描淡寫地打發）；complaint（投訴）",
+      "tip": "even though（即使）後面的「整晚都在窗外嗡嗡響」直接反駁了官員口中的小問題。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "keep up with",
+      "sentence": "Even with extra wind turbines running day and night, our regional grid can barely keep up with the sudden surge in computing power.",
+      "sentenceZh": "即使額外的風力發電機日夜運轉，我們的區域電網仍勉強才能跟上算力需求的突然暴增。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m11.mp3",
+      "prompt": "根據這句話，該地區目前的電力供應狀況如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "就算加開風力發電，電網依然吃緊、幾乎趕不上需求"
+        },
+        {
+          "key": "B",
+          "text": "加裝風力發電機後，電力已經多到可以大量外銷"
+        },
+        {
+          "key": "C",
+          "text": "因為算力需求突然下降，風力發電機多數處於閒置狀態"
+        },
+        {
+          "key": "D",
+          "text": "該地區決定全面放棄風電，改以傳統發電方式應對"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "barely keep up with（勉強才能跟上、幾乎跟不上）帶有明顯否定與吃緊意味。",
+      "phraseNote": "barely keep up with（幾乎跟不上）",
+      "tip": "聽到 barely（幾乎不、勉強）千萬別誤會成「輕鬆達成」，它接近否定語氣！"
+    },
+    {
+      "id": "m12",
+      "targetWord": "drain",
+      "sentence": "Some farmers worry that gigantic server centers could drain the local power reserve and leave nearby farms facing higher rates.",
+      "sentenceZh": "有些農民擔心巨型伺服器中心會耗盡當地的備用電力，讓附近的農場面臨更高的電費費率。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m12.mp3",
+      "prompt": "農民們對巨型伺服器中心感到憂心的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心農場產出的乳製品會因為交通不便而賣不出去"
+        },
+        {
+          "key": "B",
+          "text": "擔心資料中心占走農地，導致大家完全無法耕作"
+        },
+        {
+          "key": "C",
+          "text": "擔心機房耗盡當地電力儲備，連帶推升附近農場的電價"
+        },
+        {
+          "key": "D",
+          "text": "擔心伺服器發出的高溫會讓冬天的農田提前融雪"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "drain the local power reserve and leave... facing higher rates 點出資源耗盡與電費上漲的雙重擔憂。",
+      "phraseNote": "drain（耗盡）；rate（費率）",
+      "tip": "注意 leave + 受詞 + V-ing 表示「使……陷入某種處境」。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "in the long run",
+      "sentence": "Building a heat-sharing network costs a lot up front, yet engineers insist it will lower heating bills for everyone in the long run.",
+      "sentenceZh": "興建廢熱共享管網初期花費很高，但工程師堅持從長遠來看，這能幫大家降低暖氣費。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m13.mp3",
+      "prompt": "工程師對廢熱共享管網抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為初期花費太高，不值得花時間繼續規劃"
+        },
+        {
+          "key": "B",
+          "text": "認為這套系統只能讓科技公司省錢，對住戶無益"
+        },
+        {
+          "key": "C",
+          "text": "認為管網需要經常汰換，長期維護成本會越來越高"
+        },
+        {
+          "key": "D",
+          "text": "雖然前期投入較大，但長遠而言能幫大家省下暖氣支出"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "costs a lot up front, yet... lower heating bills in the long run 是典型「先讓步、後肯定長期效益」的論述。",
+      "phraseNote": "up front（前期、預先）；in the long run（從長遠來看）",
+      "tip": "聽到 yet + in the long run，代表重點在於長期的正面回報。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "cut down on",
+      "sentence": "If we let icy outdoor air cool the server racks directly, we can cut down on energy waste without slowing down our models.",
+      "sentenceZh": "如果我們讓冰冷的戶外空氣直接替伺服器機架降溫，就能在不拖慢模型速度的情況下減少能源浪費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m14.mp3",
+      "prompt": "說話者對採用戶外冷空氣直吹降溫的評價是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然能節省電力，但會讓電腦運算速度明顯變慢"
+        },
+        {
+          "key": "B",
+          "text": "既能有效減少能源浪費，又不會影響模型的運作效率"
+        },
+        {
+          "key": "C",
+          "text": "只有在使用舊型伺服器機架時才能發揮降溫效果"
+        },
+        {
+          "key": "D",
+          "text": "必須先全面暫停模型訓練，才能導入戶外冷空氣"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "cut down on energy waste without slowing down 同時肯定節能與效能兩不誤。",
+      "phraseNote": "cut down on（減少、削減）",
+      "tip": "without slowing down（不會變慢）是個雙重保障，用來排除「犧牲效能」的干擾選項。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "pose a challenge",
+      "sentence": "Attracting green tech is great news, still, protecting quiet rural landscapes while welcoming huge factories poses a real challenge.",
+      "sentenceZh": "吸引綠色科技進駐是好消息，不過要在迎接大型廠房的同時守護寧靜的鄉村景觀，確實是一大挑戰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m15.mp3",
+      "prompt": "說話者想表達的核心觀點是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鄉村地區完全不歡迎任何形式的綠色科技投資"
+        },
+        {
+          "key": "B",
+          "text": "只要科技公司夠環保，鄉村景觀就不會受到任何影響"
+        },
+        {
+          "key": "C",
+          "text": "如何在引進大型科技設施與維護鄉村風貌間取得平衡並不容易"
+        },
+        {
+          "key": "D",
+          "text": "綠色科技廠房應該全部集中在大型都會區內興建"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "great news, still... poses a real challenge 表示肯定好處但也點出兩難挑戰。",
+      "phraseNote": "pose a challenge（構成挑戰、帶來難題）",
+      "tip": "句中插在逗號間的 still 相當於「不過、然而」，是口語中常見的轉折信號。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "run out of",
+      "sentence": "Unless the region upgrades its transmission network soon, new local businesses might actually run out of room on the power grid.",
+      "sentenceZh": "除非這個地區盡快升級輸電網絡，否則在地新創店家可能真的會在電網上分不到可用電量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m16.mp3",
+      "prompt": "根據說話者的警告，如果輸電網絡不盡快升級，會發生什麼事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在地新企業可能會面臨電網容量不足、無電可用的困境"
+        },
+        {
+          "key": "B",
+          "text": "當地居民將被迫自行鋪設輸電線路到市中心"
+        },
+        {
+          "key": "C",
+          "text": "既有的輸電網絡會因為用電量太少而被迫拆除"
+        },
+        {
+          "key": "D",
+          "text": "新創企業將獲得電力公司提供的免費升級補助"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Unless... upgrades soon, new local businesses might run out of room on the power grid 點出電網容量吃緊的迫切危機。",
+      "phraseNote": "run out of（用完、耗盡）",
+      "tip": "unless 相當於 if... not（除非），聽力裡常搭配警訊或負面後果。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "tax",
+      "sentence": "Thanks to the new tax revenue from the server park, our tiny village finally has enough funding to renovate the elementary school.",
+      "sentenceZh": "多虧伺服器園區帶來的新稅收，我們這個小村莊終於有足夠經費來整修國小校舍了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m17.mp3",
+      "prompt": "說話者對伺服器園區帶來的影響抱持什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "抱怨小村莊必須繳交更多稅金來補貼園區建設"
+        },
+        {
+          "key": "B",
+          "text": "對園區稅收讓村莊得以翻修小學感到正面與欣慰"
+        },
+        {
+          "key": "C",
+          "text": "擔心村裡的小學會因為園區進駐而被迫遷校"
+        },
+        {
+          "key": "D",
+          "text": "希望園區能直接派工程師到小學教授電腦課程"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Thanks to（多虧）與 finally has enough funding（終於有足夠經費）清楚展現正面欣慰的態度。",
+      "phraseNote": "thanks to（多虧、由於）；tax revenue（稅收）",
+      "tip": "句首的 Thanks to 通常是表達正面感謝或肯定成果的強烈線索。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "ordinary",
+      "sentence": "If big tech companies drive up electricity demand, they should pay for the grid upgrades rather than leaving ordinary citizens with the bill.",
+      "sentenceZh": "如果是大型科技公司推升了電力需求，電網升級就該由他們買單，而不是把帳單留給一般民眾。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m18.mp3",
+      "prompt": "說話者對電網升級費用的分攤方式有什麼主張？",
+      "options": [
+        {
+          "key": "A",
+          "text": "主張誰推升用電需求就該由誰出錢，不該由一般民眾埋單"
+        },
+        {
+          "key": "B",
+          "text": "主張一般民眾和科技公司應該平均分攤所有電網建設費"
+        },
+        {
+          "key": "C",
+          "text": "認為電網根本不需要升級，大家減少用電就能解決問題"
+        },
+        {
+          "key": "D",
+          "text": "建議政府提高一般民眾的電費，以吸引更多科技公司進駐"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "they should pay... rather than leaving ordinary citizens with the bill 立場非常明確：使用者付費，反對全民埋單。",
+      "phraseNote": "rather than（而不是）；leave sb with the bill（把帳單留給某人）",
+      "tip": "rather than 後面接的是說話者反對的選項，前面才是他支持的主張。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "innovation",
+      "sentence": "Cooling data centers with subzero winter air isn't just clever innovation; it also proves geography can shape a greener digital future.",
+      "sentenceZh": "用零下冬季冷空氣來替資料中心降溫不只是聰明的創新，更證明地理環境也能形塑更環保的數位未來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/m19.mp3",
+      "prompt": "說話者如何評價在極寒地區運用冷空氣降溫的做法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這項做法雖然有創意，但對環保幾乎沒有幫助"
+        },
+        {
+          "key": "B",
+          "text": "認為數位科技發展最後一定會破壞極寒地區的地理環境"
+        },
+        {
+          "key": "C",
+          "text": "覺得這種創新只適合短期實驗，無法在現實中運作"
+        },
+        {
+          "key": "D",
+          "text": "高度肯定這既是巧妙創新，也展現地理優勢有助於綠色數位發展"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "isn't just clever innovation; it also proves... greener digital future 是「不僅……而且更……」的強烈正面評價。",
+      "phraseNote": "not just ...; also ...（不僅……而且……）",
+      "tip": "注意 isn't just 不是在否定 innovation，而是用來引出更進一步的肯定！"
+    },
+    {
+      "id": "m20",
+      "targetWord": "rapid",
+      "sentence": "We aren't against digital progress at all; we just want a steady plan instead of a rapid rush that ignores the community.",
+      "sentenceZh": "我們一點也不反對數位進步；我們只是想要一份穩健的規劃，而不是忽視社區聲音的倉促擴張。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/m20.mp3",
+      "prompt": "聽完這句話，說話者的真正立場是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "堅決反對任何數位科技進入當地社區"
+        },
+        {
+          "key": "B",
+          "text": "希望加快施工速度，盡快完成所有資料中心"
+        },
+        {
+          "key": "C",
+          "text": "支持數位發展，但要求有周全且兼顧社區的穩健規劃"
+        },
+        {
+          "key": "D",
+          "text": "認為社區居民不需要參與科技建案的規劃討論"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "aren't against progress... just want a steady plan instead of a rapid rush 展現理性、有條件支持的立場。",
+      "phraseNote": "be against（反對）；steady plan（穩健計畫）",
+      "tip": "先釐清「不反對（aren't against）」，再聽 just want 後面的真正訴求，就不會誤選極端選項。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Why are so many tech companies building data centers in northern Europe?",
+      "stemZh": "為什麼有這麼多科技公司在北歐興建資料中心？",
+      "stemAudio": "sail-listening/audio/G1-L17/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I booked a flight to northern Europe next month.",
+          "zh": "對啊，我訂了下個月飛北歐的機票。",
+          "audio": "sail-listening/audio/G1-L17/r01_a.mp3",
+          "trap": "答非所問：Why 問句不能用 Yes 回答，且只抓到 northern Europe。"
+        },
+        {
+          "key": "B",
+          "text": "Because the cold climate and clean power cut cooling costs.",
+          "zh": "因為寒冷氣候與潔淨電力能大幅降低冷卻成本。",
+          "audio": "sail-listening/audio/G1-L17/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The center opens at nine every weekday morning.",
+          "zh": "那座中心每週一到週五早上九點開門。",
+          "audio": "sail-listening/audio/G1-L17/r01_c.mp3",
+          "trap": "一詞多義陷阱：把 data center 誤當成一般社區中心營業時間。"
+        },
+        {
+          "key": "D",
+          "text": "No, they prefer warmer weather for their office picnics.",
+          "zh": "不，他們比較喜歡溫暖天氣辦公司野餐。",
+          "audio": "sail-listening/audio/G1-L17/r01_d.mp3",
+          "trap": "語意離題，且 Why 問句不可用 No 回應。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why are ... building in northern Europe? ↔ Because the cold climate and clean power cut cooling costs.",
+      "explanation": "問句詢問在北歐蓋資料中心的原因（Why），(B) 具體指出低溫氣候與潔淨電力能省下冷卻成本，回應最貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Does this new server facility rely on renewable energy?",
+      "stemZh": "這座新的伺服器設施是仰賴再生能源嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I renewed my library card yesterday afternoon.",
+          "zh": "我昨天下午續借並更新了圖書證。",
+          "audio": "sail-listening/audio/G1-L17/r02_a.mp3",
+          "trap": "同字源陷阱：聽到 renewable 就聯想到 renew a library card。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, it takes about twenty minutes by train.",
+          "zh": "對，搭火車大概需要二十分鐘。",
+          "audio": "sail-listening/audio/G1-L17/r02_b.mp3",
+          "trap": "答非所問：沒有回應能源來源。"
+        },
+        {
+          "key": "C",
+          "text": "Please turn off the lights before leaving the gym.",
+          "zh": "離開體育館前請把電燈關掉。",
+          "audio": "sail-listening/audio/G1-L17/r02_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, it runs almost entirely on nearby hydro and wind power.",
+          "zh": "是的，它幾乎完全靠附近的水力與風力發電運作。",
+          "audio": "sail-listening/audio/G1-L17/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "rely on renewable energy ↔ runs almost entirely on nearby hydro and wind power",
+      "explanation": "問句為 Yes/No 疑問句，詢問是否使用再生能源，(D) 用水力與風力發電換句話說回應，最自然正確。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "How does the village reuse waste heat from the data center?",
+      "stemZh": "這個村莊是如何重複利用資料中心的廢熱？",
+      "stemAudio": "sail-listening/audio/G1-L17/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They pipe the warm water to heat nearby homes and greenhouses.",
+          "zh": "他們用管線把溫水輸送去替附近的住家和溫室供暖。",
+          "audio": "sail-listening/audio/G1-L17/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Don't waste your money on a broken heater.",
+          "zh": "別把錢浪費在壞掉的暖爐上。",
+          "audio": "sail-listening/audio/G1-L17/r03_b.mp3",
+          "trap": "一詞多義陷阱：把名詞 waste heat（廢熱）誤聽成動詞「浪費錢」。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the village is famous for its quiet winter festivals.",
+          "zh": "對，這座村莊以寧靜的冬季慶典聞名。",
+          "audio": "sail-listening/audio/G1-L17/r03_c.mp3",
+          "trap": "How 問句不能只用 Yes 回答，且未說明如何利用廢熱。"
+        },
+        {
+          "key": "D",
+          "text": "My waist feels much better after stretching.",
+          "zh": "伸展之後我的腰感覺舒服多了。",
+          "audio": "sail-listening/audio/G1-L17/r03_d.mp3",
+          "trap": "同音陷阱：把 waste（廢棄的）誤聽成 waist（腰部）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How does ... reuse waste heat? ↔ pipe the warm water to heat nearby homes and greenhouses",
+      "explanation": "問句問「如何（How）」再利用廢熱，(A) 具體說明透過管線把熱能送到住家與溫室供暖，為正解。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Aren't you worried that rapid expansion might put pressure on our power grid?",
+      "stemZh": "你不擔心快速擴張可能會對我們的電網造成壓力嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my blood pressure was totally normal at the clinic.",
+          "zh": "不會，我在診所量的血壓完全正常。",
+          "audio": "sail-listening/audio/G1-L17/r04_a.mp3",
+          "trap": "同字陷阱：聽到 pressure 就跳到血壓（blood pressure）。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, you can press the green button to start.",
+          "zh": "沒問題，你可以按綠色按鈕開始。",
+          "audio": "sail-listening/audio/G1-L17/r04_b.mp3",
+          "trap": "字形／聲音陷阱：把 pressure 聯想到動詞 press。"
+        },
+        {
+          "key": "C",
+          "text": "I am, especially since upgrading the power lines takes years.",
+          "zh": "我很擔心，特別是因為升級輸電線路要花好幾年。",
+          "audio": "sail-listening/audio/G1-L17/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Great, I love reading about rapid rivers in geography class.",
+          "zh": "太棒了，我最喜歡在地理課讀到湍急河流。",
+          "audio": "sail-listening/audio/G1-L17/r04_d.mp3",
+          "trap": "答非所問：只抓到 rapid 一字卻完全離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Aren't you worried ... put pressure on our power grid? ↔ I am, especially since upgrading the power lines takes years.",
+      "explanation": "否定疑問句詢問對方是否擔心電網壓力，(C) 以 I am（我確實擔心）並補充線路升級耗時來呼應，最合邏輯。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Why is the new substation project moving at a snail's pace?",
+      "stemZh": "為什麼新的變電所工程進度像蝸牛一樣慢？",
+      "stemAudio": "sail-listening/audio/G1-L17/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Permits and frozen ground have delayed the work for months.",
+          "zh": "許可審查和結凍的地面已經讓工程延宕了好幾個月。",
+          "audio": "sail-listening/audio/G1-L17/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because snails usually come out after a heavy rain.",
+          "zh": "因為蝸牛通常會在下大雨之後才爬出來。",
+          "audio": "sail-listening/audio/G1-L17/r05_b.mp3",
+          "trap": "字面陷阱：把慣用語 at a snail's pace 當成真的在講蝸牛。"
+        },
+        {
+          "key": "C",
+          "text": "The subway station is two blocks past the bank.",
+          "zh": "捷運站就在過了銀行兩個街口的地方。",
+          "audio": "sail-listening/audio/G1-L17/r05_c.mp3",
+          "trap": "同音字群陷阱：把 substation（變電所）誤聽成 subway station（捷運站）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I always pace around the room before a speech.",
+          "zh": "對，我演講前總會在房間裡踱步。",
+          "audio": "sail-listening/audio/G1-L17/r05_d.mp3",
+          "trap": "一詞多義陷阱：把名詞 pace（速度）誤當動詞「踱步」。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "moving at a snail's pace（進度極慢）↔ delayed the work for months",
+      "explanation": "問句詢問變電所進度緩慢的原因，(A) 指出許可審查與地面結冰導致延誤，直接回答 Why。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Will the extra cost of upgrading the grid be passed on to local families?",
+      "stemZh": "升級電網的額外成本會被轉嫁給當地家庭嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my brother finally passed his driving test this morning.",
+          "zh": "對啊，我哥今天早上終於通過駕照考試了。",
+          "audio": "sail-listening/audio/G1-L17/r06_a.mp3",
+          "trap": "同字陷阱：把 passed on to 誤聽成 pass a test（通過考試）。"
+        },
+        {
+          "key": "B",
+          "text": "Sorry, I didn't bring my family photo album today.",
+          "zh": "抱歉，我今天沒帶家庭相簿出門。",
+          "audio": "sail-listening/audio/G1-L17/r06_b.mp3",
+          "trap": "答非所問：只抓到 family 一字。"
+        },
+        {
+          "key": "C",
+          "text": "Officials say electric rates might rise slightly next year.",
+          "zh": "官員說電費費率明年可能會微幅調漲。",
+          "audio": "sail-listening/audio/G1-L17/r06_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Please pass me the salt when you finish eating.",
+          "zh": "你吃完的時候請把鹽巴遞給我。",
+          "audio": "sail-listening/audio/G1-L17/r06_d.mp3",
+          "trap": "一詞多義陷阱：把 pass on（轉嫁）誤當成餐桌上的「遞東西」。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "extra cost ... be passed on to local families ↔ electric rates might rise slightly next year",
+      "explanation": "問句詢問費用是否會轉嫁給住戶，(C) 以「官員說電費明年可能微漲」間接具體回答，非常道地。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Did the town council approve the new building site yet?",
+      "stemZh": "鎮議會批准那處新的建築場址了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the mountain view was truly an amazing sight.",
+          "zh": "對，那片山景真是令人驚嘆的景象。",
+          "audio": "sail-listening/audio/G1-L17/r07_a.mp3",
+          "trap": "同音陷阱：把 site（場址）誤聽成 sight（景象）。"
+        },
+        {
+          "key": "B",
+          "text": "I forgot the password to that website again.",
+          "zh": "我又忘記那個網站的密碼了。",
+          "audio": "sail-listening/audio/G1-L17/r07_b.mp3",
+          "trap": "一詞多義陷阱：把 building site（場址）誤當成 website（網站）。"
+        },
+        {
+          "key": "C",
+          "text": "No, the building is right next to the post office.",
+          "zh": "不，那棟大樓就在郵局正旁邊。",
+          "audio": "sail-listening/audio/G1-L17/r07_c.mp3",
+          "trap": "答非所問：問的是批准與否，不是位置。"
+        },
+        {
+          "key": "D",
+          "text": "Not yet—they want to weigh the pros and cons first.",
+          "zh": "還沒——他們想先權衡利弊得失。",
+          "audio": "sail-listening/audio/G1-L17/r07_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "approve ... yet? ↔ Not yet—they want to weigh the pros and cons first.",
+      "explanation": "問句問「批准了沒（yet）」，(D) 用 Not yet 並說明要先權衡利弊，銜接最流暢。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why did your neighbors file a formal complaint about the server park?",
+      "stemZh": "你的鄰居為什麼對伺服器園區提出正式投訴？",
+      "stemAudio": "sail-listening/audio/G1-L17/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the park playground needs two more swings.",
+          "zh": "因為公園遊樂場還需要多裝兩座鞦韆。",
+          "audio": "sail-listening/audio/G1-L17/r08_a.mp3",
+          "trap": "一詞多義陷阱：把 server park（園區）誤當成一般社區公園。"
+        },
+        {
+          "key": "B",
+          "text": "The giant cooling fans kept humming loud enough to wake them up.",
+          "zh": "巨型冷卻風扇整晚嗡嗡作響，大聲到把他們吵醒。",
+          "audio": "sail-listening/audio/G1-L17/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can help you fill out that club form.",
+          "zh": "沒問題，我可以幫你填那張社團表格。",
+          "audio": "sail-listening/audio/G1-L17/r08_c.mp3",
+          "trap": "發音相近陷阱：把 file / formal 聯想到 fill out a form。"
+        },
+        {
+          "key": "D",
+          "text": "They really enjoyed the free tour of the new library.",
+          "zh": "他們非常喜歡新圖書館的免費導覽。",
+          "audio": "sail-listening/audio/G1-L17/r08_d.mp3",
+          "trap": "語意相反且離題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why ... file a formal complaint? ↔ The giant cooling fans kept humming loud enough to wake them up.",
+      "explanation": "問句問鄰居投訴的原因，(B) 具體點出冷卻風扇太吵讓人睡不著，完全契合語境。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "How can data centers cut down on their carbon emissions?",
+      "stemZh": "資料中心可以如何減少它們的碳排放？",
+      "stemAudio": "sail-listening/audio/G1-L17/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Use sharp scissors to cut down the paper banner.",
+          "zh": "用鋒利的剪刀把紙布條剪下來。",
+          "audio": "sail-listening/audio/G1-L17/r09_a.mp3",
+          "trap": "字面陷阱：把 cut down on（減少）誤解成用剪刀剪東西。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the science museum offers free admission on Sundays.",
+          "zh": "對，科學博物館週日免費入場。",
+          "audio": "sail-listening/audio/G1-L17/r09_b.mp3",
+          "trap": "發音相近陷阱：把 emissions（排放）誤聽成 admission（入場費）。"
+        },
+        {
+          "key": "C",
+          "text": "By using cold outdoor air and switching to renewable power.",
+          "zh": "透過使用寒冷戶外空氣並改採再生能源。",
+          "audio": "sail-listening/audio/G1-L17/r09_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "They built a wide parking lot behind the old mall.",
+          "zh": "他們在舊商場後面蓋了一座寬敞的停車場。",
+          "audio": "sail-listening/audio/G1-L17/r09_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How can ... cut down on carbon emissions? ↔ By using cold outdoor air and switching to renewable power.",
+      "explanation": "How 問句詢問減碳方法，(C) 以 By + V-ing 明確提出「用冷空氣＋換再生能源」，最標準正確。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Do you think the new server center really created enough jobs for locals?",
+      "stemZh": "你覺得那座新伺服器中心真的為當地人創造了足夠的工作機會嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not really—most of the daily work inside is automated.",
+          "zh": "其實沒有——裡頭大多數日常工作都是自動化的。",
+          "audio": "sail-listening/audio/G1-L17/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I always save my files on the school server.",
+          "zh": "對，我都會把檔案存在學校伺服器上。",
+          "audio": "sail-listening/audio/G1-L17/r10_b.mp3",
+          "trap": "答非所問：只抓到 server 一字。"
+        },
+        {
+          "key": "C",
+          "text": "I bought an automatic umbrella before the rainy season.",
+          "zh": "我在雨季前買了一把自動傘。",
+          "audio": "sail-listening/audio/G1-L17/r10_c.mp3",
+          "trap": "同字源離題陷阱：想到 automatic 卻完全無關就業問題。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the local bakery closes at six on Sundays.",
+          "zh": "沒問題，當地麵包店週日六點打烊。",
+          "audio": "sail-listening/audio/G1-L17/r10_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "created enough jobs for locals? ↔ Not really—most of the daily work inside is automated.",
+      "explanation": "問句問是否創造足夠在地職缺，(A) 回答「其實沒有，因為內部多數工作都自動化了」，邏輯連貫。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Can our old power lines keep up with the rising demand from AI chips?",
+      "stemZh": "我們的老舊電線跟得上人工智慧晶片不斷攀升的用電需求嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'd like a bag of potato chips with my sandwich.",
+          "zh": "我三明治想配一包洋芋片。",
+          "audio": "sail-listening/audio/G1-L17/r11_a.mp3",
+          "trap": "一詞多義陷阱：把 AI chips（晶片）誤當成 potato chips（洋芋片）。"
+        },
+        {
+          "key": "B",
+          "text": "Probably not, so engineers are planning major upgrades soon.",
+          "zh": "恐怕不行，所以工程師正計畫盡快進行大規模升級。",
+          "audio": "sail-listening/audio/G1-L17/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, please keep your voice down inside the study hall.",
+          "zh": "好的，在自修室裡請放低音量。",
+          "audio": "sail-listening/audio/G1-L17/r11_c.mp3",
+          "trap": "同字陷阱：把 keep up with 誤聽成 keep your voice down。"
+        },
+        {
+          "key": "D",
+          "text": "The line at the cafeteria moved very fast today.",
+          "zh": "今天餐廳排隊的隊伍前進得非常快。",
+          "audio": "sail-listening/audio/G1-L17/r11_d.mp3",
+          "trap": "一詞多義陷阱：把 power lines（電線）誤當成排隊人龍。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Can ... keep up with rising demand? ↔ Probably not, so engineers are planning major upgrades soon.",
+      "explanation": "問句以 Can 詢問老舊電線是否負荷得了，(B) 回答「恐怕不行，因此要規劃大規模升級」，自然貼切。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why did the village welcome the tech company's facility at first?",
+      "stemZh": "這座村莊當初一開始為什麼歡迎這家科技公司的設施？",
+      "stemAudio": "sail-listening/audio/G1-L17/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the company sells fresh dairy products every morning.",
+          "zh": "因為這家公司每天早上都賣新鮮乳製品。",
+          "audio": "sail-listening/audio/G1-L17/r12_a.mp3",
+          "trap": "語意離題：把科技設施誤當成乳品店。"
+        },
+        {
+          "key": "B",
+          "text": "No, they didn't welcome guests after ten at night.",
+          "zh": "不，他們晚上十點後不接待訪客。",
+          "audio": "sail-listening/audio/G1-L17/r12_b.mp3",
+          "trap": "Why 問句不能用 No 回答，且偏離主題。"
+        },
+        {
+          "key": "C",
+          "text": "The science teacher explained the topic clearly in class.",
+          "zh": "自然老師在課堂上把這個主題講解得很清楚。",
+          "audio": "sail-listening/audio/G1-L17/r12_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "They hoped the extra tax income would fund local schools and roads.",
+          "zh": "他們希望額外的稅收能資助當地學校與道路建設。",
+          "audio": "sail-listening/audio/G1-L17/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why did the village welcome the facility? ↔ hoped the extra tax income would fund local schools and roads",
+      "explanation": "問句問村莊一開始歡迎的原因，(D) 具體指出期待額外稅收能建設學校與道路，為正解。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Isn't green cooling equipment way too expensive for a new center?",
+      "stemZh": "綠色冷卻設備對一座新中心來說不是太貴了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It costs more at first, but it saves huge amounts in the long run.",
+          "zh": "一開始確實比較貴，但從長遠來看能省下龐大費用。",
+          "audio": "sail-listening/audio/G1-L17/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I went on a long run around the track this morning.",
+          "zh": "對，我今天早上沿著操場跑了長跑。",
+          "audio": "sail-listening/audio/G1-L17/r13_b.mp3",
+          "trap": "一詞多義陷阱：把 in the long run（長遠來看）誤當成跑步。"
+        },
+        {
+          "key": "C",
+          "text": "Please put the cold drinks back into the fridge.",
+          "zh": "請把冷飲放回冰箱裡。",
+          "audio": "sail-listening/audio/G1-L17/r13_c.mp3",
+          "trap": "答非所問：只抓到 cool/cold 的概念。"
+        },
+        {
+          "key": "D",
+          "text": "No, the math center is on the second floor.",
+          "zh": "不，數學中心在二樓。",
+          "audio": "sail-listening/audio/G1-L17/r13_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "way too expensive? ↔ costs more at first, but saves huge amounts in the long run",
+      "explanation": "問句質疑綠色冷卻設備太貴，(A) 先承認初期成本高，再用 but 帶出長遠更省錢的觀點，回應滿分。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "What kind of challenge does rapid data center growth pose to rural towns?",
+      "stemZh": "資料中心的快速成長對鄉村小鎮構成了什麼樣的挑戰？",
+      "stemAudio": "sail-listening/audio/G1-L17/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Everyone posed happily for a group photo by the lake.",
+          "zh": "大家都在湖邊開心地擺姿勢拍大合照。",
+          "audio": "sail-listening/audio/G1-L17/r14_a.mp3",
+          "trap": "一詞多義陷阱：把 pose a challenge（造成挑戰）誤當成拍照擺姿勢。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the rural train runs once every two hours.",
+          "zh": "是的，鄉村火車每兩小時開一班。",
+          "audio": "sail-listening/audio/G1-L17/r14_b.mp3",
+          "trap": "What 問句不可用 Yes 回答，且文意離題。"
+        },
+        {
+          "key": "C",
+          "text": "I challenged my cousin to a chess game last night.",
+          "zh": "我昨晚向表哥下戰帖玩了一盤西洋棋。",
+          "audio": "sail-listening/audio/G1-L17/r14_c.mp3",
+          "trap": "同字陷阱：聽到 challenge 就跳到比賽挑戰。"
+        },
+        {
+          "key": "D",
+          "text": "It can strain local power supplies and drive up utility bills.",
+          "zh": "這可能會讓當地電力供應吃緊，並推升水電帳單。",
+          "audio": "sail-listening/audio/G1-L17/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What kind of challenge ... pose? ↔ strain local power supplies and drive up utility bills",
+      "explanation": "問句問造成何種挑戰，(D) 精準點出電力吃緊與水電費上漲兩大問題，為正解。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What happened when three huge server halls opened in the same small town?",
+      "stemZh": "當三座巨型伺服器機房在同一個小鎮啟用時，發生了什麼事？",
+      "stemAudio": "sail-listening/audio/G1-L17/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The concert hall sold out all its seats in ten minutes.",
+          "zh": "音樂廳的座位在十分鐘內就全部售罄了。",
+          "audio": "sail-listening/audio/G1-L17/r15_a.mp3",
+          "trap": "同字陷阱：把 server hall 誤聽成 concert hall。"
+        },
+        {
+          "key": "B",
+          "text": "The town almost ran out of spare capacity on its power grid.",
+          "zh": "這座城鎮電網上的備用容量幾乎耗盡了。",
+          "audio": "sail-listening/audio/G1-L17/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Three students opened the classroom windows for fresh air.",
+          "zh": "三位學生打開教室窗戶呼吸新鮮空氣。",
+          "audio": "sail-listening/audio/G1-L17/r15_c.mp3",
+          "trap": "答非所問：只抓到 three 和 opened。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the town museum opens on Tuesday mornings.",
+          "zh": "是的，鎮立博物館週二早上開門。",
+          "audio": "sail-listening/audio/G1-L17/r15_d.mp3",
+          "trap": "What 問句不可用 Yes 回答，且離題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What happened when three huge server halls opened? ↔ almost ran out of spare capacity on its power grid",
+      "explanation": "問句問三座大型機房同時啟用的後果，(B) 指出小鎮電網備用容量幾近耗盡，前後因果最合理。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why do AI models require so much more electricity than normal websites?",
+      "stemZh": "為什麼人工智慧模型需要的電力比一般網站多出這麼多？",
+      "stemAudio": "sail-listening/audio/G1-L17/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because she wants to become a fashion model after college.",
+          "zh": "因為她大學畢業後想當一名時尚模特兒。",
+          "audio": "sail-listening/audio/G1-L17/r16_a.mp3",
+          "trap": "一詞多義陷阱：把 AI models（模型）誤當成 fashion model（模特兒）。"
+        },
+        {
+          "key": "B",
+          "text": "The electric guitar sounds much louder on stage.",
+          "zh": "電吉他在舞臺上聽起來大聲多了。",
+          "audio": "sail-listening/audio/G1-L17/r16_b.mp3",
+          "trap": "同字源離題陷阱：聽到 electricity 就想到 electric guitar。"
+        },
+        {
+          "key": "C",
+          "text": "Training them takes thousands of fast chips running nonstop.",
+          "zh": "訓練它們需要數千顆高速晶片不間斷地運作。",
+          "audio": "sail-listening/audio/G1-L17/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I visit that news website every morning.",
+          "zh": "對，我每天早上都會逛那個新聞網站。",
+          "audio": "sail-listening/audio/G1-L17/r16_d.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why ... require so much more electricity? ↔ Training them takes thousands of fast chips running nonstop.",
+      "explanation": "問句詢問人工智慧模型特別耗電的原因，(C) 解釋訓練過程需要大量晶片全天候運轉，清楚正確。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Did the freezing winter weather hurt the new northern data center?",
+      "stemZh": "嚴寒的冬季天氣有對這座新的北方資料中心造成損害嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm freezing! Could you close the balcony door?",
+          "zh": "我冷死了！你可以把陽台門關起來嗎？",
+          "audio": "sail-listening/audio/G1-L17/r17_a.mp3",
+          "trap": "答非所問：只抓到 freezing 就轉移成抱怨自己很冷。"
+        },
+        {
+          "key": "B",
+          "text": "My computer screen froze right before I saved my essay.",
+          "zh": "我的電腦螢幕在我存檔作文前剛好當機了。",
+          "audio": "sail-listening/audio/G1-L17/r17_b.mp3",
+          "trap": "一詞多義陷阱：把 freezing weather 聯想到電腦畫面當機（froze）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the weather report says sunny skies this weekend.",
+          "zh": "對，氣象預報說這週末會是晴朗好天氣。",
+          "audio": "sail-listening/audio/G1-L17/r17_c.mp3",
+          "trap": "文意無關且未回答問題。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the cold air helped cool the servers down naturally.",
+          "zh": "其實正好相反，冷空氣反而幫伺服器自然降溫。",
+          "audio": "sail-listening/audio/G1-L17/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Did the freezing weather hurt ...? ↔ Actually, the cold air helped cool the servers down naturally.",
+      "explanation": "問句問寒冬是否傷害了資料中心，(D) 用 Actually 巧妙反轉，說明冷空氣反而有助自然降溫，非常道地。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Are local residents against all forms of digital innovation?",
+      "stemZh": "當地居民反對所有形式的數位創新嗎？",
+      "stemAudio": "sail-listening/audio/G1-L17/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I received an invitation to her birthday dinner.",
+          "zh": "是的，我收到了她生日晚餐的邀請函。",
+          "audio": "sail-listening/audio/G1-L17/r18_a.mp3",
+          "trap": "發音相近陷阱：把 innovation（創新）誤聽成 invitation（邀請）。"
+        },
+        {
+          "key": "B",
+          "text": "No, they just want steady planning that protects their community.",
+          "zh": "不是的，他們只是希望有能保護社區的穩健規劃。",
+          "audio": "sail-listening/audio/G1-L17/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "My digital watch stopped working after swimming.",
+          "zh": "我的數位手錶游泳後就壞掉了。",
+          "audio": "sail-listening/audio/G1-L17/r18_c.mp3",
+          "trap": "同字離題陷阱：只抓到 digital 一字。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the president will give a short speech at noon.",
+          "zh": "沒問題，總統中午會發表簡短演說。",
+          "audio": "sail-listening/audio/G1-L17/r18_d.mp3",
+          "trap": "發音相近陷阱：把 residents（居民）誤聽成 president（總統）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "against all forms of digital innovation? ↔ No, they just want steady planning that protects their community.",
+      "explanation": "問句問居民是否全面反對數位創新，(B) 澄清並非反對，而是要求兼顧社區的穩健規劃，最準確。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Why are engineers testing natural cooling systems near the Arctic?",
+      "stemZh": "為什麼工程師正在北極圈附近測試自然冷卻系統？",
+      "stemAudio": "sail-listening/audio/G1-L17/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because our biology test has been moved to Friday.",
+          "zh": "因為我們的生物考試改到星期五了。",
+          "audio": "sail-listening/audio/G1-L17/r19_a.mp3",
+          "trap": "同字陷阱：把 testing（測試系統）誤聽成學校考試。"
+        },
+        {
+          "key": "B",
+          "text": "The polar bear exhibit at the zoo was really popular.",
+          "zh": "動物園的北極熊展區非常受歡迎。",
+          "audio": "sail-listening/audio/G1-L17/r19_b.mp3",
+          "trap": "聯想離題：聽到 Arctic 就跳到動物園北極熊。"
+        },
+        {
+          "key": "C",
+          "text": "They want to save energy and shrink the industry's carbon footprint.",
+          "zh": "他們想節省能源並縮減這個產業的碳足跡。",
+          "audio": "sail-listening/audio/G1-L17/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the engine needs fresh oil before our road trip.",
+          "zh": "不，引擎在我們公路旅行前需要換新機油。",
+          "audio": "sail-listening/audio/G1-L17/r19_d.mp3",
+          "trap": "發音陷阱：把 engineers 聯想到 engine，且 Why 問句不可用 No。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why are engineers testing natural cooling systems? ↔ save energy and shrink the industry's carbon footprint",
+      "explanation": "問句詢問測試自然冷卻系統的目的，(C) 說明是為了節能減碳，呼應本單元核心概念。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What should town leaders do before approving another huge server park?",
+      "stemZh": "鎮上領導人在批准另一座巨型伺服器園區前應該做什麼？",
+      "stemAudio": "sail-listening/audio/G1-L17/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They should check the power grid and listen to local residents.",
+          "zh": "他們應該先檢查電網負荷，並傾聽當地居民的意見。",
+          "audio": "sail-listening/audio/G1-L17/r20_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "They usually park their cars behind the town hall.",
+          "zh": "他們通常把車停在鎮公所後面。",
+          "audio": "sail-listening/audio/G1-L17/r20_b.mp3",
+          "trap": "一詞多義陷阱：把 server park（園區）誤當成動詞「停車」。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the leader arrived ten minutes ahead of schedule.",
+          "zh": "對，領隊比預定時間早十分鐘抵達。",
+          "audio": "sail-listening/audio/G1-L17/r20_c.mp3",
+          "trap": "What 問句不能用 Yes 回答，且文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Our class proved the math rule on the whiteboard.",
+          "zh": "我們班在白板上證明了那條數學公式。",
+          "audio": "sail-listening/audio/G1-L17/r20_d.mp3",
+          "trap": "發音相近陷阱：把 approving（批准）誤聽成 proved（證明）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What should town leaders do before approving ...? ↔ check the power grid and listen to local residents",
+      "explanation": "問句問批准前該做什麼（What should...），(A) 提出檢查電網與傾聽民意兩項具體建議，為正解。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Northern towns offer freezing air and plentiful clean power.",
+      "zh": "北方城鎮提供冰冷空氣與充沛的潔淨電力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd01.mp3",
+      "hint": "留意兩個形容詞「北方的」與「充沛的」，以及動詞第三人稱複數無 s。",
+      "phraseNote": "plentiful clean power（充沛的潔淨電力）",
+      "tip": "Northern 重音在首音節，plentiful 三音節注意拼字是 -i- 不是 -y-。"
+    },
+    {
+      "id": "fd02",
+      "text": "Large AI models require huge amounts of steady electricity.",
+      "zh": "大型人工智慧模型需要龐大且穩定的電力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd02.mp3",
+      "hint": "注意「大量」的固定片語用法，以及結尾那個五音節的名詞。",
+      "phraseNote": "huge amounts of（大量的）",
+      "tip": "amounts of 連音順暢，electricity 重音在第三音節 e-lec-TRI-ci-ty。"
+    },
+    {
+      "id": "fd03",
+      "text": "Cold outdoor air helps cool down rows of hot chips.",
+      "zh": "寒冷的戶外空氣有助於替成排發燙的晶片降溫。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd03.mp3",
+      "hint": "聽清楚動詞片語「降溫」，以及句尾「一排排發燙的晶片」。",
+      "phraseNote": "cool down（降溫、冷卻）",
+      "tip": "rows of 連音唸成 row-zov，chips 字尾複數 -s 不可漏打。"
+    },
+    {
+      "id": "fd04",
+      "text": "Many tech firms rely on renewable energy near the Arctic.",
+      "zh": "許多科技公司在北極圈附近仰賴再生能源。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd04.mp3",
+      "hint": "留意片語「仰賴」以及描述「可再生的」那個形容詞。",
+      "phraseNote": "rely on renewable energy（仰賴再生能源）",
+      "tip": "Arctic 記得大寫且中間有個容易漏掉的 c（Arc-tic）。"
+    },
+    {
+      "id": "fd05",
+      "text": "Some cities reuse waste heat to warm nearby apartments.",
+      "zh": "有些城市重複利用廢熱來替附近的公寓供暖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd05.mp3",
+      "hint": "注意動詞「重複利用」後面接的複合名詞，以及複數「公寓」。",
+      "phraseNote": "waste heat（廢熱）",
+      "tip": "waste（廢棄的）拼字別寫成 waist（腰部），apartments 留意複數 s。"
+    },
+    {
+      "id": "fd06",
+      "text": "Giant server parks can put sudden pressure on rural grids.",
+      "zh": "巨型伺服器園區可能會對鄉村電網造成突然的壓力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd06.mp3",
+      "hint": "聽清楚主詞「巨型伺服器園區」，以及「對……造成壓力」的片語。",
+      "phraseNote": "put pressure on（對……造成壓力）",
+      "tip": "parks 和 grids 都是複數，pressure 拼字是雙 s 要記牢。"
+    },
+    {
+      "id": "fd07",
+      "text": "Upgrading old power lines often moves at a snail's pace.",
+      "zh": "升級老舊輸電線路往往進展得像蝸牛一樣慢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd07.mp3",
+      "hint": "句首用動名詞當主詞，句尾是一個形容「極為緩慢」的慣用語。",
+      "phraseNote": "at a snail's pace（極為緩慢地）",
+      "tip": "動名詞主詞配單數動詞 moves，snail's 的所有格撇號記得加上。"
+    },
+    {
+      "id": "fd08",
+      "text": "Extra grid costs may soon be passed on to residents.",
+      "zh": "額外的電網成本很快可能會被轉嫁給居民。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd08.mp3",
+      "hint": "注意助動詞 may 後面的被動語態片語，以及複數名詞「居民」。",
+      "phraseNote": "be passed on to（被轉嫁給……）",
+      "tip": "passed on 連音時容易漏聽 -ed，但 be 動詞後必須用過去分詞 passed。"
+    },
+    {
+      "id": "fd09",
+      "text": "Natural cooling lets companies cut down on carbon emissions.",
+      "zh": "自然降溫讓企業能夠減少碳排放。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd09.mp3",
+      "hint": "注意使役動詞 lets 後接原形片語，以及句尾的「碳排放」。",
+      "phraseNote": "cut down on carbon emissions（減少碳排放）",
+      "tip": "emissions 有雙 s 且常用複數，cut down on 唸快時三個字會連成一串。"
+    },
+    {
+      "id": "fd10",
+      "text": "Local utilities must keep up with growing demand for electricity.",
+      "zh": "當地電力公司必須跟上不斷成長的用電需求。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd10.mp3",
+      "hint": "聽清楚助動詞 must 後面接的「跟上」三字片語與結尾長字。",
+      "phraseNote": "keep up with（跟上、趕上）",
+      "tip": "utilities 複數去 y 加 ies，electricity 重音在第三音節。"
+    },
+    {
+      "id": "fd11",
+      "text": "Developers promised new jobs and higher tax income for villages.",
+      "zh": "開發商承諾為村莊帶來新工作機會與更高的稅收。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd11.mp3",
+      "hint": "留意過去式動詞「承諾」，以及並列受詞裡的「稅收」。",
+      "phraseNote": "tax income（稅收）",
+      "tip": "promised 字尾 -ed 唸清音 /t/，villages 字尾 -es 唸 /ɪz/。"
+    },
+    {
+      "id": "fd12",
+      "text": "One farmer sent a formal complaint to the city official.",
+      "zh": "一位農民向市府官員寄出了一份正式投訴。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd12.mp3",
+      "hint": "注意過去式動詞 sent，以及「正式投訴」的英文說法。",
+      "phraseNote": "send a formal complaint（寄出正式投訴）",
+      "tip": "formal（正式的）與 farmer（農民）發音接近，留意各自母音。"
+    },
+    {
+      "id": "fd13",
+      "text": "Critics fear huge sites could drain the town's water supply.",
+      "zh": "批評者擔心巨型場址可能會耗盡這個城鎮的水資源供應。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd13.mp3",
+      "hint": "聽清楚「耗盡」的單音節動詞，以及「這個城鎮的」所有格寫法。",
+      "phraseNote": "drain the water supply（耗盡水資源供應）",
+      "tip": "sites 和 supply 字尾對比清楚，town's 的撇號 s 不可漏掉。"
+    },
+    {
+      "id": "fd14",
+      "text": "Voters need to weigh the pros and cons very carefully.",
+      "zh": "選民需要非常仔細地權衡利弊得失。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd14.mp3",
+      "hint": "重點是中間那個「權衡利弊」的五字慣用語與句尾副詞。",
+      "phraseNote": "weigh the pros and cons（權衡利弊得失）",
+      "tip": "weigh 別誤寫成 way，pros and cons 中間的 and 唸得非常輕。"
+    },
+    {
+      "id": "fd15",
+      "text": "Nordic regions take advantage of icy rivers and freezing winds.",
+      "zh": "北歐地區善用冰冷的河流與凜冽的寒風。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd15.mp3",
+      "hint": "留意「善用」這個三字片語，以及後面兩個並列的自然名詞。",
+      "phraseNote": "take advantage of（善用、充分利用）",
+      "tip": "advantage of 連音順暢，Nordic 字首大寫且 rivers、winds 皆為複數。"
+    },
+    {
+      "id": "fd16",
+      "text": "Rapid tech growth sometimes comes at a cost for villagers.",
+      "zh": "快速的科技成長有時會讓村民付出代價。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd16.mp3",
+      "hint": "注意單數主詞配第三人稱動詞 comes，加上「付出代價」的片語。",
+      "phraseNote": "come at a cost（伴隨代價而來）",
+      "tip": "comes at a 連音快，villagers 結尾的複數 /z/ 音要聽清楚。"
+    },
+    {
+      "id": "fd17",
+      "text": "Engineers designed a modern substation near the windy mountain valley.",
+      "zh": "工程師在多風的山谷附近設計了一座現代化變電所。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd17.mp3",
+      "hint": "聽清楚代表「變電所」的複合名詞，以及後方的地點片語。",
+      "phraseNote": "a modern substation（現代化變電所）",
+      "tip": "substation 由 sub + station 組成，designed 字尾 -ed 唸有聲 /d/。"
+    },
+    {
+      "id": "fd18",
+      "text": "Ordinary families should not pay for sudden corporate energy jumps.",
+      "zh": "一般家庭不應該替企業突然暴增的能源成本買單。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd18.mp3",
+      "hint": "留意句首形容詞「普通的」，以及表示「突然的」那個形容詞。",
+      "phraseNote": "ordinary families（一般家庭）",
+      "tip": "ordinary 重音在第一音節 OR-di-na-ry，corporate 注意中間的 o。"
+    },
+    {
+      "id": "fd19",
+      "text": "Small towns worry they might run out of clean water.",
+      "zh": "小鎮擔心他們可能會耗盡乾淨的水資源。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L17/fd19.mp3",
+      "hint": "主詞後接省略 that 的子句，裡面包含「用完、耗盡」片語。",
+      "phraseNote": "run out of（用完、耗盡）",
+      "tip": "run out of 連音聽起來像 run-ou-dov，整組一起記憶最有效率。"
+    },
+    {
+      "id": "fd20",
+      "text": "Sharing waste heat helps northern families save money in the long run.",
+      "zh": "共享廢熱從長遠來看能幫助北方家庭省錢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L17/fd20.mp3",
+      "hint": "句首用動名詞片語當主詞，句尾則是表示「從長遠來看」的四字片語。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "Sharing waste heat 當單數主詞配 helps，in the long run 節奏連貫流暢。"
+    }
+  ]
+}

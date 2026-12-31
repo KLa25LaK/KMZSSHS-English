@@ -1,0 +1,3095 @@
+{
+  "id": "G1-L22",
+  "num": 22,
+  "label": "第 22 回：從馬車到自動駕駛：打造零事故的友善街道",
+  "enTitle": "Safer Streets for All: Rethinking Traffic, Vehicles, and Urban Travel",
+  "relatedReading": "對應高一閱讀第 22 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "skilled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟練的；技術好的",
+      "colloc": "a skilled driver（技術純熟的駕駛）",
+      "ex": "Even a skilled driver needs to slow down in heavy rain.",
+      "exZh": "即使是技術純熟的駕駛，在大雨中也需要放慢速度。",
+      "audioW": "sail-listening/audio/G1-L22/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "carpenter",
+      "type": "word",
+      "pos": "n.",
+      "zh": "木匠；木工",
+      "colloc": "a local carpenter（當地木匠）",
+      "ex": "Long ago, a local carpenter built sturdy wooden wheels by hand.",
+      "exZh": "很久以前，當地木匠會親手打造堅固的木輪。",
+      "audioW": "sail-listening/audio/G1-L22/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "wooden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "木製的；木頭的",
+      "colloc": "a wooden bridge（木造橋樑）",
+      "ex": "This old wooden bridge is open only to walkers and bikes.",
+      "exZh": "這座古老的木造橋樑只開放給行人和單車通行。",
+      "audioW": "sail-listening/audio/G1-L22/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "carriage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "馬車；車廂",
+      "colloc": "a horse carriage（馬車）",
+      "ex": "Before cars appeared, a horse carriage moved slowly down the street.",
+      "exZh": "在汽車出現以前，馬車會沿著街道緩緩行駛。",
+      "audioW": "sail-listening/audio/G1-L22/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "avenue",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大道；林蔭道",
+      "colloc": "a wide avenue（寬闊的大道）",
+      "ex": "The city planted shade trees along the wide avenue for walkers.",
+      "exZh": "市政府沿著這條寬闊大道種植遮蔭樹給行人使用。",
+      "audioW": "sail-listening/audio/G1-L22/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "steel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鋼；鋼鐵",
+      "colloc": "strong steel（堅固的鋼鐵）",
+      "ex": "Modern bikes and cars rely on strong steel frames for safety.",
+      "exZh": "現代單車和汽車都仰賴堅固的鋼鐵車架來確保安全。",
+      "audioW": "sail-listening/audio/G1-L22/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "speed",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "速度；超速行駛",
+      "colloc": "speed limit（速限）",
+      "ex": "Drivers must respect the lower speed limit near elementary schools.",
+      "exZh": "駕駛人在小學附近必須遵守較低的速限規定。",
+      "audioW": "sail-listening/audio/G1-L22/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "crash",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "撞車事故；撞擊",
+      "colloc": "prevent a crash（預防車禍）",
+      "ex": "Better street lighting helps prevent a serious crash at night.",
+      "exZh": "更完善的街道照明有助於在夜間預防嚴重車禍。",
+      "audioW": "sail-listening/audio/G1-L22/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden stop（緊急煞停）",
+      "ex": "Keep your distance in case the bus makes a sudden stop.",
+      "exZh": "請保持安全距離，以防公車突然緊急煞停。",
+      "audioW": "sail-listening/audio/G1-L22/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "vision",
+      "type": "word",
+      "pos": "n.",
+      "zh": "願景；視力；視野",
+      "colloc": "clear vision（清晰的視野）",
+      "ex": "Heavy fog reduced the driver's vision on the mountain road.",
+      "exZh": "濃霧降低了駕駛人在山路上的能見度。",
+      "audioW": "sail-listening/audio/G1-L22/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "behavior",
+      "type": "word",
+      "pos": "n.",
+      "zh": "行為；舉止",
+      "colloc": "driving behavior（駕駛行為）",
+      "ex": "Good road design can encourage calmer and safer driving behavior.",
+      "exZh": "良好的道路設計能夠鼓勵更冷靜且更安全的駕駛行為。",
+      "audioW": "sail-listening/audio/G1-L22/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "strike",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "撞擊；襲擊；罷工",
+      "colloc": "strike a pole（撞上電線桿）",
+      "ex": "A careless scooter almost struck a cyclist at the sharp corner.",
+      "exZh": "一輛粗心的機車在急轉彎處差點撞上一名單車騎士。",
+      "audioW": "sail-listening/audio/G1-L22/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "bump",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "隆起；減速丘；碰撞",
+      "colloc": "hit a bump（壓過路面突起）",
+      "ex": "Our school bus bounced gently when it rolled over a bump.",
+      "exZh": "我們的校車壓過路面突起時輕輕彈了一下。",
+      "audioW": "sail-listening/audio/G1-L22/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "wheel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "輪子；方向盤",
+      "colloc": "steering wheel（方向盤）",
+      "ex": "Keep both hands on the steering wheel when turning the corner.",
+      "exZh": "轉彎時請雙手握緊方向盤。",
+      "audioW": "sail-listening/audio/G1-L22/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "metro",
+      "type": "word",
+      "pos": "n.",
+      "zh": "捷運；地鐵",
+      "colloc": "take the metro（搭捷運）",
+      "ex": "Many students take the metro to school to avoid traffic jams.",
+      "exZh": "許多學生搭捷運上學以避免塞車。",
+      "audioW": "sail-listening/audio/G1-L22/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "underground",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "地下的；地鐵",
+      "colloc": "an underground tunnel（地下隧道）",
+      "ex": "The new underground walkway lets students cross the highway safely.",
+      "exZh": "新的地下步道讓學生可以安全穿越快速道路。",
+      "audioW": "sail-listening/audio/G1-L22/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "regular",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "定期的；規律的；普通的",
+      "colloc": "regular checks（定期檢查）",
+      "ex": "Regular bike checks keep your brakes and tires in great shape.",
+      "exZh": "定期檢查單車能讓你的煞車和輪胎保持良好狀態。",
+      "audioW": "sail-listening/audio/G1-L22/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "resident",
+      "type": "word",
+      "pos": "n.",
+      "zh": "居民；住戶",
+      "colloc": "local residents（當地居民）",
+      "ex": "Local residents asked the city to add a wider sidewalk here.",
+      "exZh": "當地居民請求市政府在這裡增設更寬的人行道。",
+      "audioW": "sail-listening/audio/G1-L22/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "rent",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "租借；租金",
+      "colloc": "rent a bike（租一輛單車）",
+      "ex": "Visitors can easily rent a public bike right outside the station.",
+      "exZh": "遊客可以在車站外輕鬆租借一輛公共單車。",
+      "audioW": "sail-listening/audio/G1-L22/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "tire",
+      "type": "word",
+      "pos": "n.",
+      "zh": "輪胎；車胎",
+      "colloc": "a flat tire（爆胎）",
+      "ex": "My dad pulled over immediately after noticing a flat front tire.",
+      "exZh": "我爸爸一發現前輪爆胎就立刻靠邊停車。",
+      "audioW": "sail-listening/audio/G1-L22/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "overpass",
+      "type": "word",
+      "pos": "n.",
+      "zh": "天橋；高架橋",
+      "colloc": "cross the overpass（走過天橋）",
+      "ex": "Students use the foot overpass to cross the busy main road.",
+      "exZh": "學生走人行天橋穿越這條繁忙的主要幹道。",
+      "audioW": "sail-listening/audio/G1-L22/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "press",
+      "type": "word",
+      "pos": "v.",
+      "zh": "按壓；踩下",
+      "colloc": "press the button（按下按鈕）",
+      "ex": "Please press the crossing button and wait for the green light.",
+      "exZh": "請按下過馬路按鈕並等候綠燈亮起。",
+      "audioW": "sail-listening/audio/G1-L22/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "brake",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "煞車；踩煞車",
+      "colloc": "check the brakes（檢查煞車）",
+      "ex": "Always test your bicycle brakes before riding down a steep hill.",
+      "exZh": "騎下陡坡前務必先測試你的單車煞車。",
+      "audioW": "sail-listening/audio/G1-L22/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "protect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保護；防護",
+      "colloc": "protect walkers（保護行人）",
+      "ex": "Raised crosswalks help protect walkers on busy neighborhood streets.",
+      "exZh": "加高式斑馬線有助於保護繁忙社區街道上的行人。",
+      "audioW": "sail-listening/audio/G1-L22/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "trust",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "信任；信賴",
+      "colloc": "build public trust（建立公眾信任）",
+      "ex": "Self-driving buses must prove their safety to earn public trust.",
+      "exZh": "自動駕駛公車必須證明其安全性才能贏得大眾信任。",
+      "audioW": "sail-listening/audio/G1-L22/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "system",
+      "type": "word",
+      "pos": "n.",
+      "zh": "系統；制度",
+      "colloc": "a transit system（大眾運輸系統）",
+      "ex": "A clean transit system makes fewer families rely on private cars.",
+      "exZh": "乾淨的大眾運輸系統讓更少家庭依賴私家車。",
+      "audioW": "sail-listening/audio/G1-L22/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "operate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "操作；運作",
+      "colloc": "operate safely（安全運作）",
+      "ex": "These smart traffic lights operate smoothly even during heavy storms.",
+      "exZh": "這些智慧交通號誌即使在暴風雨中也能順暢運作。",
+      "audioW": "sail-listening/audio/G1-L22/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "operator",
+      "type": "word",
+      "pos": "n.",
+      "zh": "操作員；駕駛員",
+      "colloc": "a trained operator（受過訓練的操作員）",
+      "ex": "A trained operator still monitors every test ride inside the shuttle.",
+      "exZh": "一位受過訓練的操作員仍會在接駁車內監控每次試乘。",
+      "audioW": "sail-listening/audio/G1-L22/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "technology",
+      "type": "word",
+      "pos": "n.",
+      "zh": "科技；技術",
+      "colloc": "safety technology（安全科技）",
+      "ex": "New sensor technology alerts drivers when a child steps nearby.",
+      "exZh": "新的感測科技會在孩童靠近時提醒駕駛人。",
+      "audioW": "sail-listening/audio/G1-L22/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "remain",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保持；留下",
+      "colloc": "remain alert（保持警覺）",
+      "ex": "Walkers should remain alert and put away their phones at crossings.",
+      "exZh": "行人在過馬路時應保持警覺並收起手機。",
+      "audioW": "sail-listening/audio/G1-L22/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "silent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "安靜的；無聲的",
+      "colloc": "nearly silent（幾乎無聲）",
+      "ex": "Electric scooters are nearly silent, so cyclists should listen closely.",
+      "exZh": "電動機車幾乎沒有聲音，因此單車騎士更要仔細聆聽。",
+      "audioW": "sail-listening/audio/G1-L22/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "safety",
+      "type": "word",
+      "pos": "n.",
+      "zh": "安全；安全性",
+      "colloc": "road safety（道路安全）",
+      "ex": "Road safety improves when streets are designed for people first.",
+      "exZh": "當街道以人為本進行設計時，道路安全就會提升。",
+      "audioW": "sail-listening/audio/G1-L22/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "society",
+      "type": "word",
+      "pos": "n.",
+      "zh": "社會；社群",
+      "colloc": "a caring society（關懷他人的社會）",
+      "ex": "A caring society builds streets that everyone can cross with comfort.",
+      "exZh": "一個關懷他人的社會會打造讓每個人都能安心穿越的街道。",
+      "audioW": "sail-listening/audio/G1-L22/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "senior",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "年長的；長者；資深的",
+      "colloc": "senior citizens（年長市民）",
+      "ex": "Longer green lights give senior citizens extra time to cross safely.",
+      "exZh": "較長的綠燈時間能給年長市民更多時間安全過馬路。",
+      "audioW": "sail-listening/audio/G1-L22/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "respect",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "尊重；遵守",
+      "colloc": "respect traffic rules（遵守交通規則）",
+      "ex": "Mutual respect between drivers and walkers keeps every corner safer.",
+      "exZh": "駕駛與行人之間的互相尊重讓每個轉角都更安全。",
+      "audioW": "sail-listening/audio/G1-L22/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "slow down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "減速；放慢速度",
+      "colloc": "slow down near schools（在學校附近減速）",
+      "ex": "Cars must slow down whenever they enter a quiet school zone.",
+      "exZh": "汽車每次進入安靜的學區時都必須放慢速度。",
+      "audioW": "sail-listening/audio/G1-L22/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "speed up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "加速；加快速度",
+      "colloc": "speed up suddenly（突然加速）",
+      "ex": "Never speed up to beat a yellow light at an intersection.",
+      "exZh": "絕不要在十字路口為了搶黃燈而突然加速。",
+      "audioW": "sail-listening/audio/G1-L22/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "hit the brakes",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "踩煞車；緊急煞車",
+      "colloc": "hit the brakes hard（猛踩煞車）",
+      "ex": "The bus driver hit the brakes when a ball rolled out.",
+      "exZh": "一顆球滾出來時，公車司機緊急踩下了煞車。",
+      "audioW": "sail-listening/audio/G1-L22/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "behind the wheel",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在開車；掌管方向盤",
+      "colloc": "stay focused behind the wheel（開車時保持專注）",
+      "ex": "Nobody should read text messages while sitting behind the wheel.",
+      "exZh": "沒有人應該在開車時低頭看簡訊。",
+      "audioW": "sail-listening/audio/G1-L22/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "watch out for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "小心；留意",
+      "colloc": "watch out for cyclists（小心單車騎士）",
+      "ex": "Always watch out for cyclists before opening your car door.",
+      "exZh": "打開車門前務必小心後方的單車騎士。",
+      "audioW": "sail-listening/audio/G1-L22/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "give way to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "禮讓；讓路給……",
+      "colloc": "give way to walkers（禮讓行人）",
+      "ex": "Turning vehicles must always give way to people in the crosswalk.",
+      "exZh": "轉彎車輛必須永遠禮讓走在斑馬線上的行人。",
+      "audioW": "sail-listening/audio/G1-L22/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "speed bump",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "減速丘",
+      "colloc": "cross a speed bump（經過減速丘）",
+      "ex": "The new speed bump forces motorcycles to slow down outside campus.",
+      "exZh": "新設的減速丘迫使機車在校園外放慢車速。",
+      "audioW": "sail-listening/audio/G1-L22/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "rush hour",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "尖峰時段；上下班高峰期",
+      "colloc": "during rush hour（在尖峰時段）",
+      "ex": "Taking the metro during rush hour saves me twenty minutes daily.",
+      "exZh": "在尖峰時段搭捷運每天能幫我省下二十分鐘。",
+      "audioW": "sail-listening/audio/G1-L22/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "get stuck in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "卡在……；受困於……",
+      "colloc": "get stuck in traffic（塞在車陣中）",
+      "ex": "Our tour bus got stuck in heavy traffic near the overpass.",
+      "exZh": "我們的遊覽車在高架橋附近塞在濃密的車陣裡。",
+      "audioW": "sail-listening/audio/G1-L22/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "instead of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "代替；而不是",
+      "colloc": "walk instead of driving（用走路代替開車）",
+      "ex": "More neighbors now ride shared bikes instead of driving short trips.",
+      "exZh": "現在有更多鄰居短程出行會騎共享單車而不是開車。",
+      "audioW": "sail-listening/audio/G1-L22/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "run a red light",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "闖紅燈",
+      "colloc": "never run a red light（絕不闖紅燈）",
+      "ex": "One rider tried to run a red light and nearly crashed.",
+      "exZh": "一名騎士試圖闖紅燈，結果差點發生車禍。",
+      "audioW": "sail-listening/audio/G1-L22/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "pay attention to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "注意；專注於",
+      "colloc": "pay attention to signs（注意標誌）",
+      "ex": "Young commuters should pay attention to signals instead of headphones.",
+      "exZh": "年輕通勤族應該注意交通號誌，而不是只顧著戴耳機。",
+      "audioW": "sail-listening/audio/G1-L22/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take a detour",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "繞道；改道行駛",
+      "colloc": "take a detour around（繞道避開）",
+      "ex": "Buses had to take a detour while workers repaved the avenue.",
+      "exZh": "工人重鋪大道柏油時，公車不得不改道行駛。",
+      "audioW": "sail-listening/audio/G1-L22/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "pull over",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "靠邊停車",
+      "colloc": "pull over safely（安全靠邊停車）",
+      "ex": "Please pull over safely before you answer that phone call.",
+      "exZh": "接聽那通電話前，請先安全靠邊停車。",
+      "audioW": "sail-listening/audio/G1-L22/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "safe and sound",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "平安無事；安然無恙",
+      "colloc": "arrive safe and sound（平安抵達）",
+      "ex": "Everyone on the school shuttle reached the museum safe and sound.",
+      "exZh": "搭校車接駁的每個人都平安無事地抵達了博物館。",
+      "audioW": "sail-listening/audio/G1-L22/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L22/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "A skilled carpenter once built wooden carriages for quiet city streets long ago.",
+      "zh": "一位技術熟練的木匠很久以前曾為安靜的城市街道打造木製馬車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c01.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "skilled"
+        },
+        " ",
+        {
+          "blank": "carpenter"
+        },
+        " once built ",
+        {
+          "blank": "wooden"
+        },
+        " ",
+        {
+          "blank": "carriages"
+        },
+        " for ",
+        {
+          "blank": "quiet"
+        },
+        " city streets long ago."
+      ],
+      "choices": [
+        "quiet",
+        "packages",
+        "skilled",
+        "carriages",
+        "woolen",
+        "carpenter",
+        "skill",
+        "carpets",
+        "wooden"
+      ],
+      "phraseNote": "skilled carpenter（熟練木匠）與 wooden carriage（木製馬車）呈現早期街道風貌。",
+      "tip": "留意 skilled 結尾的 -ed 輕讀，以及 carriages 複數尾音 -es 的清晰節奏。"
+    },
+    {
+      "id": "c02",
+      "text": "Drivers should slow down immediately when they spot a speed bump ahead.",
+      "zh": "駕駛人看到前方有減速丘時，應該立刻放慢速度。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c02.mp3",
+      "tokens": [
+        "Drivers should ",
+        {
+          "blank": "slow"
+        },
+        " down ",
+        {
+          "blank": "immediately"
+        },
+        " when they ",
+        {
+          "blank": "spot"
+        },
+        " a ",
+        {
+          "blank": "speed"
+        },
+        " ",
+        {
+          "blank": "bump"
+        },
+        " ahead."
+      ],
+      "choices": [
+        "speed",
+        "spot",
+        "pump",
+        "snow",
+        "stop",
+        "bump",
+        "suddenly",
+        "immediately",
+        "slow"
+      ],
+      "phraseNote": "slow down（減速）搭配 speed bump（減速丘）是學區道路常見表達。",
+      "tip": "spot 與 stop 音近易混，搭配上下文「看到減速丘」就能區分！"
+    },
+    {
+      "id": "c03",
+      "text": "Local residents asked the city to widen the avenue and protect every walker.",
+      "zh": "當地居民請求市政府拓寬這條大道並保護每一位行人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c03.mp3",
+      "tokens": [
+        "Local ",
+        {
+          "blank": "residents"
+        },
+        " asked the city to ",
+        {
+          "blank": "widen"
+        },
+        " the ",
+        {
+          "blank": "avenue"
+        },
+        " and ",
+        {
+          "blank": "protect"
+        },
+        " every ",
+        {
+          "blank": "walker"
+        },
+        "."
+      ],
+      "choices": [
+        "widen",
+        "wooden",
+        "avenue",
+        "project",
+        "residents",
+        "protect",
+        "presidents",
+        "walker",
+        "worker"
+      ],
+      "phraseNote": "local residents（當地居民）與 protect walkers（保護行人）點出社區訴求。",
+      "tip": "注意 residents 與 presidents 開頭子音差異，以及 protect 與 project 的 t/j 區別。"
+    },
+    {
+      "id": "c04",
+      "text": "Our school bus got stuck in heavy traffic near the overpass during rush hour.",
+      "zh": "我們的校車在尖峰時段於高架橋附近塞在車陣裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c04.mp3",
+      "tokens": [
+        "Our school bus got ",
+        {
+          "blank": "stuck"
+        },
+        " in ",
+        {
+          "blank": "heavy"
+        },
+        " traffic near the ",
+        {
+          "blank": "overpass"
+        },
+        " during ",
+        {
+          "blank": "rush"
+        },
+        " ",
+        {
+          "blank": "hour"
+        },
+        "."
+      ],
+      "choices": [
+        "hour",
+        "rush",
+        "push",
+        "struck",
+        "overall",
+        "overpass",
+        "healthy",
+        "heavy",
+        "stuck"
+      ],
+      "phraseNote": "get stuck in（受困於……）與 during rush hour（在尖峰時段）為高頻通勤片語。",
+      "tip": "stuck（卡住）和 struck（撞擊）只差一個 r 音，搭配 in traffic 就能辨別！"
+    },
+    {
+      "id": "c05",
+      "text": "Never run a red light or speed up just to save one minute.",
+      "zh": "絕不要為了省下一分鐘而闖紅燈或突然加速。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c05.mp3",
+      "tokens": [
+        "Never ",
+        {
+          "blank": "run"
+        },
+        " a ",
+        {
+          "blank": "red"
+        },
+        " light or ",
+        {
+          "blank": "speed"
+        },
+        " up just to ",
+        {
+          "blank": "save"
+        },
+        " one ",
+        {
+          "blank": "minute"
+        },
+        "."
+      ],
+      "choices": [
+        "speed",
+        "minute",
+        "run",
+        "spend",
+        "ride",
+        "save",
+        "safe",
+        "ran",
+        "red"
+      ],
+      "phraseNote": "run a red light（闖紅燈）與 speed up（加速）是交通安全關鍵片語。",
+      "tip": "run a 連音很快，留意 save（省下）結尾的 v 濁音，別聽成 safe。"
+    },
+    {
+      "id": "c06",
+      "text": "The driver hit the brakes hard after a sudden storm blocked his clear vision.",
+      "zh": "一場突如其來的暴風雨遮擋了他清晰的視野後，駕駛猛踩煞車。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c06.mp3",
+      "tokens": [
+        "The driver ",
+        {
+          "blank": "hit"
+        },
+        " the ",
+        {
+          "blank": "brakes"
+        },
+        " hard after a ",
+        {
+          "blank": "sudden"
+        },
+        " storm ",
+        {
+          "blank": "blocked"
+        },
+        " his clear ",
+        {
+          "blank": "vision"
+        },
+        "."
+      ],
+      "choices": [
+        "sudden",
+        "vision",
+        "hit",
+        "blocked",
+        "brakes",
+        "bit",
+        "version",
+        "breaks",
+        "silent"
+      ],
+      "phraseNote": "hit the brakes（踩煞車）與 clear vision（清晰視野）常一起描述突發路況。",
+      "tip": "brakes（煞車）與 breaks 同音，vision（視野）與 version（版本）字音相近，要靠語境判斷。"
+    },
+    {
+      "id": "c07",
+      "text": "Many students take the metro instead of riding scooters on rainy winter mornings.",
+      "zh": "許多學生在下雨的冬日早晨選擇搭捷運，而不是騎機車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c07.mp3",
+      "tokens": [
+        "Many students take the ",
+        {
+          "blank": "metro"
+        },
+        " ",
+        {
+          "blank": "instead"
+        },
+        " of ",
+        {
+          "blank": "riding"
+        },
+        " ",
+        {
+          "blank": "scooters"
+        },
+        " on ",
+        {
+          "blank": "rainy"
+        },
+        " winter mornings."
+      ],
+      "choices": [
+        "reading",
+        "riding",
+        "metro",
+        "scooters",
+        "inside",
+        "instead",
+        "shutters",
+        "mirror",
+        "rainy"
+      ],
+      "phraseNote": "take the metro（搭捷運）與 instead of V-ing（代替……）是最實用的通勤句型。",
+      "tip": "instead of 連讀時 d 音輕化，小心不要和 inside 混淆。"
+    },
+    {
+      "id": "c08",
+      "text": "Always watch out for passing cyclists before you open your car door safely.",
+      "zh": "安全打開車門之前，務必小心經過的單車騎士。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c08.mp3",
+      "tokens": [
+        "Always ",
+        {
+          "blank": "watch"
+        },
+        " out for ",
+        {
+          "blank": "passing"
+        },
+        " ",
+        {
+          "blank": "cyclists"
+        },
+        " before you ",
+        {
+          "blank": "open"
+        },
+        " your car door ",
+        {
+          "blank": "safely"
+        },
+        "."
+      ],
+      "choices": [
+        "wash",
+        "cyclists",
+        "safely",
+        "parking",
+        "circles",
+        "safety",
+        "watch",
+        "open",
+        "passing"
+      ],
+      "phraseNote": "watch out for（小心留意）後面接人或危險事物，開車門防撞必學。",
+      "tip": "watch out 連音自然，留意 safely（副詞）結尾的 -ly 與名詞 safety 的區別。"
+    },
+    {
+      "id": "c09",
+      "text": "Turning trucks must give way to senior citizens walking slowly across the street.",
+      "zh": "轉彎的卡車必須禮讓正緩慢過馬路的年長市民。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c09.mp3",
+      "tokens": [
+        {
+          "blank": "Turning"
+        },
+        " trucks must ",
+        {
+          "blank": "give"
+        },
+        " way to ",
+        {
+          "blank": "senior"
+        },
+        " citizens walking ",
+        {
+          "blank": "slowly"
+        },
+        " ",
+        {
+          "blank": "across"
+        },
+        " the street."
+      ],
+      "choices": [
+        "senior",
+        "gave",
+        "across",
+        "Turning",
+        "Training",
+        "cross",
+        "slowly",
+        "junior",
+        "give"
+      ],
+      "phraseNote": "give way to（禮讓）加上 senior citizens（年長市民）展現友善街道精神。",
+      "tip": "Turning（轉彎）與 Training（訓練）音近，句尾 across 聽出雙音節重音在後。"
+    },
+    {
+      "id": "c10",
+      "text": "Regular tire checks and strong steel frames help prevent a serious road crash.",
+      "zh": "定期檢查輪胎與堅固的鋼鐵車架有助於預防嚴重的道路車禍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c10.mp3",
+      "tokens": [
+        {
+          "blank": "Regular"
+        },
+        " ",
+        {
+          "blank": "tire"
+        },
+        " checks and strong ",
+        {
+          "blank": "steel"
+        },
+        " frames help ",
+        {
+          "blank": "prevent"
+        },
+        " a serious road ",
+        {
+          "blank": "crash"
+        },
+        "."
+      ],
+      "choices": [
+        "tired",
+        "crush",
+        "crash",
+        "Regular",
+        "still",
+        "steel",
+        "prevent",
+        "Popular",
+        "tire"
+      ],
+      "phraseNote": "regular checks（定期檢查）與 prevent a crash（預防車禍）是保養與安全常用搭配。",
+      "tip": "steel（長母音 i:）與 still（短母音 ɪ）、crash 與 crush 是高頻辨音考點！"
+    },
+    {
+      "id": "c11",
+      "text": "A trained operator still monitors the self-driving shuttle to build public trust daily.",
+      "zh": "一位受過訓練的操作員仍每天監控自駕接駁車，以建立大眾信任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c11.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "trained"
+        },
+        " ",
+        {
+          "blank": "operator"
+        },
+        " still ",
+        {
+          "blank": "monitors"
+        },
+        " the self-driving ",
+        {
+          "blank": "shuttle"
+        },
+        " to build public ",
+        {
+          "blank": "trust"
+        },
+        " daily."
+      ],
+      "choices": [
+        "meters",
+        "operate",
+        "trust",
+        "shuttle",
+        "operator",
+        "monitors",
+        "turned",
+        "trained",
+        "truth"
+      ],
+      "phraseNote": "trained operator（受過訓練的操作員）與 build public trust（建立大眾信任）。",
+      "tip": "留意 operator 重音在第一音節，以及 trust（信任）和 truth（真相）的字尾差異。"
+    },
+    {
+      "id": "c12",
+      "text": "Electric vehicles are nearly silent, so walkers must remain alert at every corner.",
+      "zh": "電動車幾乎無聲，因此行人在每個轉角都必須保持警覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Electric"
+        },
+        " vehicles are ",
+        {
+          "blank": "nearly"
+        },
+        " ",
+        {
+          "blank": "silent"
+        },
+        ", so walkers must ",
+        {
+          "blank": "remain"
+        },
+        " ",
+        {
+          "blank": "alert"
+        },
+        " at every corner."
+      ],
+      "choices": [
+        "Electronic",
+        "early",
+        "alert",
+        "Electric",
+        "silent",
+        "silver",
+        "nearly",
+        "remain",
+        "remind"
+      ],
+      "phraseNote": "nearly silent（幾乎無聲）與 remain alert（保持警覺）是電動車時代的重要提醒。",
+      "tip": "remain（保持）與 remind（提醒）只差尾音，搭配形容詞 alert 要選 remain。"
+    },
+    {
+      "id": "c13",
+      "text": "You should pull over immediately if you feel sleepy while sitting behind the wheel.",
+      "zh": "如果你開車時覺得想睡覺，應該立刻靠邊停車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c13.mp3",
+      "tokens": [
+        "You should ",
+        {
+          "blank": "pull"
+        },
+        " over ",
+        {
+          "blank": "immediately"
+        },
+        " if you feel ",
+        {
+          "blank": "sleepy"
+        },
+        " while sitting ",
+        {
+          "blank": "behind"
+        },
+        " the ",
+        {
+          "blank": "wheel"
+        },
+        "."
+      ],
+      "choices": [
+        "slippery",
+        "pull",
+        "sleepy",
+        "behind",
+        "while",
+        "push",
+        "immediately",
+        "suddenly",
+        "wheel"
+      ],
+      "phraseNote": "pull over（靠邊停車）與 behind the wheel（正在開車）是考場常見慣用語。",
+      "tip": "pull over 連音聽起來像 pul-lover，behind the wheel 的 h 音輕柔要抓穩。"
+    },
+    {
+      "id": "c14",
+      "text": "Tourists can rent a public bicycle outside the underground station for twenty dollars.",
+      "zh": "遊客可以在地下車站外花二十元租一輛公共單車。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c14.mp3",
+      "tokens": [
+        "Tourists can ",
+        {
+          "blank": "rent"
+        },
+        " a ",
+        {
+          "blank": "public"
+        },
+        " ",
+        {
+          "blank": "bicycle"
+        },
+        " outside the ",
+        {
+          "blank": "underground"
+        },
+        " station for twenty ",
+        {
+          "blank": "dollars"
+        },
+        "."
+      ],
+      "choices": [
+        "overground",
+        "bicycle",
+        "sent",
+        "public",
+        "underground",
+        "rent",
+        "private",
+        "recycle",
+        "dollars"
+      ],
+      "phraseNote": "rent a bicycle（租借單車）與 underground station（地下車站）。",
+      "tip": "rent 與 sent 只差開頭子音，underground 複合字注意前後兩個重音。"
+    },
+    {
+      "id": "c15",
+      "text": "Please press the crossing button and pay attention to the green walking signal.",
+      "zh": "請按下過馬路按鈕，並注意綠色的行人通行號誌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c15.mp3",
+      "tokens": [
+        "Please ",
+        {
+          "blank": "press"
+        },
+        " the crossing ",
+        {
+          "blank": "button"
+        },
+        " and pay ",
+        {
+          "blank": "attention"
+        },
+        " to the ",
+        {
+          "blank": "green"
+        },
+        " walking ",
+        {
+          "blank": "signal"
+        },
+        "."
+      ],
+      "choices": [
+        "signal",
+        "attention",
+        "button",
+        "press",
+        "pass",
+        "bottom",
+        "intention",
+        "single",
+        "green"
+      ],
+      "phraseNote": "press the button（按下按鈕）與 pay attention to（注意……）。",
+      "tip": "attention（注意）與 intention（意圖）、signal（號誌）與 single（單一）都極易混淆！"
+    },
+    {
+      "id": "c16",
+      "text": "Smart safety technology can alert drivers before their vehicle strikes a parked bicycle.",
+      "zh": "智慧安全科技能在車輛撞上停放的單車前提醒駕駛人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c16.mp3",
+      "tokens": [
+        "Smart ",
+        {
+          "blank": "safety"
+        },
+        " ",
+        {
+          "blank": "technology"
+        },
+        " can ",
+        {
+          "blank": "alert"
+        },
+        " drivers before their vehicle ",
+        {
+          "blank": "strikes"
+        },
+        " a ",
+        {
+          "blank": "parked"
+        },
+        " bicycle."
+      ],
+      "choices": [
+        "safety",
+        "technique",
+        "alarm",
+        "sticks",
+        "parked",
+        "technology",
+        "strikes",
+        "alert",
+        "safely"
+      ],
+      "phraseNote": "safety technology（安全科技）與 strike（撞擊）介紹現代防撞系統。",
+      "tip": "strikes 第三人稱單數尾音 -s 清楚，小心別誤聽成 sticks（樹枝／黏住）。"
+    },
+    {
+      "id": "c17",
+      "text": "City buses had to take a detour while workers repaired the busy avenue.",
+      "zh": "工人修補繁忙大道時，市區公車不得不改道行駛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c17.mp3",
+      "tokens": [
+        "City ",
+        {
+          "blank": "buses"
+        },
+        " had to take a ",
+        {
+          "blank": "detour"
+        },
+        " while ",
+        {
+          "blank": "workers"
+        },
+        " ",
+        {
+          "blank": "repaired"
+        },
+        " the ",
+        {
+          "blank": "busy"
+        },
+        " avenue."
+      ],
+      "choices": [
+        "walkers",
+        "prepared",
+        "bases",
+        "repaired",
+        "detail",
+        "detour",
+        "buses",
+        "busy",
+        "workers"
+      ],
+      "phraseNote": "take a detour（繞道／改道）搭配 repaired（修補）描述施工交通變動。",
+      "tip": "repaired（修補）與 prepared（準備）音近，workers 與 walkers 母音不同要仔細分辨！"
+    },
+    {
+      "id": "c18",
+      "text": "Good street design shapes calmer driving behavior and makes our whole society safer.",
+      "zh": "良好的街道設計能形塑更冷靜的駕駛行為，並讓整個社會更安全。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c18.mp3",
+      "tokens": [
+        "Good street ",
+        {
+          "blank": "design"
+        },
+        " shapes ",
+        {
+          "blank": "calmer"
+        },
+        " driving ",
+        {
+          "blank": "behavior"
+        },
+        " and makes our ",
+        {
+          "blank": "whole"
+        },
+        " ",
+        {
+          "blank": "society"
+        },
+        " safer."
+      ],
+      "choices": [
+        "whole",
+        "design",
+        "safety",
+        "behavior",
+        "camera",
+        "believer",
+        "decision",
+        "society",
+        "calmer"
+      ],
+      "phraseNote": "driving behavior（駕駛行為）與 whole society（整個社會）強調環境影響行為。",
+      "tip": "behavior 重音在第二音節，calmer 的 l 不發音，別聽成 camera。"
+    },
+    {
+      "id": "c19",
+      "text": "New traffic systems operate smoothly and help young commuters arrive safe and sound.",
+      "zh": "新的交通系統運作順暢，幫助年輕通勤族平安無事地抵達目的地。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/c19.mp3",
+      "tokens": [
+        "New traffic ",
+        {
+          "blank": "systems"
+        },
+        " ",
+        {
+          "blank": "operate"
+        },
+        " ",
+        {
+          "blank": "smoothly"
+        },
+        " and help young ",
+        {
+          "blank": "commuters"
+        },
+        " arrive safe and ",
+        {
+          "blank": "sound"
+        },
+        "."
+      ],
+      "choices": [
+        "symbols",
+        "operator",
+        "slowly",
+        "sound",
+        "systems",
+        "smoothly",
+        "found",
+        "commuters",
+        "operate"
+      ],
+      "phraseNote": "operate smoothly（順暢運作）與 safe and sound（平安無事）。",
+      "tip": "safe and sound 中的 and 常弱讀成 /ən/，整體念起來節奏緊湊。"
+    },
+    {
+      "id": "c20",
+      "text": "Our vision for zero crashes begins with mutual respect between drivers and walkers.",
+      "zh": "我們追求零事故的願景，始於駕駛與行人之間的互相尊重。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/c20.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "vision"
+        },
+        " for zero ",
+        {
+          "blank": "crashes"
+        },
+        " ",
+        {
+          "blank": "begins"
+        },
+        " with ",
+        {
+          "blank": "mutual"
+        },
+        " ",
+        {
+          "blank": "respect"
+        },
+        " between drivers and walkers."
+      ],
+      "choices": [
+        "expect",
+        "vision",
+        "classes",
+        "visit",
+        "crashes",
+        "begins",
+        "respect",
+        "mutual",
+        "belongs"
+      ],
+      "phraseNote": "vision（願景）與 mutual respect（互相尊重）點出友善街道的核心價值。",
+      "tip": "respect（尊重）與 expect（期待）音近，crashes 複數尾音 -es 要聽清楚。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "give way to",
+      "sentence": "Even if the light just turned green, drivers must always give way to walkers still in the crosswalk.",
+      "sentenceZh": "就算號誌剛轉綠燈，駕駛人也必須永遠禮讓還留在斑馬線上的行人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m01.mp3",
+      "prompt": "聽完這句話，說話者對路權優先順序抱持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為行人還在斑馬線上時，車輛無論燈號都應先禮讓"
+        },
+        {
+          "key": "B",
+          "text": "認為只要綠燈亮起，車輛就可以加速通過十字路口"
+        },
+        {
+          "key": "C",
+          "text": "認為行人在變燈前應小跑步離開，避免耽誤車流"
+        },
+        {
+          "key": "D",
+          "text": "認為只有在沒有紅綠燈的路口，駕駛才需要讓行"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "聽到 always give way to walkers（永遠禮讓行人），就能看出說話者堅定支持行人優先。",
+      "phraseNote": "give way to（禮讓；讓路給……）",
+      "tip": "注意 Even if（即使）帶出的讓步條件，重點在後半句的 must always give way to。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "speed bump",
+      "sentence": "Since the city added two speed bumps outside our school gate, drivers rarely race past during morning drop-off.",
+      "sentenceZh": "自從市政府在校門口外加裝兩條減速丘後，早上接送時段駕駛就很少飆車經過了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m02.mp3",
+      "prompt": "關於校門口新設的減速丘，說話者表達了什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得減速丘造成早上接送時段嚴重塞車，應該拆除"
+        },
+        {
+          "key": "B",
+          "text": "覺得駕駛人習慣後還是會在校門口高速行駛"
+        },
+        {
+          "key": "C",
+          "text": "肯定減速丘確實有效降低了校門口的超速現象"
+        },
+        {
+          "key": "D",
+          "text": "建議應該把減速丘改成天橋，比較不影響公車通行"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "rarely race past（很少飆車經過）說明減速丘發揮了明顯的降速效果。",
+      "phraseNote": "speed bump（減速丘）",
+      "tip": "關鍵副詞 rarely（很少）帶有否定意味，別漏聽而誤解成「經常飆車」！"
+    },
+    {
+      "id": "m03",
+      "targetWord": "behind the wheel",
+      "sentence": "Checking a quick message behind the wheel may seem harmless, yet two distracted seconds can cause a lifelong regret.",
+      "sentenceZh": "開車時快速看一眼訊息看似無害，但分心的兩秒鐘就可能釀成終生遺憾。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m03.mp3",
+      "prompt": "說話者最想傳達什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要兩秒鐘內看完簡訊，其實不會影響行車安全"
+        },
+        {
+          "key": "B",
+          "text": "開車時即使短暫分心看訊息，也可能引發嚴重後果"
+        },
+        {
+          "key": "C",
+          "text": "駕駛應該在紅燈時把所有未讀訊息一次回覆完"
+        },
+        {
+          "key": "D",
+          "text": "長途開車時傳訊息可以幫助駕駛保持清醒"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "yet（然而）後面才是真正立場：two distracted seconds can cause a lifelong regret。",
+      "phraseNote": "behind the wheel（正在開車；握著方向盤）",
+      "tip": "聽到 may seem harmless, yet... 時，轉折詞 yet 後面永遠是考題核心！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "trust",
+      "sentence": "Self-driving shuttles sound exciting, though most residents still want a trained operator on board until the system proves reliable.",
+      "sentenceZh": "自駕接駁車聽起來很令人興奮，不過在系統證明可靠之前，大多數居民仍希望車上有受訓操作員隨行。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m04.mp3",
+      "prompt": "居民目前對自動駕駛接駁車抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "完全反對任何科技進入社區，要求立刻停駛接駁車"
+        },
+        {
+          "key": "B",
+          "text": "已經完全放心讓自駕車獨自載客，不再需要人力"
+        },
+        {
+          "key": "C",
+          "text": "認為只要票價夠便宜，有沒有操作員都無所謂"
+        },
+        {
+          "key": "D",
+          "text": "對新科技抱持審慎態度，現階段仍需要專業人員陪同"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "though 轉折後點出居民仍希望有 trained operator 監控，屬於「理性審慎、逐步建立信任」。",
+      "phraseNote": "a trained operator（受過訓練的操作員）",
+      "tip": "注意 though（不過）帶出保留意見，別只聽前面的 sound exciting 就選過度樂觀的選項。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "instead of",
+      "sentence": "Taking the metro to school instead of getting a car ride saves time and keeps the front gate much calmer.",
+      "sentenceZh": "搭捷運上學而不是搭家人的車，不僅省時間，也讓校門口安靜許多。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m05.mp3",
+      "prompt": "說話者對搭捷運上學有什麼評價？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得搭捷運比搭私家車花時間，只適合假日出門"
+        },
+        {
+          "key": "B",
+          "text": "認為搭捷運既有效率，也能減輕校門口的交通混亂"
+        },
+        {
+          "key": "C",
+          "text": "抱怨捷運站距離校門口太遠，上下學相當不方便"
+        },
+        {
+          "key": "D",
+          "text": "主張只有高年級學生才適合改搭捷運通勤"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "saves time（省時間）與 keeps the front gate much calmer（讓校門口更平靜）雙重肯定搭捷運的好處。",
+      "phraseNote": "instead of + V-ing（代替……；而不是……）",
+      "tip": "注意 instead of 後面是「沒有選擇的方案」，真正支持的是前面的 Taking the metro。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "silent",
+      "sentence": "Because electric scooters are nearly silent at low speeds, walkers often fail to notice them coming from behind.",
+      "sentenceZh": "因為電動機車在低速時幾乎無聲，行人常常沒注意到它們正從後方靠近。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m06.mp3",
+      "prompt": "說話者指出了電動機車在街道上的哪一項潛在風險？",
+      "options": [
+        {
+          "key": "A",
+          "text": "行駛聲音太小，容易讓行人難以察覺後方來車"
+        },
+        {
+          "key": "B",
+          "text": "行駛速度太慢，常常在馬路中央阻擋後方車流"
+        },
+        {
+          "key": "C",
+          "text": "電池續航力不足，容易在半路突然熄火停下"
+        },
+        {
+          "key": "D",
+          "text": "發出的引擎噪音太大，影響附近居民夜晚睡眠"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "nearly silent（幾乎無聲）導致 walkers fail to notice（行人沒察覺），點出靜音帶來的安全隱憂。",
+      "phraseNote": "nearly silent（幾乎無聲）",
+      "tip": "聽到 fail to notice（未能察覺）要立刻反應為否定意義，代表「沒注意到」。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "regular",
+      "sentence": "A quick five-minute brake and tire check every weekend can prevent most sudden bike accidents.",
+      "sentenceZh": "每週末花五分鐘快速檢查煞車和輪胎，就能預防大多數突發的單車意外。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m07.mp3",
+      "prompt": "說話者想強調哪一個觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "單車只要買高價車款，就完全不必擔心煞車失靈"
+        },
+        {
+          "key": "B",
+          "text": "只有在發生過擦撞後，才需要把單車送去修車行"
+        },
+        {
+          "key": "C",
+          "text": "檢查單車非常耗費時間，一般學生很難每週做到"
+        },
+        {
+          "key": "D",
+          "text": "養成定期做簡單車況檢查的習慣，能大幅降低意外風險"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "quick five-minute check every weekend（每週五分鐘定期檢查）對應 prevent most accidents。",
+      "phraseNote": "brake and tire check（煞車與輪胎檢查）",
+      "tip": "every weekend 與 regular（定期的）同義換句，抓到 prevent（預防）就能鎖定答案。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "overpass",
+      "sentence": "Rather than building steep foot overpasses that exhaust older neighbors, our city should design safer ground-level crosswalks.",
+      "sentenceZh": "與其建造讓年長鄰居爬得很累的陡峭人行天橋，我們城市應該設計更安全的平面斑馬線。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m08.mp3",
+      "prompt": "對於改善過馬路設施，說話者提出什麼主張？",
+      "options": [
+        {
+          "key": "A",
+          "text": "主張在每個主要路口都加蓋更高的人行天橋"
+        },
+        {
+          "key": "B",
+          "text": "認為年長者本來就不該獨自穿越繁忙的大馬路"
+        },
+        {
+          "key": "C",
+          "text": "建議優先改善平面斑馬線，減少對年長者的體力負擔"
+        },
+        {
+          "key": "D",
+          "text": "建議把所有天橋改建成地下道，以節省地面空間"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Rather than A, should B 表示「捨棄 A、提倡 B」，說話者主張改善平面斑馬線而非蓋陡峭天橋。",
+      "phraseNote": "rather than（與其……不如……）",
+      "tip": "聽懂 Rather than 句型很重要：後面提的是「不贊成的做法」，主句才是說話者支持的方向。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "behavior",
+      "sentence": "Narrowing wide city lanes naturally encourages calmer driving behavior far better than posting angry warning signs.",
+      "sentenceZh": "縮減寬闊的市區車道寬度，比張貼嚴厲的警告標語更能自然引導冷靜的駕駛行為。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m09.mp3",
+      "prompt": "說話者認為哪種方式更能有效改善駕駛行為？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在馬路兩側掛滿大型的嚴厲警告標語"
+        },
+        {
+          "key": "B",
+          "text": "把市區所有車道再拓寬，讓車輛彼此隔開"
+        },
+        {
+          "key": "C",
+          "text": "透過縮減車道寬度等道路設計，自然引導車輛降速"
+        },
+        {
+          "key": "D",
+          "text": "取消市區所有交通標誌，讓駕駛自行判斷速度"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "far better than（遠勝於）明確比較兩種方法：肯定「縮減車道設計」勝過「貼警告標語」。",
+      "phraseNote": "driving behavior（駕駛行為）",
+      "tip": "留意比較級 far better than，確定誰比誰更有效，別把前後兩項搞反了！"
+    },
+    {
+      "id": "m10",
+      "targetWord": "watch out for",
+      "sentence": "Opening a car door with your far hand forces your shoulders to turn so you automatically watch out for cyclists.",
+      "sentenceZh": "用離車門較遠的那隻手開門，會自然帶動肩膀轉向，讓你自動留意後方的單車騎士。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m10.mp3",
+      "prompt": "說話者介紹這個開門動作的目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提醒乘客利用轉身習慣查看後方，避免開車門撞到單車"
+        },
+        {
+          "key": "B",
+          "text": "教導乘客如何單手用力推開車門，節省上下車時間"
+        },
+        {
+          "key": "C",
+          "text": "建議單車騎士騎得更靠近路邊，好讓汽車容易看到"
+        },
+        {
+          "key": "D",
+          "text": "說明只有坐在前座的駕駛才需要檢查後方有沒有來車"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "這就是經典的「荷蘭式開門法」，目的是讓乘客自然轉身 watch out for cyclists（留意單車騎士）。",
+      "phraseNote": "watch out for（小心；留意）",
+      "tip": "抓到 forces your shoulders to turn（帶動肩膀轉向）與 watch out for cyclists 即可秒懂意涵。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "rush hour",
+      "sentence": "I stopped driving across the avenue during rush hour because sitting bumper to bumper left me tired before class even began.",
+      "sentenceZh": "我已經不在尖峰時段開車經過那條大道了，因為車陣龜速前進讓我在上課前就精疲力盡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m11.mp3",
+      "prompt": "說話者為什麼不再於尖峰時段開車走那條大道？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為那條大道正在施工封閉，完全禁止車輛進入"
+        },
+        {
+          "key": "B",
+          "text": "因為學校附近停車費漲價，負擔起來太吃力"
+        },
+        {
+          "key": "C",
+          "text": "因為他最近剛把汽車借給家人，只好改搭公車"
+        },
+        {
+          "key": "D",
+          "text": "因為尖峰塞車讓人耗神，還沒開始上課就先累壞了"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "sitting bumper to bumper left me tired（塞在車陣裡讓我筋疲力盡）點出放棄開車的主因。",
+      "phraseNote": "during rush hour（在尖峰時段）",
+      "tip": "bumper to bumper 是道地口語，形容車頭接車尾「大塞車」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "senior",
+      "sentence": "Adding just ten extra seconds to the crossing light made a huge difference for senior residents carrying heavy groceries.",
+      "sentenceZh": "過馬路綠燈只要多加十秒，就對提著重菜籃的年長居民帶來極大的幫助。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m12.mp3",
+      "prompt": "說話者想透過這件事說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "十秒鐘的時間太短，對年長居民過馬路幾乎沒有幫助"
+        },
+        {
+          "key": "B",
+          "text": "一個微小的號誌調整，就能大幅提升年長者的通行友善度"
+        },
+        {
+          "key": "C",
+          "text": "年長居民應該請家人代買雜貨，盡量減少外出步行"
+        },
+        {
+          "key": "D",
+          "text": "延長綠燈會讓整座城市的車流速度變得過於緩慢"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Adding just ten extra seconds made a huge difference（只多十秒卻帶來巨大差別），強調小改變的大價值。",
+      "phraseNote": "make a huge difference（帶來巨大影響／差別）",
+      "tip": "注意 just（僅僅）和 huge difference（巨大差異）之間的對比語氣！"
+    },
+    {
+      "id": "m13",
+      "targetWord": "run a red light",
+      "sentence": "Trying to run a red light to catch an early train is never worth risking your own safety or someone else's.",
+      "sentenceZh": "為了趕上早一班火車而試圖闖紅燈，絕對不值得拿自己或他人的安全去冒險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m13.mp3",
+      "prompt": "說話者對為了趕時間而闖紅燈的行為持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "強烈反對，認為趕時間絕不該成為危害安全的理由"
+        },
+        {
+          "key": "B",
+          "text": "表示理解，認為如果真的快遲到了偶爾可以通融"
+        },
+        {
+          "key": "C",
+          "text": "認為只要確認路口沒有警察，快速通過就沒關係"
+        },
+        {
+          "key": "D",
+          "text": "覺得應該縮短紅燈秒數，讓大家更容易趕上火車"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "never worth risking（絕對不值得冒險）展現非常明確的反對立場。",
+      "phraseNote": "run a red light（闖紅燈）",
+      "tip": "抓緊否定詞 never worth（絕不值得），就能準確判斷說話者強烈反對的語氣。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "take a detour",
+      "sentence": "Although taking a detour adds five minutes to our bus route today, repaving the rough avenue will protect cyclists all year.",
+      "sentenceZh": "雖然今天改道讓我們的公車路線多花五分鐘，但重鋪凹凸不平的大道能一整年保護單車騎士。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m14.mp3",
+      "prompt": "面對公車因道路施工而改道，說話者的態度是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "感到相當生氣，要求施工單位立刻恢復原本路線"
+        },
+        {
+          "key": "B",
+          "text": "認為重鋪路面浪費公帑，原本的路況已經很不錯了"
+        },
+        {
+          "key": "C",
+          "text": "願意接受短暫的不便，因為長遠來看能提升騎車安全"
+        },
+        {
+          "key": "D",
+          "text": "決定以後都改騎單車上學，再也不搭這班公車了"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Although（雖然）讓步承認短期多五分鐘，但主句肯定重鋪路面能 protect cyclists all year。",
+      "phraseNote": "take a detour（繞道；改道）",
+      "tip": "聽到 Although 開頭，答案一定落在逗號後面的主要子句！"
+    },
+    {
+      "id": "m15",
+      "targetWord": "technology",
+      "sentence": "Smart sensors and automatic brakes are wonderful tools, yet they still cannot replace a focused and patient human driver.",
+      "sentenceZh": "智慧感測器與自動煞車是很棒的工具，但它們仍然無法取代專注又有耐心的真人駕駛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m15.mp3",
+      "prompt": "說話者對安全科技與駕駛人角色的看法為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "相信自動煞車已經完美無缺，駕駛可以安心放鬆"
+        },
+        {
+          "key": "B",
+          "text": "肯定科技的輔助價值，但強調駕駛人的專注依然不可取代"
+        },
+        {
+          "key": "C",
+          "text": "懷疑智慧感測器容易故障，主張全面停用這些設備"
+        },
+        {
+          "key": "D",
+          "text": "認為新手駕駛只要裝了自動煞車，就不必練習基本功"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "wonderful tools（很棒的工具）加上 yet cannot replace（但無法取代）呈現平衡務實的觀點。",
+      "phraseNote": "automatic brakes（自動煞車）",
+      "tip": "雙層立場題常見「肯定 A，但強調 B 更關鍵」，留意 yet still cannot replace。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "pull over",
+      "sentence": "Whenever heavy rain cuts visibility to just a few meters, the smartest choice is to pull over safely and wait.",
+      "sentenceZh": "每當大雨讓能見度降到只剩幾公尺時，最明智的做法就是安全靠邊停車等候。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m16.mp3",
+      "prompt": "在大雨視線極差時，說話者建議駕駛怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "開啟遠光燈並加速前進，盡快離開降雨區域"
+        },
+        {
+          "key": "B",
+          "text": "緊緊跟著前車的尾燈行駛，才不會偏離車道"
+        },
+        {
+          "key": "C",
+          "text": "改走高架橋或地下道，完全不要在路邊停留"
+        },
+        {
+          "key": "D",
+          "text": "先安全靠邊停下等待雨勢緩和，不要勉強上路"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "the smartest choice is to pull over safely and wait 直接給出明確建議。",
+      "phraseNote": "pull over safely（安全靠邊停車）",
+      "tip": "留意 visibility（能見度）與 pull over（靠邊停車），聽到 wait 就知道不該硬開。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "wooden",
+      "sentence": "When streets belonged to wooden carts and walkers a century ago, a small mistake rarely ended in a fatal crash.",
+      "sentenceZh": "一世紀前當街道屬於木製推車和行人時，一個小失誤很少會演變成致命車禍。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m17.mp3",
+      "prompt": "說話者提起百年前的街道，主要是想對比出什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "百年前的木製推車比現代汽車更容易壞掉"
+        },
+        {
+          "key": "B",
+          "text": "過去的行人比現在更懂得遵守複雜的紅綠燈規則"
+        },
+        {
+          "key": "C",
+          "text": "現代城市應該把所有汽車都換回木製馬車"
+        },
+        {
+          "key": "D",
+          "text": "高速車輛普及後，街道上的微小失誤代價變得遠比過去沉重"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "過去車速慢、小失誤 rarely ended in a fatal crash，隱含對比現代高速交通讓失誤代價大增。",
+      "phraseNote": "a fatal crash（致命車禍）",
+      "tip": "注意過去時間 a century ago 與 rarely（很少）暗藏的古今對比推論！"
+    },
+    {
+      "id": "m18",
+      "targetWord": "rent",
+      "sentence": "Setting up affordable bike rental stations near every metro exit encourages residents to leave their cars parked at home.",
+      "sentenceZh": "在每個捷運出口附近設置平價單車租借站，能鼓勵居民把汽車停在家裡少開出門。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m18.mp3",
+      "prompt": "說話者認為在捷運出口旁設單車租借站有什麼效果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "會佔用過多人行道空間，讓行人進出捷運站更擁擠"
+        },
+        {
+          "key": "B",
+          "text": "能銜接大眾運輸最後一哩路，減少居民開車出門的意願"
+        },
+        {
+          "key": "C",
+          "text": "主要只對外地觀光客有幫助，本地居民很少使用"
+        },
+        {
+          "key": "D",
+          "text": "會讓捷運站附近的汽車停車位變得更加難找"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "encourages residents to leave their cars parked at home（鼓勵居民把車留在家裡）點出減車效果。",
+      "phraseNote": "bike rental station（單車租借站）",
+      "tip": "leave their cars parked at home 是「不開車出門」的道地英文說法。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "remain",
+      "sentence": "Wearing noise-canceling headphones while crossing a busy avenue may feel relaxing, but it keeps you from hearing warning horns.",
+      "sentenceZh": "過繁忙大道時戴降噪耳機或許覺得放鬆，但這會讓你聽不到警示喇叭聲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/m19.mp3",
+      "prompt": "說話者對過馬路戴降噪耳機抱持什麼意見？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議通勤族挑選降噪效果更好的耳機，隔絕馬路噪音"
+        },
+        {
+          "key": "B",
+          "text": "認為只要過馬路前有看紅綠燈，戴耳機並不會有危險"
+        },
+        {
+          "key": "C",
+          "text": "提醒這會阻隔周遭警示聲響，過馬路時應避免這麼做"
+        },
+        {
+          "key": "D",
+          "text": "認為駕駛人應該按更大聲的喇叭，才能提醒戴耳機的行人"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "keeps you from hearing warning horns（讓你聽不到警示聲）清楚點出危險性。",
+      "phraseNote": "keep someone from V-ing（阻止某人……；使某人無法……）",
+      "tip": "注意 keep ... from V-ing 表「阻止／無法」，可別誤聽成「保持聽見」喔！"
+    },
+    {
+      "id": "m20",
+      "targetWord": "vision",
+      "sentence": "A zero-accident city is not an impossible dream when planners, drivers, and walkers share the same respect for human life.",
+      "sentenceZh": "當規劃者、駕駛與行人都抱持對生命的同等尊重時，零事故城市就不是遙不可及的夢想。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/m20.mp3",
+      "prompt": "說話者對打造「零事故城市」抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "抱持正向信心，認為只要各方共同尊重生命就能實現"
+        },
+        {
+          "key": "B",
+          "text": "感到悲觀失望，認為車禍永遠無法透過制度減少"
+        },
+        {
+          "key": "C",
+          "text": "認為達成零事故完全取決於政府規劃，與一般民眾無關"
+        },
+        {
+          "key": "D",
+          "text": "覺得零事故只適合小鄉鎮，大城市根本做不到"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "is not an impossible dream（不是不可能的夢想）加上三方共同尊重，表達積極有信心的願景。",
+      "phraseNote": "zero-accident city（零事故城市）",
+      "tip": "雙重否定 not an impossible dream 等於「完全可能實現」，聽懂語氣就能秒選！"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Why did our bus take a detour around Central Avenue this morning?",
+      "stemZh": "為什麼我們今早搭的公車要繞道避開中央大道？",
+      "stemAudio": "sail-listening/audio/G1-L22/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the driver usually takes the avenue.",
+          "zh": "是的，司機平常都走那條大道。",
+          "audio": "sail-listening/audio/G1-L22/r01_a.mp3",
+          "trap": "答非所問：題目問 Why（原因），卻用 Yes 回答。"
+        },
+        {
+          "key": "B",
+          "text": "Workers were repaving two lanes near the overpass.",
+          "zh": "工人正在高架橋附近重鋪兩條車道的路面。",
+          "audio": "sail-listening/audio/G1-L22/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I bought my monthly metro pass yesterday.",
+          "zh": "我昨天買了捷運月票。",
+          "audio": "sail-listening/audio/G1-L22/r01_c.mp3",
+          "trap": "文意無關：離題聊到捷運月票。"
+        },
+        {
+          "key": "D",
+          "text": "The bus tour starts at nine o'clock sharp.",
+          "zh": "觀光巴士之旅九點整出發。",
+          "audio": "sail-listening/audio/G1-L22/r01_d.mp3",
+          "trap": "同音陷阱：把 detour（繞道）聽成 tour（旅遊）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "take a detour（改道）↔ repaving two lanes（重鋪車道）",
+      "explanation": "題目問公車為何改道，(B) 說明「工人正在重鋪車道」最直接合乎邏輯。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Did you check your bicycle brakes before riding down that steep hill?",
+      "stemZh": "你騎下那座陡坡前有檢查過單車煞車嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, let's take a ten-minute break right now.",
+          "zh": "當然，我們現在休息十分鐘吧。",
+          "audio": "sail-listening/audio/G1-L22/r02_a.mp3",
+          "trap": "同音陷阱：把 brakes（煞車）誤聽成 break（休息）。"
+        },
+        {
+          "key": "B",
+          "text": "I rode my bike to the night market last week.",
+          "zh": "我上週騎單車去了夜市。",
+          "audio": "sail-listening/audio/G1-L22/r02_b.mp3",
+          "trap": "時態與焦點不符：未回答今天騎下坡前有無檢查。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the hill is much steeper than I thought.",
+          "zh": "對啊，這座山坡比我想的還要陡。",
+          "audio": "sail-listening/audio/G1-L22/r02_c.mp3",
+          "trap": "答非所問：沒回應有沒有檢查煞車。"
+        },
+        {
+          "key": "D",
+          "text": "Yeah, I tested both of them at the shop yesterday.",
+          "zh": "有啊，我昨天在車行把前後煞車都測試過了。",
+          "audio": "sail-listening/audio/G1-L22/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "check your bicycle brakes ↔ tested both of them at the shop",
+      "explanation": "問句詢問是否檢查過單車煞車，(D) 回應「昨天在車行都測試過了」最自然。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Should we take the metro to the museum instead of driving?",
+      "stemZh": "我們應該搭捷運去博物館，而不是開車嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good idea—parking near the museum is always a nightmare.",
+          "zh": "好主意——博物館附近停車總是一場惡夢。",
+          "audio": "sail-listening/audio/G1-L22/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the museum closes at five every Monday.",
+          "zh": "不，博物館每週一五點關門。",
+          "audio": "sail-listening/audio/G1-L22/r03_b.mp3",
+          "trap": "答非所問：只抓到 museum，沒回應交通方式建議。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I drove past the station two days ago.",
+          "zh": "是的，我兩天前開車經過那個車站。",
+          "audio": "sail-listening/audio/G1-L22/r03_c.mp3",
+          "trap": "離題回應：沒對提議表態。"
+        },
+        {
+          "key": "D",
+          "text": "Let's rent a bigger locker inside the entrance.",
+          "zh": "我們在入口處租一個更大的置物櫃吧。",
+          "audio": "sail-listening/audio/G1-L22/r03_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "take the metro instead of driving ↔ parking is always a nightmare",
+      "explanation": "對方提議搭捷運取代開車，(A) 贊同並補充「那裡很難停車」非常道地。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Watch out! An electric scooter is coming up silently behind you.",
+      "stemZh": "小心！有輛電動機車正無聲地從你後方騎過來。",
+      "stemAudio": "sail-listening/audio/G1-L22/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I don't wear a watch when I go jogging.",
+          "zh": "我去慢跑的時候不戴手錶。",
+          "audio": "sail-listening/audio/G1-L22/r04_a.mp3",
+          "trap": "同字陷阱：把 Watch out（小心）聽成 watch（手錶）。"
+        },
+        {
+          "key": "B",
+          "text": "The classroom stayed completely silent during the quiz.",
+          "zh": "小考時教室裡保持完全安靜。",
+          "audio": "sail-listening/audio/G1-L22/r04_b.mp3",
+          "trap": "同字聯想：抓到 silent 卻講到教室考試。"
+        },
+        {
+          "key": "C",
+          "text": "Whoa, thanks for telling me—I didn't hear it at all!",
+          "zh": "哇，謝謝你提醒我——我完全沒聽到聲音！",
+          "audio": "sail-listening/audio/G1-L22/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I charged my electric toothbrush last night.",
+          "zh": "是的，我昨晚幫電動牙刷充了電。",
+          "audio": "sail-listening/audio/G1-L22/r04_d.mp3",
+          "trap": "同字干擾：只聽到 electric 就亂接話題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "coming up silently ↔ didn't hear it at all",
+      "explanation": "面對突發安全提醒，(C) 道謝並回應「完全沒聽到聲音」最符合情境。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Why are you pulling over by the park right now?",
+      "stemZh": "你現在為什麼要在公園旁邊靠邊停車？",
+      "stemAudio": "sail-listening/audio/G1-L22/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually wear a warm pullover in winter.",
+          "zh": "我冬天通常會穿保暖套頭毛衣。",
+          "audio": "sail-listening/audio/G1-L22/r05_a.mp3",
+          "trap": "同字陷阱：把 pull over（靠邊停車）誤聽成 pullover（套頭毛衣）。"
+        },
+        {
+          "key": "B",
+          "text": "The park has a really nice wooden playground.",
+          "zh": "那座公園有一座很棒的木頭遊樂場。",
+          "audio": "sail-listening/audio/G1-L22/r05_b.mp3",
+          "trap": "答非所問：只抓到 park，沒說明為何停車。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I pulled the heavy door open for her.",
+          "zh": "是的，我幫她拉開了那扇沉重的門。",
+          "audio": "sail-listening/audio/G1-L22/r05_c.mp3",
+          "trap": "字義誤解：把 pull over 當成拉門。"
+        },
+        {
+          "key": "D",
+          "text": "My front right tire feels flat, so I need to check it.",
+          "zh": "我的右前輪感覺漏氣了，所以我得下車檢查。",
+          "audio": "sail-listening/audio/G1-L22/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "pulling over ↔ tire feels flat, need to check it",
+      "explanation": "問句詢問為何靠邊停車，(D) 回答「輪胎好像漏氣了要檢查」最合乎常理。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Don't you think the crossing light should stay green longer for senior citizens?",
+      "stemZh": "你不覺得過馬路的綠燈應該為年長市民多亮久一點嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my sister is already a senior in high school.",
+          "zh": "不，我姊姊已經是高三生了。",
+          "audio": "sail-listening/audio/G1-L22/r06_a.mp3",
+          "trap": "一字多義陷阱：把 senior citizens（長者）誤會成高三生。"
+        },
+        {
+          "key": "B",
+          "text": "Definitely—my grandmother often has to rush across this avenue.",
+          "zh": "絕對應該——我奶奶過這條大道時常常得趕快走。",
+          "audio": "sail-listening/audio/G1-L22/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I painted my bedroom walls light green.",
+          "zh": "對啊，我把臥室牆壁漆成淺綠色了。",
+          "audio": "sail-listening/audio/G1-L22/r06_c.mp3",
+          "trap": "同字陷阱：聽到 green light 就聯想到淺綠色牆壁。"
+        },
+        {
+          "key": "D",
+          "text": "The bookstore across the street sells great notebooks.",
+          "zh": "街對面的書店賣很棒的筆記本。",
+          "audio": "sail-listening/audio/G1-L22/r06_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "stay green longer for senior citizens ↔ grandmother often has to rush across",
+      "explanation": "反問句徵詢認同，(B) 贊同並舉奶奶過馬路很趕的例子最自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Did everyone on the field trip bus make it back to school safe and sound?",
+      "stemZh": "搭校外教學遊覽車的每個人都平安無事回到學校了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The music sounded much louder in the back row.",
+          "zh": "後排聽起來音樂聲大得多。",
+          "audio": "sail-listening/audio/G1-L22/r07_a.mp3",
+          "trap": "同字陷阱：把 safe and sound（平安無事）中的 sound 聽成聲音。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we kept our passports inside the hotel safe.",
+          "zh": "是的，我們把護照鎖在飯店保險箱裡。",
+          "audio": "sail-listening/audio/G1-L22/r07_b.mp3",
+          "trap": "同字陷阱：把 safe 當成名詞「保險箱」。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, we arrived ten minutes ago despite the heavy rain.",
+          "zh": "是的，雖然下著大雨，我們十分鐘前就平安回來了。",
+          "audio": "sail-listening/audio/G1-L22/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the museum trip is scheduled for next Friday.",
+          "zh": "還沒，博物館校外教學排在下週五。",
+          "audio": "sail-listening/audio/G1-L22/r07_d.mp3",
+          "trap": "時態矛盾：題目問剛回來的結果。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "make it back safe and sound ↔ arrived ten minutes ago despite the rain",
+      "explanation": "safe and sound 意為「平安無事」，(C) 回覆「雖然下雨但十分鐘前已抵達」最貼切。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How long did you get stuck in traffic near the bridge?",
+      "stemZh": "你在橋附近塞在車陣裡多久了？",
+      "stemAudio": "sail-listening/audio/G1-L22/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Almost forty minutes—a truck broke down in the right lane.",
+          "zh": "快四十分鐘——有輛卡車在右線拋錨了。",
+          "audio": "sail-listening/audio/G1-L22/r08_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I stuck a colorful sticker on my helmet.",
+          "zh": "是的，我在安全帽上貼了一張彩色貼紙。",
+          "audio": "sail-listening/audio/G1-L22/r08_b.mp3",
+          "trap": "一字多義陷阱：把 get stuck（受困）聽成 stick（黏貼）。"
+        },
+        {
+          "key": "C",
+          "text": "The new steel bridge is nearly two kilometers long.",
+          "zh": "這座新的鋼鐵大橋將近兩公里長。",
+          "audio": "sail-listening/audio/G1-L22/r08_c.mp3",
+          "trap": "問句陷阱：把 How long（時間多久）誤當成問橋的長度。"
+        },
+        {
+          "key": "D",
+          "text": "I usually walk across the overpass after dinner.",
+          "zh": "我晚餐後通常會走過天橋。",
+          "audio": "sail-listening/audio/G1-L22/r08_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How long did you get stuck ↔ Almost forty minutes",
+      "explanation": "問句詢問塞車時間長度，(A) 直接回答「快四十分鐘」並補充原因最恰當。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Would you trust a self-driving bus to take you to school every morning?",
+      "stemZh": "你會信任自動駕駛公車每天早上載你上學嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Maybe, as long as a trained operator still watches the road.",
+          "zh": "也許會吧，只要還有受過訓練的操作員盯著路況。",
+          "audio": "sail-listening/audio/G1-L22/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I always sit in the front seat of my dad's car.",
+          "zh": "會的，我坐爸爸的車都坐前座。",
+          "audio": "sail-listening/audio/G1-L22/r09_b.mp3",
+          "trap": "答非所問：沒回答是否信任自駕公車。"
+        },
+        {
+          "key": "C",
+          "text": "No, I never miss the seven-thirty school bus.",
+          "zh": "不會，我從來沒錯過七點半的校車。",
+          "audio": "sail-listening/audio/G1-L22/r09_c.mp3",
+          "trap": "離題回應：回答準時搭車而非信任度。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my notes whenever you want.",
+          "zh": "沒問題，你隨時都可以借我的筆記。",
+          "audio": "sail-listening/audio/G1-L22/r09_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "trust a self-driving bus ↔ as long as a trained operator still watches",
+      "explanation": "對方詢問是否信任自駕公車，(A) 提出「有操作員監控就願意」的合理條件最自然。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Where can I rent a shared bike around this underground station?",
+      "stemZh": "我在這個地下車站附近哪裡可以租到共享單車？",
+      "stemAudio": "sail-listening/audio/G1-L22/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My family pays the apartment rent on the first of each month.",
+          "zh": "我們家每個月一號繳公寓房租。",
+          "audio": "sail-listening/audio/G1-L22/r10_a.mp3",
+          "trap": "同字陷阱：把 rent a bike（租車）誤解成付房租。"
+        },
+        {
+          "key": "B",
+          "text": "The subway runs every five minutes during rush hour.",
+          "zh": "尖峰時段地鐵每五分鐘一班。",
+          "audio": "sail-listening/audio/G1-L22/r10_b.mp3",
+          "trap": "答非所問：回答班距而非租車地點。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I already returned the bike half an hour ago.",
+          "zh": "是的，我半小時前就已經還車了。",
+          "audio": "sail-listening/audio/G1-L22/r10_c.mp3",
+          "trap": "時態與對象不符。"
+        },
+        {
+          "key": "D",
+          "text": "Just head out Exit Two—there's a whole row right beside the trees.",
+          "zh": "只要從二號出口出去——樹旁就有一整排單車。",
+          "audio": "sail-listening/audio/G1-L22/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Where can I rent a shared bike ↔ head out Exit Two, a whole row",
+      "explanation": "問句詢問租借地點，(D) 明確指引「二號出口外樹旁」最符合需求。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why did the driver hit the brakes so hard just now?",
+      "stemZh": "剛才駕駛為什麼那麼猛力踩煞車？",
+      "stemAudio": "sail-listening/audio/G1-L22/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He hit a home run in the final baseball game.",
+          "zh": "他在最後一場棒球賽打了一支全壘打。",
+          "audio": "sail-listening/audio/G1-L22/r11_a.mp3",
+          "trap": "同字陷阱：抓到 hit 就聯想到棒球擊球。"
+        },
+        {
+          "key": "B",
+          "text": "A stray dog suddenly ran straight into the crosswalk.",
+          "zh": "一隻流浪狗突然直接衝進斑馬線。",
+          "audio": "sail-listening/audio/G1-L22/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, our lunch break ends in fifteen minutes.",
+          "zh": "對啊，我們的午休十五分鐘後結束。",
+          "audio": "sail-listening/audio/G1-L22/r11_c.mp3",
+          "trap": "同音陷阱：把 brakes 誤聽成 break（休息）。"
+        },
+        {
+          "key": "D",
+          "text": "I prefer sitting near the window on long rides.",
+          "zh": "長途搭車時我比較喜歡坐靠窗位置。",
+          "audio": "sail-listening/audio/G1-L22/r11_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "hit the brakes so hard ↔ a stray dog suddenly ran into the crosswalk",
+      "explanation": "問句詢問緊急煞車的原因，(B) 說明「流浪狗突然衝過馬路」最合理。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "What did the local residents suggest at the neighborhood safety meeting?",
+      "stemZh": "當地居民在社區安全會議上提出了什麼建議？",
+      "stemAudio": "sail-listening/audio/G1-L22/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The meeting starts at seven in the community hall.",
+          "zh": "會議七點在社區活動中心開始。",
+          "audio": "sail-listening/audio/G1-L22/r12_a.mp3",
+          "trap": "答非所問：問「建議內容」而非時間地點。"
+        },
+        {
+          "key": "B",
+          "text": "No, only twenty residents attended the concert.",
+          "zh": "不，只有二十位居民參加了音樂會。",
+          "audio": "sail-listening/audio/G1-L22/r12_b.mp3",
+          "trap": "場景錯誤：把安全會議聽成音樂會。"
+        },
+        {
+          "key": "C",
+          "text": "They asked the city to add speed bumps and wider sidewalks.",
+          "zh": "他們請求市政府增設減速丘和更寬的人行道。",
+          "audio": "sail-listening/audio/G1-L22/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I have lived in this neighborhood for six years.",
+          "zh": "是的，我在這個社區住了六年。",
+          "audio": "sail-listening/audio/G1-L22/r12_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What did residents suggest ↔ asked to add speed bumps and wider sidewalks",
+      "explanation": "題目問居民在會議中提了什麼建議，(C) 具體列出「減速丘與更寬人行道」最準確。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Could you press the crossing button while I hold these heavy bags?",
+      "stemZh": "我提著這些重袋子時，你能幫我按一下過馬路按鈕嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I haven't read today's press report yet.",
+          "zh": "還沒，我還沒看今天的新聞報導。",
+          "audio": "sail-listening/audio/G1-L22/r13_a.mp3",
+          "trap": "一字多義陷阱：把 press（按壓）誤聽成新聞媒體。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, I can iron your shirt before the party.",
+          "zh": "沒問題，派對前我可以幫你燙襯衫。",
+          "audio": "sail-listening/audio/G1-L22/r13_b.mp3",
+          "trap": "字義誤解：把 press 當成熨燙衣服。"
+        },
+        {
+          "key": "C",
+          "text": "Of course! Wait a second—the signal is about to turn green.",
+          "zh": "當然！等一下——號誌快要變綠燈了。",
+          "audio": "sail-listening/audio/G1-L22/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I lost a button from my winter coat yesterday.",
+          "zh": "我昨天弄掉了一顆冬季大衣的鈕扣。",
+          "audio": "sail-listening/audio/G1-L22/r13_d.mp3",
+          "trap": "同字陷阱：把按鈕 button 當成衣服鈕扣。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "press the crossing button ↔ Of course, the signal is about to turn green",
+      "explanation": "對方請求幫忙按過馬路按鈕，(C) 欣然答應並提示號誌快變綠燈最自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Why do you always take off your headphones before crossing the avenue?",
+      "stemZh": "你為什麼過大道前總是會拿下耳機？",
+      "stemAudio": "sail-listening/audio/G1-L22/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I want to stay alert and hear turning cars clearly.",
+          "zh": "我想保持警覺，聽清楚轉彎的車輛。",
+          "audio": "sail-listening/audio/G1-L22/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because my phone ran out of space for new songs.",
+          "zh": "因為我的手機沒有空間存新歌了。",
+          "audio": "sail-listening/audio/G1-L22/r14_b.mp3",
+          "trap": "離題回應：手機容量與過馬路拿耳機無關。"
+        },
+        {
+          "key": "C",
+          "text": "They were on sale at the electronics shop downtown.",
+          "zh": "它們在市中心的電子商店特價。",
+          "audio": "sail-listening/audio/G1-L22/r14_c.mp3",
+          "trap": "答非所問：回答購買地點而非原因。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I crossed that wide avenue this morning.",
+          "zh": "是的，我今早過了那條寬闊的大道。",
+          "audio": "sail-listening/audio/G1-L22/r14_d.mp3",
+          "trap": "用 Yes 回答 Why 問句。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "take off headphones before crossing ↔ stay alert and hear turning cars",
+      "explanation": "問句詢問過馬路前摘耳機的原因，(A) 說明「為了保持警覺、聽清來車」最合邏輯。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How did people travel down this avenue before modern cars existed?",
+      "stemZh": "在現代汽車出現之前，人們都是怎麼沿著這條大道出行的？",
+      "stemAudio": "sail-listening/audio/G1-L22/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They usually check the bus app on their smartphones.",
+          "zh": "他們通常會看手機上的公車應用程式。",
+          "audio": "sail-listening/audio/G1-L22/r15_a.mp3",
+          "trap": "時空錯亂：汽車出現前不可能有智慧型手機。"
+        },
+        {
+          "key": "B",
+          "text": "The avenue is only ten minutes away on foot.",
+          "zh": "這條大道走路只要十分鐘就到了。",
+          "audio": "sail-listening/audio/G1-L22/r15_b.mp3",
+          "trap": "答非所問：回答距離而非歷史交通方式。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my uncle collects classic cars as a hobby.",
+          "zh": "對啊，我叔叔喜歡收藏老爺車當嗜好。",
+          "audio": "sail-listening/audio/G1-L22/r15_c.mp3",
+          "trap": "文意偏題。"
+        },
+        {
+          "key": "D",
+          "text": "Mostly on foot or in wooden carriages pulled by horses.",
+          "zh": "大多是步行，或搭乘由馬匹拉動的木製馬車。",
+          "audio": "sail-listening/audio/G1-L22/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "before modern cars existed ↔ on foot or in wooden carriages",
+      "explanation": "問句問汽車出現前的交通方式，(D) 回答「步行或馬拉木製馬車」最貼合歷史情境。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Is it okay to speed up when the traffic light turns yellow?",
+      "stemZh": "紅綠燈轉黃燈的時候加速衝過去可以嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the light in my study room is bright enough.",
+          "zh": "是的，我書房的燈夠亮了。",
+          "audio": "sail-listening/audio/G1-L22/r16_a.mp3",
+          "trap": "同字陷阱：把 traffic light 當成房間電燈。"
+        },
+        {
+          "key": "B",
+          "text": "No way—you should slow down and prepare to stop safely.",
+          "zh": "絕對不行——你應該減速並準備安全停下。",
+          "audio": "sail-listening/audio/G1-L22/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I prefer the yellow bike helmet over the blue one.",
+          "zh": "比起藍色的，我更喜歡黃色單車安全帽。",
+          "audio": "sail-listening/audio/G1-L22/r16_c.mp3",
+          "trap": "同字干擾：抓到 yellow 就離題談安全帽顏色。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can help you speed up your old laptop.",
+          "zh": "沒問題，我可以幫你讓舊筆電變快。",
+          "audio": "sail-listening/audio/G1-L22/r16_d.mp3",
+          "trap": "情境誤用：把 speed up 用到電腦加速。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "speed up on yellow ↔ slow down and prepare to stop safely",
+      "explanation": "針對搶黃燈加速的提問，(B) 明確否決並建議減速停車最正確。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why did the city build a raised crosswalk right outside the elementary school?",
+      "stemZh": "市政府為什麼要在小學門口外建造加高式斑馬線？",
+      "stemAudio": "sail-listening/audio/G1-L22/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The school raised plenty of money for its library.",
+          "zh": "學校為圖書館募到了不少資金。",
+          "audio": "sail-listening/audio/G1-L22/r17_a.mp3",
+          "trap": "一字多義陷阱：把 raised（加高的）聽成募款。"
+        },
+        {
+          "key": "B",
+          "text": "To force drivers to slow down and protect young kids.",
+          "zh": "為了迫使駕駛人放慢車速並保護年幼孩童。",
+          "audio": "sail-listening/audio/G1-L22/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, my little brother walks to school every morning.",
+          "zh": "是的，我弟弟每天早上都走路去上學。",
+          "audio": "sail-listening/audio/G1-L22/r17_c.mp3",
+          "trap": "答非所問：用 Yes 回答 Why 問句。"
+        },
+        {
+          "key": "D",
+          "text": "Crossword puzzles are my grandfather's favorite weekend hobby.",
+          "zh": "填字遊戲是我爺爺週末最喜歡的嗜好。",
+          "audio": "sail-listening/audio/G1-L22/r17_d.mp3",
+          "trap": "音近陷阱：把 crosswalk（斑馬線）聽成 crossword（填字遊戲）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "build a raised crosswalk ↔ force drivers to slow down and protect kids",
+      "explanation": "問句詢問興建加高斑馬線的目的，(B) 點出「迫使減速、保護孩童」完全吻合。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "My bike chain keeps slipping—do you know a skilled repair shop nearby?",
+      "stemZh": "我的單車鏈條一直打滑——你知道附近有技術好的修車行嗎？",
+      "stemAudio": "sail-listening/audio/G1-L22/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Be careful not to slip on the wet bathroom floor.",
+          "zh": "小心別在濕滑的浴室地板上滑倒。",
+          "audio": "sail-listening/audio/G1-L22/r18_a.mp3",
+          "trap": "情境錯置：把鏈條打滑聯想到浴室滑倒。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, that jewelry shop sells beautiful silver chains.",
+          "zh": "是的，那家珠寶店賣很漂亮的銀項鍊。",
+          "audio": "sail-listening/audio/G1-L22/r18_b.mp3",
+          "trap": "同字陷阱：把 bike chain（車鏈）聽成項鍊。"
+        },
+        {
+          "key": "C",
+          "text": "Try Mr. Lin's corner shop; he fixed my brakes in ten minutes.",
+          "zh": "試試轉角林師傅的店；他十分鐘就修好我的煞車了。",
+          "audio": "sail-listening/audio/G1-L22/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I usually ride my bike along the riverside park.",
+          "zh": "我通常沿著河濱公園騎單車。",
+          "audio": "sail-listening/audio/G1-L22/r18_d.mp3",
+          "trap": "答非所問：未推薦修車行。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "a skilled repair shop ↔ Mr. Lin's corner shop, fixed my brakes in ten minutes",
+      "explanation": "對方詢問技術純熟的修車行，(C) 推薦林師傅並佐證他修車俐落最合適。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How does this new sensor system help protect cyclists at night?",
+      "stemZh": "這個新的感測系統如何在夜間幫助保護單車騎士？",
+      "stemAudio": "sail-listening/audio/G1-L22/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It flashes a warning inside the car whenever a bike is close.",
+          "zh": "只要有單車靠近，它就會在車內閃爍警示燈。",
+          "audio": "sail-listening/audio/G1-L22/r19_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, night markets in Taiwan are always full of cyclists.",
+          "zh": "是的，台灣夜市總是充滿單車騎士。",
+          "audio": "sail-listening/audio/G1-L22/r19_b.mp3",
+          "trap": "答非所問：用 Yes 回應 How 問句。"
+        },
+        {
+          "key": "C",
+          "text": "I have a great sense of direction in big cities.",
+          "zh": "我在大城市裡方向感很好。",
+          "audio": "sail-listening/audio/G1-L22/r19_c.mp3",
+          "trap": "同源音近陷阱：把 sensor（感測器）聽成 sense of direction。"
+        },
+        {
+          "key": "D",
+          "text": "The city council will vote on the plan next Tuesday.",
+          "zh": "市議會下週二將針對這項計畫表決。",
+          "audio": "sail-listening/audio/G1-L22/r19_d.mp3",
+          "trap": "文意偏離：未說明系統如何運作。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How does the sensor system protect ↔ flashes a warning whenever a bike is close",
+      "explanation": "問句問新系統如何保護夜騎騎士，(A) 具體說明感測與車內警示機制最精準。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What do you think matters most for creating a truly friendly street?",
+      "stemZh": "你認為打造一條真正友善的街道，最重要的是什麼？",
+      "stemAudio": "sail-listening/audio/G1-L22/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I met a really friendly clerk at the train station.",
+          "zh": "我在火車站遇到一位非常友善的店員。",
+          "audio": "sail-listening/audio/G1-L22/r20_a.mp3",
+          "trap": "同字陷阱：抓到 friendly 就講到店員。"
+        },
+        {
+          "key": "B",
+          "text": "No, it doesn't matter which color helmet you choose.",
+          "zh": "沒關係，你選哪種顏色的安全帽都無所謂。",
+          "audio": "sail-listening/audio/G1-L22/r20_b.mp3",
+          "trap": "一字多義陷阱：把 matters most（最重要）聽成沒關係。"
+        },
+        {
+          "key": "C",
+          "text": "Our class created a colorful poster for Earth Day.",
+          "zh": "我們班為世界地球日製作了一張彩色海報。",
+          "audio": "sail-listening/audio/G1-L22/r20_c.mp3",
+          "trap": "離題回應：抓到 creating 卻聊到海報。"
+        },
+        {
+          "key": "D",
+          "text": "Designing roads for people's safety rather than just fast cars.",
+          "zh": "以人的安全來設計道路，而不只是為了讓汽車開得快。",
+          "audio": "sail-listening/audio/G1-L22/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "matters most for a friendly street ↔ designing roads for people's safety",
+      "explanation": "問句詢問友善街道最核心的要素，(D) 強調「以人為本的安全設計」呼應全篇主旨。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Drivers must slow down whenever they pass a school zone.",
+      "zh": "駕駛人每次經過學區時都必須放慢速度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd01.mp3",
+      "hint": "注意句中的片語動詞「減速」，以及表示「每當」的連接詞。",
+      "phraseNote": "slow down（減速）；school zone（學區）",
+      "tip": "slow down 連讀順暢，whenever 三音節重音在中間的 -ev-。"
+    },
+    {
+      "id": "fd02",
+      "text": "Always check your bicycle brakes before riding down steep hills.",
+      "zh": "騎下陡坡之前務必先檢查你的單車煞車。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd02.mp3",
+      "hint": "祈使句開頭，留意「煞車」的拼法以及複數結尾。",
+      "phraseNote": "check your brakes（檢查煞車）",
+      "tip": "bicycle brakes 兩個 b 子音相連，別把 brakes 拼成 breaks！"
+    },
+    {
+      "id": "fd03",
+      "text": "Turning cars should always give way to walkers in crosswalks.",
+      "zh": "轉彎車輛應該永遠禮讓斑馬線上的行人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd03.mp3",
+      "hint": "包含表「禮讓」的三字片語，並注意複數名詞結尾。",
+      "phraseNote": "give way to（禮讓；讓路給……）",
+      "tip": "give way to 連音快速，crosswalks 結尾的 -s 要確實拼出。"
+    },
+    {
+      "id": "fd04",
+      "text": "Our bus got stuck in heavy traffic during rush hour.",
+      "zh": "我們的公車在尖峰時段塞在濃密的車陣裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd04.mp3",
+      "hint": "注意過去式片語「受困於……」以及句尾的「尖峰時段」。",
+      "phraseNote": "get stuck in（受困於）；rush hour（尖峰時段）",
+      "tip": "stuck in 連讀成 stu-kin，hour 的 h 不發音要小心拼寫。"
+    },
+    {
+      "id": "fd05",
+      "text": "Never run a red light just to save one minute.",
+      "zh": "絕不要只為了省下一分鐘而闖紅燈。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd05.mp3",
+      "hint": "否定祈使句，留意「闖紅燈」的固定英文說法。",
+      "phraseNote": "run a red light（闖紅燈）",
+      "tip": "run a 連音輕快，save 尾音是濁音 v，不要誤寫成 safe。"
+    },
+    {
+      "id": "fd06",
+      "text": "Please pull over safely if you need to check maps.",
+      "zh": "如果你需要查看地圖，請先安全靠邊停車。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd06.mp3",
+      "hint": "禮貌祈使句搭配條件子句，注意「靠邊停車」片語。",
+      "phraseNote": "pull over（靠邊停車）",
+      "tip": "pull over 連讀流暢，safely 為副詞修飾動詞，別漏了 -ly。"
+    },
+    {
+      "id": "fd07",
+      "text": "Local residents asked the city for wider and safer sidewalks.",
+      "zh": "當地居民請求市政府建造更寬敞、更安全的人行道。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd07.mp3",
+      "hint": "注意主詞複數、動詞過去式，以及兩個形容詞比較級。",
+      "phraseNote": "local residents（當地居民）",
+      "tip": "asked 結尾的 -ed 讀作輕聲 /t/，與後面的 the 連音容易被吃掉。"
+    },
+    {
+      "id": "fd08",
+      "text": "Watch out for quiet electric scooters coming up behind you.",
+      "zh": "小心後方安靜駛近的電動機車。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd08.mp3",
+      "hint": "開頭為「小心留意」三字片語，留意複數交通工具名詞。",
+      "phraseNote": "watch out for（小心；留意）",
+      "tip": "watch out 連音緊密，electric 只有三個音節，別多拼字母。"
+    },
+    {
+      "id": "fd09",
+      "text": "More students take the metro instead of riding scooters daily.",
+      "zh": "越來越多學生每天搭捷運，而不是騎機車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd09.mp3",
+      "hint": "注意表示「代替」的介系詞片語，後方接動名詞。",
+      "phraseNote": "take the metro（搭捷運）；instead of（代替）",
+      "tip": "instead of 連音滑順，riding 記得去 e 加 ing。"
+    },
+    {
+      "id": "fd10",
+      "text": "A trained operator still monitors every test ride inside carefully.",
+      "zh": "一位受過訓練的操作員仍會在車內仔細監控每次試乘。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd10.mp3",
+      "hint": "注意過去分詞當形容詞、第三人稱單數動詞與句尾副詞。",
+      "phraseNote": "a trained operator（受過訓練的操作員）",
+      "tip": "monitors 結尾 -s 要聽清楚，carefully 的雙 l 別漏拼。"
+    },
+    {
+      "id": "fd11",
+      "text": "Heavy fog reduced the driver's clear vision along the avenue.",
+      "zh": "濃霧降低了駕駛人在大道上的清晰視野。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd11.mp3",
+      "hint": "注意過去式動詞、所有格撇號，以及表示「大道」的名詞。",
+      "phraseNote": "clear vision（清晰視野）",
+      "tip": "driver's 有所有格撇號 s，vision 重音在第一音節。"
+    },
+    {
+      "id": "fd12",
+      "text": "Keep both hands on the steering wheel around sharp corners.",
+      "zh": "在急轉彎處請雙手握緊方向盤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd12.mp3",
+      "hint": "祈使句搭配「方向盤」名詞片語，留意複數結尾。",
+      "phraseNote": "steering wheel（方向盤）",
+      "tip": "hands 與 corners 皆為複數，wheel 開頭是 wh-。"
+    },
+    {
+      "id": "fd13",
+      "text": "The driver hit the brakes when a dog ran across.",
+      "zh": "一隻狗跑過馬路時，駕駛緊急踩下了煞車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd13.mp3",
+      "hint": "包含慣用語「踩煞車」，兩個動作皆使用過去式。",
+      "phraseNote": "hit the brakes（踩煞車）",
+      "tip": "hit 的過去式同形，ran across 連音聽起來像 ra-nacross。"
+    },
+    {
+      "id": "fd14",
+      "text": "Buses had to take a detour while workers fixed roads.",
+      "zh": "工人修路期間，公車不得不改道行駛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd14.mp3",
+      "hint": "注意「不得不」過去式與表示「改道」的名詞片語。",
+      "phraseNote": "take a detour（繞道；改道）",
+      "tip": "had to 弱讀很快，fixed 尾音 /t/ 與後面的 roads 連音要留意。"
+    },
+    {
+      "id": "fd15",
+      "text": "Longer green lights give senior citizens extra time to cross.",
+      "zh": "較長的綠燈時間能給年長市民多一點時間過馬路。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd15.mp3",
+      "hint": "主詞是複數名詞片語，包含表示「年長市民」的搭配詞。",
+      "phraseNote": "senior citizens（年長市民）",
+      "tip": "lights 與 citizens 都是複數，extra 拼法注意 xtr 順序。"
+    },
+    {
+      "id": "fd16",
+      "text": "Regular tire checks help prevent a sudden flat tire crash.",
+      "zh": "定期檢查輪胎有助於預防突發爆胎車禍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd16.mp3",
+      "hint": "注意主詞複數搭配原形動詞，以及表示「突然的」形容詞。",
+      "phraseNote": "regular checks（定期檢查）；flat tire（爆胎）",
+      "tip": "checks 尾音清脆，prevent 重音在第二音節 -vent。"
+    },
+    {
+      "id": "fd17",
+      "text": "Visitors can rent a public bike outside the underground station.",
+      "zh": "遊客可以在地下車站外租借一輛公共單車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd17.mp3",
+      "hint": "助動詞後接原形動詞「租借」，留意複合名詞「地下車站」。",
+      "phraseNote": "rent a bike（租單車）；underground station（地下車站）",
+      "tip": "rent a 連讀很快，underground 是一個完整的複合字不要分開寫。"
+    },
+    {
+      "id": "fd18",
+      "text": "Please pay attention to crossing signals instead of your phone.",
+      "zh": "過馬路時請注意號誌，而不是一直看手機。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd18.mp3",
+      "hint": "包含「注意……」三字片語與「而不是」對比結構。",
+      "phraseNote": "pay attention to（注意；專注於）",
+      "tip": "attention 雙 t 拼法要小心，signals 結尾 s 輕讀別漏掉。"
+    },
+    {
+      "id": "fd19",
+      "text": "Everyone on the school bus arrived home safe and sound.",
+      "zh": "校車上的每個人都平安無事地回到了家。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L22/fd19.mp3",
+      "hint": "動詞用過去式，句尾是表示「平安無事」的三字成語。",
+      "phraseNote": "safe and sound（平安無事）",
+      "tip": "arrived 尾音 d 與 home 連音自然，and 在成語中常輕讀。"
+    },
+    {
+      "id": "fd20",
+      "text": "Mutual respect between drivers and walkers keeps our streets safer.",
+      "zh": "駕駛與行人之間的互相尊重讓我們的街道更安全。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L22/fd20.mp3",
+      "hint": "主詞是不可數名詞片語，注意第三人稱單數動詞與比較級。",
+      "phraseNote": "mutual respect（互相尊重）",
+      "tip": "respect 為單數核心主詞，所以動詞 keeps 要加 s！"
+    }
+  ]
+}

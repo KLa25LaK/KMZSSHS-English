@@ -1,0 +1,3095 @@
+{
+  "id": "G1-L18",
+  "num": 18,
+  "label": "第 18 回：一公尺有多長？從人體尺規到雷射量測",
+  "enTitle": "How Long Is a Meter? The Story of Measurement and Precision",
+  "relatedReading": "對應高一閱讀第 18 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "solve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "解決；解答；破解",
+      "colloc": "solve a puzzle（解開難題）",
+      "ex": "Our team worked together to solve the tricky math problem.",
+      "exZh": "我們小組齊心協力解決了那道棘手的數學題。",
+      "audioW": "sail-listening/audio/G1-L18/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "measurement",
+      "type": "word",
+      "pos": "n.",
+      "zh": "測量；尺寸",
+      "colloc": "exact measurement（精確測量）",
+      "ex": "Take a careful measurement before you cut the wooden board.",
+      "exZh": "鋸這塊木板前先仔細量一下尺寸。",
+      "audioW": "sail-listening/audio/G1-L18/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "puzzle",
+      "type": "word",
+      "pos": "n.",
+      "zh": "難題；謎題；拼圖",
+      "colloc": "a tough puzzle（棘手的難題）",
+      "ex": "Finding a fair length unit remained a puzzle for centuries.",
+      "exZh": "尋找公平的長度單位在數百年間一直是個難題。",
+      "audioW": "sail-listening/audio/G1-L18/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "bare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "裸露的；光著的；空的",
+      "colloc": "bare feet（光著腳）",
+      "ex": "Do not walk across the hot sand with bare feet.",
+      "exZh": "別光著腳走過滾燙的沙灘。",
+      "audioW": "sail-listening/audio/G1-L18/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "width",
+      "type": "word",
+      "pos": "n.",
+      "zh": "寬度；寬幅",
+      "colloc": "measure the width（測量寬度）",
+      "ex": "Please check the width of the doorway before moving the desk.",
+      "exZh": "搬書桌前請先量一下門框的寬度。",
+      "audioW": "sail-listening/audio/G1-L18/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "grain",
+      "type": "word",
+      "pos": "n.",
+      "zh": "穀物；穀粒；顆粒",
+      "colloc": "a grain of rice（一粒米）",
+      "ex": "Early farmers once weighed gold against a single grain of wheat.",
+      "exZh": "早期農人曾用一粒小麥來秤黃金的重量。",
+      "audioW": "sail-listening/audio/G1-L18/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "weight",
+      "type": "word",
+      "pos": "n.",
+      "zh": "重量；體重",
+      "colloc": "check the weight（檢查重量）",
+      "ex": "The clerk checked the weight of my package at the counter.",
+      "exZh": "店員在櫃檯幫我量了包裹的重量。",
+      "audioW": "sail-listening/audio/G1-L18/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "barrel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "桶；大木桶",
+      "colloc": "a wooden barrel（木桶）",
+      "ex": "Workers rolled each heavy barrel onto the ship by noon.",
+      "exZh": "工人們在中午前把每個沉重的木桶滾上船。",
+      "audioW": "sail-listening/audio/G1-L18/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "measure",
+      "type": "word",
+      "pos": "v.",
+      "zh": "測量；量度",
+      "colloc": "measure the length（測量長度）",
+      "ex": "Use this metal ruler to measure the line on your paper.",
+      "exZh": "用這把金屬尺量一下你紙上的線條。",
+      "audioW": "sail-listening/audio/G1-L18/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "barely",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "幾乎不；勉強地",
+      "colloc": "barely enough（勉強夠用）",
+      "ex": "I barely caught the morning bus after waking up late.",
+      "exZh": "我睡過頭後差一點點就沒趕上早班公車。",
+      "audioW": "sail-listening/audio/G1-L18/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "nearby",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "附近的；鄰近的",
+      "colloc": "a nearby town（附近的城鎮）",
+      "ex": "Two nearby towns used completely different rulers for cloth.",
+      "exZh": "兩個鄰近城鎮量布料時竟使用完全不同的尺。",
+      "audioW": "sail-listening/audio/G1-L18/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "coin",
+      "type": "word",
+      "pos": "n.",
+      "zh": "硬幣；錢幣",
+      "colloc": "a silver coin（銀幣）",
+      "ex": "He dropped a shiny silver coin into the vending machine.",
+      "exZh": "他把一枚閃亮的銀幣投進販賣機裡。",
+      "audioW": "sail-listening/audio/G1-L18/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "prove",
+      "type": "word",
+      "pos": "v.",
+      "zh": "證明；證實",
+      "colloc": "prove a point（證明觀點）",
+      "ex": "The lab results will prove whether our guess is right.",
+      "exZh": "實驗室結果將會證明我們的猜測是否正確。",
+      "audioW": "sail-listening/audio/G1-L18/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "unit",
+      "type": "word",
+      "pos": "n.",
+      "zh": "單位；單元",
+      "colloc": "a unit of length（長度單位）",
+      "ex": "The meter is the main unit of length in Taiwan.",
+      "exZh": "公尺是臺灣最主要的長度單位。",
+      "audioW": "sail-listening/audio/G1-L18/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "trade",
+      "type": "word",
+      "pos": "n.",
+      "zh": "貿易；交易",
+      "colloc": "fair trade（公平貿易）",
+      "ex": "Shared weights made trade between distant ports much smoother.",
+      "exZh": "共通的重量單位讓遙遠港口之間的貿易順暢許多。",
+      "audioW": "sail-listening/audio/G1-L18/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "remain",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保持；留下；剩餘",
+      "colloc": "remain calm（保持冷靜）",
+      "ex": "A good standard should remain steady in every season.",
+      "exZh": "好的標準在每個季節都應該保持穩定。",
+      "audioW": "sail-listening/audio/G1-L18/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "nearly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "幾乎；差不多",
+      "colloc": "nearly finished（快完成了）",
+      "ex": "It took nearly two hours to calibrate the lab scale.",
+      "exZh": "校準那臺實驗室磅秤花了將近兩個小時。",
+      "audioW": "sail-listening/audio/G1-L18/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "bold",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "大膽的；醒目的",
+      "colloc": "a bold plan（大膽的計畫）",
+      "ex": "French thinkers proposed a bold plan for one world system.",
+      "exZh": "法國思想家提出了一套全球統一制度的大膽計畫。",
+      "audioW": "sail-listening/audio/G1-L18/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "seek",
+      "type": "word",
+      "pos": "v.",
+      "zh": "尋求；尋找",
+      "colloc": "seek a solution（尋求解決方案）",
+      "ex": "Scientists always seek cleaner ways to define basic units.",
+      "exZh": "科學家總是在尋求更精準的方法來定義基本單位。",
+      "audioW": "sail-listening/audio/G1-L18/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "standard",
+      "type": "word",
+      "pos": "n.",
+      "zh": "標準；規範",
+      "colloc": "a common standard（共同標準）",
+      "ex": "Every country benefits from following one common measurement standard.",
+      "exZh": "每個國家都能從遵循共同的量測標準中受惠。",
+      "audioW": "sail-listening/audio/G1-L18/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "instead",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "反而；代替",
+      "colloc": "use light instead（改用光線）",
+      "ex": "We skipped the plastic tape and used a laser instead.",
+      "exZh": "我們不用塑膠捲尺，改用雷射來測量。",
+      "audioW": "sail-listening/audio/G1-L18/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "royal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "皇家的；王室的",
+      "colloc": "a royal rule（王室規定）",
+      "ex": "In old times, royal courts often set local length rules.",
+      "exZh": "古時候，王室朝廷經常制定當地的長度規定。",
+      "audioW": "sail-listening/audio/G1-L18/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "single",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "單一的；獨一的",
+      "colloc": "a single system（單一制度）",
+      "ex": "One single ruler helped merchants avoid endless arguments.",
+      "exZh": "一把統一的尺幫助商人避免了沒完沒了的爭執。",
+      "audioW": "sail-listening/audio/G1-L18/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "announce",
+      "type": "word",
+      "pos": "v.",
+      "zh": "宣布；宣告",
+      "colloc": "announce a new rule（宣布新規）",
+      "ex": "The science committee will announce the updated standard tomorrow.",
+      "exZh": "科學委員會明天將宣布更新後的標準。",
+      "audioW": "sail-listening/audio/G1-L18/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "meter",
+      "type": "word",
+      "pos": "n.",
+      "zh": "公尺；計量表",
+      "colloc": "one meter long（一公尺長）",
+      "ex": "Our classroom blackboard is about three meters wide.",
+      "exZh": "我們教室的黑板大約有三公尺寬。",
+      "audioW": "sail-listening/audio/G1-L18/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "skilled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟練的；技術精湛的",
+      "colloc": "a skilled worker（熟練工匠）",
+      "ex": "Skilled craftsmen shaped a smooth metal bar for the museum.",
+      "exZh": "熟練工匠為博物館打造了一根平滑的金屬棒。",
+      "audioW": "sail-listening/audio/G1-L18/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "metal",
+      "type": "word",
+      "pos": "n.",
+      "zh": "金屬；金屬材料",
+      "colloc": "a metal bar（金屬棒）",
+      "ex": "Cold weather can make a solid metal bar shrink slightly.",
+      "exZh": "寒冷天氣會讓堅固的金屬棒稍微收縮。",
+      "audioW": "sail-listening/audio/G1-L18/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "rare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "稀有的；罕見的",
+      "colloc": "a rare metal（稀有金屬）",
+      "ex": "They stored the rare platinum bar inside a locked vault.",
+      "exZh": "他們把那根稀有的鉑金棒存放在上鎖的金庫裡。",
+      "audioW": "sail-listening/audio/G1-L18/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "temperature",
+      "type": "word",
+      "pos": "n.",
+      "zh": "溫度；氣溫",
+      "colloc": "room temperature（室溫）",
+      "ex": "Keep the lab at a steady temperature during the test.",
+      "exZh": "測試期間請讓實驗室保持穩定的溫度。",
+      "audioW": "sail-listening/audio/G1-L18/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "scientist",
+      "type": "word",
+      "pos": "n.",
+      "zh": "科學家",
+      "colloc": "a careful scientist（細心的科學家）",
+      "ex": "Every scientist needs reliable tools to repeat an experiment.",
+      "exZh": "每位科學家都需要可靠的工具才能重複實驗。",
+      "audioW": "sail-listening/audio/G1-L18/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "bend",
+      "type": "word",
+      "pos": "v.",
+      "zh": "彎曲；弄彎",
+      "colloc": "bend a wire（把鐵絲弄彎）",
+      "ex": "Be careful not to bend the thin steel ruler.",
+      "exZh": "小心別把那把薄鋼尺弄彎了。",
+      "audioW": "sail-listening/audio/G1-L18/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "beam",
+      "type": "word",
+      "pos": "n.",
+      "zh": "光束；橫樑",
+      "colloc": "a beam of light（一道光束）",
+      "ex": "A narrow beam of laser light bounced off the mirror.",
+      "exZh": "一道細長的雷射光束從鏡面反射回來。",
+      "audioW": "sail-listening/audio/G1-L18/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "tiny",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極小的；微小的",
+      "colloc": "a tiny error（微小誤差）",
+      "ex": "Even a tiny mistake can ruin a bridge blueprint.",
+      "exZh": "即使是微小的失誤也可能毀掉橋梁設計圖。",
+      "audioW": "sail-listening/audio/G1-L18/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "pace",
+      "type": "word",
+      "pos": "n.",
+      "zh": "步調；步伐；速度",
+      "colloc": "at a steady pace（以穩定的步調）",
+      "ex": "Ancient travelers often counted distance by their walking pace.",
+      "exZh": "古代旅人經常靠自己的步行步伐來計算距離。",
+      "audioW": "sail-listening/audio/G1-L18/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "conclusion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "結論；推斷",
+      "colloc": "reach a conclusion（得出結論）",
+      "ex": "After checking the numbers, we reached a clear conclusion.",
+      "exZh": "核對完數據後，我們得出了一個明確的結論。",
+      "audioW": "sail-listening/audio/G1-L18/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "set a standard",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "樹立標準；訂定規範",
+      "colloc": "set a high standard（樹立高標準）",
+      "ex": "Her neat lab report set a standard for the whole class.",
+      "exZh": "她工整的實驗報告為全班樹立了標竿。",
+      "audioW": "sail-listening/audio/G1-L18/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "instead of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "代替；而不是",
+      "colloc": "instead of guessing（而不是用猜的）",
+      "ex": "Check the exact chart instead of guessing the answer.",
+      "exZh": "去查準確的圖表，不要用猜的。",
+      "audioW": "sail-listening/audio/G1-L18/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "step by step",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一步一步地；循序漸進",
+      "colloc": "follow step by step（按部就班照做）",
+      "ex": "The teacher explained the metric conversion step by step.",
+      "exZh": "老師一步一步講解公制單位的換算方式。",
+      "audioW": "sail-listening/audio/G1-L18/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "keep pace with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "跟上……的步調",
+      "colloc": "keep pace with science（跟上科學腳步）",
+      "ex": "Old wooden sticks could not keep pace with modern science.",
+      "exZh": "古老木尺已經跟不上現代科學的腳步。",
+      "audioW": "sail-listening/audio/G1-L18/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "at full speed",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "全速地",
+      "colloc": "travel at full speed（全速前進）",
+      "ex": "Light travels at full speed across empty space without slowing.",
+      "exZh": "光在真空中以全速前進而不會減速。",
+      "audioW": "sail-listening/audio/G1-L18/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "come to a conclusion",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "得出結論",
+      "colloc": "come to a clear conclusion（得出明確結論）",
+      "ex": "Wait for the final test before you come to a conclusion.",
+      "exZh": "等最後一次測試完成後再下結論。",
+      "audioW": "sail-listening/audio/G1-L18/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "measure up to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "達到（標準／期望）",
+      "colloc": "measure up to expectations（符合期望）",
+      "ex": "The cheap scale did not measure up to our lab rules.",
+      "exZh": "那臺便宜的磅秤未達到我們實驗室的標準。",
+      "audioW": "sail-listening/audio/G1-L18/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "by rule of thumb",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "憑經驗法則；粗略估計",
+      "colloc": "judge by rule of thumb（憑經驗粗估）",
+      "ex": "Cooks often add salt by rule of thumb rather than weighing.",
+      "exZh": "廚師常憑經驗法則加鹽，而不是逐克秤重。",
+      "audioW": "sail-listening/audio/G1-L18/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "go to great lengths",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "竭盡全力；費盡心思",
+      "colloc": "go to great lengths to（費盡心思去……）",
+      "ex": "Engineers go to great lengths to keep every satellite on track.",
+      "exZh": "工程師竭盡全力讓每顆衛星保持在正確軌道上。",
+      "audioW": "sail-listening/audio/G1-L18/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "make an announcement",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "發布公告；宣布消息",
+      "colloc": "make an official announcement（發布正式公告）",
+      "ex": "The principal will make an announcement before the science fair.",
+      "exZh": "校長將在科展開始前發布一項公告。",
+      "audioW": "sail-listening/audio/G1-L18/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "put trust in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "信任；信賴",
+      "colloc": "put trust in data（信賴數據）",
+      "ex": "Pilots put their trust in accurate instruments during heavy fog.",
+      "exZh": "機師在濃霧中非常信賴精準的儀表。",
+      "audioW": "sail-listening/audio/G1-L18/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "a grain of truth",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "幾分真實性；一點道理",
+      "colloc": "have a grain of truth（有幾分道理）",
+      "ex": "Even that funny old market tale has a grain of truth.",
+      "exZh": "就連那則有趣的古老市集傳說也有幾分真實性。",
+      "audioW": "sail-listening/audio/G1-L18/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take a bold step",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "邁出大膽的一步",
+      "colloc": "take a bold step forward（向前邁出大膽一步）",
+      "ex": "The town took a bold step by adopting the metric system.",
+      "exZh": "那座城鎮大膽跨出一步，全面採用公制系統。",
+      "audioW": "sail-listening/audio/G1-L18/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "remain unchanged",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "保持不變",
+      "colloc": "remain completely unchanged（完全保持不變）",
+      "ex": "Unlike metal bars, the speed of light will remain unchanged.",
+      "exZh": "不像金屬棒會熱脹冷縮，光速永遠保持不變。",
+      "audioW": "sail-listening/audio/G1-L18/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "with bare hands",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "徒手；赤手空拳",
+      "colloc": "touch with bare hands（徒手觸碰）",
+      "ex": "Never touch the delicate museum bar with bare hands.",
+      "exZh": "千萬不要徒手觸碰那根精密的博物館金屬棒。",
+      "audioW": "sail-listening/audio/G1-L18/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L18/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Long ago, people used bare hands and wooden sticks to measure barn width.",
+      "zh": "很久以前，人們用徒手和木棍來測量穀倉寬度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c01.mp3",
+      "tokens": [
+        "Long ago, people used ",
+        {
+          "blank": "bare"
+        },
+        " hands and ",
+        {
+          "blank": "wooden"
+        },
+        " sticks to ",
+        {
+          "blank": "measure"
+        },
+        " ",
+        {
+          "blank": "barn"
+        },
+        " ",
+        {
+          "blank": "width"
+        },
+        "."
+      ],
+      "choices": [
+        "treasure",
+        "with",
+        "bear",
+        "woolen",
+        "barn",
+        "measure",
+        "bare",
+        "width",
+        "wooden"
+      ],
+      "phraseNote": "with bare hands（徒手）：注意 bare 形容「光著的、赤手的」。",
+      "tip": "近音大魔王：bare（光著的）與 bear（熊）同音；width（寬度）尾音有 /θ/，別混成 with。"
+    },
+    {
+      "id": "c02",
+      "text": "Merchants needed a single standard so trade between nearby towns stayed fair.",
+      "zh": "商人需要單一標準，好讓鄰近城鎮間的貿易保持公平。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c02.mp3",
+      "tokens": [
+        "Merchants needed a ",
+        {
+          "blank": "single"
+        },
+        " ",
+        {
+          "blank": "standard"
+        },
+        " so ",
+        {
+          "blank": "trade"
+        },
+        " between ",
+        {
+          "blank": "nearby"
+        },
+        " towns stayed ",
+        {
+          "blank": "fair"
+        },
+        "."
+      ],
+      "choices": [
+        "standard",
+        "single",
+        "simple",
+        "trade",
+        "train",
+        "fair",
+        "nearby",
+        "standing",
+        "fear"
+      ],
+      "phraseNote": "a single standard（單一標準）：統一規範才能避免交易糾紛。",
+      "tip": "注意 single（單一的）vs simple（簡單的）字中子音不同；fair 與 fear 母音完全不一樣。"
+    },
+    {
+      "id": "c03",
+      "text": "Each heavy barrel on the dock had a slightly different weight before noon.",
+      "zh": "中午前碼頭上每個沉重木桶的重量都略有不同。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c03.mp3",
+      "tokens": [
+        "Each ",
+        {
+          "blank": "heavy"
+        },
+        " ",
+        {
+          "blank": "barrel"
+        },
+        " on the ",
+        {
+          "blank": "dock"
+        },
+        " had a slightly ",
+        {
+          "blank": "different"
+        },
+        " ",
+        {
+          "blank": "weight"
+        },
+        " before noon."
+      ],
+      "choices": [
+        "barrel",
+        "dock",
+        "heavy",
+        "different",
+        "dark",
+        "wait",
+        "bottle",
+        "weight",
+        "difficult"
+      ],
+      "phraseNote": "on the dock（在碼頭上）：dock 指船隻停靠裝卸貨物的碼頭。",
+      "tip": "weight（重量）和 wait（等待）完全同音，要靠前面的 different 搭配名詞判斷！"
+    },
+    {
+      "id": "c04",
+      "text": "They barely solved the puzzle after checking nearly forty silver coins twice.",
+      "zh": "他們把將近四十枚銀幣檢查兩遍後，才勉強解開這道謎題。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c04.mp3",
+      "tokens": [
+        "They ",
+        {
+          "blank": "barely"
+        },
+        " ",
+        {
+          "blank": "solved"
+        },
+        " the ",
+        {
+          "blank": "puzzle"
+        },
+        " after checking ",
+        {
+          "blank": "nearly"
+        },
+        " forty silver ",
+        {
+          "blank": "coins"
+        },
+        " twice."
+      ],
+      "choices": [
+        "barely",
+        "puzzle",
+        "nearly",
+        "points",
+        "solved",
+        "early",
+        "served",
+        "badly",
+        "coins"
+      ],
+      "phraseNote": "solve a puzzle（解開謎題）：注意 barely（幾乎不）與 nearly（幾乎）的對比。",
+      "tip": "高頻聽力陷阱：barely /ˈberli/（勉強／幾乎不）vs nearly /ˈnɪrli/（將近），母音位置不同！"
+    },
+    {
+      "id": "c05",
+      "text": "Instead of guessing by rule of thumb, let us follow the chart step by step.",
+      "zh": "不要憑經驗粗估，我們按部就班照著圖表做吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c05.mp3",
+      "tokens": [
+        {
+          "blank": "Instead"
+        },
+        " of ",
+        {
+          "blank": "guessing"
+        },
+        " by ",
+        {
+          "blank": "rule"
+        },
+        " of thumb, let us follow the ",
+        {
+          "blank": "chart"
+        },
+        " ",
+        {
+          "blank": "step"
+        },
+        " by step."
+      ],
+      "choices": [
+        "getting",
+        "rule",
+        "Instead",
+        "guessing",
+        "stop",
+        "ruler",
+        "step",
+        "chart",
+        "Inside"
+      ],
+      "phraseNote": "instead of + V-ing（而不是……）；by rule of thumb（憑經驗法則）；step by step（一步一步地）。",
+      "tip": "Instead 與 Inside 開頭相近，但重音在第二音節 in-STEAD；step /ɛ/ 與 stop /ɑː/ 母音不同。"
+    },
+    {
+      "id": "c06",
+      "text": "Skilled workers made a rare metal bar to prove the exact meter length.",
+      "zh": "熟練工匠打造了一根稀有金屬棒，以證明精確的一公尺長度。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c06.mp3",
+      "tokens": [
+        {
+          "blank": "Skilled"
+        },
+        " workers made a ",
+        {
+          "blank": "rare"
+        },
+        " ",
+        {
+          "blank": "metal"
+        },
+        " bar to ",
+        {
+          "blank": "prove"
+        },
+        " the exact ",
+        {
+          "blank": "meter"
+        },
+        " length."
+      ],
+      "choices": [
+        "Filled",
+        "prove",
+        "medal",
+        "Skilled",
+        "real",
+        "improve",
+        "metal",
+        "meter",
+        "rare"
+      ],
+      "phraseNote": "prove the exact length（證明精確長度）：skilled 指「技術純熟的」。",
+      "tip": "美式發音常把 metal（金屬）和 medal（獎牌）的 t/d 唸成閃音，必須靠前後文分辨！"
+    },
+    {
+      "id": "c07",
+      "text": "Even a tiny change in room temperature can bend a thin steel tube.",
+      "zh": "即使是室溫的微小變化，也能讓一根薄鋼管產生彎曲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c07.mp3",
+      "tokens": [
+        "Even a ",
+        {
+          "blank": "tiny"
+        },
+        " change in ",
+        {
+          "blank": "room"
+        },
+        " ",
+        {
+          "blank": "temperature"
+        },
+        " can ",
+        {
+          "blank": "bend"
+        },
+        " a thin ",
+        {
+          "blank": "steel"
+        },
+        " tube."
+      ],
+      "choices": [
+        "steel",
+        "bend",
+        "still",
+        "band",
+        "tiny",
+        "room",
+        "shiny",
+        "temperature",
+        "temper"
+      ],
+      "phraseNote": "room temperature（室溫）：注意 steel（鋼）與 still（仍然）的長短母音差。",
+      "tip": "bend /ɛ/（彎曲）vs band /æ/（樂團／帶子），以及 steel /iː/ vs still /ɪ/ 都是必考近音！"
+    },
+    {
+      "id": "c08",
+      "text": "The committee will announce a bold plan to seek one scientific unit worldwide.",
+      "zh": "委員會將宣布一項大膽計畫，尋求全球共通的科學單位。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c08.mp3",
+      "tokens": [
+        "The committee will ",
+        {
+          "blank": "announce"
+        },
+        " a ",
+        {
+          "blank": "bold"
+        },
+        " plan to ",
+        {
+          "blank": "seek"
+        },
+        " one ",
+        {
+          "blank": "scientific"
+        },
+        " ",
+        {
+          "blank": "unit"
+        },
+        " worldwide."
+      ],
+      "choices": [
+        "sick",
+        "scientific",
+        "gold",
+        "unit",
+        "seek",
+        "bold",
+        "amount",
+        "unique",
+        "announce"
+      ],
+      "phraseNote": "seek a unit（尋求單位）：bold plan 指「大膽創新的計畫」。",
+      "tip": "seek /iː/（尋求）與 sick /ɪ/（生病的）只差在長短母音；bold 與 gold 只差在字首子音。"
+    },
+    {
+      "id": "c09",
+      "text": "A bright beam of light travels at full speed and will remain unchanged.",
+      "zh": "一道明亮的光束以全速前進，而且永遠保持不變。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c09.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "bright"
+        },
+        " ",
+        {
+          "blank": "beam"
+        },
+        " of light ",
+        {
+          "blank": "travels"
+        },
+        " at full ",
+        {
+          "blank": "speed"
+        },
+        " and will ",
+        {
+          "blank": "remain"
+        },
+        " unchanged."
+      ],
+      "choices": [
+        "bright",
+        "remind",
+        "speed",
+        "bean",
+        "troubles",
+        "travels",
+        "speak",
+        "beam",
+        "remain"
+      ],
+      "phraseNote": "at full speed（全速地）；remain unchanged（保持不變）。",
+      "tip": "beam /m/（光束）和 bean /n/（豆子）只差鼻音收尾；remain 與 remind 字尾不同。"
+    },
+    {
+      "id": "c10",
+      "text": "Our science club went to great lengths to keep pace with the schedule.",
+      "zh": "我們的科學社竭盡全力以跟上進度表。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c10.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "science"
+        },
+        " club went to ",
+        {
+          "blank": "great"
+        },
+        " ",
+        {
+          "blank": "lengths"
+        },
+        " to keep ",
+        {
+          "blank": "pace"
+        },
+        " with the ",
+        {
+          "blank": "schedule"
+        },
+        "."
+      ],
+      "choices": [
+        "place",
+        "pace",
+        "lengths",
+        "schedule",
+        "silence",
+        "grade",
+        "strengths",
+        "science",
+        "great"
+      ],
+      "phraseNote": "go to great lengths（竭盡全力）；keep pace with（跟上……步調）。",
+      "tip": "pace（步調）與 place（地方）只差一個 l 音；science 和 silence 也常被聽混！"
+    },
+    {
+      "id": "c11",
+      "text": "After testing the wooden scale, the scientist came to a clear conclusion.",
+      "zh": "測試完這臺木製磅秤後，科學家得出了一個明確的結論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c11.mp3",
+      "tokens": [
+        "After ",
+        {
+          "blank": "testing"
+        },
+        " the ",
+        {
+          "blank": "wooden"
+        },
+        " scale, the ",
+        {
+          "blank": "scientist"
+        },
+        " came to a ",
+        {
+          "blank": "clear"
+        },
+        " ",
+        {
+          "blank": "conclusion"
+        },
+        "."
+      ],
+      "choices": [
+        "wooden",
+        "scientist",
+        "clear",
+        "testing",
+        "conclusion",
+        "clean",
+        "science",
+        "tasting",
+        "confusion"
+      ],
+      "phraseNote": "come to a conclusion（得出結論）：實驗後歸納結果的高頻說法。",
+      "tip": "conclusion（結論）和 confusion（困惑）節奏相同，注意聽中間的 -clu- 與 -fu-！"
+    },
+    {
+      "id": "c12",
+      "text": "Old royal tales often hold a grain of truth about early market habits.",
+      "zh": "古老的王室傳說裡，往往藏著幾分關於早期市集習慣的真相。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c12.mp3",
+      "tokens": [
+        "Old ",
+        {
+          "blank": "royal"
+        },
+        " ",
+        {
+          "blank": "tales"
+        },
+        " often hold a ",
+        {
+          "blank": "grain"
+        },
+        " of ",
+        {
+          "blank": "truth"
+        },
+        " about early market ",
+        {
+          "blank": "habits"
+        },
+        "."
+      ],
+      "choices": [
+        "habits",
+        "royal",
+        "tales",
+        "green",
+        "grain",
+        "truth",
+        "tails",
+        "loyal",
+        "trust"
+      ],
+      "phraseNote": "a grain of truth（幾分真實性）：比喻傳聞或故事裡仍有一點真實成分。",
+      "tip": "royal（皇家的）與 loyal（忠誠的）只差 r/l 開頭；tales（故事）與 tails（尾巴）完全同音！"
+    },
+    {
+      "id": "c13",
+      "text": "Does this cheap plastic ruler measure up to our high lab standard today?",
+      "zh": "這把便宜的塑膠尺今天符合我們實驗室的高標準嗎？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c13.mp3",
+      "tokens": [
+        "Does this ",
+        {
+          "blank": "cheap"
+        },
+        " ",
+        {
+          "blank": "plastic"
+        },
+        " ruler ",
+        {
+          "blank": "measure"
+        },
+        " up to our ",
+        {
+          "blank": "high"
+        },
+        " lab ",
+        {
+          "blank": "standard"
+        },
+        " today?"
+      ],
+      "choices": [
+        "measure",
+        "cheap",
+        "high",
+        "standard",
+        "stand",
+        "chip",
+        "plastic",
+        "pressure",
+        "height"
+      ],
+      "phraseNote": "measure up to ...（達到某種標準或期望）。",
+      "tip": "cheap /iː/ 與 chip /ɪ/ 注意長短母音；measure /ˈmɛʒər/ 與 pressure 開頭子音不同。"
+    },
+    {
+      "id": "c14",
+      "text": "You should put your trust in careful data instead of a wild guess.",
+      "zh": "你應該信賴嚴謹的數據，而不是胡亂猜測。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c14.mp3",
+      "tokens": [
+        "You should put your ",
+        {
+          "blank": "trust"
+        },
+        " in ",
+        {
+          "blank": "careful"
+        },
+        " ",
+        {
+          "blank": "data"
+        },
+        " ",
+        {
+          "blank": "instead"
+        },
+        " of a wild ",
+        {
+          "blank": "guess"
+        },
+        "."
+      ],
+      "choices": [
+        "guess",
+        "date",
+        "trust",
+        "data",
+        "careful",
+        "guest",
+        "inside",
+        "truth",
+        "instead"
+      ],
+      "phraseNote": "put trust in ...（信賴……）；instead of（而不是）。",
+      "tip": "trust /t/（信任）vs truth /θ/（真相）；guess（猜測）和 guest（客人）差在字尾的 t！"
+    },
+    {
+      "id": "c15",
+      "text": "Every nation can admire how one natural constant solved an ancient measurement puzzle.",
+      "zh": "每個國家都會讚嘆，單一個自然常數如何解開了古老的測量難題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c15.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "nation"
+        },
+        " can ",
+        {
+          "blank": "admire"
+        },
+        " how one ",
+        {
+          "blank": "natural"
+        },
+        " constant solved an ",
+        {
+          "blank": "ancient"
+        },
+        " ",
+        {
+          "blank": "measurement"
+        },
+        " puzzle."
+      ],
+      "choices": [
+        "movement",
+        "station",
+        "nature",
+        "ancient",
+        "advice",
+        "admire",
+        "measurement",
+        "natural",
+        "nation"
+      ],
+      "phraseNote": "a natural constant（自然常數）：不會因溫度或時間改變的物理標準。",
+      "tip": "nation 與 station 韻腳相同，要抓準字首音；natural（形容詞）與 nature（名詞）字尾不同。"
+    },
+    {
+      "id": "c16",
+      "text": "The principal will make an announcement before the fifth grade contest begins.",
+      "zh": "校長將在五年級比賽開始前發布一項公告。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c16.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "principal"
+        },
+        " will ",
+        {
+          "blank": "make"
+        },
+        " an ",
+        {
+          "blank": "announcement"
+        },
+        " before the fifth grade ",
+        {
+          "blank": "contest"
+        },
+        " ",
+        {
+          "blank": "begins"
+        },
+        "."
+      ],
+      "choices": [
+        "principle",
+        "make",
+        "contest",
+        "principal",
+        "amount",
+        "content",
+        "take",
+        "announcement",
+        "begins"
+      ],
+      "phraseNote": "make an announcement（發布公告）：announcement 是 announce 的名詞形。",
+      "tip": "contest（比賽）與 content（內容）尾音不同；principal（校長）與 principle（原則）同音！"
+    },
+    {
+      "id": "c17",
+      "text": "Farmers once measured their grain crop by the width of a wooden cart.",
+      "zh": "農夫以前曾用木車的寬度來估算他們的穀物收成。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c17.mp3",
+      "tokens": [
+        {
+          "blank": "Farmers"
+        },
+        " once ",
+        {
+          "blank": "measured"
+        },
+        " their ",
+        {
+          "blank": "grain"
+        },
+        " ",
+        {
+          "blank": "crop"
+        },
+        " by the ",
+        {
+          "blank": "width"
+        },
+        " of a wooden cart."
+      ],
+      "choices": [
+        "drop",
+        "measured",
+        "gray",
+        "crop",
+        "Farmers",
+        "grain",
+        "width",
+        "with",
+        "Former"
+      ],
+      "phraseNote": "grain crop（穀物收成）：注意 measured 過去式尾音 -ed 的輕讀。",
+      "tip": "crop /k/（作物）和 drop /d/（掉落）只差字首爆破音；Farmers 與 Former 母音不同。"
+    },
+    {
+      "id": "c18",
+      "text": "Taking a bold step forward helped the colony build stronger trust in trade.",
+      "zh": "大膽向前邁出一步，幫助這個聚居地在貿易上建立更強的信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c18.mp3",
+      "tokens": [
+        "Taking a ",
+        {
+          "blank": "bold"
+        },
+        " ",
+        {
+          "blank": "step"
+        },
+        " forward helped the ",
+        {
+          "blank": "colony"
+        },
+        " build stronger ",
+        {
+          "blank": "trust"
+        },
+        " in ",
+        {
+          "blank": "trade"
+        },
+        "."
+      ],
+      "choices": [
+        "trust",
+        "grade",
+        "bold",
+        "company",
+        "step",
+        "stop",
+        "trade",
+        "cold",
+        "colony"
+      ],
+      "phraseNote": "take a bold step（邁出大膽一步）：形容勇敢做出改革或新嘗試。",
+      "tip": "colony（聚居地／殖民地）與 company（公司）音節數相同，要聽清楚中間的 -lo- 音！"
+    },
+    {
+      "id": "c19",
+      "text": "She kept a calm attitude whenever her lab team faced a tiny error.",
+      "zh": "每當她的實驗團隊遇到微小誤差時，她總是保持冷靜的態度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/c19.mp3",
+      "tokens": [
+        "She kept a ",
+        {
+          "blank": "calm"
+        },
+        " ",
+        {
+          "blank": "attitude"
+        },
+        " ",
+        {
+          "blank": "whenever"
+        },
+        " her lab team faced a ",
+        {
+          "blank": "tiny"
+        },
+        " ",
+        {
+          "blank": "error"
+        },
+        "."
+      ],
+      "choices": [
+        "altitude",
+        "calm",
+        "attitude",
+        "come",
+        "mirror",
+        "error",
+        "whenever",
+        "tiny",
+        "however"
+      ],
+      "phraseNote": "keep a calm attitude（保持冷靜態度）：whenever 表示「每當、無論何時」。",
+      "tip": "高中經典混淆字：attitude（態度）vs altitude（海拔高度），只差一個 l 音！"
+    },
+    {
+      "id": "c20",
+      "text": "A single dime weighs almost nothing, yet modern scales can read it accurately.",
+      "zh": "一枚一角硬幣幾乎沒有重量，但現代磅秤仍能精準測出數值。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/c20.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "single"
+        },
+        " ",
+        {
+          "blank": "dime"
+        },
+        " ",
+        {
+          "blank": "weighs"
+        },
+        " almost nothing, yet ",
+        {
+          "blank": "modern"
+        },
+        " ",
+        {
+          "blank": "scales"
+        },
+        " can read it accurately."
+      ],
+      "choices": [
+        "single",
+        "scales",
+        "ways",
+        "dime",
+        "skills",
+        "model",
+        "time",
+        "modern",
+        "weighs"
+      ],
+      "phraseNote": "weigh（秤重／重達）：注意 weighs 與 ways 完全同音。",
+      "tip": "dime（一角硬幣）與 time（時間）只差字首 d/t；scales（磅秤）與 skills（技能）母音不同。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "barely",
+      "sentence": "We barely had enough time to double-check the width of the stage before the show began.",
+      "sentenceZh": "在演出開始前，我們勉強才夠時間再次確認舞臺的寬度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m01.mp3",
+      "prompt": "聽完這句話，說話者想表達當時的時間狀況如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "時間非常緊迫，差一點就來不及再次確認舞臺寬度"
+        },
+        {
+          "key": "B",
+          "text": "時間相當充裕，讓大家得以反覆丈量舞臺每個角落"
+        },
+        {
+          "key": "C",
+          "text": "時間完全不夠，所以最後放棄確認舞臺的實際寬度"
+        },
+        {
+          "key": "D",
+          "text": "演出被迫延後開場，好讓工作人員把舞臺重新加寬"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "barely had enough time 表示「勉強夠時間、非常趕」，並非完全沒做到，也不是很充裕。",
+      "phraseNote": "barely（勉強地；幾乎不）",
+      "tip": "聽到 barely 時要立刻警覺：事情「差點沒成功」或「程度非常有限」！"
+    },
+    {
+      "id": "m02",
+      "targetWord": "measure up to",
+      "sentence": "The new plastic ruler looks stylish, but it simply does not measure up to our lab standard.",
+      "sentenceZh": "這把新塑膠尺外型很時尚，但根本達不到我們實驗室的標準。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m02.mp3",
+      "prompt": "說話者對這把新塑膠尺抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為外型與精準度兼具，非常適合實驗室全面採購"
+        },
+        {
+          "key": "B",
+          "text": "肯定它的外觀設計，但認為它在精準度上未達實驗標準"
+        },
+        {
+          "key": "C",
+          "text": "覺得它的長度標示不清楚，建議退回廠商重新印製"
+        },
+        {
+          "key": "D",
+          "text": "擔心塑膠材質太輕巧，在課堂使用時容易被學生折斷"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "先稱讚 looks stylish，再用 but 轉折說 does not measure up to（未達標準），態度明顯不滿意其品質。",
+      "phraseNote": "measure up to（達到標準或期望）",
+      "tip": "聽到 but 後面的 does not measure up to 就是關鍵評價，別被前半句的 stylish 騙了！"
+    },
+    {
+      "id": "m03",
+      "targetWord": "by rule of thumb",
+      "sentence": "For a quick pasta dinner, you can season the sauce by rule of thumb instead of weighing every spoon.",
+      "sentenceZh": "如果只是要快速做頓義大利麵晚餐，你可以憑經驗調味，不必每一匙都秤重。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m03.mp3",
+      "prompt": "說話者對這頓晚餐的調味方式抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議初學者一定要用精準電子秤逐克量好醬料比例"
+        },
+        {
+          "key": "B",
+          "text": "認為義大利麵醬料很難拿捏，最好直接買現成的醬包"
+        },
+        {
+          "key": "C",
+          "text": "覺得憑大概經驗估算即可，不必花時間精確秤量每匙"
+        },
+        {
+          "key": "D",
+          "text": "提醒做菜時應該嚴格照食譜步驟走，否則味道會失準"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "by rule of thumb（憑經驗法則粗估）搭配 instead of weighing（而不必秤重），明確主張「大概估算就好」。",
+      "phraseNote": "by rule of thumb（憑經驗法則；粗略估計）",
+      "tip": "千萬別照字面翻成「用大拇指量」，這片語是指「憑實務經驗粗估」！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "go to great lengths",
+      "sentence": "Museum guards go to great lengths to keep the rare metal bar at a steady room temperature.",
+      "sentenceZh": "博物館人員竭盡全力，讓那根稀有的金屬棒維持在穩定的室溫中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m04.mp3",
+      "prompt": "聽完這句話，能看出博物館人員對這根金屬棒的態度是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為金屬棒相當堅固，平常只需擺在開放展櫃展示即可"
+        },
+        {
+          "key": "B",
+          "text": "打算把金屬棒移到較長的展間，好讓更多遊客近距離參觀"
+        },
+        {
+          "key": "C",
+          "text": "覺得這根金屬棒已經過時，沒有必要再投入太多維護心力"
+        },
+        {
+          "key": "D",
+          "text": "非常重視它的保存條件，費盡心思維持展場穩定的溫度"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "go to great lengths（竭盡全力、費盡心思）搭配 steady room temperature，強調人員極度用心維護。",
+      "phraseNote": "go to great lengths to V（費盡心思去……）",
+      "tip": "注意 lengths 在片語裡不是「長度」，而是「不辭辛勞、竭盡全力」的比喻！"
+    },
+    {
+      "id": "m05",
+      "targetWord": "instead",
+      "sentence": "Our group skipped the worn wooden yardstick and used a laser beam to measure the hallway instead.",
+      "sentenceZh": "我們小組不用那把磨損的木頭碼尺，改用雷射光束來測量走廊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m05.mp3",
+      "prompt": "關於測量走廊這件事，這個小組最後怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同時使用木尺與雷射光束測量，藉此比對兩者的誤差"
+        },
+        {
+          "key": "B",
+          "text": "捨棄老舊的木尺，改用雷射光束來完成走廊的丈量"
+        },
+        {
+          "key": "C",
+          "text": "先用木尺量完走廊前半段，後半段才換成雷射儀器"
+        },
+        {
+          "key": "D",
+          "text": "因為雷射儀器臨時故障，最後還是借來舊木尺應急"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "skipped ... and used ... instead 清楚表達「捨棄前者、改採後者」。",
+      "phraseNote": "instead（反而；改為）",
+      "tip": "聽到 skipped（跳過／不用）和句尾 instead，就能立刻鎖定真正採用的工具！"
+    },
+    {
+      "id": "m06",
+      "targetWord": "a grain of truth",
+      "sentence": "The old sailor's dockside tale sounds exaggerated, yet historians found a grain of truth in it.",
+      "sentenceZh": "那位老水手在碼頭邊講的故事聽起來很誇張，但歷史學家在裡頭發現了幾分真實性。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m06.mp3",
+      "prompt": "歷史學家對老水手的故事抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然內容聽來誇張，但裡面仍藏有一點真實可信的成分"
+        },
+        {
+          "key": "B",
+          "text": "經過仔細考證後，認定整段故事純屬老水手憑空捏造"
+        },
+        {
+          "key": "C",
+          "text": "證實故事裡的每個細節都完全符合當年的港口歷史紀錄"
+        },
+        {
+          "key": "D",
+          "text": "認為這個故事太過零碎，無法作為任何歷史研究的參考"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "雖然 sounds exaggerated（聽起來誇張），但 yet 轉折指出 found a grain of truth（仍有幾分真實）。",
+      "phraseNote": "a grain of truth（一點真實性；幾分道理）",
+      "tip": "grain 本義是穀粒，在片語中比喻「像一粒穀子那麼一點點的真實」。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "remain unchanged",
+      "sentence": "Metal bars expand in summer heat, whereas the speed of light in space will remain unchanged.",
+      "sentenceZh": "金屬棒在夏天高溫下會膨脹，而太空中的光速卻會永遠保持不變。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m07.mp3",
+      "prompt": "說話者拿金屬棒和光速對比，最主要想強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "金屬棒在夏季量測時最準確，冬季反而容易出現偏差"
+        },
+        {
+          "key": "B",
+          "text": "太空中的光速會隨季節溫差微幅變動，需要定期校正"
+        },
+        {
+          "key": "C",
+          "text": "金屬棒比雷射光束更容易保存，因此仍是最理想的基準"
+        },
+        {
+          "key": "D",
+          "text": "相較於會受溫度影響的金屬棒，光速是穩定不變的標準"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "whereas（然而／相較之下）凸顯兩者差異：金屬會熱脹，光速則 remain unchanged（維持不變）。",
+      "phraseNote": "remain unchanged（保持不變）",
+      "tip": "聽力對比句常用 whereas 連接前後兩件事，後半句通常是說話者最想凸顯的重點！"
+    },
+    {
+      "id": "m08",
+      "targetWord": "come to a conclusion",
+      "sentence": "Do not come to a conclusion about the experiment until we test the scale at two different temperatures.",
+      "sentenceZh": "在我們用兩種不同溫度測試這臺磅秤之前，先別對這項實驗下結論。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m08.mp3",
+      "prompt": "說話者現在對實驗結果的立場是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為目前的測試數據已經相當完整，可以直接寫出報告"
+        },
+        {
+          "key": "B",
+          "text": "確定溫度變化對磅秤沒有影響，因此不必再做額外測試"
+        },
+        {
+          "key": "C",
+          "text": "主張先完成不同溫度的測試，再判斷實驗的最終結果"
+        },
+        {
+          "key": "D",
+          "text": "建議取消第二輪溫度實驗，以免耽誤全組繳交作業的時間"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Do not come to a conclusion ... until ... 表示「在完成條件前不要太早定論」，態度謹慎務實。",
+      "phraseNote": "come to a conclusion（得出結論）",
+      "tip": "注意否定祈使句 Do not ... until ...，意思是「要等到做完後面那件事才行」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "keep pace with",
+      "sentence": "Traditional body measurements simply could not keep pace with the needs of modern engineering.",
+      "sentenceZh": "傳統的人體量測方式根本跟不上現代工程的需求。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m09.mp3",
+      "prompt": "說話者認為傳統人體量測方式在現代工程中扮演什麼角色？",
+      "options": [
+        {
+          "key": "A",
+          "text": "精準度已無法滿足現代工程的需要，逐漸顯得力不從心"
+        },
+        {
+          "key": "B",
+          "text": "只要搭配簡單換算表，依然能輕鬆勝任多數現代工程"
+        },
+        {
+          "key": "C",
+          "text": "雖然速度比現代儀器慢了一點，但準確度卻毫不遜色"
+        },
+        {
+          "key": "D",
+          "text": "因為操作方式直覺方便，反而受到許多工程師的喜愛"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "simply could not keep pace with 語氣斬釘截鐵，說明舊方法已完全跟不上現代需求。",
+      "phraseNote": "keep pace with（跟上……的步調）",
+      "tip": "pace 是步調，could not keep pace with 就是「遠遠落後、無法滿足需求」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "with bare hands",
+      "sentence": "Remember to wear cotton gloves; nobody is allowed to handle that silver reference bar with bare hands.",
+      "sentenceZh": "記得戴上棉手套；任何人都不得徒手拿取那根銀色的基準棒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m10.mp3",
+      "prompt": "說話者對接觸那根基準棒的規定是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要先把雙手清洗乾淨，就可以直接觸碰那根基準棒"
+        },
+        {
+          "key": "B",
+          "text": "只有受過專業訓練的資深研究員才能徒手移動基準棒"
+        },
+        {
+          "key": "C",
+          "text": "嚴格禁止任何人赤手觸碰，操作時一律必須戴上棉手套"
+        },
+        {
+          "key": "D",
+          "text": "因為基準棒表面太過粗糙，戴手套是為了避免割傷手指"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Remember to wear cotton gloves 與 nobody is allowed to ... with bare hands 語氣明確且無例外。",
+      "phraseNote": "with bare hands（徒手；赤手空拳）",
+      "tip": "聽到 nobody is allowed to（無人被允許）就知道是一項嚴格禁令！"
+    },
+    {
+      "id": "m11",
+      "targetWord": "take a bold step",
+      "sentence": "Switching all road signs to kilometers was a bold step, yet drivers adjusted faster than expected.",
+      "sentenceZh": "把所有路標全面改為公里是一項大膽的舉措，但駕駛人適應得比預期更快。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m11.mp3",
+      "prompt": "說話者對這項更換路標單位的政策有何看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這項改革過於倉促，導致多數駕駛至今仍感到混亂"
+        },
+        {
+          "key": "B",
+          "text": "覺得當初應該分階段更換，才不會引發用路人的強烈反彈"
+        },
+        {
+          "key": "C",
+          "text": "擔心公里單位不如舊制直覺，建議重新改回原本的標示"
+        },
+        {
+          "key": "D",
+          "text": "雖然當初看似大膽，但實際推行後駕駛人的適應相當順利"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "先說 was a bold step，接著用 yet 肯定結果 adjusted faster than expected（適應得比預期快）。",
+      "phraseNote": "take a bold step（邁出大膽的一步）",
+      "tip": "yet 後面的 faster than expected 是正面評價，代表改革成效良好！"
+    },
+    {
+      "id": "m12",
+      "targetWord": "step by step",
+      "sentence": "Converting inches to meters looks confusing at first, so let us walk through two examples step by step.",
+      "sentenceZh": "把英吋換算成公尺一開始看起來很令人困惑，所以我們一步一步來演練兩道例題吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m12.mp3",
+      "prompt": "說話者接下來打算怎麼幫助聽眾理解單位換算？",
+      "options": [
+        {
+          "key": "A",
+          "text": "請大家先背熟所有換算公式，下週課堂再直接進行測驗"
+        },
+        {
+          "key": "B",
+          "text": "透過兩道例題循序漸進地拆解步驟，帶領大家慢慢學會"
+        },
+        {
+          "key": "C",
+          "text": "建議大家直接用手機計算機換算，不必花時間學計算過程"
+        },
+        {
+          "key": "D",
+          "text": "認為英吋換算太複雜，決定先跳過這個單元改教下個主題"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "walk through two examples step by step 展現耐心、有條理的教學態度。",
+      "phraseNote": "step by step（一步一步地；循序漸進）",
+      "tip": "walk through an example 在課堂聽力中常指「帶大家一步步走過例題」。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "nearly",
+      "sentence": "It took skilled craftsmen nearly three years to finish the platinum bar without a single flaw.",
+      "sentenceZh": "熟練工匠花了將近三年時間，才打造出那根毫無瑕疵的鉑金棒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m13.mp3",
+      "prompt": "聽完這句話，說話者最想凸顯這項工藝的哪個特點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為人手嚴重不足，導致整個打造進度被迫延誤三年"
+        },
+        {
+          "key": "B",
+          "text": "這根鉑金棒最後仍留有一處小瑕疵，讓工匠感到非常遺憾"
+        },
+        {
+          "key": "C",
+          "text": "工匠傾注了極長時間與精湛技藝，才完成近乎完美的成品"
+        },
+        {
+          "key": "D",
+          "text": "當時金屬原料非常容易取得，只是運送過程耗費較多時間"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "nearly three years（將近三年）加上 without a single flaw（毫無瑕疵），語氣充滿敬佩。",
+      "phraseNote": "nearly（將近；幾乎）",
+      "tip": "區分 nearly（將近、幾乎達到）與 barely（勉強、幾乎不），兩者語氣差很大！"
+    },
+    {
+      "id": "m14",
+      "targetWord": "put trust in",
+      "sentence": "After seeing two wrong readings on that cheap scale, I can no longer put my trust in it.",
+      "sentenceZh": "在那臺便宜磅秤上看到兩次錯誤讀數後，我再也沒辦法信賴它了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m14.mp3",
+      "prompt": "說話者現在對那臺便宜磅秤抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "已經完全失去信心，不願意再依賴它的量測結果"
+        },
+        {
+          "key": "B",
+          "text": "覺得偶爾誤差兩次還算正常，校正後仍可繼續使用"
+        },
+        {
+          "key": "C",
+          "text": "認為是自己操作方式有誤，打算重新閱讀說明書再試"
+        },
+        {
+          "key": "D",
+          "text": "打算多買幾臺同款便宜磅秤，好交叉比對出平均數值"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "no longer put my trust in it（不再信任它）直接表明說話者已對該儀器徹底失去信心。",
+      "phraseNote": "put trust in（信任；信賴）",
+      "tip": "聽到 no longer（不再）就是態度轉變的訊號：以前或許相信，現在完全不信了。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "bend",
+      "sentence": "If you pack that thin steel ruler under heavy textbooks, it is going to bend out of shape.",
+      "sentenceZh": "如果你把那把薄鋼尺塞在厚重課本底下，它會被壓彎變形的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m15.mp3",
+      "prompt": "說話者說這句話的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "稱讚那把薄鋼尺彈性很好，怎麼壓都不容易損壞"
+        },
+        {
+          "key": "B",
+          "text": "提醒對方妥善收放鋼尺，避免被重書壓到而彎曲變形"
+        },
+        {
+          "key": "C",
+          "text": "建議對方把厚重課本留在教室，以減輕每天書包的重量"
+        },
+        {
+          "key": "D",
+          "text": "解釋為什麼塑膠尺比薄鋼尺更適合夾在課本裡面攜帶"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "If you ..., it is going to bend out of shape 是典型的善意提醒與警告。",
+      "phraseNote": "bend out of shape（彎曲變形）",
+      "tip": "日常聽力中 If you ... is going to ... 常帶有「提醒、警告後果」的語氣！"
+    },
+    {
+      "id": "m16",
+      "targetWord": "tiny",
+      "sentence": "In building a long bridge, even a tiny error in width can grow into a serious safety problem.",
+      "sentenceZh": "在建造長橋時，即使寬度上只有微小誤差，也可能演變成嚴重的安全問題。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m16.mp3",
+      "prompt": "說話者想藉這句話強調什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "造橋時寬度誤差影響不大，只要橋墩夠穩固就能彌補"
+        },
+        {
+          "key": "B",
+          "text": "大型橋梁工程難免會有微小誤差，完工後再修補即可"
+        },
+        {
+          "key": "C",
+          "text": "長橋施工最困難的地方在於挑選鋼材，而非尺寸量測"
+        },
+        {
+          "key": "D",
+          "text": "精密工程容不得絲毫大意，再小的量測誤差都可能釀成大患"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "even a tiny error ... can grow into a serious safety problem 強調「失之毫釐，差之千里」。",
+      "phraseNote": "even a tiny error（即使是微小誤差）",
+      "tip": "聽到 even a tiny ...（連極小的……都）通常是在強調事情必須極度精準謹慎！"
+    },
+    {
+      "id": "m17",
+      "targetWord": "prove",
+      "sentence": "The clean numbers from our third test finally prove that the new sensor works in cold air.",
+      "sentenceZh": "第三次測試得到的清晰數據，終於證明了這個新感測器在冷空氣中也能正常運作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m17.mp3",
+      "prompt": "說話者對第三次測試結果的感受是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得第三次數據依然不夠清楚，必須安排第四次實驗"
+        },
+        {
+          "key": "B",
+          "text": "擔心感測器在低溫環境下反應變慢，還需要進一步改良"
+        },
+        {
+          "key": "C",
+          "text": "對前兩次實驗耗費太多經費感到懊惱，打算縮減預算"
+        },
+        {
+          "key": "D",
+          "text": "感到放心與肯定，因為數據終於證實感測器在低溫下有效"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "clean numbers（清晰數據）加上 finally prove（終於證明），帶有如釋重負的肯定語氣。",
+      "phraseNote": "finally prove that ...（終於證明……）",
+      "tip": "副詞 finally 往往透露說話者等了很久、終於得到確認的喜悅或安心！"
+    },
+    {
+      "id": "m18",
+      "targetWord": "make an announcement",
+      "sentence": "Hold off on printing the lab sheets—the teacher is about to make an announcement about the due date.",
+      "sentenceZh": "先別急著印實驗單——老師正要宣布關於繳交期限的消息。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m18.mp3",
+      "prompt": "說話者為什麼要對方先暫停影印實驗單？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為影印機剛好缺紙，需要等工讀生補完紙張才能繼續"
+        },
+        {
+          "key": "B",
+          "text": "因為實驗單裡有幾道換算題印錯了，需要重新修改內容"
+        },
+        {
+          "key": "C",
+          "text": "因為老師馬上要公布期限變動，怕太早印出來會需要重印"
+        },
+        {
+          "key": "D",
+          "text": "因為老師已經改用線上表單收件，不再需要任何紙本文件"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Hold off on（暫緩）加上 is about to make an announcement about the due date，暗示期限可能有變。",
+      "phraseNote": "make an announcement（發布公告）；be about to（正要）",
+      "tip": "Hold off on ... 是超實用口語片語，意思是「先等一下、暫緩進行某事」。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "seek",
+      "sentence": "Rather than arguing over old customs, leaders from twelve nations met to seek one fair unit for everyone.",
+      "sentenceZh": "十二國領袖沒有為了舊習俗爭論不休，而是齊聚一堂為大家尋求一個公平的統一單位。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/m19.mp3",
+      "prompt": "說話者對這十二國領袖的做法抱持什麼評價？",
+      "options": [
+        {
+          "key": "A",
+          "text": "肯定他們放下舊習俗的爭執，務實合作尋找公平的共通單位"
+        },
+        {
+          "key": "B",
+          "text": "批評他們在會議中各持己見，最後沒能達成任何實質共識"
+        },
+        {
+          "key": "C",
+          "text": "認為他們應該保留各國傳統單位，不必強求全面統一標準"
+        },
+        {
+          "key": "D",
+          "text": "覺得參與會議的國家太少，決議很難推廣到其他地區使用"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Rather than arguing（沒有爭論）對比 met to seek one fair unit（齊聚尋求公平單位），語氣高度正面。",
+      "phraseNote": "rather than ...（而不是……）；seek（尋求）",
+      "tip": "聽到 Rather than A, they did B，重點永遠落在後面實際採取的行動 B！"
+    },
+    {
+      "id": "m20",
+      "targetWord": "at full speed",
+      "sentence": "We do not need to rush the lab work at full speed; accurate measurements matter far more than finishing first.",
+      "sentenceZh": "我們不需要用全速趕完實驗；準確的量測比第一個做完重要得多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/m20.mp3",
+      "prompt": "說話者在實驗課上最重視的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "希望全組加快動作，搶在其他組別之前交出實驗數據"
+        },
+        {
+          "key": "B",
+          "text": "比起追求最先完工，更看重每一次量測數據的準確度"
+        },
+        {
+          "key": "C",
+          "text": "覺得今天實驗題目太多，建議老師把一半內容留到下週"
+        },
+        {
+          "key": "D",
+          "text": "認為只要速度快就能減少誤差，鼓勵大家加快操作節奏"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "do not need to rush at full speed 加上 accurate measurements matter far more，清楚表達「重質不重量、重準不重快」。",
+      "phraseNote": "at full speed（全速地）；matter far more（重要得多）",
+      "tip": "比較級 far more than ... 是聽力立場題的超級送分訊號，直接點出說話者最看重的事！"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Could you check the width of this desk before we move it through the door?",
+      "stemZh": "在我們把這張書桌搬過門前，你能先量一下它的寬度嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, let me grab my measuring tape right now.",
+          "zh": "沒問題，我這就去拿捲尺。",
+          "audio": "sail-listening/audio/G1-L18/r01_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I went with my cousin yesterday afternoon.",
+          "zh": "對，我昨天下午跟我表哥一起去的。",
+          "audio": "sail-listening/audio/G1-L18/r01_b.mp3",
+          "trap": "近音陷阱：把 width（寬度）誤聽成 with（和……一起）。"
+        },
+        {
+          "key": "C",
+          "text": "No, the desk is painted dark blue.",
+          "zh": "不，書桌漆成深藍色的。",
+          "audio": "sail-listening/audio/G1-L18/r01_c.mp3",
+          "trap": "答非所問：問寬度卻回答顏色。"
+        },
+        {
+          "key": "D",
+          "text": "I moved to this neighborhood last spring.",
+          "zh": "我是去年春天搬來這個社區的。",
+          "audio": "sail-listening/audio/G1-L18/r01_d.mp3",
+          "trap": "一詞多義陷阱：抓到 move 卻誤當成「搬家」。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "check the width ↔ grab my measuring tape right now",
+      "explanation": "對方請你幫忙量書桌寬度，自然答應並去拿捲尺的 (A) 最合理！"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did the merchant look upset at the dock this morning?",
+      "stemZh": "那個商人今天早上在碼頭為什麼看起來很不高興？",
+      "stemAudio": "sail-listening/audio/G1-L18/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, his little dog loves playing on the grass.",
+          "zh": "對，他的小狗很愛在草地上玩。",
+          "audio": "sail-listening/audio/G1-L18/r02_a.mp3",
+          "trap": "近音陷阱：把 dock（碼頭）誤聽成 dog，且 Why 問句不答 Yes。"
+        },
+        {
+          "key": "B",
+          "text": "Because two barrels weighed less than the seller promised.",
+          "zh": "因為有兩個木桶的重量比賣家承諾的還輕。",
+          "audio": "sail-listening/audio/G1-L18/r02_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "He usually opens his shop at nine o'clock.",
+          "zh": "他通常九點開門營業。",
+          "audio": "sail-listening/audio/G1-L18/r02_c.mp3",
+          "trap": "答非所問：沒回答不高興的原因。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can walk down to the harbor with you.",
+          "zh": "好啊，我可以陪你走到港口邊。",
+          "audio": "sail-listening/audio/G1-L18/r02_d.mp3",
+          "trap": "文意無關：誤以為對方提出邀約。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why ... upset ↔ Because two barrels weighed less than promised",
+      "explanation": "回答 Why 問句要用原因，(B) 說明木桶偷斤減兩，完全切合碼頭貿易情境。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Did you finish the metric conversion homework all by yourself?",
+      "stemZh": "你自己一個人就把公制換算作業全做完了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I barely missed the train this morning.",
+          "zh": "沒有，我今天早上差點沒趕上火車。",
+          "audio": "sail-listening/audio/G1-L18/r03_a.mp3",
+          "trap": "文意無關：硬套 barely 但話題跳痛。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, our conversation lasted over twenty minutes.",
+          "zh": "對，我們的對話持續了二十多分鐘。",
+          "audio": "sail-listening/audio/G1-L18/r03_b.mp3",
+          "trap": "近音陷阱：把 conversion（換算）誤聽成 conversation（對話）！"
+        },
+        {
+          "key": "C",
+          "text": "Almost—my sister helped me solve the last tricky puzzle.",
+          "zh": "快完成了——我姊姊幫我解開了最後那道棘手難題。",
+          "audio": "sail-listening/audio/G1-L18/r03_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's meet at the subway meter.",
+          "zh": "好啊，我們在地鐵計量表見面。",
+          "audio": "sail-listening/audio/G1-L18/r03_d.mp3",
+          "trap": "字面亂接：抓到 metric 聯想成 meter 但毫無邏輯。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "all by yourself ↔ Almost—my sister helped me solve the last one",
+      "explanation": "口語中常用 Almost— 接著補充「姊姊幫了一題」，(C) 最自然道地！"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How should we measure the length of the school track accurately?",
+      "stemZh": "我們應該怎麼精準測量學校操場跑道的長度？",
+      "stemAudio": "sail-listening/audio/G1-L18/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The running track is right behind the gym.",
+          "zh": "操場跑道就在體育館正後方。",
+          "audio": "sail-listening/audio/G1-L18/r04_a.mp3",
+          "trap": "答非所問：問 How（方法）卻回答地點。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I really treasure my old running shoes.",
+          "zh": "對，我非常珍惜我的舊跑鞋。",
+          "audio": "sail-listening/audio/G1-L18/r04_b.mp3",
+          "trap": "近音陷阱：把 measure（測量）誤聽成 treasure（珍惜）！"
+        },
+        {
+          "key": "C",
+          "text": "Our sports day is set for next Friday.",
+          "zh": "我們的運動會訂在下週五。",
+          "audio": "sail-listening/audio/G1-L18/r04_c.mp3",
+          "trap": "答非所問：回答時間而非測量方法。"
+        },
+        {
+          "key": "D",
+          "text": "Let's borrow a laser meter from the physics lab instead of guessing.",
+          "zh": "我們去物理實驗室借臺雷射測距儀吧，別用猜的。",
+          "audio": "sail-listening/audio/G1-L18/r04_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How should we measure accurately ↔ borrow a laser meter instead of guessing",
+      "explanation": "針對 How（如何精準測量），提出借用雷射測距儀的 (D) 完全切題。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Can I touch that shiny platinum bar in the display case?",
+      "stemZh": "我可以碰一下展示櫃裡那根閃亮的鉑金棒嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, that coffee bar serves great lattes.",
+          "zh": "對，那間咖啡吧的拿鐵超好喝。",
+          "audio": "sail-listening/audio/G1-L18/r05_a.mp3",
+          "trap": "一詞多義陷阱：把金屬棒（bar）誤當成咖啡吧！"
+        },
+        {
+          "key": "B",
+          "text": "Definitely not—even scientists never handle it with bare hands.",
+          "zh": "絕對不行——連科學家都不會徒手觸碰它。",
+          "audio": "sail-listening/audio/G1-L18/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I bought a box of chocolate bars yesterday.",
+          "zh": "當然，我昨天買了一盒巧克力棒。",
+          "audio": "sail-listening/audio/G1-L18/r05_c.mp3",
+          "trap": "同字陷阱：把金屬棒混成巧克力棒。"
+        },
+        {
+          "key": "D",
+          "text": "No, the display screen is turned off right now.",
+          "zh": "不，展示螢幕現在是關著的。",
+          "audio": "sail-listening/audio/G1-L18/r05_d.mp3",
+          "trap": "同字陷阱：只抓到 display 卻偏離主題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Can I touch ↔ Definitely not—never handle it with bare hands",
+      "explanation": "問能不能碰精密展品，用 Definitely not 婉拒並說明「連科學家都不徒手碰」，(B) 最正確。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Wait—why did the metal bar get slightly longer during the summer test?",
+      "stemZh": "等等——為什麼這根金屬棒在夏季測試時稍微變長了？",
+      "stemAudio": "sail-listening/audio/G1-L18/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because she won a gold medal at the race.",
+          "zh": "因為她在比賽中贏得了一面金牌。",
+          "audio": "sail-listening/audio/G1-L18/r06_a.mp3",
+          "trap": "近音陷阱：把 metal（金屬）誤聽成 medal（獎牌）！"
+        },
+        {
+          "key": "B",
+          "text": "No, summer vacation starts in early July.",
+          "zh": "沒有，暑假七月初才開始。",
+          "audio": "sail-listening/audio/G1-L18/r06_b.mp3",
+          "trap": "Why 問句不能答 No，且答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, it took much longer than we planned.",
+          "zh": "對，這比我們計畫的久多了。",
+          "audio": "sail-listening/audio/G1-L18/r06_c.mp3",
+          "trap": "一詞多義陷阱：把長度 longer 誤當成時間較久。"
+        },
+        {
+          "key": "D",
+          "text": "Higher room temperature causes most metals to expand a little.",
+          "zh": "較高的室溫會讓大多數金屬稍微膨脹。",
+          "audio": "sail-listening/audio/G1-L18/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "why ... slightly longer in summer ↔ Higher temperature causes metals to expand",
+      "explanation": "解釋熱脹冷縮的物理原因，(D) 直接切中溫度與金屬膨脹的因果關係。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Do you think our homemade scale will measure up to the contest rules?",
+      "stemZh": "你覺得我們自製的磅秤能符合比賽規則嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm confident it will—we tested its accuracy three times.",
+          "zh": "我很有信心它能達標——我們已經測試過三次準確度了。",
+          "audio": "sail-listening/audio/G1-L18/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the ruler is thirty centimeters long.",
+          "zh": "對，那把尺有三十公分長。",
+          "audio": "sail-listening/audio/G1-L18/r07_b.mp3",
+          "trap": "字面陷阱：聽到 measure 就亂答尺的長度。"
+        },
+        {
+          "key": "C",
+          "text": "No, I forgot to practice my piano scales today.",
+          "zh": "不，我今天忘了練鋼琴音階。",
+          "audio": "sail-listening/audio/G1-L18/r07_c.mp3",
+          "trap": "一詞多義陷阱：把磅秤（scale）誤當成音樂音階（scales）！"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can hand you the contest form later.",
+          "zh": "當然，我等一下拿比賽報名表給你。",
+          "audio": "sail-listening/audio/G1-L18/r07_d.mp3",
+          "trap": "同字陷阱：只抓到 contest 卻沒回答問題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "measure up to the rules ↔ confident it will—tested its accuracy three times",
+      "explanation": "問自製磅秤能否達標，回答很有信心並補上測試證據的 (A) 最自然。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Did the science committee announce the new definition of the meter yet?",
+      "stemZh": "科學委員會宣布公尺的新定義了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the total amount came to fifty dollars.",
+          "zh": "對，總金額加起來是五十美元。",
+          "audio": "sail-listening/audio/G1-L18/r08_a.mp3",
+          "trap": "近音陷阱：把 announce（宣布）誤聽成 amount（金額）！"
+        },
+        {
+          "key": "B",
+          "text": "No, we don't have a parking meter on this street.",
+          "zh": "沒有，這條街上沒有停車計費表。",
+          "audio": "sail-listening/audio/G1-L18/r08_b.mp3",
+          "trap": "一詞多義陷阱：把公尺（meter）混成停車計費表。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, they made an official announcement right after the meeting.",
+          "zh": "宣布了，他們會議一結束就發布了正式公告。",
+          "audio": "sail-listening/audio/G1-L18/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I will read the science magazine tonight.",
+          "zh": "好啊，我今晚會讀那本科學雜誌。",
+          "audio": "sail-listening/audio/G1-L18/r08_d.mp3",
+          "trap": "答非所問：沒回應有沒有宣布。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "announce the new definition ↔ made an official announcement",
+      "explanation": "announce 與 make an announcement 是最標準的動詞與名詞片語替換，選 (C)！"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "How did you manage to catch the seven-thirty school bus today?",
+      "stemZh": "你今天怎麼趕上七點半那班校車的？",
+      "stemAudio": "sail-listening/audio/G1-L18/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bus stop is right across the street.",
+          "zh": "對，公車站牌就在街對面。",
+          "audio": "sail-listening/audio/G1-L18/r09_a.mp3",
+          "trap": "How 問句不能答 Yes，且回答了地點。"
+        },
+        {
+          "key": "B",
+          "text": "I barely made it—I ran the last block at full speed!",
+          "zh": "我勉強才趕上——最後一個街區我全速狂奔！",
+          "audio": "sail-listening/audio/G1-L18/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I never eat berries for breakfast.",
+          "zh": "不，我早餐從來不吃莓果。",
+          "audio": "sail-listening/audio/G1-L18/r09_c.mp3",
+          "trap": "近音陷阱：把 barely 聯想成 berries，且答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "The driver is very friendly to all students.",
+          "zh": "司機對所有學生都很親切。",
+          "audio": "sail-listening/audio/G1-L18/r09_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How did you manage to catch ↔ barely made it—ran at full speed",
+      "explanation": "說明「全速衝刺才勉強趕上」，(B) 生動又貼近高中生日常對話！"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Are you ready to come to a conclusion about which battery lasts longer?",
+      "stemZh": "你準備好對哪款電池比較耐用下結論了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sorry for the confusion—I meant the second drawer.",
+          "zh": "抱歉造成誤會——我是指第二個抽屜。",
+          "audio": "sail-listening/audio/G1-L18/r10_a.mp3",
+          "trap": "近音陷阱：把 conclusion（結論）誤聽成 confusion（困惑／誤會）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought a pack of batteries at the store.",
+          "zh": "對，我在商店買了一組電池。",
+          "audio": "sail-listening/audio/G1-L18/r10_b.mp3",
+          "trap": "同字陷阱：只抓到 battery 卻沒回答是否已有結論。"
+        },
+        {
+          "key": "C",
+          "text": "No, the meeting room is at the end of the hall.",
+          "zh": "不，會議室在走廊盡頭。",
+          "audio": "sail-listening/audio/G1-L18/r10_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Not quite yet; I want to run one more test to be sure.",
+          "zh": "還沒完全準備好；我想再跑一次測試比較保險。",
+          "audio": "sail-listening/audio/G1-L18/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "ready to come to a conclusion ↔ Not quite yet; run one more test",
+      "explanation": "Are you ready ... 回答 Not quite yet 並補充想再測一次，(D) 邏輯滿分！"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Should I weigh the flour carefully for this sponge cake recipe?",
+      "stemZh": "做這個海綿蛋糕食譜時，我應該仔細秤量麵粉嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, baking needs exact measurements rather than a rule of thumb.",
+          "zh": "要喔，烘焙需要精確測量，不能只憑經驗粗估。",
+          "audio": "sail-listening/audio/G1-L18/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the flowers on the table smell wonderful.",
+          "zh": "不，桌上的花聞起來很香。",
+          "audio": "sail-listening/audio/G1-L18/r11_b.mp3",
+          "trap": "同音陷阱：把 flour（麵粉）誤聽成 flower（花朵）！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I prefer chocolate ice cream over cake.",
+          "zh": "當然，比起蛋糕我更喜歡巧克力冰淇淋。",
+          "audio": "sail-listening/audio/G1-L18/r11_c.mp3",
+          "trap": "同字陷阱：抓到 cake 但答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "I left my schoolbag by the front door.",
+          "zh": "我把書包放在前門旁邊了。",
+          "audio": "sail-listening/audio/G1-L18/r11_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "weigh carefully ↔ needs exact measurements rather than a rule of thumb",
+      "explanation": "烘焙重視精準份量，用 exact measurements 對比 rule of thumb 的 (A) 最切題！"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why do you admire that physicist's attitude in the lab?",
+      "stemZh": "你為什麼這麼欽佩那位物理學家在實驗室裡的態度？",
+      "stemAudio": "sail-listening/audio/G1-L18/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the mountain altitude made it hard to breathe.",
+          "zh": "因為高山海拔讓人很難呼吸。",
+          "audio": "sail-listening/audio/G1-L18/r12_a.mp3",
+          "trap": "近音陷阱：把 attitude（態度）誤聽成 altitude（海拔）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, she teaches physics on Tuesday mornings.",
+          "zh": "對，她星期二早上教物理課。",
+          "audio": "sail-listening/audio/G1-L18/r12_b.mp3",
+          "trap": "Why 問句不答 Yes，且未說明欽佩原因。"
+        },
+        {
+          "key": "C",
+          "text": "She stays calm and solves every puzzle step by step.",
+          "zh": "她總是保持冷靜，一步一步解開每個難題。",
+          "audio": "sail-listening/audio/G1-L18/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The lab closes at five thirty every weekday.",
+          "zh": "實驗室平日每天五點半關門。",
+          "audio": "sail-listening/audio/G1-L18/r12_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why do you admire her attitude ↔ stays calm and solves every puzzle step by step",
+      "explanation": "描述她的冷靜與按部就班，直接回應「為什麼欽佩她的態度」，選 (C)。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Do you really believe that old royal tale about the king's arm?",
+      "stemZh": "你真的相信那個關於國王手臂的古老王室傳說嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my loyal dog waits by the gate every day.",
+          "zh": "對，我忠心的狗每天都在門口等我。",
+          "audio": "sail-listening/audio/G1-L18/r13_a.mp3",
+          "trap": "近音陷阱：把 royal（王室的）誤聽成 loyal（忠心的）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the cat's tail is soft and fluffy.",
+          "zh": "不，貓咪的尾巴又軟又毛茸茸的。",
+          "audio": "sail-listening/audio/G1-L18/r13_b.mp3",
+          "trap": "同音陷阱：把 tale（傳說）誤聽成 tail（尾巴）！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I hurt my arm during basketball practice.",
+          "zh": "當然，我打籃球練習時傷到手臂了。",
+          "audio": "sail-listening/audio/G1-L18/r13_c.mp3",
+          "trap": "同字陷阱：抓到 arm 卻偏題。"
+        },
+        {
+          "key": "D",
+          "text": "Not every detail, but I think there is a grain of truth in it.",
+          "zh": "不是每個細節都信，但我覺得裡頭還是有幾分道理。",
+          "audio": "sail-listening/audio/G1-L18/r13_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "really believe that tale ↔ Not every detail, but a grain of truth in it",
+      "explanation": "半信半疑的回答加上 a grain of truth（幾分真實性），(D) 超級自然！"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Can a thin steel rod stay completely straight if I put these heavy books on it?",
+      "stemZh": "如果我把這些重書壓在細鋼條上，它能保持完全筆直嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the marching band plays really well.",
+          "zh": "對，樂儀隊演奏得非常好。",
+          "audio": "sail-listening/audio/G1-L18/r14_a.mp3",
+          "trap": "近音陷阱：把可能出現的 bend 混成 band（樂隊），文意完全不合。"
+        },
+        {
+          "key": "B",
+          "text": "Probably not—even steel can bend slightly under too much weight.",
+          "zh": "大概沒辦法——就算鋼鐵承受太重也可能稍微彎曲。",
+          "audio": "sail-listening/audio/G1-L18/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I still haven't finished reading that novel.",
+          "zh": "還沒，我還沒讀完那本小說。",
+          "audio": "sail-listening/audio/G1-L18/r14_c.mp3",
+          "trap": "近音陷阱：把 steel（鋼）誤聽成 still（仍然）！"
+        },
+        {
+          "key": "D",
+          "text": "Go straight down this street and turn left.",
+          "zh": "沿著這條街直走然後左轉。",
+          "audio": "sail-listening/audio/G1-L18/r14_d.mp3",
+          "trap": "一詞多義陷阱：把 straight（筆直）誤當成問路直走。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "stay completely straight under heavy books ↔ Probably not—can bend under too much weight",
+      "explanation": "針對重壓是否會變形，以 Probably not 提醒「會稍微彎曲（bend）」，(B) 最正確。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How can I keep pace with the advanced physics class this semester?",
+      "stemZh": "這學期我要怎麼跟上進階物理課的步調？",
+      "stemAudio": "sail-listening/audio/G1-L18/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "This classroom is a really quiet place to nap.",
+          "zh": "這間教室真是個適合午睡的安靜地方。",
+          "audio": "sail-listening/audio/G1-L18/r15_a.mp3",
+          "trap": "近音陷阱：把 pace（步調）誤聽成 place（地方）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the semester ends in late June.",
+          "zh": "對，這學期六月底才結束。",
+          "audio": "sail-listening/audio/G1-L18/r15_b.mp3",
+          "trap": "How 問句不能答 Yes，且未提供建議。"
+        },
+        {
+          "key": "C",
+          "text": "Review the unit formulas nightly and ask questions right away.",
+          "zh": "每天晚上複習該單元的公式，有問題就馬上發問。",
+          "audio": "sail-listening/audio/G1-L18/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I kept my notebook inside my locker.",
+          "zh": "沒有，我把筆記本放在置物櫃裡了。",
+          "audio": "sail-listening/audio/G1-L18/r15_d.mp3",
+          "trap": "同字陷阱：只抓到 keep 卻答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How can I keep pace ↔ Review formulas nightly and ask questions right away",
+      "explanation": "問如何跟上課程進度，提出具體學習方法的 (C) 最實用切題！"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why did scientists decide to define the meter using a beam of light instead?",
+      "stemZh": "科學家為什麼決定改用一道光束來定義公尺？",
+      "stemAudio": "sail-listening/audio/G1-L18/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because light travels at a fixed speed that will remain unchanged.",
+          "zh": "因為光以固定速度行進，永遠會保持不變。",
+          "audio": "sail-listening/audio/G1-L18/r16_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, green beans are very healthy for dinner.",
+          "zh": "對，四季豆當晚餐非常健康。",
+          "audio": "sail-listening/audio/G1-L18/r16_b.mp3",
+          "trap": "近音陷阱：把 beam（光束）誤聽成 bean（豆子）！"
+        },
+        {
+          "key": "C",
+          "text": "Because the flashlight ran out of power last night.",
+          "zh": "因為手電筒昨晚沒電了。",
+          "audio": "sail-listening/audio/G1-L18/r16_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "They met in Paris during a rainy autumn week.",
+          "zh": "他們在一個多雨的秋日週於巴黎見面。",
+          "audio": "sail-listening/audio/G1-L18/r16_d.mp3",
+          "trap": "答非所問：回答時間地點而非原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why ... beam of light instead ↔ fixed speed that will remain unchanged",
+      "explanation": "點出核心科學原理「光速固定不變」，(A) 完美回應 Why 問句！"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Did you find the rare silver coin you dropped near the wooden barn?",
+      "stemZh": "你找到你掉在木造穀倉附近的那枚稀有銀幣了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I prefer my steak cooked rare.",
+          "zh": "對，我牛排喜歡吃三分熟。",
+          "audio": "sail-listening/audio/G1-L18/r17_a.mp3",
+          "trap": "一詞多義陷阱：把 rare（稀有的）誤當成牛排熟度！"
+        },
+        {
+          "key": "B",
+          "text": "No, the corn crop looks very tall this year.",
+          "zh": "沒有，今年玉米收成長得很高。",
+          "audio": "sail-listening/audio/G1-L18/r17_b.mp3",
+          "trap": "近音陷阱：把 coin（硬幣）誤聽成 corn（玉米）！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I was born in a small southern county.",
+          "zh": "當然，我出生在南部一個小縣城。",
+          "audio": "sail-listening/audio/G1-L18/r17_c.mp3",
+          "trap": "近音陷阱：把 barn（穀倉）誤聽成 born（出生）！"
+        },
+        {
+          "key": "D",
+          "text": "Thankfully yes—it was shining right beside a pile of grain.",
+          "zh": "謝天謝地找到了——它就在一堆穀物旁邊閃閃發亮。",
+          "audio": "sail-listening/audio/G1-L18/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Did you find the silver coin ↔ Thankfully yes—shining beside a pile of grain",
+      "explanation": "回答有沒有找到硬幣並描述在哪裡發現，(D) 最符合語境。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Should we trust the numbers from this old kitchen scale for our chemistry lab?",
+      "stemZh": "我們化學實驗應該相信這臺舊廚房磅秤的讀數嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the kitchen smells like fresh bread.",
+          "zh": "對，廚房聞起來有剛烤好麵包的味道。",
+          "audio": "sail-listening/audio/G1-L18/r18_a.mp3",
+          "trap": "同字陷阱：抓到 kitchen 卻偏題。"
+        },
+        {
+          "key": "B",
+          "text": "I wouldn't—even a tiny error could throw off our whole experiment.",
+          "zh": "我不會相信——連微小誤差都可能毀掉我們整場實驗。",
+          "audio": "sail-listening/audio/G1-L18/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I told you the truth about the broken glass.",
+          "zh": "不，關於破掉的杯子我跟你說的都是實話。",
+          "audio": "sail-listening/audio/G1-L18/r18_c.mp3",
+          "trap": "近音陷阱：把 trust（信任）誤聽成 truth（真相）！"
+        },
+        {
+          "key": "D",
+          "text": "Sure, chemistry is my favorite subject on Monday.",
+          "zh": "當然，化學是我星期一最喜歡的科目。",
+          "audio": "sail-listening/audio/G1-L18/r18_d.mp3",
+          "trap": "同字陷阱：抓到 chemistry 卻答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Should we trust ... old scale ↔ I wouldn't—even a tiny error could throw off our experiment",
+      "explanation": "用 I wouldn't 表達不建議，並說明微小誤差的風險，(B) 超道地！"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How long did it take the town to adopt a single standard for trade?",
+      "stemZh": "這座城鎮花了多久才全面採用單一貿易標準？",
+      "stemAudio": "sail-listening/audio/G1-L18/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nearly a decade, since nearby shops resisted changing at first.",
+          "zh": "將近十年，因為附近店家一開始都抗拒改變。",
+          "audio": "sail-listening/audio/G1-L18/r19_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "About three meters from the main gate.",
+          "zh": "從大門算起大約三公尺。",
+          "audio": "sail-listening/audio/G1-L18/r19_b.mp3",
+          "trap": "一詞多義陷阱：把 How long（多久）誤當成問長度（多長）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my cousin is still single.",
+          "zh": "對，我表哥目前還是單身。",
+          "audio": "sail-listening/audio/G1-L18/r19_c.mp3",
+          "trap": "一詞多義陷阱：把 single（單一的）誤當成「單身」！"
+        },
+        {
+          "key": "D",
+          "text": "They took the morning train to the capital.",
+          "zh": "他們搭早班火車去首都了。",
+          "audio": "sail-listening/audio/G1-L18/r19_d.mp3",
+          "trap": "近音陷阱：把 trade（貿易）誤聽成 train（火車）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How long did it take ↔ Nearly a decade",
+      "explanation": "How long 搭配 did it take 是問「花了多久時間」，回答時間長度 Nearly a decade 的 (A) 正確！"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Do you think our class should take a bold step and build a solar car for the fair?",
+      "stemZh": "你覺得我們班應該邁出大膽一步，為科展打造一輛太陽能車嗎？",
+      "stemAudio": "sail-listening/audio/G1-L18/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the winter air feels really cold outside.",
+          "zh": "對，外面的冬天空氣真的很冷。",
+          "audio": "sail-listening/audio/G1-L18/r20_a.mp3",
+          "trap": "近音陷阱：把 bold（大膽的）誤聽成 cold（寒冷的）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the bus fare went up five dollars.",
+          "zh": "不，公車車資漲了五塊錢。",
+          "audio": "sail-listening/audio/G1-L18/r20_b.mp3",
+          "trap": "同音陷阱：把 science fair（科展）的 fair 誤聽成 fare（車資）！"
+        },
+        {
+          "key": "C",
+          "text": "Why not? If we work step by step, we can prove it works!",
+          "zh": "有何不可？只要我們按部就班，一定能證明這行得通！",
+          "audio": "sail-listening/audio/G1-L18/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, please stop the car by the school gate.",
+          "zh": "好啊，請把車停在校門口旁邊。",
+          "audio": "sail-listening/audio/G1-L18/r20_d.mp3",
+          "trap": "近音陷阱：把 step 誤聽成 stop，且偏離科展話題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "take a bold step and build a solar car ↔ Why not? work step by step and prove it works",
+      "explanation": "Why not? 是英文口語超常見的熱情贊成說法，搭配按部就班與證明可行，(C) 最自然！"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Long ago, people measured cloth using their own bare arms.",
+      "zh": "很久以前，人們用自己光著的手臂來量布料。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd01.mp3",
+      "hint": "留意過去式動詞 measured 的字尾，以及句尾形容「裸露的」那個字。",
+      "phraseNote": "bare arms（光著的手臂）",
+      "tip": "measured cloth 的 d 與 c 連音時爆破不明顯，要靠上下文時態補上 -ed。"
+    },
+    {
+      "id": "fd02",
+      "text": "Every nearby town used a different wooden stick for trade.",
+      "zh": "每個鄰近城鎮都用不同的木棍來進行貿易。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd02.mp3",
+      "hint": "注意句首的形容詞「附近的」，以及句尾代表「貿易」的名詞。",
+      "phraseNote": "",
+      "tip": "wooden stick 唸快時 d 和 s 接得很緊，trade 注意長母音 /eɪ/。"
+    },
+    {
+      "id": "fd03",
+      "text": "Merchants wanted one single standard to make business truly fair.",
+      "zh": "商人想要一個單一標準，讓生意真正公平。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd03.mp3",
+      "hint": "聽清楚「單一標準」兩個字，以及最後的副詞加上形容詞。",
+      "phraseNote": "a single standard（單一標準）",
+      "tip": "wanted one 的 -ed 唸 /ɪd/ 音節很清楚，single 別拼成 simple。"
+    },
+    {
+      "id": "fd04",
+      "text": "Please check the exact width and weight of each barrel.",
+      "zh": "請檢查每個木桶的精確寬度與重量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd04.mp3",
+      "hint": "這句連續出現兩個常見的量測名詞：寬度與重量，注意拼法！",
+      "phraseNote": "",
+      "tip": "width /wɪdθ/ 與 weight /weɪt/ 都是量測核心字，別把 weight 拼成 wait。"
+    },
+    {
+      "id": "fd05",
+      "text": "She barely solved the tricky puzzle before the bell rang.",
+      "zh": "她在鐘響前勉強解開了那道棘手的難題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd05.mp3",
+      "hint": "句首第二個字是表示「勉強地」的副詞，後面接著過去式動詞。",
+      "phraseNote": "solve a puzzle（解開難題）",
+      "tip": "barely 與 solved 的尾音都要聽仔細，before the bell 節奏非常緊湊。"
+    },
+    {
+      "id": "fd06",
+      "text": "French scientists proposed a bold plan for one world meter.",
+      "zh": "法國科學家提出了一項全球統一公尺的大膽計畫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd06.mp3",
+      "hint": "注意形容計畫的「大膽的」以及最後那個長度單位。",
+      "phraseNote": "a bold plan（大膽的計畫）",
+      "tip": "French scientists 的 s 連在一起，注意 scientists 是複數！"
+    },
+    {
+      "id": "fd07",
+      "text": "Skilled workers crafted a rare metal bar with extreme care.",
+      "zh": "熟練工匠以極度細心打造了一根稀有金屬棒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd07.mp3",
+      "hint": "句首形容詞是「熟練的」，中間有「稀有的金屬棒」。",
+      "phraseNote": "",
+      "tip": "Skilled 和 crafted 都是過去分詞或過去式結尾 -ed，拼字別漏掉。"
+    },
+    {
+      "id": "fd08",
+      "text": "Never touch that smooth silver bar with your bare hands.",
+      "zh": "千萬不要徒手觸碰那根平滑的銀棒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd08.mp3",
+      "hint": "這是一句否定祈使句，句尾有表示「徒手」的片語。",
+      "phraseNote": "with bare hands（徒手）",
+      "tip": "smooth /ð/ 接 silver /s/ 時要細聽，bare 別拼成 bear。"
+    },
+    {
+      "id": "fd09",
+      "text": "Even a tiny change in temperature can bend thin steel.",
+      "zh": "即使是溫度的微小變化，也能讓薄鋼材彎曲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd09.mp3",
+      "hint": "注意四音節單字「溫度」，以及句尾的「彎曲」和「鋼鐵」。",
+      "phraseNote": "",
+      "tip": "temperature 常被唸成三音節 TEM-pra-cher，但拼寫別忘了中間的 e 和 a！"
+    },
+    {
+      "id": "fd10",
+      "text": "Old metal bars could not keep pace with modern science.",
+      "zh": "老舊的金屬棒已經跟不上現代科學的腳步。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd10.mp3",
+      "hint": "句子中間有一個三字片語，意思是「跟上……的步調」。",
+      "phraseNote": "keep pace with（跟上……的步調）",
+      "tip": "could not 唸快時 d 會弱化，keep pace 兩個 p 連音要停頓一下再送氣。"
+    },
+    {
+      "id": "fd11",
+      "text": "Today, a bright beam of light defines one exact meter.",
+      "zh": "如今，一道明亮的光束定義了精確的一公尺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd11.mp3",
+      "hint": "注意「一道光束」的說法，以及第三人稱單數動詞 defines。",
+      "phraseNote": "a beam of light（一道光束）",
+      "tip": "beam of light 連音像 beam-əv-light，別把 beam 寫成 bean。"
+    },
+    {
+      "id": "fd12",
+      "text": "Unlike metal, the speed of light will always remain unchanged.",
+      "zh": "不像金屬，光的速度將會永遠保持不變。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd12.mp3",
+      "hint": "句首有個表示對比的介系詞，句尾是「保持不變」的片語。",
+      "phraseNote": "remain unchanged（保持不變）",
+      "tip": "speed of light 連音很順，unchanged 字尾 -ed 輕讀要記得補上。"
+    },
+    {
+      "id": "fd13",
+      "text": "Let us follow the conversion steps carefully, step by step.",
+      "zh": "我們一步一步仔細照著換算步驟來做吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd13.mp3",
+      "hint": "留意複數名詞 steps，以及句尾表示「循序漸進」的三字片語。",
+      "phraseNote": "step by step（一步一步地）",
+      "tip": "Let us 在正式口說中唸得清晰，conversion 重音在第二音節 -VER-。"
+    },
+    {
+      "id": "fd14",
+      "text": "Use a reliable laser tool instead of guessing by hand.",
+      "zh": "使用可靠的雷射工具，而不是用手隨便猜測。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd14.mp3",
+      "hint": "中間有表示「代替、而不是」的兩字片語，後面接著動名詞。",
+      "phraseNote": "instead of + V-ing（而不是……）",
+      "tip": "instead of 連音聽起來像 in-STEAD-əv，guessing 注意雙 s。"
+    },
+    {
+      "id": "fd15",
+      "text": "Wait for the final numbers before coming to a conclusion.",
+      "zh": "等最終數據出來之後再得出結論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd15.mp3",
+      "hint": "句尾有一個四字片語，意思是「得出結論」。",
+      "phraseNote": "come to a conclusion（得出結論）",
+      "tip": "before coming 是介系詞加動名詞，conclusion 注意拼成 -sion。"
+    },
+    {
+      "id": "fd16",
+      "text": "That cheap plastic ruler does not measure up to standard.",
+      "zh": "那把便宜的塑膠尺達不到標準。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd16.mp3",
+      "hint": "句子後半有一個三字片語，意思是「達到某種標準」。",
+      "phraseNote": "measure up to（達到標準）",
+      "tip": "measure up 連音時 r 會連到後面的 u，cheap 記得拼 ea。"
+    },
+    {
+      "id": "fd17",
+      "text": "Our science teacher will make an announcement before the contest.",
+      "zh": "我們的科學老師將在比賽前發布一項公告。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd17.mp3",
+      "hint": "留意「發布公告」的片語，特別是 announcement 的拼法。",
+      "phraseNote": "make an announcement（發布公告）",
+      "tip": "make an announcement 連唸極快，announcement 裡有雙 n！"
+    },
+    {
+      "id": "fd18",
+      "text": "Engineers go to great lengths to keep every measurement accurate.",
+      "zh": "工程師竭盡全力讓每一次量測都保持準確。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd18.mp3",
+      "hint": "主詞後有一個四字片語，意思是「竭盡全力」。",
+      "phraseNote": "go to great lengths（竭盡全力）",
+      "tip": "lengths 的 g-t-h-s 子音群連唸常聽起來像 lenks，拼字別少寫 g 和 h！"
+    },
+    {
+      "id": "fd19",
+      "text": "Even that funny royal tale holds a grain of truth.",
+      "zh": "就連那則有趣的王室傳說也藏有幾分真實性。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L18/fd19.mp3",
+      "hint": "注意「王室傳說」與句尾表示「幾分道理」的片語。",
+      "phraseNote": "a grain of truth（幾分真實性）",
+      "tip": "royal tale 兩字都帶 l 音，grain of truth 連音像 grain-əv-truth。"
+    },
+    {
+      "id": "fd20",
+      "text": "Pilots put their trust in exact instruments at full speed.",
+      "zh": "機師在全速飛行時非常信賴精準的儀器。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L18/fd20.mp3",
+      "hint": "句中含有兩個片語：「信賴」以及句尾的「全速地」。",
+      "phraseNote": "put trust in（信賴）；at full speed（全速地）",
+      "tip": "put their trust 節奏緊湊，instruments 注意複數字尾 s！"
+    }
+  ]
+}
