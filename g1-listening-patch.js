@@ -1872,19 +1872,39 @@
 
         function syncRateUI() {
           if (audioEl) applyPlaybackRate(audioEl, rate);
-          view.body.querySelectorAll('.kmzLRatePill').forEach(function (btn) {
-            btn.textContent = rateShortLabel(rate);
-            btn.classList.toggle('isSlow', rate < 1.0);
+          view.body.querySelectorAll('.kmzLRatePill').forEach(function (ctrl) {
+            if (ctrl.tagName === 'SELECT') {
+              ctrl.value = String(rate);
+            } else {
+              ctrl.textContent = rateShortLabel(rate);
+            }
+            ctrl.classList.toggle('isSlow', rate < 1.0);
           });
           view.body.querySelectorAll('.kmzLInlineSpeedBtn').forEach(function (btn) {
             btn.classList.toggle('isActive', Number(btn.dataset.rate) === rate);
           });
         }
 
-        function cycleRate() {
-          var idxR = RATES.indexOf(rate);
-          rate = RATES[(idxR + 1) % RATES.length];
-          syncRateUI();
+        function buildRateSelect() {
+          var sel = document.createElement('select');
+          sel.className = 'kmzLRatePill' + (rate < 1.0 ? ' isSlow' : '');
+          sel.setAttribute('aria-label', '選擇播放語速');
+          sel.title = '選擇播放語速（1.0x / 0.85x / 0.75x / 0.5x）';
+          RATES.forEach(function (r) {
+            var opt = document.createElement('option');
+            opt.value = String(r);
+            opt.textContent = rateShortLabel(r);
+            if (r === rate) opt.selected = true;
+            sel.appendChild(opt);
+          });
+          sel.addEventListener('change', function () {
+            var nextR = Number(sel.value);
+            if (!isNaN(nextR) && nextR > 0) {
+              rate = nextR;
+              syncRateUI();
+            }
+          });
+          return sel;
         }
 
         function buildInlineSpeedControl() {
@@ -2441,10 +2461,7 @@
             micW.title = '唸出這個字詞，即時檢測發音';
             micW.setAttribute('aria-label', '口說檢測 ' + it.w);
 
-            var rateW = el('button', 'kmzLRatePill' + (rate < 1.0 ? ' isSlow' : ''), rateShortLabel(rate));
-            rateW.type = 'button';
-            rateW.title = '切換播放語速（1.0x / 0.85x / 0.75x / 0.5x）';
-            rateW.addEventListener('click', cycleRate);
+            var rateW = buildRateSelect();
 
             wordActs.append(spW, micW, rateW);
             top.append(titleWrap, wordActs);
@@ -2515,10 +2532,7 @@
             micE.title = '跟著唸整句例句，即時逐字檢測';
             micE.setAttribute('aria-label', '口說檢測例句');
 
-            var rateE = el('button', 'kmzLRatePill' + (rate < 1.0 ? ' isSlow' : ''), rateShortLabel(rate));
-            rateE.type = 'button';
-            rateE.title = '切換播放語速（1.0x / 0.85x / 0.75x / 0.5x）';
-            rateE.addEventListener('click', cycleRate);
+            var rateE = buildRateSelect();
 
             exActs.append(spE, micE, rateE);
             exRow.append(exText, exActs);
@@ -3655,9 +3669,10 @@
     '.kmzLMicBtn:hover{border-color:#c4b5fd;background:rgba(139,92,246,.22)}',
     '.kmzLMicBtn.isRecording{border-color:#fb7185!important;background:rgba(244,63,94,.28)!important;color:#ffe4e6!important;box-shadow:0 0 0 2px rgba(244,63,94,.4)}',
     '.kmzLMicBtn.isPassed{border-color:#4ade80!important;background:rgba(34,197,94,.22)!important;color:#bbf7d0!important}',
-    '.kmzLRatePill{min-height:32px;padding:3px 8px;border-radius:8px;border:1px solid rgba(148,163,184,.38);background:rgba(15,23,42,.72);color:#cbd5e1;font:inherit;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap}',
+    '.kmzLRatePill{min-height:32px;padding:3px 22px 3px 8px;border-radius:8px;border:1px solid rgba(148,163,184,.38);background-color:rgba(15,23,42,.82);background-image:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'10\' height=\'6\' viewBox=\'0 0 10 6\'%3E%3Cpath fill=\'%23cbd5e1\' d=\'M1 1l4 4 4-4\' stroke=\'%23cbd5e1\' stroke-width=\'1.4\' stroke-linecap=\'round\' stroke-linejoin=\'round\' fill-opacity=\'0\'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 7px center;color:#cbd5e1;font:inherit;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap;-webkit-appearance:none;appearance:none}',
+    '.kmzLRatePill option{background:#0f172a;color:#f1f5f9}',
     '.kmzLRatePill:hover{border-color:#7dd3fc;color:#f0f9ff}',
-    '.kmzLRatePill.isSlow{border-color:#fbbf24;background:rgba(245,158,11,.2);color:#fde68a}',
+    '.kmzLRatePill.isSlow{border-color:#fbbf24;background-color:rgba(245,158,11,.22);color:#fde68a}',
     '.kmzLVNum{font-size:11.5px;font-weight:900;color:#94a3b8;padding:1px 6px;border-radius:6px;background:rgba(15,23,42,.6)}',
     '.kmzLVWord{font-size:18px;font-weight:900;color:#7dd3fc}',
     '.kmzLVPos{font-size:12px;font-weight:800;color:#94a3b8}',
