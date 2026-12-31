@@ -280,6 +280,15 @@
       var u = new SpeechSynthesisUtterance(String(text).replace(/\.\.\.|…/g, ' '));
       u.lang = 'en-US';
       u.rate = rate || 0.95;
+      try {
+        var voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        if (voices && voices.length) {
+          var preferred = voices.find(function (v) { return v.lang === 'en-US' && /Samantha|Ava|Alex|Google US English|Microsoft.*Natural/i.test(v.name || ''); })
+            || voices.find(function (v) { return /^en[-_]US$/i.test(v.lang || ''); })
+            || voices.find(function (v) { return /^en/i.test(v.lang || ''); });
+          if (preferred) u.voice = preferred;
+        }
+      } catch (e2) {}
       u.onend = function () { if (onEnd) onEnd(); };
       u.onerror = function () { if (onEnd) onEnd(); };
       window.speechSynthesis.speak(u);
@@ -661,7 +670,15 @@
     var accuracy = Math.round((hitCount / n) * 100);
     var extraLimit = (kind === 'word') ? (n + 2) : (n + 4);
     var tooManyExtra = m > extraLimit;
-    var pass = !tooManyExtra && ((kind === 'word') ? (hitCount === n) : (accuracy >= 90));
+    var pass = false;
+    if (!tooManyExtra) {
+      if (kind === 'word') {
+        pass = (n <= 3) ? (hitCount === n) : (hitCount >= n - 1);
+      } else {
+        // Word-count-aware: short sentences (<=9 words) allow 1 missed word; longer sentences require >=80%
+        pass = (n <= 9) ? (hitCount >= Math.max(1, n - 1)) : (accuracy >= 80);
+      }
+    }
     return {
       pass: pass,
       accuracy: accuracy,
@@ -677,21 +694,21 @@
     var rawWords = Array.isArray(data && data.words) ? data.words : [];
     var targetWords = rawWords.filter(function (w) { return w && w.errorType !== 'Insertion'; });
     var n = targetWords.length;
-    var wordPassCutoff = 75;
+    // Calibrated for Taiwanese EFL high school accents: clear intelligible pronunciation >=60, mispronounced <60
+    var wordPassCutoff = 60;
     var hitCount = 0;
     var omissionCount = 0;
-    var weakCount = 0;
+    var severeCount = 0;
     var tokens = targetWords.map(function (w) {
       var isOmit = w.errorType === 'Omission';
       var acc = typeof w.accuracy === 'number' ? w.accuracy : 0;
       var ok = !isOmit && acc >= wordPassCutoff;
       if (ok) hitCount++;
       if (isOmit) omissionCount++;
-      if (!isOmit && acc < 60) weakCount++;
+      if (!isOmit && acc < 45) severeCount++;
       var tip = '';
       if (isOmit) tip = '漏唸';
       else if (acc < wordPassCutoff) tip = acc + '分';
-      else if (w.intonationErrors && w.intonationErrors.length) tip = '語調';
       return {
         word: w.word || '',
         hit: ok,
@@ -710,12 +727,14 @@
     var pass = false;
     if (kind === 'word') {
       if (n <= 1) {
-        pass = omissionCount === 0 && accScore >= 75;
+        pass = omissionCount === 0 && accScore >= 60;
       } else {
-        pass = omissionCount === 0 && accScore >= 75 && weakCount === 0;
+        pass = omissionCount === 0 && accScore >= 60 && severeCount === 0;
       }
     } else {
-      pass = accScore >= 75 && compScore >= 85 && pronScore >= 72 && weakCount <= 1;
+      // Short-sentence & accent friendly: allow 1 missed/wobbly word on short sentences while still catching real errors
+      var compMin = n <= 6 ? 75 : 80;
+      pass = accScore >= 65 && compScore >= compMin && omissionCount <= 1;
     }
 
     return {
@@ -2101,6 +2120,44 @@
             return;
           }
 
+          var vocabAudioMap = {};
+          bank.forEach(function (vb) {
+            if (vb && vb.w && vb.audioW) {
+              vocabAudioMap[String(vb.w).trim().toLowerCase()] = vb.audioW;
+            }
+          });
+
+          function speakClickedWord(wordText, btnEl) {
+            var cleanW = String(wordText || '').replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, '').trim();
+            if (!cleanW) return;
+            var key = cleanW.toLowerCase();
+            var relAudio = vocabAudioMap[key] || '';
+            if (btnEl) btnEl.classList.add('isPlaying');
+            var done = function () { if (btnEl) btnEl.classList.remove('isPlaying'); };
+            if (relAudio) {
+              playClip(relAudio, { rate: rate, fallbackText: cleanW, onEnd: done });
+            } else {
+              stopSpeechCheck();
+              stopAudio();
+              speakTTS(cleanW, rate, done);
+            }
+          }
+
+          function buildClickableWordChips(tokens, showTip) {
+            var wrap = el('div', 'kmzLSpkWords');
+            tokens.forEach(function (tk) {
+              var label = (showTip && tk.tip) ? (tk.word + ' (' + tk.tip + ')') : tk.word;
+              var btn = el('button', 'kmzLSpkWordBtn ' + (tk.hit ? 'kmzLSpkHit' : 'kmzLSpkMiss'), (tk.hit ? '' : '🔊 ') + label);
+              btn.type = 'button';
+              btn.title = '點此聽「' + tk.word + '」發音';
+              btn.addEventListener('click', function () {
+                speakClickedWord(tk.word, btn);
+              });
+              wrap.appendChild(btn);
+            });
+            return wrap;
+          }
+
           function renderSpeechFeedback(holder, kind, res) {
             holder.replaceChildren();
             if (!res || res.state === 'cancelled') {
@@ -2131,39 +2188,33 @@
                 if (typeof res.prosody === 'number') scoreParts.push('語調 ' + res.prosody);
               }
               var headTxt = isPass
-                ? ('✅ 發音標準！（' + scoreParts.join(' · ') + '）')
-                : ('🔁 發音再練一次（' + scoreParts.join(' · ') + '）— 紅字請點 🔊 重聽');
+                ? ('✅ 通過！（' + scoreParts.join(' · ') + '）')
+                : ('🔁 再練一次（' + scoreParts.join(' · ') + '）點紅字可發音');
               var msgRow = el('div', 'kmzLSpkMsg');
               msgRow.append(el('span', 'kmzLSpkBadge isAzure', modeTag), ' ', headTxt);
               holder.appendChild(msgRow);
               if (res.tokens && res.tokens.length) {
-                var wordsWrapAz = el('div', 'kmzLSpkWords');
-                res.tokens.forEach(function (tk) {
-                  var label = tk.tip ? (tk.word + ' (' + tk.tip + ')') : tk.word;
-                  wordsWrapAz.appendChild(el('span', tk.hit ? 'kmzLSpkHit' : 'kmzLSpkMiss', label));
-                });
-                holder.appendChild(wordsWrapAz);
+                holder.appendChild(buildClickableWordChips(res.tokens, true));
               }
             } else if (kind === 'word') {
               var msgW = isPass
-                ? ('✅ 唸對了！（聽到：' + (res.heard || '✓') + '）')
-                : ('🔁 再試一次（聽到：' + (res.heard || '未聽清楚') + '）— 點 🔊 重聽');
+                ? ('✅ 通過！（聽到：' + (res.heard || '✓') + '）')
+                : ('🔁 再試一次（聽到：' + (res.heard || '未聽清楚') + '）點字可發音');
               var rowW = el('div', 'kmzLSpkMsg');
               rowW.append(el('span', 'kmzLSpkBadge', modeTag), ' ', msgW);
               holder.appendChild(rowW);
+              if (!isPass && res.tokens && res.tokens.length) {
+                holder.appendChild(buildClickableWordChips(res.tokens, false));
+              }
             } else {
               var msgE = isPass
-                ? ('✅ 通過！命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%）')
-                : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%，需 ≥90%）— 紅字請點 🔊 重聽');
+                ? ('✅ 通過！命中 ' + res.hitCount + '/' + res.totalWords + ' 字')
+                : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字 — 點紅字可發音');
               var rowE = el('div', 'kmzLSpkMsg');
               rowE.append(el('span', 'kmzLSpkBadge', modeTag), ' ', msgE);
               holder.appendChild(rowE);
               if (res.tokens && res.tokens.length) {
-                var wordsWrap = el('div', 'kmzLSpkWords');
-                res.tokens.forEach(function (tk) {
-                  wordsWrap.appendChild(el('span', tk.hit ? 'kmzLSpkHit' : 'kmzLSpkMiss', tk.word));
-                });
-                holder.appendChild(wordsWrap);
+                holder.appendChild(buildClickableWordChips(res.tokens, false));
               }
               if (res.heard) {
                 holder.appendChild(el('div', 'kmzLVExZh', '系統聽到：' + res.heard));
@@ -3461,9 +3512,13 @@
     '.kmzLSpkMsg{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}',
     '.kmzLSpkBadge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:800;background:rgba(148,163,184,.2);border:1px solid rgba(148,163,184,.4);color:#e2e8f0}',
     '.kmzLSpkBadge.isAzure{background:rgba(56,189,248,.2);border-color:rgba(56,189,248,.55);color:#bae6fd}',
-    '.kmzLSpkWords{display:flex;flex-wrap:wrap;gap:4px}',
-    '.kmzLSpkHit{padding:1px 6px;border-radius:5px;background:rgba(34,197,94,.22);color:#bbf7d0;font-weight:800}',
-    '.kmzLSpkMiss{padding:1px 6px;border-radius:5px;background:rgba(244,63,94,.26);color:#fecdd3;text-decoration:underline wavy rgba(251,113,133,.9);font-weight:800}',
+    '.kmzLSpkWords{display:flex;flex-wrap:wrap;gap:5px}',
+    '.kmzLSpkWordBtn{border:1px solid transparent;cursor:pointer;font:inherit;font-size:13px;line-height:1.35;transition:transform .1s,box-shadow .12s}',
+    '.kmzLSpkWordBtn:hover{transform:translateY(-1px);box-shadow:0 2px 6px rgba(0,0,0,.25)}',
+    '.kmzLSpkWordBtn:active{transform:scale(.97)}',
+    '.kmzLSpkWordBtn.isPlaying{box-shadow:0 0 0 2px #38bdf8}',
+    '.kmzLSpkHit{padding:2px 7px;border-radius:6px;background:rgba(34,197,94,.22);border-color:rgba(74,222,128,.35);color:#bbf7d0;font-weight:800}',
+    '.kmzLSpkMiss{padding:2px 7px;border-radius:6px;background:rgba(244,63,94,.26);border-color:rgba(251,113,133,.6);color:#fecdd3;text-decoration:underline wavy rgba(251,113,133,.9);font-weight:800}',
     '.kmzLFullInput{width:100%;padding:14px;border-radius:12px;border:2px solid #7dd3fc;background:#0b1220;color:#f8fafc;font:inherit;font-size:17.5px;font-weight:700;line-height:1.6;resize:vertical}',
     '.kmzLFullInput:disabled{opacity:.65}',
     '.kmzLClueFlow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 7px;padding:14px 14px;border-radius:10px;background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.3)}',
