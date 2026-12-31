@@ -2937,11 +2937,19 @@
         var readTabBtn = el('button', 'kmzG1ModeTabBtn' + (activeSub === 'reading' ? ' isActive' : ''));
         readTabBtn.type = 'button';
         readTabBtn.setAttribute('role', 'tab');
-        readTabBtn.append(el('span', '', '📖 閱讀練習'), el('span', 'kmzG1ModeTabCount', '30 篇'));
+        readTabBtn.append(el('span', '', '📖 115-1第三次段考範圍閱讀'), el('span', 'kmzG1ModeTabCount', '30 篇'));
         var listenTabBtn = el('button', 'kmzG1ModeTabBtn' + (activeSub === 'listening' ? ' isActive' : ''));
         listenTabBtn.type = 'button';
         listenTabBtn.setAttribute('role', 'tab');
-        listenTabBtn.append(el('span', '', '🎧 聽力練習'), el('span', 'kmzG1ModeTabCount', '2 篇'));
+        var listenCountEl = el('span', 'kmzG1ModeTabCount', '2 篇');
+        listenTabBtn.append(el('span', '', '🎧 115-1第三次段考範圍聽力'), listenCountEl);
+        if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.loadIndex) {
+          window.__KMZ_G1_LISTENING.loadIndex().then(function (idx) {
+            if (idx && Array.isArray(idx.units) && idx.units.length) {
+              listenCountEl.textContent = idx.units.length + ' 篇';
+            }
+          }).catch(function () {});
+        }
 
         function syncTabButtons() {
           readTabBtn.classList.toggle('isActive', activeSub === 'reading');
