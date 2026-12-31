@@ -3046,8 +3046,35 @@
           var liveTag = el('span', 'kmzLLiveTag', locked ? '請先播放' : '');
 
           var hero = el('div', 'kmzLAudioHero');
+          var s3PlayingAll = false;
+          var s3PlayingStem = false;
+          var playAllBtn = el('button', s3BlindOpts ? 'kmzLPlayBigBtn' : 'kmzG1NavBtn', '▶ 播放全部');
+          playAllBtn.type = 'button';
+          var stemBtn = el('button', s3BlindOpts ? 'kmzG1NavBtn' : 'kmzLPlayBigBtn', '🔊 題幹');
+          stemBtn.type = 'button';
+
+          function clearS3PlayUI() {
+            s3PlayingAll = false;
+            s3PlayingStem = false;
+            playAllBtn.textContent = '▶ 播放全部';
+            playAllBtn.classList.remove('isStopping');
+            stemBtn.textContent = '🔊 題幹';
+            stemBtn.classList.remove('isStopping');
+            Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
+            liveTag.textContent = '';
+          }
+
           function runPlayAll() {
+            if (s3PlayingAll) {
+              stopAudio();
+              clearS3PlayUI();
+              return;
+            }
             unlockS3();
+            clearS3PlayUI();
+            s3PlayingAll = true;
+            playAllBtn.textContent = '⏹ 停止播放';
+            playAllBtn.classList.add('isStopping');
             var seq = [{ key: 'STEM', audio: cur.stemAudio, fallbackText: cur.stem, pauseAfter: 500 }];
             cur.options.forEach(function (o) {
               seq.push({ key: o.key, audio: o.audio, fallbackText: o.key + '. ' + o.text, pauseAfter: 420 });
@@ -3055,6 +3082,7 @@
             playSequence(seq, {
               getRate: function () { return rate; },
               onItemStart: function (i, it) {
+                if (!s3PlayingAll) return;
                 Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
                 if (it.key === 'STEM') liveTag.textContent = '🔊 題幹…';
                 else {
@@ -3063,28 +3091,33 @@
                 }
               },
               onDone: function () {
-                Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
-                liveTag.textContent = '';
+                clearS3PlayUI();
               }
             });
           }
           function runPlayStem() {
+            if (s3PlayingStem) {
+              stopAudio();
+              clearS3PlayUI();
+              return;
+            }
             unlockS3();
+            clearS3PlayUI();
+            s3PlayingStem = true;
+            stemBtn.textContent = '⏹ 停止題幹';
+            stemBtn.classList.add('isStopping');
             liveTag.textContent = '🔊 題幹…';
-            playClip(cur.stemAudio, { rate: rate, fallbackText: cur.stem, onEnd: function () { liveTag.textContent = ''; } });
+            playClip(cur.stemAudio, { rate: rate, fallbackText: cur.stem, onEnd: clearS3PlayUI });
           }
 
-          var playAllBtn = el('button', s3BlindOpts ? 'kmzLPlayBigBtn' : 'kmzG1NavBtn', '▶ 播放全部');
-          playAllBtn.type = 'button';
           playAllBtn.addEventListener('click', runPlayAll);
-
-          var stemBtn = el('button', s3BlindOpts ? 'kmzG1NavBtn' : 'kmzLPlayBigBtn', '🔊 題幹');
-          stemBtn.type = 'button';
           stemBtn.addEventListener('click', runPlayStem);
 
           var toggleOptBtn = el('button', 'kmzG1NavBtn kmzS3ToggleBtn' + (!s3BlindOpts ? ' isShown' : ''), s3BlindOpts ? '👁️ 顯示選項' : '🙈 隱藏選項');
           toggleOptBtn.type = 'button';
           toggleOptBtn.addEventListener('click', function () {
+            stopAudio();
+            clearS3PlayUI();
             s3BlindOpts = !s3BlindOpts;
             renderAll();
           });
@@ -3160,6 +3193,7 @@
             earBtn.addEventListener('click', function (ev) {
               ev.stopPropagation();
               unlockS3();
+              clearS3PlayUI();
               liveTag.textContent = '🔊 (' + opt.key + ')…';
               playClip(opt.audio, { rate: rate, fallbackText: opt.key + '. ' + opt.text, onEnd: function () { liveTag.textContent = ''; } });
             });
@@ -3599,6 +3633,7 @@
     '.kmzS3ToggleBtn.isShown{border-color:#7dd3fc!important;background:rgba(56,189,248,.22)!important;color:#f0f9ff!important}',
     '.kmzLAudioHero{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(30,41,59,.8);border:1px solid rgba(125,211,252,.35)}',
     '.kmzLPlayBigBtn{min-height:46px;padding:10px 18px;border-radius:10px;border:1px solid #38bdf8;background:linear-gradient(135deg,#0284c7,#0ea5e9);color:#ffffff;font:inherit;font-size:16px;font-weight:900;cursor:pointer;transition:transform .12s,filter .15s}',
+    '.kmzLPlayBigBtn.isStopping,.kmzG1NavBtn.isStopping{background:linear-gradient(135deg,#be123c,#e11d48)!important;border-color:#fb7185!important;color:#ffffff!important;box-shadow:0 6px 16px rgba(225,29,72,.32)}',
     '.kmzLPlayBigBtn:hover{filter:brightness(1.08)}',
     '.kmzLPlayBigBtn.isPlaying{box-shadow:0 0 0 3px rgba(56,189,248,.38)}',
     '.kmzLHideHint{margin:0;font-size:13.5px;font-weight:700;color:#fde68a}',

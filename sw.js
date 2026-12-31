@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-learning-system-v98-rate-dropdown";
+const CACHE_NAME = "english-learning-system-v99-stop-playall";
 const BASE = self.location.pathname.replace(/\/sw\.js$/, "").replace(/\/$/, "") || "";
 const STATIC_ASSETS = [`${BASE}/manifest.webmanifest`, `${BASE}/icon.svg`];
 
