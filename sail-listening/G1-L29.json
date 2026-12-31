@@ -1,0 +1,3096 @@
+{
+  "id": "G1-L29",
+  "num": 29,
+  "label": "第 29 回：先停三秒再下決定：面對選擇困難與假資訊的思考工具箱",
+  "enTitle": "Pause Before You Pick: Practical Habits for Making Better Decisions",
+  "relatedReading": "對應高一閱讀第 29 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "palette",
+      "type": "word",
+      "pos": "n.",
+      "zh": "調色盤；豐富的選擇範圍",
+      "colloc": "a wide palette of choices（琳瑯滿目的選擇）",
+      "ex": "The online store offers a huge palette of phone cases.",
+      "exZh": "這家網路商店提供琳瑯滿目的手機殼選擇。",
+      "audioW": "sail-listening/audio/G1-L29/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "shock",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "震驚；衝擊；使驚訝",
+      "colloc": "in shock（處於震驚中）",
+      "ex": "The sudden price drop came as a shock to shoppers.",
+      "exZh": "突然降價讓購物者感到非常震驚。",
+      "audioW": "sail-listening/audio/G1-L29/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "worth",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "值得的；價值",
+      "colloc": "be worth the wait（值得等待）",
+      "ex": "Taking three seconds to check facts is worth the effort.",
+      "exZh": "花三秒鐘查證事實是值得的努力。",
+      "audioW": "sail-listening/audio/G1-L29/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "alert",
+      "type": "word",
+      "pos": "adj./v.",
+      "zh": "警覺的；提醒",
+      "colloc": "keep an alert mind（保持警覺的頭腦）",
+      "ex": "Smart readers stay alert when headlines sound too extreme.",
+      "exZh": "聰明的讀者看到標題太誇張時會保持警覺。",
+      "audioW": "sail-listening/audio/G1-L29/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "considerable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "相當大的；可觀的",
+      "colloc": "a considerable amount of time（相當多的時間）",
+      "ex": "Comparing too many snacks takes a considerable amount of energy.",
+      "exZh": "比較太多零食會耗費相當多的精力。",
+      "audioW": "sail-listening/audio/G1-L29/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "anyhow",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "無論如何；總之",
+      "colloc": "try it anyhow（無論如何都試試）",
+      "ex": "The rumor looked fake, so I deleted it anyhow.",
+      "exZh": "這則謠言看起來很假，所以我乾脆直接刪掉了。",
+      "audioW": "sail-listening/audio/G1-L29/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "rush",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "匆忙；急促；尖峰時段",
+      "colloc": "rush into a decision（倉促做決定）",
+      "ex": "Never rush into buying expensive shoes during a flash sale.",
+      "exZh": "千萬別在限時特賣時倉促買下昂貴的鞋子。",
+      "audioW": "sail-listening/audio/G1-L29/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "thought",
+      "type": "word",
+      "pos": "n.",
+      "zh": "想法；思考",
+      "colloc": "give it some thought（好好想想）",
+      "ex": "Please give your club choice careful thought before Friday.",
+      "exZh": "星期五前請仔細思考你的社團選擇。",
+      "audioW": "sail-listening/audio/G1-L29/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "slip",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "疏忽；滑倒；溜走",
+      "colloc": "let a detail slip（漏掉細節）",
+      "ex": "Fake claims can easily slip past a tired reader.",
+      "exZh": "假消息很容易在讀者疲憊時矇混過關。",
+      "audioW": "sail-listening/audio/G1-L29/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "creator",
+      "type": "word",
+      "pos": "n.",
+      "zh": "創作者；創造者",
+      "colloc": "a video creator（影音創作者）",
+      "ex": "Check who the creator of that viral video actually is.",
+      "exZh": "查查看那支爆紅影片的創作者到底是誰。",
+      "audioW": "sail-listening/audio/G1-L29/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "region",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地區；區域",
+      "colloc": "a local region（當地地區）",
+      "ex": "The weather warning only applies to the southern mountain region.",
+      "exZh": "這則天氣警報只適用於南部山區。",
+      "audioW": "sail-listening/audio/G1-L29/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "source",
+      "type": "word",
+      "pos": "n.",
+      "zh": "來源；出處",
+      "colloc": "a reliable source（可靠的來源）",
+      "ex": "Always find the original source before sharing alarming news.",
+      "exZh": "轉傳驚人消息前，一定要先找出原始出處。",
+      "audioW": "sail-listening/audio/G1-L29/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "tiny",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極小的；微小的",
+      "colloc": "a tiny detail（微小的細節）",
+      "ex": "One tiny mistake in a chart can change the whole story.",
+      "exZh": "圖表裡一個微小的錯誤就能改變整個故事。",
+      "audioW": "sail-listening/audio/G1-L29/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "print",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "印刷；列印；字體",
+      "colloc": "small print（小字條款）",
+      "ex": "Always read the small print on a discount coupon first.",
+      "exZh": "使用折價券前，一定要先看清楚小字條款。",
+      "audioW": "sail-listening/audio/G1-L29/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "fierce",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "激烈的；強烈的；兇猛的",
+      "colloc": "a fierce debate（激烈的辯論）",
+      "ex": "The fake post sparked a fierce argument among classmates.",
+      "exZh": "那篇假貼文在同學間引發了激烈的爭論。",
+      "audioW": "sail-listening/audio/G1-L29/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "doubtful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可疑的；有疑慮的",
+      "colloc": "sound doubtful（聽起來很可疑）",
+      "ex": "I feel doubtful about any ad promising instant weight loss.",
+      "exZh": "我對任何宣稱能立刻減重的廣告都感到懷疑。",
+      "audioW": "sail-listening/audio/G1-L29/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "ambition",
+      "type": "word",
+      "pos": "n.",
+      "zh": "抱負；雄心",
+      "colloc": "personal ambition（個人抱負）",
+      "ex": "Her ambition is to build tools that spot fake news.",
+      "exZh": "她的抱負是打造能辨識假新聞的工具。",
+      "audioW": "sail-listening/audio/G1-L29/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "spread",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "擴散；散布；流傳",
+      "colloc": "spread a rumor（散布謠言）",
+      "ex": "False screenshots often spread faster than the real correction.",
+      "exZh": "造假的截圖往往比真正的更正傳得更快。",
+      "audioW": "sail-listening/audio/G1-L29/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "brain",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大腦；頭腦",
+      "colloc": "tire out your brain（讓大腦疲勞）",
+      "ex": "Making fifty small choices before noon wears out your brain.",
+      "exZh": "中午前做五十個小決定會讓你的大腦精疲力竭。",
+      "audioW": "sail-listening/audio/G1-L29/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "wild",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "毫無根據的；狂野的",
+      "colloc": "a wild claim（荒誕的說法）",
+      "ex": "Do not believe wild claims without seeing real evidence.",
+      "exZh": "在沒看到真實證據前，別相信毫無根據的說法。",
+      "audioW": "sail-listening/audio/G1-L29/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "leap",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "跳躍；急忙下判斷",
+      "colloc": "a huge leap（巨大的飛躍）",
+      "ex": "Taking a breath stops you from making a wild leap.",
+      "exZh": "深呼吸能避免你做出毫無根據的武斷推論。",
+      "audioW": "sail-listening/audio/G1-L29/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "require",
+      "type": "word",
+      "pos": "v.",
+      "zh": "需要；要求",
+      "colloc": "require patience（需要耐心）",
+      "ex": "Good decisions require calm thinking rather than quick reactions.",
+      "exZh": "好的決定需要冷靜思考，而不是衝動反應。",
+      "audioW": "sail-listening/audio/G1-L29/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "rare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "罕見的；稀有的",
+      "colloc": "a rare chance（難得的機會）",
+      "ex": "Finding a totally perfect product at a low price is rare.",
+      "exZh": "想用低價買到十全十美的商品非常罕見。",
+      "audioW": "sail-listening/audio/G1-L29/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "narrow",
+      "type": "word",
+      "pos": "v./adj.",
+      "zh": "縮小；狹窄的",
+      "colloc": "a narrow view（狹隘的觀點）",
+      "ex": "Pick three key rules to narrow your weekend plans.",
+      "exZh": "挑三個關鍵原則來縮小你的週末計畫範圍。",
+      "audioW": "sail-listening/audio/G1-L29/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "plain",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "清楚的；簡樸的",
+      "colloc": "plain facts（明白的事實）",
+      "ex": "The teacher explained the survey results in plain language.",
+      "exZh": "老師用淺白清楚的語言說明了調查結果。",
+      "audioW": "sail-listening/audio/G1-L29/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "prefer",
+      "type": "word",
+      "pos": "v.",
+      "zh": "較喜歡；寧願",
+      "colloc": "prefer simple options（偏好簡單的選項）",
+      "ex": "Many tired shoppers prefer a short menu with five dishes.",
+      "exZh": "許多疲憊的顧客偏好只有五道菜的簡短菜單。",
+      "audioW": "sail-listening/audio/G1-L29/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "dislike",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "不喜歡；厭惡",
+      "colloc": "strongly dislike（非常不喜歡）",
+      "ex": "People often dislike losing a good choice once it appears.",
+      "exZh": "人們通常不喜歡錯失眼前出現的好選擇。",
+      "audioW": "sail-listening/audio/G1-L29/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "trust",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "信任；信賴",
+      "colloc": "earn someone's trust（贏得某人的信任）",
+      "ex": "You should not trust a screenshot that hides its date.",
+      "exZh": "你不該信任一張把日期藏起來的截圖。",
+      "audioW": "sail-listening/audio/G1-L29/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "bitter",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "痛苦的；苦的",
+      "colloc": "a bitter lesson（痛苦的教訓）",
+      "ex": "Falling for a fake giveaway taught Sam a bitter lesson.",
+      "exZh": "掉進假抽獎陷阱給了山姆一個痛苦的教訓。",
+      "audioW": "sail-listening/audio/G1-L29/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "truth",
+      "type": "word",
+      "pos": "n.",
+      "zh": "真相；事實",
+      "colloc": "uncover the truth（揭開真相）",
+      "ex": "A quick search helped the class uncover the whole truth.",
+      "exZh": "快速搜尋幫助全班揭開了整個事件的真相。",
+      "audioW": "sail-listening/audio/G1-L29/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "settle",
+      "type": "word",
+      "pos": "v.",
+      "zh": "解決；安頓；定案",
+      "colloc": "settle a debate（解決爭論）",
+      "ex": "Official data finally helped settle the debate in class.",
+      "exZh": "官方數據終於幫忙解決了班上的爭論。",
+      "audioW": "sail-listening/audio/G1-L29/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "press",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "按壓；催促；新聞界",
+      "colloc": "press the share button（按下分享鍵）",
+      "ex": "Pause for three seconds before you press the share button.",
+      "exZh": "按下分享鍵之前，先停下來三秒鐘。",
+      "audioW": "sail-listening/audio/G1-L29/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "freeze",
+      "type": "word",
+      "pos": "v.",
+      "zh": "僵住；停住；結冰",
+      "colloc": "freeze up（一時僵住）",
+      "ex": "Some shoppers freeze when twenty cereal boxes face them.",
+      "exZh": "面對二十盒麥片時，有些顧客會當場僵住不知所措。",
+      "audioW": "sail-listening/audio/G1-L29/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "acceptable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可接受的；合宜的",
+      "colloc": "an acceptable choice（可接受的選擇）",
+      "ex": "Choosing an acceptable raincoat saves hours of online research.",
+      "exZh": "挑一件合用可接受的雨衣能省下好幾個小時上網查資料。",
+      "audioW": "sail-listening/audio/G1-L29/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "thus",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "因此；從而",
+      "colloc": "and thus avoid（從而避免）",
+      "ex": "She checked two news sites and thus avoided a rumor.",
+      "exZh": "她查證了兩個新聞網站，因此避開了一則謠言。",
+      "audioW": "sail-listening/audio/G1-L29/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "to date",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "到目前為止；迄今",
+      "colloc": "the best plan to date（迄今最好的計畫）",
+      "ex": "No official report has confirmed that strange rumor to date.",
+      "exZh": "到目前為止，沒有任何官方報告證實那則奇怪的謠言。",
+      "audioW": "sail-listening/audio/G1-L29/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "on the other hand",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "另一方面",
+      "colloc": "on the other hand, ...（另一方面，……）",
+      "ex": "Online reviews help; on the other hand, some are fake.",
+      "exZh": "網路評價有幫助；但另一方面，有些評論是造假的。",
+      "audioW": "sail-listening/audio/G1-L29/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "neither ... nor",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "既不……也不……",
+      "colloc": "neither fast nor accurate（既不快也不準確）",
+      "ex": "The post gave neither a real date nor a source.",
+      "exZh": "那篇貼文既沒有提供真實日期，也沒有附上來源。",
+      "audioW": "sail-listening/audio/G1-L29/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "narrow down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "縮小（範圍或選項）",
+      "colloc": "narrow down the list（縮小清單範圍）",
+      "ex": "Set a clear budget to narrow down your gift choices.",
+      "exZh": "先訂下明確預算，就能縮小你的禮物清單範圍。",
+      "audioW": "sail-listening/audio/G1-L29/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "settle for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "退而求其次；接受次佳選擇",
+      "colloc": "settle for good enough（接受夠好就好）",
+      "ex": "It is healthy to settle for a good enough backpack.",
+      "exZh": "接受一個夠好用的背包其實是很健康的做法。",
+      "audioW": "sail-listening/audio/G1-L29/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "leap to conclusions",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "倉促下結論",
+      "colloc": "don't leap to conclusions（別太快下結論）",
+      "ex": "Wait for both sides before you leap to conclusions.",
+      "exZh": "聽完雙方說法再判斷，別太快下結論。",
+      "audioW": "sail-listening/audio/G1-L29/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "in a rush",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "匆忙地；趕時間",
+      "colloc": "decide in a rush（匆忙決定）",
+      "ex": "People make careless clicks when they read in a rush.",
+      "exZh": "人們趕時間瀏覽時，往往會不小心亂點連結。",
+      "audioW": "sail-listening/audio/G1-L29/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "stay alert",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "保持警覺",
+      "colloc": "stay alert online（上網保持警覺）",
+      "ex": "Stay alert whenever a message pushes you to act now.",
+      "exZh": "只要訊息催你立刻行動，就要隨時保持警覺。",
+      "audioW": "sail-listening/audio/G1-L29/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "peace of mind",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "內心平靜；安心",
+      "colloc": "bring peace of mind（帶來安心感）",
+      "ex": "Stopping the endless search brought Leo real peace of mind.",
+      "exZh": "停止無止盡的比價後，里歐終於感到真正安心。",
+      "audioW": "sail-listening/audio/G1-L29/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "check the source",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "查證消息來源",
+      "colloc": "check the source first（先查證來源）",
+      "ex": "Our teacher reminds us to check the source every time.",
+      "exZh": "老師提醒我們每次都要先查證消息來源。",
+      "audioW": "sail-listening/audio/G1-L29/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "fine print",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "細則；合約小字條款",
+      "colloc": "read the fine print（閱讀小字細則）",
+      "ex": "She spotted a hidden fee in the ticket fine print.",
+      "exZh": "她在門票的小字細則裡發現了一筆隱藏費用。",
+      "audioW": "sail-listening/audio/G1-L29/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "think twice",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "三思；慎重考慮",
+      "colloc": "think twice before sharing（分享前三思）",
+      "ex": "Think twice before reposting an angry video at midnight.",
+      "exZh": "半夜轉發令人憤怒的影片前，務必要三思。",
+      "audioW": "sail-listening/audio/G1-L29/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "be worth a try",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "值得一試",
+      "colloc": "definitely worth a try（絕對值得一試）",
+      "ex": "The three-second pause habit is really worth a try.",
+      "exZh": "先停三秒的習慣真的非常值得一試。",
+      "audioW": "sail-listening/audio/G1-L29/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "spread like wildfire",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "迅速傳開；不脛而走",
+      "colloc": "rumors spread like wildfire（謠言迅速傳開）",
+      "ex": "A fake school holiday message spread like wildfire after lunch.",
+      "exZh": "一則假的學校放假訊息在午餐後迅速傳遍全校。",
+      "audioW": "sail-listening/audio/G1-L29/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "step back",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "退一步（冷靜思考）",
+      "colloc": "step back and breathe（退一步深呼吸）",
+      "ex": "When choices overwhelm you, step back for one quiet minute.",
+      "exZh": "當選項讓你不知所措時，退一步安靜一分鐘。",
+      "audioW": "sail-listening/audio/G1-L29/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L29/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Pause for three seconds before you press the share button on a shocking post.",
+      "zh": "看到令人震驚的貼文時，按下分享鍵前先停三秒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c01.mp3",
+      "tokens": [
+        {
+          "blank": "Pause"
+        },
+        " for three seconds before you ",
+        {
+          "blank": "press"
+        },
+        " the ",
+        {
+          "blank": "share"
+        },
+        " ",
+        {
+          "blank": "button"
+        },
+        " on a ",
+        {
+          "blank": "shocking"
+        },
+        " post."
+      ],
+      "choices": [
+        "press",
+        "Pass",
+        "stress",
+        "button",
+        "share",
+        "Pause",
+        "shock",
+        "shocking",
+        "spare"
+      ],
+      "phraseNote": "press the share button（按下分享鍵）：提醒自己先暫停再轉傳。",
+      "tip": "注意 Pause 唸 /pɔːz/ 容易與 Pass 混淆，press 與 stress 子音開頭不同。"
+    },
+    {
+      "id": "c02",
+      "text": "Too many options on one screen can make a tired shopper freeze right away.",
+      "zh": "同一個畫面上選項太多，會讓疲憊的顧客立刻僵住不知所措。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c02.mp3",
+      "tokens": [
+        "Too many ",
+        {
+          "blank": "options"
+        },
+        " on one ",
+        {
+          "blank": "screen"
+        },
+        " can make a ",
+        {
+          "blank": "tired"
+        },
+        " ",
+        {
+          "blank": "shopper"
+        },
+        " ",
+        {
+          "blank": "freeze"
+        },
+        " right away."
+      ],
+      "choices": [
+        "shopper",
+        "opinions",
+        "scream",
+        "screen",
+        "freeze",
+        "tired",
+        "tried",
+        "breeze",
+        "options"
+      ],
+      "phraseNote": "freeze right away（立刻當場僵住）：形容選擇困難時腦袋當機。",
+      "tip": "注意 tired（疲憊）與 tried（嘗試）拼字音節差很多，screen 和 scream 結尾鼻音不同。"
+    },
+    {
+      "id": "c03",
+      "text": "Always check the original source when a headline makes a really wild claim.",
+      "zh": "當新聞標題做出非常誇張的說法時，一定要查證原始來源。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c03.mp3",
+      "tokens": [
+        "Always ",
+        {
+          "blank": "check"
+        },
+        " the ",
+        {
+          "blank": "original"
+        },
+        " ",
+        {
+          "blank": "source"
+        },
+        " when a ",
+        {
+          "blank": "headline"
+        },
+        " makes a really ",
+        {
+          "blank": "wild"
+        },
+        " claim."
+      ],
+      "choices": [
+        "cheek",
+        "original",
+        "sauce",
+        "source",
+        "deadline",
+        "check",
+        "wide",
+        "wild",
+        "headline"
+      ],
+      "phraseNote": "check the original source（查證原始來源）；wild claim（毫無根據的說法）。",
+      "tip": "source 與 sauce 在美式發音常接近，要靠 headline 與 original 的語境辨別。"
+    },
+    {
+      "id": "c04",
+      "text": "Our brain gets worn out after making a considerable number of tiny daily choices.",
+      "zh": "我們的大腦在每天做了大量微小決定之後會變得筋疲力盡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c04.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "brain"
+        },
+        " gets ",
+        {
+          "blank": "worn"
+        },
+        " out after making a ",
+        {
+          "blank": "considerable"
+        },
+        " number of ",
+        {
+          "blank": "tiny"
+        },
+        " daily ",
+        {
+          "blank": "choices"
+        },
+        "."
+      ],
+      "choices": [
+        "worn",
+        "tidy",
+        "tiny",
+        "voices",
+        "train",
+        "considerable",
+        "warm",
+        "brain",
+        "choices"
+      ],
+      "phraseNote": "a considerable number of（相當多數量的……）；wear out（耗盡精力）。",
+      "tip": "worn 與 warm、tiny 與 tidy 只有一音之差，聽力時要搭配上下文判斷。"
+    },
+    {
+      "id": "c05",
+      "text": "Please narrow down your list to three acceptable notebooks before you buy one.",
+      "zh": "買之前，請先把清單縮小到三本可接受的筆記本。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c05.mp3",
+      "tokens": [
+        "Please ",
+        {
+          "blank": "narrow"
+        },
+        " down your ",
+        {
+          "blank": "list"
+        },
+        " to ",
+        {
+          "blank": "three"
+        },
+        " ",
+        {
+          "blank": "acceptable"
+        },
+        " ",
+        {
+          "blank": "notebooks"
+        },
+        " before you buy one."
+      ],
+      "choices": [
+        "list",
+        "free",
+        "least",
+        "narrow",
+        "three",
+        "arrow",
+        "acceptable",
+        "notebooks",
+        "accepted"
+      ],
+      "phraseNote": "narrow down（縮小範圍）：把太多選項減到二至三個最省力。",
+      "tip": "acceptable 重音在第二音節 ac-CEP-ta-ble，與過去分詞 accepted 尾音不同。"
+    },
+    {
+      "id": "c06",
+      "text": "False rumors about a free gift can spread like wildfire through school group chats.",
+      "zh": "關於免費贈品的假謠言會在校園群組裡迅速傳開。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c06.mp3",
+      "tokens": [
+        {
+          "blank": "False"
+        },
+        " ",
+        {
+          "blank": "rumors"
+        },
+        " about a free gift can ",
+        {
+          "blank": "spread"
+        },
+        " like ",
+        {
+          "blank": "wildfire"
+        },
+        " through school ",
+        {
+          "blank": "group"
+        },
+        " chats."
+      ],
+      "choices": [
+        "spend",
+        "Fault",
+        "spread",
+        "wildfire",
+        "humor",
+        "False",
+        "wilderness",
+        "group",
+        "rumors"
+      ],
+      "phraseNote": "spread like wildfire（迅速傳開、不脛而走）。",
+      "tip": "spread 過去式與原形同型，注意與 spend 的子音 /pr/ 和 /sp/ 區別。"
+    },
+    {
+      "id": "c07",
+      "text": "I feel doubtful whenever an online ad promises a perfect result overnight.",
+      "zh": "每當網路廣告保證一夜之間就有完美效果時，我就覺得很可疑。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c07.mp3",
+      "tokens": [
+        "I feel ",
+        {
+          "blank": "doubtful"
+        },
+        " whenever an ",
+        {
+          "blank": "online"
+        },
+        " ad ",
+        {
+          "blank": "promises"
+        },
+        " a ",
+        {
+          "blank": "perfect"
+        },
+        " ",
+        {
+          "blank": "result"
+        },
+        " overnight."
+      ],
+      "choices": [
+        "perfect",
+        "problem",
+        "double",
+        "online",
+        "prefer",
+        "resort",
+        "result",
+        "promises",
+        "doubtful"
+      ],
+      "phraseNote": "feel doubtful（感到懷疑）；promise a perfect result（保證完美結果）。",
+      "tip": "doubtful 裡的 b 不發音，唸 /ˈdaʊtfəl/，別跟 double 搞混。"
+    },
+    {
+      "id": "c08",
+      "text": "She read the fine print carefully and thus avoided paying an extra monthly fee.",
+      "zh": "她仔細閱讀了小字細則，因此避免了支付額外的月費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c08.mp3",
+      "tokens": [
+        "She ",
+        {
+          "blank": "read"
+        },
+        " the ",
+        {
+          "blank": "fine"
+        },
+        " ",
+        {
+          "blank": "print"
+        },
+        " carefully and ",
+        {
+          "blank": "thus"
+        },
+        " ",
+        {
+          "blank": "avoided"
+        },
+        " paying an extra monthly fee."
+      ],
+      "choices": [
+        "find",
+        "plus",
+        "fine",
+        "read",
+        "point",
+        "print",
+        "thus",
+        "avoided",
+        "advised"
+      ],
+      "phraseNote": "read the fine print（閱讀細則小字）；thus（因此，較正式的連接副詞）。",
+      "tip": "這裡 read 是過去式唸 /rɛd/，fine 與 find 尾音 d 有無要聽仔細。"
+    },
+    {
+      "id": "c09",
+      "text": "Try not to leap to conclusions before you hear the plain truth from both sides.",
+      "zh": "在聽見雙方明白的真相前，試著別太快下結論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c09.mp3",
+      "tokens": [
+        "Try not to ",
+        {
+          "blank": "leap"
+        },
+        " to ",
+        {
+          "blank": "conclusions"
+        },
+        " before you ",
+        {
+          "blank": "hear"
+        },
+        " the ",
+        {
+          "blank": "plain"
+        },
+        " ",
+        {
+          "blank": "truth"
+        },
+        " from both sides."
+      ],
+      "choices": [
+        "plain",
+        "plan",
+        "trust",
+        "conclusions",
+        "leap",
+        "confusions",
+        "leave",
+        "truth",
+        "hear"
+      ],
+      "phraseNote": "leap to conclusions（倉促下結論）；plain truth（明白的事實真相）。",
+      "tip": "truth 結尾是咬舌音 /θ/，與 trust 結尾的 /st/ 不同，plain 與 plan 母音長短也不同。"
+    },
+    {
+      "id": "c10",
+      "text": "Making a smart choice in a rush is rare, so step back and breathe.",
+      "zh": "趕時間時很難做出聰明選擇，所以退一步深呼吸吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c10.mp3",
+      "tokens": [
+        "Making a ",
+        {
+          "blank": "smart"
+        },
+        " choice in a ",
+        {
+          "blank": "rush"
+        },
+        " is ",
+        {
+          "blank": "rare"
+        },
+        ", so ",
+        {
+          "blank": "step"
+        },
+        " back and ",
+        {
+          "blank": "breathe"
+        },
+        "."
+      ],
+      "choices": [
+        "rush",
+        "real",
+        "breath",
+        "rare",
+        "smart",
+        "step",
+        "brush",
+        "start",
+        "breathe"
+      ],
+      "phraseNote": "in a rush（匆忙地）；step back（退一步冷靜思考）。",
+      "tip": "breathe 是動詞唸 /briːð/（長母音），breath 是名詞唸 /brɛθ/（短母音）。"
+    },
+    {
+      "id": "c11",
+      "text": "The strange post gave neither a clear date nor the name of its creator.",
+      "zh": "這篇奇怪的貼文既沒寫明日期，也沒列出創作者的名字。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c11.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "strange"
+        },
+        " post gave ",
+        {
+          "blank": "neither"
+        },
+        " a ",
+        {
+          "blank": "clear"
+        },
+        " date ",
+        {
+          "blank": "nor"
+        },
+        " the name of its ",
+        {
+          "blank": "creator"
+        },
+        "."
+      ],
+      "choices": [
+        "nor",
+        "creature",
+        "creator",
+        "strong",
+        "either",
+        "clean",
+        "neither",
+        "clear",
+        "strange"
+      ],
+      "phraseNote": "neither ... nor ...（既不……也不……）：注意後面搭配 nor 而非 or。",
+      "tip": "creator（創作者）結尾唸 /-tər/，別和 creature（生物）/-tʃər/ 混淆。"
+    },
+    {
+      "id": "c12",
+      "text": "Finding an acceptable jacket brings more peace of mind than hunting for perfection.",
+      "zh": "挑一件合穿的外套，比苦苦追求完美更能帶來內心平靜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c12.mp3",
+      "tokens": [
+        "Finding an ",
+        {
+          "blank": "acceptable"
+        },
+        " ",
+        {
+          "blank": "jacket"
+        },
+        " ",
+        {
+          "blank": "brings"
+        },
+        " more ",
+        {
+          "blank": "peace"
+        },
+        " of mind than ",
+        {
+          "blank": "hunting"
+        },
+        " for perfection."
+      ],
+      "choices": [
+        "brings",
+        "hunting",
+        "hurting",
+        "available",
+        "jacket",
+        "piece",
+        "peace",
+        "acceptable",
+        "breaks"
+      ],
+      "phraseNote": "peace of mind（內心平靜、安心）。",
+      "tip": "peace 與 piece 同音，但 peace of mind 是固定片語，聽見 mind 就能確定拼法。"
+    },
+    {
+      "id": "c13",
+      "text": "Online comments can help shoppers; on the other hand, some reviews are paid ads.",
+      "zh": "網路留言能幫到買家；但另一方面，有些評論其實是付費廣告。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c13.mp3",
+      "tokens": [
+        "Online ",
+        {
+          "blank": "comments"
+        },
+        " can help ",
+        {
+          "blank": "shoppers"
+        },
+        "; on the ",
+        {
+          "blank": "other"
+        },
+        " hand, some ",
+        {
+          "blank": "reviews"
+        },
+        " are ",
+        {
+          "blank": "paid"
+        },
+        " ads."
+      ],
+      "choices": [
+        "other",
+        "comments",
+        "reviews",
+        "paid",
+        "shoppers",
+        "another",
+        "played",
+        "refuse",
+        "common"
+      ],
+      "phraseNote": "on the other hand（另一方面）：用來引出相反角度的觀點。",
+      "tip": "reviews（評論）與 refuse（拒絕）重音位置相同，留意 v 與 f 的氣流差異。"
+    },
+    {
+      "id": "c14",
+      "text": "To date, no scientist in this region has confirmed that scary food warning.",
+      "zh": "到目前為止，這個地區沒有任何科學家證實那則嚇人的食物警報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c14.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "date"
+        },
+        ", no ",
+        {
+          "blank": "scientist"
+        },
+        " in this ",
+        {
+          "blank": "region"
+        },
+        " has ",
+        {
+          "blank": "confirmed"
+        },
+        " that scary food ",
+        {
+          "blank": "warning"
+        },
+        "."
+      ],
+      "choices": [
+        "confused",
+        "scientist",
+        "reason",
+        "warming",
+        "confirmed",
+        "warning",
+        "data",
+        "date",
+        "region"
+      ],
+      "phraseNote": "to date（到目前為止、迄今）：常放在句首或句尾。",
+      "tip": "region（地區）唸 /ˈriːdʒən/，別與 reason（原因）/ˈriːzən/ 搞混。"
+    },
+    {
+      "id": "c15",
+      "text": "You should think twice before trusting a screenshot sent to you past midnight.",
+      "zh": "午夜過後收到別人傳來的截圖，信任之前應該先三思。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c15.mp3",
+      "tokens": [
+        "You should ",
+        {
+          "blank": "think"
+        },
+        " ",
+        {
+          "blank": "twice"
+        },
+        " before ",
+        {
+          "blank": "trusting"
+        },
+        " a ",
+        {
+          "blank": "screenshot"
+        },
+        " sent to you past ",
+        {
+          "blank": "midnight"
+        },
+        "."
+      ],
+      "choices": [
+        "testing",
+        "twice",
+        "screenshot",
+        "think",
+        "thank",
+        "tonight",
+        "twins",
+        "trusting",
+        "midnight"
+      ],
+      "phraseNote": "think twice（三思、再三考慮）。",
+      "tip": "twice 與 twins 尾音不同；trusting 的母音是短音 /ʌ/，與 testing 不同。"
+    },
+    {
+      "id": "c16",
+      "text": "A fierce argument started online because nobody slowed down to verify the photo.",
+      "zh": "網路上爆發激烈爭執，因為沒有人慢下來查證那張照片。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c16.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "fierce"
+        },
+        " ",
+        {
+          "blank": "argument"
+        },
+        " started online because ",
+        {
+          "blank": "nobody"
+        },
+        " ",
+        {
+          "blank": "slowed"
+        },
+        " down to ",
+        {
+          "blank": "verify"
+        },
+        " the photo."
+      ],
+      "choices": [
+        "fierce",
+        "argument",
+        "showed",
+        "fear",
+        "agreement",
+        "slowed",
+        "nobody",
+        "verify",
+        "very"
+      ],
+      "phraseNote": "fierce argument（激烈爭論）；slow down（放慢腳步）。",
+      "tip": "argument（爭論）與 agreement（同意）字首重音與母音差很多，要聽清楚。"
+    },
+    {
+      "id": "c17",
+      "text": "Sometimes it is wise to settle for a plain blouse instead of wasting two hours.",
+      "zh": "有時候乾脆買件簡樸的上衣，比浪費兩小時挑選更明智。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c17.mp3",
+      "tokens": [
+        "Sometimes it is ",
+        {
+          "blank": "wise"
+        },
+        " to ",
+        {
+          "blank": "settle"
+        },
+        " for a ",
+        {
+          "blank": "plain"
+        },
+        " ",
+        {
+          "blank": "blouse"
+        },
+        " instead of ",
+        {
+          "blank": "wasting"
+        },
+        " two hours."
+      ],
+      "choices": [
+        "plane",
+        "plain",
+        "wide",
+        "settle",
+        "blouse",
+        "select",
+        "wise",
+        "wasting",
+        "waiting"
+      ],
+      "phraseNote": "settle for（退而求其次、接受夠好的選擇）。",
+      "tip": "wasting（浪費）有 s 音，與 waiting（等待）不同；plain 與 plane 同音靠語境判斷。"
+    },
+    {
+      "id": "c18",
+      "text": "That bitter lesson taught me to stay alert whenever a deal sounds too good.",
+      "zh": "那個痛苦的教訓讓我學到，只要優惠好得不像話就要保持警覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c18.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "bitter"
+        },
+        " ",
+        {
+          "blank": "lesson"
+        },
+        " ",
+        {
+          "blank": "taught"
+        },
+        " me to stay ",
+        {
+          "blank": "alert"
+        },
+        " whenever a ",
+        {
+          "blank": "deal"
+        },
+        " sounds too good."
+      ],
+      "choices": [
+        "better",
+        "thought",
+        "taught",
+        "alarm",
+        "deal",
+        "lesson",
+        "bitter",
+        "alert",
+        "listen"
+      ],
+      "phraseNote": "bitter lesson（痛苦的教訓）；stay alert（保持警覺）。",
+      "tip": "bitter（苦的）與 better（更好的）、taught（教導）與 thought（思考）常是聽力混淆組。"
+    },
+    {
+      "id": "c19",
+      "text": "Good habits require daily practice, so this simple three-second rule is worth a try.",
+      "zh": "好習慣需要每天練習，所以這個簡單的三秒規則值得一試。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/c19.mp3",
+      "tokens": [
+        "Good ",
+        {
+          "blank": "habits"
+        },
+        " ",
+        {
+          "blank": "require"
+        },
+        " daily ",
+        {
+          "blank": "practice"
+        },
+        ", so this ",
+        {
+          "blank": "simple"
+        },
+        " three-second rule is ",
+        {
+          "blank": "worth"
+        },
+        " a try."
+      ],
+      "choices": [
+        "habits",
+        "hobbies",
+        "acquire",
+        "worse",
+        "sample",
+        "worth",
+        "require",
+        "practice",
+        "simple"
+      ],
+      "phraseNote": "be worth a try（值得一試）；require practice（需要練習）。",
+      "tip": "worth 結尾是 /θ/，worse 結尾是 /s/；habits 與 hobbies 母音開頭不同。"
+    },
+    {
+      "id": "c20",
+      "text": "Do not let one small slip ruin your trust, and fix the mistake anyhow.",
+      "zh": "別讓一個小疏忽毀掉你的信任感，無論如何先修正錯誤吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/c20.mp3",
+      "tokens": [
+        "Do not let one ",
+        {
+          "blank": "small"
+        },
+        " ",
+        {
+          "blank": "slip"
+        },
+        " ",
+        {
+          "blank": "ruin"
+        },
+        " your ",
+        {
+          "blank": "trust"
+        },
+        ", and fix the mistake ",
+        {
+          "blank": "anyhow"
+        },
+        "."
+      ],
+      "choices": [
+        "smell",
+        "trust",
+        "anywhere",
+        "ruin",
+        "small",
+        "sleep",
+        "anyhow",
+        "slip",
+        "run"
+      ],
+      "phraseNote": "a small slip（一個小失誤）；anyhow（無論如何、總之）。",
+      "tip": "slip 是短母音 /ɪ/，sleep 是長母音 /iː/；anyhow 與 anywhere 尾音不同。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "press",
+      "sentence": "Before you press the share button on that angry post, pause three seconds and check who wrote it.",
+      "sentenceZh": "在對那篇令人憤怒的貼文按下分享鍵前，先停三秒查查是誰寫的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m01.mp3",
+      "prompt": "說話者針對這篇貼文提出什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議先把貼文截圖存下來，等下課再慢慢分享給朋友"
+        },
+        {
+          "key": "B",
+          "text": "提醒對方先冷靜停頓並查證作者，不要急著把貼文轉傳出去"
+        },
+        {
+          "key": "C",
+          "text": "認為這篇貼文語氣太溫和，無法引起大家對議題的關注"
+        },
+        {
+          "key": "D",
+          "text": "鼓勵大家立刻在留言區反駁作者，避免更多人被誤導"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "聽到 Before you press ... pause three seconds and check，就知道重點在「先停下查證、別急著分享」。",
+      "phraseNote": "press the share button（按下分享鍵）",
+      "tip": "聽力裡 Before you ... 常引出行動前的防呆提醒，重點在後面的祈使句。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "freeze",
+      "sentence": "Honestly, whenever I see thirty kinds of drinks on a menu, my brain just freezes.",
+      "sentenceZh": "老實說，每次看到菜單上有三十種飲料，我的大腦就會直接當機。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m02.mp3",
+      "prompt": "說話者看到琳瑯滿目的飲料菜單時有什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得種類越多越划算，每次都很享受慢慢挑選的樂趣"
+        },
+        {
+          "key": "B",
+          "text": "擔心店裡的飲料冰塊加太多，喝完容易讓喉嚨不舒服"
+        },
+        {
+          "key": "C",
+          "text": "認為菜單字體印得太小，讓自己很難看清楚每杯的價格"
+        },
+        {
+          "key": "D",
+          "text": "因為選項實在太多而不知所措，反而一時做不出決定"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "my brain just freezes 不是真的結冰，而是比喻選項過載時腦袋當機、難以抉擇。",
+      "phraseNote": "brain freezes（腦袋一時僵住、不知所措）",
+      "tip": "別被 freeze 的字面意思「結冰」騙了，結合 thirty kinds of drinks 就知道是選擇困難！"
+    },
+    {
+      "id": "m03",
+      "targetWord": "source",
+      "sentence": "That health tip sounds impressive, yet the article never names a single reliable source.",
+      "sentenceZh": "那個養生小撇步聽起來很厲害，但整篇文章從頭到尾都沒提到半個可靠來源。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m03.mp3",
+      "prompt": "說話者對這篇養生文章的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對文章內容抱持懷疑，因為完全缺乏可信的資料出處"
+        },
+        {
+          "key": "B",
+          "text": "非常佩服文章作者的創意，打算明天立刻照著嘗試看看"
+        },
+        {
+          "key": "C",
+          "text": "認為文章引用的數據太過專業，一般學生恐怕不容易看懂"
+        },
+        {
+          "key": "D",
+          "text": "覺得只要建議聽起來有道理，有沒有附上來源其實沒關係"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "先說 sounds impressive，但用 yet 轉折點出 never names a single reliable source，立場明顯轉為懷疑。",
+      "phraseNote": "a reliable source（可靠的消息來源）",
+      "tip": "聽到 yet 或 but 時，後面才是說話者真正的評價！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "narrow down",
+      "sentence": "Instead of scrolling for two hours, set a budget first so you can narrow down your choices to three.",
+      "sentenceZh": "與其滑手機滑兩小時，不如先訂好預算，這樣就能把選項縮小到三個。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m04.mp3",
+      "prompt": "說話者認為減少挑選時間的好方法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把所有看過的商品都加進購物車，等特價時再一次結帳"
+        },
+        {
+          "key": "B",
+          "text": "先逛完至少十家網路商店，才能確保買到最便宜的款式"
+        },
+        {
+          "key": "C",
+          "text": "先設定清楚的預算條件，把候選清單縮減到只剩三個"
+        },
+        {
+          "key": "D",
+          "text": "請朋友直接幫忙下單，自己完全不需要花時間比較商品"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "set a budget first 與 narrow down your choices to three 清楚點出「設條件、縮選項」的策略。",
+      "phraseNote": "narrow down（縮小範圍）",
+      "tip": "Instead of A, do B 結構中，說話者推薦的一定是後面的 B。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "spread like wildfire",
+      "sentence": "Someone edited an old typhoon notice, and the fake holiday rumor spread like wildfire before noon.",
+      "sentenceZh": "有人竄改了舊的颱風公告，這則假放假謠言在中午前就迅速傳遍了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m05.mp3",
+      "prompt": "根據這句話，中午前發生了什麼事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一則經竄改的假停課消息在極短時間內四處瘋傳"
+        },
+        {
+          "key": "B",
+          "text": "氣象單位在中午前緊急發布了最新的颱風停班公告"
+        },
+        {
+          "key": "C",
+          "text": "學校為了避免引發恐慌，決定提早在中午宣布放假"
+        },
+        {
+          "key": "D",
+          "text": "同學們迅速查出舊公告的日期，成功阻止消息外流"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "edited an old notice（竄改舊公告）加 fake rumor spread like wildfire（假謠言迅速傳開），說明假消息瘋傳。",
+      "phraseNote": "spread like wildfire（迅速傳開、不脛而走）",
+      "tip": "不要聽到 wildfire 就聯想成真的森林大火，這裡是比喻傳播速度極快。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "fine print",
+      "sentence": "I almost signed up for the free trial, until I noticed the hidden renewal fee in the fine print.",
+      "sentenceZh": "我差點就註冊了免費試用，直到我在小字細則裡注意到那筆隱藏的續訂費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m06.mp3",
+      "prompt": "說話者最後為什麼沒有立刻註冊免費試用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為免費試用的名額已經額滿，系統無法讓他完成報名"
+        },
+        {
+          "key": "B",
+          "text": "因為網站的字體模糊不清，讓他找不到正確的註冊按鈕"
+        },
+        {
+          "key": "C",
+          "text": "因為他從細則小字中發現其實暗藏了額外的自動續費條款"
+        },
+        {
+          "key": "D",
+          "text": "因為朋友告訴他這個軟體不好用，勸他改用別的付費版本"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "almost signed up ... until I noticed ... 表示原本要報名但及時煞車，原因就是發現隱藏續費。",
+      "phraseNote": "fine print（合約或廣告中的小字細則）",
+      "tip": "fine 在這裡不是「很好」，而是「極細小的」，fine print 專指容易被忽略的附註條款。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "settle for",
+      "sentence": "You do not need the absolute best umbrella in town; settling for a sturdy, affordable one will save your afternoon.",
+      "sentenceZh": "你不需要買全城最頂級的雨傘，挑一把耐用又實惠的就夠了，還能省下你整個下午。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m07.mp3",
+      "prompt": "說話者想傳達哪一種消費觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "買雨傘應該不計代價追求最高品質，才不會很快就壞掉"
+        },
+        {
+          "key": "B",
+          "text": "與其花錢買新雨傘，不如先跟同學借用比較省錢又環保"
+        },
+        {
+          "key": "C",
+          "text": "挑商品時多花整個下午貨比三家，往往能找到意想不到的驚喜"
+        },
+        {
+          "key": "D",
+          "text": "不必執著於十全十美，選擇夠實用且負擔得起的款式更省時"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "You do not need the absolute best 搭配 settling for a sturdy, affordable one，強調「夠好就好、省時省力」。",
+      "phraseNote": "settle for（退而求其次、接受合用的選擇）",
+      "tip": "settle for 在現代心理學裡常搭配「夠好就好」，並不一定帶有負面失望語氣。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "neither ... nor",
+      "sentence": "Look at this viral chart—it shows neither the survey year nor how many people actually answered.",
+      "sentenceZh": "看看這張爆紅的圖表——它既沒標出調查年份，也沒寫到底有多少人作答。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m08.mp3",
+      "prompt": "說話者對這張網路圖表的評價是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "稱讚圖表設計簡潔有力，讓讀者一眼就能抓住重點"
+        },
+        {
+          "key": "B",
+          "text": "指出圖表缺少關鍵的調查背景資訊，可信度令人存疑"
+        },
+        {
+          "key": "C",
+          "text": "認為這份調查的受訪人數太多，導致統計結果不夠精準"
+        },
+        {
+          "key": "D",
+          "text": "提醒大家圖表是去年的舊資料，今年應該重新做一次問卷"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "neither A nor B 連續否定兩個必要資訊（年份與樣本數），語氣明顯在質疑圖表不可靠。",
+      "phraseNote": "neither ... nor ...（既不……也不……）",
+      "tip": "聽到 neither ... nor ... 要馬上聯想到「兩者都沒有」，屬於雙重否定。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "leap to conclusions",
+      "sentence": "Only seeing a ten-second clip is not enough, so let us not leap to conclusions about what happened.",
+      "sentenceZh": "只看一段十秒鐘的短片並不夠，所以我們別急著對發生的事下結論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m09.mp3",
+      "prompt": "說話者希望聽眾怎麼看待這段十秒短片？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從短片裡明顯的線索就能立刻判斷出是誰先引起衝突的"
+        },
+        {
+          "key": "B",
+          "text": "因為影片只有十秒太無聊了，建議直接滑過不要浪費時間"
+        },
+        {
+          "key": "C",
+          "text": "把影片放慢速度重播幾次，就能完全看懂整件事情的經過"
+        },
+        {
+          "key": "D",
+          "text": "片段資訊還太片面，在了解全貌前不應該過早做出判斷"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "not enough 加 let us not leap to conclusions，清楚主張「別靠片面資訊太早下定論」。",
+      "phraseNote": "leap to conclusions（倉促下結論）",
+      "tip": "let us not ... 是溫和但明確的勸阻句型，表「我們別……」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "on the other hand",
+      "sentence": "Reading customer reviews saves time; on the other hand, some five-star comments are written by paid accounts.",
+      "sentenceZh": "看顧客評價確實省時間；但另一方面，有些五星好評其實是付費帳號寫的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m10.mp3",
+      "prompt": "說話者對網路商品評價抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "承認評價有參考價值，但也提醒其中混雜了造假的好評"
+        },
+        {
+          "key": "B",
+          "text": "認為五星評價最值得信賴，買東西前應該只看滿分的留言"
+        },
+        {
+          "key": "C",
+          "text": "覺得看網路評價太浪費時間，乾脆直接去實體店買比較快"
+        },
+        {
+          "key": "D",
+          "text": "建議大家寫評論時不要給滿分，免得被誤認成廣告帳號"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "前半肯定 saves time，接著用 on the other hand 點出 paid accounts，呈現正反並陳的平衡觀點。",
+      "phraseNote": "on the other hand（另一方面）",
+      "tip": "聽到 on the other hand 要立刻準備接收與前句相反的角度。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "to date",
+      "sentence": "Although that strange food story went viral last week, no hospital has reported such a case to date.",
+      "sentenceZh": "儘管那則奇怪的食物新聞上週爆紅，但到目前為止沒有任何醫院通報過類似案例。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m11.mp3",
+      "prompt": "說話者提到醫院沒有通報案例，目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "說明醫院的通報流程太慢，可能還要等好幾週才會有消息"
+        },
+        {
+          "key": "B",
+          "text": "點出這則爆紅消息至今毫無實證支持，很可能是假傳聞"
+        },
+        {
+          "key": "C",
+          "text": "稱讚大家上週看到新聞後都很小心，因此沒有人吃壞肚子"
+        },
+        {
+          "key": "D",
+          "text": "提醒大家如果身體不適，應該立刻去附近醫院做詳細檢查"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Although ... went viral 讓步後，主句用 no hospital ... to date 拆穿傳聞缺乏事實根據。",
+      "phraseNote": "to date（到目前為止、迄今）",
+      "tip": "to date 不是「去約會」，而是正式又常見的時間片語「截至目前為止」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "doubtful",
+      "sentence": "A stranger offering free concert tickets if you click a link right now? That sounds pretty doubtful to me.",
+      "sentenceZh": "陌生人說只要你現在點連結就送免費演唱會門票？這聽起來實在太可疑了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m12.mp3",
+      "prompt": "說話者對這個免費門票活動的反應為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得機會非常難得，催促朋友趕快在名額用完前點開連結"
+        },
+        {
+          "key": "B",
+          "text": "雖然有點猶豫，但還是想先點進去看看是哪一場演唱會"
+        },
+        {
+          "key": "C",
+          "text": "高度懷疑這是詐騙陷阱，並不相信陌生人會白白送門票"
+        },
+        {
+          "key": "D",
+          "text": "認為免費門票的座位一定很差，寧願自己花錢買搖滾區"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "先用反問句帶出離譜條件，再以 pretty doubtful（相當可疑）表明不信任的立場。",
+      "phraseNote": "sound doubtful（聽起來很可疑）",
+      "tip": "美式口語裡的 pretty 放在形容詞前意思是「相當、非常」，不是「漂亮」。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "in a rush",
+      "sentence": "I ordered the wrong charger because I clicked buy in a rush right before the bus arrived.",
+      "sentenceZh": "我訂錯了充電器，因為我在公車快到站前匆匆忙忙按下購買鍵。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m13.mp3",
+      "prompt": "說話者買錯充電器的主要原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "賣家把兩款充電器的商品圖片放反了，導致買家看錯型號"
+        },
+        {
+          "key": "B",
+          "text": "公車上網路訊號太弱，網頁重新整理後自動換成了別的商品"
+        },
+        {
+          "key": "C",
+          "text": "自己在趕時間的匆忙狀態下急著下單，沒有仔細核對規格"
+        },
+        {
+          "key": "D",
+          "text": "原本想買的那款剛好缺貨，所以只好改買另一款替代品"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "clicked buy in a rush 清楚點出「趕時間匆忙下單」才是出錯主因。",
+      "phraseNote": "in a rush（匆忙地、趕時間）",
+      "tip": "注意因果連接詞 because 後面緊跟著真正的原因。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "peace of mind",
+      "sentence": "Once I stopped checking ten extra shops after buying my shoes, I finally got some peace of mind.",
+      "sentenceZh": "自從買完鞋子後不再多逛十家店比價，我終於感到內心平靜多了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m14.mp3",
+      "prompt": "說話者從這次買鞋經驗中體會到什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "買定離手後停止無止盡的比價，反而讓自己更輕鬆安心"
+        },
+        {
+          "key": "B",
+          "text": "買鞋前至少要比較十家以上的店，才不會事後感到後悔"
+        },
+        {
+          "key": "C",
+          "text": "這雙鞋穿起來非常舒適，讓他走路時心情比以前平靜許多"
+        },
+        {
+          "key": "D",
+          "text": "如果不繼續關注特價資訊，很容易錯過更划算的退換貨機會"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "stopped checking ten extra shops 帶來 peace of mind，說明「適時停止反覆比較」讓人更安心。",
+      "phraseNote": "peace of mind（內心平靜、安心）",
+      "tip": "Once 在句首常當連接詞「一旦……、自從……」，引出轉變的關鍵動作。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "worth",
+      "sentence": "Spending thirty seconds to look up a shocking claim is definitely worth the trouble.",
+      "sentenceZh": "花三十秒查證一則驚人的說法，絕對值得這點小麻煩。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m15.mp3",
+      "prompt": "說話者對花時間查證消息的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為三十秒太短，根本不可能查出任何有用的背景資料"
+        },
+        {
+          "key": "B",
+          "text": "覺得每次收到訊息都要上網查證太麻煩，反而浪費時間"
+        },
+        {
+          "key": "C",
+          "text": "認為只有牽涉到金錢交易的消息，才需要特別花時間核實"
+        },
+        {
+          "key": "D",
+          "text": "強調短短幾十秒的查證非常划算，能幫自己避開錯誤資訊"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "definitely worth the trouble（絕對值得費這番工夫）強烈肯定查證的價值。",
+      "phraseNote": "be worth the trouble（值得費這番工夫）",
+      "tip": "別看到 trouble 就誤判成負面立場！worth the trouble 是「值得麻煩一下」的正向肯定。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "considerable",
+      "sentence": "Trying to compare every tiny feature on twenty laptops took up a considerable part of my weekend.",
+      "sentenceZh": "試著比較二十台筆電的每個微小規格，佔去了我週末相當大一部分的時間。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m16.mp3",
+      "prompt": "說話者回顧這個週末時是什麼語氣？",
+      "options": [
+        {
+          "key": "A",
+          "text": "很慶幸自己只花了幾分鐘，就輕鬆挑出規格最棒的筆電"
+        },
+        {
+          "key": "B",
+          "text": "覺得把太多時間耗在細比過多選項上，其實相當費時累人"
+        },
+        {
+          "key": "C",
+          "text": "對於店員沒有主動介紹每台筆電的細節感到非常不滿意"
+        },
+        {
+          "key": "D",
+          "text": "認為二十台筆電的差異非常大，完全不需要花時間做功課"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "every tiny feature on twenty laptops 加 took up a considerable part，帶出過度比較耗費大量時間的無奈。",
+      "phraseNote": "a considerable part of（相當大一部分的……）",
+      "tip": "considerable 是「相當大的、可觀的」，別跟 considerate（體貼的）搞混！"
+    },
+    {
+      "id": "m17",
+      "targetWord": "bitter",
+      "sentence": "Sharing an unverified rumor about a classmate taught Kevin a bitter lesson last term.",
+      "sentenceZh": "上學期轉傳關於同學的未證實謠言，給了凱文一個痛苦的教訓。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m17.mp3",
+      "prompt": "關於凱文上學期的經歷，下列哪一項最符合句意？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他因為及時替同學澄清謠言，獲得了全班的信任與稱讚"
+        },
+        {
+          "key": "B",
+          "text": "他因為輕信並散布未查證的傳聞，付出了令人難受的代價"
+        },
+        {
+          "key": "C",
+          "text": "他在班上不小心喝到很苦的飲料，從此不敢亂拿別人的東西"
+        },
+        {
+          "key": "D",
+          "text": "他上學期學了如何辨識假新聞，並把這堂課推薦給其他同學"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "unverified rumor（未經查證的謠言）加上 taught ... a bitter lesson（痛苦教訓），說明他嘗到了苦果。",
+      "phraseNote": "teach sb a bitter lesson（給某人一個痛苦的教訓）",
+      "tip": "bitter 除了食物「苦的」，在聽力裡更常形容「慘痛的、令人心酸的」經驗。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "step back",
+      "sentence": "Whenever an online post makes you super angry, step back and ask why the creator wants that reaction.",
+      "sentenceZh": "每當一篇網路貼文讓你氣得跳腳時，退一步問問自己：創作者為什麼想要你這麼生氣？",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m18.mp3",
+      "prompt": "說話者建議大家遇到煽動情緒的貼文時應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻轉發給身邊的朋友，讓大家一起評評理並留言抗議"
+        },
+        {
+          "key": "B",
+          "text": "直接封鎖所有討論社會議題的帳號，從此不再看新聞動態"
+        },
+        {
+          "key": "C",
+          "text": "寫一封長信向創作者抗議，要求對方馬上刪除不當的內容"
+        },
+        {
+          "key": "D",
+          "text": "先抽離情緒冷靜思考，想想對方刻意挑起怒火背後的動機"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "step back（退一步冷靜）加上 ask why the creator wants that reaction（思考創作者動機），是典型的媒體識讀提醒。",
+      "phraseNote": "step back（退一步冷靜思考）",
+      "tip": "注意 reaction（反應）與 creator（創作者），這兩個字點出「識破情緒操作」的核心。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "alert",
+      "sentence": "My grandma stays alert now and always calls me before replying to strange bank texts.",
+      "sentenceZh": "我奶奶現在都很警覺，收到奇怪的銀行簡訊時一定會先打電話問我再回覆。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/m19.mp3",
+      "prompt": "這句話說明奶奶現在的習慣有了什麼特色？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她因為怕被詐騙，已經把手機簡訊與網路銀行功能全部關閉"
+        },
+        {
+          "key": "B",
+          "text": "她每次收到銀行的促銷簡訊，都會馬上打電話去銀行確認優惠"
+        },
+        {
+          "key": "C",
+          "text": "她對可疑簡訊提高警覺，養成先向家人求證再動作的好習慣"
+        },
+        {
+          "key": "D",
+          "text": "她習慣立刻回覆銀行簡訊，好讓對方知道自己沒有忘記繳費"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "stays alert（保持警覺）與 always calls me before replying（回覆前先打給我求證），說明她很謹慎。",
+      "phraseNote": "stay alert（保持警覺）",
+      "tip": "留意 before replying 的時間順序：先打電話問，而不是先回覆簡訊！"
+    },
+    {
+      "id": "m20",
+      "targetWord": "think twice",
+      "sentence": "That jacket is half off only for ten minutes, yet I am still going to think twice before paying.",
+      "sentenceZh": "那件外套只限十分鐘打五折，但我付錢之前還是會先三思。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/m20.mp3",
+      "prompt": "面對限時十分鐘的五折優惠，說話者決定怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不會被倒數計時牽著走，付款前仍要冷靜想清楚需不需要"
+        },
+        {
+          "key": "B",
+          "text": "趁這十分鐘還沒結束前趕快結帳，免得之後恢復原價買不到"
+        },
+        {
+          "key": "C",
+          "text": "決定一次買兩件不同顏色的外套，因為五折優惠實在太難得"
+        },
+        {
+          "key": "D",
+          "text": "認為打五折的商品一定有瑕疵，所以直接放棄不打算再考慮"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "only for ten minutes 製造緊迫感，但 yet 轉折後說 still going to think twice（仍會三思），拒絕衝動消費。",
+      "phraseNote": "think twice（三思而行）",
+      "tip": "half off 是「打五折（減一半）」，別誤聽成「只賣一半」；重點在轉折詞 yet 後面的決定！"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you check the source of that crazy storm warning before forwarding it?",
+      "stemZh": "你在轉傳那則誇張的暴風雨警報前，有查證消息來源嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I forgot to bring my umbrella this morning.",
+          "zh": "沒有，我今天早上忘了帶雨傘。",
+          "audio": "sail-listening/audio/G1-L29/r01_a.mp3",
+          "trap": "聯想陷阱：聽到 storm 只想到帶傘，沒回答是否查證來源。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the tomato sauce tasted really fresh.",
+          "zh": "有啊，番茄醬吃起來真的很新鮮。",
+          "audio": "sail-listening/audio/G1-L29/r01_b.mp3",
+          "trap": "近音陷阱：把 source（來源）誤聽成 sauce（醬汁）。"
+        },
+        {
+          "key": "C",
+          "text": "Oops, I didn't—let me verify it right now.",
+          "zh": "哎呀，我沒查——我現在馬上來核實一下。",
+          "audio": "sail-listening/audio/G1-L29/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "It is going to rain heavily near the beach.",
+          "zh": "海邊附近等一下會下大雨。",
+          "audio": "sail-listening/audio/G1-L29/r01_d.mp3",
+          "trap": "答非所問：沒回應 Did you check 的是非問句。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "check the source（查證來源）↔ let me verify it right now（讓我立刻核實）",
+      "explanation": "問句問的是「轉傳前有沒有查證來源」，(C) 坦承沒查並立刻補救最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "How did you narrow down twenty summer camps to just two?",
+      "stemZh": "你是怎麼把二十個夏令營縮小到只剩兩個的？",
+      "stemAudio": "sail-listening/audio/G1-L29/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I cut out every camp that didn't fit my budget.",
+          "zh": "我把所有超出預算的營隊都先刪掉了。",
+          "audio": "sail-listening/audio/G1-L29/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The street outside the camp was quite narrow.",
+          "zh": "營隊外面的那條街道相當狹窄。",
+          "audio": "sail-listening/audio/G1-L29/r02_b.mp3",
+          "trap": "一詞多義陷阱：把 narrow down（縮小選項）誤當成路很窄。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I really enjoyed going to camp last July.",
+          "zh": "對啊，我去年七月去夏令營玩得很開心。",
+          "audio": "sail-listening/audio/G1-L29/r02_c.mp3",
+          "trap": "How 問句不能用 Yes 回答，且時態與語意不合。"
+        },
+        {
+          "key": "D",
+          "text": "Two students signed up for the science club.",
+          "zh": "有兩位學生報名了科學社。",
+          "audio": "sail-listening/audio/G1-L29/r02_d.mp3",
+          "trap": "同字陷阱：只抓到 two 就答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "narrow down（縮小清單）↔ cut out every camp that didn't fit my budget",
+      "explanation": "How 問的是縮小選項的方法，(A) 說明用預算刪去不符合的選項，切中題意。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Wait—is that free tablet giveaway really worth trusting?",
+      "stemZh": "等一下——那個免費送平板的抽獎活動真的值得信任嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think the table in the corner is too big.",
+          "zh": "我覺得角落那張桌子太大了。",
+          "audio": "sail-listening/audio/G1-L29/r03_a.mp3",
+          "trap": "近音陷阱：把 tablet（平板）誤聽成 table（桌子）。"
+        },
+        {
+          "key": "B",
+          "text": "It cost nearly three hundred dollars last year.",
+          "zh": "去年買差不多要三百美元。",
+          "audio": "sail-listening/audio/G1-L29/r03_b.mp3",
+          "trap": "答非所問：題目說的是免費抽獎，沒問原價多少。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can sit next to me during lunch.",
+          "zh": "沒問題，午餐時你可以坐我旁邊。",
+          "audio": "sail-listening/audio/G1-L29/r03_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Honestly, it looks super doubtful to me.",
+          "zh": "老實說，我覺得那看起來非常可疑。",
+          "audio": "sail-listening/audio/G1-L29/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "really worth trusting（真的值得信嗎）↔ looks super doubtful（看起來很可疑）",
+      "explanation": "對方詢問免費抽獎是否可信，(D) 用 doubtful 表達高度懷疑，回應最精準。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Why are you still staring at the snack shelf? Can't pick one?",
+      "stemZh": "你怎麼還盯著零食架看？選不出來嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I put the books back on the top shelf.",
+          "zh": "我把書放回最上面的書架了。",
+          "audio": "sail-listening/audio/G1-L29/r04_a.mp3",
+          "trap": "同字陷阱：聽到 shelf 就聯想到放書。"
+        },
+        {
+          "key": "B",
+          "text": "Yeah, there are too many flavors and my brain froze.",
+          "zh": "對啊，口味太多了，我的腦袋當機了。",
+          "audio": "sail-listening/audio/G1-L29/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Because the ice cream melted in the sun.",
+          "zh": "因為冰淇淋在太陽下融化了。",
+          "audio": "sail-listening/audio/G1-L29/r04_c.mp3",
+          "trap": "聯想陷阱：與選零食無關。"
+        },
+        {
+          "key": "D",
+          "text": "No, I already finished eating my sandwich.",
+          "zh": "沒有，我已經把三明治吃完了。",
+          "audio": "sail-listening/audio/G1-L29/r04_d.mp3",
+          "trap": "答非所問：沒回應為何還盯著零食架。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Can't pick one（選不出來嗎）↔ too many flavors and my brain froze",
+      "explanation": "對方關心是不是選不出來，(B) 承認口味太多導致選擇困難，最貼近日常對話。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Have any official news sites confirmed that school rumor to date?",
+      "stemZh": "到目前為止，有任何官方新聞網站證實那則校園謠言嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, Friday evening works great for our date.",
+          "zh": "好啊，星期五晚上很適合我們約會。",
+          "audio": "sail-listening/audio/G1-L29/r05_a.mp3",
+          "trap": "同字陷阱：把 to date（迄今）誤聽成約會 date。"
+        },
+        {
+          "key": "B",
+          "text": "The new library website opens next Monday.",
+          "zh": "新的圖書館網站下週一啟用。",
+          "audio": "sail-listening/audio/G1-L29/r05_b.mp3",
+          "trap": "部分字詞干擾：只抓到 website，與謠言無關。"
+        },
+        {
+          "key": "C",
+          "text": "I met the school nurse right after class.",
+          "zh": "我下課後剛好遇到校護。",
+          "audio": "sail-listening/audio/G1-L29/r05_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Not a single one, so it is almost certainly fake.",
+          "zh": "半家都沒有，所以那幾乎肯定是假的。",
+          "audio": "sail-listening/audio/G1-L29/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Have any ... confirmed ... to date ↔ Not a single one, so it is almost certainly fake",
+      "explanation": "問句問「迄今是否有官方證實」，(D) 回答「一家都沒有，幾乎確定是假的」完全對應。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Did you read the fine print before signing up for that music app?",
+      "stemZh": "你註冊那個音樂應用程式之前，有看清楚小字細則嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I feel much finer after taking a nap.",
+          "zh": "有啊，小睡一下之後我覺得好多了。",
+          "audio": "sail-listening/audio/G1-L29/r06_a.mp3",
+          "trap": "同字陷阱：把 fine print（細則小字）誤聽成 feel fine。"
+        },
+        {
+          "key": "B",
+          "text": "Good thing I did—it charges a fee after seven days.",
+          "zh": "幸好我有看——它七天後就會開始收費。",
+          "audio": "sail-listening/audio/G1-L29/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The printer in the office ran out of paper.",
+          "zh": "辦公室的印表機沒紙了。",
+          "audio": "sail-listening/audio/G1-L29/r06_c.mp3",
+          "trap": "同字陷阱：聽到 print 就聯想到 printer。"
+        },
+        {
+          "key": "D",
+          "text": "My favorite song is at the top of the playlist.",
+          "zh": "我最喜歡的歌在播放清單第一首。",
+          "audio": "sail-listening/audio/G1-L29/r06_d.mp3",
+          "trap": "答非所問：只抓到 music app。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "read the fine print（看小字條款）↔ Good thing I did—it charges a fee after seven days",
+      "explanation": "fine print 指容易忽略的附註條款，(B) 說「幸好有看，發現七天後會收費」最合理。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Should I keep searching for a perfect backpack, or just pick this sturdy one?",
+      "stemZh": "我該繼續找一個完美的背包，還是乾脆就挑這個耐用的？",
+      "stemAudio": "sail-listening/audio/G1-L29/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Just settle for this one and save yourself two hours.",
+          "zh": "就選這個吧，還能替自己省下兩小時。",
+          "audio": "sail-listening/audio/G1-L29/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "We settled into our new apartment last month.",
+          "zh": "我們上個月才剛安頓好新公寓。",
+          "audio": "sail-listening/audio/G1-L29/r07_b.mp3",
+          "trap": "一詞多義陷阱：把 settle for（接受選擇）誤當成定居安頓。"
+        },
+        {
+          "key": "C",
+          "text": "No, my backpack is too heavy to carry upstairs.",
+          "zh": "不要，我的背包太重了搬不上樓。",
+          "audio": "sail-listening/audio/G1-L29/r07_c.mp3",
+          "trap": "答非所問：沒回應二選一的建議請求。"
+        },
+        {
+          "key": "D",
+          "text": "You should pack two extra shirts for the trip.",
+          "zh": "你這趟旅行應該多帶兩件上衣。",
+          "audio": "sail-listening/audio/G1-L29/r07_d.mp3",
+          "trap": "聯想陷阱：聽到 backpack 只聯想到打包行李。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "just pick this sturdy one ↔ Just settle for this one and save yourself two hours",
+      "explanation": "面對選擇問句（A or B），不能用 Yes/No 回答，(A) 建議「選這個就好省時間」最自然。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why did that edited photo spread so fast in our class chat?",
+      "stemZh": "那張修過的照片為什麼在我們班級群組裡傳得這麼快？",
+      "stemAudio": "sail-listening/audio/G1-L29/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please spread some peanut butter on my toast.",
+          "zh": "請幫我在吐司上塗一點花生醬。",
+          "audio": "sail-listening/audio/G1-L29/r08_a.mp3",
+          "trap": "一詞多義陷阱：把 spread（擴散流傳）誤當成塗抹醬料。"
+        },
+        {
+          "key": "B",
+          "text": "I took a nice group photo after the game.",
+          "zh": "比賽結束後我拍了一張很棒的團體照。",
+          "audio": "sail-listening/audio/G1-L29/r08_b.mp3",
+          "trap": "同字陷阱：只抓到 photo，未回答原因。"
+        },
+        {
+          "key": "C",
+          "text": "Because everyone hit share in a rush without checking.",
+          "zh": "因為大家趕時間沒查證就直接按分享了。",
+          "audio": "sail-listening/audio/G1-L29/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, our class chat has forty-two members.",
+          "zh": "對，我們班群有四十二位成員。",
+          "audio": "sail-listening/audio/G1-L29/r08_d.mp3",
+          "trap": "Why 問句不能用 Yes 回答。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why did ... spread so fast ↔ Because everyone hit share in a rush without checking",
+      "explanation": "Why 問句需要說明傳播飛快的原因，(C) 點出大家匆忙按分享沒查證，最切題。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Don't you think we should wait for Mia's side before blaming her?",
+      "stemZh": "你不覺得在責怪 Mia 之前，應該先聽聽她的說法嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Totally—we shouldn't leap to conclusions from one text.",
+          "zh": "完全同意——我們不該只憑一則訊息就倉促下結論。",
+          "audio": "sail-listening/audio/G1-L29/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "She waited by the side door for twenty minutes.",
+          "zh": "她在側門旁邊等了二十分鐘。",
+          "audio": "sail-listening/audio/G1-L29/r09_b.mp3",
+          "trap": "同字陷阱：把 Mia's side（她的說法）誤聽成側門 side door。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, Mia won first place in the long jump.",
+          "zh": "是的，Mia 在跳遠比賽拿到第一名。",
+          "audio": "sail-listening/audio/G1-L29/r09_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I already sent the homework to her yesterday.",
+          "zh": "我昨天就已經把作業傳給她了。",
+          "audio": "sail-listening/audio/G1-L29/r09_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "wait for Mia's side before blaming ↔ shouldn't leap to conclusions from one text",
+      "explanation": "對方提議先聽當事人說法再下判斷，(A) 贊同不該草率下結論，呼應最自然。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "What helped you stop feeling stressed about buying a new phone?",
+      "stemZh": "是什麼幫助你不再為了買新手機而感到焦慮？",
+      "stemAudio": "sail-listening/audio/G1-L29/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My phone battery died right before dinner.",
+          "zh": "我的手機電量在晚餐前剛好沒電了。",
+          "audio": "sail-listening/audio/G1-L29/r10_a.mp3",
+          "trap": "答非所問：沒回應是什麼減輕了焦慮。"
+        },
+        {
+          "key": "B",
+          "text": "I usually buy snacks near the train station.",
+          "zh": "我通常在火車站附近買零食。",
+          "audio": "sail-listening/audio/G1-L29/r10_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the new camera takes really clear pictures.",
+          "zh": "對，新相機拍出來的照片真的很清楚。",
+          "audio": "sail-listening/audio/G1-L29/r10_c.mp3",
+          "trap": "What 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "Stopping my endless price checks gave me real peace of mind.",
+          "zh": "停止無止盡的比價後，我才真正感到安心。",
+          "audio": "sail-listening/audio/G1-L29/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "stop feeling stressed ↔ gave me real peace of mind",
+      "explanation": "問句問減輕挑手機壓力的關鍵，(D) 說停止無止盡比價帶來安心感，完美呼應。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Are you really going to buy those sneakers just because the timer ends in five minutes?",
+      "stemZh": "你真的只因為倒數計時剩五分鐘，就要買下那雙球鞋嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The PE teacher timed our run with a stopwatch.",
+          "zh": "體育老師用碼錶計時我們跑步。",
+          "audio": "sail-listening/audio/G1-L29/r11_a.mp3",
+          "trap": "同字陷阱：把限時倒數 timer 聯想到跑步計時。"
+        },
+        {
+          "key": "B",
+          "text": "My shoes got wet when I walked home.",
+          "zh": "我走路回家時鞋子淋濕了。",
+          "audio": "sail-listening/audio/G1-L29/r11_b.mp3",
+          "trap": "聯想陷阱：只抓到 sneakers。"
+        },
+        {
+          "key": "C",
+          "text": "You're right—I'd better step back and think twice.",
+          "zh": "你說得對——我最好退一步再三思一下。",
+          "audio": "sail-listening/audio/G1-L29/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Five minutes is enough to boil a cup of noodles.",
+          "zh": "五分鐘夠泡一杯泡麵了。",
+          "audio": "sail-listening/audio/G1-L29/r11_d.mp3",
+          "trap": "答非所問：只抓到 five minutes。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Are you really going to buy ... just because ↔ I'd better step back and think twice",
+      "explanation": "對方提醒別被倒數計時沖昏頭，(C) 認同並決定退一步三思，最符合語境。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "This post makes a bold claim, yet it gives neither a date nor an author. What do you think?",
+      "stemZh": "這篇貼文說得很誇張，卻既沒日期也沒作者。你怎麼看？",
+      "stemAudio": "sail-listening/audio/G1-L29/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think both authors wrote wonderful novels.",
+          "zh": "我覺得兩位作者都寫了很棒的小說。",
+          "audio": "sail-listening/audio/G1-L29/r12_a.mp3",
+          "trap": "相反理解：題目說連一個作者都沒寫，此選項誤聽。"
+        },
+        {
+          "key": "B",
+          "text": "If basic facts are missing, I wouldn't trust it at all.",
+          "zh": "連基本資訊都缺的話，我一點也不會相信它。",
+          "audio": "sail-listening/audio/G1-L29/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Let's meet at the bookstore at two o'clock.",
+          "zh": "我們兩點在書店見面吧。",
+          "audio": "sail-listening/audio/G1-L29/r12_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I posted my vacation photos last night.",
+          "zh": "對，我昨晚發了我的渡假照片。",
+          "audio": "sail-listening/audio/G1-L29/r12_d.mp3",
+          "trap": "What do you think 不能用 Yes 回答。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "neither a date nor an author ↔ basic facts are missing, I wouldn't trust it",
+      "explanation": "對方詢問對缺少日期與作者貼文的看法，(B) 回應「缺基本資訊就不該信」，邏輯最清楚。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Do you prefer reading online reviews or asking friends before you buy something?",
+      "stemZh": "你買東西前比較喜歡看網路評價，還是問朋友的意見？",
+      "stemAudio": "sail-listening/audio/G1-L29/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a great notebook yesterday.",
+          "zh": "是的，我昨天買了一本很棒的筆記本。",
+          "audio": "sail-listening/audio/G1-L29/r13_a.mp3",
+          "trap": "選擇問句（A or B）不能用 Yes 回答。"
+        },
+        {
+          "key": "B",
+          "text": "I check reviews, yet on the other hand, I trust close friends more.",
+          "zh": "我會看評價，但另一方面，我更信任熟識的朋友。",
+          "audio": "sail-listening/audio/G1-L29/r13_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Please hand me the review sheet on your desk.",
+          "zh": "請把你桌上的複習卷遞給我。",
+          "audio": "sail-listening/audio/G1-L29/r13_c.mp3",
+          "trap": "同字陷阱：把 reviews（評價）與 hand 誤連成遞考卷。"
+        },
+        {
+          "key": "D",
+          "text": "My friends are waiting outside the movie theater.",
+          "zh": "我的朋友們正在電影院外面等。",
+          "audio": "sail-listening/audio/G1-L29/r13_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "prefer reading online reviews or asking friends ↔ check reviews ... trust close friends more",
+      "explanation": "二選一偏好題，(B) 兼顧兩者並明確指出更信任朋友，回應自然又有層次。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Why is Kevin suddenly so careful about every link he clicks?",
+      "stemZh": "凱文怎麼突然對自己點的每一個連結都這麼小心？",
+      "stemAudio": "sail-listening/audio/G1-L29/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He prefers wearing plain blue shirts to school.",
+          "zh": "他比較喜歡穿素色藍襯衫上學。",
+          "audio": "sail-listening/audio/G1-L29/r14_a.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "B",
+          "text": "Click the green icon to save your homework.",
+          "zh": "點一下綠色圖示就能儲存作業。",
+          "audio": "sail-listening/audio/G1-L29/r14_b.mp3",
+          "trap": "同字陷阱：聽到 click 就教人怎麼操作電腦。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, he studies very carefully before exams.",
+          "zh": "是的，他考試前念書非常仔細。",
+          "audio": "sail-listening/audio/G1-L29/r14_c.mp3",
+          "trap": "Why 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "Falling for a fake prize last month taught him a bitter lesson.",
+          "zh": "上個月掉進假獎品陷阱給了他一個痛苦的教訓。",
+          "audio": "sail-listening/audio/G1-L29/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "suddenly so careful about every link ↔ Falling for a fake prize ... taught him a bitter lesson",
+      "explanation": "Why 問句要求解釋行為改變的原因，(D) 提到上月受騙的慘痛教訓，因果最吻合。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Do you think the three-second pause habit actually works for students?",
+      "stemZh": "你覺得先停三秒的習慣對學生真的有用嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—it's super simple and well worth a try.",
+          "zh": "絕對有用——它非常簡單，很值得一試。",
+          "audio": "sail-listening/audio/G1-L29/r15_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I only have three seconds left to catch the bus.",
+          "zh": "不行，我只剩三秒鐘可以趕公車。",
+          "audio": "sail-listening/audio/G1-L29/r15_b.mp3",
+          "trap": "同字陷阱：只抓到 three seconds 誤當成趕公車。"
+        },
+        {
+          "key": "C",
+          "text": "She paused the video to take notes on the board.",
+          "zh": "她暫停影片抄黑板上的筆記。",
+          "audio": "sail-listening/audio/G1-L29/r15_c.mp3",
+          "trap": "同字陷阱：聽到 pause 只聯想到暫停影片。"
+        },
+        {
+          "key": "D",
+          "text": "Students have to wear their uniforms on Mondays.",
+          "zh": "學生星期一必須穿制服。",
+          "audio": "sail-listening/audio/G1-L29/r15_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "actually works（真的有效嗎）↔ Definitely—it's super simple and well worth a try",
+      "explanation": "詢問這個習慣是否有效，(A) 正面肯定並表示簡單值得一試，最切合題意。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why did that short comment start such a fierce argument in the group?",
+      "stemZh": "那則短短的留言怎麼會在群組裡引發這麼激烈的爭吵？",
+      "stemAudio": "sail-listening/audio/G1-L29/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The wild lion looked fierce behind the glass.",
+          "zh": "玻璃後面的野生獅子看起來很兇猛。",
+          "audio": "sail-listening/audio/G1-L29/r16_a.mp3",
+          "trap": "一詞多義陷阱：把 fierce argument（激烈爭論）誤當成兇猛野獸。"
+        },
+        {
+          "key": "B",
+          "text": "I agree with your short presentation completely.",
+          "zh": "我完全同意你簡短的報告內容。",
+          "audio": "sail-listening/audio/G1-L29/r16_b.mp3",
+          "trap": "近音陷阱：把 argument（爭論）誤聽成 agree（同意）。"
+        },
+        {
+          "key": "C",
+          "text": "People misread the joke and reacted way too fast.",
+          "zh": "大家誤解了那個玩笑，而且反應太快太衝動了。",
+          "audio": "sail-listening/audio/G1-L29/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "We will meet in a small group after lunch.",
+          "zh": "我們午餐後會以小組方式碰面。",
+          "audio": "sail-listening/audio/G1-L29/r16_d.mp3",
+          "trap": "同字陷阱：只抓到 group。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why did ... start such a fierce argument ↔ People misread the joke and reacted way too fast",
+      "explanation": "問句問爭論爆發的原因，(C) 說明大家誤解又反應過快，合理回應 Why。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Could you help me pick a blouse? I've looked at forty styles and feel totally lost.",
+      "stemZh": "你能幫我挑一件上衣嗎？我已經看了四十種款式，完全不知道怎麼選。",
+      "stemAudio": "sail-listening/audio/G1-L29/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I lost my student ID card near the gym.",
+          "zh": "我在體育館附近弄丟了學生證。",
+          "audio": "sail-listening/audio/G1-L29/r17_a.mp3",
+          "trap": "一詞多義陷阱：把 feel lost（不知所措）誤當成弄丟東西。"
+        },
+        {
+          "key": "B",
+          "text": "Forty students signed up for the art contest.",
+          "zh": "四十位學生報名了美術比賽。",
+          "audio": "sail-listening/audio/G1-L29/r17_b.mp3",
+          "trap": "同字陷阱：只抓到 forty。"
+        },
+        {
+          "key": "C",
+          "text": "The store closes at nine every Sunday night.",
+          "zh": "這家店每個週日晚上九點打烊。",
+          "audio": "sail-listening/audio/G1-L29/r17_c.mp3",
+          "trap": "答非所問：沒回應幫忙挑選的請求。"
+        },
+        {
+          "key": "D",
+          "text": "Sure—let's pick two colors you like and skip the rest.",
+          "zh": "沒問題——我們先挑兩個你喜歡的顏色，其他都略過。",
+          "audio": "sail-listening/audio/G1-L29/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "help me pick ... feel totally lost ↔ Sure—let's pick two colors you like and skip the rest",
+      "explanation": "面對請求幫忙解決選擇困難，(D) 爽快答應並提出縮小範圍的方法，最體貼自然。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Did you notice the news report only applies to one southern region?",
+      "stemZh": "你有注意到這則新聞報導只適用於南部某個地區嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oh, really? I almost worried about our town for nothing.",
+          "zh": "喔，真的嗎？我差點白白替我們鎮上擔心了。",
+          "audio": "sail-listening/audio/G1-L29/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, there is a good reason why she arrived late.",
+          "zh": "對啊，她遲到是有正當理由的。",
+          "audio": "sail-listening/audio/G1-L29/r18_b.mp3",
+          "trap": "近音陷阱：把 region（地區）誤聽成 reason（理由）。"
+        },
+        {
+          "key": "C",
+          "text": "I need to apply for a new library card soon.",
+          "zh": "我很快得申請一張新的借書證。",
+          "audio": "sail-listening/audio/G1-L29/r18_c.mp3",
+          "trap": "一詞多義陷阱：把 apply to（適用於）誤當成 apply for（申請）。"
+        },
+        {
+          "key": "D",
+          "text": "The reporter stood outside the train station.",
+          "zh": "記者站在火車站外面。",
+          "audio": "sail-listening/audio/G1-L29/r18_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "only applies to one southern region ↔ I almost worried about our town for nothing",
+      "explanation": "對方提醒報導只適用南部特定地區，(A) 恍然大悟「差點白擔心自己住的地方」，語境最連貫。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Why didn't you buy the cheaper headphones right away?",
+      "stemZh": "你當時怎麼沒有立刻買下那副比較便宜的耳機？",
+      "stemAudio": "sail-listening/audio/G1-L29/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I always listen to English podcasts on the bus.",
+          "zh": "我搭公車時總是聽英文播客。",
+          "audio": "sail-listening/audio/G1-L29/r19_a.mp3",
+          "trap": "聯想陷阱：聽到 headphones 就談聽音檔。"
+        },
+        {
+          "key": "B",
+          "text": "I wanted to give it some thought and compare durability first.",
+          "zh": "我想先好好想想，並且先比較一下耐用度。",
+          "audio": "sail-listening/audio/G1-L29/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the sound quality is really loud.",
+          "zh": "是的，音質非常大聲。",
+          "audio": "sail-listening/audio/G1-L29/r19_c.mp3",
+          "trap": "Why 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "Go straight and turn right at the next corner.",
+          "zh": "直走然後在下個路口右轉。",
+          "audio": "sail-listening/audio/G1-L29/r19_d.mp3",
+          "trap": "同字陷阱：把 right away（立刻）誤聽成 turn right（右轉）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why didn't you buy ... right away ↔ wanted to give it some thought and compare durability first",
+      "explanation": "問句問為何沒立刻下單，(B) 說想先冷靜思考並比較耐用度，完全切題。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "My grandma keeps getting scary text messages asking her to click a link. Any advice?",
+      "stemZh": "我奶奶一直收到嚇人的簡訊要她點連結。你有什麼建議嗎？",
+      "stemAudio": "sail-listening/audio/G1-L29/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I sent my grandma a birthday card last week.",
+          "zh": "對啊，我上週寄了一張生日卡給奶奶。",
+          "audio": "sail-listening/audio/G1-L29/r20_a.mp3",
+          "trap": "答非所問：沒針對詐騙簡訊給建議。"
+        },
+        {
+          "key": "B",
+          "text": "That movie was way too scary to watch alone.",
+          "zh": "那部電影太嚇人了，不敢一個人看。",
+          "audio": "sail-listening/audio/G1-L29/r20_b.mp3",
+          "trap": "同字陷阱：聽到 scary 只聯想到恐怖片。"
+        },
+        {
+          "key": "C",
+          "text": "Tell her to stay alert and call you before clicking anything.",
+          "zh": "告訴她保持警覺，點任何東西前都先打電話問你。",
+          "audio": "sail-listening/audio/G1-L29/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "You can link your calendar to your school email.",
+          "zh": "你可以把行事曆連結到學校信箱。",
+          "audio": "sail-listening/audio/G1-L29/r20_d.mp3",
+          "trap": "一詞多義陷阱：把點擊連結誤當成綁定帳號。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "scary text messages asking her to click ... Any advice ↔ stay alert and call you before clicking",
+      "explanation": "對方尋求防詐建議，(C) 建議提醒奶奶保持警覺並先致電求證，最實用中肯。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Take a quiet breath before you press the send key.",
+      "zh": "按下傳送鍵之前，先安靜地深呼吸一口氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd01.mp3",
+      "hint": "注意句首的「深呼吸」搭配，以及句尾的「傳送鍵」。",
+      "phraseNote": "press the send key（按下傳送鍵）",
+      "tip": "quiet 有兩個音節 /ˈkwaɪət/，名詞 breath 是短母音 /brɛθ/。"
+    },
+    {
+      "id": "fd02",
+      "text": "Always check the original source when a headline shocks you.",
+      "zh": "當新聞標題讓你震驚時，一定要查證原始來源。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd02.mp3",
+      "hint": "聽清楚「原始來源」兩個字，以及句尾第三人稱單數動詞變化。",
+      "phraseNote": "check the original source（查證原始來源）",
+      "tip": "注意 source 拼法是 s-o-u-r-c-e，shocks 結尾的 -s 在 you 前要聽仔細。"
+    },
+    {
+      "id": "fd03",
+      "text": "Too many choices can make a tired shopper freeze quickly.",
+      "zh": "太多選擇會讓疲憊的顧客很快就僵住不知所措。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd03.mp3",
+      "hint": "注意主詞複數 choices 與句尾表示「僵住」的動詞。",
+      "phraseNote": "make someone freeze（讓某人僵住）",
+      "tip": "tired 有兩個音節 /ˈtaɪərd/，freeze 結尾是 ze 而非 se。"
+    },
+    {
+      "id": "fd04",
+      "text": "Set a clear budget to narrow down your gift list.",
+      "zh": "訂下明確的預算，來縮小你的禮物清單範圍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd04.mp3",
+      "hint": "留意片語動詞「縮小範圍」的兩個字，以及句尾的名詞組合。",
+      "phraseNote": "narrow down（縮小範圍）",
+      "tip": "budget 裡的 d 不發音，唸 /ˈbʌdʒɪt/；narrow 是雙 r。"
+    },
+    {
+      "id": "fd05",
+      "text": "False rumors about free prizes often spread like wildfire online.",
+      "zh": "關於免費獎品的假謠言常在網路上迅速傳開。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd05.mp3",
+      "hint": "聽清楚形容「傳播極快」的三字慣用語，並注意複數名詞。",
+      "phraseNote": "spread like wildfire（迅速傳開）",
+      "tip": "wildfire 是單一複合字不空格；rumors 與 prizes 都有複數尾音。"
+    },
+    {
+      "id": "fd06",
+      "text": "I feel doubtful whenever an ad promises an instant result.",
+      "zh": "每當廣告保證立刻見效時，我就覺得很可疑。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd06.mp3",
+      "hint": "注意形容詞「可疑的」拼法，以及第三人稱單數動詞。",
+      "phraseNote": "feel doubtful（感到懷疑）",
+      "tip": "doubtful 中間有不發音的 b；an instant result 之間有連音。"
+    },
+    {
+      "id": "fd07",
+      "text": "Read the fine print carefully before you pay any fee.",
+      "zh": "付任何費用之前，先仔細閱讀小字細則。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd07.mp3",
+      "hint": "留意「細則小字」的固定搭配，以及句尾的「費用」。",
+      "phraseNote": "read the fine print（閱讀小字細則）",
+      "tip": "carefully 有雙 l；fine print 連唸時兩字都清晰有力。"
+    },
+    {
+      "id": "fd08",
+      "text": "Please do not leap to conclusions from one short clip.",
+      "zh": "請別只憑一段短片就倉促下結論。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd08.mp3",
+      "hint": "聽出「倉促下結論」的三字片語，留意名詞是否加複數。",
+      "phraseNote": "leap to conclusions（倉促下結論）",
+      "tip": "conclusions 這裡用複數形，結尾有 /z/ 音，clip 是短母音 /ɪ/。"
+    },
+    {
+      "id": "fd09",
+      "text": "The strange message gave neither a date nor a creator.",
+      "zh": "那則奇怪的訊息既沒寫日期，也沒有創作者。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd09.mp3",
+      "hint": "注意成對連接詞「既不……也不……」，別漏掉冠詞 a。",
+      "phraseNote": "neither ... nor ...（既不……也不……）",
+      "tip": "neither 可唸 /ˈniːðər/ 或 /ˈnaɪðər/，搭配的是 nor 不是 or。"
+    },
+    {
+      "id": "fd10",
+      "text": "Stopping endless price checks finally brought me peace of mind.",
+      "zh": "停止無止盡的比價終於帶給我內心的平靜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd10.mp3",
+      "hint": "注意動名詞主詞 Stopping，以及句尾三字片語「安心」。",
+      "phraseNote": "peace of mind（內心平靜、安心）",
+      "tip": "brought 是 bring 的過去式，拼成 b-r-o-u-g-h-t；peace 別拼成 piece。"
+    },
+    {
+      "id": "fd11",
+      "text": "To date, no official report has confirmed that wild claim.",
+      "zh": "到目前為止，沒有任何官方報告證實那個荒誕的說法。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd11.mp3",
+      "hint": "留意句首兩字時間片語「迄今」，以及現在完成式動詞。",
+      "phraseNote": "to date（到目前為止）",
+      "tip": "official 有雙 f，confirmed 過去分詞結尾有 -ed，唸 /d/。"
+    },
+    {
+      "id": "fd12",
+      "text": "People often make careless clicks when reading in a rush.",
+      "zh": "人們趕時間瀏覽時，常常會不小心亂點連結。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd12.mp3",
+      "hint": "注意句尾三字片語「匆忙地」，以及「粗心的點擊」。",
+      "phraseNote": "in a rush（匆忙地）",
+      "tip": "careless 的 -less 表否定，clicks 複數尾音 /s/ 很短促。"
+    },
+    {
+      "id": "fd13",
+      "text": "Step back and breathe whenever a post makes you angry.",
+      "zh": "每當一篇貼文讓你生氣時，退一步深呼吸。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd13.mp3",
+      "hint": "聽清楚句首兩個動詞，留意動詞「呼吸」結尾的字母。",
+      "phraseNote": "step back（退一步冷靜）",
+      "tip": "動詞 breathe 結尾有 e 唸長音 /iː/，與名詞 breath 區別開來。"
+    },
+    {
+      "id": "fd14",
+      "text": "It is healthy to settle for a good enough raincoat.",
+      "zh": "接受一件夠好用的雨衣其實是很健康的想法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd14.mp3",
+      "hint": "注意片語動詞「退而求其次」，以及句尾的複合名詞。",
+      "phraseNote": "settle for（退而求其次）",
+      "tip": "enough 結尾 gh 發 /f/ 音；settle 有雙 t，raincoat 是一個字。"
+    },
+    {
+      "id": "fd15",
+      "text": "Think twice before trusting any screenshot sent past midnight.",
+      "zh": "信任任何午夜過後傳來的截圖前，務必三思。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd15.mp3",
+      "hint": "聽出句首「三思」片語，以及「截圖」和「午夜」兩個複合字。",
+      "phraseNote": "think twice（三思）",
+      "tip": "before 後面接動名詞 trusting；screenshot 與 midnight 都不加空格。"
+    },
+    {
+      "id": "fd16",
+      "text": "That bitter lesson taught him to stay alert online daily.",
+      "zh": "那個痛苦的教訓讓他學會每天上網都保持警覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd16.mp3",
+      "hint": "注意過去式不規則動詞 taught，以及「保持警覺」的搭配。",
+      "phraseNote": "stay alert（保持警覺）",
+      "tip": "bitter 有雙 t，taught 是 teach 的過去式，別寫成 thought。"
+    },
+    {
+      "id": "fd17",
+      "text": "Online reviews help, yet on the other hand, some lie.",
+      "zh": "網路評價有幫助，但另一方面，有些評論會說謊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd17.mp3",
+      "hint": "留意轉折片語「另一方面」四個字，以及中間的逗號節奏。",
+      "phraseNote": "on the other hand（另一方面）",
+      "tip": "on the other hand 連音快速，the 在母音開頭的 other 前唸 /ðiː/。"
+    },
+    {
+      "id": "fd18",
+      "text": "Good choices require calm thinking rather than a quick reaction.",
+      "zh": "好的選擇需要冷靜思考，而不是一時的衝動反應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd18.mp3",
+      "hint": "注意動詞 require 與片語 rather than（而不是）。",
+      "phraseNote": "require calm thinking（需要冷靜思考）",
+      "tip": "calm 裡的 l 不發音，唸 /kɑːm/；reaction 重音在第二音節。"
+    },
+    {
+      "id": "fd19",
+      "text": "Leo compared two trusted reports and thus spotted the fake.",
+      "zh": "里歐比對了兩篇可信報導，因此識破了那則假消息。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L29/fd19.mp3",
+      "hint": "聽清楚連接副詞 thus，以及兩個規則過去式動詞。",
+      "phraseNote": "and thus spotted（因此識破了）",
+      "tip": "compared 尾音唸 /d/，spotted 因為 t 結尾所以多一個音節唸 /ɪd/。"
+    },
+    {
+      "id": "fd20",
+      "text": "This simple three-second rule is definitely worth a try today.",
+      "zh": "這個簡單的三秒規則今天絕對值得一試。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L29/fd20.mp3",
+      "hint": "留意副詞 definitely 的拼字，以及「值得一試」的片語。",
+      "phraseNote": "be worth a try（值得一試）",
+      "tip": "definitely 容易拼錯成 -ately，記住中間是 finite（de-fi-nite-ly）。"
+    }
+  ]
+}

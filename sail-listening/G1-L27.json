@@ -1,0 +1,3094 @@
+{
+  "id": "G1-L27",
+  "num": 27,
+  "label": "第 27 回：文字訊息與溝通語氣",
+  "enTitle": "Lost in Text: Tone and Listening in Digital Messages",
+  "relatedReading": "對應高一閱讀第 27 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "message",
+      "type": "word",
+      "pos": "n.",
+      "zh": "訊息；留言",
+      "colloc": "leave a message（留訊息）",
+      "ex": "I sent a quick message to confirm our study time.",
+      "exZh": "我傳了一則簡短訊息來確認我們的讀書時間。",
+      "audioW": "sail-listening/audio/G1-L27/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "silence",
+      "type": "word",
+      "pos": "n.",
+      "zh": "沉默；安靜",
+      "colloc": "awkward silence（尷尬的沉默）",
+      "ex": "A long silence on the phone made me feel nervous.",
+      "exZh": "電話那頭長久的沉默讓我感到緊張。",
+      "audioW": "sail-listening/audio/G1-L27/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "assume",
+      "type": "word",
+      "pos": "v.",
+      "zh": "假設；以為",
+      "colloc": "assume the worst（往最壞處想）",
+      "ex": "Do not assume your friend is angry just from one text.",
+      "exZh": "別光憑一則簡訊就以為你的朋友在生氣。",
+      "audioW": "sail-listening/audio/G1-L27/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "rude",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "粗魯的；無禮的",
+      "colloc": "sound rude（聽起來無禮）",
+      "ex": "A very short answer can sometimes sound rude in writing.",
+      "exZh": "過於簡短的回答在文字裡有時聽起來很無禮。",
+      "audioW": "sail-listening/audio/G1-L27/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "dishonest",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不誠實的；虛偽的",
+      "colloc": "feel dishonest（覺得不誠實）",
+      "ex": "Hiding the real reason for canceling felt dishonest to Mia.",
+      "exZh": "隱瞞取消約會的真正原因讓 Mia 覺得不誠實。",
+      "audioW": "sail-listening/audio/G1-L27/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "communicate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "溝通；交流",
+      "colloc": "communicate clearly（清楚溝通）",
+      "ex": "Good teammates communicate clearly before a big group presentation.",
+      "exZh": "好隊友在重要團體報告前都會清楚溝通。",
+      "audioW": "sail-listening/audio/G1-L27/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "chat",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "閒聊；聊天",
+      "colloc": "have a quick chat（簡短聊一下）",
+      "ex": "Let us have a quick chat after class about the trip.",
+      "exZh": "我們下課後簡短聊一下旅行的事吧。",
+      "audioW": "sail-listening/audio/G1-L27/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "plain",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "簡樸的；直白的；清楚的",
+      "colloc": "plain text（純文字）",
+      "ex": "Plain words on a screen cannot show a warm smile.",
+      "exZh": "螢幕上的純文字無法呈現溫暖的微笑。",
+      "audioW": "sail-listening/audio/G1-L27/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "text",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "文字；傳簡訊",
+      "colloc": "text someone back（回傳訊息給某人）",
+      "ex": "Please text me back once you arrive safely at home.",
+      "exZh": "你安全到家後請回傳訊息給我。",
+      "audioW": "sail-listening/audio/G1-L27/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "confuse",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使困惑；混淆",
+      "colloc": "confuse the reader（讓讀者困惑）",
+      "ex": "Missing punctuation can easily confuse the person reading your note.",
+      "exZh": "漏掉標點符號很容易讓讀便條的人感到困惑。",
+      "audioW": "sail-listening/audio/G1-L27/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "upset",
+      "type": "word",
+      "pos": "adj./v.",
+      "zh": "難過的；心煩的",
+      "colloc": "get upset over（為了……難過）",
+      "ex": "Leo got upset when nobody answered his group message.",
+      "exZh": "沒人回覆他的群組訊息時，Leo 感到很難過。",
+      "audioW": "sail-listening/audio/G1-L27/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "obvious",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "明顯的；顯而易見的",
+      "colloc": "an obvious joke（明顯的玩笑）",
+      "ex": "What sounds like an obvious joke aloud may fail online.",
+      "exZh": "說出口很明顯是玩笑的話，在網路上可能會失效。",
+      "audioW": "sail-listening/audio/G1-L27/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "speaker",
+      "type": "word",
+      "pos": "n.",
+      "zh": "說話者；演講者；喇叭",
+      "colloc": "the speaker's tone（說話者的語氣）",
+      "ex": "You can usually tell the speaker's feelings from their voice.",
+      "exZh": "你通常可以從聲音聽出說話者的感受。",
+      "audioW": "sail-listening/audio/G1-L27/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "soft",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "溫和的；輕柔的",
+      "colloc": "a soft voice（溫和的聲音）",
+      "ex": "She used a soft voice to calm her worried classmate.",
+      "exZh": "她用溫和的聲音安撫焦慮的同學。",
+      "audioW": "sail-listening/audio/G1-L27/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "clue",
+      "type": "word",
+      "pos": "n.",
+      "zh": "線索；提示",
+      "colloc": "a helpful clue（有用的線索）",
+      "ex": "Facial expressions give listeners an important clue during conversations.",
+      "exZh": "臉部表情在對話中能給聽者重要的線索。",
+      "audioW": "sail-listening/audio/G1-L27/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "mood",
+      "type": "word",
+      "pos": "n.",
+      "zh": "心情；情緒",
+      "colloc": "match someone's mood（符合某人的心情）",
+      "ex": "A friendly sticker can lighten the mood in a chat.",
+      "exZh": "友善的貼圖能讓聊天室裡的氣氛輕鬆起來。",
+      "audioW": "sail-listening/audio/G1-L27/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "alert",
+      "type": "word",
+      "pos": "n./v./adj.",
+      "zh": "通知；提醒；警覺的",
+      "colloc": "a phone alert（手機通知）",
+      "ex": "I turned off phone alerts while reviewing for my quiz.",
+      "exZh": "我複習小考時關掉了手機通知。",
+      "audioW": "sail-listening/audio/G1-L27/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "suppose",
+      "type": "word",
+      "pos": "v.",
+      "zh": "猜想；假定",
+      "colloc": "I suppose so（我想大概是吧）",
+      "ex": "I suppose Ben forgot to charge his phone this morning.",
+      "exZh": "我猜 Ben 今天早上忘了幫手機充電。",
+      "audioW": "sail-listening/audio/G1-L27/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "silent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "沉默的；靜音的",
+      "colloc": "keep silent（保持沉默）",
+      "ex": "The classroom fell silent when the teacher opened the exam.",
+      "exZh": "老師翻開考卷時，教室瞬間安靜下來。",
+      "audioW": "sail-listening/audio/G1-L27/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "simply",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "只不過；簡單地",
+      "colloc": "simply busy（只是在忙）",
+      "ex": "Maybe she is not mad and is simply busy studying.",
+      "exZh": "也許她不是在生氣，只是在忙著唸書。",
+      "audioW": "sail-listening/audio/G1-L27/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "tiny",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極小的；微小的",
+      "colloc": "a tiny detail（微小的細節）",
+      "ex": "Even a tiny period at the end can change tone.",
+      "exZh": "就連句尾一個小小的句點都能改變語氣。",
+      "audioW": "sail-listening/audio/G1-L27/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "shadow",
+      "type": "word",
+      "pos": "n.",
+      "zh": "陰影；影子",
+      "colloc": "in the shadow of（在……的陰影下）",
+      "ex": "Unspoken doubts left a dark shadow between the two friends.",
+      "exZh": "沒說出口的懷疑在兩位朋友之間留下了陰影。",
+      "audioW": "sail-listening/audio/G1-L27/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "instead",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "反而；取而代之",
+      "colloc": "call instead（改用打電話）",
+      "ex": "Do not keep guessing; call your partner to ask instead.",
+      "exZh": "別一直猜測，改打電話問你的組員吧。",
+      "audioW": "sail-listening/audio/G1-L27/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "teens",
+      "type": "word",
+      "pos": "n.",
+      "zh": "青少年；十幾歲",
+      "colloc": "modern teens（現代青少年）",
+      "ex": "Many teens prefer sending quick texts over making voice calls.",
+      "exZh": "許多青少年偏愛傳簡短訊息勝過打語音電話。",
+      "audioW": "sail-listening/audio/G1-L27/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "dare",
+      "type": "word",
+      "pos": "v.",
+      "zh": "敢；膽敢",
+      "colloc": "dare to ask（敢於發問）",
+      "ex": "He did not dare to send another message right away.",
+      "exZh": "他不敢馬上再傳另一則訊息過去。",
+      "audioW": "sail-listening/audio/G1-L27/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "mention",
+      "type": "word",
+      "pos": "v.",
+      "zh": "提到；提及",
+      "colloc": "mention a problem（提到一個問題）",
+      "ex": "Did Chloe mention why she left the group chat early?",
+      "exZh": "Chloe 有提到她為什麼提早離開群組聊天室嗎？",
+      "audioW": "sail-listening/audio/G1-L27/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "reply",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "回覆；回答",
+      "colloc": "a polite reply（禮貌的回覆）",
+      "ex": "Waiting hours for a reply made Kevin check his screen.",
+      "exZh": "等了好幾個小時還沒收到回覆，讓 Kevin 頻頻看螢幕。",
+      "audioW": "sail-listening/audio/G1-L27/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "rather",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "相當；寧願",
+      "colloc": "would rather talk（寧願直接講）",
+      "ex": "I would rather talk in person than argue through texts.",
+      "exZh": "我寧願當面談，也不要透過文字訊息吵架。",
+      "audioW": "sail-listening/audio/G1-L27/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "receive",
+      "type": "word",
+      "pos": "v.",
+      "zh": "收到；接收",
+      "colloc": "receive a text（收到訊息）",
+      "ex": "Did you receive the updated schedule I sent last night?",
+      "exZh": "你有收到我昨晚傳的最新版時間表嗎？",
+      "audioW": "sail-listening/audio/G1-L27/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "digital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "數位的；電子的",
+      "colloc": "digital communication（數位溝通）",
+      "ex": "Digital messages save time, yet they often hide real emotions.",
+      "exZh": "數位訊息很省時，但往往隱藏了真實的情緒。",
+      "audioW": "sail-listening/audio/G1-L27/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "require",
+      "type": "word",
+      "pos": "v.",
+      "zh": "需要；要求",
+      "colloc": "require patience（需要耐心）",
+      "ex": "Solving a serious misunderstanding requires patience and careful listening.",
+      "exZh": "解決嚴重的誤會需要耐心與仔細傾聽。",
+      "audioW": "sail-listening/audio/G1-L27/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "respond",
+      "type": "word",
+      "pos": "v.",
+      "zh": "回應；答覆",
+      "colloc": "respond calmly（冷靜回應）",
+      "ex": "Take a deep breath before you respond to an angry message.",
+      "exZh": "回覆生氣的訊息前，先深呼吸一下。",
+      "audioW": "sail-listening/audio/G1-L27/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "within",
+      "type": "word",
+      "pos": "prep.",
+      "zh": "在……之內",
+      "colloc": "within minutes（幾分鐘之內）",
+      "ex": "Our class leader usually replies within five minutes after school.",
+      "exZh": "我們班長放學後通常在五分鐘內就會回覆。",
+      "audioW": "sail-listening/audio/G1-L27/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "usual",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "通常的；慣常的",
+      "colloc": "shorter than usual（比平常更短）",
+      "ex": "Her message was much shorter than usual this afternoon.",
+      "exZh": "她今天下午的訊息比平常簡短許多。",
+      "audioW": "sail-listening/audio/G1-L27/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "delay",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "延遲；耽擱",
+      "colloc": "a short delay（短暫延遲）",
+      "ex": "Sorry for the delay; my phone had no signal underground.",
+      "exZh": "抱歉晚回了，我的手機在地下室沒有訊號。",
+      "audioW": "sail-listening/audio/G1-L27/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "leave someone on read",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "已讀不回",
+      "colloc": "leave a friend on read（已讀朋友不回）",
+      "ex": "I did not mean to leave you on read during dinner.",
+      "exZh": "我吃晚餐時不是故意已讀你不回的。",
+      "audioW": "sail-listening/audio/G1-L27/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "jump to conclusions",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "妄下結論；太快下判斷",
+      "colloc": "jump to conclusions too fast（太快妄下結論）",
+      "ex": "Please do not jump to conclusions before hearing my side.",
+      "exZh": "在聽我這邊的說法前，請不要妄下結論。",
+      "audioW": "sail-listening/audio/G1-L27/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "read between the lines",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "讀出言外之意；體會弦外之音",
+      "colloc": "read between the lines（體會弦外之音）",
+      "ex": "It is hard to read between the lines in brief texts.",
+      "exZh": "在簡短的文字訊息裡很難體會弦外之音。",
+      "audioW": "sail-listening/audio/G1-L27/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "in a bad mood",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "心情不好",
+      "colloc": "be in a bad mood（正心情不好）",
+      "ex": "Wait until tomorrow if he seems in a bad mood.",
+      "exZh": "如果他看起來心情不好，就等到明天再說吧。",
+      "audioW": "sail-listening/audio/G1-L27/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "get back to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "稍後回覆（某人）",
+      "colloc": "get back to someone soon（盡快回覆某人）",
+      "ex": "I am in class, so I will get back to you.",
+      "exZh": "我現在在上課，稍後再回覆你。",
+      "audioW": "sail-listening/audio/G1-L27/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "on silent",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "處於靜音模式",
+      "colloc": "put one's phone on silent（將手機設為靜音）",
+      "ex": "My phone was on silent, so I missed your alert.",
+      "exZh": "我的手機開了靜音，所以我沒看到你的通知。",
+      "audioW": "sail-listening/audio/G1-L27/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "face to face",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "面對面地",
+      "colloc": "talk face to face（面對面談話）",
+      "ex": "Sensitive topics are much easier to discuss face to face.",
+      "exZh": "敏感的話題面對面討論會容易得多。",
+      "audioW": "sail-listening/audio/G1-L27/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take something the wrong way",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "誤會（某話的）意思",
+      "colloc": "take a joke the wrong way（誤會玩笑的意思）",
+      "ex": "I worry that Sara took my playful comment the wrong way.",
+      "exZh": "我擔心 Sara 誤會了我開玩笑說的那句話。",
+      "audioW": "sail-listening/audio/G1-L27/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "clear up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "釐清；消除（誤會）",
+      "colloc": "clear up a misunderstanding（消除誤會）",
+      "ex": "A two-minute phone call helped us clear up the mix-up.",
+      "exZh": "一通兩分鐘的電話幫我們消除了這場誤會。",
+      "audioW": "sail-listening/audio/G1-L27/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "cast a shadow over",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "給……蒙上陰影",
+      "colloc": "cast a shadow over the trip（為旅行蒙上陰影）",
+      "ex": "One cold reply cast a shadow over the whole afternoon.",
+      "exZh": "一則冷淡的回覆替整個下午蒙上了陰影。",
+      "audioW": "sail-listening/audio/G1-L27/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "at the risk of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "冒著……的風險",
+      "colloc": "at the risk of sounding blunt（冒著聽起來太直白的風險）",
+      "ex": "At the risk of sounding strict, please proofread your message.",
+      "exZh": "冒著聽起來太嚴格的風險，請再檢查一次你的訊息。",
+      "audioW": "sail-listening/audio/G1-L27/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "right away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "立刻；馬上",
+      "colloc": "reply right away（立刻回覆）",
+      "ex": "Nobody expects you to answer every text right away.",
+      "exZh": "沒有人期待你每則簡訊都要立刻回覆。",
+      "audioW": "sail-listening/audio/G1-L27/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "instead of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；代替",
+      "colloc": "call instead of texting（改用打電話而不是傳訊）",
+      "ex": "Try sending a short voice note instead of typing paragraphs.",
+      "exZh": "試著傳一段簡短語音，而不是打一整大段文字。",
+      "audioW": "sail-listening/audio/G1-L27/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "in plain words",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "用直白的話來說；明說",
+      "colloc": "say it in plain words（把話明說）",
+      "ex": "Tell your group in plain words what help you need.",
+      "exZh": "用直白的話告訴你的組員你需要什麼幫忙。",
+      "audioW": "sail-listening/audio/G1-L27/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "miss the clue",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "錯過線索；沒察覺暗示",
+      "colloc": "miss the emotional clue（沒察覺情緒線索）",
+      "ex": "Without hearing her voice, I completely missed the clue.",
+      "exZh": "沒有聽到她的聲音，我完全沒察覺那個暗示。",
+      "audioW": "sail-listening/audio/G1-L27/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L27/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Do not assume your classmate is upset just because of a short silence.",
+      "zh": "別因為短暫沉默就以為你的同學在生氣難過。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c01.mp3",
+      "tokens": [
+        "Do not ",
+        {
+          "blank": "assume"
+        },
+        " your ",
+        {
+          "blank": "classmate"
+        },
+        " is ",
+        {
+          "blank": "upset"
+        },
+        " just because of a ",
+        {
+          "blank": "short"
+        },
+        " ",
+        {
+          "blank": "silence"
+        },
+        "."
+      ],
+      "choices": [
+        "upset",
+        "classmates",
+        "classmate",
+        "silent",
+        "consume",
+        "assume",
+        "short",
+        "setup",
+        "silence"
+      ],
+      "phraseNote": "assume（以為；假設）常搭配 that 子句，用來指「未經證實就推測」。",
+      "tip": "留意 classmate 的 t 音與 is 連讀較輕，silence 結尾為名詞字尾 -ce。"
+    },
+    {
+      "id": "c02",
+      "text": "When you leave someone on read, they may start worrying right away.",
+      "zh": "當你已讀別人不回時，對方可能會馬上開始擔心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c02.mp3",
+      "tokens": [
+        "When you ",
+        {
+          "blank": "leave"
+        },
+        " someone on ",
+        {
+          "blank": "read"
+        },
+        ", they ",
+        {
+          "blank": "may"
+        },
+        " start ",
+        {
+          "blank": "worrying"
+        },
+        " right ",
+        {
+          "blank": "away"
+        },
+        "."
+      ],
+      "choices": [
+        "worrying",
+        "away",
+        "live",
+        "read",
+        "worried",
+        "red",
+        "may",
+        "way",
+        "leave"
+      ],
+      "phraseNote": "leave someone on read（已讀不回）；right away（立刻、馬上）。",
+      "tip": "read 在此是過去分詞，發音同 red /rɛd/，聽力別拼錯！"
+    },
+    {
+      "id": "c03",
+      "text": "Plain text on a tiny screen often hides the speaker's warm mood.",
+      "zh": "小螢幕上的純文字常常會隱藏說話者溫暖的情緒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c03.mp3",
+      "tokens": [
+        {
+          "blank": "Plain"
+        },
+        " text on a ",
+        {
+          "blank": "tiny"
+        },
+        " ",
+        {
+          "blank": "screen"
+        },
+        " often ",
+        {
+          "blank": "hides"
+        },
+        " the speaker's warm ",
+        {
+          "blank": "mood"
+        },
+        "."
+      ],
+      "choices": [
+        "Plan",
+        "shiny",
+        "screen",
+        "Plain",
+        "mode",
+        "scream",
+        "hides",
+        "mood",
+        "tiny"
+      ],
+      "phraseNote": "plain text（純文字）：沒有表情與聲調輔助的文字訊息。",
+      "tip": "辨音重點：plain /pleɪn/ 與 plan /plæn/、mood /muːd/ 與 mode /moʊd/ 的母音差異。"
+    },
+    {
+      "id": "c04",
+      "text": "Please do not jump to conclusions before we chat face to face.",
+      "zh": "在我們面對面聊過之前，請不要妄下結論。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c04.mp3",
+      "tokens": [
+        "Please do not ",
+        {
+          "blank": "jump"
+        },
+        " to ",
+        {
+          "blank": "conclusions"
+        },
+        " ",
+        {
+          "blank": "before"
+        },
+        " we ",
+        {
+          "blank": "chat"
+        },
+        " ",
+        {
+          "blank": "face"
+        },
+        " to face."
+      ],
+      "choices": [
+        "chat",
+        "confusion",
+        "before",
+        "pump",
+        "fast",
+        "check",
+        "face",
+        "jump",
+        "conclusions"
+      ],
+      "phraseNote": "jump to conclusions（妄下結論）；face to face（面對面地）。",
+      "tip": "conclusions 結尾有複數 s，唸快時易被後面的 before 吃掉，要靠片語記憶補齊。"
+    },
+    {
+      "id": "c05",
+      "text": "My phone was on silent, so I missed your urgent message earlier.",
+      "zh": "我的手機開了靜音，所以我稍早錯過了你的緊急訊息。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c05.mp3",
+      "tokens": [
+        "My ",
+        {
+          "blank": "phone"
+        },
+        " was on ",
+        {
+          "blank": "silent"
+        },
+        ", so I ",
+        {
+          "blank": "missed"
+        },
+        " your ",
+        {
+          "blank": "urgent"
+        },
+        " ",
+        {
+          "blank": "message"
+        },
+        " earlier."
+      ],
+      "choices": [
+        "phone",
+        "silence",
+        "message",
+        "early",
+        "messages",
+        "mist",
+        "urgent",
+        "silent",
+        "missed"
+      ],
+      "phraseNote": "be on silent（處於靜音模式）：形容手機沒開鈴聲。",
+      "tip": "missed 結尾 -ed 發輕音 /t/，與後面的 your 連音時要靠過去式語境判斷。"
+    },
+    {
+      "id": "c06",
+      "text": "It is hard to read between the lines when messages feel rushed.",
+      "zh": "當訊息感覺很倉促時，很難讀出字裡行間的弦外之音。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c06.mp3",
+      "tokens": [
+        "It is ",
+        {
+          "blank": "hard"
+        },
+        " to read ",
+        {
+          "blank": "between"
+        },
+        " the ",
+        {
+          "blank": "lines"
+        },
+        " when ",
+        {
+          "blank": "messages"
+        },
+        " feel ",
+        {
+          "blank": "rushed"
+        },
+        "."
+      ],
+      "choices": [
+        "behind",
+        "rushed",
+        "rush",
+        "hard",
+        "heard",
+        "between",
+        "lines",
+        "messages",
+        "signs"
+      ],
+      "phraseNote": "read between the lines（讀出言外之意；體會弦外之音）。",
+      "tip": "rushed 的 -ed 發 /t/ 音；lines 的複數 s 與後面的 when 連讀要仔細辨認。"
+    },
+    {
+      "id": "c07",
+      "text": "A soft voice can clear up a confusing comment within two minutes.",
+      "zh": "溫和的聲音能在兩分鐘內釐清一則令人困惑的留言。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c07.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "soft"
+        },
+        " ",
+        {
+          "blank": "voice"
+        },
+        " can ",
+        {
+          "blank": "clear"
+        },
+        " up a ",
+        {
+          "blank": "confusing"
+        },
+        " comment ",
+        {
+          "blank": "within"
+        },
+        " two minutes."
+      ],
+      "choices": [
+        "within",
+        "noise",
+        "confused",
+        "short",
+        "soft",
+        "clean",
+        "clear",
+        "voice",
+        "confusing"
+      ],
+      "phraseNote": "clear up（釐清、消除誤會）；within + 時間（在……之內）。",
+      "tip": "注意 confusing（令人困惑的）修飾事物 comment，別和 confused 搞混。"
+    },
+    {
+      "id": "c08",
+      "text": "Many teens would rather send a quick reply than make a call.",
+      "zh": "許多青少年寧願傳一則快速回覆，也不願打一通電話。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c08.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "teens"
+        },
+        " would ",
+        {
+          "blank": "rather"
+        },
+        " send a ",
+        {
+          "blank": "quick"
+        },
+        " ",
+        {
+          "blank": "reply"
+        },
+        " than make a ",
+        {
+          "blank": "call"
+        },
+        "."
+      ],
+      "choices": [
+        "reply",
+        "weather",
+        "quick",
+        "apply",
+        "call",
+        "rather",
+        "quiet",
+        "teens",
+        "teams"
+      ],
+      "phraseNote": "would rather A than B（寧願做 A 也不願做 B）。",
+      "tip": "辨音重點：teens /tiːnz/（青少年）與 teams /tiːmz/（隊伍）尾音鼻音不同。"
+    },
+    {
+      "id": "c09",
+      "text": "I did not mean to sound rude when I replied so simply.",
+      "zh": "我回覆得那麼簡短時，並不是故意要聽起來很無禮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c09.mp3",
+      "tokens": [
+        "I did not ",
+        {
+          "blank": "mean"
+        },
+        " to ",
+        {
+          "blank": "sound"
+        },
+        " ",
+        {
+          "blank": "rude"
+        },
+        " when I ",
+        {
+          "blank": "replied"
+        },
+        " so ",
+        {
+          "blank": "simply"
+        },
+        "."
+      ],
+      "choices": [
+        "simple",
+        "rude",
+        "found",
+        "replied",
+        "simply",
+        "sound",
+        "mean",
+        "mind",
+        "rule"
+      ],
+      "phraseNote": "not mean to V（不是故意要……）；sound + adj.（聽起來……）。",
+      "tip": "simply 是副詞修飾動詞 replied，注意結尾 -ly 不可聽漏。"
+    },
+    {
+      "id": "c10",
+      "text": "Sorry for the long delay, because I did not receive your alert.",
+      "zh": "抱歉拖了這麼久才回，因為我沒有收到你的通知。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c10.mp3",
+      "tokens": [
+        "Sorry for the ",
+        {
+          "blank": "long"
+        },
+        " ",
+        {
+          "blank": "delay"
+        },
+        ", ",
+        {
+          "blank": "because"
+        },
+        " I did not ",
+        {
+          "blank": "receive"
+        },
+        " your ",
+        {
+          "blank": "alert"
+        },
+        "."
+      ],
+      "choices": [
+        "delayed",
+        "receive",
+        "alarm",
+        "long",
+        "alert",
+        "delay",
+        "achieve",
+        "relay",
+        "because"
+      ],
+      "phraseNote": "sorry for the delay（抱歉耽擱了／晚回覆了）。",
+      "tip": "delay 重音在第二音節 de-LAY，receive 留意 ei 拼法與重音在第二音節。"
+    },
+    {
+      "id": "c11",
+      "text": "One cold answer cast a shadow over our whole afternoon at school.",
+      "zh": "一則冷淡的回答替我們在學校的整個下午蒙上了陰影。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c11.mp3",
+      "tokens": [
+        "One ",
+        {
+          "blank": "cold"
+        },
+        " answer ",
+        {
+          "blank": "cast"
+        },
+        " a ",
+        {
+          "blank": "shadow"
+        },
+        " over our ",
+        {
+          "blank": "whole"
+        },
+        " ",
+        {
+          "blank": "afternoon"
+        },
+        " at school."
+      ],
+      "choices": [
+        "whole",
+        "hold",
+        "cast",
+        "shallow",
+        "cost",
+        "shadow",
+        "cold",
+        "afternoon",
+        "morning"
+      ],
+      "phraseNote": "cast a shadow over ...（給……蒙上陰影；讓氣氛變差）。",
+      "tip": "cast 的過去式仍是 cast，聽力裡易和 cost 混淆，需從片語搭配判斷。"
+    },
+    {
+      "id": "c12",
+      "text": "Instead of guessing his mood, ask him in plain words after class.",
+      "zh": "與其一直猜測他的心情，不如放學後用直白的話問他。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Instead"
+        },
+        " of ",
+        {
+          "blank": "guessing"
+        },
+        " his ",
+        {
+          "blank": "mood"
+        },
+        ", ask him in ",
+        {
+          "blank": "plain"
+        },
+        " ",
+        {
+          "blank": "words"
+        },
+        " after class."
+      ],
+      "choices": [
+        "guessed",
+        "plain",
+        "Instead",
+        "mood",
+        "moon",
+        "guessing",
+        "words",
+        "Inside",
+        "works"
+      ],
+      "phraseNote": "instead of + V-ing（而不是……）；in plain words（用直白的話）。",
+      "tip": "Instead of 連讀時 d 與 o 滑音相連，聽起來像 in-stea-dov。"
+    },
+    {
+      "id": "c13",
+      "text": "She was afraid her friend might take that obvious joke the wrong way.",
+      "zh": "她擔心朋友可能會誤會那個明顯的玩笑話。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c13.mp3",
+      "tokens": [
+        "She was ",
+        {
+          "blank": "afraid"
+        },
+        " her friend ",
+        {
+          "blank": "might"
+        },
+        " take that ",
+        {
+          "blank": "obvious"
+        },
+        " ",
+        {
+          "blank": "joke"
+        },
+        " the ",
+        {
+          "blank": "wrong"
+        },
+        " way."
+      ],
+      "choices": [
+        "afraid",
+        "wrong",
+        "night",
+        "avoid",
+        "joke",
+        "strong",
+        "nervous",
+        "obvious",
+        "might"
+      ],
+      "phraseNote": "take something the wrong way（誤會某句話的意思；往壞處理解）。",
+      "tip": "obvious 重音在第一音節 OB-vi-ous，別聽成 nervous。"
+    },
+    {
+      "id": "c14",
+      "text": "I suppose he forgot to mention the new time in our chat.",
+      "zh": "我猜他忘了在我們的聊天室裡提到新的時間。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c14.mp3",
+      "tokens": [
+        "I ",
+        {
+          "blank": "suppose"
+        },
+        " he ",
+        {
+          "blank": "forgot"
+        },
+        " to ",
+        {
+          "blank": "mention"
+        },
+        " the new ",
+        {
+          "blank": "time"
+        },
+        " in our ",
+        {
+          "blank": "chat"
+        },
+        "."
+      ],
+      "choices": [
+        "measure",
+        "forgive",
+        "suppose",
+        "chat",
+        "mention",
+        "check",
+        "time",
+        "forgot",
+        "support"
+      ],
+      "phraseNote": "I suppose ...（我猜想……）：表達溫和推測的常用口語。",
+      "tip": "suppose 結尾發 /z/ 音，與 support /t/ 尾音截然不同，要聽清尾音。"
+    },
+    {
+      "id": "c15",
+      "text": "Digital messages save time, yet they still require careful listening and patience.",
+      "zh": "數位訊息很省時，但仍然需要仔細傾聽與耐心。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c15.mp3",
+      "tokens": [
+        {
+          "blank": "Digital"
+        },
+        " messages ",
+        {
+          "blank": "save"
+        },
+        " time, ",
+        {
+          "blank": "yet"
+        },
+        " they still ",
+        {
+          "blank": "require"
+        },
+        " careful listening and ",
+        {
+          "blank": "patience"
+        },
+        "."
+      ],
+      "choices": [
+        "require",
+        "safe",
+        "save",
+        "retire",
+        "patients",
+        "yet",
+        "Digital",
+        "Detail",
+        "patience"
+      ],
+      "phraseNote": "require（需要）：正式與日常聽力都高頻出現的動詞。",
+      "tip": "辨音陷阱：patience（耐心）與 patients（病人）同音，必須靠上下文選字！"
+    },
+    {
+      "id": "c16",
+      "text": "Whenever Ben is in a bad mood, his replies look much shorter.",
+      "zh": "每當 Ben 心情不好時，他的回覆看起來就會短得多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c16.mp3",
+      "tokens": [
+        {
+          "blank": "Whenever"
+        },
+        " Ben is in a ",
+        {
+          "blank": "bad"
+        },
+        " ",
+        {
+          "blank": "mood"
+        },
+        ", his ",
+        {
+          "blank": "replies"
+        },
+        " look much ",
+        {
+          "blank": "shorter"
+        },
+        "."
+      ],
+      "choices": [
+        "shorter",
+        "short",
+        "However",
+        "reply",
+        "mood",
+        "bad",
+        "replies",
+        "Whenever",
+        "mad"
+      ],
+      "phraseNote": "in a bad mood（心情不好）；whenever（每當……）。",
+      "tip": "replies 是複數名詞，配合後面的複數動詞 look，可用文法線索鎖定。"
+    },
+    {
+      "id": "c17",
+      "text": "At the risk of sounding dishonest, I almost hid my real feelings.",
+      "zh": "差點冒著聽起來不誠實的風險，我幾乎隱瞞了自己真實的感受。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c17.mp3",
+      "tokens": [
+        "At the ",
+        {
+          "blank": "risk"
+        },
+        " of ",
+        {
+          "blank": "sounding"
+        },
+        " ",
+        {
+          "blank": "dishonest"
+        },
+        ", I ",
+        {
+          "blank": "almost"
+        },
+        " hid my real ",
+        {
+          "blank": "feelings"
+        },
+        "."
+      ],
+      "choices": [
+        "dishonest",
+        "always",
+        "almost",
+        "honest",
+        "feelings",
+        "sounding",
+        "risk",
+        "feeling",
+        "rest"
+      ],
+      "phraseNote": "at the risk of + V-ing（冒著……的風險）。",
+      "tip": "注意字首否定 dis- 唸得很快，別把 dishonest 誤聽成 honest！"
+    },
+    {
+      "id": "c18",
+      "text": "Good communication gives both sides an obvious clue about what matters most.",
+      "zh": "良好的溝通能讓雙方都清楚看出什麼才是最重要的線索。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c18.mp3",
+      "tokens": [
+        "Good ",
+        {
+          "blank": "communication"
+        },
+        " gives ",
+        {
+          "blank": "both"
+        },
+        " sides an ",
+        {
+          "blank": "obvious"
+        },
+        " ",
+        {
+          "blank": "clue"
+        },
+        " about what ",
+        {
+          "blank": "matters"
+        },
+        " most."
+      ],
+      "choices": [
+        "communicate",
+        "close",
+        "communication",
+        "matter",
+        "blue",
+        "both",
+        "obvious",
+        "clue",
+        "matters"
+      ],
+      "phraseNote": "what matters most（最重要的事）：matter 作動詞表示「要緊、重要」。",
+      "tip": "clue /kluː/ 和 blue /bluː/ 押韻，靠句首子音 /k/ 與語意區分。"
+    },
+    {
+      "id": "c19",
+      "text": "I am busy right now, so I will get back to you tonight.",
+      "zh": "我現在正在忙，所以我今晚再回覆你。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/c19.mp3",
+      "tokens": [
+        "I am ",
+        {
+          "blank": "busy"
+        },
+        " ",
+        {
+          "blank": "right"
+        },
+        " ",
+        {
+          "blank": "now"
+        },
+        ", so I will get ",
+        {
+          "blank": "back"
+        },
+        " to you ",
+        {
+          "blank": "tonight"
+        },
+        "."
+      ],
+      "choices": [
+        "tonight",
+        "today",
+        "busy",
+        "black",
+        "write",
+        "dizzy",
+        "back",
+        "right",
+        "now"
+      ],
+      "phraseNote": "get back to someone（稍後再回覆某人）：職場與日常超高頻片語。",
+      "tip": "get back to 唸快時 get 的 t 會停頓不爆破，要抓整個片語節奏。"
+    },
+    {
+      "id": "c20",
+      "text": "Did you dare to respond calmly when her message sounded colder than usual?",
+      "zh": "當她的訊息聽起來比平常冷淡時，你有勇氣冷靜回應嗎？",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/c20.mp3",
+      "tokens": [
+        "Did you ",
+        {
+          "blank": "dare"
+        },
+        " to ",
+        {
+          "blank": "respond"
+        },
+        " ",
+        {
+          "blank": "calmly"
+        },
+        " when her message sounded ",
+        {
+          "blank": "colder"
+        },
+        " than ",
+        {
+          "blank": "usual"
+        },
+        "?"
+      ],
+      "choices": [
+        "usual",
+        "respect",
+        "colder",
+        "respond",
+        "dare",
+        "care",
+        "calmly",
+        "quietly",
+        "usually"
+      ],
+      "phraseNote": "than usual（比平常更……）：常用來比較異常的語氣或表現。",
+      "tip": "辨音重點：dare /dɛr/ 與 care /kɛr/；usual 是形容詞，放在 than 後面。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "leave someone on read",
+      "sentence": "I know I left you on read last night, but my battery died right after I opened your text.",
+      "sentenceZh": "我知道昨晚我已讀你不回，但那是我點開你訊息後手機立刻沒電了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m01.mp3",
+      "prompt": "聽完這句話，說話者最想向對方傳達什麼意思？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得對方傳的訊息太長，所以決定先不回覆"
+        },
+        {
+          "key": "B",
+          "text": "解釋自己昨晚沒回訊息是因為手機沒電，並非故意冷落"
+        },
+        {
+          "key": "C",
+          "text": "提醒對方以後半夜不要再傳訊息以免打擾休息"
+        },
+        {
+          "key": "D",
+          "text": "承認自己不小心誤刪了訊息，希望對方再傳一次"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "先坦承 left you on read（已讀不回），接著用 but 說明是手機剛好沒電，語氣是在誠懇解釋而非冷淡。",
+      "phraseNote": "leave someone on read（已讀不回）",
+      "tip": "聽到 but 後面的原因 my battery died，才是說話者真正想澄清的重點。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "jump to conclusions",
+      "sentence": "Just because Maya sent a one-word reply doesn't mean she's mad at you; stop jumping to conclusions.",
+      "sentenceZh": "不能只因為 Maya 回了一個字就認為她在生你的氣，別再妄下結論了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m02.mp3",
+      "prompt": "說話者對聽者的反應抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同意朋友的語氣確實太過冷淡無禮"
+        },
+        {
+          "key": "B",
+          "text": "建議聽者也用一個字回覆來表達不滿"
+        },
+        {
+          "key": "C",
+          "text": "認為朋友一定有事情瞞著大家不願明說"
+        },
+        {
+          "key": "D",
+          "text": "覺得聽者過度猜測了，勸對方別太快認定朋友在生氣"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Doesn't mean ... 否定對方的猜測，並以 stop jumping to conclusions（別再妄下結論）直接勸阻過度解讀。",
+      "phraseNote": "jump to conclusions（妄下結論；太快下判斷）",
+      "tip": "英文裡 Just because A doesn't mean B 表示「不能只因為 A 就代表 B」，是重要轉折句型。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "plain",
+      "sentence": "Plain text is fast for sharing schedules, yet it rarely shows whether someone is smiling or upset.",
+      "sentenceZh": "純文字拿來分享行程很快，但很少能讓人看出對方是在微笑還是難過。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m03.mp3",
+      "prompt": "說話者對純文字訊息抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "肯定它傳遞資訊的效率，但認為它難以傳達真實情緒"
+        },
+        {
+          "key": "B",
+          "text": "認為純文字既不方便又容易漏掉重要的時間資訊"
+        },
+        {
+          "key": "C",
+          "text": "主張大家應該完全改用純文字，才能避免多餘的情緒波動"
+        },
+        {
+          "key": "D",
+          "text": "覺得只要加上更多文字描述，就能完全取代面對面交談"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "前半句肯定 fast for sharing schedules，後半句用 yet rarely shows 點出缺乏情緒線索的限制。",
+      "phraseNote": "plain text（純文字）；rarely（很少）",
+      "tip": "yet 在口語中相當於 but，後面常引出說話者真正想強調的缺點或對比。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "read between the lines",
+      "sentence": "When Sam texted 'Sure, whatever works for you,' I had to read between the lines to realize he was tired.",
+      "sentenceZh": "當 Sam 傳「好啊，你方便就好」時，我得體會弦外之音才發現他其實很累。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m04.mp3",
+      "prompt": "根據這句話，說話者對 Sam 的訊息有什麼體會？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得對方非常熱切地期待這次的見面"
+        },
+        {
+          "key": "B",
+          "text": "認為對方因為打錯字才讓大家看不懂意思"
+        },
+        {
+          "key": "C",
+          "text": "察覺文字表面看似隨和，但背後其實藏著疲憊的情緒"
+        },
+        {
+          "key": "D",
+          "text": "決定直接拒絕他提出的建議以免造成誤會"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "read between the lines 指「看穿字面背後的真正意思」，說話者察覺客氣話底下藏著疲憊。",
+      "phraseNote": "read between the lines（讀出言外之意）",
+      "tip": "留意口語中引用別人簡訊的句子，常會搭配前後文點出字面與真實情緒的反差。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "in a bad mood",
+      "sentence": "I wouldn't ask Noah about the group report tonight—his short answers tell me he's in a bad mood.",
+      "sentenceZh": "我今晚不會去問 Noah 團體報告的事——他簡短的回覆讓我感覺他正心情不好。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m05.mp3",
+      "prompt": "說話者為什麼建議今晚先別找 Noah 討論報告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從簡短的回覆推測對方心情不佳，認為現在不是好時機"
+        },
+        {
+          "key": "B",
+          "text": "知道他已經完成全部報告，不需要再多作討論"
+        },
+        {
+          "key": "C",
+          "text": "覺得他的手機收訊太差，晚上根本收不到訊息"
+        },
+        {
+          "key": "D",
+          "text": "擔心自己太晚傳訊息會被老師認為工作進度落後"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "I wouldn't ... 是委婉建議「我才不會……」，原因是從簡短回答判斷 Noah 正處於壞心情。",
+      "phraseNote": "in a bad mood（心情不好）",
+      "tip": "口語中 I wouldn't + V 常表示「換作是我就不會這麼做」，暗含勸阻的立場。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "rude",
+      "sentence": "I know my reply looked rather rude, so I sent a voice message to explain with a softer tone.",
+      "sentenceZh": "我知道我的回覆看起來相當無禮，所以我傳了一則語音訊息，用更溫和的語氣解釋。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m06.mp3",
+      "prompt": "說話者傳語音訊息的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "想證明自己原本的文字回覆其實沒有任何問題"
+        },
+        {
+          "key": "B",
+          "text": "懶得再打字，所以乾脆用語音快速結束對話"
+        },
+        {
+          "key": "C",
+          "text": "擔心文字顯得唐突，希望藉較溫和的聲音彌補語氣落差"
+        },
+        {
+          "key": "D",
+          "text": "想測試對方的手機喇叭是否能夠正常播放語音"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "先承認文字 looked rather rude，接著以 so 帶出補救動作：用 softer tone（較溫和語氣）傳語音說明。",
+      "phraseNote": "a softer tone（更溫和的語氣）",
+      "tip": "rather 在形容詞前表「相當」，常與負面形容詞如 rude、cold 搭配。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "clear up",
+      "sentence": "We argued over texts for half an hour, but a two-minute phone call cleared up the whole misunderstanding.",
+      "sentenceZh": "我們在訊息裡吵了半小時，但一通兩分鐘的電話就消除了整個誤會。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m07.mp3",
+      "prompt": "說話者想藉這段經驗強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "吵架時傳文字訊息比打電話更能冷靜思考"
+        },
+        {
+          "key": "B",
+          "text": "直接通話聽見彼此語氣，比來回傳訊息更能迅速化解誤會"
+        },
+        {
+          "key": "C",
+          "text": "兩人經過電話溝通後，決定暫時不再聯絡彼此"
+        },
+        {
+          "key": "D",
+          "text": "這場誤會太過複雜，光靠兩分鐘電話根本無法說清"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "將半小時文字爭執與兩分鐘通話化解對比，凸顯聲音溝通在釐清誤會上的高效率。",
+      "phraseNote": "clear up a misunderstanding（消除誤會）",
+      "tip": "注意對比結構：half an hour vs. two-minute，對比背後的觀點就是考題核心。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "take something the wrong way",
+      "sentence": "Please don't take this the wrong way, but your message sounded a bit harsh without any greeting.",
+      "sentenceZh": "請不要誤會我的意思，但你的訊息沒加任何問候語，聽起來有點太嚴厲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m08.mp3",
+      "prompt": "說話者說這句話時的語氣與意圖為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "嚴厲指責對方故意在群組裡挑起爭端"
+        },
+        {
+          "key": "B",
+          "text": "稱讚對方的訊息開門見山、節省大家時間"
+        },
+        {
+          "key": "C",
+          "text": "表明自己以後不再回覆沒有問候語的訊息"
+        },
+        {
+          "key": "D",
+          "text": "先打預防針避免傷和氣，再委婉提醒對方文字語氣偏硬"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Please don't take this the wrong way 是經典緩衝語，用來緩和接下來提出的善意提醒。",
+      "phraseNote": "take something the wrong way（誤會某話的意思）",
+      "tip": "聽到 Please don't take this the wrong way, but... 就知道後面會接一個較敏感的建議。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "on silent",
+      "sentence": "Honestly, I wasn't ignoring you; I keep my phone on silent during cram school so I can focus.",
+      "sentenceZh": "老實說，我不是在故意忽視你；我補習時會把手機開靜音才能專心。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m09.mp3",
+      "prompt": "說話者為什麼沒在第一時間回覆對方？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為補習班規定學生必須把手機交給老師保管"
+        },
+        {
+          "key": "B",
+          "text": "因為對上次的爭執仍介意，故意不點開對方訊息"
+        },
+        {
+          "key": "C",
+          "text": "為了上課專心把手機調靜音，並不是有意冷落對方"
+        },
+        {
+          "key": "D",
+          "text": "因為手機壞掉無法發出通知聲，還沒拿去修理"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "先以 Honestly, I wasn't ignoring you 澄清立場，再說明上補習班開靜音的習慣。",
+      "phraseNote": "keep one's phone on silent（讓手機保持靜音）",
+      "tip": "Honestly 放句首常表示說話者要坦白澄清自己的真實想法或動機。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "face to face",
+      "sentence": "If we need to divide the project fairly, I'd rather talk face to face than debate in a crowded chat.",
+      "sentenceZh": "如果我們需要公平分配專題工作，我寧願面對面談，也不想在人多的聊天室爭論。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m10.mp3",
+      "prompt": "關於討論專題分工的方式，說話者有何偏好？",
+      "options": [
+        {
+          "key": "A",
+          "text": "偏向直接見面溝通，避免在群組訊息裡爭執不清"
+        },
+        {
+          "key": "B",
+          "text": "希望先在群組聊天室投票，再決定要不要見面"
+        },
+        {
+          "key": "C",
+          "text": "認為專題分工太花時間，交給組長單獨決定就好"
+        },
+        {
+          "key": "D",
+          "text": "覺得在聊天室留文字紀錄最不容易引起意見分歧"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "would rather A than B 明確表達偏好：寧願面對面（face to face）也不願在吵雜群組裡爭辯。",
+      "phraseNote": "would rather A than B（寧願 A 也不願 B）",
+      "tip": "口語裡 I'd rather 縮讀極快，聽到 rather ... than 就知道說話者在做明確二選一。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "dishonest",
+      "sentence": "Sending a cheerful sticker when you're actually frustrated feels a little dishonest to me.",
+      "sentenceZh": "明明心裡很沮喪卻還傳開心的貼圖，對我來說感覺有點不太誠實。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m11.mp3",
+      "prompt": "說話者對「用開心貼圖掩飾沮喪情緒」的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這是維持群組禮貌最聰明的做法"
+        },
+        {
+          "key": "B",
+          "text": "覺得貼圖比文字更能忠實反映內心挫折"
+        },
+        {
+          "key": "C",
+          "text": "建議朋友難過時多傳貼圖讓自己振作起來"
+        },
+        {
+          "key": "D",
+          "text": "覺得這樣掩蓋真實感受顯得不夠坦誠"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "以 feels a little dishonest to me 表達個人價值觀：不認同用表面開朗去掩飾真實低落。",
+      "phraseNote": "dishonest（不誠實的；不坦誠的）",
+      "tip": "注意字首 dis- 的否定含義，別跟 honest（誠實的）搞反了。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "clue",
+      "sentence": "Without a raised eyebrow or a gentle laugh, a listener misses half the clues in a joke.",
+      "sentenceZh": "少了挑眉或輕輕一笑，聽者就錯過了玩笑話裡一半的線索。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m12.mp3",
+      "prompt": "說話者藉這句話想說明什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "開玩笑時如果笑得太大聲，反而容易讓別人覺得尷尬"
+        },
+        {
+          "key": "B",
+          "text": "少了表情與笑聲等非語言線索，別人較難領會玩笑的語氣"
+        },
+        {
+          "key": "C",
+          "text": "多數人天生缺乏幽默感，即使面對面也聽不懂笑話"
+        },
+        {
+          "key": "D",
+          "text": "寫下來的笑話通常比口頭說出來的笑話更有說服力"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Without ... 假設缺乏表情與笑聲的情境，指出聽者會漏掉一半判斷玩笑的重要線索（clues）。",
+      "phraseNote": "miss the clues（錯過線索）",
+      "tip": "句首 Without... 常引出「缺少某條件就會導致的後果」，是考立場的高頻結構。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "cast a shadow over",
+      "sentence": "Waiting all day for a single reply cast a shadow over what should have been a fun weekend.",
+      "sentenceZh": "花了一整天等一則回覆，給原本該很開心的週末蒙上了陰影。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m13.mp3",
+      "prompt": "聽完這句話，說話者對那個週末的感受為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為苦等訊息而心煩，連帶破壞了原本愉快的週末心情"
+        },
+        {
+          "key": "B",
+          "text": "覺得趁週末放下手機不看訊息，過得比平常更輕鬆"
+        },
+        {
+          "key": "C",
+          "text": "因為週末都在和朋友熱烈傳訊息聊天，玩得非常盡興"
+        },
+        {
+          "key": "D",
+          "text": "對陰雨綿綿的天氣感到失望，只好取消週末出遊"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "cast a shadow over 表「蒙上陰影、破壞好氣氛」，搭配 what should have been（原本應該是……）凸顯遺憾。",
+      "phraseNote": "cast a shadow over ...（給……蒙上陰影）",
+      "tip": "別聽到 shadow 就字面聯想到天氣或樹蔭，這裡是比喻心情受到影響！"
+    },
+    {
+      "id": "m14",
+      "targetWord": "get back to",
+      "sentence": "I'm right in the middle of lab practice, so I'll get back to you as soon as I finish.",
+      "sentenceZh": "我現在正在做實驗練習，一做完我就立刻回覆你。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m14.mp3",
+      "prompt": "說話者目前的處境與打算為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "已經結束實驗，正準備走到教室找對方見面"
+        },
+        {
+          "key": "B",
+          "text": "因為實驗內容太難，希望對方立刻來幫忙完成"
+        },
+        {
+          "key": "C",
+          "text": "決定取消今天所有的約定，改到下週再聯絡"
+        },
+        {
+          "key": "D",
+          "text": "目前手邊正忙著做實驗，承諾忙完後盡快回覆"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "in the middle of（正忙於……）說明無法立刻聊的原因，get back to you 表示忙完會回訊。",
+      "phraseNote": "get back to someone（稍後回覆某人）",
+      "tip": "as soon as I finish 帶出明確承諾，讓對方安心不會以為被已讀不回。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "tiny",
+      "sentence": "It sounds silly, but even a tiny period at the end of 'Okay.' can make teens feel nervous.",
+      "sentenceZh": "聽起來可能有點傻，但就連「Okay.」後面一個小小的句點都能讓青少年覺得緊張。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m15.mp3",
+      "prompt": "說話者提到這個例子的用意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "批評青少年太常在英文作業裡忘記加上句點"
+        },
+        {
+          "key": "B",
+          "text": "說明文字訊息裡極細微的標點差異，也可能引發語氣焦慮"
+        },
+        {
+          "key": "C",
+          "text": "建議大家回覆訊息時多用句點，看起來會比較專業"
+        },
+        {
+          "key": "D",
+          "text": "認為只有年紀較長的人才會注意到訊息裡的標點符號"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "even a tiny period（就連一個小小的句點）強調細微符號對文字語氣與心理感受的放大效應。",
+      "phraseNote": "a tiny detail / period（微小的細節／句點）",
+      "tip": "留意 even（甚至、就連）的強調語氣，常帶出說話者認為特別值得注意的現象。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "within",
+      "sentence": "You don't have to answer every single text within ten seconds; real friends understand when you're busy.",
+      "sentenceZh": "你不必每一則訊息都在十秒內回覆；真正的朋友能理解你忙碌的時候。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m16.mp3",
+      "prompt": "說話者想給聽者什麼樣的安慰或建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提醒對方十秒內回覆是最基本的網路禮儀"
+        },
+        {
+          "key": "B",
+          "text": "覺得如果不趕快回訊息，朋友遲早會漸行漸遠"
+        },
+        {
+          "key": "C",
+          "text": "勸對方不必對秒回感到壓力，真正的朋友會體諒忙碌"
+        },
+        {
+          "key": "D",
+          "text": "建議對方把所有朋友的訊息通知都先關閉十天"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "You don't have to ...（你不必……）解除對方的心理壓力，並用 real friends understand 給予安撫。",
+      "phraseNote": "within + 時間（在……之內）",
+      "tip": "don't have to 表示「不需要、不必」，千萬別誤解成「不准（must not）」！"
+    },
+    {
+      "id": "m17",
+      "targetWord": "instead of",
+      "sentence": "Instead of rereading her message ten times, why not just call and ask what she meant?",
+      "sentenceZh": "與其把她的訊息重看十遍，何不直接打電話問她是什麼意思？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m17.mp3",
+      "prompt": "說話者認為聽者現在最應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把訊息多讀幾遍，直到找出裡面的文法錯誤為止"
+        },
+        {
+          "key": "B",
+          "text": "先假裝沒看到這則訊息，過幾天再決定要不要回"
+        },
+        {
+          "key": "C",
+          "text": "截圖傳給其他同學，請大家一起幫忙分析語氣"
+        },
+        {
+          "key": "D",
+          "text": "別再反覆猜測文字，直接打電話問清楚對方原意"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Instead of ... 否定焦慮反覆重讀的行為，why not ... 提出直接通話求證的務實解方。",
+      "phraseNote": "instead of + V-ing（與其……不如）；why not + V（何不……）",
+      "tip": "口語中 why not 並不是在問「為什麼不」，而是提出積極建議的常用句型。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "at the risk of",
+      "sentence": "At the risk of sounding old-fashioned, I still think a real voice solves problems faster than emojis.",
+      "sentenceZh": "冒著聽起來過時的風險，我還是認為真實的聲音比表情符號更快解決問題。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m18.mp3",
+      "prompt": "說話者對溝通方式抱持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然自認想法可能顯得傳統，但仍堅信語音溝通比表情符號更有效"
+        },
+        {
+          "key": "B",
+          "text": "認為年輕人過度依賴講電話，應該多學習使用表情符號"
+        },
+        {
+          "key": "C",
+          "text": "覺得自己對現代科技一無所知，因此拒絕發表任何意見"
+        },
+        {
+          "key": "D",
+          "text": "主張在正式場合裡用表情符號溝通比開口說話更得體"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "At the risk of sounding old-fashioned 是謙遜鋪陳，真正立場在 I still think 後面：真實聲音更有效率。",
+      "phraseNote": "at the risk of + V-ing（冒著……的風險）",
+      "tip": "聽到 I still think ... 時要集中注意力，這通常是說話者最核心的觀點。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "in plain words",
+      "sentence": "If the schedule doesn't work for you, just tell the team in plain words instead of staying silent.",
+      "sentenceZh": "如果這個時間對你不方便，就直接向團隊明說，不要一直保持沉默。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/m19.mp3",
+      "prompt": "說話者希望對方在時間無法配合時怎麼處理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "保持沉默以配合多數人的決定，不要打亂原本進度"
+        },
+        {
+          "key": "B",
+          "text": "用比較隱晦的貼圖暗示大家自己可能無法出席"
+        },
+        {
+          "key": "C",
+          "text": "直接坦白向組員說清楚，不要悶不吭聲"
+        },
+        {
+          "key": "D",
+          "text": "等活動當天再傳訊息告知大家無法前來"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "just tell ... in plain words（直接明說）與 instead of staying silent（別保持沉默）形成鮮明建議。",
+      "phraseNote": "in plain words（用直白的話；明說）",
+      "tip": "注意對比：just tell ...（該做的事）vs. instead of staying silent（不該做的事）。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "respond",
+      "sentence": "Whenever a text makes me angry, I put my phone down for ten minutes before I respond.",
+      "sentenceZh": "每當一則訊息讓我生氣時，我都會先把手機放下十分鐘再回應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/m20.mp3",
+      "prompt": "說話者面對令人生氣的訊息時採取什麼策略？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻用更強硬的文字反擊，以免被對方看輕"
+        },
+        {
+          "key": "B",
+          "text": "先暫離手機讓情緒冷卻一下，等冷靜後再回覆"
+        },
+        {
+          "key": "C",
+          "text": "直接封鎖對方十分鐘，讓對方體會被冷落的感受"
+        },
+        {
+          "key": "D",
+          "text": "把手機交給旁邊的朋友，請朋友代為回覆訊息"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "put my phone down for ten minutes before I respond 展現自我情緒控管，避免衝動回訊釀成衝突。",
+      "phraseNote": "put ... down（放下）；respond（回應）",
+      "tip": "留意時間順序詞 before（在……之前），確認先做「放下手機冷靜」、後做「回覆」。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did Emma leave you on read again after you asked about Saturday?",
+      "stemZh": "你問星期六的事之後，Emma 又已讀你不回了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, she finished reading the novel last night.",
+          "zh": "對啊，她昨晚看完了那本小說。",
+          "audio": "sail-listening/audio/G1-L27/r01_a.mp3",
+          "trap": "同字陷阱：把 on read（已讀）誤聯想成讀小說！"
+        },
+        {
+          "key": "B",
+          "text": "No, I left my umbrella on the bus.",
+          "zh": "沒有，我把雨傘忘在公車上了。",
+          "audio": "sail-listening/audio/G1-L27/r01_b.mp3",
+          "trap": "同字陷阱：聽到 leave 就聯想把東西忘在車上。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, she just replied and said she can make it.",
+          "zh": "其實沒有，她剛剛回覆說她可以來。",
+          "audio": "sail-listening/audio/G1-L27/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Saturday is usually my favorite day of the week.",
+          "zh": "星期六通常是我一週裡最喜歡的日子。",
+          "audio": "sail-listening/audio/G1-L27/r01_d.mp3",
+          "trap": "答非所問：只抓到 Saturday，沒回應是否被已讀。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "leave you on read（已讀不回）↔ actually, she just replied（其實她剛回了）",
+      "explanation": "題目問 Emma 是否又已讀不回，(C) 用 Actually 轉折回應她剛回覆且會出席，最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why do you look so upset while staring at your phone?",
+      "stemZh": "你盯著手機看，怎麼一臉這麼難過的樣子？",
+      "stemAudio": "sail-listening/audio/G1-L27/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think my friend took my joke the wrong way.",
+          "zh": "我覺得我朋友誤會我開的玩笑了。",
+          "audio": "sail-listening/audio/G1-L27/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I bought this new phone case yesterday afternoon.",
+          "zh": "我昨天下午買了這個新手機殼。",
+          "audio": "sail-listening/audio/G1-L27/r02_b.mp3",
+          "trap": "答非所問：只抓到 phone，沒回答為什麼難過。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I always keep my screen bright outdoors.",
+          "zh": "對，我在戶外總是把螢幕調得很亮。",
+          "audio": "sail-listening/audio/G1-L27/r02_c.mp3",
+          "trap": "Why 問句不可用 Yes 回答，且文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my charger after lunch.",
+          "zh": "沒問題，你午餐後可以借我的充電器。",
+          "audio": "sail-listening/audio/G1-L27/r02_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why do you look so upset ↔ I think my friend took my joke the wrong way",
+      "explanation": "回應 Why 問句需說明難過的原因，(A) 說明「擔心朋友誤會自己的玩笑」，完全切題。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Do you think we should text Owen or talk to him face to face?",
+      "stemZh": "你覺得我們應該傳訊息給 Owen，還是面對面跟他談？",
+      "stemAudio": "sail-listening/audio/G1-L27/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, he washed his face right after gym class.",
+          "zh": "對，他體育課後立刻去洗了臉。",
+          "audio": "sail-listening/audio/G1-L27/r03_a.mp3",
+          "trap": "同字陷阱：聽到 face 就聯想到洗臉！"
+        },
+        {
+          "key": "B",
+          "text": "No, I haven't read the textbook chapter yet.",
+          "zh": "還沒，我還沒讀完課本那一章。",
+          "audio": "sail-listening/audio/G1-L27/r03_b.mp3",
+          "trap": "近音陷阱：把 text（傳訊息）誤連到 textbook（課本）。"
+        },
+        {
+          "key": "C",
+          "text": "He sits in the second row near the window.",
+          "zh": "他坐在靠窗的第二排。",
+          "audio": "sail-listening/audio/G1-L27/r03_c.mp3",
+          "trap": "答非所問：未在傳訊息與面談之間做出選擇。"
+        },
+        {
+          "key": "D",
+          "text": "Let's talk in person so there's no misunderstanding.",
+          "zh": "我們當面聊吧，這樣才不會有誤會。",
+          "audio": "sail-listening/audio/G1-L27/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "talk to him face to face ↔ talk in person（當面談）",
+      "explanation": "選擇問句 A or B 不能用 Yes/No 敷衍，(D) 以 in person 換句話說表達選「面對面」，故選 (D)。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Sorry for the delay—did you wait long for my reply?",
+      "stemZh": "抱歉晚回覆了——你等我的回覆等很久嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The morning train was delayed by ten minutes.",
+          "zh": "早班火車誤點了十分鐘。",
+          "audio": "sail-listening/audio/G1-L27/r04_a.mp3",
+          "trap": "同字陷阱：把回覆延遲 delay 誤當成火車誤點。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all, I knew you were in soccer practice.",
+          "zh": "一點也不會，我知道你在練足球。",
+          "audio": "sail-listening/audio/G1-L27/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I will send the package tomorrow morning.",
+          "zh": "是的，我明天早上會把包裹寄出去。",
+          "audio": "sail-listening/audio/G1-L27/r04_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I played soccer with my cousins last weekend.",
+          "zh": "我上週末和表兄弟去踢足球了。",
+          "audio": "sail-listening/audio/G1-L27/r04_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Sorry for the delay / did you wait long ↔ Not at all, I knew you were busy",
+      "explanation": "對方為晚回覆道歉並問有沒有等很久，(B) 回「完全沒有，我知道你在練球」最體貼自然。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Could you get back to me about the club poster by tonight?",
+      "stemZh": "關於社團海報的事，你今晚前可以回覆我嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I got back from Tainan yesterday evening.",
+          "zh": "是的，我昨天傍晚從台南回來了。",
+          "audio": "sail-listening/audio/G1-L27/r05_a.mp3",
+          "trap": "一詞多義陷阱：把 get back to sb（回覆）誤當成 get back from（返回）。"
+        },
+        {
+          "key": "B",
+          "text": "The poster is hanging right behind the blackboard.",
+          "zh": "海報就掛在黑板正後方。",
+          "audio": "sail-listening/audio/G1-L27/r05_b.mp3",
+          "trap": "答非所問：只抓到 poster，沒回應能否回覆。"
+        },
+        {
+          "key": "C",
+          "text": "No, my back still hurts from carrying books.",
+          "zh": "沒有，我搬書搬到背還在痛。",
+          "audio": "sail-listening/audio/G1-L27/r05_c.mp3",
+          "trap": "同字陷阱：聽到 back 聯想到背部痠痛。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll message you right after dinner.",
+          "zh": "沒問題，我吃完晚餐馬上傳訊息給你。",
+          "audio": "sail-listening/audio/G1-L27/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "get back to me by tonight ↔ message you right after dinner",
+      "explanation": "get back to me 是「回覆我」，(D) 承諾晚餐後立刻傳訊，是最恰當的回應。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why didn't you answer any of my messages during fifth period?",
+      "stemZh": "第五節課的時候你怎麼一則都沒回我的訊息？",
+      "stemAudio": "sail-listening/audio/G1-L27/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fifth period is usually our English listening class.",
+          "zh": "第五節通常是我們的英文聽力課。",
+          "audio": "sail-listening/audio/G1-L27/r06_a.mp3",
+          "trap": "未直接說明為何沒回訊息。"
+        },
+        {
+          "key": "B",
+          "text": "My phone was on silent inside my backpack.",
+          "zh": "我的手機開了靜音放在書包裡。",
+          "audio": "sail-listening/audio/G1-L27/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I answered all the questions on the worksheet.",
+          "zh": "對，我把學習單上的問題都答完了。",
+          "audio": "sail-listening/audio/G1-L27/r06_c.mp3",
+          "trap": "Why 問句不可用 Yes 回答，且把 answer 誤連到寫考卷。"
+        },
+        {
+          "key": "D",
+          "text": "You should ask the teacher for a longer break.",
+          "zh": "你應該請老師給長一點的下課時間。",
+          "audio": "sail-listening/audio/G1-L27/r06_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why didn't you answer ↔ My phone was on silent inside my backpack",
+      "explanation": "問為什麼上課時沒回訊息，(B) 解釋手機調靜音放在書包裡，合情合理。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Is Leo really mad at us, or is he simply busy with exams?",
+      "stemZh": "Leo 是真的在生我們的氣，還是他只是忙著考試？",
+      "stemAudio": "sail-listening/audio/G1-L27/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He's just stressed about math—don't jump to conclusions.",
+          "zh": "他只是數學壓力大——別妄下結論啦。",
+          "audio": "sail-listening/audio/G1-L27/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I jumped over the puddle on my way home.",
+          "zh": "對，我回家路上跳過了那個水窪。",
+          "audio": "sail-listening/audio/G1-L27/r07_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "The final exam starts next Tuesday morning.",
+          "zh": "期末考下週二早上開始。",
+          "audio": "sail-listening/audio/G1-L27/r07_c.mp3",
+          "trap": "答非所問：只抓到 exams，沒回答 Leo 的狀態。"
+        },
+        {
+          "key": "D",
+          "text": "No, he made a simple sandwich for lunch.",
+          "zh": "沒有，他午餐只做了個簡單的三明治。",
+          "audio": "sail-listening/audio/G1-L27/r07_d.mp3",
+          "trap": "近音陷阱：由 simply 聯想到 simple sandwich。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "simply busy with exams ↔ just stressed about math / don't jump to conclusions",
+      "explanation": "選擇問句詢問 Leo 真正狀況，(A) 直接說明他只是為數學壓力大並勸別過度猜測，選 (A)。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How did you two finally clear up that awkward misunderstanding?",
+      "stemZh": "你們兩個最後是怎麼消除那場尷尬誤會的？",
+      "stemAudio": "sail-listening/audio/G1-L27/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The sky cleared up right before the baseball game.",
+          "zh": "棒球賽開始前天空剛好放晴了。",
+          "audio": "sail-listening/audio/G1-L27/r08_a.mp3",
+          "trap": "一詞多義陷阱：把 clear up（消除誤會）誤當成天氣放晴！"
+        },
+        {
+          "key": "B",
+          "text": "Please clear the dishes off the dining table.",
+          "zh": "請把餐桌上的碗盤收乾淨。",
+          "audio": "sail-listening/audio/G1-L27/r08_b.mp3",
+          "trap": "同字陷阱：由 clear 聯想到收拾桌面。"
+        },
+        {
+          "key": "C",
+          "text": "We called each other and talked everything through calmly.",
+          "zh": "我們打電話給彼此，冷靜把整件事說開了。",
+          "audio": "sail-listening/audio/G1-L27/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, it was a very clear day for hiking.",
+          "zh": "對，那是很適合健行的晴朗日子。",
+          "audio": "sail-listening/audio/G1-L27/r08_d.mp3",
+          "trap": "How 問句不能用 Yes 回答，且誤解 clear。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did you clear up ↔ called each other and talked everything through",
+      "explanation": "問如何化解誤會，(C) 說明透過打電話冷靜溝通把事情說開，正確。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Do you think my message sounds too rude without an emoji?",
+      "stemZh": "你覺得我的訊息沒加表情符號，聽起來會太粗魯嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn down the speaker—the music is too loud.",
+          "zh": "把喇叭轉小聲一點，音樂太吵了。",
+          "audio": "sail-listening/audio/G1-L27/r09_a.mp3",
+          "trap": "同字陷阱：聽到 sounds 聯想到音量太吵。"
+        },
+        {
+          "key": "B",
+          "text": "Not really, though adding 'thanks' would make it warmer.",
+          "zh": "倒也不會，不過加句「謝謝」會更親切一點。",
+          "audio": "sail-listening/audio/G1-L27/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I walked down that quiet road after school.",
+          "zh": "我放學後走了那條安靜的路。",
+          "audio": "sail-listening/audio/G1-L27/r09_c.mp3",
+          "trap": "近音陷阱：把 rude /ruːd/ 誤聽成 road /roʊd/！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I received three packages this morning.",
+          "zh": "是的，我今天早上收到了三個包裹。",
+          "audio": "sail-listening/audio/G1-L27/r09_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "sounds too rude ↔ Not really, though adding 'thanks' would make it warmer",
+      "explanation": "對方徵詢文字語氣是否太生硬，(B) 給予客觀回饋與溫和建議，最自然。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why didn't Mia mention the time change in our group chat?",
+      "stemZh": "Mia 怎麼沒在我們群組聊天室裡提到時間更動的事？",
+      "stemAudio": "sail-listening/audio/G1-L27/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I don't have enough change for the vending machine.",
+          "zh": "我身上沒有足夠的零錢投販賣機。",
+          "audio": "sail-listening/audio/G1-L27/r10_a.mp3",
+          "trap": "一詞多義陷阱：把 time change（時間更動）誤當成零錢！"
+        },
+        {
+          "key": "B",
+          "text": "We chatted near the school gate for ten minutes.",
+          "zh": "我們在校門口聊了十分鐘。",
+          "audio": "sail-listening/audio/G1-L27/r10_b.mp3",
+          "trap": "答非所問：只抓到 chat。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, her house is close to the MRT station.",
+          "zh": "對，她家離捷運站很近。",
+          "audio": "sail-listening/audio/G1-L27/r10_c.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "She probably assumed everyone saw the teacher's notice.",
+          "zh": "她大概以為大家都有看到老師的公告了。",
+          "audio": "sail-listening/audio/G1-L27/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why didn't Mia mention ↔ She probably assumed everyone saw the notice",
+      "explanation": "回答 Why 問句需推測原因，(D) 說明她可能以為大家都已看過公告，邏輯最順。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Should I text Chloe right away, or wait until she's in a better mood?",
+      "stemZh": "我應該馬上傳訊息給 Chloe，還是等她心情好一點再傳？",
+      "stemAudio": "sail-listening/audio/G1-L27/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Give her a little space tonight and check in tomorrow.",
+          "zh": "今晚先給她一點空間，明天再關心她吧。",
+          "audio": "sail-listening/audio/G1-L27/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The movie put everyone in the theater to sleep.",
+          "zh": "這部電影讓戲院裡每個人都睡著了。",
+          "audio": "sail-listening/audio/G1-L27/r11_b.mp3",
+          "trap": "近音陷阱：把 mood 聯想到 movie。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I waited at the bus stop for twenty minutes.",
+          "zh": "對，我在公車站等了二十分鐘。",
+          "audio": "sail-listening/audio/G1-L27/r11_c.mp3",
+          "trap": "選擇問句不能用 Yes 回答，且離題。"
+        },
+        {
+          "key": "D",
+          "text": "Turn right at the library to find the art room.",
+          "zh": "在圖書館右轉就能找到美術教室。",
+          "audio": "sail-listening/audio/G1-L27/r11_d.mp3",
+          "trap": "同字陷阱：把 right away 誤聯想成向右轉。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "wait until she's in a better mood ↔ Give her a little space tonight and check in tomorrow",
+      "explanation": "題目二選一詢問時機，(A) 建議今晚先留空間、明天再聯絡，恰當回應第二個選項。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Did you receive the voice note I sent about the science fair?",
+      "stemZh": "你有收到我傳關於科展的語音訊息嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I took detailed notes during science class.",
+          "zh": "對，我在自然課做了很詳細的筆記。",
+          "audio": "sail-listening/audio/G1-L27/r12_a.mp3",
+          "trap": "一詞多義陷阱：把 voice note（語音訊息）誤當成上課筆記！"
+        },
+        {
+          "key": "B",
+          "text": "The weather looks fair and sunny this weekend.",
+          "zh": "這週末天氣看起來晴朗溫暖。",
+          "audio": "sail-listening/audio/G1-L27/r12_b.mp3",
+          "trap": "一詞多義陷阱：把 science fair（科展）的 fair 誤當成晴朗。"
+        },
+        {
+          "key": "C",
+          "text": "I got it, and your explanation made everything super clear.",
+          "zh": "收到了，你的說明讓整件事超級清楚。",
+          "audio": "sail-listening/audio/G1-L27/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't mailed the postcard to my aunt yet.",
+          "zh": "還沒，我還沒把明信片寄給阿姨。",
+          "audio": "sail-listening/audio/G1-L27/r12_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Did you receive the voice note ↔ I got it, and your explanation made everything super clear",
+      "explanation": "問是否收到語音訊息，(C) 用 I got it 確認收到並肯定內容清楚，最自然。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "How can I tell if someone is joking in plain text?",
+      "stemZh": "我怎麼分辨別人在純文字訊息裡是不是在開玩笑？",
+      "stemAudio": "sail-listening/audio/G1-L27/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The plane landed safely ten minutes ahead of time.",
+          "zh": "飛機提早十分鐘安全降落了。",
+          "audio": "sail-listening/audio/G1-L27/r13_a.mp3",
+          "trap": "同音陷阱：把 plain（純的／直白的）誤聽成 plane（飛機）！"
+        },
+        {
+          "key": "B",
+          "text": "He told a hilarious story at yesterday's camp.",
+          "zh": "他在昨天的營隊講了一個超好笑的故事。",
+          "audio": "sail-listening/audio/G1-L27/r13_b.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I prefer writing with a blue pen.",
+          "zh": "是的，我比較喜歡用藍筆寫字。",
+          "audio": "sail-listening/audio/G1-L27/r13_c.mp3",
+          "trap": "How 問句不能用 Yes 回答，且文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "If you're unsure, it's always fine to ask directly.",
+          "zh": "如果你不確定，直接開口問清楚都沒關係。",
+          "audio": "sail-listening/audio/G1-L27/r13_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How can I tell if someone is joking ↔ If you're unsure, ask directly",
+      "explanation": "問如何判斷純文字是否為玩笑，(D) 給出「不確定就直接問」的實用建議，正確。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Are you okay? You've been awfully silent since lunch.",
+      "stemZh": "你還好嗎？你從午餐後就一直安靜得不太尋常。",
+      "stemAudio": "sail-listening/audio/G1-L27/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm fine—I'm just thinking about how to reply to Jay.",
+          "zh": "我沒事，我只是在想該怎麼回覆 Jay 的訊息。",
+          "audio": "sail-listening/audio/G1-L27/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Lunch at the cafeteria was really delicious today.",
+          "zh": "今天學生餐廳的午餐真的很好吃。",
+          "audio": "sail-listening/audio/G1-L27/r14_b.mp3",
+          "trap": "答非所問：只抓到 lunch，忽略關心。"
+        },
+        {
+          "key": "C",
+          "text": "Please turn on the silent mode before the exam.",
+          "zh": "考試前請記得開啟靜音模式。",
+          "audio": "sail-listening/audio/G1-L27/r14_c.mp3",
+          "trap": "同字陷阱：把人很安靜 silent 誤連到手機靜音模式。"
+        },
+        {
+          "key": "D",
+          "text": "No, I already finished my history homework.",
+          "zh": "沒有，我已經寫完歷史作業了。",
+          "audio": "sail-listening/audio/G1-L27/r14_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Are you okay? You've been silent ↔ I'm fine—just thinking about how to reply",
+      "explanation": "朋友關心怎麼一直沉默不語，(A) 回應沒事並解釋正在想怎麼回訊息，完全符合語境。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Wouldn't it be better to tell the coach in plain words that you're injured?",
+      "stemZh": "用直白的話直接告訴教練你受傷了，不是比較好嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The coach leaves from platform three every hour.",
+          "zh": "這班長途客運每小時從第三月台發車。",
+          "audio": "sail-listening/audio/G1-L27/r15_a.mp3",
+          "trap": "一詞多義陷阱：把 coach（教練）誤當成長途巴士！"
+        },
+        {
+          "key": "B",
+          "text": "I forgot the exact English word for that tool.",
+          "zh": "我忘了那個工具的正確英文單字。",
+          "audio": "sail-listening/audio/G1-L27/r15_b.mp3",
+          "trap": "同字陷阱：只抓到 word，答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "You're right—hiding the pain will only make it worse.",
+          "zh": "你說得對，隱瞞疼痛只會讓傷勢更嚴重。",
+          "audio": "sail-listening/audio/G1-L27/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, our team won the final game by two points.",
+          "zh": "對，我們隊在決賽贏了兩分。",
+          "audio": "sail-listening/audio/G1-L27/r15_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Wouldn't it be better to tell in plain words ↔ You're right—hiding the pain makes it worse",
+      "explanation": "對方建議直接向教練坦白傷勢，(C) 表示認同並補充不說的風險，故選 (C)。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Don't you think waiting hours for a single reply feels stressful?",
+      "stemZh": "你不覺得苦等好幾個小時只為一則回覆讓人很有壓力嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I booked a single room for my uncle.",
+          "zh": "對，我幫叔叔訂了一間單人房。",
+          "audio": "sail-listening/audio/G1-L27/r16_a.mp3",
+          "trap": "一詞多義陷阱：把 a single reply（一則回覆）誤連到單人房！"
+        },
+        {
+          "key": "B",
+          "text": "Totally—I keep checking my screen every few minutes.",
+          "zh": "完全同意，我每隔幾分鐘就忍不住看一次螢幕。",
+          "audio": "sail-listening/audio/G1-L27/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the library closes at nine on weekdays.",
+          "zh": "不是，圖書館平日九點關門。",
+          "audio": "sail-listening/audio/G1-L27/r16_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I waited at the front gate for nearly an hour.",
+          "zh": "我在大門口等了快一個小時。",
+          "audio": "sail-listening/audio/G1-L27/r16_d.mp3",
+          "trap": "同字陷阱：把等訊息誤當成在校門口等人。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "feels stressful ↔ Totally—I keep checking my screen every few minutes",
+      "explanation": "否定疑問句徵求共鳴，(B) 用 Totally 表示完全認同並描述焦慮看螢幕的反應，最貼切。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "What gave you the clue that Tina wasn't actually angry with you?",
+      "stemZh": "是什麼線索讓你發現 Tina 其實沒有在生你的氣？",
+      "stemAudio": "sail-listening/audio/G1-L27/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Her warm voice when she called me after school.",
+          "zh": "她放學後打電話給我時那溫暖的聲音。",
+          "audio": "sail-listening/audio/G1-L27/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, she wore a bright blue jacket today.",
+          "zh": "對，她今天穿了一件亮藍色外套。",
+          "audio": "sail-listening/audio/G1-L27/r17_b.mp3",
+          "trap": "近音陷阱：把 clue /kluː/ 誤聽成 blue /bluː/！且 What 問句不可用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "We solved the mystery puzzle in ten minutes.",
+          "zh": "我們十分鐘就解開了懸疑謎題。",
+          "audio": "sail-listening/audio/G1-L27/r17_c.mp3",
+          "trap": "聯想陷阱：聽到 clue 就跳到解謎遊戲。"
+        },
+        {
+          "key": "D",
+          "text": "She always brings her umbrella on cloudy days.",
+          "zh": "她陰天的時候總是會帶雨傘。",
+          "audio": "sail-listening/audio/G1-L27/r17_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What gave you the clue ↔ Her warm voice when she called",
+      "explanation": "問發現對方沒生氣的線索是什麼，(A) 回答「她放學後通話時溫暖的聲音」，切合題旨。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Why didn't you dare to ask the teacher about the missing grade?",
+      "stemZh": "你怎麼不敢去問老師那個漏掉的成績？",
+      "stemAudio": "sail-listening/audio/G1-L27/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my older sister is in eleventh grade.",
+          "zh": "對，我姊姊現在念十一年級。",
+          "audio": "sail-listening/audio/G1-L27/r18_a.mp3",
+          "trap": "一詞多義陷阱：把 grade（成績）誤當成年級，且 Why 不可答 Yes。"
+        },
+        {
+          "key": "B",
+          "text": "I really care about my classmates' feelings.",
+          "zh": "我真的很在乎同學們的感受。",
+          "audio": "sail-listening/audio/G1-L27/r18_b.mp3",
+          "trap": "近音陷阱：把 dare /dɛr/ 誤聽成 care /kɛr/！"
+        },
+        {
+          "key": "C",
+          "text": "I was worried my message might sound too pushy.",
+          "zh": "我擔心我的訊息聽起來可能會太咄咄逼人。",
+          "audio": "sail-listening/audio/G1-L27/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The teacher returned our essays this morning.",
+          "zh": "老師今天早上發還了我們的作文。",
+          "audio": "sail-listening/audio/G1-L27/r18_d.mp3",
+          "trap": "未說明不敢問的原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why didn't you dare to ask ↔ worried my message might sound too pushy",
+      "explanation": "回答為什麼不敢開口問成績，(C) 說明怕訊息聽起來太強硬，完全符合原因邏輯。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Did Ryan's cold reply cast a shadow over your mood all afternoon?",
+      "stemZh": "Ryan 冷淡的回覆讓你的心情整個下午都蒙上陰影嗎？",
+      "stemAudio": "sail-listening/audio/G1-L27/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we sat under the cool shadow of a big tree.",
+          "zh": "對，我們坐在一棵大樹涼爽的樹蔭下。",
+          "audio": "sail-listening/audio/G1-L27/r19_a.mp3",
+          "trap": "字面陷阱：把 cast a shadow over（影響心情）誤解為坐樹蔭！"
+        },
+        {
+          "key": "B",
+          "text": "A little at first, until he explained he was rushing to catch a bus.",
+          "zh": "一開始有一點，直到他解釋他當時正趕著搭公車。",
+          "audio": "sail-listening/audio/G1-L27/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, he caught a bad cold last Monday.",
+          "zh": "沒有，他上週一得了重感冒。",
+          "audio": "sail-listening/audio/G1-L27/r19_c.mp3",
+          "trap": "一詞多義陷阱：把 cold reply（冷淡回覆）誤當成感冒！"
+        },
+        {
+          "key": "D",
+          "text": "The play has a very talented cast this year.",
+          "zh": "這齣戲今年的演員陣容非常有才華。",
+          "audio": "sail-listening/audio/G1-L27/r19_d.mp3",
+          "trap": "一詞多義陷阱：把動詞 cast 誤當成名詞演員陣容。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "cast a shadow over your mood ↔ A little at first, until he explained",
+      "explanation": "問冷淡回覆是否影響整個下午的心情，(B) 誠實表示起初有點受影響、但對方解釋後就釋懷了，選 (B)。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "How quickly do your friends usually expect you to respond to texts?",
+      "stemZh": "你的朋友通常期待你多快回覆簡訊？",
+      "stemAudio": "sail-listening/audio/G1-L27/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I ran as quickly as I could to catch the MRT.",
+          "zh": "我拚盡全力快跑去趕捷運。",
+          "audio": "sail-listening/audio/G1-L27/r20_a.mp3",
+          "trap": "同字陷阱：只抓到 quickly。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, my best friend lives two blocks away.",
+          "zh": "對，我最好的朋友住在兩個街區外。",
+          "audio": "sail-listening/audio/G1-L27/r20_b.mp3",
+          "trap": "How 問句不能用 Yes 回答，且文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "He is responsible for locking the classroom door.",
+          "zh": "他負責鎖教室的門。",
+          "audio": "sail-listening/audio/G1-L27/r20_c.mp3",
+          "trap": "近音陷阱：把 respond（回應）誤連到 responsible（負責的）。"
+        },
+        {
+          "key": "D",
+          "text": "Most of them are fine as long as I reply within a few hours.",
+          "zh": "他們大多不在意，只要我在幾小時內回覆就好。",
+          "audio": "sail-listening/audio/G1-L27/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How quickly ... expect you to respond ↔ fine as long as I reply within a few hours",
+      "explanation": "題目問多快回訊，(D) 明確以 within a few hours（幾小時內）回應時間長度，正確。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "A short silence does not always mean your friend is upset.",
+      "zh": "短暫的沉默並不總是代表你的朋友在生氣難過。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd01.mp3",
+      "hint": "留意句中的否定頻率副詞，以及句尾形容情緒的字。",
+      "phraseNote": "not always（並不總是：部分否定）",
+      "tip": "silence 結尾是 -ce，does not 唸快時母音弱化，注意不要漏寫 not。"
+    },
+    {
+      "id": "fd02",
+      "text": "Please do not jump to conclusions from one plain text message.",
+      "zh": "請不要只憑一則純文字訊息就妄下結論。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd02.mp3",
+      "hint": "聽清楚勸阻對方的慣用語，以及最後形容訊息的片語。",
+      "phraseNote": "jump to conclusions（妄下結論）",
+      "tip": "conclusions 記得加複數 s；plain text 連讀時 n 與 t 銜接很自然。"
+    },
+    {
+      "id": "fd03",
+      "text": "My phone was on silent, so I missed your urgent alert.",
+      "zh": "我的手機開了靜音，所以我錯過了你的緊急通知。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd03.mp3",
+      "hint": "注意逗號前後的因果關係，以及描述手機狀態的片語。",
+      "phraseNote": "on silent（處於靜音模式）",
+      "tip": "missed 結尾 -ed 發 /t/ 音；alert 的重音在第二音節 a-LERT。"
+    },
+    {
+      "id": "fd04",
+      "text": "We cleared up the misunderstanding with a quick five-minute phone call.",
+      "zh": "我們用一通五分鐘的簡短電話消除了這場誤會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd04.mp3",
+      "hint": "抓出表示「消除」的動詞片語過去式，以及複合形容詞。",
+      "phraseNote": "clear up a misunderstanding（消除誤會）",
+      "tip": "cleared up 連讀時 d 與 u 連成 clear-dup，聽寫時別忘了 -ed！"
+    },
+    {
+      "id": "fd05",
+      "text": "I did not mean to leave you on read last night.",
+      "zh": "我昨晚並不是故意已讀你不回的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd05.mp3",
+      "hint": "注意開頭澄清「不是故意」的說法，以及「已讀不回」的慣用語。",
+      "phraseNote": "leave someone on read（已讀不回）",
+      "tip": "on read 的 read 雖唸 /rɛd/，但拼字是 r-e-a-d，別寫成 red！"
+    },
+    {
+      "id": "fd06",
+      "text": "It is hard to read between the lines in brief texts.",
+      "zh": "在簡短的文字訊息裡很難讀出弦外之音。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd06.mp3",
+      "hint": "聽出「體會言外之意」的四字慣用語，以及句尾的複數名詞。",
+      "phraseNote": "read between the lines（讀出言外之意）",
+      "tip": "lines 和 texts 兩個複數結尾 s 都要聽清楚、拼完整。"
+    },
+    {
+      "id": "fd07",
+      "text": "She spoke in a soft voice to calm her worried classmate.",
+      "zh": "她用溫和的聲音說話，安撫焦慮的同學。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd07.mp3",
+      "hint": "留意過去式動詞、形容聲音的片語，以及最後一位人物。",
+      "phraseNote": "in a soft voice（用溫和的聲音）",
+      "tip": "in a 連讀很快，像 in-a；worried 是形容詞，注意雙 r 與 -ied。"
+    },
+    {
+      "id": "fd08",
+      "text": "I would rather talk face to face than argue through messages.",
+      "zh": "我寧願面對面談，也不要透過訊息爭吵。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd08.mp3",
+      "hint": "抓住表達偏好的固定句型，以及「面對面」的三字片語。",
+      "phraseNote": "would rather A than B；face to face",
+      "tip": "face to face 中間的 to 弱化為 /tə/，不要漏寫介系詞。"
+    },
+    {
+      "id": "fd09",
+      "text": "Take a deep breath before you respond to an angry message.",
+      "zh": "回覆生氣的訊息前，先深呼吸一下。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd09.mp3",
+      "hint": "這是一個祈使句建議，注意時間連接詞後面的動詞。",
+      "phraseNote": "take a deep breath（深呼吸）",
+      "tip": "breath /brɛθ/ 是名詞，別和動詞 breathe 搞混；respond 結尾有 d。"
+    },
+    {
+      "id": "fd10",
+      "text": "Many teens feel nervous when a reply looks shorter than usual.",
+      "zh": "當回覆看起來比平常更短時，許多青少年會感到緊張。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd10.mp3",
+      "hint": "聽清楚主詞群體，以及句尾表示「比平常」的比較結構。",
+      "phraseNote": "shorter than usual（比平常更短）",
+      "tip": "teens 與 usual 都是本回核心字，than usual 後面接形容詞 usual 而非 usually。"
+    },
+    {
+      "id": "fd11",
+      "text": "Sorry for the delay, because I just received your message now.",
+      "zh": "抱歉晚回覆了，因為我現在才剛收到你的訊息。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd11.mp3",
+      "hint": "開頭是道歉用語，逗號後說明剛收到訊息的原因。",
+      "phraseNote": "sorry for the delay（抱歉耽擱了）",
+      "tip": "received 的 -ed 發 /d/ 音，拼寫記得 i 在 e 前面是不對的，c 後面要拼 ei！"
+    },
+    {
+      "id": "fd12",
+      "text": "Even a tiny period can change the mood of a chat.",
+      "zh": "就連一個小小的句點都能改變聊天的氣氛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd12.mp3",
+      "hint": "注意句首強調語氣的副詞，以及「句點」的英文名詞。",
+      "phraseNote": "change the mood（改變氣氛／心情）",
+      "tip": "period 有三個音節 PE-ri-od，mood 的長母音 /uː/ 拼作 oo。"
+    },
+    {
+      "id": "fd13",
+      "text": "Please do not take my playful comment the wrong way today.",
+      "zh": "今天請不要誤會我那句開玩笑的話。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd13.mp3",
+      "hint": "辨認「誤會某事的意思」這組固定片語。",
+      "phraseNote": "take something the wrong way（誤會意思）",
+      "tip": "playful（愛開玩笑的）由 play + ful 組成，wrong 的 w 不發音。"
+    },
+    {
+      "id": "fd14",
+      "text": "I am in math class, so I will get back to you.",
+      "zh": "我現在在上數學課，所以我稍後再回覆你。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd14.mp3",
+      "hint": "聽出說話者現在在哪裡，以及「稍後回覆」的動詞片語。",
+      "phraseNote": "get back to someone（稍後回覆某人）",
+      "tip": "get back to 連唸時停頓很短，注意片語三個字都要完整寫出。"
+    },
+    {
+      "id": "fd15",
+      "text": "Digital messages save time, yet they often hide real emotional clues.",
+      "zh": "數位訊息很省時，但它們常常隱藏真實的情緒線索。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd15.mp3",
+      "hint": "留意轉折連接詞 yet，以及句尾修飾 clues 的形容詞。",
+      "phraseNote": "emotional clues（情緒線索）",
+      "tip": "Digital 重音在第一音節，clues 結尾記得加複數 s。"
+    },
+    {
+      "id": "fd16",
+      "text": "Tell your teammates in plain words what kind of help you need.",
+      "zh": "用直白的話告訴你的隊友你需要哪種幫忙。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd16.mp3",
+      "hint": "祈使句開頭，留意「直白地說」片語與後面的名詞子句。",
+      "phraseNote": "in plain words（用直白的話來說）",
+      "tip": "kind of 唸快時聽起來像 kinda，正式聽寫要還原為 kind of。"
+    },
+    {
+      "id": "fd17",
+      "text": "One cold reply cast a shadow over our whole afternoon together.",
+      "zh": "一則冷淡的回覆替我們一起度過的整個下午蒙上了陰影。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd17.mp3",
+      "hint": "抓住「蒙上陰影」的比喻片語，以及形容整個下午的字。",
+      "phraseNote": "cast a shadow over（給……蒙上陰影）",
+      "tip": "whole 的 w 不發音，與 hole 同音，依句意「整個下午」拼 whole。"
+    },
+    {
+      "id": "fd18",
+      "text": "I suppose Ben forgot to mention the schedule change last night.",
+      "zh": "我猜 Ben 昨晚忘了提到行程更動的事。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd18.mp3",
+      "hint": "開頭是表示推測的片語，接著注意兩個連續動詞。",
+      "phraseNote": "forget to mention（忘了提到）",
+      "tip": "suppose 雙 p、schedule 注意 sch 拼法，mention 結尾 -tion。"
+    },
+    {
+      "id": "fd19",
+      "text": "Instead of guessing quietly, call your partner to ask right away.",
+      "zh": "與其默默猜測，不如立刻打電話問你的組員。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L27/fd19.mp3",
+      "hint": "句首用「而不是……」引出對比，後半句是直接建議。",
+      "phraseNote": "instead of + V-ing；right away（立刻）",
+      "tip": "Instead of 連讀緊密，quietly 注意是 quiet + ly，別和 quite 混淆。"
+    },
+    {
+      "id": "fd20",
+      "text": "Good friends understand when you cannot respond within five short minutes.",
+      "zh": "好朋友能理解你沒辦法在短短五分鐘內就回應。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L27/fd20.mp3",
+      "hint": "聽出時間介系詞「在……之內」，以及否定情態助動詞。",
+      "phraseNote": "respond within ...（在……內回應）",
+      "tip": "cannot 建議連寫一字，within 也是合併拼寫的單一介系詞。"
+    }
+  ]
+}

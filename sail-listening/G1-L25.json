@@ -1,0 +1,3095 @@
+{
+  "id": "G1-L25",
+  "num": 25,
+  "label": "第 25 回：水滴石穿：水流、風與時間如何雕琢大地",
+  "enTitle": "Drop by Drop: How Water, Wind, and Time Carve the Earth",
+  "relatedReading": "對應高一閱讀第 25 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "canyon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "峽谷；深谷",
+      "colloc": "a deep canyon（深邃的峽谷）",
+      "ex": "A narrow river slowly carved this deep canyon over millions of years.",
+      "exZh": "一條狹窄的河流花了數百萬年慢慢雕琢出這座深谷。",
+      "audioW": "sail-listening/audio/G1-L25/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "valley",
+      "type": "word",
+      "pos": "n.",
+      "zh": "山谷；溪谷",
+      "colloc": "a green valley（翠綠的山谷）",
+      "ex": "Early morning mist floated gently across the quiet green valley.",
+      "exZh": "清晨的薄霧輕輕飄過寧靜翠綠的山谷。",
+      "audioW": "sail-listening/audio/G1-L25/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "peak",
+      "type": "word",
+      "pos": "n.",
+      "zh": "山峰；頂點",
+      "colloc": "a snowy peak（覆雪的山峰）",
+      "ex": "We rested on the trail and admired the snowy mountain peak.",
+      "exZh": "我們在步道上休息，欣賞覆滿白雪的山峰。",
+      "audioW": "sail-listening/audio/G1-L25/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "plain",
+      "type": "word",
+      "pos": "n.",
+      "zh": "平原；曠野",
+      "colloc": "a wide plain（遼闊的平原）",
+      "ex": "Wild grass waved across the wide plain under the afternoon wind.",
+      "exZh": "午後的微風中，野草在遼闊的平原上隨風搖曳。",
+      "audioW": "sail-listening/audio/G1-L25/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "slope",
+      "type": "word",
+      "pos": "n.",
+      "zh": "斜坡；山坡",
+      "colloc": "a steep slope（陡峭的山坡）",
+      "ex": "Take small steps as you walk down the steep rocky slope.",
+      "exZh": "走下這段陡峭的多岩山坡時，請放小腳步。",
+      "audioW": "sail-listening/audio/G1-L25/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "stream",
+      "type": "word",
+      "pos": "n.",
+      "zh": "溪流；小河",
+      "colloc": "a clear stream（清澈的溪流）",
+      "ex": "Cold water rushed through the clear stream beside our campsite.",
+      "exZh": "冰涼的溪水在我們營地旁清澈的小河裡奔流。",
+      "audioW": "sail-listening/audio/G1-L25/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "breeze",
+      "type": "word",
+      "pos": "n.",
+      "zh": "微風；和風",
+      "colloc": "a cool breeze（涼爽的微風）",
+      "ex": "A cool breeze blew off the valley and refreshed the hikers.",
+      "exZh": "一陣涼爽的微風從山谷吹來，讓登山客精神一振。",
+      "audioW": "sail-listening/audio/G1-L25/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "thunder",
+      "type": "word",
+      "pos": "n.",
+      "zh": "雷聲；轟鳴聲",
+      "colloc": "distant thunder（遠處的雷聲）",
+      "ex": "When we heard distant thunder, our guide told us to head back.",
+      "exZh": "聽到遠處傳來雷聲時，嚮導要我們折返。",
+      "audioW": "sail-listening/audio/G1-L25/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "rocky",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "多岩石的；崎嶇的",
+      "colloc": "a rocky trail（崎嶇多石的步道）",
+      "ex": "Sturdy hiking boots are helpful on this narrow rocky trail.",
+      "exZh": "走這條狹窄多石的步道時，耐穿的登山鞋很有幫助。",
+      "audioW": "sail-listening/audio/G1-L25/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "wooden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "木製的；木造的",
+      "colloc": "a wooden bridge（木橋）",
+      "ex": "The old wooden bridge creaked softly as we crossed the stream.",
+      "exZh": "我們走過小溪時，那座老舊木橋發出輕微的吱嘎聲。",
+      "audioW": "sail-listening/audio/G1-L25/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "soft",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "柔軟的；鬆軟的",
+      "colloc": "soft soil（鬆軟的泥土）",
+      "ex": "Moving water carries away soft soil much faster than hard rock.",
+      "exZh": "流動的水帶走鬆軟泥土的速度比侵蝕堅硬岩石快得多。",
+      "audioW": "sail-listening/audio/G1-L25/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "clay",
+      "type": "word",
+      "pos": "n.",
+      "zh": "黏土；陶土",
+      "colloc": "wet clay（濕潤的黏土）",
+      "ex": "After the storm, wet clay stuck heavily to our hiking shoes.",
+      "exZh": "暴風雨過後，濕潤的黏土厚厚地黏在我們的登山鞋上。",
+      "audioW": "sail-listening/audio/G1-L25/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "stone",
+      "type": "word",
+      "pos": "n.",
+      "zh": "石頭；石塊",
+      "colloc": "smooth stone（光滑的石頭）",
+      "ex": "Years of flowing water turned the rough stone completely smooth.",
+      "exZh": "經年累月的水流把粗糙的石塊磨得非常光滑。",
+      "audioW": "sail-listening/audio/G1-L25/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "sand",
+      "type": "word",
+      "pos": "n.",
+      "zh": "沙子；細沙",
+      "colloc": "fine sand（細沙）",
+      "ex": "Strong desert winds lift fine sand and shape tall rock pillars.",
+      "exZh": "強勁的沙漠風揚起細沙，雕琢出高聳的岩柱。",
+      "audioW": "sail-listening/audio/G1-L25/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "underground",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "地下的；地底的",
+      "colloc": "an underground river（地下河）",
+      "ex": "An underground river slowly hollowed out this giant limestone cave.",
+      "exZh": "一條地下河慢慢掏空了這座巨大的石灰岩洞穴。",
+      "audioW": "sail-listening/audio/G1-L25/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "cave",
+      "type": "word",
+      "pos": "n.",
+      "zh": "洞穴；山洞",
+      "colloc": "a dark cave（昏暗的洞穴）",
+      "ex": "Bring a bright flashlight before you enter the cool dark cave.",
+      "exZh": "進入陰涼昏暗的洞穴前，記得帶一支明亮的手電筒。",
+      "audioW": "sail-listening/audio/G1-L25/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "roof",
+      "type": "word",
+      "pos": "n.",
+      "zh": "屋頂；洞頂",
+      "colloc": "the cave roof（洞穴頂部）",
+      "ex": "Tiny water drops hung from the rocky roof of the cave.",
+      "exZh": "細小的水珠懸掛在洞穴多岩的頂部。",
+      "audioW": "sail-listening/audio/G1-L25/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "drip",
+      "type": "word",
+      "pos": "v.",
+      "zh": "滴下；滴水",
+      "colloc": "drip steadily（穩定地滴落）",
+      "ex": "Water continues to drip from the ceiling long after the rain stops.",
+      "exZh": "雨停很久之後，水仍不斷從洞頂滴落。",
+      "audioW": "sail-listening/audio/G1-L25/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "drain",
+      "type": "word",
+      "pos": "v.",
+      "zh": "排走；流乾",
+      "colloc": "drain into a river（流入河流）",
+      "ex": "Melted snow drains down the hills into the valley below.",
+      "exZh": "融化的雪水順著山坡流進下方的山谷。",
+      "audioW": "sail-listening/audio/G1-L25/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "slip",
+      "type": "word",
+      "pos": "v.",
+      "zh": "滑倒；滑落",
+      "colloc": "slip on wet rocks（在濕石上滑倒）",
+      "ex": "Hold the railing tightly so you do not slip on wet stones.",
+      "exZh": "緊握欄杆，免得你在濕滑的石頭上滑倒。",
+      "audioW": "sail-listening/audio/G1-L25/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "path",
+      "type": "word",
+      "pos": "n.",
+      "zh": "小徑；步道",
+      "colloc": "stay on the path（留在步道上）",
+      "ex": "Park rangers ask visitors to stay on the marked path at all times.",
+      "exZh": "國家公園管理員要求遊客隨時走在有標記的步道上。",
+      "audioW": "sail-listening/audio/G1-L25/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "view",
+      "type": "word",
+      "pos": "n.",
+      "zh": "景色；視野",
+      "colloc": "a breathtaking view（令人屏息的景色）",
+      "ex": "From the wooden deck, we had a breathtaking view of the canyon.",
+      "exZh": "從木造觀景臺望出去，我們看到了令人屏息的峽谷景色。",
+      "audioW": "sail-listening/audio/G1-L25/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "scene",
+      "type": "word",
+      "pos": "n.",
+      "zh": "景象；場景",
+      "colloc": "a peaceful scene（寧靜的景象）",
+      "ex": "Sunlight shining through canyon mist created an unforgettable scene.",
+      "exZh": "陽光穿透峽谷薄霧，形成一幅令人難忘的景象。",
+      "audioW": "sail-listening/audio/G1-L25/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "background",
+      "type": "word",
+      "pos": "n.",
+      "zh": "背景；遠景",
+      "colloc": "in the background（在背景中）",
+      "ex": "High purple peaks rose quietly in the background of our photo.",
+      "exZh": "高聳的紫色山峰靜靜矗立在我們照片的背景裡。",
+      "audioW": "sail-listening/audio/G1-L25/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "typical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "典型的；常見的",
+      "colloc": "a typical summer storm（典型的夏季雷陣雨）",
+      "ex": "Sudden afternoon rain is a typical weather pattern in these mountains.",
+      "exZh": "午後突來的陣雨是這片山區典型的天氣型態。",
+      "audioW": "sail-listening/audio/G1-L25/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "wild",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "野生的；自然原始的",
+      "colloc": "wild rivers（自然奔流的野溪）",
+      "ex": "Few visitors ever reach this quiet corner of the wild canyon.",
+      "exZh": "很少有遊客能抵達這片原始峽谷的幽靜角落。",
+      "audioW": "sail-listening/audio/G1-L25/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "wonder",
+      "type": "word",
+      "pos": "n.",
+      "zh": "奇觀；奇蹟",
+      "colloc": "a natural wonder（自然奇觀）",
+      "ex": "Millions of travelers visit this natural wonder every single year.",
+      "exZh": "每年都有數百萬旅客造訪這座自然奇觀。",
+      "audioW": "sail-listening/audio/G1-L25/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "dinosaur",
+      "type": "word",
+      "pos": "n.",
+      "zh": "恐龍",
+      "colloc": "dinosaur tracks（恐龍足跡）",
+      "ex": "Scientists found ancient dinosaur tracks pressed into the canyon rock.",
+      "exZh": "科學家在峽谷岩層中發現了古老的恐龍足跡。",
+      "audioW": "sail-listening/audio/G1-L25/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "scientist",
+      "type": "word",
+      "pos": "n.",
+      "zh": "科學家",
+      "colloc": "an earth scientist（地球科學家）",
+      "ex": "The earth scientist studied rock layers to measure the valley's age.",
+      "exZh": "那位地球科學家研究岩層來推算這座山谷的年齡。",
+      "audioW": "sail-listening/audio/G1-L25/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "force",
+      "type": "word",
+      "pos": "n.",
+      "zh": "力量；作用力",
+      "colloc": "a powerful force（強大的力量）",
+      "ex": "Even gentle rain becomes a powerful force over thousands of years.",
+      "exZh": "就算是細雨，經過數千年也會成為一股強大的力量。",
+      "audioW": "sail-listening/audio/G1-L25/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "destroy",
+      "type": "word",
+      "pos": "v.",
+      "zh": "摧毀；破壞",
+      "colloc": "destroy fragile rock（破壞脆弱岩層）",
+      "ex": "Careless tourists can easily destroy rock shapes built over centuries.",
+      "exZh": "粗心的遊客很容易就破壞掉歷經數百年才形成的岩石地貌。",
+      "audioW": "sail-listening/audio/G1-L25/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "protect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保護；維護",
+      "colloc": "protect the environment（保護環境）",
+      "ex": "Local citizens work together to protect the valley from heavy pollution.",
+      "exZh": "當地居民齊心協力保護這座山谷免受嚴重污染。",
+      "audioW": "sail-listening/audio/G1-L25/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "strict",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴格的；嚴密的",
+      "colloc": "strict park rules（嚴格的園區規定）",
+      "ex": "The national park follows strict rules to keep wildlife safe.",
+      "exZh": "這座國家公園遵守嚴格規定以維護野生動物的安全。",
+      "audioW": "sail-listening/audio/G1-L25/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "beneath",
+      "type": "word",
+      "pos": "prep.",
+      "zh": "在……之下；在……底下",
+      "colloc": "beneath the surface（在地表之下）",
+      "ex": "Hidden streams flow silently far beneath the dry desert surface.",
+      "exZh": "隱密的溪流在乾燥的沙漠地表深處靜靜流淌。",
+      "audioW": "sail-listening/audio/G1-L25/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "endless",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "無盡的；綿延不絕的",
+      "colloc": "endless patience（無窮的耐心）",
+      "ex": "Nature shapes tall cliffs with endless patience and steady motion.",
+      "exZh": "大自然以無窮的耐心和持續不斷的推移雕琢出高聳峭壁。",
+      "audioW": "sail-listening/audio/G1-L25/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "drop by drop",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一滴一滴地；點滴累積",
+      "colloc": "carve rock drop by drop（一滴一滴雕琢岩石）",
+      "ex": "Falling water wears down solid stone drop by drop over time.",
+      "exZh": "落下的水珠隨時間推移，一滴一滴磨平堅硬的石頭。",
+      "audioW": "sail-listening/audio/G1-L25/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "brush against",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "輕輕拂過；擦過",
+      "colloc": "brush against one's cheek（輕拂臉頰）",
+      "ex": "A cool mountain breeze brushed against my cheek near the peak.",
+      "exZh": "在山頂附近，一陣涼爽的山風輕輕拂過我的臉頰。",
+      "audioW": "sail-listening/audio/G1-L25/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "earthly treasures",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "大地的珍寶；世間珍寶",
+      "colloc": "guard earthly treasures（守護大地珍寶）",
+      "ex": "National parks help guard these earthly treasures for future generations.",
+      "exZh": "國家公園協助為後代子孫守護這些大地的珍寶。",
+      "audioW": "sail-listening/audio/G1-L25/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "wear away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "侵蝕；逐漸磨損",
+      "colloc": "wear away the cliff（侵蝕峭壁）",
+      "ex": "Wind and rain slowly wear away the edges of the cliff.",
+      "exZh": "風雨慢慢侵蝕著峭壁的邊緣。",
+      "audioW": "sail-listening/audio/G1-L25/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "over time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "隨著時間推移；久而久之",
+      "colloc": "change over time（隨時間改變）",
+      "ex": "Small cracks in the rock grow much wider over time.",
+      "exZh": "岩石上的細小裂縫會隨著時間推移越裂越寬。",
+      "audioW": "sail-listening/audio/G1-L25/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "watch one's step",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "小心腳步；留意腳下",
+      "colloc": "watch your step on the trail（走步道要小心腳下）",
+      "ex": "Please watch your step because the wooden stairs are wet today.",
+      "exZh": "今天木頭階梯很濕滑，請務必小心腳步。",
+      "audioW": "sail-listening/audio/G1-L25/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "keep a record",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "做紀錄；保留紀錄",
+      "colloc": "keep a record of rainfall（記錄降雨量）",
+      "ex": "Park scientists keep a careful record of yearly water levels.",
+      "exZh": "園區科學家仔細記錄每年的水位變化。",
+      "audioW": "sail-listening/audio/G1-L25/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take a close look",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "仔細觀察；近距離看",
+      "colloc": "take a close look at the layers（仔細看岩層）",
+      "ex": "Take a close look at the stone wall to see colorful bands.",
+      "exZh": "仔細觀察這面石壁，就能看見色彩繽紛的條紋。",
+      "audioW": "sail-listening/audio/G1-L25/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "cut through",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "切穿；穿過",
+      "colloc": "cut through hard rock（切穿堅硬岩石）",
+      "ex": "The fast river cut through thick layers of stone to form a gorge.",
+      "exZh": "湍急的河流切穿厚重的岩層，形成了一座峽谷。",
+      "audioW": "sail-listening/audio/G1-L25/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "leave no trace",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "不留痕跡；無痕山林",
+      "colloc": "follow leave no trace habits（落實無痕山林習慣）",
+      "ex": "Good hikers carry out their trash and leave no trace behind.",
+      "exZh": "優秀的登山客會把垃圾帶下山，做到不留痕跡。",
+      "audioW": "sail-listening/audio/G1-L25/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "rather than",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；與其……不如",
+      "colloc": "walk rather than drive（走路而不是開車）",
+      "ex": "We took the shaded valley trail rather than the sunny ridge.",
+      "exZh": "我們選擇走陰涼的山谷步道，而不是曝曬的山稜線。",
+      "audioW": "sail-listening/audio/G1-L25/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "every single",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "每一個；全部的",
+      "colloc": "every single drop（每一滴水）",
+      "ex": "Every single water drop adds a tiny share to the canyon's depth.",
+      "exZh": "每一滴水都為這座峽谷的深度貢獻了微小的力量。",
+      "audioW": "sail-listening/audio/G1-L25/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "pack light",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "輕裝出行；精簡行李",
+      "colloc": "pack light for the hike（輕裝去健行）",
+      "ex": "Remember to pack light so your baggage will not slow you down.",
+      "exZh": "記得輕裝出行，行李才不會拖慢你的腳步。",
+      "audioW": "sail-listening/audio/G1-L25/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "play a part in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在……中扮演角色；促成",
+      "colloc": "play a part in shaping land（在地形塑造中扮演角色）",
+      "ex": "Freezing ice also plays a big part in breaking mountain rock.",
+      "exZh": "結冰的冰塊也在裂解山石的過程中扮演重要角色。",
+      "audioW": "sail-listening/audio/G1-L25/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "set strict rules",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "訂定嚴格規定",
+      "colloc": "set strict rules for visitors（對遊客訂定嚴格規定）",
+      "ex": "The park had to set strict rules to protect its fragile caves.",
+      "exZh": "園區不得不訂定嚴格規定來保護脆弱的洞穴。",
+      "audioW": "sail-listening/audio/G1-L25/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L25/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "A cool breeze brushed against my cheek as we entered the canyon.",
+      "zh": "我們走進峽谷時，一陣涼風輕輕拂過我的臉頰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c01.mp3",
+      "tokens": [
+        "A cool ",
+        {
+          "blank": "breeze"
+        },
+        " ",
+        {
+          "blank": "brushed"
+        },
+        " ",
+        {
+          "blank": "against"
+        },
+        " my ",
+        {
+          "blank": "cheek"
+        },
+        " as we entered the ",
+        {
+          "blank": "canyon"
+        },
+        "."
+      ],
+      "choices": [
+        "freeze",
+        "canyon",
+        "check",
+        "again",
+        "cheek",
+        "against",
+        "brushed",
+        "breeze",
+        "pushed"
+      ],
+      "phraseNote": "brush against（輕輕拂過）：形容微風、樹葉或衣物輕輕擦過身體。",
+      "tip": "注意 breeze（微風）與 freeze（結冰）只有字首不同，cheek（臉頰）母音長音別誤聽成 check。"
+    },
+    {
+      "id": "c02",
+      "text": "Over millions of years, a clear stream slowly cut through solid stone.",
+      "zh": "歷經數百萬年，一條清澈的溪流慢慢切穿了堅硬的石塊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c02.mp3",
+      "tokens": [
+        "Over ",
+        {
+          "blank": "millions"
+        },
+        " of years, a clear ",
+        {
+          "blank": "stream"
+        },
+        " ",
+        {
+          "blank": "slowly"
+        },
+        " cut ",
+        {
+          "blank": "through"
+        },
+        " solid ",
+        {
+          "blank": "stone"
+        },
+        "."
+      ],
+      "choices": [
+        "million",
+        "through",
+        "slowly",
+        "stream",
+        "though",
+        "storm",
+        "millions",
+        "steam",
+        "stone"
+      ],
+      "phraseNote": "cut through（切穿；開闢出一條路）：地形描述高頻片語。",
+      "tip": "stream（溪流）比 steam（蒸氣）多一個 r 音，through 與 though 聽清楚字首 thr-。"
+    },
+    {
+      "id": "c03",
+      "text": "Watch your step on the wooden stairs because wet clay makes them slippery.",
+      "zh": "走木頭階梯時要小心腳步，因為濕黏土會讓階梯很滑。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c03.mp3",
+      "tokens": [
+        "Watch your ",
+        {
+          "blank": "step"
+        },
+        " on the ",
+        {
+          "blank": "wooden"
+        },
+        " ",
+        {
+          "blank": "stairs"
+        },
+        " because wet ",
+        {
+          "blank": "clay"
+        },
+        " makes them ",
+        {
+          "blank": "slippery"
+        },
+        "."
+      ],
+      "choices": [
+        "wooden",
+        "stars",
+        "play",
+        "step",
+        "woolen",
+        "clay",
+        "slippery",
+        "stop",
+        "stairs"
+      ],
+      "phraseNote": "watch one's step（小心腳步）：旅遊和登山情境最常見的提醒。",
+      "tip": "stairs（階梯）與 stars（星星）母音不同，clay（黏土）注意 cl- 連音別聽成 play。"
+    },
+    {
+      "id": "c04",
+      "text": "Water drops from the cave roof keep building strange shapes drop by drop.",
+      "zh": "從洞穴頂部滴落的水珠一滴一滴不斷堆疊出奇特的形狀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c04.mp3",
+      "tokens": [
+        "Water ",
+        {
+          "blank": "drops"
+        },
+        " from the ",
+        {
+          "blank": "cave"
+        },
+        " ",
+        {
+          "blank": "roof"
+        },
+        " keep ",
+        {
+          "blank": "building"
+        },
+        " ",
+        {
+          "blank": "strange"
+        },
+        " shapes drop by drop."
+      ],
+      "choices": [
+        "strange",
+        "room",
+        "drops",
+        "building",
+        "strong",
+        "cave",
+        "roof",
+        "wave",
+        "crops"
+      ],
+      "phraseNote": "drop by drop（一滴一滴地）：強調微小力量長期累積的效果。",
+      "tip": "cave（洞穴）與 wave（海浪）只差子音 c/w，roof（頂部）尾音是 f，別聽成 room。"
+    },
+    {
+      "id": "c05",
+      "text": "An earth scientist kept a careful record of every rocky slope here.",
+      "zh": "一位地球科學家仔細記錄了這裡每一座多岩山坡的變化。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c05.mp3",
+      "tokens": [
+        "An earth ",
+        {
+          "blank": "scientist"
+        },
+        " kept a ",
+        {
+          "blank": "careful"
+        },
+        " ",
+        {
+          "blank": "record"
+        },
+        " of every ",
+        {
+          "blank": "rocky"
+        },
+        " ",
+        {
+          "blank": "slope"
+        },
+        " here."
+      ],
+      "choices": [
+        "sleep",
+        "rocky",
+        "record",
+        "scientist",
+        "lucky",
+        "science",
+        "slope",
+        "careful",
+        "recorder"
+      ],
+      "phraseNote": "keep a record of（保留……的紀錄）：名詞 record 重音在第一音節 RE-cord。",
+      "tip": "注意名詞 record（紀錄）與動詞 record（錄音）重音位置不同，slope（斜坡）尾音清楚收 p。"
+    },
+    {
+      "id": "c06",
+      "text": "Park rangers set strict rules so careless visitors will not destroy the valley.",
+      "zh": "公園管理員訂定嚴格規定，以免粗心的遊客破壞這座山谷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c06.mp3",
+      "tokens": [
+        "Park rangers set ",
+        {
+          "blank": "strict"
+        },
+        " ",
+        {
+          "blank": "rules"
+        },
+        " so ",
+        {
+          "blank": "careless"
+        },
+        " visitors will not ",
+        {
+          "blank": "destroy"
+        },
+        " the ",
+        {
+          "blank": "valley"
+        },
+        "."
+      ],
+      "choices": [
+        "strict",
+        "careless",
+        "alley",
+        "street",
+        "valley",
+        "careful",
+        "roles",
+        "destroy",
+        "rules"
+      ],
+      "phraseNote": "set strict rules（訂定嚴格規定）：環保與公共場域聽力高頻搭配。",
+      "tip": "strict（嚴格的）字尾有 ct 氣音，別跟 street（街道）搞混；valley 注意字首 v 咬唇音。"
+    },
+    {
+      "id": "c07",
+      "text": "In the background of our photo, snowy peaks rise above the wide plain.",
+      "zh": "在我們照片的背景裡，覆雪山峰高聳在遼闊平原之上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c07.mp3",
+      "tokens": [
+        "In the ",
+        {
+          "blank": "background"
+        },
+        " of our ",
+        {
+          "blank": "photo"
+        },
+        ", snowy ",
+        {
+          "blank": "peaks"
+        },
+        " rise ",
+        {
+          "blank": "above"
+        },
+        " the wide ",
+        {
+          "blank": "plain"
+        },
+        "."
+      ],
+      "choices": [
+        "photo",
+        "plain",
+        "playground",
+        "peaks",
+        "packs",
+        "background",
+        "above",
+        "about",
+        "plane"
+      ],
+      "phraseNote": "in the background（在背景中）：描述畫面構圖時非常實用。",
+      "tip": "peaks（山峰）長母音 [i:] 別誤聽成 packs（背包），plain（平原）與 plane（飛機）同音要靠語境判斷！"
+    },
+    {
+      "id": "c08",
+      "text": "Pack a light raincoat because afternoon thunder is typical in this wild valley.",
+      "zh": "帶一件輕便雨衣，因為午後雷聲在這片原始山谷裡很常見。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c08.mp3",
+      "tokens": [
+        "Pack a light ",
+        {
+          "blank": "raincoat"
+        },
+        " because afternoon ",
+        {
+          "blank": "thunder"
+        },
+        " is ",
+        {
+          "blank": "typical"
+        },
+        " in this ",
+        {
+          "blank": "wild"
+        },
+        " ",
+        {
+          "blank": "valley"
+        },
+        "."
+      ],
+      "choices": [
+        "typical",
+        "thunder",
+        "valley",
+        "topic",
+        "raincoat",
+        "wild",
+        "rainbow",
+        "wide",
+        "under"
+      ],
+      "phraseNote": "typical in ...（在某地很典型常見）：常用來描述當地氣候或文化特色。",
+      "tip": "raincoat（雨衣）別誤聽成 rainbow（彩虹），wild（原始的）有 l 音，跟 wide（寬廣的）要分清。"
+    },
+    {
+      "id": "c09",
+      "text": "Gentle rain may seem weak, yet it wears away soft sand over time.",
+      "zh": "細雨看起來或許微弱，但隨著時間推移會逐漸侵蝕鬆軟的沙地。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c09.mp3",
+      "tokens": [
+        "Gentle rain may ",
+        {
+          "blank": "seem"
+        },
+        " ",
+        {
+          "blank": "weak"
+        },
+        ", yet it ",
+        {
+          "blank": "wears"
+        },
+        " away ",
+        {
+          "blank": "soft"
+        },
+        " ",
+        {
+          "blank": "sand"
+        },
+        " over time."
+      ],
+      "choices": [
+        "salt",
+        "wears",
+        "soft",
+        "sand",
+        "seem",
+        "wares",
+        "week",
+        "weak",
+        "seen"
+      ],
+      "phraseNote": "wear away（逐漸侵蝕；磨損）與 over time（隨著時間推移）常搭配使用。",
+      "tip": "weak（微弱的）與 week（星期）同音，sand（沙）與 salt（鹽）注意尾音 -nd 鼻音。"
+    },
+    {
+      "id": "c10",
+      "text": "Hidden streams flow silently far beneath the dry desert floor.",
+      "zh": "隱密的溪流在乾燥的沙漠地表深處靜靜流淌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c10.mp3",
+      "tokens": [
+        {
+          "blank": "Hidden"
+        },
+        " ",
+        {
+          "blank": "streams"
+        },
+        " flow ",
+        {
+          "blank": "silently"
+        },
+        " far ",
+        {
+          "blank": "beneath"
+        },
+        " the dry ",
+        {
+          "blank": "desert"
+        },
+        " floor."
+      ],
+      "choices": [
+        "Hidden",
+        "between",
+        "Hitting",
+        "desert",
+        "streets",
+        "dessert",
+        "streams",
+        "beneath",
+        "silently"
+      ],
+      "phraseNote": "beneath the floor / surface（在地表之下）：比 under 更具書面與科普感。",
+      "tip": "desert（沙漠，重音在前）和 dessert（甜點，重音在後）是高中英聽超經典混淆組！"
+    },
+    {
+      "id": "c11",
+      "text": "Take a close look at the cliff to spot ancient dinosaur tracks.",
+      "zh": "仔細看看那面峭壁，就能發現古老的恐龍足跡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c11.mp3",
+      "tokens": [
+        "Take a ",
+        {
+          "blank": "close"
+        },
+        " look at the ",
+        {
+          "blank": "cliff"
+        },
+        " to ",
+        {
+          "blank": "spot"
+        },
+        " ",
+        {
+          "blank": "ancient"
+        },
+        " ",
+        {
+          "blank": "dinosaur"
+        },
+        " tracks."
+      ],
+      "choices": [
+        "close",
+        "click",
+        "cliff",
+        "stop",
+        "accent",
+        "ancient",
+        "spot",
+        "dinosaur",
+        "closed"
+      ],
+      "phraseNote": "take a close look at（仔細觀察……）：此處 close 為形容詞「仔細的」，尾音唸 [s]。",
+      "tip": "spot（發現；認出）和 stop（停止）字母順序相反，聽清楚 p 與 t 的前後位置。"
+    },
+    {
+      "id": "c12",
+      "text": "We chose the shaded forest path rather than the hot rocky ridge.",
+      "zh": "我們選擇了陰涼的森林小徑，而不是炎熱的多石山稜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c12.mp3",
+      "tokens": [
+        "We ",
+        {
+          "blank": "chose"
+        },
+        " the ",
+        {
+          "blank": "shaded"
+        },
+        " forest ",
+        {
+          "blank": "path"
+        },
+        " ",
+        {
+          "blank": "rather"
+        },
+        " than the hot ",
+        {
+          "blank": "rocky"
+        },
+        " ridge."
+      ],
+      "choices": [
+        "choose",
+        "rather",
+        "shaded",
+        "father",
+        "chose",
+        "rocky",
+        "path",
+        "shared",
+        "pass"
+      ],
+      "phraseNote": "rather than（而不是）：聽力對比題關鍵訊號詞，重點通常在 rather than 前面。",
+      "tip": "chose 是過去式 [oʊ]，path（小徑）咬舌音 th 別跟 pass（通過）混淆。"
+    },
+    {
+      "id": "c13",
+      "text": "Every single visitor should pack light and leave no trace in the park.",
+      "zh": "每一位遊客都應該輕裝簡行，在園區裡做到無痕山林。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c13.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "single"
+        },
+        " ",
+        {
+          "blank": "visitor"
+        },
+        " should pack ",
+        {
+          "blank": "light"
+        },
+        " and ",
+        {
+          "blank": "leave"
+        },
+        " no ",
+        {
+          "blank": "trace"
+        },
+        " in the park."
+      ],
+      "choices": [
+        "right",
+        "signal",
+        "live",
+        "light",
+        "visitor",
+        "track",
+        "trace",
+        "leave",
+        "single"
+      ],
+      "phraseNote": "every single（每一個）加強語氣；leave no trace（無痕山林）是重要環保原則。",
+      "tip": "single（單一的）與 signal（訊號）音節結構相似，leave（留下，長音）與 live（居住，短音）要聽準。"
+    },
+    {
+      "id": "c14",
+      "text": "After heavy rain, muddy water quickly drains down the steep mountain slope.",
+      "zh": "大雨過後，泥水很快就會順著陡峭的山坡流走。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c14.mp3",
+      "tokens": [
+        "After ",
+        {
+          "blank": "heavy"
+        },
+        " rain, ",
+        {
+          "blank": "muddy"
+        },
+        " water quickly ",
+        {
+          "blank": "drains"
+        },
+        " down the ",
+        {
+          "blank": "steep"
+        },
+        " mountain ",
+        {
+          "blank": "slope"
+        },
+        "."
+      ],
+      "choices": [
+        "drains",
+        "steep",
+        "healthy",
+        "trains",
+        "muddy",
+        "slow",
+        "sleep",
+        "heavy",
+        "slope"
+      ],
+      "phraseNote": "drain down（順著流走／排乾）：描述地形排水的高頻動詞。",
+      "tip": "drains（流走）字首 dr- 濁音別聽成 trains（火車），steep（陡峭的）尾音收 p。"
+    },
+    {
+      "id": "c15",
+      "text": "Many citizens join weekend cleanups to protect these precious earthly treasures.",
+      "zh": "許多市民參加週末淨山活動，來保護這些珍貴的大地寶藏。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c15.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "citizens"
+        },
+        " ",
+        {
+          "blank": "join"
+        },
+        " weekend cleanups to ",
+        {
+          "blank": "protect"
+        },
+        " these precious ",
+        {
+          "blank": "earthly"
+        },
+        " ",
+        {
+          "blank": "treasures"
+        },
+        "."
+      ],
+      "choices": [
+        "project",
+        "measures",
+        "protect",
+        "early",
+        "treasures",
+        "earthly",
+        "citizens",
+        "join",
+        "cities"
+      ],
+      "phraseNote": "earthly treasures（大地的珍寶）：呼應自然景觀需要世代守護的主題。",
+      "tip": "protect（保護）與 project（計畫）常被混聽；earthly（大地的）有 th 音，別誤當成 early（早的）。"
+    },
+    {
+      "id": "c16",
+      "text": "We stood on the wooden deck to enjoy a peaceful sunset scene.",
+      "zh": "我們站在木造觀景臺上，欣賞寧靜的夕陽景象。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c16.mp3",
+      "tokens": [
+        "We ",
+        {
+          "blank": "stood"
+        },
+        " on the ",
+        {
+          "blank": "wooden"
+        },
+        " deck to ",
+        {
+          "blank": "enjoy"
+        },
+        " a ",
+        {
+          "blank": "peaceful"
+        },
+        " sunset ",
+        {
+          "blank": "scene"
+        },
+        "."
+      ],
+      "choices": [
+        "peaceful",
+        "stone",
+        "screen",
+        "wooden",
+        "woolen",
+        "seen",
+        "stood",
+        "scene",
+        "enjoy"
+      ],
+      "phraseNote": "wooden deck（木造觀景臺／甲板）：國家公園與海邊常見設施。",
+      "tip": "scene（景象）與 seen（過去分詞）同音，前面有形容詞 peaceful 時一定是名詞 scene！"
+    },
+    {
+      "id": "c17",
+      "text": "An underground river can hollow out a huge cave with endless patience.",
+      "zh": "一條地下河能憑著無窮的耐心掏空出一座巨大的洞穴。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c17.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "underground"
+        },
+        " river can ",
+        {
+          "blank": "hollow"
+        },
+        " out a ",
+        {
+          "blank": "huge"
+        },
+        " ",
+        {
+          "blank": "cave"
+        },
+        " with ",
+        {
+          "blank": "endless"
+        },
+        " patience."
+      ],
+      "choices": [
+        "cave",
+        "understand",
+        "follow",
+        "hug",
+        "huge",
+        "underground",
+        "endless",
+        "care",
+        "hollow"
+      ],
+      "phraseNote": "hollow out（掏空；挖空）：常用來解釋洞穴與岩洞的形成。",
+      "tip": "underground（地下的）音節節奏和 understand（理解）很像，搭配 river 與 cave 就能瞬間辨認。"
+    },
+    {
+      "id": "c18",
+      "text": "Freezing ice plays a surprising part in breaking thick canyon walls apart.",
+      "zh": "結冰的冰塊在裂解厚實峽谷岩壁的過程中扮演著令人驚訝的角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c18.mp3",
+      "tokens": [
+        {
+          "blank": "Freezing"
+        },
+        " ice ",
+        {
+          "blank": "plays"
+        },
+        " a ",
+        {
+          "blank": "surprising"
+        },
+        " part in ",
+        {
+          "blank": "breaking"
+        },
+        " thick canyon ",
+        {
+          "blank": "walls"
+        },
+        " apart."
+      ],
+      "choices": [
+        "breaking",
+        "baking",
+        "walks",
+        "surprising",
+        "places",
+        "Freezing",
+        "Breathing",
+        "plays",
+        "walls"
+      ],
+      "phraseNote": "play a part in + V-ing（在……中扮演角色）：常搭配形容詞 big / key / surprising。",
+      "tip": "Freezing（結冰的）字首 fr- 別誤聽成 Breathing（呼吸的），walls（牆壁）與 walks（散步）差在尾音。"
+    },
+    {
+      "id": "c19",
+      "text": "Do not bring extra baggage if you plan to climb the rocky peak.",
+      "zh": "如果你打算攀登這座多石的山峰，就別帶多餘的行李。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/c19.mp3",
+      "tokens": [
+        "Do not bring ",
+        {
+          "blank": "extra"
+        },
+        " ",
+        {
+          "blank": "baggage"
+        },
+        " if you ",
+        {
+          "blank": "plan"
+        },
+        " to ",
+        {
+          "blank": "climb"
+        },
+        " the rocky ",
+        {
+          "blank": "peak"
+        },
+        "."
+      ],
+      "choices": [
+        "peek",
+        "baggage",
+        "climb",
+        "extra",
+        "calm",
+        "plain",
+        "plan",
+        "package",
+        "peak"
+      ],
+      "phraseNote": "extra baggage（多餘的行李）：baggage 為不可數名詞，後面不加 s。",
+      "tip": "baggage（行李）字首 b- 與 package（包裹）字首 p- 要分清楚，climb 的字尾 b 不發音！"
+    },
+    {
+      "id": "c20",
+      "text": "Standing before this natural wonder made everyone feel small yet deeply amazed.",
+      "zh": "站在這座自然奇觀面前，讓每個人感到渺小卻又深深讚嘆。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Standing"
+        },
+        " before this ",
+        {
+          "blank": "natural"
+        },
+        " ",
+        {
+          "blank": "wonder"
+        },
+        " made everyone feel ",
+        {
+          "blank": "small"
+        },
+        " yet deeply ",
+        {
+          "blank": "amazed"
+        },
+        "."
+      ],
+      "choices": [
+        "natural",
+        "small",
+        "amazing",
+        "Starting",
+        "smart",
+        "wonder",
+        "amazed",
+        "Standing",
+        "wander"
+      ],
+      "phraseNote": "natural wonder（自然奇觀）：形容大峽谷、鐘乳石洞等鬼斧神工的地景。",
+      "tip": "wonder（奇觀）母音唸 [ʌ]，別與 wander（漫遊）[ɑ] 混淆；形容「人感到驚訝」要用 amazed。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "drop by drop",
+      "sentence": "People expect only giant earthquakes to reshape land, yet quiet water carves deeper canyons drop by drop.",
+      "sentenceZh": "人們總以為只有大地震能重塑地表，但靜靜流動的水卻能一滴一滴雕琢出更深的峽谷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m01.mp3",
+      "prompt": "說話者想透過這句話傳達什麼核心觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "大地震比水流更能快速創造出深邃且穩定的峽谷地形"
+        },
+        {
+          "key": "B",
+          "text": "看似微小的水流經過長期累積，塑造地表的力量其實非常驚人"
+        },
+        {
+          "key": "C",
+          "text": "唯有在地震頻傳的山谷地區，水流才有辦法慢慢切穿岩石"
+        },
+        {
+          "key": "D",
+          "text": "現代科學家認為水流對峽谷深度的影響遠不如過去想像的大"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "句子用 yet 轉折，對比「人們以為只有大地震」與「細水長流雕出更深峽谷」，強調點滴累積的驚人力量。",
+      "phraseNote": "drop by drop（一滴一滴地）；yet（然而，帶出作者真正立場）",
+      "tip": "聽到 People expect ..., yet ... 結構時，作者的真正主張一定在 yet 後面！"
+    },
+    {
+      "id": "m02",
+      "targetWord": "rather than",
+      "sentence": "Let's take the shaded valley path rather than the open ridge, or the afternoon sun will drain our energy.",
+      "sentenceZh": "我們走陰涼的山谷步道而不要走空曠的山稜線吧，不然午後太陽會耗盡我們的體力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m02.mp3",
+      "prompt": "說話者為什麼建議改走山谷步道？",
+      "options": [
+        {
+          "key": "A",
+          "text": "山稜線的風景不如山谷迷人，而且路程長得多"
+        },
+        {
+          "key": "B",
+          "text": "午後山區容易起大霧，走在山稜線上比較容易迷路"
+        },
+        {
+          "key": "C",
+          "text": "山谷步道的坡度比較陡峭，能順便訓練大家的腿部肌力"
+        },
+        {
+          "key": "D",
+          "text": "擔心烈日曝曬讓大家體力透支，走有樹蔭的路比較舒適省力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "rather than 後面是要避開的選項（open ridge），原因在 or 後面：太陽會 drain our energy（耗盡體力）。",
+      "phraseNote": "rather than（而不是）；drain one's energy（耗盡體力）",
+      "tip": "聽到 A rather than B，記得說話者要選的是 A，不要被後面出現的 B 干擾！"
+    },
+    {
+      "id": "m03",
+      "targetWord": "strict",
+      "sentence": "Although some travelers complain that the cave rules are too strict, those limits keep the ancient rock walls untouched.",
+      "sentenceZh": "雖然有些旅客抱怨洞穴規定太嚴格，但這些限制讓古老的岩壁得以維持完好無損。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m03.mp3",
+      "prompt": "說話者對這些嚴格的洞穴規定抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "支持這些規定，因為它們能有效保護古老岩壁不受破壞"
+        },
+        {
+          "key": "B",
+          "text": "同意旅客的抱怨，認為園區應該放寬參觀動線與拍照限制"
+        },
+        {
+          "key": "C",
+          "text": "懷疑嚴格規定是否真能阻止岩壁風化，建議改採其他做法"
+        },
+        {
+          "key": "D",
+          "text": "覺得洞穴本身已經夠堅固，不需要花太多人力執行園區限制"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Although 引導讓步（旅客抱怨太嚴），主句才是說話者立場：這些限制保護了古老岩壁。",
+      "phraseNote": "Although A, B（雖然 A，但更重要的是 B）；keep ... untouched（保持完好無損）",
+      "tip": "遇到 Although / Though 開頭的句子，重點立場一定落在逗號後的主句！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "slip",
+      "sentence": "You might feel silly wearing heavy boots on such a short trail, but one wet clay slope is all it takes to make you slip.",
+      "sentenceZh": "在這麼短的步道穿厚重登山鞋或許有點小題大作，但只要一段濕黏土斜坡就足以讓你滑倒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m04.mp3",
+      "prompt": "說話者想給聽眾什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這條步道距離很短，穿一般輕便運動鞋就能輕鬆走完"
+        },
+        {
+          "key": "B",
+          "text": "如果天氣預報會下雨，最好直接取消這次的山谷健行行程"
+        },
+        {
+          "key": "C",
+          "text": "即使路線不長，為了防滑安全還是應該穿著抓地力好的鞋子"
+        },
+        {
+          "key": "D",
+          "text": "厚重登山鞋容易沾滿濕黏土，反而會增加在斜坡跌倒的風險"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "用 but 轉折點出風險：只要遇到一段濕黏土坡就可能滑倒，因此肯定穿厚重登山鞋的必要性。",
+      "phraseNote": "all it takes is ...（只需要……就足以……）",
+      "tip": "聽到 You might feel ..., but ... 時，說話者正在反駁輕忽心態、強調安全準備！"
+    },
+    {
+      "id": "m05",
+      "targetWord": "thunder",
+      "sentence": "The sky above the canyon still looks bright blue, yet that distant thunder means we should head back to the wooden shelter now.",
+      "sentenceZh": "峽谷上方的天空看起來依然湛藍，但遠方傳來的雷聲表示我們現在就該折返木造涼亭。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m05.mp3",
+      "prompt": "根據這句話，說話者接下來最希望大家怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不要被眼前的晴空誤導，立刻返回木造避雨處以策安全"
+        },
+        {
+          "key": "B",
+          "text": "趁著天空還很蔚藍，加快腳步繼續走到下一個觀景臺拍照"
+        },
+        {
+          "key": "C",
+          "text": "先在原地多觀察十分鐘，確定真的下起大雨再決定是否折返"
+        },
+        {
+          "key": "D",
+          "text": "遠方的雷聲應該不會飄進峽谷，大家放輕鬆慢慢散步即可"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "雖然天空還很藍，但 distant thunder 是山區變天警訊，should head back ... now 明確要求立即折返。",
+      "phraseNote": "head back to（折返回到……）；distant thunder（遠處雷聲）",
+      "tip": "山區聽力題看到晴空配雷聲，重點永遠是「未雨綢繆、提早撤退」。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "baggage",
+      "sentence": "If you bring all that extra baggage up the rocky peak, you'll spend the whole morning catching your breath instead of enjoying the view.",
+      "sentenceZh": "如果你帶著那麼多額外行李爬這座多岩山峰，你整個早上都會忙著喘氣，根本沒空欣賞風景。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m06.mp3",
+      "prompt": "說話者對對方打包行李的方式有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "稱讚對方準備得非常齊全，能應付山頂多變的天氣狀況"
+        },
+        {
+          "key": "B",
+          "text": "認為多帶些裝備可以順便當作體能訓練，爬山會更有成就感"
+        },
+        {
+          "key": "C",
+          "text": "提醒對方行李帶太多會拖累體力，建議精簡裝備才能好好看風景"
+        },
+        {
+          "key": "D",
+          "text": "建議把行李先寄放在山頂的觀景臺，下午下山時再去領取"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "instead of enjoying the view 語氣帶著勸告，勸對方別帶過多行李，免得累到無心賞景。",
+      "phraseNote": "catch one's breath（喘口氣）；instead of（而不是）",
+      "tip": "聽到 If you ..., you'll ... instead of ... 往往是在勸阻對方別做某件不划算的事。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "wonder",
+      "sentence": "No postcard photo ever prepares you for how tiny you feel standing on the edge of this natural wonder.",
+      "sentenceZh": "再精美的明信片照片，都無法讓你預先體會站在這座自然奇觀邊緣時那種渺小感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m07.mp3",
+      "prompt": "說話者這句話主要想表達什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明信片上的風景拍得比現場好看太多，實地造訪反而有點失望"
+        },
+        {
+          "key": "B",
+          "text": "站在峽谷邊緣非常危險，所以多數遊客只敢買明信片留念"
+        },
+        {
+          "key": "C",
+          "text": "這座峽谷的規模其實不大，靠照片就能完整呈現它的全貌"
+        },
+        {
+          "key": "D",
+          "text": "親眼目睹這座自然奇觀的震撼感，遠遠超越任何平面照片"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "No postcard photo ever prepares you for ... 是英文很地道的讚嘆句型，表示現場比照片震撼百倍。",
+      "phraseNote": "prepare someone for ...（讓某人對……有心理準備）",
+      "tip": "英文中「No photo can capture / prepare you for ...」不是批評照片，而是極力稱讚實景！"
+    },
+    {
+      "id": "m08",
+      "targetWord": "leave no trace",
+      "sentence": "Even a single plastic wrapper left beside the stream spoils the wild scene and harms the animals living there.",
+      "sentenceZh": "就算只是溪邊遺落的一個塑膠包裝紙，也會破壞原始景象並傷害住在那裡的動物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m08.mp3",
+      "prompt": "說話者最主要想呼籲聽眾做到什麼事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在溪流附近野餐時，盡量選擇容易分解的紙袋來裝食物"
+        },
+        {
+          "key": "B",
+          "text": "落實不留任何垃圾的習慣，別因為覺得只是小東西就隨手亂丟"
+        },
+        {
+          "key": "C",
+          "text": "國家公園應該在每條野溪旁多設置大型垃圾桶方便遊客使用"
+        },
+        {
+          "key": "D",
+          "text": "為了避免驚擾野生動物，遊客今後最好全面禁止靠近溪邊"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "用 Even a single ... 強調「哪怕只有一件小垃圾」都有嚴重傷害，呼籲徹底做到無痕山林。",
+      "phraseNote": "Even a single ...（哪怕只是單單一個……）",
+      "tip": "聽到 Even a single ... 開頭，通常是在反駁「一點點沒關係」的心態。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "scientist",
+      "sentence": "When the scientist pointed out faint dinosaur tracks in the stone, half the class thought she was joking until they leaned in closer.",
+      "sentenceZh": "當科學家指出石頭上模糊的恐龍足跡時，全班有一半人以為她在開玩笑，直到湊近細看才相信。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m09.mp3",
+      "prompt": "關於學生們當時的反應，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "學生們一眼就清楚認出恐龍足跡，立刻興奮地拿出手機拍照"
+        },
+        {
+          "key": "B",
+          "text": "全班同學仔細檢查石頭後，仍認為那只是普通的水流侵蝕痕跡"
+        },
+        {
+          "key": "C",
+          "text": "一開始許多同學半信半疑，直到近距離觀察後才真的相信那是足跡"
+        },
+        {
+          "key": "D",
+          "text": "科學家只是想逗大家開心，其實岩壁上並沒有真正的恐龍化石"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "thought she was joking（以為開玩笑）搭配 until they leaned in closer（直到湊近看才改觀）。",
+      "phraseNote": "point out（指出）；lean in closer（湊近細看）",
+      "tip": "注意 until（直到……才）帶來的轉折：前半句是原本的懷疑，後半句是看清楚後的確信！"
+    },
+    {
+      "id": "m10",
+      "targetWord": "underground",
+      "sentence": "The surface desert looks completely lifeless, yet an underground river quietly feeds green plants along the hidden canyon floor.",
+      "sentenceZh": "地表的沙漠看起來毫無生氣，但一條地下河卻悄悄滋養著隱密峽谷底部的綠色植物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m10.mp3",
+      "prompt": "這句話呈現出什麼樣的對比？",
+      "options": [
+        {
+          "key": "A",
+          "text": "地表看似乾旱荒涼，地底深處卻隱藏著支撐生命的豐富水源"
+        },
+        {
+          "key": "B",
+          "text": "由於地底河流已經逐漸乾涸，沙漠地表的植物也跟著全面枯萎"
+        },
+        {
+          "key": "C",
+          "text": "峽谷底部的植物雖然茂密，但其實完全不需要任何水源就能存活"
+        },
+        {
+          "key": "D",
+          "text": "科學家為了改善沙漠環境，特地在地底開鑿了一條人工運河"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "completely lifeless（看似毫無生氣）與 quietly feeds green plants（暗中滋養綠意）形成鮮明對比。",
+      "phraseNote": "feed plants（滋養植物）；completely lifeless（毫無生氣）",
+      "tip": "yet 前後是強烈的表象 vs. 真相對比，抓住表裡反差就能迅速鎖定答案。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "raincoat",
+      "sentence": "Don't bother carrying a heavy umbrella into the narrow cave; a light raincoat keeps your hands free on the wet steps.",
+      "sentenceZh": "別費事帶笨重的雨傘進狹窄的洞穴；穿一件輕便雨衣能讓你空出雙手走濕滑的階梯。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m11.mp3",
+      "prompt": "說話者為什麼推薦穿雨衣而不是帶雨傘？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為洞穴裡的風勢太強，帶雨傘進去很容易被吹壞"
+        },
+        {
+          "key": "B",
+          "text": "洞穴空間狹窄且階梯濕滑，穿雨衣能空出雙手扶好更安全"
+        },
+        {
+          "key": "C",
+          "text": "園區禁止遊客攜帶任何雨傘入內，違者會被拒絕入場"
+        },
+        {
+          "key": "D",
+          "text": "洞穴裡其實完全不會滴水，只是怕大家出來時外面正好下雨"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "narrow cave + keeps your hands free on the wet steps，強調穿雨衣既不佔空間又能空出手保持平衡。",
+      "phraseNote": "Don't bother + V-ing（別費心去做……）；keep one's hands free（空出雙手）",
+      "tip": "聽到 Don't bother ... 是在勸對方省事，後面分號接著的才是推薦的更好方案！"
+    },
+    {
+      "id": "m12",
+      "targetWord": "destroy",
+      "sentence": "It took dripping water ten thousand years to form that thin stone pillar, yet one careless touch can destroy it in a second.",
+      "sentenceZh": "滴落的水花了一萬年才形成那根細長石柱，但一次粗心的觸碰就能在一秒內摧毀它。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m12.mp3",
+      "prompt": "說話者提出這組時間對比的目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "說明鐘乳石柱只要一萬年就能重新長回來，遊客不必過度緊張"
+        },
+        {
+          "key": "B",
+          "text": "稱讚大自然修復石柱的速度非常快，遠超過人類的想像"
+        },
+        {
+          "key": "C",
+          "text": "提醒遊客洞穴裡的石柱相當堅硬，輕輕摸一下並不會有事"
+        },
+        {
+          "key": "D",
+          "text": "強調自然地貌形成極其漫長而脆弱，呼籲大家切勿伸手觸碰"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "ten thousand years（一萬年形成）vs. in a second（一秒毀掉），強烈對比凸顯地景的脆弱珍貴。",
+      "phraseNote": "in a second（一瞬間；一秒內）；careless touch（粗心的觸碰）",
+      "tip": "英聽常見「極長時間 vs. 極短瞬間」對比，目的幾乎都是在強調珍惜與保護。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "typical",
+      "sentence": "You might expect a typical canyon hike to be hot and dusty, so the cool mist drifting off the stream really surprised us.",
+      "sentenceZh": "你可能會以為典型的峽谷健行又熱又滿是沙塵，所以溪面飄來的清涼薄霧真的讓我們很驚喜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m13.mp3",
+      "prompt": "說話者對這次峽谷健行的實際體驗如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "氣溫高得令人受不了，而且步道揚起的沙塵讓人幾乎睜不開眼"
+        },
+        {
+          "key": "B",
+          "text": "跟她出發前預想的一模一樣，整趟行程相當乾燥炎熱"
+        },
+        {
+          "key": "C",
+          "text": "因為溪水太冰冷加上霧氣太重，大家覺得行程不如預期好玩"
+        },
+        {
+          "key": "D",
+          "text": "原本預期會又熱又乾，沒想到溪谷涼霧帶來意料之外的舒適驚喜"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "You might expect ...（原以為又熱又塵土飛揚）vs. cool mist ... really surprised us（涼爽薄霧帶來驚喜）。",
+      "phraseNote": "drift off（從……飄散開來）；surprised us（讓我們感到驚喜）",
+      "tip": "注意 You might expect A, so B surprised us 表示實際經驗 B 與刻板印象 A 完全相反！"
+    },
+    {
+      "id": "m14",
+      "targetWord": "keep a record",
+      "sentence": "By keeping a record of water levels each season, researchers can tell whether the canyon stream is shrinking faster than usual.",
+      "sentenceZh": "藉由記錄每個季節的水位，研究人員就能判斷峽谷溪流是否比平時萎縮得更快。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m14.mp3",
+      "prompt": "研究人員持續記錄季節水位的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "幫觀光客預測哪個季節最容易在溪邊拍到清澈的倒影"
+        },
+        {
+          "key": "B",
+          "text": "用來追蹤並判斷溪流水量是否出現異常加速減少的現象"
+        },
+        {
+          "key": "C",
+          "text": "統計每年進入峽谷戲水的遊客總人數是否有明顯增加"
+        },
+        {
+          "key": "D",
+          "text": "決定是否要在溪流上游興建大型水壩來增加發電量"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "By + V-ing 表示方法，後面的 can tell whether ... 說明目的：判斷溪流是否異常加速縮減。",
+      "phraseNote": "keep a record of（記錄……）；tell whether（判斷是否……）",
+      "tip": "聽到 By + V-ing 開頭的句子，後半句通常直接交代「這麼做的好處或目的」。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "breeze",
+      "sentence": "We were ready to give up halfway up the steep slope until a cool breeze brushed against our faces and lifted our spirits.",
+      "sentenceZh": "我們爬陡坡爬到一半時都快放棄了，直到一陣涼風輕拂過臉龐，才又振奮起精神。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m15.mp3",
+      "prompt": "這陣涼風對登山者產生了什麼影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "風勢突然變得太強太冷，害大家只好在半山腰就提前撤退"
+        },
+        {
+          "key": "B",
+          "text": "雖然吹起來很舒服，但大家體力已經用完還是決定放棄登頂"
+        },
+        {
+          "key": "C",
+          "text": "原本累到快撐不住，涼風拂面讓大家重拾精神繼續往上爬"
+        },
+        {
+          "key": "D",
+          "text": "涼風把山谷裡的濃霧吹散，大家才終於看清楚下山的路標"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "ready to give up（差點放棄）遇上 until ... lifted our spirits（振奮精神），代表轉念堅持下去。",
+      "phraseNote": "halfway up（爬到一半時）；lift one's spirits（振奮精神）",
+      "tip": "lift one's spirits 是高頻正面片語，意思是「讓人精神一振、心情變好」。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "play a part in",
+      "sentence": "Most guides talk mainly about flowing rivers, but freezing winter ice also plays a huge part in cracking these canyon cliffs.",
+      "sentenceZh": "多數導覽員主要只談流動的河水，但冬天的結冰其實也在裂解這些峽谷峭壁的過程中扮演極大角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m16.mp3",
+      "prompt": "說話者想要補充什麼重點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "除了河水侵蝕之外，冬季結冰同樣對峭壁裂解有重大貢獻"
+        },
+        {
+          "key": "B",
+          "text": "多數導覽員講解得非常完整，已經涵蓋所有影響地形的因素"
+        },
+        {
+          "key": "C",
+          "text": "河水對峽谷形成其實沒什麼影響，主要全靠冬天結冰撐開岩石"
+        },
+        {
+          "key": "D",
+          "text": "因為冬天結冰太危險，這座峽谷在冬季期間不適合導覽員帶團"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Most guides talk mainly about A, but B also plays a huge part（大多只提 A，但 B 也很關鍵）。",
+      "phraseNote": "play a huge part in（在……中扮演舉足輕重的角色）",
+      "tip": "注意 also（也）這個關鍵字！它代表不是否定河水，而是補充「結冰同樣重要」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "earthly treasures",
+      "sentence": "If our generation fails to protect these earthly treasures, future students will only ever read about them in old textbooks.",
+      "sentenceZh": "如果我們這一代未能守護這些大地珍寶，未來的學生就只能在泛黃的課本裡讀到它們了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m17.mp3",
+      "prompt": "說話者這番話的語氣與意圖是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得現在的課本內容太過老舊，應該盡快重寫地科教材"
+        },
+        {
+          "key": "B",
+          "text": "警告若當代不積極保育，後代子孫恐怕再也無緣親見這些自然美景"
+        },
+        {
+          "key": "C",
+          "text": "認為只要透過課本照片學習，未來學生其實不必親自走訪國家公園"
+        },
+        {
+          "key": "D",
+          "text": "對目前的環境保育成果相當滿意，相信自然奇觀能永遠保存下去"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "If we fail to ..., future students will only ... 是典型的警世呼籲句型，敦促當代立刻行動保育。",
+      "phraseNote": "fail to + V（未能做到……）；earthly treasures（大地珍寶）",
+      "tip": "聽到 If ... fail to ..., future generations will only ... 一定是呼籲環保或珍惜當下！"
+    },
+    {
+      "id": "m18",
+      "targetWord": "view",
+      "sentence": "Yes, the wooden stairs feel endless, yet every single tired step is worth it once the whole valley opens up before you.",
+      "sentenceZh": "沒錯，木頭階梯確實讓人覺得永無止盡，但當整座山谷在眼前豁然開朗時，每一步疲憊都很值得。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m18.mp3",
+      "prompt": "說話者覺得爬這段木頭階梯值不值得？",
+      "options": [
+        {
+          "key": "A",
+          "text": "階梯又長又累，爬完後覺得山谷景色並沒有想像中那麼特別"
+        },
+        {
+          "key": "B",
+          "text": "木頭階梯年久失修不太好走，建議大家改搭接駁車直接上山"
+        },
+        {
+          "key": "C",
+          "text": "過程雖然漫長辛苦，但登頂後開闊的山谷美景讓一切辛勞都值得"
+        },
+        {
+          "key": "D",
+          "text": "只適合體力極佳的專業登山客，一般學生最好走到一半就折返"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Yes, ... yet every single tired step is worth it（先承認累，再強烈肯定非常值得）。",
+      "phraseNote": "be worth it（非常值得）；open up before you（在眼前豁然開朗）",
+      "tip": "先承認缺點（Yes, ...），再用 yet / but 翻轉成正面肯定，是考場最愛考的讓步結構！"
+    },
+    {
+      "id": "m19",
+      "targetWord": "plain",
+      "sentence": "From the rocky peak, the busy town across the plain looked no bigger than a handful of wooden blocks.",
+      "sentenceZh": "從多岩山峰望下去，平原對面那座熱鬧城鎮看起來簡直不比一把木頭積木大。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/m19.mp3",
+      "prompt": "這句話主要在描寫什麼樣的視覺感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從高聳山頂俯瞰極遠處的城鎮，顯得十分渺小而遼闊壯觀"
+        },
+        {
+          "key": "B",
+          "text": "平原上的那座小鎮人口非常稀少，全鎮幾乎都是木造建築"
+        },
+        {
+          "key": "C",
+          "text": "因為山頂霧氣太濃，從觀景臺幾乎看不清楚平原上的城鎮"
+        },
+        {
+          "key": "D",
+          "text": "城鎮裡最近新蓋了一座以巨型木頭積木為主題的觀光樂園"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "no bigger than a handful of wooden blocks 是生動的比喻，凸顯山峰之高、視野之遠。",
+      "phraseNote": "no bigger than（簡直不比……大）；a handful of（一把……）",
+      "tip": "注意比喻句 looked like / no bigger than 並不是字面事實，而是形容高度與距離感！"
+    },
+    {
+      "id": "m20",
+      "targetWord": "drain",
+      "sentence": "When storms hit dry clay soil, water cannot soak in quickly, so sudden floods drain straight down into the narrow canyon.",
+      "sentenceZh": "暴風雨襲擊乾燥黏土時，雨水無法迅速滲入土中，因此突發洪水會直接灌入狹窄的峽谷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/m20.mp3",
+      "prompt": "根據這句話，為什麼狹窄峽谷在暴風雨時容易出現突發洪水？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為峽谷裡的地下河水位本來就很高，隨時都會滿溢出來"
+        },
+        {
+          "key": "B",
+          "text": "因為乾燥的黏土吸水性太強，膨脹後把原本的溪流河道堵住了"
+        },
+        {
+          "key": "C",
+          "text": "因為山坡上的樹木太多，把雨水全部導引到同一條狹窄步道上"
+        },
+        {
+          "key": "D",
+          "text": "因為乾燥黏土難以快速吸收大量雨水，地表積水便直衝進狹窄峽谷"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "因果鏈非常清楚：dry clay cannot soak in quickly（無法快速滲水）→ floods drain straight down（洪水直灌峽谷）。",
+      "phraseNote": "soak in（滲入；吸收）；drain straight down（直衝流下）",
+      "tip": "聽到 cannot ... quickly, so ... 時，前後就是完整的科學因果關係！"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Do you think I should pack a raincoat for tomorrow's cave tour?",
+      "stemZh": "你覺得明天的洞穴導覽我應該帶一件雨衣嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the rainbow looked amazing after class.",
+          "zh": "對啊，下課後的彩虹美極了。",
+          "audio": "sail-listening/audio/G1-L25/r01_a.mp3",
+          "trap": "近音陷阱：把 raincoat（雨衣）誤聽成 rainbow（彩虹）。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already paid for the concert tour.",
+          "zh": "不用，我已經付過演唱會巡演的錢了。",
+          "audio": "sail-listening/audio/G1-L25/r01_b.mp3",
+          "trap": "同字陷阱：只抓到 tour，語境完全離題。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—water always drips from the cave roof.",
+          "zh": "一定要帶——洞穴頂部總是會滴水。",
+          "audio": "sail-listening/audio/G1-L25/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I left my coat at the train station.",
+          "zh": "抱歉，我把外套忘在火車站了。",
+          "audio": "sail-listening/audio/G1-L25/r01_d.mp3",
+          "trap": "關鍵字聯想陷阱：只抓到 coat 卻未回答是否該帶。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "pack a raincoat ↔ water always drips from the cave roof",
+      "explanation": "問句詢問洞穴導覽是否要帶雨衣，(C) 用洞頂會滴水自然給出肯定建議！"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Wait—how did such a tiny stream carve this giant canyon?",
+      "stemZh": "等等——這麼細的一條溪流怎麼雕得出這座巨大的峽谷？",
+      "stemAudio": "sail-listening/audio/G1-L25/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It took millions of years of steady flow, drop by drop.",
+          "zh": "那靠的是數百萬年不間斷的水流，一點一滴雕出來的。",
+          "audio": "sail-listening/audio/G1-L25/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Sure, I love watching live streams on weekends.",
+          "zh": "當然，我週末很愛看線上直播。",
+          "audio": "sail-listening/audio/G1-L25/r02_b.mp3",
+          "trap": "一詞多義陷阱：把溪流（stream）誤當成網路直播。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, the ice cream shop closes at nine.",
+          "zh": "其實冰淇淋店九點就關門了。",
+          "audio": "sail-listening/audio/G1-L25/r02_c.mp3",
+          "trap": "近音陷阱：把 stream 混成 cream！"
+        },
+        {
+          "key": "D",
+          "text": "No, my tiny backpack is still in the car.",
+          "zh": "沒有，我的小背包還在車上。",
+          "audio": "sail-listening/audio/G1-L25/r02_d.mp3",
+          "trap": "同字陷阱：抓到 tiny 卻完全答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "how did a tiny stream carve ... ↔ millions of years of steady flow, drop by drop",
+      "explanation": "針對「小溪如何雕出大峽谷」的疑問，(A) 正確用時間與滴水穿石的原理解釋！"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Whoa, watch your step! The clay on this slope is super slippery.",
+      "stemZh": "哇，小心腳步！這段山坡上的黏土超級滑。",
+      "stemAudio": "sail-listening/audio/G1-L25/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, let's play one more game before lunch.",
+          "zh": "好啊，午餐前我們再玩一場吧。",
+          "audio": "sail-listening/audio/G1-L25/r03_a.mp3",
+          "trap": "近音陷阱：把 clay（黏土）誤聽成 play（玩）。"
+        },
+        {
+          "key": "B",
+          "text": "Really? My little brother sleeps ten hours a day.",
+          "zh": "真的嗎？我弟弟每天睡十小時。",
+          "audio": "sail-listening/audio/G1-L25/r03_b.mp3",
+          "trap": "近音陷阱：把 slope / slip 聽成 sleep！"
+        },
+        {
+          "key": "C",
+          "text": "Great, I can finish my math steps in five minutes.",
+          "zh": "太好了，我五分鐘就能寫完數學步驟。",
+          "audio": "sail-listening/audio/G1-L25/r03_c.mp3",
+          "trap": "一詞多義陷阱：把腳步（step）誤當成解題步驟。"
+        },
+        {
+          "key": "D",
+          "text": "Thanks for warning me—I'll hold the wooden rail tightly.",
+          "zh": "謝謝你提醒我——我會緊緊抓好木頭欄杆的。",
+          "audio": "sail-listening/audio/G1-L25/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "watch your step / super slippery ↔ Thanks for warning me—I'll hold the rail",
+      "explanation": "聽到對方善意提醒路面濕滑，最自然禮貌的回應就是 (D) 致謝並扶好欄杆！"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Is that distant thunder I hear coming from over the valley?",
+      "stemZh": "我聽到從山谷那頭傳來的，是遠方的雷聲嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my backpack is right under the bench.",
+          "zh": "對，我的背包就在長椅底下。",
+          "audio": "sail-listening/audio/G1-L25/r04_a.mp3",
+          "trap": "近音陷阱：把 thunder（雷聲）聽成 under（在下面）。"
+        },
+        {
+          "key": "B",
+          "text": "I think so—we'd better head back before it pours.",
+          "zh": "我想是的——趁還沒下傾盆大雨前我們最好先折返。",
+          "audio": "sail-listening/audio/G1-L25/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the bowling alley is two blocks away.",
+          "zh": "不是，保齡球館在兩個街區外。",
+          "audio": "sail-listening/audio/G1-L25/r04_c.mp3",
+          "trap": "近音陷阱：把 valley（山谷）誤聽成 alley（球道／巷子）。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer distant relatives to noisy crowds.",
+          "zh": "其實比起吵雜人群，我更喜歡遠房親戚。",
+          "audio": "sail-listening/audio/G1-L25/r04_d.mp3",
+          "trap": "同字陷阱：只抓到 distant 造成離題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "distant thunder ↔ head back before it pours",
+      "explanation": "確認山谷傳來雷聲後，(B) 立刻順著情境建議在暴雨前折返，最符合日常對話邏輯！"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Should we take the open ridge or the shaded valley path?",
+      "stemZh": "我們應該走空曠的山稜線，還是有樹蔭的山谷小徑？",
+      "stemAudio": "sail-listening/audio/G1-L25/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I passed the science quiz this morning.",
+          "zh": "對啊，我今天早上自然小考及格了。",
+          "audio": "sail-listening/audio/G1-L25/r05_a.mp3",
+          "trap": "近音陷阱：把 path（小徑）聽成 passed（通過）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the refrigerator is already open.",
+          "zh": "不用，冰箱門已經開著了。",
+          "audio": "sail-listening/audio/G1-L25/r05_b.mp3",
+          "trap": "近音陷阱：把 ridge（山稜）聽成 fridge（冰箱）。"
+        },
+        {
+          "key": "C",
+          "text": "Sorry, I forgot my father's phone number.",
+          "zh": "抱歉，我忘了我爸爸的電話號碼。",
+          "audio": "sail-listening/audio/G1-L25/r05_c.mp3",
+          "trap": "近音陷阱：無端跳到不相干主題。"
+        },
+        {
+          "key": "D",
+          "text": "Let's pick the shaded path rather than baking in the sun.",
+          "zh": "我們選陰涼小徑吧，免得在太陽下曬昏頭。",
+          "audio": "sail-listening/audio/G1-L25/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "open ridge or shaded path ↔ pick the shaded path rather than baking in the sun",
+      "explanation": "A or B 選擇問句不可直接回答 Yes/No，(D) 明確選定山谷步道並說明理由，完全精準！"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "What's that bright white shape in the background of your canyon photo?",
+      "stemZh": "你那張峽谷照片背景裡那個亮白色的形狀是什麼啊？",
+      "stemAudio": "sail-listening/audio/G1-L25/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oh, we played soccer on the school playground.",
+          "zh": "喔，我們在學校操場踢足球。",
+          "audio": "sail-listening/audio/G1-L25/r06_a.mp3",
+          "trap": "近音陷阱：把 background（背景）聽成 playground（操場）。"
+        },
+        {
+          "key": "B",
+          "text": "That's the snowy mountain peak—it looked unreal in person.",
+          "zh": "那是覆雪的山峰——親眼看到簡直美得不真實。",
+          "audio": "sail-listening/audio/G1-L25/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can take another photo with my phone.",
+          "zh": "好啊，我可以用手機再拍一張。",
+          "audio": "sail-listening/audio/G1-L25/r06_c.mp3",
+          "trap": "語意離題：問「背景是什麼」卻回答「再拍一張」。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I packed two white shirts in my bag.",
+          "zh": "對，我在袋子裡裝了兩件白襯衫。",
+          "audio": "sail-listening/audio/G1-L25/r06_d.mp3",
+          "trap": "同字陷阱：只抓到 white 卻答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "bright white shape in the background ↔ snowy mountain peak",
+      "explanation": "問句詢問照片背景中的白色物體，(B) 直接解答是覆雪山峰並分享感受！"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Why are the park rules about touching cave rocks so strict?",
+      "stemZh": "為什麼園區關於觸碰洞穴岩石的規定這麼嚴格？",
+      "stemAudio": "sail-listening/audio/G1-L25/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Even a gentle touch can damage shapes that took centuries to grow.",
+          "zh": "哪怕只是輕輕一碰，都可能破壞花了好幾百年才長成的地貌。",
+          "audio": "sail-listening/audio/G1-L25/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the street outside the park is under repair.",
+          "zh": "因為園區外面的街道正在整修。",
+          "audio": "sail-listening/audio/G1-L25/r07_b.mp3",
+          "trap": "近音陷阱：把 strict（嚴格的）聽成 street（街道）。"
+        },
+        {
+          "key": "C",
+          "text": "I really love listening to rock music on road trips.",
+          "zh": "我公路旅行時超愛聽搖滾樂。",
+          "audio": "sail-listening/audio/G1-L25/r07_c.mp3",
+          "trap": "一詞多義陷阱：把岩石（rock）誤當成搖滾樂。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, we already broke two rulers in art class.",
+          "zh": "其實我們美術課已經弄斷兩把尺了。",
+          "audio": "sail-listening/audio/G1-L25/r07_d.mp3",
+          "trap": "近音陷阱：把 rules（規定）聽成 rulers（尺）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why are the rules ... so strict ↔ Even a gentle touch can damage shapes",
+      "explanation": "Why 問句問原因，(A) 清楚說明觸碰會破壞歷經數百年才形成的洞穴岩層，選 (A)！"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Did the earth scientist really find dinosaur tracks on that cliff?",
+      "stemZh": "那位地球科學家真的在那面峭壁上找到恐龍足跡嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the train tracks were closed for safety.",
+          "zh": "沒有，火車鐵軌為了安全關閉了。",
+          "audio": "sail-listening/audio/G1-L25/r08_a.mp3",
+          "trap": "一詞多義陷阱：把足跡（tracks）混成鐵軌。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, my science teacher lives near the clinic.",
+          "zh": "對，我的自然老師住在診所附近。",
+          "audio": "sail-listening/audio/G1-L25/r08_b.mp3",
+          "trap": "近音陷阱：把 cliff（峭壁）聽成 clinic（診所）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes! If you take a close look, you can still see three toes.",
+          "zh": "真的！你仔細看的話，還能看到三個腳趾印呢。",
+          "audio": "sail-listening/audio/G1-L25/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I left my favorite sneakers in the hallway.",
+          "zh": "當然，我把我最愛的球鞋留在走廊了。",
+          "audio": "sail-listening/audio/G1-L25/r08_d.mp3",
+          "trap": "離題陷阱：聽到足跡聯想到鞋子卻沒回應問題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "find dinosaur tracks ↔ take a close look, you can still see three toes",
+      "explanation": "確認是否真有恐龍足跡，(C) 給出肯定回答並補充「仔細看能見到三趾印」的細節！"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Are you sure we can cross this wooden bridge with all our baggage?",
+      "stemZh": "你確定我們背著所有行李走這座木橋安全嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I ordered a small package online yesterday.",
+          "zh": "沒有，我昨天在網路上訂了一個小包裹。",
+          "audio": "sail-listening/audio/G1-L25/r09_a.mp3",
+          "trap": "近音陷阱：把 baggage（行李）誤聽成 package（包裹）。"
+        },
+        {
+          "key": "B",
+          "text": "Don't worry—it's solid, just walk across one at a time.",
+          "zh": "別擔心——它很穩固，只要一個接一個走過去就好。",
+          "audio": "sail-listening/audio/G1-L25/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, this woolen sweater keeps me really warm.",
+          "zh": "對啊，這件羊毛毛衣讓我好暖和。",
+          "audio": "sail-listening/audio/G1-L25/r09_c.mp3",
+          "trap": "近音陷阱：把 wooden（木造的）聽成 woolen（羊毛的）。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I forgot to brush my teeth this morning.",
+          "zh": "抱歉，我今天早上忘了刷牙。",
+          "audio": "sail-listening/audio/G1-L25/r09_d.mp3",
+          "trap": "近音陷阱：把 bridge（橋）誤聽成 brush（刷）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "sure we can cross this wooden bridge ↔ Don't worry—it's solid, walk one at a time",
+      "explanation": "針對過木橋是否安全的擔憂，(B) 先安撫並提出「依序通行」的具體做法，最合情理！"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "How does the park know whether the valley stream is drying up?",
+      "stemZh": "園區怎麼知道這條山谷溪流有沒有在逐漸乾涸？",
+      "stemAudio": "sail-listening/audio/G1-L25/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my raincoat is finally dry now.",
+          "zh": "對啊，我的雨衣現在終於乾了。",
+          "audio": "sail-listening/audio/G1-L25/r10_a.mp3",
+          "trap": "同字陷阱：只抓到 dry 卻答非所問。"
+        },
+        {
+          "key": "B",
+          "text": "No, I didn't break the school swimming record.",
+          "zh": "沒有，我沒有打破學校游泳紀錄。",
+          "audio": "sail-listening/audio/G1-L25/r10_b.mp3",
+          "trap": "一詞多義陷阱：把生態紀錄（record）聯想到運動紀錄。"
+        },
+        {
+          "key": "C",
+          "text": "It usually takes twenty minutes to park near the gate.",
+          "zh": "在門口附近停車通常要花二十分鐘。",
+          "audio": "sail-listening/audio/G1-L25/r10_c.mp3",
+          "trap": "一詞多義陷阱：把國家公園（park）當成動詞停車。"
+        },
+        {
+          "key": "D",
+          "text": "Rangers keep a careful record of the water level every month.",
+          "zh": "管理員每個月都會仔細記錄水位變化。",
+          "audio": "sail-listening/audio/G1-L25/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How does the park know ↔ Rangers keep a careful record of the water level",
+      "explanation": "How 問句問「如何得知」，(D) 以「每月定期記錄水位」精準回應！"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Don't you love how cool the breeze feels against your cheek up here?",
+      "stemZh": "你不覺得這裡微風輕拂臉頰的感覺超涼爽的嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I sure do—it makes that steep climb totally worth it!",
+          "zh": "我超愛的——這讓剛才那段陡坡爬得完全值得！",
+          "audio": "sail-listening/audio/G1-L25/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, please check my homework before the bell rings.",
+          "zh": "好，請在打鐘前檢查我的作業。",
+          "audio": "sail-listening/audio/G1-L25/r11_b.mp3",
+          "trap": "近音陷阱：把 cheek（臉頰）聽成 check（檢查）。"
+        },
+        {
+          "key": "C",
+          "text": "No, the fridge is completely frozen inside.",
+          "zh": "不，冰箱裡面完全結冰了。",
+          "audio": "sail-listening/audio/G1-L25/r11_c.mp3",
+          "trap": "近音陷阱：把 breeze（微風）聽成 freeze（結冰）。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I only climbed two flights of stairs today.",
+          "zh": "其實我今天只爬了兩層樓梯而已。",
+          "audio": "sail-listening/audio/G1-L25/r11_d.mp3",
+          "trap": "離題陷阱：並未回應山風拂面的感受。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Don't you love how cool the breeze feels ↔ I sure do—makes that climb worth it",
+      "explanation": "Don't you love ...? 是徵求共鳴的反問句，(A) 用 I sure do 熱情附和最地道！"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why is that desert canyon floor covered with green grass?",
+      "stemZh": "為什麼那座沙漠峽谷底部長滿了綠草？",
+      "stemAudio": "sail-listening/audio/G1-L25/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because chocolate cake is my favorite dessert.",
+          "zh": "因為巧克力蛋糕是我最愛的甜點。",
+          "audio": "sail-listening/audio/G1-L25/r12_a.mp3",
+          "trap": "近音陷阱：把 desert（沙漠）聽成 dessert（甜點）。"
+        },
+        {
+          "key": "B",
+          "text": "No, I dropped my glass on the kitchen floor.",
+          "zh": "不是，我把玻璃杯摔在廚房地板上了。",
+          "audio": "sail-listening/audio/G1-L25/r12_b.mp3",
+          "trap": "近音陷阱：把 grass（草）誤聽成 glass（玻璃杯）。"
+        },
+        {
+          "key": "C",
+          "text": "An underground river flows right beneath the sand.",
+          "zh": "有一條地下河正好在沙地底下流過。",
+          "audio": "sail-listening/audio/G1-L25/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I understand the math lesson much better now.",
+          "zh": "其實我現在懂這堂數學課多了。",
+          "audio": "sail-listening/audio/G1-L25/r12_d.mp3",
+          "trap": "近音陷阱：把 underground（地下的）聽成 understand（理解）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "desert canyon floor covered with green grass ↔ underground river flows beneath the sand",
+      "explanation": "解釋沙漠峽谷卻能長出綠草的原因，(C) 點出沙層下有地下河供水，完全切題！"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "What does 'leave no trace' actually mean when we go hiking?",
+      "stemZh": "我們去健行時，所謂「無痕山林」實際上是指什麼？",
+      "stemAudio": "sail-listening/audio/G1-L25/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It means taking all your trash out and leaving nature as you found it.",
+          "zh": "意思是把所有垃圾都帶走，讓大自然維持你來之前的模樣。",
+          "audio": "sail-listening/audio/G1-L25/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "It means you should leave home before six in the morning.",
+          "zh": "意思是早上六點前就該出門。",
+          "audio": "sail-listening/audio/G1-L25/r13_b.mp3",
+          "trap": "同字陷阱：只抓到 leave，誤解為出發離開家。"
+        },
+        {
+          "key": "C",
+          "text": "Sorry, I missed the express train by two minutes.",
+          "zh": "抱歉，我差兩分鐘沒趕上自強號。",
+          "audio": "sail-listening/audio/G1-L25/r13_c.mp3",
+          "trap": "近音陷阱：把 trace（痕跡）聽成 train（火車）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I always trace the map with a red pencil.",
+          "zh": "對，我都會用紅筆描繪地圖路線。",
+          "audio": "sail-listening/audio/G1-L25/r13_d.mp3",
+          "trap": "一詞多義陷阱：把名詞 trace（痕跡）混成動詞「描摹」。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "what does 'leave no trace' mean ↔ taking all your trash out and leaving nature as you found it",
+      "explanation": "詢問片語意義時，(A) 完整且口語地解釋了無痕山林的核心精神！"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Do you have any advice before I hike to the rocky peak next week?",
+      "stemZh": "我下週要去爬那座多岩山峰，你有什麼建議嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I didn't peek at the exam answers.",
+          "zh": "沒有，我沒有偷看考試答案。",
+          "audio": "sail-listening/audio/G1-L25/r14_a.mp3",
+          "trap": "同音陷阱：把 peak（山峰）誤當成 peek（偷看）。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, let's pick up some pizza after school.",
+          "zh": "好啊，放學後我們去買點披薩吧。",
+          "audio": "sail-listening/audio/G1-L25/r14_b.mp3",
+          "trap": "近音陷阱：把 peak 混成 pick。"
+        },
+        {
+          "key": "C",
+          "text": "Pack light and wear shoes with strong grip—the trail gets steep.",
+          "zh": "輕裝出發，還要穿抓地力好的鞋子——步道後面會變陡。",
+          "audio": "sail-listening/audio/G1-L25/r14_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, last week's concert was super loud.",
+          "zh": "對啊，上週的演唱會超大聲。",
+          "audio": "sail-listening/audio/G1-L25/r14_d.mp3",
+          "trap": "時態與同字陷阱：抓到 week 卻聊成過去的演唱會。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "any advice before I hike ↔ Pack light and wear shoes with strong grip",
+      "explanation": "對方徵求登山建議，(C) 給出「輕裝」與「防滑鞋」兩項具體實用的忠告！"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Wait—aren't we supposed to stay on the marked wooden path?",
+      "stemZh": "等等——我們不是應該留在有標記的木棧道上嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the night market opens at five.",
+          "zh": "對啊，夜市五點開始營業。",
+          "audio": "sail-listening/audio/G1-L25/r15_a.mp3",
+          "trap": "近音陷阱：把 marked（有標記的）誤聽成 market（市場）。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already took a warm bath after practice.",
+          "zh": "沒有，我練習完已經洗好熱水澡了。",
+          "audio": "sail-listening/audio/G1-L25/r15_b.mp3",
+          "trap": "近音陷阱：把 path（步道）聽成 bath（泡澡）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can stay at our house over the weekend.",
+          "zh": "當然，你週末可以住我們家。",
+          "audio": "sail-listening/audio/G1-L25/r15_c.mp3",
+          "trap": "一詞多義陷阱：把 stay on（待在步道上）混成借住。"
+        },
+        {
+          "key": "D",
+          "text": "You're right—stepping off can crush the fragile plants nearby.",
+          "zh": "你說得對——走出去可能會踩壞旁邊脆弱的植物。",
+          "audio": "sail-listening/audio/G1-L25/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "supposed to stay on the marked path ↔ You're right—stepping off can crush plants",
+      "explanation": "面對提醒遵守步道規範的反問句，(D) 立即認同並點出保護脆弱植物的原因！"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "How did the smooth stones at the bottom of the valley get so round?",
+      "stemZh": "山谷底部那些光滑的石頭怎麼會變得那麼圓？",
+      "stemAudio": "sail-listening/audio/G1-L25/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bakery around the corner sells fresh bread.",
+          "zh": "對，轉角那家麵包店有賣新鮮麵包。",
+          "audio": "sail-listening/audio/G1-L25/r16_a.mp3",
+          "trap": "近音陷阱：把 round（圓的）聯想到 around（在附近）。"
+        },
+        {
+          "key": "B",
+          "text": "Fast flowing water rolled and wore away their rough edges over time.",
+          "zh": "湍急的水流隨時間滾動並磨平了它們粗糙的稜角。",
+          "audio": "sail-listening/audio/G1-L25/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, my smoothie tasted way too sweet.",
+          "zh": "其實我的果昔喝起來實在太甜了。",
+          "audio": "sail-listening/audio/G1-L25/r16_c.mp3",
+          "trap": "近音陷阱：把 smooth（光滑的）聽成 smoothie（果昔）。"
+        },
+        {
+          "key": "D",
+          "text": "No, I wrote my name at the bottom of the page.",
+          "zh": "沒有，我把名字寫在頁尾。",
+          "audio": "sail-listening/audio/G1-L25/r16_d.mp3",
+          "trap": "同字陷阱：只抓到 bottom 造成離題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How did the smooth stones get so round ↔ water rolled and wore away rough edges",
+      "explanation": "問卵石變圓的原因，(B) 用水流長期滾動磨去稜角準確作答！"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Could you help me join the weekend citizen cleanup by the stream?",
+      "stemZh": "你能幫我報名週末溪邊的市民淨溪活動嗎？",
+      "stemAudio": "sail-listening/audio/G1-L25/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I've never lived in a big city before.",
+          "zh": "沒有，我以前從沒住過大城市。",
+          "audio": "sail-listening/audio/G1-L25/r17_a.mp3",
+          "trap": "近音陷阱：把 citizen（市民）誤聽成 city（城市）。"
+        },
+        {
+          "key": "B",
+          "text": "Sorry, I already cleaned up my desk this morning.",
+          "zh": "抱歉，我今天早上已經整理好書桌了。",
+          "audio": "sail-listening/audio/G1-L25/r17_b.mp3",
+          "trap": "語意置換陷阱：把淨溪（cleanup）誤解成收書桌。"
+        },
+        {
+          "key": "C",
+          "text": "Of course! I'll send you the sign-up link right after class.",
+          "zh": "當然！我一下課就把報名連結傳給你。",
+          "audio": "sail-listening/audio/G1-L25/r17_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the ice cream truck usually comes on Sundays.",
+          "zh": "對，冰淇淋車通常星期天會來。",
+          "audio": "sail-listening/audio/G1-L25/r17_d.mp3",
+          "trap": "近音陷阱：把 stream（溪流）聽成 cream（冰淇淋）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "help me join the cleanup ↔ send you the sign-up link right after class",
+      "explanation": "對方請求協助報名活動，(C) 爽快答應並說下課馬上傳報名連結，最自然貼切！"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Isn't the view from this wooden deck even better than the guidebook promised?",
+      "stemZh": "從這座木造觀景臺看出去的景色，是不是比旅遊指南說的還要棒？",
+      "stemAudio": "sail-listening/audio/G1-L25/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Way better! That purple canyon scene looks like a painting.",
+          "zh": "棒太多了！那片紫色峽谷景象簡直就像一幅畫。",
+          "audio": "sail-listening/audio/G1-L25/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I forgot to return my library book on time.",
+          "zh": "沒有，我忘了準時還圖書館的書。",
+          "audio": "sail-listening/audio/G1-L25/r18_b.mp3",
+          "trap": "同字陷阱：只抓到 book 卻完全離題。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I reviewed every chapter for the English test.",
+          "zh": "對，我把英文考試的每一章都複習完了。",
+          "audio": "sail-listening/audio/G1-L25/r18_c.mp3",
+          "trap": "近音陷阱：把 view（景色）誤聽成 review（複習）。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, my desk is right next to the window.",
+          "zh": "其實我的書桌就在窗戶旁邊。",
+          "audio": "sail-listening/audio/G1-L25/r18_d.mp3",
+          "trap": "近音陷阱：把 deck（觀景臺）聽成 desk（書桌）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "view even better than promised ↔ Way better! looks like a painting",
+      "explanation": "Isn't ... even better? 期待對方附和稱讚，(A) 用 Way better! 順勢大讚峽谷如畫！"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "What else besides flowing water plays a part in shaping mountain cliffs?",
+      "stemZh": "除了流動的水之外，還有什麼力量在塑造山壁的過程中扮演角色？",
+      "stemAudio": "sail-listening/audio/G1-L25/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I got a small part in the school play.",
+          "zh": "對，我在學校舞台劇裡拿到一個小角色。",
+          "audio": "sail-listening/audio/G1-L25/r19_a.mp3",
+          "trap": "一詞多義陷阱：把 play a part（扮演角色／起作用）誤解成演戲。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, let's share a plate of fries after the hike.",
+          "zh": "好啊，健行完我們一起分一盤薯條吧。",
+          "audio": "sail-listening/audio/G1-L25/r19_b.mp3",
+          "trap": "近音陷阱：把 plays 聽成 plate。"
+        },
+        {
+          "key": "C",
+          "text": "No, my bike tire is completely flat today.",
+          "zh": "不，我的腳踏車輪胎今天完全沒氣了。",
+          "audio": "sail-listening/audio/G1-L25/r19_c.mp3",
+          "trap": "離題陷阱：並未回答地形作用力。"
+        },
+        {
+          "key": "D",
+          "text": "Strong wind carrying fine sand and winter ice both reshape the rock.",
+          "zh": "夾帶細沙的強風和冬天的冰塊也都會重塑岩石。",
+          "audio": "sail-listening/audio/G1-L25/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What else besides water plays a part ↔ Strong wind carrying sand and winter ice",
+      "explanation": "問「除了水還有什麼自然力量」，(D) 清楚舉出風沙與冰塊，完全符合本課科普核心！"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Why did the guide ask us to stop and take a close look at the canyon wall?",
+      "stemZh": "為什麼導覽員要我們停下來仔細觀察那面峽谷岩壁？",
+      "stemAudio": "sail-listening/audio/G1-L25/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the park gift shop is about to close soon.",
+          "zh": "因為園區紀念品店快要打烊了。",
+          "audio": "sail-listening/audio/G1-L25/r20_a.mp3",
+          "trap": "一詞多義陷阱：把形容詞 close（仔細的）誤當成動詞「打烊」。"
+        },
+        {
+          "key": "B",
+          "text": "She wanted us to notice the colorful rock layers built over ages.",
+          "zh": "她想讓我們注意歷經漫長歲月堆疊而成的彩色岩層。",
+          "audio": "sail-listening/audio/G1-L25/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I lost my favorite watch during the bus ride.",
+          "zh": "對，我搭公車時弄丟了最愛的手錶。",
+          "audio": "sail-listening/audio/G1-L25/r20_c.mp3",
+          "trap": "離題陷阱：未回應導覽員的用意。"
+        },
+        {
+          "key": "D",
+          "text": "No, the mall is closed on Monday mornings.",
+          "zh": "沒有，商場星期一早上沒開。",
+          "audio": "sail-listening/audio/G1-L25/r20_d.mp3",
+          "trap": "近音陷阱：把 wall（牆壁）誤聽成 mall（商場）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "take a close look at the canyon wall ↔ notice the colorful rock layers",
+      "explanation": "Why 問導覽員要大家近看岩壁的原因，(B) 精準點出是為了觀察多彩的岩層歷史！"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Drop by drop, moving water can carve a deep canyon.",
+      "zh": "一滴一滴累積下來，流動的水也能雕琢出一座深谷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd01.mp3",
+      "hint": "句首有一個重複名詞的片語，表示「一點一滴地」。",
+      "phraseNote": "drop by drop（一滴一滴地）",
+      "tip": "Drop by drop 節奏明快，注意 can carve 連唸時 can 會弱讀成 [kən]。"
+    },
+    {
+      "id": "fd02",
+      "text": "A cool breeze brushed gently against my warm cheek.",
+      "zh": "一陣涼風輕輕拂過我微熱的臉頰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd02.mp3",
+      "hint": "留意兩個表示觸感與身體部位的名詞，以及中間的動詞片語。",
+      "phraseNote": "brush against（輕輕拂過）",
+      "tip": "brushed 結尾 -ed 發清音 [t]，與後面的 gently 連唸時相當輕，要靠過去式語境補回。"
+    },
+    {
+      "id": "fd03",
+      "text": "Please watch your step on the wet wooden stairs.",
+      "zh": "走在濕滑的木頭階梯上時，請務必小心腳步。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd03.mp3",
+      "hint": "這是一句提醒安全的話，留意「木造的」與複數名詞結尾。",
+      "phraseNote": "watch one's step（小心腳步）",
+      "tip": "watch your 連音唸起來像 wa-cher，stairs 結尾的 -s 別漏掉。"
+    },
+    {
+      "id": "fd04",
+      "text": "Cold water keeps dripping from the dark cave roof.",
+      "zh": "冰涼的水不斷從昏暗的洞穴頂部滴落下來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd04.mp3",
+      "hint": "注意動詞 keep 後面要接動名詞，以及句尾兩個連用的名詞。",
+      "phraseNote": "keep + V-ing（不斷做某事）",
+      "tip": "dripping 有雙 p（drip → dripping），cave roof 的 v 與 r 之間唸得很順。"
+    },
+    {
+      "id": "fd05",
+      "text": "Heavy rain drains quickly down the steep rocky slope.",
+      "zh": "大雨很快順著陡峭多石的山坡流走。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd05.mp3",
+      "hint": "留意第三人稱單數動詞字尾 s，以及修飾山坡的兩個形容詞。",
+      "phraseNote": "drain down（順著流走）",
+      "tip": "drains 的字首 dr- 別誤拼成 tr-，steep 和 slope 都是 p 結尾。"
+    },
+    {
+      "id": "fd06",
+      "text": "Take a close look at these colorful stone layers.",
+      "zh": "仔細看看這些色彩繽紛的石頭岩層吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd06.mp3",
+      "hint": "句首是一個四字慣用語，表示「仔細觀察」。",
+      "phraseNote": "take a close look at（仔細觀察……）",
+      "tip": "Take a 連音很快，close look 的 s 與 l 順接，別漏掉 layers 的複數 s。"
+    },
+    {
+      "id": "fd07",
+      "text": "We walked along the shaded path rather than the ridge.",
+      "zh": "我們沿著陰涼的小徑走，而不是走山稜線。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd07.mp3",
+      "hint": "句中有一個表示「而不是」的對比片語，留意過去式動詞。",
+      "phraseNote": "rather than（而不是）",
+      "tip": "walked 過去式尾音 [t] 接 along 會有連音，path 注意拼法是 th。"
+    },
+    {
+      "id": "fd08",
+      "text": "The earth scientist found dinosaur tracks in the valley.",
+      "zh": "那位地球科學家在山谷裡發現了恐龍足跡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd08.mp3",
+      "hint": "留意兩個複合名詞搭配，以及動詞「發現」的過去式。",
+      "phraseNote": "dinosaur tracks（恐龍足跡）",
+      "tip": "scientist 拼法留意 sc- 開頭，dinosaur 拼作 di-no-saur，tracks 記得加 s。"
+    },
+    {
+      "id": "fd09",
+      "text": "Strict park rules help protect these fragile earthly treasures.",
+      "zh": "嚴格的園區規定有助於保護這些脆弱的大地珍寶。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd09.mp3",
+      "hint": "主詞是複數名詞，句尾有一個表示「世間珍寶」的搭配。",
+      "phraseNote": "earthly treasures（大地的珍寶）",
+      "tip": "help protect 中間省略 to，earthly 拼法為 earth + ly，treasures 記得複數 s。"
+    },
+    {
+      "id": "fd10",
+      "text": "An underground river flows quietly beneath the dry sand.",
+      "zh": "一條地下河在乾燥的沙地底下靜靜流淌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd10.mp3",
+      "hint": "注意句首冠詞 an 後面的複合形容詞，以及表示「在……之下」的介系詞。",
+      "phraseNote": "beneath the sand（在沙地底下）",
+      "tip": "An underground 連音順滑，flows 配合單數主詞要加 s，beneath 結尾為 th。"
+    },
+    {
+      "id": "fd11",
+      "text": "Pack light so extra baggage will not slow you down.",
+      "zh": "輕裝出行，多餘的行李才不會拖慢你的腳步。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd11.mp3",
+      "hint": "句首有「輕裝出行」的兩字片語，並留意不可數名詞「行李」。",
+      "phraseNote": "pack light（輕裝出行）",
+      "tip": "baggage 是不可數名詞絕對不加 s，slow you down 的 w 與 y 滑順連音。"
+    },
+    {
+      "id": "fd12",
+      "text": "Wind and rain slowly wear away the soft clay.",
+      "zh": "風雨會慢慢侵蝕掉這片鬆軟的黏土。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd12.mp3",
+      "hint": "句中有一個表示「逐漸侵蝕」的動詞片語。",
+      "phraseNote": "wear away（侵蝕；磨損）",
+      "tip": "wear away 連音像 wea-ra-way，clay 拼法為 c-l-a-y，別誤拼成 play。"
+    },
+    {
+      "id": "fd13",
+      "text": "Every single visitor must carry out trash and leave no trace.",
+      "zh": "每一位遊客都必須把垃圾帶出去，不留任何痕跡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd13.mp3",
+      "hint": "句首有加強語氣的片語，句尾則是環保核心口號。",
+      "phraseNote": "leave no trace（無痕山林）",
+      "tip": "Every single 連唸時 Every 常縮成兩個音節 ev-ry，carry out 連音流暢。"
+    },
+    {
+      "id": "fd14",
+      "text": "Snowy mountain peaks stood tall in the photo background.",
+      "zh": "覆雪的山峰高高矗立在照片的背景之中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd14.mp3",
+      "hint": "留意複數主詞「山峰」，以及句尾表示「背景」的複合名詞。",
+      "phraseNote": "in the background（在背景中）",
+      "tip": "peaks 結尾 s 清音明顯，background 是 back + ground 合成，不要拆開寫。"
+    },
+    {
+      "id": "fd15",
+      "text": "Sudden thunder is a typical sign of afternoon summer storms.",
+      "zh": "突來的雷聲是夏季午後雷陣雨的典型徵兆。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd15.mp3",
+      "hint": "留意形容詞「典型的」拼法，以及句尾的複數名詞。",
+      "phraseNote": "a typical sign of（……的典型徵兆）",
+      "tip": "is a typical 連音極快，typical 拼作 t-y-p-i-c-a-l，storms 別漏掉 s。"
+    },
+    {
+      "id": "fd16",
+      "text": "Park rangers keep a careful record of yearly rainfall.",
+      "zh": "園區管理員仔細保留每年降雨量的紀錄。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd16.mp3",
+      "hint": "這句考「做紀錄」的固定搭配，以及複合名詞「降雨量」。",
+      "phraseNote": "keep a record of（記錄……）",
+      "tip": "keep a 連音像 kee-pa，名詞 record 重音在第一音節，rainfall 是一個合字。"
+    },
+    {
+      "id": "fd17",
+      "text": "Bring a light raincoat before entering the damp dark cave.",
+      "zh": "進入潮濕昏暗的洞穴前，記得帶一件輕便雨衣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd17.mp3",
+      "hint": "句首為祈使句，留意介系詞 before 後面要接動名詞。",
+      "phraseNote": "before + V-ing（在……之前）",
+      "tip": "raincoat 為合成字 rain + coat，entering 的 t 唸得輕，cave 尾音收 v。"
+    },
+    {
+      "id": "fd18",
+      "text": "Freezing winter ice plays a huge part in breaking rock.",
+      "zh": "冬季結冰在裂解岩石的過程中扮演著重要角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd18.mp3",
+      "hint": "這句包含「在……中扮演角色」的高頻片語，留意動詞單數變化。",
+      "phraseNote": "play a part in（在……中扮演角色）",
+      "tip": "Freezing ice 搭配單數動詞 plays，in breaking 的介系詞 in 弱讀很快別漏掉。"
+    },
+    {
+      "id": "fd19",
+      "text": "One careless touch can easily destroy a natural wonder.",
+      "zh": "一次粗心的觸碰就能輕易摧毀一座自然奇觀。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L25/fd19.mp3",
+      "hint": "留意副詞 easily 的拼法，以及句尾表示「自然奇觀」的搭配。",
+      "phraseNote": "a natural wonder（自然奇觀）",
+      "tip": "can easily 連音流暢，destroy 重音在第二音節，wonder 別拼成 wander。"
+    },
+    {
+      "id": "fd20",
+      "text": "Standing above the wide plain gave everyone an unforgettable view.",
+      "zh": "站在遼闊的平原高處，讓每個人都看見了難忘的景色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L25/fd20.mp3",
+      "hint": "主詞是動名詞片語，留意冠詞 an 後面的形容詞拼法。",
+      "phraseNote": "an unforgettable view（難忘的景色）",
+      "tip": "above the wide plain 節奏均勻，unforgettable 留意雙 t 拼法！"
+    }
+  ]
+}

@@ -1,0 +1,3098 @@
+{
+  "id": "G1-L24",
+  "num": 24,
+  "label": "第 24 回：聰明管錢與看穿消費陷阱",
+  "enTitle": "Smart Money Habits: Budgeting, Saving, and Avoiding Spending Traps",
+  "relatedReading": "對應高一閱讀第 24 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "budget",
+      "type": "word",
+      "pos": "n.",
+      "zh": "預算；經費",
+      "colloc": "a monthly budget（每月預算）",
+      "ex": "I set a strict weekly budget for snacks and drinks.",
+      "exZh": "我為點心和飲料訂了嚴格的每週預算。",
+      "audioW": "sail-listening/audio/G1-L24/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "track",
+      "type": "word",
+      "pos": "v.",
+      "zh": "追蹤；記錄",
+      "colloc": "track one's spending（記錄花費）",
+      "ex": "This free app helps me track every dollar I spend.",
+      "exZh": "這個免費應用程式幫我記錄花掉的每一塊錢。",
+      "audioW": "sail-listening/audio/G1-L24/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "payment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "付款；支付",
+      "colloc": "make a payment（進行付款）",
+      "ex": "You can make your payment at the front counter now.",
+      "exZh": "你現在可以在前方的櫃檯結帳付款。",
+      "audioW": "sail-listening/audio/G1-L24/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "monthly",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "每月的；按月的",
+      "colloc": "a monthly allowance（每月的零用錢）",
+      "ex": "My parents give me a monthly allowance for school lunches.",
+      "exZh": "我爸媽每個月都會給我一筆學校午餐的零用錢。",
+      "audioW": "sail-listening/audio/G1-L24/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "bill",
+      "type": "word",
+      "pos": "n.",
+      "zh": "帳單；鈔票",
+      "colloc": "a phone bill（電話帳單）",
+      "ex": "Her phone bill doubled after she bought several game items.",
+      "exZh": "她買了幾個遊戲道具後，電話帳單直接翻倍了。",
+      "audioW": "sail-listening/audio/G1-L24/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "afford",
+      "type": "word",
+      "pos": "v.",
+      "zh": "負擔得起；買得起",
+      "colloc": "afford to buy（買得起……）",
+      "ex": "Wait until next month when we can afford new sneakers.",
+      "exZh": "等到下個月我們買得起新球鞋時再說吧。",
+      "audioW": "sail-listening/audio/G1-L24/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "deposit",
+      "type": "word",
+      "pos": "v.",
+      "zh": "存入；存放",
+      "colloc": "deposit money into（把錢存進……）",
+      "ex": "I deposit half of my lucky money into the bank.",
+      "exZh": "我把一半的紅包錢存進銀行裡。",
+      "audioW": "sail-listening/audio/G1-L24/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "regular",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "定期的；規律的",
+      "colloc": "regular savings（定期儲蓄）",
+      "ex": "Making regular savings is easier than saving all at once.",
+      "exZh": "養成定期儲蓄的習慣比一次存一大筆錢容易得多。",
+      "audioW": "sail-listening/audio/G1-L24/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "discount",
+      "type": "word",
+      "pos": "n.",
+      "zh": "折扣；優惠",
+      "colloc": "a student discount（學生折扣）",
+      "ex": "Show your student card to get a twenty percent discount.",
+      "exZh": "出示學生證就可以享有八折優惠。",
+      "audioW": "sail-listening/audio/G1-L24/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "offer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "優惠；提議",
+      "colloc": "a special offer（特別優惠）",
+      "ex": "That special offer only lasts until ten o'clock tonight.",
+      "exZh": "那項特別優惠只持續到今晚十點。",
+      "audioW": "sail-listening/audio/G1-L24/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "attract",
+      "type": "word",
+      "pos": "v.",
+      "zh": "吸引；招徠",
+      "colloc": "attract young shoppers（吸引年輕買家）",
+      "ex": "Bright red sale signs always attract busy shoppers inside.",
+      "exZh": "鮮紅色的特價看板總是能吸引忙碌的顧客走進店裡。",
+      "audioW": "sail-listening/audio/G1-L24/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "trap",
+      "type": "word",
+      "pos": "n.",
+      "zh": "陷阱；圈套",
+      "colloc": "a spending trap（消費陷阱）",
+      "ex": "Free shipping over a high amount is a classic trap.",
+      "exZh": "高門檻才免運其實是個經典的消費陷阱。",
+      "audioW": "sail-listening/audio/G1-L24/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "credit",
+      "type": "word",
+      "pos": "n.",
+      "zh": "信用；信用額度",
+      "colloc": "a credit card（信用卡）",
+      "ex": "Swiping a credit card makes spending feel less real.",
+      "exZh": "刷信用卡會讓人對花錢比較沒有真實感。",
+      "audioW": "sail-listening/audio/G1-L24/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "mobile",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "行動的；可移動的",
+      "colloc": "a mobile wallet（行動錢包）",
+      "ex": "Many teens pay for bubble tea with a mobile wallet.",
+      "exZh": "許多青少年用行動錢包買手搖珍奶。",
+      "audioW": "sail-listening/audio/G1-L24/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "handle",
+      "type": "word",
+      "pos": "v.",
+      "zh": "處理；管理",
+      "colloc": "handle money wisely（妥善管錢）",
+      "ex": "Learning to handle money early prevents stress in college.",
+      "exZh": "及早學會妥善管錢能避免上大學後手忙腳亂。",
+      "audioW": "sail-listening/audio/G1-L24/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "struggle",
+      "type": "word",
+      "pos": "v.",
+      "zh": "吃力地應付；掙扎",
+      "colloc": "struggle to save（很難存到錢）",
+      "ex": "Many students struggle to save money before summer vacation.",
+      "exZh": "許多學生在暑假前都很難順利存下錢。",
+      "audioW": "sail-listening/audio/G1-L24/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "regret",
+      "type": "word",
+      "pos": "v.",
+      "zh": "後悔；懊悔",
+      "colloc": "regret buying（後悔買了……）",
+      "ex": "I still regret buying that expensive jacket without thinking.",
+      "exZh": "我到現在還是很後悔沒想清楚就買了那件貴外套。",
+      "audioW": "sail-listening/audio/G1-L24/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；一時的",
+      "colloc": "a sudden urge（一時衝動）",
+      "ex": "Take a deep breath when a sudden urge to shop hits.",
+      "exZh": "當一時購物的衝動襲來時，先深呼吸一下。",
+      "audioW": "sail-listening/audio/G1-L24/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "value",
+      "type": "word",
+      "pos": "n.",
+      "zh": "價值；划算程度",
+      "colloc": "good value for money（物超所值）",
+      "ex": "Always compare the real value before trusting a low price.",
+      "exZh": "相信低價之前，一定要先比較真正的價值。",
+      "audioW": "sail-listening/audio/G1-L24/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "instead",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "反而；取而代之",
+      "colloc": "cook at home instead（改在家煮）",
+      "ex": "Skip the pricey cafe and make iced coffee at home instead.",
+      "exZh": "別去昂貴的咖啡廳了，改在家裡自己泡冰咖啡吧。",
+      "audioW": "sail-listening/audio/G1-L24/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "rather",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "寧可；相當",
+      "colloc": "would rather save（寧可存起來）",
+      "ex": "I would rather save for a concert than buy trendy clothes.",
+      "exZh": "我寧願把錢存下來看演唱會，也不想買流行衣服。",
+      "audioW": "sail-listening/audio/G1-L24/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "recent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "最近的；近來的",
+      "colloc": "recent purchases（最近的消費）",
+      "ex": "Review your recent purchases every Sunday to spot bad habits.",
+      "exZh": "每週日檢視一下最近的消費，找出不良的花錢習慣。",
+      "audioW": "sail-listening/audio/G1-L24/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "saleswoman",
+      "type": "word",
+      "pos": "n.",
+      "zh": "女店員；女推銷員",
+      "colloc": "a friendly saleswoman（親切的女店員）",
+      "ex": "The friendly saleswoman talked me into trying another pair.",
+      "exZh": "那位親切的女店員說服我多試穿了另一雙鞋。",
+      "audioW": "sail-listening/audio/G1-L24/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "banker",
+      "type": "word",
+      "pos": "n.",
+      "zh": "銀行職員；銀行家",
+      "colloc": "talk to a banker（和銀行職員洽談）",
+      "ex": "The banker explained how interest grows in a savings account.",
+      "exZh": "銀行職員解釋了儲蓄帳戶裡的利息是如何累積的。",
+      "audioW": "sail-listening/audio/G1-L24/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "dine",
+      "type": "word",
+      "pos": "v.",
+      "zh": "用餐；進餐",
+      "colloc": "dine with friends（和朋友用餐）",
+      "ex": "We rarely dine at fancy restaurants during exam weeks.",
+      "exZh": "我們在段考週很少去高檔餐廳用餐。",
+      "audioW": "sail-listening/audio/G1-L24/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "dessert",
+      "type": "word",
+      "pos": "n.",
+      "zh": "甜點；餐後甜品",
+      "colloc": "order dessert（點甜點）",
+      "ex": "Adding drinks and dessert can quickly double your lunch cost.",
+      "exZh": "加點飲料和甜點很快就會讓午餐花費翻倍。",
+      "audioW": "sail-listening/audio/G1-L24/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "freeze",
+      "type": "word",
+      "pos": "v.",
+      "zh": "凍結；冷凍",
+      "colloc": "freeze one's spending（凍結開支）",
+      "ex": "She decided to freeze her online shopping for thirty days.",
+      "exZh": "她決定凍結自己的網路購物三十天。",
+      "audioW": "sail-listening/audio/G1-L24/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "remove",
+      "type": "word",
+      "pos": "v.",
+      "zh": "移除；刪去",
+      "colloc": "remove card info（移除卡片資訊）",
+      "ex": "Remove your saved card from shopping apps to slow down.",
+      "exZh": "把購物程式裡儲存的卡號刪掉，讓自己慢下來。",
+      "audioW": "sail-listening/audio/G1-L24/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "replace",
+      "type": "word",
+      "pos": "v.",
+      "zh": "取代；替換",
+      "colloc": "replace an old phone（換掉舊手機）",
+      "ex": "Do you really need to replace a phone that works fine?",
+      "exZh": "你真的需要換掉一支運作正常的手機嗎？",
+      "audioW": "sail-listening/audio/G1-L24/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "seek",
+      "type": "word",
+      "pos": "v.",
+      "zh": "尋求；尋找",
+      "colloc": "seek advice（尋求建議）",
+      "ex": "Students should seek practical advice before opening their first account.",
+      "exZh": "學生在開第一個帳戶前應該先尋求實用建議。",
+      "audioW": "sail-listening/audio/G1-L24/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "search",
+      "type": "word",
+      "pos": "v.",
+      "zh": "搜尋；查找",
+      "colloc": "search for coupons（搜尋優惠券）",
+      "ex": "Always search for better prices online before visiting a store.",
+      "exZh": "去實體店面之前，先上網搜尋看看有沒有更好的價格。",
+      "audioW": "sail-listening/audio/G1-L24/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "occur",
+      "type": "word",
+      "pos": "v.",
+      "zh": "發生；出現",
+      "colloc": "occur unexpectedly（意外發生）",
+      "ex": "Extra costs can occur when your bicycle suddenly breaks down.",
+      "exZh": "當你的腳踏車突然壞掉時，就可能會出現額外開銷。",
+      "audioW": "sail-listening/audio/G1-L24/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "tiny",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "微小的；極小的",
+      "colloc": "tiny daily costs（微小的日常開銷）",
+      "ex": "Even tiny daily snacks can quietly drain your wallet.",
+      "exZh": "即使是微小的日常零食，也會悄悄掏空你的錢包。",
+      "audioW": "sail-listening/audio/G1-L24/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "personal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "個人的；私人的",
+      "colloc": "personal savings goals（個人儲蓄目標）",
+      "ex": "Write down your personal savings goals on a sticky note.",
+      "exZh": "把你的個人儲蓄目標寫在一張便利貼上。",
+      "audioW": "sail-listening/audio/G1-L24/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "flash",
+      "type": "word",
+      "pos": "n.",
+      "zh": "閃現；一瞬間",
+      "colloc": "in a flash（一眨眼間）",
+      "ex": "His whole weekend allowance disappeared in a flash at the mall.",
+      "exZh": "他整個週末的零用錢在商場裡一眨眼就花光了。",
+      "audioW": "sail-listening/audio/G1-L24/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "keep track of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "追蹤；掌握紀錄",
+      "colloc": "keep track of expenses（記錄開銷）",
+      "ex": "Use a small notebook to keep track of daily expenses.",
+      "exZh": "用一本小筆記本來記錄每天的開銷。",
+      "audioW": "sail-listening/audio/G1-L24/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "stick to a budget",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "遵守預算；不超支",
+      "colloc": "hard to stick to a budget（很難守住預算）",
+      "ex": "Bringing lunch from home helps me stick to a budget.",
+      "exZh": "從家裡帶便當有助於我守住預算。",
+      "audioW": "sail-listening/audio/G1-L24/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "set aside",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "存下；撥出（金錢）",
+      "colloc": "set aside ten percent（存下百分之十）",
+      "ex": "Try to set aside twenty dollars from every allowance.",
+      "exZh": "試著從每次的零用錢中先存下二十元。",
+      "audioW": "sail-listening/audio/G1-L24/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "flash sale",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "限時特賣；快閃促銷",
+      "colloc": "a midnight flash sale（午夜限時特賣）",
+      "ex": "Don't buy things you never wanted during a flash sale.",
+      "exZh": "別在限時特賣時買下你原本根本不想要的東西。",
+      "audioW": "sail-listening/audio/G1-L24/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "mobile payment",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "行動支付",
+      "colloc": "use mobile payment（使用行動支付）",
+      "ex": "Mobile payment is fast, yet it hides how much disappears.",
+      "exZh": "行動支付很方便，卻會讓人忽略到底花了多少錢。",
+      "audioW": "sail-listening/audio/G1-L24/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "fall into a trap",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "掉入陷阱；中圈套",
+      "colloc": "fall into a sales trap（掉進促銷陷阱）",
+      "ex": "Hungry shoppers easily fall into a buy-two-get-one trap.",
+      "exZh": "肚子餓的顧客很容易掉進買二送一的促銷陷阱。",
+      "audioW": "sail-listening/audio/G1-L24/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "dine out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "外食；外出用餐",
+      "colloc": "dine out too often（太常外食）",
+      "ex": "We spend half our money whenever we dine out together.",
+      "exZh": "我們每次一起外食就會花掉一半的錢。",
+      "audioW": "sail-listening/audio/G1-L24/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "cut back on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "削減；減少（花費）",
+      "colloc": "cut back on sugary drinks（減少買含糖飲料）",
+      "ex": "Kevin decided to cut back on iced tea this semester.",
+      "exZh": "凱文決定這學期減少買冰茶的開銷。",
+      "audioW": "sail-listening/audio/G1-L24/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "add up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "累積起來；加總",
+      "colloc": "small costs add up fast（小錢累積很快）",
+      "ex": "Buying one pastry every morning will really add up.",
+      "exZh": "每天早上買一個麵包，累積起來其實很可觀。",
+      "audioW": "sail-listening/audio/G1-L24/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "pay off",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "付清；帶來好回報",
+      "colloc": "patient saving pays off（耐心儲蓄有回報）",
+      "ex": "Skipping small treats now will pay off next summer.",
+      "exZh": "現在少買一點小點心，明年夏天就會看到好回報。",
+      "audioW": "sail-listening/audio/G1-L24/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "run out of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "用完；花光",
+      "colloc": "run out of cash（花光現金）",
+      "ex": "I ran out of allowance before the third week ended.",
+      "exZh": "第三週還沒結束，我的零用錢就花光了。",
+      "audioW": "sail-listening/audio/G1-L24/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "think twice",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "三思；再三考慮",
+      "colloc": "think twice before buying（買前先三思）",
+      "ex": "Always think twice before clicking that bright order button.",
+      "exZh": "按下那個顯眼的下單按鈕前，一定要先三思。",
+      "audioW": "sail-listening/audio/G1-L24/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "on sale",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "特價中；打折出售",
+      "colloc": "go on sale（開始特價）",
+      "ex": "Those headphones are on sale for half price this weekend.",
+      "exZh": "那款耳機這週末半價特賣。",
+      "audioW": "sail-listening/audio/G1-L24/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "save up for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "存錢買……；為……儲蓄",
+      "colloc": "save up for a bike（存錢買腳踏車）",
+      "ex": "Mia is working hard to save up for a camera.",
+      "exZh": "米亞正努力存錢想買一台相機。",
+      "audioW": "sail-listening/audio/G1-L24/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "worth the money",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "物有所值；花得值得",
+      "colloc": "totally worth the money（完全物有所值）",
+      "ex": "A sturdy backpack that lasts three years is worth the money.",
+      "exZh": "一個能背三年的耐用後背包絕對物有所值。",
+      "audioW": "sail-listening/audio/G1-L24/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L24/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "I use a simple notebook to keep track of my monthly allowance.",
+      "zh": "我用一本簡單的筆記本來記錄我每個月的零用錢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c01.mp3",
+      "tokens": [
+        "I ",
+        {
+          "blank": "use"
+        },
+        " a ",
+        {
+          "blank": "simple"
+        },
+        " notebook to ",
+        {
+          "blank": "keep"
+        },
+        " ",
+        {
+          "blank": "track"
+        },
+        " of my ",
+        {
+          "blank": "monthly"
+        },
+        " allowance."
+      ],
+      "choices": [
+        "used",
+        "keep",
+        "kept",
+        "monthly",
+        "truck",
+        "money",
+        "simple",
+        "track",
+        "use"
+      ],
+      "phraseNote": "keep track of（追蹤、記錄）：理財與生活聽力的高頻片語。",
+      "tip": "注意 track（追蹤）和 truck（卡車）母音不同，monthly 的 th 也要輕咬舌。"
+    },
+    {
+      "id": "c02",
+      "text": "You should set aside some cash before you start shopping online.",
+      "zh": "在開始網購之前，你應該先存下一部分現金。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c02.mp3",
+      "tokens": [
+        "You should ",
+        {
+          "blank": "set"
+        },
+        " ",
+        {
+          "blank": "aside"
+        },
+        " some ",
+        {
+          "blank": "cash"
+        },
+        " before you ",
+        {
+          "blank": "start"
+        },
+        " shopping ",
+        {
+          "blank": "online"
+        },
+        "."
+      ],
+      "choices": [
+        "set",
+        "outline",
+        "sat",
+        "case",
+        "inside",
+        "cash",
+        "start",
+        "online",
+        "aside"
+      ],
+      "phraseNote": "set aside（存下、撥出）：常搭配金錢或時間使用。",
+      "tip": "set aside 連音唸起來像 se-ta-side，別誤聽成 sat inside。"
+    },
+    {
+      "id": "c03",
+      "text": "That midnight flash sale tried to attract teens with huge red banners.",
+      "zh": "那場午夜限時特賣試圖用巨大的紅色布條吸引青少年。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c03.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "midnight"
+        },
+        " ",
+        {
+          "blank": "flash"
+        },
+        " ",
+        {
+          "blank": "sale"
+        },
+        " tried to ",
+        {
+          "blank": "attract"
+        },
+        " ",
+        {
+          "blank": "teens"
+        },
+        " with huge red banners."
+      ],
+      "choices": [
+        "teens",
+        "sale",
+        "attract",
+        "sell",
+        "teams",
+        "fresh",
+        "midnight",
+        "attack",
+        "flash"
+      ],
+      "phraseNote": "flash sale（限時特賣）：電商促銷常見用語。",
+      "tip": "flash（快閃）與 fresh（新鮮）差在子音 l/r；attract（吸引）別聽成 attack（攻擊）。"
+    },
+    {
+      "id": "c04",
+      "text": "Paying with a mobile wallet is fast, but tiny costs add up.",
+      "zh": "用行動錢包付款很快，但微小的開銷累積起來很驚人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c04.mp3",
+      "tokens": [
+        "Paying with a ",
+        {
+          "blank": "mobile"
+        },
+        " ",
+        {
+          "blank": "wallet"
+        },
+        " is fast, but ",
+        {
+          "blank": "tiny"
+        },
+        " ",
+        {
+          "blank": "costs"
+        },
+        " ",
+        {
+          "blank": "add"
+        },
+        " up."
+      ],
+      "choices": [
+        "tiny",
+        "cards",
+        "costs",
+        "model",
+        "mobile",
+        "and",
+        "add",
+        "wallet",
+        "tidy"
+      ],
+      "phraseNote": "add up（累積起來）：常用來形容小花費慢慢變大筆。",
+      "tip": "tiny（微小）和 tidy（整潔）只差一個子音；add up 連音聽起來像 a-dup。"
+    },
+    {
+      "id": "c05",
+      "text": "My monthly phone bill grew higher after those recent game payments.",
+      "zh": "在最近那些遊戲付款之後，我的每月電話帳單變高了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c05.mp3",
+      "tokens": [
+        "My ",
+        {
+          "blank": "monthly"
+        },
+        " phone ",
+        {
+          "blank": "bill"
+        },
+        " grew ",
+        {
+          "blank": "higher"
+        },
+        " after those ",
+        {
+          "blank": "recent"
+        },
+        " game ",
+        {
+          "blank": "payments"
+        },
+        "."
+      ],
+      "choices": [
+        "monthly",
+        "higher",
+        "bell",
+        "payments",
+        "bill",
+        "hire",
+        "moments",
+        "reason",
+        "recent"
+      ],
+      "phraseNote": "monthly bill（每月帳單）：常見搭配還有 phone bill、water bill。",
+      "tip": "bill（帳單）母音是短 i，和 bell（鈴鐺）不同；recent 重音在第一音節。"
+    },
+    {
+      "id": "c06",
+      "text": "If we dine out every evening, we will run out of cash.",
+      "zh": "如果我們每天晚上都外食，現金很快就會花光。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c06.mp3",
+      "tokens": [
+        "If we ",
+        {
+          "blank": "dine"
+        },
+        " ",
+        {
+          "blank": "out"
+        },
+        " every ",
+        {
+          "blank": "evening"
+        },
+        ", we will ",
+        {
+          "blank": "run"
+        },
+        " out of ",
+        {
+          "blank": "cash"
+        },
+        "."
+      ],
+      "choices": [
+        "catch",
+        "out",
+        "dine",
+        "run",
+        "cash",
+        "evening",
+        "morning",
+        "die",
+        "ran"
+      ],
+      "phraseNote": "dine out（外食）；run out of（用完、花光）。",
+      "tip": "dine out 連音像 di-nout，run out of 連音像 ru-nou-tov，要當成語塊一起聽。"
+    },
+    {
+      "id": "c07",
+      "text": "That friendly saleswoman gave me a student discount on the jacket.",
+      "zh": "那位親切的女店員給了我這件外套的學生折扣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c07.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "friendly"
+        },
+        " ",
+        {
+          "blank": "saleswoman"
+        },
+        " gave me a ",
+        {
+          "blank": "student"
+        },
+        " ",
+        {
+          "blank": "discount"
+        },
+        " on the ",
+        {
+          "blank": "jacket"
+        },
+        "."
+      ],
+      "choices": [
+        "friendly",
+        "jacket",
+        "discount",
+        "saleswoman",
+        "account",
+        "salesman",
+        "student",
+        "strict",
+        "ticket"
+      ],
+      "phraseNote": "give sb a discount（給某人折扣）：購物對話必考搭配。",
+      "tip": "discount（折扣）別和 account（帳戶）混淆，saleswoman 尾音有 woman。"
+    },
+    {
+      "id": "c08",
+      "text": "I still regret buying those pricey sneakers during a sudden urge.",
+      "zh": "我到現在還是很後悔在一時衝動下買了那雙貴球鞋。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c08.mp3",
+      "tokens": [
+        "I ",
+        {
+          "blank": "still"
+        },
+        " ",
+        {
+          "blank": "regret"
+        },
+        " ",
+        {
+          "blank": "buying"
+        },
+        " those pricey ",
+        {
+          "blank": "sneakers"
+        },
+        " during a ",
+        {
+          "blank": "sudden"
+        },
+        " urge."
+      ],
+      "choices": [
+        "forget",
+        "sudden",
+        "speakers",
+        "regret",
+        "certain",
+        "sneakers",
+        "buying",
+        "still",
+        "steal"
+      ],
+      "phraseNote": "regret + V-ing（後悔做過某事）：後面接動名詞表示已經發生的事。",
+      "tip": "regret（後悔）和 forget（忘記）押韻，靠前面的 still 與語境區分！"
+    },
+    {
+      "id": "c09",
+      "text": "You can stick to a budget if you cut back on dessert.",
+      "zh": "如果你少點一點甜點，就能守住預算。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c09.mp3",
+      "tokens": [
+        "You can ",
+        {
+          "blank": "stick"
+        },
+        " to a ",
+        {
+          "blank": "budget"
+        },
+        " if you ",
+        {
+          "blank": "cut"
+        },
+        " ",
+        {
+          "blank": "back"
+        },
+        " on ",
+        {
+          "blank": "dessert"
+        },
+        "."
+      ],
+      "choices": [
+        "desert",
+        "back",
+        "stick",
+        "sick",
+        "budget",
+        "bucket",
+        "cut",
+        "dessert",
+        "black"
+      ],
+      "phraseNote": "stick to a budget（遵守預算）；cut back on（減少……開銷）。",
+      "tip": "dessert（甜點）重音在第二音節 de-SSERT，別和 desert（沙漠）搞混。"
+    },
+    {
+      "id": "c10",
+      "text": "Always think twice before you trust a special offer on social media.",
+      "zh": "相信社群媒體上的特別優惠前，一定要先三思。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c10.mp3",
+      "tokens": [
+        "Always ",
+        {
+          "blank": "think"
+        },
+        " ",
+        {
+          "blank": "twice"
+        },
+        " before you ",
+        {
+          "blank": "trust"
+        },
+        " a ",
+        {
+          "blank": "special"
+        },
+        " ",
+        {
+          "blank": "offer"
+        },
+        " on social media."
+      ],
+      "choices": [
+        "think",
+        "special",
+        "thank",
+        "truth",
+        "office",
+        "offer",
+        "price",
+        "trust",
+        "twice"
+      ],
+      "phraseNote": "think twice（三思）；special offer（特別優惠）。",
+      "tip": "offer（優惠）重音在第一音節，別誤聽成 office（辦公室）；twice 尾音有 s。"
+    },
+    {
+      "id": "c11",
+      "text": "The kind banker helped my brother deposit his personal savings safely.",
+      "zh": "那位親切的銀行職員幫我哥哥安全存入他的個人儲蓄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c11.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "kind"
+        },
+        " ",
+        {
+          "blank": "banker"
+        },
+        " ",
+        {
+          "blank": "helped"
+        },
+        " my brother ",
+        {
+          "blank": "deposit"
+        },
+        " his ",
+        {
+          "blank": "personal"
+        },
+        " savings safely."
+      ],
+      "choices": [
+        "baker",
+        "depends",
+        "helped",
+        "hoped",
+        "kind",
+        "person",
+        "personal",
+        "deposit",
+        "banker"
+      ],
+      "phraseNote": "deposit savings（存入儲蓄）：銀行情境的核心動詞。",
+      "tip": "banker（銀行員）中間有鼻音 n，和 baker（麵包師傅）差一個音！"
+    },
+    {
+      "id": "c12",
+      "text": "She chose to remove her credit card from that shopping app.",
+      "zh": "她選擇把信用卡從那個購物應用程式中移除。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c12.mp3",
+      "tokens": [
+        "She chose to ",
+        {
+          "blank": "remove"
+        },
+        " her ",
+        {
+          "blank": "credit"
+        },
+        " ",
+        {
+          "blank": "card"
+        },
+        " from that ",
+        {
+          "blank": "shopping"
+        },
+        " ",
+        {
+          "blank": "app"
+        },
+        "."
+      ],
+      "choices": [
+        "create",
+        "card",
+        "app",
+        "shopping",
+        "credit",
+        "map",
+        "remove",
+        "cart",
+        "move"
+      ],
+      "phraseNote": "remove A from B（把 A 從 B 移除）。",
+      "tip": "credit card 連音時 t 常常弱化，card（卡片）和 cart（推車）尾音 d/t 要分清。"
+    },
+    {
+      "id": "c13",
+      "text": "Why replace a working laptop when you can barely afford your rent?",
+      "zh": "當你連房租都快負擔不起時，何必換掉一台還能用的筆電呢？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c13.mp3",
+      "tokens": [
+        "Why ",
+        {
+          "blank": "replace"
+        },
+        " a ",
+        {
+          "blank": "working"
+        },
+        " laptop when you can ",
+        {
+          "blank": "barely"
+        },
+        " ",
+        {
+          "blank": "afford"
+        },
+        " your ",
+        {
+          "blank": "rent"
+        },
+        "?"
+      ],
+      "choices": [
+        "effort",
+        "rent",
+        "place",
+        "sent",
+        "working",
+        "replace",
+        "afford",
+        "barely",
+        "walking"
+      ],
+      "phraseNote": "can barely afford（幾乎負擔不起）：表示經濟吃緊。",
+      "tip": "afford（負擔得起）重音在第二音節，別和 effort（努力）混淆。"
+    },
+    {
+      "id": "c14",
+      "text": "Many students struggle to handle their money during their first semester.",
+      "zh": "許多學生在第一學期都很難妥善管理自己的錢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c14.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "students"
+        },
+        " ",
+        {
+          "blank": "struggle"
+        },
+        " to ",
+        {
+          "blank": "handle"
+        },
+        " their ",
+        {
+          "blank": "money"
+        },
+        " during their ",
+        {
+          "blank": "first"
+        },
+        " semester."
+      ],
+      "choices": [
+        "struggle",
+        "first",
+        "strong",
+        "Monday",
+        "candle",
+        "money",
+        "students",
+        "fast",
+        "handle"
+      ],
+      "phraseNote": "struggle to + V（吃力地做某事）；handle money（管錢）。",
+      "tip": "handle（處理）字首是 h 氣音，別誤聽成 candle（蠟燭）。"
+    },
+    {
+      "id": "c15",
+      "text": "Wait for the headphones to go on sale and search for better value.",
+      "zh": "等耳機特價時再買，順便搜尋更划算的價格。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c15.mp3",
+      "tokens": [
+        "Wait for the ",
+        {
+          "blank": "headphones"
+        },
+        " to go on ",
+        {
+          "blank": "sale"
+        },
+        " and ",
+        {
+          "blank": "search"
+        },
+        " for ",
+        {
+          "blank": "better"
+        },
+        " ",
+        {
+          "blank": "value"
+        },
+        "."
+      ],
+      "choices": [
+        "search",
+        "sail",
+        "value",
+        "headphones",
+        "volume",
+        "reach",
+        "sale",
+        "better",
+        "bitter"
+      ],
+      "phraseNote": "go on sale（開始特價）；better value（更划算的價值）。",
+      "tip": "value（價值）和 volume（音量）很像，靠 on sale 與購物語境辨別！"
+    },
+    {
+      "id": "c16",
+      "text": "Do not fall into a trap just to reach the free shipping goal.",
+      "zh": "不要只為了湊免運門檻就掉進消費陷阱裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c16.mp3",
+      "tokens": [
+        "Do not ",
+        {
+          "blank": "fall"
+        },
+        " into a ",
+        {
+          "blank": "trap"
+        },
+        " just to ",
+        {
+          "blank": "reach"
+        },
+        " the ",
+        {
+          "blank": "free"
+        },
+        " ",
+        {
+          "blank": "shipping"
+        },
+        " goal."
+      ],
+      "choices": [
+        "free",
+        "shopping",
+        "shipping",
+        "fall",
+        "feel",
+        "reach",
+        "trap",
+        "rich",
+        "trip"
+      ],
+      "phraseNote": "fall into a trap（掉進陷阱）；free shipping（免運費）。",
+      "tip": "trap（陷阱）母音是蝴蝶音 æ，和 trip（旅行）不同；shipping 別聽成 shopping。"
+    },
+    {
+      "id": "c17",
+      "text": "I would rather cook pasta at home instead of ordering takeout tonight.",
+      "zh": "今晚我寧願在家自己煮義大利麵，也不想叫外送。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c17.mp3",
+      "tokens": [
+        "I would ",
+        {
+          "blank": "rather"
+        },
+        " ",
+        {
+          "blank": "cook"
+        },
+        " pasta at ",
+        {
+          "blank": "home"
+        },
+        " ",
+        {
+          "blank": "instead"
+        },
+        " of ",
+        {
+          "blank": "ordering"
+        },
+        " takeout tonight."
+      ],
+      "choices": [
+        "ordering",
+        "cool",
+        "inside",
+        "weather",
+        "cook",
+        "instead",
+        "home",
+        "rather",
+        "offering"
+      ],
+      "phraseNote": "would rather + V（寧願做……）；instead of + V-ing（代替、而不是）。",
+      "tip": "instead（反而）別聽成 inside（裡面），rather 輕唸時容易滑過。"
+    },
+    {
+      "id": "c18",
+      "text": "Making regular deposits will pay off when you save up for college.",
+      "zh": "當你在存大學學費時，定期存款終究會帶來好回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c18.mp3",
+      "tokens": [
+        "Making ",
+        {
+          "blank": "regular"
+        },
+        " ",
+        {
+          "blank": "deposits"
+        },
+        " will ",
+        {
+          "blank": "pay"
+        },
+        " ",
+        {
+          "blank": "off"
+        },
+        " when you ",
+        {
+          "blank": "save"
+        },
+        " up for college."
+      ],
+      "choices": [
+        "save",
+        "regular",
+        "deposits",
+        "play",
+        "really",
+        "positions",
+        "pay",
+        "safe",
+        "off"
+      ],
+      "phraseNote": "regular deposits（定期存款）；pay off（帶來好回報）。",
+      "tip": "save（存錢）與 safe（安全）只差尾音 v/f；pay off 別誤聽成 play off。"
+    },
+    {
+      "id": "c19",
+      "text": "Unexpected repair costs can occur anytime, so keep an extra fund ready.",
+      "zh": "意想不到的維修費隨時都可能發生，所以要預留一筆備用金。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/c19.mp3",
+      "tokens": [
+        "Unexpected ",
+        {
+          "blank": "repair"
+        },
+        " costs can ",
+        {
+          "blank": "occur"
+        },
+        " anytime, so ",
+        {
+          "blank": "keep"
+        },
+        " an ",
+        {
+          "blank": "extra"
+        },
+        " ",
+        {
+          "blank": "fund"
+        },
+        " ready."
+      ],
+      "choices": [
+        "found",
+        "extra",
+        "occur",
+        "cure",
+        "exact",
+        "fund",
+        "prepare",
+        "keep",
+        "repair"
+      ],
+      "phraseNote": "occur anytime（隨時可能發生）；extra fund（額外備用金）。",
+      "tip": "occur（發生）重音在第二音節 oc-CUR；fund（資金）別和 found（找到）搞混。"
+    },
+    {
+      "id": "c20",
+      "text": "He sought smart advice to freeze his spending and check real worth.",
+      "zh": "他尋求聰明的建議來凍結開支，並檢視真正的價值。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/c20.mp3",
+      "tokens": [
+        "He ",
+        {
+          "blank": "sought"
+        },
+        " ",
+        {
+          "blank": "smart"
+        },
+        " advice to ",
+        {
+          "blank": "freeze"
+        },
+        " his ",
+        {
+          "blank": "spending"
+        },
+        " and check real ",
+        {
+          "blank": "worth"
+        },
+        "."
+      ],
+      "choices": [
+        "smart",
+        "word",
+        "sending",
+        "sought",
+        "free",
+        "worth",
+        "freeze",
+        "spending",
+        "thought"
+      ],
+      "phraseNote": "seek/sought advice（尋求建議）；freeze one's spending（凍結花費）。",
+      "tip": "sought（seek 的過去式）發音接近 thought，freeze 的尾音 z 要聽清楚！"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "budget",
+      "sentence": "I love hanging out at that bakery, yet going there every day completely ruins my weekly budget.",
+      "sentenceZh": "我很喜歡去那家麵包店晃晃，但每天都去會徹底打亂我這週的預算。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m01.mp3",
+      "prompt": "說話者對於每天去這家麵包店的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這家麵包店價格實惠，非常適合每天放學後去消費"
+        },
+        {
+          "key": "B",
+          "text": "雖然很喜歡這家店，但覺得每天去會讓每週預算嚴重超支"
+        },
+        {
+          "key": "C",
+          "text": "打算把每週預算全部提高，好讓自己每天都能買麵包"
+        },
+        {
+          "key": "D",
+          "text": "覺得這家麵包店的品質退步了，因此決定再也不去光顧"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "前半句先表達喜歡（love hanging out），yet 轉折點出重點：每天去會毀掉每週預算。",
+      "phraseNote": "ruin one's budget（打亂／毀掉預算）",
+      "tip": "聽到 yet 或 but 時要特別留心，說話者真正的考量通常落在轉折之後！"
+    },
+    {
+      "id": "m02",
+      "targetWord": "mobile payment",
+      "sentence": "Mobile payment saves me seconds at the checkout line, though I barely notice how fast my balance drops.",
+      "sentenceZh": "行動支付讓我在結帳排隊時省下好幾秒，但我幾乎沒察覺餘額掉得有多快。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m02.mp3",
+      "prompt": "說話者對行動支付抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為行動支付操作太花時間，在結帳時反而容易造成排隊塞車"
+        },
+        {
+          "key": "B",
+          "text": "覺得使用行動支付能清楚掌握餘額，比付現金更容易存到錢"
+        },
+        {
+          "key": "C",
+          "text": "打算停止使用行動支付，因為系統常常錯誤扣除帳戶餘額"
+        },
+        {
+          "key": "D",
+          "text": "肯定行動支付結帳很省時，但也擔心這會讓自己無意間花錢太快"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "though 引出對比：雖然省時（saves seconds），但 barely notice（幾乎沒察覺）錢少得很快。",
+      "phraseNote": "mobile payment（行動支付）；barely notice（幾乎沒察覺）",
+      "tip": "barely 是否定語氣「幾乎不」，不要聽成「很容易察覺」喔！"
+    },
+    {
+      "id": "m03",
+      "targetWord": "flash sale",
+      "sentence": "Just because a sweater is half off during a flash sale doesn't mean you actually need it.",
+      "sentenceZh": "一件毛衣在限時特賣時打對折，並不代表你真的需要它。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m03.mp3",
+      "prompt": "說話者想要提醒對方什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不要只因為特賣打對折就衝動買下自己其實不需要的東西"
+        },
+        {
+          "key": "B",
+          "text": "這件毛衣的材質不夠保暖，即使打對折還是太貴不值得買"
+        },
+        {
+          "key": "C",
+          "text": "應該趁限時特賣還沒結束前趕快搶購，以免恢復原價後悔"
+        },
+        {
+          "key": "D",
+          "text": "建議先試穿毛衣確認尺寸合身，再決定要不要搭配折扣購買"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Just because A doesn't mean B（不能因為 A 就代表 B），提醒別被折扣沖昏頭。",
+      "phraseNote": "half off（打五折）；flash sale（限時特賣）",
+      "tip": "Just because... doesn't mean... 是英文反駁或勸告的經典句型，後半句才是立場！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "deposit",
+      "sentence": "Before I spend a single dollar of my allowance, I always deposit thirty percent into my savings account.",
+      "sentenceZh": "在花掉零用錢的任何一塊錢之前，我一定會先把三成存進儲蓄帳戶。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m04.mp3",
+      "prompt": "說話者的理財習慣屬於哪一種？",
+      "options": [
+        {
+          "key": "A",
+          "text": "月底有剩下零用錢時，才會把餘額全部存進銀行帳戶裡"
+        },
+        {
+          "key": "B",
+          "text": "每次領到零用錢會先花掉七成，再看情況決定要不要儲蓄"
+        },
+        {
+          "key": "C",
+          "text": "領到零用錢後會優先固定存下三成，其餘的才拿來消費"
+        },
+        {
+          "key": "D",
+          "text": "把所有零用錢都交給銀行保管，平常出門盡量不帶任何現金"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Before I spend a single dollar... always deposit thirty percent 表示「先儲蓄再消費」。",
+      "phraseNote": "deposit... into a savings account（存進儲蓄帳戶）",
+      "tip": "聽時間順序詞 Before 很關鍵，這代表「存錢」發生在「花錢」之前！"
+    },
+    {
+      "id": "m05",
+      "targetWord": "trap",
+      "sentence": "Adding two extra snacks just to get free shipping ended up costing me twice as much.",
+      "sentenceZh": "為了湊免運而多加了兩包點心，結果反而讓我多花了兩倍的錢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m05.mp3",
+      "prompt": "說話者對這次網購經驗有什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "發現自己為了湊免運反而花費翻倍，覺得掉進了促銷陷阱"
+        },
+        {
+          "key": "B",
+          "text": "很開心多買了兩包喜歡的點心，順便省下一大筆運費支出"
+        },
+        {
+          "key": "C",
+          "text": "抱怨商店的運費計算錯誤，結帳時多收了原本兩倍的運費"
+        },
+        {
+          "key": "D",
+          "text": "認為揪朋友一起團購湊免運，會比自己單獨下單划算許多"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "ended up costing me twice as much（結果反而花了兩倍的錢），點出湊免運的消費反效果。",
+      "phraseNote": "free shipping（免運費）；end up + V-ing（結果竟然……）",
+      "tip": "end up 常用來表示「原本沒打算這樣，結果卻變成這樣」，通常帶有懊惱語氣。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "regret",
+      "sentence": "I wish I had waited a week before buying that game, because now I barely even play it.",
+      "sentenceZh": "我真希望當時買那款遊戲前先多等一週，因為我現在根本沒什麼在玩。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m06.mp3",
+      "prompt": "這句話透露出說話者現在的心情是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "很慶幸自己提早一週入手這款遊戲，比其他同學更早破關"
+        },
+        {
+          "key": "B",
+          "text": "打算再多等一個星期，等這款熱門遊戲降價後再買來玩"
+        },
+        {
+          "key": "C",
+          "text": "後悔當初沒有冷靜觀望就太快買下遊戲，買回來卻很少玩"
+        },
+        {
+          "key": "D",
+          "text": "覺得這週功課實在太多，等考完試後就可以盡情玩這款遊戲"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "I wish I had waited（真希望當時有等）是與過去事實相反的懊悔語氣，加上 barely even play it。",
+      "phraseNote": "I wish I had + p.p.（真希望當時有……）",
+      "tip": "聽到 I wish I had... 幾乎百分百都是在表達「對過去做的決定感到後悔」！"
+    },
+    {
+      "id": "m07",
+      "targetWord": "add up",
+      "sentence": "One iced latte seems cheap on its own, yet buying one every morning adds up to a fortune each month.",
+      "sentenceZh": "單買一杯冰拿鐵看起來很便宜，但每天早上買一杯，一個月累積下來也是筆大開銷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m07.mp3",
+      "prompt": "說話者想強調什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "每天早上喝一杯冰拿鐵很提神，花一點小錢其實相當划算"
+        },
+        {
+          "key": "B",
+          "text": "這家咖啡店的冰拿鐵最近大幅漲價，已經超出學生的負擔"
+        },
+        {
+          "key": "C",
+          "text": "改在下午購買冰拿鐵通常會有折扣，能省下不少每月開銷"
+        },
+        {
+          "key": "D",
+          "text": "看似不起眼的每日小額消費，長期累積下來其實相當可觀"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "seems cheap on its own（單看便宜）對比 adds up to a fortune（累積成一大筆錢）。",
+      "phraseNote": "on its own（單獨來看）；add up to a fortune（累積成一筆鉅款）",
+      "tip": "fortune 在這裡不是「命運」，而是口語常見的「一大筆錢」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "saleswoman",
+      "sentence": "The saleswoman kept praising how great the coat looked on me, so I nearly bought something way above my budget.",
+      "sentenceZh": "那位女店員一直誇讚這件外套穿在我身上多好看，讓我差點買下遠超預算的東西。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m08.mp3",
+      "prompt": "說話者最後有沒有買下那件外套？",
+      "options": [
+        {
+          "key": "A",
+          "text": "有，因為女店員給了很棒的折扣，剛好符合他的預算"
+        },
+        {
+          "key": "B",
+          "text": "沒有，他雖然差點受誇讚影響，但最後還是沒有買下去"
+        },
+        {
+          "key": "C",
+          "text": "有，他決定先刷卡買下外套，下個月再慢慢縮減開支"
+        },
+        {
+          "key": "D",
+          "text": "沒有，因為外套的尺寸不合身，所以決定改買別的款式"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "nearly bought（差點就買了）代表事實上「最後沒買」，差點被店員話術說服。",
+      "phraseNote": "nearly + 過去式動詞（差點就……）；above one's budget（超出預算）",
+      "tip": "聽到 nearly 或 almost + 過去式動詞，代表這件事「其實並沒有真的發生」！"
+    },
+    {
+      "id": "m09",
+      "targetWord": "replace",
+      "sentence": "My phone still takes clear photos and runs smoothly, so I see no reason to replace it just for a new color.",
+      "sentenceZh": "我的手機拍照還是很清楚、運作也很順，所以我看不出有什麼理由只為了新顏色就換機。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m09.mp3",
+      "prompt": "說話者對於換新手機的想法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "很喜歡新款手機推出的顏色，打算存夠錢就立刻去換機"
+        },
+        {
+          "key": "B",
+          "text": "覺得舊手機的拍照畫質已經落伍，應該趁早更換比較好"
+        },
+        {
+          "key": "C",
+          "text": "認為目前的手機依然好用，沒必要只為了新顏色多花錢換新"
+        },
+        {
+          "key": "D",
+          "text": "建議大家挑選手機時除了外觀顏色，更應該比較鏡頭功能"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "see no reason to replace it（看不出換掉的理由），態度明確理性不跟風。",
+      "phraseNote": "see no reason to + V（認為沒理由做……）",
+      "tip": "聽到 see no reason to... 就知道說話者持明確的反對或不贊成立場！"
+    },
+    {
+      "id": "m10",
+      "targetWord": "cut back on",
+      "sentence": "Ever since I started packing my own lunch, I have cut back on food costs without feeling hungry at all.",
+      "sentenceZh": "自從我開始自己帶便當後，不僅大幅減少了餐費，而且完全不會覺得餓。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m10.mp3",
+      "prompt": "說話者分享這個經驗主要是想表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自己帶便當既能有效省下餐費，又能吃得飽足，效果很好"
+        },
+        {
+          "key": "B",
+          "text": "為了省錢而自己帶便當，雖然省了不少錢但下午常常肚子餓"
+        },
+        {
+          "key": "C",
+          "text": "學校附近餐廳的餐點份量變少了，讓他不得不改帶便當上學"
+        },
+        {
+          "key": "D",
+          "text": "每天早上準備便當花費太多時間，讓他考慮重新改成外食"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "cut back on food costs（減少餐費）加上 without feeling hungry at all（完全不餓），正面肯定。",
+      "phraseNote": "pack one's own lunch（自己帶便當）；cut back on（削減開支）",
+      "tip": "留意 without 後面的內容，常是區分正面評價與抱怨的關鍵線索。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "worth the money",
+      "sentence": "Those running shoes cost more than the cheap pair, yet they lasted three times longer and were totally worth the money.",
+      "sentenceZh": "那雙跑鞋雖然比便宜的款式貴，但耐穿了三倍，完全物有所值。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m11.mp3",
+      "prompt": "說話者對這雙較貴跑鞋的評價是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得價格比一般款式貴了三倍，買完後感到有點不划算"
+        },
+        {
+          "key": "B",
+          "text": "認為便宜的跑鞋同樣耐穿，高價品牌只是在賣名氣而已"
+        },
+        {
+          "key": "C",
+          "text": "提醒大家買跑鞋前要先試穿，否則再貴的鞋也很容易磨壞"
+        },
+        {
+          "key": "D",
+          "text": "雖然單價較高但壽命長了三倍，整體來說非常值得這筆花費"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "lasted three times longer（耐穿三倍）且 totally worth the money（完全物有所值）。",
+      "phraseNote": "three times longer（長三倍）；worth the money（花得值得）",
+      "tip": "聽到 yet 後面的 lasted longer 和 worth the money，就能確定是高度正面肯定！"
+    },
+    {
+      "id": "m12",
+      "targetWord": "freeze",
+      "sentence": "After seeing last month's huge bill, I put myself on a two-week spending freeze for anything non-essential.",
+      "sentenceZh": "看到上個月驚人的帳單後，我規定自己接下來兩週凍結所有非必要的開支。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m12.mp3",
+      "prompt": "說話者決定採取什麼行動？",
+      "options": [
+        {
+          "key": "A",
+          "text": "請銀行暫時凍結自己的信用卡帳戶，直到繳清所有帳單"
+        },
+        {
+          "key": "B",
+          "text": "未來兩週除了必要生活品之外，全面暫停其他非必要消費"
+        },
+        {
+          "key": "C",
+          "text": "接下來兩週完全不花任何一毛錢，連基本餐費都靠家裡支援"
+        },
+        {
+          "key": "D",
+          "text": "打算延後兩週再繳納上個月的帳單，先把手頭資金留作他用"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "a two-week spending freeze for anything non-essential（兩週非必要開支凍結）。",
+      "phraseNote": "spending freeze（凍結消費）；non-essential（非必要的）",
+      "tip": "注意限定範圍 non-essential（非必要的），不是「連必要開銷都不花」喔！"
+    },
+    {
+      "id": "m13",
+      "targetWord": "credit",
+      "sentence": "Paying only the minimum on a credit card might feel easy now, but the interest will haunt you later.",
+      "sentenceZh": "信用卡帳單只繳最低應繳金額現在看起來很輕鬆，但之後的利息會讓你吃盡苦頭。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m13.mp3",
+      "prompt": "說話者在警告對方哪一件事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "信用卡只繳最低金額看似輕鬆，長期卻會背負沉重利息壓力"
+        },
+        {
+          "key": "B",
+          "text": "申請信用卡的門檻現在越來越低，青少年很容易不小心過度消費"
+        },
+        {
+          "key": "C",
+          "text": "如果忘記準時繳交信用卡費，銀行將會立刻取消你的信用額度"
+        },
+        {
+          "key": "D",
+          "text": "建議改用現金分期付款，這樣就完全不需要擔心任何利息問題"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "might feel easy now, but the interest will haunt you later（看似輕鬆，但利息會反噬）。",
+      "phraseNote": "pay the minimum（繳最低金額）；interest（利息）",
+      "tip": "句型 might A, but B 常用來警告潛在風險，答案一定在 but 後面！"
+    },
+    {
+      "id": "m14",
+      "targetWord": "track",
+      "sentence": "I never realized how much I spent on late-night snacks until I started tracking every receipt.",
+      "sentenceZh": "直到我開始記錄每一張發票，我才發現自己在宵夜上花了這麼多錢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m14.mp3",
+      "prompt": "開始記帳對說話者帶來了什麼發現？",
+      "options": [
+        {
+          "key": "A",
+          "text": "發現自己整理發票的效率變高了，也比較容易對中發票獎金"
+        },
+        {
+          "key": "B",
+          "text": "原本以為宵夜花費很高，記帳後才發現其實只佔很小比例"
+        },
+        {
+          "key": "C",
+          "text": "透過記帳才驚覺平常買宵夜的花費遠比自己想像中還要多"
+        },
+        {
+          "key": "D",
+          "text": "開始記帳後才發現便利商店常常漏給他購買零食的收據"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "never realized... until（直到……才驚覺），意識到宵夜開銷很可觀。",
+      "phraseNote": "never realize... until...（直到……才發覺）；receipt（收據／發票）",
+      "tip": "注意 receipt 的 p 不發音，唸作 /rɪˈsiːt/，別聽錯囉！"
+    },
+    {
+      "id": "m15",
+      "targetWord": "rather",
+      "sentence": "I'd rather save up for our class trip to Tainan than waste money on trendy gadgets I'll drop in a month.",
+      "sentenceZh": "我寧願把錢存下來去臺南班遊，也不想浪費錢買一個月就會膩的流行小物。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m15.mp3",
+      "prompt": "說話者比較傾向怎麼運用自己的錢？",
+      "options": [
+        {
+          "key": "A",
+          "text": "趁去臺南班遊的時候，順便多買一些時下流行的科技小物"
+        },
+        {
+          "key": "B",
+          "text": "把錢優先存下來參加班遊，不買很快就會失去新鮮感的流行品"
+        },
+        {
+          "key": "C",
+          "text": "先買下想要的流行小物，等下個月再開始為臺南班遊存錢"
+        },
+        {
+          "key": "D",
+          "text": "覺得班遊的花費太高了，應該把預算省下來買更實用的物品"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "would rather A than B（寧願做 A 也不要做 B），A 是存錢去班遊。",
+      "phraseNote": "would rather A than B（寧可 A 而不願 B）；save up for（存錢為了……）",
+      "tip": "聽到 would rather... than... 時，前面的選項才是說話者真正想做的事！"
+    },
+    {
+      "id": "m16",
+      "targetWord": "remove",
+      "sentence": "Removing my saved card from online stores added just enough trouble to stop my midnight impulse buying.",
+      "sentenceZh": "把購物網站裡儲存的卡號刪掉，剛好增加了一點結帳麻煩，成功阻止了我半夜的衝動購物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m16.mp3",
+      "prompt": "說話者刪除已儲存的卡號帶來了什麼效果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為結帳步驟變得太過繁瑣，害他錯過了許多半夜限時優惠"
+        },
+        {
+          "key": "B",
+          "text": "雖然刪除了舊卡號，但他半夜還是會忍不住重新輸入卡片下單"
+        },
+        {
+          "key": "C",
+          "text": "主要是為了防止個人卡片資料外洩，並沒有改變他的網購頻率"
+        },
+        {
+          "key": "D",
+          "text": "透過增加結帳的些微阻力，成功戒掉了自己半夜衝動購物的習慣"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "added just enough trouble to stop...（增加一點小麻煩，正好擋下衝動購物）。",
+      "phraseNote": "impulse buying（衝動購物）；saved card（儲存的卡號）",
+      "tip": "這裡的 trouble 反而是正面策略——製造一點「摩擦」來冷靜自己！"
+    },
+    {
+      "id": "m17",
+      "targetWord": "seek",
+      "sentence": "Whenever you're unsure about a big purchase, seek a second opinion from someone who won't just agree with you.",
+      "sentenceZh": "每當你對一筆大額消費感到猶豫時，去找一個不會只附和你的人聽聽第二意見吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m17.mp3",
+      "prompt": "說話者建議買昂貴東西前應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "找平常最支持自己消費的朋友討論，讓自己買得更安心"
+        },
+        {
+          "key": "B",
+          "text": "向能給出客觀看法、不會一味附和的人徵詢意見再決定"
+        },
+        {
+          "key": "C",
+          "text": "多比較至少兩家商店的價格和評價，確認最便宜再下手"
+        },
+        {
+          "key": "D",
+          "text": "只要心中出現一絲猶豫就直接放棄購買，避免日後後悔"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "seek a second opinion from someone who won't just agree（找不會盲目贊同的人給意見）。",
+      "phraseNote": "seek a second opinion（徵詢第二意見）",
+      "tip": "留意否定子句 who won't just agree with you，這才是挑選諮詢對象的重點！"
+    },
+    {
+      "id": "m18",
+      "targetWord": "dine out",
+      "sentence": "We used to dine out four nights a week, so switching to home cooking freed up enough money for a new bike.",
+      "sentenceZh": "我們以前一週外食四晚，所以改成在家開伙後，省下來的錢足夠買一台新腳踏車。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m18.mp3",
+      "prompt": "改成在家煮飯後，帶來了什麼改變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "省下原本頻繁外食的開銷，多出足夠買一台新腳踏車的預算"
+        },
+        {
+          "key": "B",
+          "text": "雖然改成自己下廚比較健康，但食材費用跟外食其實差不多"
+        },
+        {
+          "key": "C",
+          "text": "因為每天都要買菜煮飯太忙了，只好買一台新腳踏車來代步"
+        },
+        {
+          "key": "D",
+          "text": "現在改為一週只外食四次，希望能慢慢存到買腳踏車的錢"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "used to（以前常常）對比 switching to home cooking freed up enough money（省出足夠的錢）。",
+      "phraseNote": "used to + V（過去常常）；free up money（騰出／省出資金）",
+      "tip": "聽到 used to 表示「過去如此、現在已經改變」，別和現在的習慣搞混！"
+    },
+    {
+      "id": "m19",
+      "targetWord": "occur",
+      "sentence": "Smart savers keep a small emergency fund because sudden costs like bike repairs can occur without warning.",
+      "sentenceZh": "聰明的儲蓄者會保留一筆小型緊急預備金，因為像修腳踏車這類突發花費隨時會毫無預警地發生。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/m19.mp3",
+      "prompt": "為什麼說話者主張要準備緊急預備金？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為腳踏車零件價格逐年上漲，提早準備才不會被店家坑錢"
+        },
+        {
+          "key": "B",
+          "text": "因為定期把錢存進緊急預備金，銀行會給予比較高的存款利息"
+        },
+        {
+          "key": "C",
+          "text": "因為這樣就能在看到突如其來的特價商品時，馬上拿來搶購"
+        },
+        {
+          "key": "D",
+          "text": "因為意外的開銷可能隨時出現，先存一筆備用金才不會措手不及"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "because 直接說明理由：sudden costs can occur without warning（突發開銷毫無預警發生）。",
+      "phraseNote": "emergency fund（緊急預備金）；without warning（毫無預警地）",
+      "tip": "因果句聽到 because 立刻聚焦後面，bike repairs 只是舉例，核心概念是突發開銷！"
+    },
+    {
+      "id": "m20",
+      "targetWord": "pay off",
+      "sentence": "Saying no to tiny treats every week felt tough at first, but watching my savings grow really paid off.",
+      "sentenceZh": "每週對小點心說不一開始覺得很難熬，但看著存款慢慢增加真的覺得很值得。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/m20.mp3",
+      "prompt": "說話者回顧自己存錢的過程有什麼感想？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得完全戒掉點心太痛苦了，最後還是決定偶爾犒賞自己一下"
+        },
+        {
+          "key": "B",
+          "text": "一開始存錢覺得非常輕鬆，後來才發現要長期堅持並不容易"
+        },
+        {
+          "key": "C",
+          "text": "雖然起初克制小花費很辛苦，但看到存款成長後覺得一切努力都很值得"
+        },
+        {
+          "key": "D",
+          "text": "靠著每週節省下來的零用錢，終於把欠朋友的小額款項全部付清了"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "felt tough at first（起初很難），but watching my savings grow really paid off（結果非常值得）。",
+      "phraseNote": "pay off（帶來好回報、一切都值得）",
+      "tip": "pay off 不只指「付清債務」，在口語裡更常用來表示「努力有了好回報」！"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Do you think I should grab these boots while the flash sale is still on?",
+      "stemZh": "你覺得我應該趁限時特賣還沒結束趕快買下這雙靴子嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, the camera flash is working fine now.",
+          "zh": "好啊，相機閃光燈現在運作正常。",
+          "audio": "sail-listening/audio/G1-L24/r01_a.mp3",
+          "trap": "一詞多義陷阱：把 flash sale（限時特賣）混成相機閃光燈。"
+        },
+        {
+          "key": "B",
+          "text": "No, the boats usually sail at seven sharp.",
+          "zh": "不，船通常七點整開航。",
+          "audio": "sail-listening/audio/G1-L24/r01_b.mp3",
+          "trap": "近音陷阱：把 boots / sale 誤聽成 boats / sail！"
+        },
+        {
+          "key": "C",
+          "text": "Sleep on it tonight—you can decide if you truly need them tomorrow.",
+          "zh": "今晚先冷靜想想吧——明天再決定你是不是真的需要。",
+          "audio": "sail-listening/audio/G1-L24/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I grabbed my raincoat before leaving home.",
+          "zh": "是的，我出門前有抓了雨衣。",
+          "audio": "sail-listening/audio/G1-L24/r01_d.mp3",
+          "trap": "同字陷阱：只抓到 grab，卻答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "grab during flash sale ↔ Sleep on it / decide if you truly need them",
+      "explanation": "對方猶豫要不要衝動搶特賣，(C) 用慣用語 sleep on it（睡一覺再決定）自然勸對方先冷靜。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "How do you manage to keep track of all your small daily expenses?",
+      "stemZh": "你都是怎麼記錄每天這些零零碎碎的小開銷的？",
+      "stemAudio": "sail-listening/audio/G1-L24/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I log every receipt in a free app right after I pay.",
+          "zh": "我每次付完錢就會立刻把收據記在免費應用程式裡。",
+          "audio": "sail-listening/audio/G1-L24/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The running track behind the gym opens at six.",
+          "zh": "體育館後面的跑道六點開放。",
+          "audio": "sail-listening/audio/G1-L24/r02_b.mp3",
+          "trap": "一詞多義陷阱：把 keep track of（記錄）誤聽成運動跑道 track。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the manager checks the small desk every day.",
+          "zh": "是的，經理每天都會檢查那張小桌子。",
+          "audio": "sail-listening/audio/G1-L24/r02_c.mp3",
+          "trap": "近音／同字陷阱：把 manage to（設法）混成 manager（經理）。"
+        },
+        {
+          "key": "D",
+          "text": "No, the movie tickets aren't very expensive at all.",
+          "zh": "不會，電影票一點都不貴。",
+          "audio": "sail-listening/audio/G1-L24/r02_d.mp3",
+          "trap": "近音陷阱：把 expenses（開銷）聯想成 expensive（昂貴的）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "keep track of daily expenses ↔ log every receipt in a free app",
+      "explanation": "How 問的是「記帳的方法」，(A) 直接說明付完錢立刻用應用程式記下收據。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Wait—didn't you say you were going to cut back on bubble tea this month?",
+      "stemZh": "等等——你不是說你這個月要少喝手搖珍奶嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Right, I got my hair cut near the station.",
+          "zh": "對啊，我在車站附近剪了頭髮。",
+          "audio": "sail-listening/audio/G1-L24/r03_a.mp3",
+          "trap": "同字陷阱：抓到 cut 就聯想到剪頭髮。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, please put the cups back on the shelf.",
+          "zh": "好啊，請把杯子放回架子上。",
+          "audio": "sail-listening/audio/G1-L24/r03_b.mp3",
+          "trap": "同字陷阱：把 cut back on（減少）誤拆成 put back（放回）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the bubble bath smells like sweet peaches.",
+          "zh": "是啊，泡泡浴聞起來有甜甜的水蜜桃香。",
+          "audio": "sail-listening/audio/G1-L24/r03_c.mp3",
+          "trap": "同字陷阱：只聽到 bubble 就聯想到泡泡浴。"
+        },
+        {
+          "key": "D",
+          "text": "I know! This is my first one all week—it's my Friday treat.",
+          "zh": "我知道啦！這是我這整週第一杯——當作週五犒賞自己。",
+          "audio": "sail-listening/audio/G1-L24/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "cut back on bubble tea ↔ my first one all week / Friday treat",
+      "explanation": "面對朋友善意吐槽，(D) 笑著承認並解釋已經克制一週了，這只是週五犒賞，最自然！"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Could I get a student discount if I show my school ID?",
+      "stemZh": "如果我出示學生證，可以享有學生折扣嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sorry, you have to count the seats yourself.",
+          "zh": "抱歉，你得自己數座位。",
+          "audio": "sail-listening/audio/G1-L24/r04_a.mp3",
+          "trap": "近音陷阱：把 discount（折扣）誤聽成 count（數數）。"
+        },
+        {
+          "key": "B",
+          "text": "Of course! That takes fifteen percent off your total.",
+          "zh": "當然可以！這樣總金額可以直接打八五折。",
+          "audio": "sail-listening/audio/G1-L24/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the school show starts next Friday night.",
+          "zh": "不，學校表演下週五晚上才開始。",
+          "audio": "sail-listening/audio/G1-L24/r04_c.mp3",
+          "trap": "一詞多義陷阱：把動詞 show（出示）混成名詞「表演」。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, that student sits right next to me.",
+          "zh": "是的，那位學生就坐在我旁邊。",
+          "audio": "sail-listening/audio/G1-L24/r04_d.mp3",
+          "trap": "同字陷阱：抓到 student 卻沒回答折扣問題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "get a student discount ↔ takes fifteen percent off your total",
+      "explanation": "Could I get a discount? 詢問是否有優惠，(B) 親切答應並說明折數（fifteen percent off）。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Why is your phone bill twice as high as last month?",
+      "stemZh": "你的電話帳單怎麼會是上個月的兩倍高啊？",
+      "stemAudio": "sail-listening/audio/G1-L24/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I forgot to cancel a paid music plan after the free trial.",
+          "zh": "我免費試用結束後忘記取消付費音樂方案了。",
+          "audio": "sail-listening/audio/G1-L24/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Bill called me twice on my phone yesterday.",
+          "zh": "比爾昨天打電話給我兩次。",
+          "audio": "sail-listening/audio/G1-L24/r05_b.mp3",
+          "trap": "一詞多義陷阱：把 bill（帳單）誤聽成人名 Bill！"
+        },
+        {
+          "key": "C",
+          "text": "No, that tall building is right across the street.",
+          "zh": "不是，那棟高樓就在馬路對面。",
+          "audio": "sail-listening/audio/G1-L24/r05_c.mp3",
+          "trap": "近音陷阱：把 bill / high 混成 building / tall。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can pay the bill at the convenience store.",
+          "zh": "好啊，我可以去超商繳費。",
+          "audio": "sail-listening/audio/G1-L24/r05_d.mp3",
+          "trap": "答非所問陷阱：題目問 Why（為什麼變貴），不是問在哪裡繳費。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "why is bill twice as high ↔ forgot to cancel a paid plan after free trial",
+      "explanation": "Why 問帳單暴增的原因，(A) 精準交代忘記取消試用訂閱導致被扣款，非常貼近生活。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Should we dine out near the mall, or just make noodles at home?",
+      "stemZh": "我們要去商場附近外食，還是乾脆在家自己煮麵？",
+      "stemAudio": "sail-listening/audio/G1-L24/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the dining room table is made of wood.",
+          "zh": "是的，餐廳的桌子是木頭做的。",
+          "audio": "sail-listening/audio/G1-L24/r06_a.mp3",
+          "trap": "離題陷阱：聽到 dine 就聯想到餐桌材質。"
+        },
+        {
+          "key": "B",
+          "text": "No, I mailed the letter before going home.",
+          "zh": "沒有，我回家前已經把信寄出去了。",
+          "audio": "sail-listening/audio/G1-L24/r06_b.mp3",
+          "trap": "近音陷阱：把 mall（商場）誤聽成 mail（寄信）。"
+        },
+        {
+          "key": "C",
+          "text": "Let's cook at home—I'm trying to stick to my budget this week.",
+          "zh": "我們在家煮吧——我這週正在努力守住預算。",
+          "audio": "sail-listening/audio/G1-L24/r06_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, it takes about nine minutes to walk there.",
+          "zh": "好啊，走路過去大概九分鐘。",
+          "audio": "sail-listening/audio/G1-L24/r06_d.mp3",
+          "trap": "近音陷阱：把 dine 誤聽成 nine，且沒回答選擇題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "dine out or make noodles at home ↔ cook at home / stick to my budget",
+      "explanation": "二選一問句（A or B）不能只答 Yes/No，(C) 明確選擇在家煮並說明想守預算的理由。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Do you think this portable charger is really worth the money?",
+      "stemZh": "你覺得這個行動電源真的物有所值嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the weather is much worse than yesterday.",
+          "zh": "不，今天天氣比昨天糟多了。",
+          "audio": "sail-listening/audio/G1-L24/r07_a.mp3",
+          "trap": "近音陷阱：把 worth（值得）誤聽成 worse（更糟）！"
+        },
+        {
+          "key": "B",
+          "text": "Definitely—mine still holds a full charge after two years.",
+          "zh": "絕對值得——我這顆用了兩年電量還是很足。",
+          "audio": "sail-listening/audio/G1-L24/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can borrow some pocket money from me.",
+          "zh": "當然，你可以跟我借一點零用錢。",
+          "audio": "sail-listening/audio/G1-L24/r07_c.mp3",
+          "trap": "同字陷阱：抓到 money 就誤以為對方要借錢。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the shop doesn't charge extra for gift wrapping.",
+          "zh": "是的，這家店包裝禮物不另收費。",
+          "audio": "sail-listening/audio/G1-L24/r07_d.mp3",
+          "trap": "一詞多義陷阱：把 charger（充電器）混成動詞 charge（收費）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "worth the money ↔ Definitely / still holds a full charge after two years",
+      "explanation": "詢問商品值不值得買，(B) 給出肯定回答並用自身耐用兩年的經驗佐證！"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How much did you set aside from your Lunar New Year lucky money?",
+      "stemZh": "你從過年紅包裡存了多少錢下來？",
+      "stemAudio": "sail-listening/audio/G1-L24/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please sit beside me near the window.",
+          "zh": "請坐我旁邊靠窗的位置。",
+          "audio": "sail-listening/audio/G1-L24/r08_a.mp3",
+          "trap": "近音陷阱：把 set aside（存下）誤聽成 sit beside（坐在旁邊）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we felt really lucky to win the tickets.",
+          "zh": "是啊，我們能抽中門票真的很幸運。",
+          "audio": "sail-listening/audio/G1-L24/r08_b.mp3",
+          "trap": "同字陷阱：只抓到 lucky 就開始談抽獎。"
+        },
+        {
+          "key": "C",
+          "text": "I set my alarm for six thirty tomorrow morning.",
+          "zh": "我把明天早上的鬧鐘設在六點半。",
+          "audio": "sail-listening/audio/G1-L24/r08_c.mp3",
+          "trap": "同字陷阱：只抓到 set 就跳到設鬧鐘。"
+        },
+        {
+          "key": "D",
+          "text": "About half of it went straight into my savings account.",
+          "zh": "大概有一半直接存進我的儲蓄帳戶了。",
+          "audio": "sail-listening/audio/G1-L24/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How much did you set aside ↔ About half went into my savings account",
+      "explanation": "How much 問存下的比例或金額，(D) 清楚回答「大約一半直接存進儲蓄帳戶」。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Can I pay for these notebooks with mobile payment here?",
+      "stemZh": "這裡買這些筆記本可以用行動支付嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the mobile library only visits on Mondays.",
+          "zh": "不，行動圖書館只有週一會來。",
+          "audio": "sail-listening/audio/G1-L24/r09_a.mp3",
+          "trap": "同字陷阱：把 mobile payment 混成 mobile library。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, just scan the code right next to the register.",
+          "zh": "可以喔，直接掃收銀機旁邊的條碼就好。",
+          "audio": "sail-listening/audio/G1-L24/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I paid twenty dollars for a movie ticket.",
+          "zh": "是的，我花了二十元買電影票。",
+          "audio": "sail-listening/audio/G1-L24/r09_c.mp3",
+          "trap": "答非所問陷阱：不是問你買過什麼，而是問這家店支不支援行動支付。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, the math teacher collected our notebooks.",
+          "zh": "抱歉，數學老師把我們的筆記本收走了。",
+          "audio": "sail-listening/audio/G1-L24/r09_d.mp3",
+          "trap": "同字陷阱：只抓到 notebooks 卻偏離結帳情境。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "pay with mobile payment ↔ Sure, just scan the code next to the register",
+      "explanation": "結帳詢問能否用行動支付，(B) 店員直接引導掃描收銀台旁的條碼，最符合真實場景。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Are you really going to replace your headphones already?",
+      "stemZh": "你真的這麼快就要換掉你的耳機了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not anymore—cleaning the plug fixed the sound problem.",
+          "zh": "不換了——清理接頭後聲音問題就修好了。",
+          "audio": "sail-listening/audio/G1-L24/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, this is my favorite place to study quietly.",
+          "zh": "是的，這是我最喜歡安靜念書的地方。",
+          "audio": "sail-listening/audio/G1-L24/r10_b.mp3",
+          "trap": "近音陷阱：把 replace（替換）誤聽成 place（地方）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, please turn down your phone during class.",
+          "zh": "好啊，上課時請把手機調小聲。",
+          "audio": "sail-listening/audio/G1-L24/r10_c.mp3",
+          "trap": "同字聯想陷阱：只聽到 headphones 的 phone 就想到關靜音。"
+        },
+        {
+          "key": "D",
+          "text": "No, I already finished reading the first chapter.",
+          "zh": "沒有，我已經看完第一章了。",
+          "audio": "sail-listening/audio/G1-L24/r10_d.mp3",
+          "trap": "同字陷阱：只抓到 already 卻答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "replace headphones already ↔ Not anymore / cleaning fixed the problem",
+      "explanation": "口語常出現改變心意的回應，(A) 說 Not anymore 並解釋修好了所以不用花錢換新。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "I ran out of my allowance three days before the end of the month!",
+      "stemZh": "距離月底還有三天，我的零用錢就已經花光了！",
+      "stemAudio": "sail-listening/audio/G1-L24/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Great, you ran much faster than last semester.",
+          "zh": "太棒了，你比上學期跑得快多了。",
+          "audio": "sail-listening/audio/G1-L24/r11_a.mp3",
+          "trap": "一詞多義陷阱：把 ran out of（花光）誤聽成跑步的 ran。"
+        },
+        {
+          "key": "B",
+          "text": "No, the school doesn't allow food inside the lab.",
+          "zh": "不行，學校不允許在實驗室裡吃東西。",
+          "audio": "sail-listening/audio/G1-L24/r11_b.mp3",
+          "trap": "近音陷阱：把 allowance（零用錢）混成 allow（允許）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, let's meet outside the gym in three days.",
+          "zh": "好啊，我們三天後在體育館外面見。",
+          "audio": "sail-listening/audio/G1-L24/r11_c.mp3",
+          "trap": "同字陷阱：只聽到 three days 就約見面。"
+        },
+        {
+          "key": "D",
+          "text": "Try tracking your snacks next month—that helped me a lot.",
+          "zh": "下個月試著記錄零食花費吧——這招幫了我大忙。",
+          "audio": "sail-listening/audio/G1-L24/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "ran out of allowance early ↔ Try tracking snacks next month",
+      "explanation": "朋友抱怨零用錢提早見底，(D) 體貼給出實用的記帳建議，完全符合自然對話。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why didn't you buy that denim jacket when it was thirty percent off?",
+      "stemZh": "那件牛仔外套打七折的時候，你怎麼沒買啊？",
+      "stemAudio": "sail-listening/audio/G1-L24/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the lights were turned off after class.",
+          "zh": "是的，下課後電燈就關掉了。",
+          "audio": "sail-listening/audio/G1-L24/r12_a.mp3",
+          "trap": "同字陷阱：把 thirty percent off（打七折）的 off 誤解成關燈。"
+        },
+        {
+          "key": "B",
+          "text": "No, the bus stops about thirty meters ahead.",
+          "zh": "不，公車停在前方大約三十公尺處。",
+          "audio": "sail-listening/audio/G1-L24/r12_b.mp3",
+          "trap": "同字陷阱：只抓到數字 thirty 卻答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "Even with the discount, it was still way more than I could afford.",
+          "zh": "就算打了折，它還是遠遠超出我負擔得起的價格。",
+          "audio": "sail-listening/audio/G1-L24/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll buy you a warm jacket next winter.",
+          "zh": "好啊，明年冬天我買一件保暖外套給你。",
+          "audio": "sail-listening/audio/G1-L24/r12_d.mp3",
+          "trap": "離題陷阱：題目問過去為什麼沒買，不是要承諾送外套。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "why didn't you buy at 30% off ↔ Even with the discount, more than I could afford",
+      "explanation": "Why didn't you... 問沒買的原因，(C) 用 Even with the discount 精準解釋依然太貴買不起。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Did the banker explain how a regular savings account works?",
+      "stemZh": "銀行職員有解釋定期儲蓄帳戶是怎麼運作的嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, she showed me how monthly deposits earn steady interest.",
+          "zh": "有喔，她跟我說明每月存款如何累積穩定利息。",
+          "audio": "sail-listening/audio/G1-L24/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the baker ran out of fresh bread by noon.",
+          "zh": "沒有，麵包師傅中午就把新鮮麵包賣光了。",
+          "audio": "sail-listening/audio/G1-L24/r13_b.mp3",
+          "trap": "近音陷阱：把 banker（銀行員）誤聽成 baker（麵包師傅）！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I regularly walk to the park after dinner.",
+          "zh": "當然，我晚餐後都會固定去公園散步。",
+          "audio": "sail-listening/audio/G1-L24/r13_c.mp3",
+          "trap": "同字陷阱：把 regular savings（定期儲蓄）混成 regularly walk。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, you can count on my brother for help.",
+          "zh": "是的，你可以指望我哥哥幫忙。",
+          "audio": "sail-listening/audio/G1-L24/r13_d.mp3",
+          "trap": "近音陷阱：把 account（帳戶）誤聽成 count on（指望）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "banker explain savings account ↔ showed how monthly deposits earn interest",
+      "explanation": "銀行開戶情境題，(A) 具體回應銀行員講解了每月存入與利息計算方式。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Wait—should we order dessert too, or just split the main dish?",
+      "stemZh": "等等——我們要順便點甜點，還是只分食主餐就好？",
+      "stemAudio": "sail-listening/audio/G1-L24/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the desert gets freezing cold at night.",
+          "zh": "不，沙漠到了晚上會變得非常冷。",
+          "audio": "sail-listening/audio/G1-L24/r14_a.mp3",
+          "trap": "近音陷阱：把 dessert（甜點）誤聽成 desert（沙漠）！"
+        },
+        {
+          "key": "B",
+          "text": "Let's skip dessert—we're both trying to save up for the concert.",
+          "zh": "別點甜點了吧——我們倆都在存錢看演唱會呢。",
+          "audio": "sail-listening/audio/G1-L24/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, please keep your desk neat and in order.",
+          "zh": "好的，請把你的書桌保持整齊有序。",
+          "audio": "sail-listening/audio/G1-L24/r14_c.mp3",
+          "trap": "一詞多義陷阱：把動詞 order（點餐）混成 in order（井然有序）。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I washed every single dish after lunch.",
+          "zh": "當然，我午餐後把每個盤子都洗乾淨了。",
+          "audio": "sail-listening/audio/G1-L24/r14_d.mp3",
+          "trap": "一詞多義陷阱：把 main dish（主餐）混成洗盤子。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "order dessert or split main dish ↔ skip dessert / save up for concert",
+      "explanation": "餐廳點餐的二選一問句，(B) 提議跳過甜點以呼應共同存錢目標，非常道地。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How did you stop yourself from falling into those online shopping traps?",
+      "stemZh": "你是怎麼讓自己不再掉進那些網購促銷陷阱的？",
+      "stemAudio": "sail-listening/audio/G1-L24/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Careful, the floor is wet so you might fall.",
+          "zh": "小心，地板很濕你可能會滑倒。",
+          "audio": "sail-listening/audio/G1-L24/r15_a.mp3",
+          "trap": "字面陷阱：把 fall into a trap 誤解成真的跌倒。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, our class trip to the museum was awesome.",
+          "zh": "是啊，我們班去博物館的校外教學超棒。",
+          "audio": "sail-listening/audio/G1-L24/r15_b.mp3",
+          "trap": "近音陷阱：把 trap（陷阱）誤聽成 trip（旅行）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I stopped by the library on my way home.",
+          "zh": "沒有，我回家路上順道去了圖書館。",
+          "audio": "sail-listening/audio/G1-L24/r15_c.mp3",
+          "trap": "同字陷阱：把 stop yourself from 混成 stop by（順道拜訪）。"
+        },
+        {
+          "key": "D",
+          "text": "I turned off store alerts and deleted my saved credit card.",
+          "zh": "我關掉了店家推播通知，還刪掉儲存的信用卡號。",
+          "audio": "sail-listening/audio/G1-L24/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "how stop falling into shopping traps ↔ turned off alerts and deleted saved card",
+      "explanation": "How 問具體克制網購的方法，(D) 提出關通知與刪卡號兩個超實用對策！"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Don't you regret spending your whole weekend budget on claw machines?",
+      "stemZh": "把整個週末的預算都花在夾娃娃機上，你難道不後悔嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I never forget to bring my student card.",
+          "zh": "不會，我從來沒忘記帶學生證。",
+          "audio": "sail-listening/audio/G1-L24/r16_a.mp3",
+          "trap": "近音陷阱：把 regret（後悔）誤聽成 forget（忘記）！"
+        },
+        {
+          "key": "B",
+          "text": "Sure, the washing machine will finish in ten minutes.",
+          "zh": "好啊，洗衣機十分鐘後就會洗完。",
+          "audio": "sail-listening/audio/G1-L24/r16_b.mp3",
+          "trap": "同字陷阱：抓到 machine 就跳到洗衣機。"
+        },
+        {
+          "key": "C",
+          "text": "Honestly, yes—I didn't even win a single plush toy.",
+          "zh": "老實說，超後悔——我連一隻絨毛娃娃都沒夾到。",
+          "audio": "sail-listening/audio/G1-L24/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, next weekend looks sunny and warm.",
+          "zh": "是啊，下週末看起來晴朗又溫暖。",
+          "audio": "sail-listening/audio/G1-L24/r16_d.mp3",
+          "trap": "同字陷阱：只聽到 weekend 就聊起天氣。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Don't you regret spending on claw machines ↔ Honestly, yes / didn't win a single toy",
+      "explanation": "面對否定疑問句 Don't you regret...?，(C) 坦承確實很後悔，還補上一隻都沒夾到的慘況！"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "What are you saving up for so carefully this semester?",
+      "stemZh": "你這學期這麼認真存錢，是為了要買什麼呀？",
+      "stemAudio": "sail-listening/audio/G1-L24/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I safely locked the classroom door before leaving.",
+          "zh": "不，我離開前有把教室門安全鎖好。",
+          "audio": "sail-listening/audio/G1-L24/r17_a.mp3",
+          "trap": "近音陷阱：把 saving（存錢）誤聽成 safely（安全地）。"
+        },
+        {
+          "key": "B",
+          "text": "I want to buy a used guitar before summer camp starts.",
+          "zh": "我想在夏令營開始前買一把二手吉他。",
+          "audio": "sail-listening/audio/G1-L24/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, please save me a seat in the front row.",
+          "zh": "好啊，請幫我在前排留個位子。",
+          "audio": "sail-listening/audio/G1-L24/r17_c.mp3",
+          "trap": "一詞多義陷阱：把 save up（存錢）混成 save a seat（留位子）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, this semester has been busier than usual.",
+          "zh": "是啊，這學期比平常忙多了。",
+          "audio": "sail-listening/audio/G1-L24/r17_d.mp3",
+          "trap": "答非所問陷阱：題目是 What 問句，不能用 Yes 開頭敷衍。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What are you saving up for ↔ buy a used guitar before summer camp",
+      "explanation": "What 問儲蓄目標，(B) 明確說出想買二手吉他，完全切題。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Would you mind helping me compare prices before I order this desk lamp?",
+      "stemZh": "在我下單這盞檯燈之前，你介意幫我比價一下嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the desk is right next to the window.",
+          "zh": "是的，書桌就在窗戶旁邊。",
+          "audio": "sail-listening/audio/G1-L24/r18_a.mp3",
+          "trap": "同字陷阱：只聽到 desk 就講起家具位置。"
+        },
+        {
+          "key": "B",
+          "text": "No, I don't think those two lamps are a pair.",
+          "zh": "不，我覺得那兩盞燈不是一對的。",
+          "audio": "sail-listening/audio/G1-L24/r18_b.mp3",
+          "trap": "近音陷阱：把 compare（比較）誤聽成 pair（一對）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I really mind if you borrow my lamp.",
+          "zh": "好啊，我很介意你借我的燈。",
+          "audio": "sail-listening/audio/G1-L24/r18_c.mp3",
+          "trap": "文法陷阱：Would you mind...? 說 I really mind 反而是「我很介意（拒絕）」！"
+        },
+        {
+          "key": "D",
+          "text": "Not at all! Let's check two other websites first.",
+          "zh": "一點也不介意！我們先查一下另外兩個網站吧。",
+          "audio": "sail-listening/audio/G1-L24/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Would you mind helping compare prices ↔ Not at all! Let's check two other websites",
+      "explanation": "回答 Would you mind...? 表示樂意幫忙要用 Not at all!（一點也不介意），(D) 完全正確。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Isn't that backpack a bit pricey for a high school student?",
+      "stemZh": "那個後背包對高中生來說，不是有點太貴了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "True, but I split the cost with my birthday money and it'll last for years.",
+          "zh": "沒錯，但我拿生日禮金貼了一部分，而且它可以背好幾年。",
+          "audio": "sail-listening/audio/G1-L24/r19_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I packed all my textbooks last night.",
+          "zh": "沒有，我昨晚就把課本全都收好了。",
+          "audio": "sail-listening/audio/G1-L24/r19_b.mp3",
+          "trap": "同字陷阱：把 backpack 混成動詞 pack（打包）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, our school won first prize at the science fair.",
+          "zh": "是的，我們學校在科展拿了第一名。",
+          "audio": "sail-listening/audio/G1-L24/r19_c.mp3",
+          "trap": "近音陷阱：把 pricey（昂貴的）誤聽成 prize（獎項）！"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's walk back to the high school together.",
+          "zh": "好啊，我們一起走回高中吧。",
+          "audio": "sail-listening/audio/G1-L24/r19_d.mp3",
+          "trap": "同字陷阱：只抓到 back / high school 卻偏離主題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "a bit pricey ↔ True, split with birthday money and last for years",
+      "explanation": "先承認對方說得有理（True），再用 but 補充預算來源與耐用性，(A) 是最道地的口語回應。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Did you really freeze your online shopping for a whole month?",
+      "stemZh": "你真的整整一個月都凍結網購、沒下單嗎？",
+      "stemAudio": "sail-listening/audio/G1-L24/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, put the dumplings in the freezer right away.",
+          "zh": "是的，馬上把水餃放進冷凍庫吧。",
+          "audio": "sail-listening/audio/G1-L24/r20_a.mp3",
+          "trap": "字面陷阱：把 freeze shopping（凍結消費）誤解成冷凍庫 freezer。"
+        },
+        {
+          "key": "B",
+          "text": "No, the shopping mall is open on Sundays too.",
+          "zh": "不是，商場週日也有開門。",
+          "audio": "sail-listening/audio/G1-L24/r20_b.mp3",
+          "trap": "同字陷阱：抓到 shopping 就聊起商場營業時間。"
+        },
+        {
+          "key": "C",
+          "text": "Almost! I only ordered one notebook I needed for chemistry class.",
+          "zh": "差一點就達成！我只買了一本化學課必備的筆記本。",
+          "audio": "sail-listening/audio/G1-L24/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'm free every afternoon this whole month.",
+          "zh": "好啊，我這整個月每天下午都有空。",
+          "audio": "sail-listening/audio/G1-L24/r20_d.mp3",
+          "trap": "近音陷阱：把 freeze（凍結）誤聽成 free（有空的）！"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "freeze online shopping for a whole month ↔ Almost! Only ordered one needed notebook",
+      "explanation": "真實對話常有彈性回答，(C) 用 Almost! 誠實說明只買了上課必需品，生動又自然。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "I keep track of my daily spending in a small notebook.",
+      "zh": "我用一本小筆記本記錄自己每天的花費。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd01.mp3",
+      "hint": "句中有一個表示「記錄、追蹤」的三字片語，留意句尾的名詞。",
+      "phraseNote": "keep track of（追蹤、記錄）",
+      "tip": "keep track of 連唸時 of 弱化，daily spending 是一組名詞搭配。"
+    },
+    {
+      "id": "fd02",
+      "text": "Try to set aside some cash before you start shopping online.",
+      "zh": "在開始網購之前，試著先存下一部分現金。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd02.mp3",
+      "hint": "留意表示「存下、撥出」的兩字片語，以及後半句的副詞。",
+      "phraseNote": "set aside（存下、撥出）",
+      "tip": "set aside 連音像 se-ta-side，online 放在句尾當副詞不加介系詞。"
+    },
+    {
+      "id": "fd03",
+      "text": "Bringing lunch from home helps me stick to my weekly budget.",
+      "zh": "從家裡帶便當幫我守住每週的預算。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd03.mp3",
+      "hint": "句首是動名詞片語當主詞，注意後面表示「遵守預算」的片語。",
+      "phraseNote": "stick to a budget（遵守預算）",
+      "tip": "helps me 後接原形動詞 stick，budget 的 d 不發音，別拼錯！"
+    },
+    {
+      "id": "fd04",
+      "text": "Mobile payment is convenient, yet small costs add up very fast.",
+      "zh": "行動支付很方便，但小額開銷累積得非常快。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd04.mp3",
+      "hint": "注意轉折連接詞以及表示「累積起來」的兩字動詞片語。",
+      "phraseNote": "mobile payment（行動支付）；add up（累積）",
+      "tip": "convenient 有四個音節，add up 連唸成 a-dup，注意 costs 複數尾音。"
+    },
+    {
+      "id": "fd05",
+      "text": "Always think twice before clicking buy during a midnight flash sale.",
+      "zh": "在午夜限時特賣按下購買鍵前，一定要先三思。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd05.mp3",
+      "hint": "句首有勸告用的慣用語，句尾則是電商常見的兩字促銷詞。",
+      "phraseNote": "think twice（三思）；flash sale（限時特賣）",
+      "tip": "before 後接動名詞 clicking，flash sale 別誤聽成 fresh sell。"
+    },
+    {
+      "id": "fd06",
+      "text": "Show your student card to get a twenty percent discount today.",
+      "zh": "今天出示你的學生證就可以享有八折優惠。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd06.mp3",
+      "hint": "聽清楚折扣的數字百分比，以及「折扣」這個核心名詞。",
+      "phraseNote": "get a discount（獲得折扣）",
+      "tip": "twenty percent discount 是一組購物聽力超高頻語塊，留意 discount 拼法。"
+    },
+    {
+      "id": "fd07",
+      "text": "Do not fall into a trap just to get free shipping.",
+      "zh": "不要只為了湊免運費就掉進陷阱裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd07.mp3",
+      "hint": "句首是否定祈使句，中間有「掉進陷阱」的片語。",
+      "phraseNote": "fall into a trap（掉進陷阱）；free shipping（免運費）",
+      "tip": "fall into 連音流暢，trap 和 shipping 的母音都要聽清，別寫成 trip 或 shopping。"
+    },
+    {
+      "id": "fd08",
+      "text": "I still regret buying those pricey sneakers on a sudden urge.",
+      "zh": "我到現在還是很後悔一時衝動買了那雙貴球鞋。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd08.mp3",
+      "hint": "注意動詞「後悔」後面要接動名詞，以及句尾表示「一時衝動」的名詞片語。",
+      "phraseNote": "regret + V-ing（後悔做過）；a sudden urge（一時衝動）",
+      "tip": "regret 尾音 t 與 buying 連讀時會略微停頓，pricey（昂貴的）是口語常見字。"
+    },
+    {
+      "id": "fd09",
+      "text": "She removed her saved credit card from the online shopping app.",
+      "zh": "她把儲存的信用卡從網購應用程式中移除了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd09.mp3",
+      "hint": "留意過去式動詞「移除」，以及介系詞 from 後面的名詞。",
+      "phraseNote": "remove A from B（將 A 從 B 移除）",
+      "tip": "removed 結尾的 -ed 唸 /d/，saved credit card 連唸時 d 和 t 都很輕。"
+    },
+    {
+      "id": "fd10",
+      "text": "We spend much less whenever we cook instead of dining out.",
+      "zh": "每當我們自己煮而不是外食時，花費就會少很多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd10.mp3",
+      "hint": "句中有表示「而不是」的片語，後面接著動名詞形式的「外食」。",
+      "phraseNote": "instead of + V-ing（代替……）；dine out（外食）",
+      "tip": "instead of 連音像 in-stea-dov，dining out 要去 e 加 ing。"
+    },
+    {
+      "id": "fd11",
+      "text": "My monthly phone bill doubled after several recent game purchases.",
+      "zh": "在最近幾筆遊戲消費之後，我的每月電話帳單翻倍了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd11.mp3",
+      "hint": "注意過去式動詞「翻倍」，以及「最近的」這個形容詞。",
+      "phraseNote": "monthly bill（每月帳單）",
+      "tip": "doubled 的 -ed 唸輕 /d/，purchases 複數尾音多一個音節 /ɪz/。"
+    },
+    {
+      "id": "fd12",
+      "text": "Kevin decided to cut back on sweet drinks and costly desserts.",
+      "zh": "凱文決定減少買含糖飲料和昂貴甜點的花費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd12.mp3",
+      "hint": "留意「減少開支」的三字片語，以及句尾「甜點」的複數拼法。",
+      "phraseNote": "cut back on（減少、削減）",
+      "tip": "desserts 有兩個 s，重音在第二音節，千萬別拼成沙漠 deserts！"
+    },
+    {
+      "id": "fd13",
+      "text": "Those warm winter boots were pricey, yet totally worth the money.",
+      "zh": "那雙保暖冬靴雖然不便宜，但完全物有所值。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd13.mp3",
+      "hint": "注意轉折連接詞 yet，以及句尾表示「物有所值」的慣用語。",
+      "phraseNote": "worth the money（物有所值）",
+      "tip": "pricey 是口語的「昂貴的」，worth 結尾的 th 要輕咬舌。"
+    },
+    {
+      "id": "fd14",
+      "text": "The friendly banker explained how regular deposits grow over time.",
+      "zh": "親切的銀行職員解釋了定期存款如何隨時間成長。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd14.mp3",
+      "hint": "注意主詞是「銀行職員」不是麵包師傅，以及「定期存款」的複數名詞。",
+      "phraseNote": "regular deposits（定期存款）；over time（隨著時間）",
+      "tip": "banker 中間的鼻音 n 要聽出來，deposits 的重音在第二音節 de-POS-its。"
+    },
+    {
+      "id": "fd15",
+      "text": "I would rather save up for a trip than buy gadgets.",
+      "zh": "我寧願存錢去旅行，也不想買一堆小玩意。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd15.mp3",
+      "hint": "這句使用「寧願 A 而不願 B」的經典句型，中間有「存錢為了」的片語。",
+      "phraseNote": "would rather A than B（寧可……而不……）；save up for（存錢買……）",
+      "tip": "would rather 連唸時 d 幾乎聽不見，save up 連音成 sa-vup。"
+    },
+    {
+      "id": "fd16",
+      "text": "Why replace a working phone when you barely afford your rent?",
+      "zh": "當你連房租都快負擔不起時，幹嘛換掉還能用的手機？",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd16.mp3",
+      "hint": "句首是反問語氣 Why + 原形動詞，後半句有否定意味的副詞「幾乎不」。",
+      "phraseNote": "barely afford（幾乎負擔不起）",
+      "tip": "replace 重音在第二音節，afford 別和 effort 搞混，rent（房租）單音節清晰。"
+    },
+    {
+      "id": "fd17",
+      "text": "Unexpected repair costs can occur anytime, so keep an extra fund.",
+      "zh": "意料之外的維修費隨時可能發生，所以要留一筆備用金。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd17.mp3",
+      "hint": "聽清楚「發生」這個較正式的動詞，以及句尾的「資金、基金」。",
+      "phraseNote": "extra fund（額外預備金）",
+      "tip": "occur 雙 c 且重音在後，fund（資金）尾音 d 要和 found（找到）區分。"
+    },
+    {
+      "id": "fd18",
+      "text": "That cheerful saleswoman almost talked me into buying another coat.",
+      "zh": "那位開朗的女店員差點就說服我多買一件外套。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd18.mp3",
+      "hint": "留意「女店員」的複合名詞，以及表示「說服某人做某事」的片語。",
+      "phraseNote": "talk sb into + V-ing（說服某人做某事）",
+      "tip": "talked me into 連唸得很快，almost 表示「差點」但其實還沒買。"
+    },
+    {
+      "id": "fd19",
+      "text": "Many students struggle to handle their allowance during the first month.",
+      "zh": "許多學生在第一個月都很難妥善管理他們的零用錢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L24/fd19.mp3",
+      "hint": "聽清楚「吃力應付」與「處理、管理」這兩個核心動詞。",
+      "phraseNote": "struggle to + V（吃力地做某事）；handle allowance（管理零用錢）",
+      "tip": "struggle to 連音順暢，allowance 重音在第二音節 al-LOW-ance。"
+    },
+    {
+      "id": "fd20",
+      "text": "Patient saving feels slow at first, yet it always pays off.",
+      "zh": "耐心地存錢起初感覺很慢，但它總是會帶來好回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L24/fd20.mp3",
+      "hint": "留意句首形容詞「有耐心的」，以及句尾表示「帶來回報」的片語。",
+      "phraseNote": "at first（起初）；pay off（帶來好回報）",
+      "tip": "Patient 這裡當形容詞「耐心的」，不是病人；pays off 連音成 pay-zoff。"
+    }
+  ]
+}
