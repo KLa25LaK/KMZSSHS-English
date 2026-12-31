@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20261230-g1-listen-v7';
+  var DATA_VER = '20261231-g1-roster-v8';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
@@ -6656,10 +6656,10 @@
     var realRoster = grade === 'g1' || grade === 'g2';
     var gradeLabel = grade === 'g2' ? '高二破浪' : (grade === 'g1' ? '高一起航' : '此航道');
     card.appendChild(el('p', 'kmzSGMuted', realRoster
-      ? gradeLabel + '已改成真實班級座號與姓名。請先把這份名單同步到試算表，並清空舊密碼；學生第一次登入時會自己設定密碼。若學生忘記密碼，可在下方重設，讓他重新設定。'
+      ? gradeLabel + '已使用真實班級座號與姓名。點下方按鈕可同步新增或更新名單到試算表（會保留現有學生的密碼，只讓新加入的學生自己設定密碼）。若學生忘記密碼，可在下方個別重設。'
       : '學生若忘記密碼，可在這裡重設。重設後，該生下次登入要重新設定密碼。'));
     var msg = el('p', 'kmzSGMuted', '');
-    var syncBtn = el('button', 'kmzSGPrimaryBtn', realRoster ? ('同步' + gradeLabel + '真實名單，並讓學生自己設定密碼') : '同步目前名單');
+    var syncBtn = el('button', 'kmzSGPrimaryBtn', realRoster ? ('同步' + gradeLabel + '名單到試算表（保留現有密碼）') : '同步目前名單');
     syncBtn.type = 'button';
     syncBtn.addEventListener('click', function () {
       var payload = sailSyncRosterPayload(grade);
@@ -6668,12 +6668,12 @@
         return;
       }
       var ok = window.confirm(realRoster
-        ? ('要把' + gradeLabel + '改成這 ' + payload.length + ' 位真實學生，並清空密碼讓他們第一次登入時自己設定嗎？')
+        ? ('要把' + gradeLabel + '最新 ' + payload.length + ' 位學生名單同步到試算表嗎？（現有學生密碼會完整保留，新加入學生首次登入時會自行設定密碼）')
         : '要同步目前名單嗎？');
       if (!ok) return;
       syncBtn.disabled = true;
       msg.textContent = '同步中...';
-      api.adminSyncRoster(pin, grade, payload, realRoster).then(function (res) {
+      api.adminSyncRoster(pin, grade, payload, false).then(function (res) {
         syncBtn.disabled = false;
         if (!res || !res.ok) {
           msg.textContent = (res && res.error) || '同步失敗。若剛更新過程式，請先重新部署 Google Apps Script。';
