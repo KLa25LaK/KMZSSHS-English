@@ -75,9 +75,15 @@ function normalizeAzureResult(raw) {
         score: Math.round(Number(sypa.AccuracyScore) || 0)
       };
     });
+    const phonemeScores = (w.Phonemes || []).map((ph) => {
+      const phpa = ph.PronunciationAssessment || ph || {};
+      return Math.round(Number(phpa.AccuracyScore) || 0);
+    });
+    const minPhoneme = phonemeScores.length ? Math.min.apply(null, phonemeScores) : null;
     return {
       word: w.Word || '',
       accuracy: Math.round(Number(wpa.AccuracyScore) || 0),
+      minPhoneme: minPhoneme,
       errorType: wpa.ErrorType || 'None',
       breakErrors: brkErrors,
       intonationErrors: intErrors,

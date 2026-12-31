@@ -689,31 +689,44 @@
     };
   }
 
-  function evaluateAzureAssessment(data, kind, speechDurationSec) {
+  function calcSentenceLimitSec(text) {
+    var clean = String(text || '').replace(/\s+/g, ' ').trim();
+    var c = clean.length || 30;
+    return Math.round(Math.max(4.5, Math.min(9.5, Math.ceil((c / 10.5 + 0.8) * 2) / 2)) * 10) / 10;
+  }
+
+  function evaluateAzureAssessment(data, kind) {
     var sc = (data && data.scores) || {};
     var rawWords = Array.isArray(data && data.words) ? data.words : [];
     var targetWords = rawWords.filter(function (w) { return w && w.errorType !== 'Insertion'; });
     var n = targetWords.length;
-    // Calibrated for Taiwanese EFL high school accents: clear intelligible pronunciation >=60, mispronounced <60
-    var wordPassCutoff = 60;
+    // Calibrated for Taiwanese EFL accents: clear intelligible pronunciation >=60, plus single-word dropped-phoneme check (<35)
+    var wordPassCutoff = kind === 'word' ? 68 : 60;
     var hitCount = 0;
     var omissionCount = 0;
     var severeCount = 0;
+    var droppedPhonemeCount = 0;
     var tokens = targetWords.map(function (w) {
       var isOmit = w.errorType === 'Omission';
       var acc = typeof w.accuracy === 'number' ? w.accuracy : 0;
-      var ok = !isOmit && acc >= wordPassCutoff;
+      var minPh = typeof w.minPhoneme === 'number' ? w.minPhoneme : null;
+      var droppedPh = (kind === 'word' && !isOmit && minPh !== null && minPh < 35);
+      var ok = !isOmit && acc >= wordPassCutoff && !droppedPh;
       if (ok) hitCount++;
       if (isOmit) omissionCount++;
       if (!isOmit && acc < 45) severeCount++;
+      if (droppedPh) droppedPhonemeCount++;
       var tip = '';
       if (isOmit) tip = '漏唸';
+      else if (droppedPh && acc >= wordPassCutoff) tip = '漏尾音';
       else if (acc < wordPassCutoff) tip = acc + '分';
       return {
         word: w.word || '',
         hit: ok,
         score: acc,
+        minPhoneme: minPh,
         omitted: isOmit,
+        droppedPh: droppedPh,
         tip: tip
       };
     });
@@ -724,25 +737,22 @@
     var prosScore = typeof sc.prosody === 'number' ? sc.prosody : null;
     var pronScore = typeof sc.pronScore === 'number' ? sc.pronScore : accScore;
 
-    var wordsPerSec = (kind === 'sentence' && speechDurationSec >= 1.2 && n >= 4) ? (n / speechDurationSec) : null;
-    var fluencyTooLow = (kind === 'sentence' && typeof fluScore === 'number' && fluScore < 75);
-    var paceTooSlow = (kind === 'sentence' && wordsPerSec !== null && wordsPerSec < 1.65);
-    var tooSlow = fluencyTooLow || paceTooSlow;
+    // Live countdown already enforces overall sentence speed; Azure fluency <65 only catches big choppy mid-sentence gaps
+    var choppyBreaks = (kind === 'sentence' && typeof fluScore === 'number' && fluScore < 65);
 
     var pronOk = false;
     var pass = false;
     if (kind === 'word') {
       if (n <= 1) {
-        pronOk = omissionCount === 0 && accScore >= 60;
+        pronOk = omissionCount === 0 && accScore >= 68 && droppedPhonemeCount === 0;
       } else {
-        pronOk = omissionCount === 0 && accScore >= 60 && severeCount === 0;
+        pronOk = omissionCount === 0 && accScore >= 65 && severeCount === 0 && droppedPhonemeCount === 0;
       }
       pass = pronOk;
     } else {
-      // Short-sentence & accent friendly for pronunciation, PLUS strict anti-word-by-word fluency & pace gate!
       var compMin = n <= 6 ? 75 : 80;
       pronOk = accScore >= 65 && compScore >= compMin && omissionCount <= 1;
-      pass = pronOk && !tooSlow;
+      pass = pronOk && !choppyBreaks;
     }
 
     return {
@@ -754,26 +764,12 @@
       fluency: fluScore,
       completeness: compScore,
       prosody: prosScore,
-      tooSlow: tooSlow,
+      tooSlow: choppyBreaks,
       pronOk: pronOk,
-      wordsPerSec: wordsPerSec ? Math.round(wordsPerSec * 10) / 10 : null,
+      droppedPhoneme: droppedPhonemeCount > 0,
       hitCount: hitCount,
       totalWords: n,
       tokens: tokens
-    };
-  }
-
-  function applyFreePaceGate(evRes, kind, speechDurationSec) {
-    var wordsPerSec = (kind === 'sentence' && speechDurationSec >= 1.5 && evRes.totalWords >= 4)
-      ? (evRes.totalWords / speechDurationSec)
-      : null;
-    var tooSlow = (wordsPerSec !== null && wordsPerSec < 1.65);
-    var pronOk = !!evRes.pass;
-    return {
-      pass: pronOk && !tooSlow,
-      pronOk: pronOk,
-      tooSlow: tooSlow,
-      wordsPerSec: wordsPerSec ? Math.round(wordsPerSec * 10) / 10 : null
     };
   }
 
@@ -810,14 +806,14 @@
       offset += chunks[j].length;
     }
 
-    // Trim leading/trailing silence (keeping generous padding so clipped consonants are preserved)
+    // Trim leading/trailing silence (tight 0.15s pre + 0.18s post padding to save F0 seconds without clipping consonants)
     var thresh = 0.012;
     var first = 0;
     while (first < totalLen && Math.abs(merged[first]) < thresh) first++;
     var last = totalLen - 1;
     while (last > first && Math.abs(merged[last]) < thresh) last--;
-    var padPre = Math.round(inputSampleRate * 0.25);
-    var padPost = Math.round(inputSampleRate * 0.30);
+    var padPre = Math.round(inputSampleRate * 0.15);
+    var padPost = Math.round(inputSampleRate * 0.18);
     var startIdx = first < last ? Math.max(0, first - padPre) : 0;
     var endIdx = first < last ? Math.min(totalLen, last + padPost) : totalLen;
     var trimmedLen = endIdx - startIdx;
@@ -876,7 +872,11 @@
     return new Blob([buf], { type: 'audio/wav' });
   }
 
-  function startWavSpeechCheck(checkKey, targetText, kind, onUpdate) {
+  function startWavSpeechCheck(checkKey, targetText, kind, onUpdate, opts) {
+    opts = opts || {};
+    var skipAzure = !!opts.skipAzure;
+    var maxSpeakSec = kind === 'sentence' ? calcSentenceLimitSec(targetText) : 4.0;
+    var maxSpeakMs = Math.round(maxSpeakSec * 1000);
     if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== 'function') {
       onUpdate({
         state: 'unsupported',
@@ -900,6 +900,7 @@
     var startedAt = Date.now();
     var firstVoiceAt = 0;
     var lastVoiceAt = 0;
+    var lastUiTick = 0;
     var chunks = [];
     var sampleRate = 48000;
     var stream = null;
@@ -966,7 +967,7 @@
       releaseHardware();
 
       if (!chunks.length || (!heardVoice && peakRms < 0.010 && !fromUserStop)) {
-        finish({ state: 'error', message: '🔇 沒有聽到聲音，請靠近麥克風再唸一次。' });
+        finish({ state: 'error', message: '🔇 沒有聽到聲音，請等看到「🟢 開始唸！」再開口。' });
         return;
       }
       if (!chunks.length || peakRms < 0.006) {
@@ -974,19 +975,18 @@
         return;
       }
 
-      var speechDurationSec = (firstVoiceAt && lastVoiceAt > firstVoiceAt) ? ((lastVoiceAt - firstVoiceAt) / 1000) : 0;
-
       var wavBlob = encodePcmToWav16k(chunks, sampleRate);
       chunks = [];
       if (!wavBlob || wavBlob.size < 1600) {
-        finish({ state: 'error', message: '🔇 錄音時間太短，請再點 🎤 唸一次。' });
+        finish({ state: 'error', message: '🔇 錄音時間太短，請等看到「🟢 開始唸！」再開口。' });
         return;
       }
 
+      var useAzureNow = !skipAzure && azureStatus !== 'fallback';
       onUpdate({
-        state: 'listening',
+        state: 'processing',
         heard: '',
-        message: azureStatus === 'ready' ? '⏳ AI 發音精評中…' : '⏳ 辨識中…'
+        message: useAzureNow ? '⏳ AI 發音精評中…' : '⏳ 辨識中…'
       });
 
       function runWhisperFallback(quotaJustHit) {
@@ -1011,14 +1011,11 @@
               return;
             }
             var evRes = evaluateSpokenBest(targetText, [text], kind);
-            var pace = applyFreePaceGate(evRes, kind, speechDurationSec);
             finish({
-              state: pace.pass ? 'pass' : 'retry',
+              state: evRes.pass ? 'pass' : 'retry',
               engine: 'free',
-              quotaFallback: !!quotaJustHit || azureFallbackReason === 'quota',
-              tooSlow: pace.tooSlow,
-              pronOk: pace.pronOk,
-              wordsPerSec: pace.wordsPerSec,
+              alreadyPassedFree: skipAzure,
+              quotaFallback: !skipAzure && (!!quotaJustHit || azureFallbackReason === 'quota'),
               heard: evRes.heard,
               accuracy: evRes.accuracy,
               hitCount: evRes.hitCount,
@@ -1032,7 +1029,7 @@
           });
       }
 
-      if (azureStatus !== 'fallback') {
+      if (useAzureNow) {
         var cleanRef = cleanReferenceForAzure(targetText);
         fetch('/api/pron-assess?profile=class', {
           method: 'POST',
@@ -1047,7 +1044,7 @@
             if (settled) return;
             if (data && data.ok) {
               azureStatus = 'ready';
-              finish(evaluateAzureAssessment(data, kind, speechDurationSec));
+              finish(evaluateAzureAssessment(data, kind));
               return;
             }
             var code = data && data.code ? String(data.code) : '';
@@ -1055,7 +1052,6 @@
               finish({ state: 'error', message: (data && data.message) || '🔇 沒有清楚收到英文語音，請靠近麥克風再唸一次。' });
               return;
             }
-            // Quota full / not configured / invalid key / temporary Azure error -> seamlessly grade same WAV with free Whisper!
             var quotaHit = code === 'QUOTA_EXCEEDED';
             if (quotaHit || code === 'NOT_CONFIGURED' || code === 'INVALID_KEY') {
               azureStatus = 'fallback';
@@ -1086,10 +1082,11 @@
       if (!transcribing) stopAndTranscribe(true);
     };
 
+    // Neutral waiting state (NOT red!) until the mic is actually capturing audio
     onUpdate({
-      state: 'listening',
+      state: 'preparing',
       heard: '',
-      message: '🎤 正在開啟麥克風…'
+      message: '⏳ 麥克風準備中，請稍候再開口…'
     });
 
     var constraints = {
@@ -1146,17 +1143,45 @@
             if (!heardVoice) {
               heardVoice = true;
               firstVoiceAt = now;
-              onUpdate({
-                state: 'listening',
-                heard: '',
-                message: kind === 'word'
-                  ? '🔴 收音中…（唸完自動評分，或點 ⏹）'
-                  : '🔴 收音中…（唸完停頓即自動評分，或點 ⏹）'
-              });
             }
             lastVoiceAt = now;
-          } else if (heardVoice && lastVoiceAt && (now - lastVoiceAt) >= silenceLimitMs && (now - startedAt) >= 850) {
-            stopAndTranscribe(false);
+          }
+
+          if (heardVoice && firstVoiceAt) {
+            var spokenSpanMs = lastVoiceAt - firstVoiceAt;
+            // Live sentence time limit: if still actively speaking past limit, abort immediately without burning F0!
+            if (kind === 'sentence' && spokenSpanMs > maxSpeakMs) {
+              chunks = [];
+              finish({
+                state: 'timeout',
+                message: '⏱️ 超過限時 ' + maxSpeakSec + ' 秒囉 — 請先練熟，再把整句連起來順順唸一次！'
+              });
+              return;
+            }
+            if ((now - lastVoiceAt) >= silenceLimitMs && (now - startedAt) >= 850) {
+              stopAndTranscribe(false);
+              return;
+            }
+            if (now - lastUiTick >= 200) {
+              lastUiTick = now;
+              if (kind === 'sentence') {
+                var elapsedMs = now - firstVoiceAt;
+                var remainSec = Math.max(0, (maxSpeakMs - elapsedMs) / 1000);
+                var pct = Math.max(0, Math.min(100, Math.round((remainSec / maxSpeakSec) * 100)));
+                onUpdate({
+                  state: 'listening',
+                  heard: '',
+                  remainPct: pct,
+                  message: '🔴 錄音中… 剩 ' + remainSec.toFixed(1) + ' 秒（唸完自動評分）'
+                });
+              } else {
+                onUpdate({
+                  state: 'listening',
+                  heard: '',
+                  message: '🔴 錄音中…（唸完自動評分，或點 ⏹）'
+                });
+              }
+            }
           }
         };
 
@@ -1164,17 +1189,26 @@
         procNode.connect(silentGain);
         silentGain.connect(ctx.destination);
 
+        // NOW the mic is truly live and recording!
         onUpdate({
           state: 'listening',
           heard: '',
+          remainPct: kind === 'sentence' ? 100 : null,
           message: kind === 'word'
-            ? '🎤 請唸出字詞…（唸完自動評分，或點 ⏹）'
-            : '🎤 請唸出例句…（唸完自動評分，或點 ⏹）'
+            ? '🟢 開始唸！請唸出字詞'
+            : ('🟢 開始唸！（限時 ' + maxSpeakSec + ' 秒，開口才開始倒數）')
         });
 
+        // No-speech / safety timeout (if they never start speaking within 5.5s, stop cleanly)
         activeRecTimer = window.setTimeout(function () {
-          if (!settled && !transcribing) stopAndTranscribe(false);
-        }, kind === 'word' ? 6500 : 12500);
+          if (settled || transcribing) return;
+          if (!heardVoice) {
+            chunks = [];
+            finish({ state: 'error', message: '🔇 沒有聽到聲音，請看到「🟢 開始唸！」後再開口。' });
+          } else {
+            stopAndTranscribe(false);
+          }
+        }, kind === 'word' ? 6000 : Math.round((maxSpeakSec + 5.5) * 1000));
       })
       .catch(function (err) {
         if (settled) return;
@@ -1189,7 +1223,9 @@
       });
   }
 
-  function startSpeechCheck(checkKey, targetText, kind, onUpdate) {
+  function startSpeechCheck(checkKey, targetText, kind, onUpdate, opts) {
+    opts = opts || {};
+    var skipAzure = !!opts.skipAzure;
     if (activeRecKey === checkKey && (activeRec || activeWavSession)) {
       stopSpeechCheck(true);
       return;
@@ -1198,11 +1234,10 @@
     stopSpeechCheck(false);
 
     var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    // Tier 1: While Azure F0 has quota (azureStatus !== 'fallback'), ALL devices use 16kHz PCM WAV -> /api/pron-assess
-    // (auto-falls back seamlessly to free Whisper on the same WAV if quota runs out!).
-    // Tier 2 (once monthly F0 quota is full): iOS & non-SR browsers use free Whisper; Mac/Windows/Android use $0 local SR.
-    if (azureStatus !== 'fallback' || isIOSDevice || !SR) {
-      startWavSpeechCheck(checkKey, targetText, kind, onUpdate);
+    // Tier 1: While Azure F0 has quota AND item is not already passed, ALL devices use 16kHz PCM WAV -> /api/pron-assess.
+    // Tier 2 (already passed OR monthly F0 quota full): iOS & non-SR browsers use free Whisper; Mac/Windows/Android use $0 local SR.
+    if ((!skipAzure && azureStatus !== 'fallback') || isIOSDevice || !SR) {
+      startWavSpeechCheck(checkKey, targetText, kind, onUpdate, { skipAzure: skipAzure });
       return;
     }
 
@@ -1211,7 +1246,8 @@
     var latestCandidates = [];
     var lastHeardText = '';
     var firstInterimAt = 0;
-    var lastInterimAt = 0;
+    var maxSpeakSec = kind === 'sentence' ? calcSentenceLimitSec(targetText) : 4.0;
+    var maxSpeakMs = Math.round(maxSpeakSec * 1000);
     var currentRec = null;
 
     activeRecKey = checkKey;
@@ -1254,15 +1290,11 @@
       if (settled) return;
       if (latestCandidates.length) {
         var evRes = evaluateSpokenBest(targetText, latestCandidates, kind);
-        var srDurSec = (firstInterimAt && lastInterimAt > firstInterimAt) ? ((lastInterimAt - firstInterimAt) / 1000) : 0;
-        var pace = applyFreePaceGate(evRes, kind, srDurSec);
         finish({
-          state: pace.pass ? 'pass' : 'retry',
+          state: evRes.pass ? 'pass' : 'retry',
           engine: 'free',
-          quotaFallback: azureFallbackReason === 'quota',
-          tooSlow: pace.tooSlow,
-          pronOk: pace.pronOk,
-          wordsPerSec: pace.wordsPerSec,
+          alreadyPassedFree: skipAzure,
+          quotaFallback: !skipAzure && azureFallbackReason === 'quota',
           heard: evRes.heard,
           accuracy: evRes.accuracy,
           hitCount: evRes.hitCount,
@@ -1270,7 +1302,7 @@
           tokens: evRes.tokens
         }, false);
       } else {
-        finish({ state: 'error', message: '🔇 沒有收到聲音，請再點 🎤 靠近麥克風唸一次。' }, !!fromUserStop);
+        finish({ state: 'error', message: '🔇 沒有收到聲音，請看到「🟢 開始唸！」後再開口。' }, !!fromUserStop);
       }
     }
 
@@ -1286,9 +1318,9 @@
     activeRecFinishNowCb = function () { gradeAndStop(true); };
 
     onUpdate({
-      state: 'listening',
+      state: 'preparing',
       heard: '',
-      message: '🎤 正在開啟麥克風…'
+      message: '⏳ 麥克風準備中，請稍候再開口…'
     });
 
     function launchAttempt(attemptNum) {
@@ -1311,7 +1343,10 @@
         onUpdate({
           state: 'listening',
           heard: '',
-          message: kind === 'word' ? '🎤 請唸出字詞…' : '🎤 請唸出例句…（唸完自動評分，或點 ⏹）'
+          remainPct: kind === 'sentence' ? 100 : null,
+          message: kind === 'word'
+            ? '🟢 開始唸！請唸出字詞'
+            : ('🟢 開始唸！（限時 ' + maxSpeakSec + ' 秒，唸完自動評分）')
         });
       };
 
@@ -1343,24 +1378,28 @@
           lastHeardText = cands[0];
           var nowSr = Date.now();
           if (!firstInterimAt) firstInterimAt = nowSr;
-          if (changed) lastInterimAt = nowSr;
+
+          if (kind === 'sentence' && !allFinal && (nowSr - firstInterimAt) > maxSpeakMs) {
+            finish({
+              state: 'timeout',
+              message: '⏱️ 超過限時 ' + maxSpeakSec + ' 秒囉 — 請先練熟，再把整句連起來順順唸一次！'
+            }, true);
+            return;
+          }
+
           onUpdate({
             state: 'listening',
             heard: cands[0],
-            message: '🎤 ' + cands[0]
+            message: '🔴 ' + cands[0]
           });
 
           if (allFinal) {
             var evRes = evaluateSpokenBest(targetText, cands, kind);
-            var srDurSec = (firstInterimAt && lastInterimAt > firstInterimAt) ? ((lastInterimAt - firstInterimAt) / 1000) : 0;
-            var pace = applyFreePaceGate(evRes, kind, srDurSec);
             finish({
-              state: pace.pass ? 'pass' : 'retry',
+              state: evRes.pass ? 'pass' : 'retry',
               engine: 'free',
-              quotaFallback: azureFallbackReason === 'quota',
-              tooSlow: pace.tooSlow,
-              pronOk: pace.pronOk,
-              wordsPerSec: pace.wordsPerSec,
+              alreadyPassedFree: skipAzure,
+              quotaFallback: !skipAzure && azureFallbackReason === 'quota',
               heard: evRes.heard,
               accuracy: evRes.accuracy,
               hitCount: evRes.hitCount,
@@ -1374,7 +1413,7 @@
             if (activeRecSilenceTimer) window.clearTimeout(activeRecSilenceTimer);
             activeRecSilenceTimer = window.setTimeout(function () {
               gradeAndStop(false);
-            }, kind === 'word' ? 1400 : 2000);
+            }, kind === 'word' ? 1200 : 1400);
           }
         }
       };
@@ -1390,7 +1429,7 @@
         if (code === 'not-allowed' || code === 'service-not-allowed') {
           msg = '⚠️ 請先允許瀏覽器使用麥克風權限，再點一次 🎤。';
         } else if (code === 'no-speech') {
-          msg = '🔇 沒有聽到聲音，請靠近麥克風再唸一次。';
+          msg = '🔇 沒有聽到聲音，請看到「🟢 開始唸！」後再開口。';
         } else if (code === 'network') {
           msg = '⚠️ 語音檢測需要網路連線，請確認連線後再試。';
         }
@@ -1404,7 +1443,7 @@
 
       activeRecTimer = window.setTimeout(function () {
         if (!settled && currentRec === rec) gradeAndStop(false);
-      }, kind === 'word' ? 8500 : 13500);
+      }, kind === 'word' ? 7000 : Math.round((maxSpeakSec + 5.5) * 1000));
 
       try {
         rec.start();
@@ -2216,12 +2255,25 @@
               holder.className = 'kmzLSpkBox isEmpty';
               return;
             }
-            if (res.state === 'listening') {
-              holder.className = 'kmzLSpkBox isListening';
-              holder.appendChild(el('div', 'kmzLSpkMsg', res.message || '🎤 正在聆聽…'));
+            if (res.state === 'preparing' || res.state === 'processing') {
+              holder.className = 'kmzLSpkBox isPreparing';
+              holder.appendChild(el('div', 'kmzLSpkMsg', res.message || '⏳ 請稍候…'));
               return;
             }
-            if (res.state === 'unsupported' || res.state === 'error') {
+            if (res.state === 'listening') {
+              holder.className = 'kmzLSpkBox isListening';
+              holder.appendChild(el('div', 'kmzLSpkMsg', res.message || '🟢 開始唸！'));
+              if (typeof res.remainPct === 'number') {
+                var track = el('div', 'kmzLSpkTimerTrack');
+                var fill = el('div', 'kmzLSpkTimerFill');
+                fill.style.width = res.remainPct + '%';
+                if (res.remainPct <= 30) fill.classList.add('isLow');
+                track.appendChild(fill);
+                holder.appendChild(track);
+              }
+              return;
+            }
+            if (res.state === 'timeout' || res.state === 'unsupported' || res.state === 'error') {
               holder.className = 'kmzLSpkBox isWarn';
               holder.appendChild(el('div', 'kmzLSpkMsg', res.message || '⚠️ 無法完成辨識，請再試一次。'));
               return;
@@ -2231,20 +2283,23 @@
             var isAzure = res.engine === 'azure';
             var modeTag = isAzure
               ? '🎯 AI 精評'
-              : (res.quotaFallback ? '🎙️ 免費辨識（本月精評額度已滿）' : '🎙️ 免費辨識');
+              : (res.alreadyPassedFree
+                ? '🎙️ 複習模式'
+                : (res.quotaFallback ? '🎙️ 免費辨識（本月精評額度已滿）' : '🎙️ 免費辨識'));
 
             if (isAzure) {
               var scoreParts = ['準確 ' + res.accuracy + ' 分'];
               if (kind !== 'word') {
                 if (typeof res.fluency === 'number') scoreParts.push('流暢 ' + res.fluency);
                 if (typeof res.prosody === 'number') scoreParts.push('語調 ' + res.prosody);
-                if (typeof res.wordsPerSec === 'number') scoreParts.push(res.wordsPerSec + ' 字/秒');
               }
               var headTxt = isPass
                 ? ('✅ 通過！（' + scoreParts.join(' · ') + '）')
                 : (res.tooSlow && res.pronOk
-                  ? ('🐢 唸太慢或停頓太久了（' + scoreParts.join(' · ') + '）— 請練熟後整句連起來順順唸！')
-                  : ('🔁 再練一次（' + scoreParts.join(' · ') + '）' + (res.tooSlow ? '請唸順一點，點紅字可發音' : '點紅字可發音')));
+                  ? ('🐢 句中停頓太久了（' + scoreParts.join(' · ') + '）— 請把整句連起來再唸一次！')
+                  : (res.droppedPhoneme && kind === 'word'
+                    ? ('🔁 有漏音／吃掉尾音（' + scoreParts.join(' · ') + '）點紅字可發音')
+                    : ('🔁 再練一次（' + scoreParts.join(' · ') + '）點紅字可發音')));
               var msgRow = el('div', 'kmzLSpkMsg');
               msgRow.append(el('span', 'kmzLSpkBadge isAzure', modeTag), ' ', headTxt);
               holder.appendChild(msgRow);
@@ -2262,12 +2317,9 @@
                 holder.appendChild(buildClickableWordChips(res.tokens, false));
               }
             } else {
-              var paceTxt = typeof res.wordsPerSec === 'number' ? (' · ' + res.wordsPerSec + ' 字/秒') : '';
               var msgE = isPass
-                ? ('✅ 通過！命中 ' + res.hitCount + '/' + res.totalWords + ' 字' + paceTxt)
-                : (res.tooSlow && res.pronOk
-                  ? ('🐢 唸太慢了（' + res.wordsPerSec + ' 字/秒）— 請練熟後把整句連起來順順唸！')
-                  : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字' + paceTxt + (res.tooSlow ? ' — 請唸順一點，點紅字可發音' : ' — 點紅字可發音')));
+                ? ('✅ 通過！命中 ' + res.hitCount + '/' + res.totalWords + ' 字')
+                : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字 — 點紅字可發音');
               var rowE = el('div', 'kmzLSpkMsg');
               rowE.append(el('span', 'kmzLSpkBadge', modeTag), ' ', msgE);
               holder.appendChild(rowE);
@@ -2348,19 +2400,21 @@
 
             micW.addEventListener('click', function () {
               vAutoPlaying = false;
+              var alreadyPassed = !!(prog.vocab.spoken && prog.vocab.spoken[wKey]);
               startSpeechCheck(wKey, it.w, 'word', function (res) {
                 vSpeechResults[wKey] = res;
                 var isRecNow = res.state === 'listening';
+                var isWaitNow = res.state === 'preparing' || res.state === 'processing';
                 if (res.state === 'pass') {
                   prog.vocab.spoken[wKey] = true;
                   saveUnitProg(unit.id, prog, true);
                 }
                 var passedNow = !!prog.vocab.spoken[wKey];
                 micW.classList.toggle('isRecording', isRecNow);
-                micW.classList.toggle('isPassed', passedNow && !isRecNow);
-                micW.textContent = isRecNow ? '⏹' : (passedNow ? '🎤✓' : '🎤');
+                micW.classList.toggle('isPassed', passedNow && !isRecNow && !isWaitNow);
+                micW.textContent = isRecNow ? '⏹' : (isWaitNow ? '⏳' : (passedNow ? '🎤✓' : '🎤'));
                 renderSpeechFeedback(wFbBox, 'word', res);
-              });
+              }, { skipAzure: alreadyPassed });
             });
 
             var zhEl = el('div', 'kmzLVZh' + (vHideZh ? ' isMasked' : ''), vHideZh ? '（點此偷看中文解釋）' : it.zh);
@@ -2420,19 +2474,21 @@
 
             micE.addEventListener('click', function () {
               vAutoPlaying = false;
+              var alreadyPassed = !!(prog.vocab.spoken && prog.vocab.spoken[exKey]);
               startSpeechCheck(exKey, it.ex, 'sentence', function (res) {
                 vSpeechResults[exKey] = res;
                 var isRecNow = res.state === 'listening';
+                var isWaitNow = res.state === 'preparing' || res.state === 'processing';
                 if (res.state === 'pass') {
                   prog.vocab.spoken[exKey] = true;
                   saveUnitProg(unit.id, prog, true);
                 }
                 var passedNow = !!prog.vocab.spoken[exKey];
                 micE.classList.toggle('isRecording', isRecNow);
-                micE.classList.toggle('isPassed', passedNow && !isRecNow);
-                micE.textContent = isRecNow ? '⏹' : (passedNow ? '🎤✓' : '🎤');
+                micE.classList.toggle('isPassed', passedNow && !isRecNow && !isWaitNow);
+                micE.textContent = isRecNow ? '⏹' : (isWaitNow ? '⏳' : (passedNow ? '🎤✓' : '🎤'));
                 renderSpeechFeedback(exFbBox, 'sentence', res);
-              });
+              }, { skipAzure: alreadyPassed });
             });
 
             card.appendChild(exBox);
@@ -3563,7 +3619,11 @@
     '.kmzLVExZh{font-size:13px;color:#94a3b8;line-height:1.45}',
     '.kmzLSpkBox{padding:7px 10px;border-radius:8px;font-size:13px;font-weight:700;line-height:1.45;display:grid;gap:5px}',
     '.kmzLSpkBox.isEmpty{display:none}',
+    '.kmzLSpkBox.isPreparing{background:rgba(51,65,85,.42);border:1px solid rgba(148,163,184,.45);color:#cbd5e1}',
     '.kmzLSpkBox.isListening{background:rgba(244,63,94,.16);border:1px solid rgba(251,113,133,.5);color:#ffe4e6}',
+    '.kmzLSpkTimerTrack{height:5px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}',
+    '.kmzLSpkTimerFill{height:100%;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#4ade80);transition:width .18s linear}',
+    '.kmzLSpkTimerFill.isLow{background:linear-gradient(90deg,#f97316,#ef4444)}',
     '.kmzLSpkBox.isPass{background:rgba(20,83,45,.36);border:1px solid rgba(74,222,128,.55);color:#bbf7d0}',
     '.kmzLSpkBox.isRetry{background:rgba(136,19,55,.28);border:1px solid rgba(251,113,133,.55);color:#fecdd3}',
     '.kmzLSpkBox.isWarn{background:rgba(120,53,15,.32);border:1px solid rgba(251,191,36,.5);color:#fde68a}',
