@@ -1983,6 +1983,7 @@
         var s3Played = false;
         var s3Picked = null;
         var s3BlindOpts = true;
+        var s3AutoPlayStemOnce = false;
 
         // Step 4 (Full-sentence dictation) local state
         var s4Typed = '';
@@ -3105,17 +3106,17 @@
           var hero = el('div', 'kmzLAudioHero');
           var s3PlayingAll = false;
           var s3PlayingStem = false;
-          var playAllBtn = el('button', s3BlindOpts ? 'kmzLPlayBigBtn' : 'kmzG1NavBtn', '▶ 播放全部');
+          var playAllBtn = el('button', 'kmzLPlayBigBtn', '▶ 播題目＋選項 A~D');
           playAllBtn.type = 'button';
-          var stemBtn = el('button', s3BlindOpts ? 'kmzG1NavBtn' : 'kmzLPlayBigBtn', '🔊 題幹');
+          var stemBtn = el('button', s3BlindOpts ? 'kmzG1NavBtn' : 'kmzLPlayBigBtn', s3BlindOpts ? '🔊 只播題目' : '▶ 播題目');
           stemBtn.type = 'button';
 
           function clearS3PlayUI() {
             s3PlayingAll = false;
             s3PlayingStem = false;
-            playAllBtn.textContent = '▶ 播放全部';
+            playAllBtn.textContent = '▶ 播題目＋選項 A~D';
             playAllBtn.classList.remove('isStopping');
-            stemBtn.textContent = '🔊 題幹';
+            stemBtn.textContent = s3BlindOpts ? '🔊 只播題目' : '▶ 播題目';
             stemBtn.classList.remove('isStopping');
             Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
             liveTag.textContent = '';
@@ -3141,9 +3142,9 @@
               onItemStart: function (i, it) {
                 if (!s3PlayingAll) return;
                 Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
-                if (it.key === 'STEM') liveTag.textContent = '🔊 題幹…';
+                if (it.key === 'STEM') liveTag.textContent = '🔊 題目…';
                 else {
-                  liveTag.textContent = '🔊 (' + it.key + ')…';
+                  liveTag.textContent = '🔊 選項 (' + it.key + ')…';
                   if (optNodes[it.key]) optNodes[it.key].classList.add('isSpeaking');
                 }
               },
@@ -3161,9 +3162,9 @@
             unlockS3();
             clearS3PlayUI();
             s3PlayingStem = true;
-            stemBtn.textContent = '⏹ 停止題幹';
+            stemBtn.textContent = '⏹ 停止播放';
             stemBtn.classList.add('isStopping');
-            liveTag.textContent = '🔊 題幹…';
+            liveTag.textContent = '🔊 題目…';
             playClip(cur.stemAudio, { rate: rate, fallbackText: cur.stem, onEnd: clearS3PlayUI });
           }
 
@@ -3175,7 +3176,11 @@
           toggleOptBtn.addEventListener('click', function () {
             stopAudio();
             clearS3PlayUI();
+            var revealing = s3BlindOpts;
             s3BlindOpts = !s3BlindOpts;
+            if (revealing && !s3Picked) {
+              s3AutoPlayStemOnce = true;
+            }
             renderAll();
           });
 
@@ -3189,9 +3194,15 @@
             }
           }
 
-          if (s3BlindOpts) hero.append(playAllBtn, stemBtn, buildInlineSpeedControl(), toggleOptBtn, liveTag);
-          else hero.append(stemBtn, playAllBtn, buildInlineSpeedControl(), toggleOptBtn, liveTag);
+          // Put 顯示選項 / 隱藏選項 FIRST, followed by the exact matching playback button(s)
+          if (s3BlindOpts) hero.append(toggleOptBtn, playAllBtn, stemBtn, buildInlineSpeedControl(), liveTag);
+          else hero.append(toggleOptBtn, stemBtn, buildInlineSpeedControl(), liveTag);
           box.appendChild(hero);
+
+          if (s3AutoPlayStemOnce) {
+            s3AutoPlayStemOnce = false;
+            runPlayStem();
+          }
 
           if (s3Picked) {
             var stemBox = el('div', 'kmzLScriptBox');
