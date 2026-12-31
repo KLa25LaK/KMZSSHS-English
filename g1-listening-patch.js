@@ -689,7 +689,7 @@
     };
   }
 
-  function evaluateAzureAssessment(data, kind) {
+  function evaluateAzureAssessment(data, kind, speechDurationSec) {
     var sc = (data && data.scores) || {};
     var rawWords = Array.isArray(data && data.words) ? data.words : [];
     var targetWords = rawWords.filter(function (w) { return w && w.errorType !== 'Insertion'; });
@@ -724,17 +724,25 @@
     var prosScore = typeof sc.prosody === 'number' ? sc.prosody : null;
     var pronScore = typeof sc.pronScore === 'number' ? sc.pronScore : accScore;
 
+    var wordsPerSec = (kind === 'sentence' && speechDurationSec >= 1.2 && n >= 4) ? (n / speechDurationSec) : null;
+    var fluencyTooLow = (kind === 'sentence' && typeof fluScore === 'number' && fluScore < 75);
+    var paceTooSlow = (kind === 'sentence' && wordsPerSec !== null && wordsPerSec < 1.65);
+    var tooSlow = fluencyTooLow || paceTooSlow;
+
+    var pronOk = false;
     var pass = false;
     if (kind === 'word') {
       if (n <= 1) {
-        pass = omissionCount === 0 && accScore >= 60;
+        pronOk = omissionCount === 0 && accScore >= 60;
       } else {
-        pass = omissionCount === 0 && accScore >= 60 && severeCount === 0;
+        pronOk = omissionCount === 0 && accScore >= 60 && severeCount === 0;
       }
+      pass = pronOk;
     } else {
-      // Short-sentence & accent friendly: allow 1 missed/wobbly word on short sentences while still catching real errors
+      // Short-sentence & accent friendly for pronunciation, PLUS strict anti-word-by-word fluency & pace gate!
       var compMin = n <= 6 ? 75 : 80;
-      pass = accScore >= 65 && compScore >= compMin && omissionCount <= 1;
+      pronOk = accScore >= 65 && compScore >= compMin && omissionCount <= 1;
+      pass = pronOk && !tooSlow;
     }
 
     return {
@@ -746,9 +754,26 @@
       fluency: fluScore,
       completeness: compScore,
       prosody: prosScore,
+      tooSlow: tooSlow,
+      pronOk: pronOk,
+      wordsPerSec: wordsPerSec ? Math.round(wordsPerSec * 10) / 10 : null,
       hitCount: hitCount,
       totalWords: n,
       tokens: tokens
+    };
+  }
+
+  function applyFreePaceGate(evRes, kind, speechDurationSec) {
+    var wordsPerSec = (kind === 'sentence' && speechDurationSec >= 1.5 && evRes.totalWords >= 4)
+      ? (evRes.totalWords / speechDurationSec)
+      : null;
+    var tooSlow = (wordsPerSec !== null && wordsPerSec < 1.65);
+    var pronOk = !!evRes.pass;
+    return {
+      pass: pronOk && !tooSlow,
+      pronOk: pronOk,
+      tooSlow: tooSlow,
+      wordsPerSec: wordsPerSec ? Math.round(wordsPerSec * 10) / 10 : null
     };
   }
 
@@ -873,6 +898,7 @@
     var heardVoice = false;
     var peakRms = 0;
     var startedAt = Date.now();
+    var firstVoiceAt = 0;
     var lastVoiceAt = 0;
     var chunks = [];
     var sampleRate = 48000;
@@ -948,6 +974,8 @@
         return;
       }
 
+      var speechDurationSec = (firstVoiceAt && lastVoiceAt > firstVoiceAt) ? ((lastVoiceAt - firstVoiceAt) / 1000) : 0;
+
       var wavBlob = encodePcmToWav16k(chunks, sampleRate);
       chunks = [];
       if (!wavBlob || wavBlob.size < 1600) {
@@ -983,10 +1011,14 @@
               return;
             }
             var evRes = evaluateSpokenBest(targetText, [text], kind);
+            var pace = applyFreePaceGate(evRes, kind, speechDurationSec);
             finish({
-              state: evRes.pass ? 'pass' : 'retry',
+              state: pace.pass ? 'pass' : 'retry',
               engine: 'free',
               quotaFallback: !!quotaJustHit || azureFallbackReason === 'quota',
+              tooSlow: pace.tooSlow,
+              pronOk: pace.pronOk,
+              wordsPerSec: pace.wordsPerSec,
               heard: evRes.heard,
               accuracy: evRes.accuracy,
               hitCount: evRes.hitCount,
@@ -1015,7 +1047,7 @@
             if (settled) return;
             if (data && data.ok) {
               azureStatus = 'ready';
-              finish(evaluateAzureAssessment(data, kind));
+              finish(evaluateAzureAssessment(data, kind, speechDurationSec));
               return;
             }
             var code = data && data.code ? String(data.code) : '';
@@ -1093,7 +1125,7 @@
         silentGain = ctx.createGain();
         silentGain.gain.value = 0;
 
-        var silenceLimitMs = kind === 'word' ? 1050 : 1450;
+        var silenceLimitMs = kind === 'word' ? 1050 : 1200;
 
         procNode.onaudioprocess = function (ev) {
           if (settled || transcribing) return;
@@ -1113,6 +1145,7 @@
           if (rms >= 0.016) {
             if (!heardVoice) {
               heardVoice = true;
+              firstVoiceAt = now;
               onUpdate({
                 state: 'listening',
                 heard: '',
@@ -1177,6 +1210,8 @@
     var started = false;
     var latestCandidates = [];
     var lastHeardText = '';
+    var firstInterimAt = 0;
+    var lastInterimAt = 0;
     var currentRec = null;
 
     activeRecKey = checkKey;
@@ -1219,8 +1254,15 @@
       if (settled) return;
       if (latestCandidates.length) {
         var evRes = evaluateSpokenBest(targetText, latestCandidates, kind);
+        var srDurSec = (firstInterimAt && lastInterimAt > firstInterimAt) ? ((lastInterimAt - firstInterimAt) / 1000) : 0;
+        var pace = applyFreePaceGate(evRes, kind, srDurSec);
         finish({
-          state: evRes.pass ? 'pass' : 'retry',
+          state: pace.pass ? 'pass' : 'retry',
+          engine: 'free',
+          quotaFallback: azureFallbackReason === 'quota',
+          tooSlow: pace.tooSlow,
+          pronOk: pace.pronOk,
+          wordsPerSec: pace.wordsPerSec,
           heard: evRes.heard,
           accuracy: evRes.accuracy,
           hitCount: evRes.hitCount,
@@ -1299,6 +1341,9 @@
           latestCandidates = cands;
           var changed = cands[0] !== lastHeardText;
           lastHeardText = cands[0];
+          var nowSr = Date.now();
+          if (!firstInterimAt) firstInterimAt = nowSr;
+          if (changed) lastInterimAt = nowSr;
           onUpdate({
             state: 'listening',
             heard: cands[0],
@@ -1307,8 +1352,15 @@
 
           if (allFinal) {
             var evRes = evaluateSpokenBest(targetText, cands, kind);
+            var srDurSec = (firstInterimAt && lastInterimAt > firstInterimAt) ? ((lastInterimAt - firstInterimAt) / 1000) : 0;
+            var pace = applyFreePaceGate(evRes, kind, srDurSec);
             finish({
-              state: evRes.pass ? 'pass' : 'retry',
+              state: pace.pass ? 'pass' : 'retry',
+              engine: 'free',
+              quotaFallback: azureFallbackReason === 'quota',
+              tooSlow: pace.tooSlow,
+              pronOk: pace.pronOk,
+              wordsPerSec: pace.wordsPerSec,
               heard: evRes.heard,
               accuracy: evRes.accuracy,
               hitCount: evRes.hitCount,
@@ -2186,10 +2238,13 @@
               if (kind !== 'word') {
                 if (typeof res.fluency === 'number') scoreParts.push('流暢 ' + res.fluency);
                 if (typeof res.prosody === 'number') scoreParts.push('語調 ' + res.prosody);
+                if (typeof res.wordsPerSec === 'number') scoreParts.push(res.wordsPerSec + ' 字/秒');
               }
               var headTxt = isPass
                 ? ('✅ 通過！（' + scoreParts.join(' · ') + '）')
-                : ('🔁 再練一次（' + scoreParts.join(' · ') + '）點紅字可發音');
+                : (res.tooSlow && res.pronOk
+                  ? ('🐢 唸太慢或停頓太久了（' + scoreParts.join(' · ') + '）— 請練熟後整句連起來順順唸！')
+                  : ('🔁 再練一次（' + scoreParts.join(' · ') + '）' + (res.tooSlow ? '請唸順一點，點紅字可發音' : '點紅字可發音')));
               var msgRow = el('div', 'kmzLSpkMsg');
               msgRow.append(el('span', 'kmzLSpkBadge isAzure', modeTag), ' ', headTxt);
               holder.appendChild(msgRow);
@@ -2207,9 +2262,12 @@
                 holder.appendChild(buildClickableWordChips(res.tokens, false));
               }
             } else {
+              var paceTxt = typeof res.wordsPerSec === 'number' ? (' · ' + res.wordsPerSec + ' 字/秒') : '';
               var msgE = isPass
-                ? ('✅ 通過！命中 ' + res.hitCount + '/' + res.totalWords + ' 字')
-                : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字 — 點紅字可發音');
+                ? ('✅ 通過！命中 ' + res.hitCount + '/' + res.totalWords + ' 字' + paceTxt)
+                : (res.tooSlow && res.pronOk
+                  ? ('🐢 唸太慢了（' + res.wordsPerSec + ' 字/秒）— 請練熟後把整句連起來順順唸！')
+                  : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字' + paceTxt + (res.tooSlow ? ' — 請唸順一點，點紅字可發音' : ' — 點紅字可發音')));
               var rowE = el('div', 'kmzLSpkMsg');
               rowE.append(el('span', 'kmzLSpkBadge', modeTag), ' ', msgE);
               holder.appendChild(rowE);
