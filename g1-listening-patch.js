@@ -144,6 +144,11 @@
     var passedAll = ((s1.hitCount || 0) >= 5 && (s2.hitCount || 0) >= 5 && (s3.hitCount || 0) >= 5 && (s4.hitCount || 0) >= 5);
     if (passedAll) prog.completed = true;
 
+    var spokenKeys = Object.keys((prog.vocab && prog.vocab.spoken) || {}).filter(function (k) {
+      return !!(prog.vocab && prog.vocab.spoken && prog.vocab.spoken[k]);
+    });
+    var vStarred = Array.isArray(prog.vocab && prog.vocab.starred) ? prog.vocab.starred.slice(0, 50) : [];
+
     b.saveProgress(stu, unitId, {
       reviewDone: vReviewed || vSpoken > 0 || (s1.hitCount || 0) >= 5,
       reviewMin: elapsedMin,
@@ -166,10 +171,12 @@
         listeningV2: {
           vReviewed: vReviewed,
           vSpoken: vSpoken,
-          s1Done: s1.doneCount || 0, s1Hit: s1.hitCount || 0,
-          s2Done: s2.doneCount || 0, s2Hit: s2.hitCount || 0,
-          s3Done: s3.doneCount || 0, s3Hit: s3.hitCount || 0,
-          s4Done: s4.doneCount || 0, s4Hit: s4.hitCount || 0
+          vSpokenKeys: spokenKeys,
+          vStarred: vStarred,
+          s1Done: s1.doneCount || 0, s1Hit: s1.hitCount || 0, s1Results: s1.results || {},
+          s2Done: s2.doneCount || 0, s2Hit: s2.hitCount || 0, s2Answers: s2.answers || {},
+          s3Done: s3.doneCount || 0, s3Hit: s3.hitCount || 0, s3Answers: s3.answers || {},
+          s4Done: s4.doneCount || 0, s4Hit: s4.hitCount || 0, s4Results: s4.results || {}
         }
       },
       takeaway: '字詞 ' + (vReviewed ? '完成' : (vSpoken + '/50')) + '｜挖空 ' + (s1.hitCount || 0) + '/20｜判意 ' + (s2.hitCount || 0) + '/20｜回答 ' + (s3.hitCount || 0) + '/20｜聽寫 ' + (s4.hitCount || 0) + '/20'
@@ -182,15 +189,51 @@
     var v2 = rec.errorReasons && rec.errorReasons.listeningV2;
     if (v2) {
       if (v2.vReviewed) prog.vocab.reviewed = true;
-      prog.vocab.spokenCount = Math.max(Number(prog.vocab.spokenCount) || 0, Number(v2.vSpoken) || 0);
-      prog.step1.doneCount = Math.max(prog.step1.doneCount || 0, Number(v2.s1Done) || 0);
-      prog.step1.hitCount = Math.max(prog.step1.hitCount || 0, Number(v2.s1Hit) || 0);
-      prog.step2.doneCount = Math.max(prog.step2.doneCount || 0, Number(v2.s2Done) || 0);
+      if (Array.isArray(v2.vSpokenKeys)) {
+        if (!prog.vocab.spoken) prog.vocab.spoken = {};
+        v2.vSpokenKeys.forEach(function (k) {
+          if (k) prog.vocab.spoken[k] = true;
+        });
+      }
+      if (Array.isArray(v2.vStarred)) {
+        if (!Array.isArray(prog.vocab.starred)) prog.vocab.starred = [];
+        v2.vStarred.forEach(function (w) {
+          if (w && prog.vocab.starred.indexOf(w) === -1) prog.vocab.starred.push(w);
+        });
+      }
+      prog.vocab.spokenCount = Math.max(Number(prog.vocab.spokenCount) || 0, Number(v2.vSpoken) || 0, countVocabPassed(prog));
+      if (v2.s1Results && typeof v2.s1Results === 'object') {
+        Object.keys(v2.s1Results).forEach(function (k) {
+          if (v2.s1Results[k] || prog.step1.results[k] === undefined) prog.step1.results[k] = !!v2.s1Results[k];
+        });
+      }
+      if (v2.s2Answers && typeof v2.s2Answers === 'object') {
+        Object.keys(v2.s2Answers).forEach(function (k) {
+          if (prog.step2.answers[k] === undefined) prog.step2.answers[k] = v2.s2Answers[k];
+        });
+      }
+      if (v2.s3Answers && typeof v2.s3Answers === 'object') {
+        Object.keys(v2.s3Answers).forEach(function (k) {
+          if (prog.step3.answers[k] === undefined) prog.step3.answers[k] = v2.s3Answers[k];
+        });
+      }
+      if (v2.s4Results && typeof v2.s4Results === 'object') {
+        Object.keys(v2.s4Results).forEach(function (k) {
+          if (v2.s4Results[k] || prog.step4.results[k] === undefined) prog.step4.results[k] = !!v2.s4Results[k];
+        });
+      }
+      var s1Keys = Object.keys(prog.step1.results || {});
+      var s1HitLocal = s1Keys.filter(function (k) { return !!prog.step1.results[k]; }).length;
+      var s4Keys = Object.keys(prog.step4.results || {});
+      var s4HitLocal = s4Keys.filter(function (k) { return !!prog.step4.results[k]; }).length;
+      prog.step1.doneCount = Math.max(prog.step1.doneCount || 0, Number(v2.s1Done) || 0, s1Keys.length);
+      prog.step1.hitCount = Math.max(prog.step1.hitCount || 0, Number(v2.s1Hit) || 0, s1HitLocal);
+      prog.step2.doneCount = Math.max(prog.step2.doneCount || 0, Number(v2.s2Done) || 0, Object.keys(prog.step2.answers || {}).length);
       prog.step2.hitCount = Math.max(prog.step2.hitCount || 0, Number(v2.s2Hit) || 0);
-      prog.step3.doneCount = Math.max(prog.step3.doneCount || 0, Number(v2.s3Done) || 0);
+      prog.step3.doneCount = Math.max(prog.step3.doneCount || 0, Number(v2.s3Done) || 0, Object.keys(prog.step3.answers || {}).length);
       prog.step3.hitCount = Math.max(prog.step3.hitCount || 0, Number(v2.s3Hit) || 0);
-      prog.step4.doneCount = Math.max(prog.step4.doneCount || 0, Number(v2.s4Done) || 0);
-      prog.step4.hitCount = Math.max(prog.step4.hitCount || 0, Number(v2.s4Hit) || 0);
+      prog.step4.doneCount = Math.max(prog.step4.doneCount || 0, Number(v2.s4Done) || 0, s4Keys.length);
+      prog.step4.hitCount = Math.max(prog.step4.hitCount || 0, Number(v2.s4Hit) || 0, s4HitLocal);
     }
     if (rec.clearDone) prog.completed = true;
     saveUnitProg(missionId, prog, false);
@@ -2417,7 +2460,7 @@
               var posIdx = prog.vocab.starred.indexOf(it.w);
               if (posIdx === -1) prog.vocab.starred.push(it.w);
               else prog.vocab.starred.splice(posIdx, 1);
-              saveUnitProg(unit.id, prog, false);
+              saveUnitProg(unit.id, prog, true);
               renderAll();
             });
             wordActs.append(spW, micW, rateW, starBtn);
