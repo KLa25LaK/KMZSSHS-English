@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20270101-g1-listen-u06';
+  var DATA_VER = '20270101-g1-listen-u10';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';

@@ -1,0 +1,3097 @@
+{
+  "id": "G1-L09",
+  "num": 9,
+  "label": "第 09 回：慢旅發掘桃園楊梅中壢日常風景",
+  "enTitle": "Beyond the Airport: Discovering Local Heritage in Yangmei and Zhongli",
+  "relatedReading": "對應高一閱讀第 9 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "traveler",
+      "type": "word",
+      "pos": "n.",
+      "zh": "旅行者；旅客",
+      "colloc": "a solo traveler（獨行旅客）",
+      "ex": "Many travelers rush straight out of the airport without stopping.",
+      "exZh": "許多旅客一走出機場就急著離開，完全沒停下來看看。",
+      "audioW": "sail-listening/audio/G1-L09/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "terminal",
+      "type": "word",
+      "pos": "n.",
+      "zh": "航廈；終點站",
+      "colloc": "an airport terminal（機場航廈）",
+      "ex": "Our flight arrives at the second terminal around noon.",
+      "exZh": "我們的班機中午左右會抵達第二航廈。",
+      "audioW": "sail-listening/audio/G1-L09/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "rush",
+      "type": "word",
+      "pos": "v.",
+      "zh": "趕忙；急衝",
+      "colloc": "rush through a trip（匆匆趕行程）",
+      "ex": "Do not rush through your weekend if you want real rest.",
+      "exZh": "如果你想真正休息，週末就別把行程趕得太緊。",
+      "audioW": "sail-listening/audio/G1-L09/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "rapid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "迅速的；急促的",
+      "colloc": "a rapid train（快速列車）",
+      "ex": "The rapid train carries commuters into downtown in twenty minutes.",
+      "exZh": "這班快速列車二十分鐘內就能載通勤族進入市中心。",
+      "audioW": "sail-listening/audio/G1-L09/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "risk",
+      "type": "word",
+      "pos": "v.",
+      "zh": "冒險；有……的風險",
+      "colloc": "risk missing the charm（冒著錯過魅力的風險）",
+      "ex": "If you hurry too much, you risk missing lovely local sights.",
+      "exZh": "如果你走得太匆忙，可能會錯過迷人的在地風景。",
+      "audioW": "sail-listening/audio/G1-L09/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "charm",
+      "type": "word",
+      "pos": "n.",
+      "zh": "魅力；吸引力",
+      "colloc": "small-town charm（小鎮魅力）",
+      "ex": "Quiet back streets often hold the warmest small-town charm.",
+      "exZh": "安靜的後街往往藏著最溫暖的小鎮魅力。",
+      "audioW": "sail-listening/audio/G1-L09/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "track",
+      "type": "word",
+      "pos": "n.",
+      "zh": "軌道；鐵軌",
+      "colloc": "along the train track（沿著鐵軌旁）",
+      "ex": "Wildflowers grow neatly beside the old train tracks in Yangmei.",
+      "exZh": "楊梅的舊鐵軌旁整齊地長著許多野花。",
+      "audioW": "sail-listening/audio/G1-L09/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "unless",
+      "type": "word",
+      "pos": "conj.",
+      "zh": "除非；如果不",
+      "colloc": "unless you stop（除非你停下來）",
+      "ex": "You will never notice that tiny bakery unless you walk slowly.",
+      "exZh": "除非你放慢腳步走，否則根本不會注意到那間小麵包店。",
+      "audioW": "sail-listening/audio/G1-L09/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "journey",
+      "type": "word",
+      "pos": "n.",
+      "zh": "旅程；旅行",
+      "colloc": "a relaxing journey（輕鬆的旅程）",
+      "ex": "A good journey feels richer when you leave room for surprises.",
+      "exZh": "替驚喜留點空間時，一趟旅程會變得更豐富。",
+      "audioW": "sail-listening/audio/G1-L09/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "rare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "稀有的；難得的",
+      "colloc": "a rare chance（難得的機會）",
+      "ex": "Seeing a century-old station up close is a rare treat.",
+      "exZh": "近距離欣賞百年老車站是一種難得的享受。",
+      "audioW": "sail-listening/audio/G1-L09/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "nearby",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "附近的；鄰近的",
+      "colloc": "a nearby cafe（附近的咖啡館）",
+      "ex": "We rested at a nearby coffee shop after our long walk.",
+      "exZh": "走了好長一段路後，我們在附近的咖啡店休息。",
+      "audioW": "sail-listening/audio/G1-L09/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "downtown",
+      "type": "word",
+      "pos": "n.",
+      "zh": "市中心；鬧區",
+      "colloc": "head downtown（前往市中心）",
+      "ex": "Shops and food stalls stay lively in downtown Zhongli at night.",
+      "exZh": "夜晚的中壢市中心，商店與小吃攤依然熱鬧非凡。",
+      "audioW": "sail-listening/audio/G1-L09/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "tour",
+      "type": "word",
+      "pos": "n.",
+      "zh": "觀光；導覽行程",
+      "colloc": "a walking tour（徒步導覽）",
+      "ex": "A local volunteer led our afternoon walking tour through old streets.",
+      "exZh": "一位在地志工帶領我們參加午後老街徒步導覽。",
+      "audioW": "sail-listening/audio/G1-L09/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "railway",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鐵路；鐵道",
+      "colloc": "a railway station（鐵路車站）",
+      "ex": "The town grew busy after the railway opened decades ago.",
+      "exZh": "這座小鎮在數十年前鐵路通車後開始熱鬧起來。",
+      "audioW": "sail-listening/audio/G1-L09/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "narrow",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "狹窄的；有限的",
+      "colloc": "a narrow lane（狹窄的巷道）",
+      "ex": "Sunlight slips gently into the narrow lane behind the market.",
+      "exZh": "陽光輕柔地灑進市場後方狹窄的巷道裡。",
+      "audioW": "sail-listening/audio/G1-L09/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "alley",
+      "type": "word",
+      "pos": "n.",
+      "zh": "小巷；巷弄",
+      "colloc": "a quiet alley（安靜的小巷）",
+      "ex": "Every quiet alley near the station tells an old family story.",
+      "exZh": "車站附近的每條安靜小巷都訴說著老一輩的故事。",
+      "audioW": "sail-listening/audio/G1-L09/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "brick",
+      "type": "word",
+      "pos": "n.",
+      "zh": "磚；磚塊",
+      "colloc": "a red brick wall（紅磚牆）",
+      "ex": "Soft moss covers the bottom of the old red brick wall.",
+      "exZh": "古老紅磚牆的底部長著一層柔軟的青苔。",
+      "audioW": "sail-listening/audio/G1-L09/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "warehouse",
+      "type": "word",
+      "pos": "n.",
+      "zh": "倉庫；貨倉",
+      "colloc": "an old grain warehouse（舊穀倉）",
+      "ex": "Artists turned the empty brick warehouse into a bright gallery.",
+      "exZh": "藝術家把空置的紅磚倉庫改造成明亮的藝廊。",
+      "audioW": "sail-listening/audio/G1-L09/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "skilled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟練的；技術純熟的",
+      "colloc": "a skilled baker（手藝純熟的烘焙師）",
+      "ex": "Skilled bakers shape each mooncake carefully by hand every morning.",
+      "exZh": "手藝純熟的師傅每天早晨都用心手工捏製每顆月餅。",
+      "audioW": "sail-listening/audio/G1-L09/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "traditional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "傳統的",
+      "colloc": "traditional snacks（傳統點心）",
+      "ex": "My grandmother still buys traditional snacks from the same old shop.",
+      "exZh": "我奶奶至今仍在同一家老店買傳統點心。",
+      "audioW": "sail-listening/audio/G1-L09/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "pastry",
+      "type": "word",
+      "pos": "n.",
+      "zh": "糕點；酥皮點心",
+      "colloc": "a warm pastry（剛出爐的糕點）",
+      "ex": "The sweet smell of warm pastry drifted across the quiet street.",
+      "exZh": "剛出爐糕點的甜香飄過了整條安靜的街道。",
+      "audioW": "sail-listening/audio/G1-L09/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "occasion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "場合；特殊時刻",
+      "colloc": "a special occasion（特別的場合）",
+      "ex": "Families share boxes of handmade cakes on every festive occasion.",
+      "exZh": "每逢喜慶場合，家家戶戶都會分享手工糕餅禮盒。",
+      "audioW": "sail-listening/audio/G1-L09/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "wooden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "木造的；木製的",
+      "colloc": "a wooden house（木造老屋）",
+      "ex": "Sunlight warms the polished floor inside the old wooden house.",
+      "exZh": "陽光溫暖了那棟木造老屋裡擦得發亮的地板。",
+      "audioW": "sail-listening/audio/G1-L09/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "founder",
+      "type": "word",
+      "pos": "n.",
+      "zh": "創辦人；創始人",
+      "colloc": "the shop founder（店鋪創辦人）",
+      "ex": "Old photos show the founder baking over fifty years ago.",
+      "exZh": "老照片記錄了創辦人五十多年前烘焙的模樣。",
+      "audioW": "sail-listening/audio/G1-L09/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "village",
+      "type": "word",
+      "pos": "n.",
+      "zh": "村莊；聚落",
+      "colloc": "a historic village（歷史聚落）",
+      "ex": "Colorful murals now brighten the lanes of the historic village.",
+      "exZh": "繽紛的壁畫如今點亮了這個歷史聚落的巷弄。",
+      "audioW": "sail-listening/audio/G1-L09/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "mood",
+      "type": "word",
+      "pos": "n.",
+      "zh": "心情；氛圍",
+      "colloc": "a peaceful mood（平和的氛圍）",
+      "ex": "Soft music set a calm mood inside the tiny tea house.",
+      "exZh": "輕柔的音樂為這間小茶館營造出平靜的氛圍。",
+      "audioW": "sail-listening/audio/G1-L09/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "highlight",
+      "type": "word",
+      "pos": "n.",
+      "zh": "亮點；最精彩的部分",
+      "colloc": "the highlight of the trip（旅程的最大亮點）",
+      "ex": "Visiting the local night market was the highlight of our day.",
+      "exZh": "逛在地夜市是我們這一天行程的最大亮點。",
+      "audioW": "sail-listening/audio/G1-L09/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "aquarium",
+      "type": "word",
+      "pos": "n.",
+      "zh": "水族館",
+      "colloc": "a modern aquarium（現代化水族館）",
+      "ex": "Families love spending rainy afternoons inside the modern aquarium.",
+      "exZh": "許多家庭喜歡在下雨的午後待在現代化水族館裡。",
+      "audioW": "sail-listening/audio/G1-L09/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "observe",
+      "type": "word",
+      "pos": "v.",
+      "zh": "觀察；細看",
+      "colloc": "observe sea life（觀察海洋生物）",
+      "ex": "Children pressed near the glass to observe the playful penguins.",
+      "exZh": "孩子們貼近玻璃，仔細觀察活潑愛玩的企鵝。",
+      "audioW": "sail-listening/audio/G1-L09/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "swirl",
+      "type": "word",
+      "pos": "v.",
+      "zh": "旋轉；打轉",
+      "colloc": "swirl in a circle（繞圈旋轉）",
+      "ex": "Thousands of silver fish swirled together inside the giant tank.",
+      "exZh": "成千上萬條銀色小魚在巨型水槽裡一起旋轉游動。",
+      "audioW": "sail-listening/audio/G1-L09/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "magical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "神奇的；迷人的",
+      "colloc": "a magical moment（神奇的時刻）",
+      "ex": "Glowing jellyfish drifting through dark blue water looked truly magical.",
+      "exZh": "發光水母在深藍水中漂浮的畫面看起來真的很神奇。",
+      "audioW": "sail-listening/audio/G1-L09/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "scene",
+      "type": "word",
+      "pos": "n.",
+      "zh": "景象；場景",
+      "colloc": "a peaceful street scene（寧靜的街景）",
+      "ex": "I stopped to photograph the peaceful evening scene near the canal.",
+      "exZh": "我停下腳步，拍下運河旁寧靜的傍晚景象。",
+      "audioW": "sail-listening/audio/G1-L09/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "breathe",
+      "type": "word",
+      "pos": "v.",
+      "zh": "呼吸；感受",
+      "colloc": "breathe fresh air（呼吸新鮮空氣）",
+      "ex": "Step outside the busy station and breathe the cool morning air.",
+      "exZh": "走出繁忙的車站，深呼吸一口涼爽的晨間空氣吧。",
+      "audioW": "sail-listening/audio/G1-L09/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "ordinary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "平凡的；日常的",
+      "colloc": "ordinary daily life（平凡的日常生活）",
+      "ex": "Slow travel helps us find beauty in ordinary daily life.",
+      "exZh": "慢旅能幫助我們在平凡的日常生活中發現美。",
+      "audioW": "sail-listening/audio/G1-L09/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "measure",
+      "type": "word",
+      "pos": "v.",
+      "zh": "衡量；測量",
+      "colloc": "measure a trip（衡量一趟旅程）",
+      "ex": "Never measure a great trip by how many spots you check.",
+      "exZh": "別只用打卡景點的數量來衡量一趟棒透的旅程。",
+      "audioW": "sail-listening/audio/G1-L09/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "right away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "立刻；馬上",
+      "colloc": "leave right away（立刻離開）",
+      "ex": "Most tourists catch a train to Taipei right away after landing.",
+      "exZh": "多數觀光客一降落就立刻搭車前往台北。",
+      "audioW": "sail-listening/audio/G1-L09/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "make one's way",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "緩步前往；前進",
+      "colloc": "make one's way to（緩步前往……）",
+      "ex": "We made our way along the brick alley toward the market.",
+      "exZh": "我們沿著紅磚小巷緩步走向市場。",
+      "audioW": "sail-listening/audio/G1-L09/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "be home to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "是……的所在地；棲息著……",
+      "colloc": "be home to old shops（擁有許多老店）",
+      "ex": "Yangmei is home to quiet tea hills and historic train stations.",
+      "exZh": "楊梅擁有寧靜的茶園山丘與深具歷史的火車站。",
+      "audioW": "sail-listening/audio/G1-L09/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "in one's honor",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "為了紀念某人；向某人致敬",
+      "colloc": "named in one's honor（以某人之名紀念）",
+      "ex": "The small cultural hall was restored in the local writer's honor.",
+      "exZh": "這座小文化館是為了紀念這位在地作家而修復的。",
+      "audioW": "sail-listening/audio/G1-L09/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "up close",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "近距離地",
+      "colloc": "see animals up close（近距離看動物）",
+      "ex": "Visitors can watch graceful sea creatures swim up close here.",
+      "exZh": "遊客可以在這裡近距離觀賞優雅的海洋生物游動。",
+      "audioW": "sail-listening/audio/G1-L09/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "slow down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "放慢腳步；減速",
+      "colloc": "slow down and enjoy（放慢腳步享受）",
+      "ex": "Take a deep breath and slow down on your day off.",
+      "exZh": "休假時深吸一口氣，放慢腳步好好生活吧。",
+      "audioW": "sail-listening/audio/G1-L09/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "off the beaten path",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "遠離熱門景點；冷門秘境的",
+      "colloc": "a town off the beaten path（冷門秘境小鎮）",
+      "ex": "I prefer exploring small towns off the beaten path on weekends.",
+      "exZh": "我週末更喜歡探索遠離觀光人潮的冷門小鎮。",
+      "audioW": "sail-listening/audio/G1-L09/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take a stroll",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "散步；悠閒漫步",
+      "colloc": "take a stroll through（悠閒漫步穿過）",
+      "ex": "Let us take a stroll down the shaded street after lunch.",
+      "exZh": "午餐後我們沿著樹蔭街道悠閒散步吧。",
+      "audioW": "sail-listening/audio/G1-L09/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "miss out on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "錯過（好機會或體驗）",
+      "colloc": "miss out on local food（錯過在地美食）",
+      "ex": "Leave too quickly and you will miss out on amazing snacks.",
+      "exZh": "走得太急的話，你就會錯過超讚的在地小吃。",
+      "audioW": "sail-listening/audio/G1-L09/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "step back in time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "彷彿穿越回過去",
+      "colloc": "step back in time（彷彿回到過去）",
+      "ex": "Entering that wooden tea shop felt like stepping back in time.",
+      "exZh": "走進這間木造茶行讓人彷彿穿越回到過去。",
+      "audioW": "sail-listening/audio/G1-L09/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "hidden gem",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "隱藏版秘境；低調好去處",
+      "colloc": "a local hidden gem（在地隱藏秘境）",
+      "ex": "That noodle stall behind the station is a true hidden gem.",
+      "exZh": "車站後方那間麵攤真是個道地的隱藏版好去處。",
+      "audioW": "sail-listening/audio/G1-L09/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "pass through",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "路過；經過",
+      "colloc": "just pass through（只是路過）",
+      "ex": "Many people only pass through Taoyuan on their way somewhere else.",
+      "exZh": "許多人只是在前往別處的路上順道經過桃園。",
+      "audioW": "sail-listening/audio/G1-L09/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "soak up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "盡情感受；沉浸在",
+      "colloc": "soak up the atmosphere（沉浸在氛圍中）",
+      "ex": "We sat in the courtyard to soak up the warm sunshine.",
+      "exZh": "我們坐在庭院裡，盡情感受溫暖的陽光。",
+      "audioW": "sail-listening/audio/G1-L09/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "on foot",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "步行；徒步",
+      "colloc": "explore a town on foot（徒步探索小鎮）",
+      "ex": "The best way to discover Zhongli's old quarters is on foot.",
+      "exZh": "探索中壢舊城區最好的方式就是徒步慢走。",
+      "audioW": "sail-listening/audio/G1-L09/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "in a hurry",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "匆忙地；趕時間",
+      "colloc": "always in a hurry（總是匆匆忙忙）",
+      "ex": "When traveling in a hurry, every city starts looking the same.",
+      "exZh": "匆匆忙忙旅行時，每座城市看起來都會大同小異。",
+      "audioW": "sail-listening/audio/G1-L09/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L09/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Many travelers leave the airport terminal and rush into the rapid train right away.",
+      "zh": "許多旅客離開機場航廈後，就立刻衝進快速列車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c01.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "travelers"
+        },
+        " leave the airport ",
+        {
+          "blank": "terminal"
+        },
+        " and ",
+        {
+          "blank": "rush"
+        },
+        " into the ",
+        {
+          "blank": "rapid"
+        },
+        " train ",
+        {
+          "blank": "right"
+        },
+        " away."
+      ],
+      "choices": [
+        "rabbit",
+        "rush",
+        "travels",
+        "rapid",
+        "terminal",
+        "brushed",
+        "travelers",
+        "right",
+        "term"
+      ],
+      "phraseNote": "right away（立刻；馬上）：口語中常放在句尾，強調毫不耽擱。",
+      "tip": "注意 travelers 的複數 -s 與 rush 接 into 時的連音，rapid 與 rabbit 韻尾不同要聽清。"
+    },
+    {
+      "id": "c02",
+      "text": "When you pass through a town in a hurry, you risk missing its local charm.",
+      "zh": "當你匆匆經過一座小鎮時，可能會冒著錯過它在地魅力的風險。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c02.mp3",
+      "tokens": [
+        "When you ",
+        {
+          "blank": "pass"
+        },
+        " through a town in a ",
+        {
+          "blank": "hurry"
+        },
+        ", you ",
+        {
+          "blank": "risk"
+        },
+        " missing its ",
+        {
+          "blank": "local"
+        },
+        " ",
+        {
+          "blank": "charm"
+        },
+        "."
+      ],
+      "choices": [
+        "wrist",
+        "past",
+        "risk",
+        "hurry",
+        "chart",
+        "pass",
+        "local",
+        "curry",
+        "charm"
+      ],
+      "phraseNote": "in a hurry（匆忙地）與 risk + V-ing（冒著……的風險）是旅行情境高頻搭配。",
+      "tip": "pass 與 past 在連音中很像，但後方接 through 且為動詞原形，可由語法判斷。"
+    },
+    {
+      "id": "c03",
+      "text": "Unless you slow down near the railway, you will miss that rare wooden station.",
+      "zh": "除非你在鐵路附近放慢腳步，否則你會錯過那座難得的木造車站。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c03.mp3",
+      "tokens": [
+        {
+          "blank": "Unless"
+        },
+        " you slow ",
+        {
+          "blank": "down"
+        },
+        " near the ",
+        {
+          "blank": "railway"
+        },
+        ", you will miss that ",
+        {
+          "blank": "rare"
+        },
+        " wooden ",
+        {
+          "blank": "station"
+        },
+        "."
+      ],
+      "choices": [
+        "done",
+        "less",
+        "stay",
+        "station",
+        "real",
+        "rare",
+        "railway",
+        "down",
+        "Unless"
+      ],
+      "phraseNote": "unless（除非）本身含否定意義，相當於 if ... not，常接在句首引導條件。",
+      "tip": "unless 重音在第二音節 -less，slow down 的 w 與 d 之間滑音自然要連貫聽。"
+    },
+    {
+      "id": "c04",
+      "text": "We made our way through a narrow brick alley to reach the nearby bakery.",
+      "zh": "我們穿過一條狹窄的紅磚小巷，緩步前往附近的烘焙坊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c04.mp3",
+      "tokens": [
+        "We ",
+        {
+          "blank": "made"
+        },
+        " our ",
+        {
+          "blank": "way"
+        },
+        " through a ",
+        {
+          "blank": "narrow"
+        },
+        " brick ",
+        {
+          "blank": "alley"
+        },
+        " to reach the ",
+        {
+          "blank": "nearby"
+        },
+        " bakery."
+      ],
+      "choices": [
+        "narrow",
+        "valley",
+        "way",
+        "alley",
+        "made",
+        "wait",
+        "nearly",
+        "arrow",
+        "nearby"
+      ],
+      "phraseNote": "make one's way（緩步前往；前進）：比單純說 go 更有「穿梭、慢慢走去」的畫面感。",
+      "tip": "narrow 與 arrow、alley 與 valley 讀音相近，聽首音 n- 與有無 v- 是關鍵。"
+    },
+    {
+      "id": "c05",
+      "text": "That old warehouse beside the tracks now hosts a weekend market full of traditional pastries.",
+      "zh": "鐵軌旁那座舊倉庫現在舉辦週末市集，擺滿了傳統糕點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c05.mp3",
+      "tokens": [
+        "That old ",
+        {
+          "blank": "warehouse"
+        },
+        " beside the ",
+        {
+          "blank": "tracks"
+        },
+        " now hosts a ",
+        {
+          "blank": "weekend"
+        },
+        " market full of ",
+        {
+          "blank": "traditional"
+        },
+        " ",
+        {
+          "blank": "pastries"
+        },
+        "."
+      ],
+      "choices": [
+        "weekend",
+        "tracks",
+        "past",
+        "warehouse",
+        "traditional",
+        "pastries",
+        "trucks",
+        "tradition",
+        "house"
+      ],
+      "phraseNote": "brick warehouse（紅磚倉庫）與 traditional pastries（傳統糕點）常出現在老街介紹中。",
+      "tip": "tracks 與 trucks 母音差異大，pastries 複數結尾的 -ies 要聽出輕微的 /z/ 音。"
+    },
+    {
+      "id": "c06",
+      "text": "A skilled baker shared warm cakes with guests on every special family occasion.",
+      "zh": "一位手藝純熟的烘焙師在每個特別的家庭場合都會與賓客分享熱騰騰的糕點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c06.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "skilled"
+        },
+        " baker ",
+        {
+          "blank": "shared"
+        },
+        " warm cakes with ",
+        {
+          "blank": "guests"
+        },
+        " on every ",
+        {
+          "blank": "special"
+        },
+        " family ",
+        {
+          "blank": "occasion"
+        },
+        "."
+      ],
+      "choices": [
+        "shaped",
+        "special",
+        "shared",
+        "killed",
+        "vacation",
+        "guests",
+        "location",
+        "occasion",
+        "skilled"
+      ],
+      "phraseNote": "on a special occasion（在特別的場合）：介系詞固定搭配 on。",
+      "tip": "occasion 的重音在第二音節，別和 location（地點）或 vacation（假期）搞混。"
+    },
+    {
+      "id": "c07",
+      "text": "Our walking tour started at a historic village that is home to friendly artists.",
+      "zh": "我們的徒步導覽從一座歷史聚落出發，那裡住著許多親切的藝術家。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c07.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "walking"
+        },
+        " tour ",
+        {
+          "blank": "started"
+        },
+        " at a ",
+        {
+          "blank": "historic"
+        },
+        " village that is ",
+        {
+          "blank": "home"
+        },
+        " to friendly ",
+        {
+          "blank": "artists"
+        },
+        "."
+      ],
+      "choices": [
+        "art",
+        "artists",
+        "house",
+        "home",
+        "working",
+        "historic",
+        "started",
+        "walking",
+        "history"
+      ],
+      "phraseNote": "be home to ...（是……的所在地；聚居著……）是介紹地方特色必考片語。",
+      "tip": "walking 與 working 母音容易聽錯，搭配 tour（導覽）就能鎖定 walking。"
+    },
+    {
+      "id": "c08",
+      "text": "The founder built this wooden tea shop to preserve the peaceful mood of ordinary life.",
+      "zh": "創辦人建造了這間木造茶行，藉此保存日常生活的平和氛圍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c08.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "founder"
+        },
+        " built this ",
+        {
+          "blank": "wooden"
+        },
+        " tea shop to ",
+        {
+          "blank": "preserve"
+        },
+        " the peaceful ",
+        {
+          "blank": "mood"
+        },
+        " of ",
+        {
+          "blank": "ordinary"
+        },
+        " life."
+      ],
+      "choices": [
+        "found",
+        "food",
+        "mood",
+        "ordinary",
+        "preserve",
+        "order",
+        "wooden",
+        "wood",
+        "founder"
+      ],
+      "phraseNote": "preserve the mood（保存氛圍）搭配 ordinary life（平凡日常）展現慢旅精神。",
+      "tip": "mood 與 food 押韻，注意字首的鼻音 /m/，wooden 尾音的 -en 讀得很輕。"
+    },
+    {
+      "id": "c09",
+      "text": "This small hall was opened in honor of a writer who loved his hometown.",
+      "zh": "這座小展館是為了紀念一位熱愛家鄉的作家而開幕的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c09.mp3",
+      "tokens": [
+        "This ",
+        {
+          "blank": "small"
+        },
+        " hall was ",
+        {
+          "blank": "opened"
+        },
+        " in ",
+        {
+          "blank": "honor"
+        },
+        " of a writer who ",
+        {
+          "blank": "loved"
+        },
+        " his ",
+        {
+          "blank": "hometown"
+        },
+        "."
+      ],
+      "choices": [
+        "opening",
+        "hometown",
+        "honor",
+        "small",
+        "lived",
+        "opened",
+        "owner",
+        "hour",
+        "loved"
+      ],
+      "phraseNote": "in honor of / in one's honor（為了紀念某人）：honor 的字首 h 不發音！",
+      "tip": "honor 讀音近似 on-er，常和 owner（擁有者）混淆，要聽清楚第一個母音。"
+    },
+    {
+      "id": "c10",
+      "text": "For many families, watching playful penguins up close became the highlight of the aquarium.",
+      "zh": "對許多家庭而言，近距離看愛玩的企鵝成了水族館之行的最大亮點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c10.mp3",
+      "tokens": [
+        "For ",
+        {
+          "blank": "many"
+        },
+        " families, watching ",
+        {
+          "blank": "playful"
+        },
+        " penguins up ",
+        {
+          "blank": "close"
+        },
+        " became the ",
+        {
+          "blank": "highlight"
+        },
+        " of the ",
+        {
+          "blank": "aquarium"
+        },
+        "."
+      ],
+      "choices": [
+        "highlight",
+        "light",
+        "many",
+        "clothes",
+        "close",
+        "closed",
+        "aquarium",
+        "playful",
+        "high"
+      ],
+      "phraseNote": "up close（近距離地）與 the highlight of（……的最大亮點）非常適合描述遊記。",
+      "tip": "up close 的 close 尾音是清音 /s/，與動詞 close（關閉，/z/）不同。"
+    },
+    {
+      "id": "c11",
+      "text": "We stood quietly to observe silver fish swirl across the bright glass tank.",
+      "zh": "我們安靜地站著，觀察銀色魚群在明亮的玻璃水槽中旋轉游動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c11.mp3",
+      "tokens": [
+        "We ",
+        {
+          "blank": "stood"
+        },
+        " quietly to ",
+        {
+          "blank": "observe"
+        },
+        " silver fish ",
+        {
+          "blank": "swirl"
+        },
+        " across the ",
+        {
+          "blank": "bright"
+        },
+        " glass ",
+        {
+          "blank": "tank"
+        },
+        "."
+      ],
+      "choices": [
+        "thank",
+        "stood",
+        "swirl",
+        "tank",
+        "observe",
+        "bright",
+        "deserve",
+        "world",
+        "swirls"
+      ],
+      "phraseNote": "observe + 受詞 + 原形動詞（觀察某物做某事）：swirl 在這裡用原形表完整動作。",
+      "tip": "observe 重音在第二音節，別和 deserve（值得）混淆；tank 與 thank 差在字首氣音。"
+    },
+    {
+      "id": "c12",
+      "text": "Soft blue light turned the floating jellyfish into a truly magical evening scene.",
+      "zh": "柔和的藍光把漂浮的水母化作一幅真正神奇的夜晚景象。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c12.mp3",
+      "tokens": [
+        "Soft ",
+        {
+          "blank": "blue"
+        },
+        " light turned the ",
+        {
+          "blank": "floating"
+        },
+        " jellyfish into a ",
+        {
+          "blank": "truly"
+        },
+        " ",
+        {
+          "blank": "magical"
+        },
+        " evening ",
+        {
+          "blank": "scene"
+        },
+        "."
+      ],
+      "choices": [
+        "blue",
+        "seen",
+        "truly",
+        "magic",
+        "magical",
+        "screen",
+        "floating",
+        "scene",
+        "blow"
+      ],
+      "phraseNote": "magical scene（神奇的景象）常用來形容令人驚豔的視覺畫面。",
+      "tip": "scene 與 seen 同音，但在不定冠詞 a 與形容詞 magical 之後必定是名詞 scene。"
+    },
+    {
+      "id": "c13",
+      "text": "If you explore downtown on foot, you will quickly find a hidden noodle gem.",
+      "zh": "如果你徒步探索市中心，很快就會發現一家隱藏版的麵食好去處。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c13.mp3",
+      "tokens": [
+        "If you ",
+        {
+          "blank": "explore"
+        },
+        " downtown ",
+        {
+          "blank": "on"
+        },
+        " foot, you will ",
+        {
+          "blank": "quickly"
+        },
+        " find a ",
+        {
+          "blank": "hidden"
+        },
+        " noodle ",
+        {
+          "blank": "gem"
+        },
+        "."
+      ],
+      "choices": [
+        "gym",
+        "jam",
+        "hide",
+        "quickly",
+        "gem",
+        "by",
+        "hidden",
+        "explore",
+        "on"
+      ],
+      "phraseNote": "on foot（步行）與 hidden gem（隱藏版秘境／好去處）是旅遊英文超實用片語。",
+      "tip": "gem（珍寶）與 gym（健身房）、jam（果醬）發音接近，聽出短母音 /ɛ/。"
+    },
+    {
+      "id": "c14",
+      "text": "Take a leisurely stroll after lunch and soak up the warm afternoon sunshine.",
+      "zh": "午餐後悠閒散個步，盡情感受溫暖的午後陽光吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c14.mp3",
+      "tokens": [
+        "Take a ",
+        {
+          "blank": "leisurely"
+        },
+        " stroll after ",
+        {
+          "blank": "lunch"
+        },
+        " and ",
+        {
+          "blank": "soak"
+        },
+        " up the warm ",
+        {
+          "blank": "afternoon"
+        },
+        " ",
+        {
+          "blank": "sunshine"
+        },
+        "."
+      ],
+      "choices": [
+        "soak",
+        "stole",
+        "afternoon",
+        "lunch",
+        "lunchtime",
+        "soap",
+        "shock",
+        "sunshine",
+        "leisurely"
+      ],
+      "phraseNote": "take a stroll（散步）與 soak up（盡情感受、吸收）一起用，語氣特別放鬆。",
+      "tip": "soak up 會連讀成 so-kup，別誤聽成 soap（肥皂）或 shock（震驚）。"
+    },
+    {
+      "id": "c15",
+      "text": "Stepping inside the old courtyard felt like stepping back in time by fifty years.",
+      "zh": "走進那座老庭院，感覺就像穿越回到五十年前的時光。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c15.mp3",
+      "tokens": [
+        "Stepping ",
+        {
+          "blank": "inside"
+        },
+        " the old ",
+        {
+          "blank": "courtyard"
+        },
+        " felt like ",
+        {
+          "blank": "stepping"
+        },
+        " back in ",
+        {
+          "blank": "time"
+        },
+        " by ",
+        {
+          "blank": "fifty"
+        },
+        " years."
+      ],
+      "choices": [
+        "times",
+        "side",
+        "courtyard",
+        "inside",
+        "time",
+        "fifteen",
+        "stopping",
+        "fifty",
+        "stepping"
+      ],
+      "phraseNote": "step back in time（彷彿穿越回過去）：形容老建築保存完好、充滿懷舊感。",
+      "tip": "fifty（五十）重音在第一音節，與 fifteen（十五）重音不同，務必聽清楚。"
+    },
+    {
+      "id": "c16",
+      "text": "Do not measure your journey only by the number of famous spots you visit.",
+      "zh": "別只用造訪知名景點的數量來衡量你的旅程。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c16.mp3",
+      "tokens": [
+        "Do not ",
+        {
+          "blank": "measure"
+        },
+        " your ",
+        {
+          "blank": "journey"
+        },
+        " only by the ",
+        {
+          "blank": "number"
+        },
+        " of ",
+        {
+          "blank": "famous"
+        },
+        " spots you ",
+        {
+          "blank": "visit"
+        },
+        "."
+      ],
+      "choices": [
+        "visited",
+        "member",
+        "measure",
+        "number",
+        "treasure",
+        "journal",
+        "visit",
+        "journey",
+        "famous"
+      ],
+      "phraseNote": "measure A by B（以 B 來衡量 A）：點出慢旅重質不重量的核心態度。",
+      "tip": "measure 與 treasure 押韻，journey 與 journal 字尾不同，聽出 -ney 與 -nal 的差別。"
+    },
+    {
+      "id": "c17",
+      "text": "When we pause to breathe the cool country air, our busy minds finally relax.",
+      "zh": "當我們停下來呼吸涼爽的鄉間空氣時，忙碌的思緒終於放鬆下來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c17.mp3",
+      "tokens": [
+        "When we ",
+        {
+          "blank": "pause"
+        },
+        " to ",
+        {
+          "blank": "breathe"
+        },
+        " the cool ",
+        {
+          "blank": "country"
+        },
+        " air, our busy ",
+        {
+          "blank": "minds"
+        },
+        " finally ",
+        {
+          "blank": "relax"
+        },
+        "."
+      ],
+      "choices": [
+        "breath",
+        "country",
+        "relaxed",
+        "minds",
+        "relax",
+        "paws",
+        "pause",
+        "breathe",
+        "mind"
+      ],
+      "phraseNote": "pause to breathe（停下來呼吸）：動詞 breathe 尾音是 /ð/，與名詞 breath（/θ/）不同。",
+      "tip": "breathe 母音為長音 /iː/，與短母音名詞 breath 差很多，聽力很常考這組！"
+    },
+    {
+      "id": "c18",
+      "text": "Travelers who stay an extra day rarely miss out on warm local friendships.",
+      "zh": "多留一天的旅客很少會錯過溫暖的在地情誼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c18.mp3",
+      "tokens": [
+        "Travelers who ",
+        {
+          "blank": "stay"
+        },
+        " an extra ",
+        {
+          "blank": "day"
+        },
+        " rarely ",
+        {
+          "blank": "miss"
+        },
+        " out on ",
+        {
+          "blank": "warm"
+        },
+        " local ",
+        {
+          "blank": "friendships"
+        },
+        "."
+      ],
+      "choices": [
+        "missed",
+        "mist",
+        "friendships",
+        "warm",
+        "stay",
+        "miss",
+        "friends",
+        "day",
+        "worm"
+      ],
+      "phraseNote": "miss out on（錯過好體驗）：加上 rarely（很少）形成雙重肯定感，表示「通常都能收穫」。",
+      "tip": "warm（溫暖）與 worm（蟲）母音差很大，miss out on 三個字會緊密連音。"
+    },
+    {
+      "id": "c19",
+      "text": "I prefer quiet towns off the beaten path over crowded city shopping malls.",
+      "zh": "相較於擁擠的城市購物商場，我更喜歡遠離觀光人潮的寧靜小鎮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/c19.mp3",
+      "tokens": [
+        "I ",
+        {
+          "blank": "prefer"
+        },
+        " quiet towns ",
+        {
+          "blank": "off"
+        },
+        " the beaten ",
+        {
+          "blank": "path"
+        },
+        " over ",
+        {
+          "blank": "crowded"
+        },
+        " city shopping ",
+        {
+          "blank": "malls"
+        },
+        "."
+      ],
+      "choices": [
+        "crowded",
+        "pass",
+        "prefer",
+        "bath",
+        "crowd",
+        "off",
+        "path",
+        "malls",
+        "mail"
+      ],
+      "phraseNote": "off the beaten path（遠離熱門景點；冷門秘境）搭配 prefer A over B（比起 B 更喜歡 A）。",
+      "tip": "path 的尾音是咬舌 /θ/，常被誤聽成 bath 或 pass，搭配 beaten 就能瞬間辨認。"
+    },
+    {
+      "id": "c20",
+      "text": "Every simple meal shared with smiling shop owners turns an ordinary trip into gold.",
+      "zh": "和面帶微笑的店家共享的每一頓簡單餐點，都能把平凡的旅行化為珍貴回憶。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/c20.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "simple"
+        },
+        " meal shared ",
+        {
+          "blank": "with"
+        },
+        " smiling shop ",
+        {
+          "blank": "owners"
+        },
+        " turns an ",
+        {
+          "blank": "ordinary"
+        },
+        " trip into ",
+        {
+          "blank": "gold"
+        },
+        "."
+      ],
+      "choices": [
+        "ordinary",
+        "gold",
+        "simple",
+        "cold",
+        "owners",
+        "with",
+        "share",
+        "order",
+        "honors"
+      ],
+      "phraseNote": "turn A into B（把 A 轉化成 B）：這裡用 gold 比喻珍貴難忘的回憶。",
+      "tip": "owners 與 honors 聽起來很像，留意前方的 shop 就能判斷是「店主」owners。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "right away",
+      "sentence": "Most visitors leave the airport terminal right away and never notice the charming towns next door.",
+      "sentenceZh": "多數訪客一離開機場航廈就立刻動身，從沒注意到近在咫尺的迷人小鎮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m01.mp3",
+      "prompt": "聽完這句話，說話者對多數旅客離開機場的做法抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為旅客立刻搭車前往大城市能節省最多旅費"
+        },
+        {
+          "key": "B",
+          "text": "覺得大家太快離開而忽略了周邊很有魅力的小鎮"
+        },
+        {
+          "key": "C",
+          "text": "認為機場附近的城鎮交通不便，較不適合停留"
+        },
+        {
+          "key": "D",
+          "text": "主張旅客應該先在航廈內購物再決定行程"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "聽到 never notice the charming towns next door，可知說話者替大家錯過周邊小鎮感到可惜。",
+      "phraseNote": "right away（立刻；馬上）",
+      "tip": "留意 never notice 的否定語氣，這正是說話者表達惋惜的核心線索。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "risk",
+      "sentence": "If you race through Yangmei in just one hour, you risk missing the warmest stories behind its old shops.",
+      "sentenceZh": "如果你只花一小時匆匆逛完楊梅，可能會錯過老店背後最溫暖的故事。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m02.mp3",
+      "prompt": "這句話主要想向聽眾傳達什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "造訪楊梅時應多留點時間，細細體會老店的故事"
+        },
+        {
+          "key": "B",
+          "text": "一小時的行程安排剛好能逛完楊梅所有老店"
+        },
+        {
+          "key": "C",
+          "text": "楊梅的老店因為治安考量，較不建議久留"
+        },
+        {
+          "key": "D",
+          "text": "行前應先上網查好老店清單以縮短停留時間"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "risk missing...（冒著錯過的風險）用來婉轉勸告聽眾不要走馬看花。",
+      "phraseNote": "risk + V-ing（冒著……的風險）",
+      "tip": "race through 意思是「飛快趕過」，與後面的 risk missing 呼應出反對趕行程的立場。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "unless",
+      "sentence": "You won't spot the quiet brick tea house unless you turn off the main road into the narrow alley.",
+      "sentenceZh": "除非你離開大馬路轉進那條窄巷，否則不會發現那間安靜的紅磚茶屋。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m03.mp3",
+      "prompt": "根據說話者的說法，想找到那間紅磚茶屋必須怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "沿著大馬路直走就能看到醒目的招牌"
+        },
+        {
+          "key": "B",
+          "text": "必須先預約導覽團才有辦法進入茶屋"
+        },
+        {
+          "key": "C",
+          "text": "要等傍晚點燈後才能從路口看見它"
+        },
+        {
+          "key": "D",
+          "text": "得離開主要幹道並拐進狹窄的巷弄裡"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "unless 引導必要條件，turn off the main road into the narrow alley 直接指出尋找方式。",
+      "phraseNote": "unless（除非）；turn off（轉離某條路）",
+      "tip": "聽到否定句 won't ... unless 時，把 unless 想成「只有……才會」，句意就不會轉反。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "off the beaten path",
+      "sentence": "Rather than lining up at famous spots, I love wandering through neighborhoods off the beaten path.",
+      "sentenceZh": "比起在知名景點排隊，我更喜歡在遠離觀光人潮的街區漫步。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m04.mp3",
+      "prompt": "這句話顯示說話者偏好哪一種旅遊方式？",
+      "options": [
+        {
+          "key": "A",
+          "text": "喜歡清晨提早到熱門地標搶先拍照"
+        },
+        {
+          "key": "B",
+          "text": "偏好跟著大型旅遊團走訪經典路線"
+        },
+        {
+          "key": "C",
+          "text": "更喜歡探索少人打擾的冷門在地街區"
+        },
+        {
+          "key": "D",
+          "text": "覺得知名景點與冷門街區其實大同小異"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Rather than... I love... 清楚表達取捨偏好，off the beaten path 指冷門秘境。",
+      "phraseNote": "off the beaten path（遠離熱門景點；冷門秘境的）",
+      "tip": "rather than（與其……不如……）後面的選項是被排除的，別選反了！"
+    },
+    {
+      "id": "m05",
+      "targetWord": "warehouse",
+      "sentence": "Instead of tearing down the empty brick warehouse, the town turned it into a lively space for local artists.",
+      "sentenceZh": "這座城鎮沒有拆除空置的紅磚倉庫，而是將它改造成在地藝術家熱鬧的創作空間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m05.mp3",
+      "prompt": "說話者對這座城鎮處理舊倉庫的方式抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "肯定城鎮保留老建築並賦予它新活力的做法"
+        },
+        {
+          "key": "B",
+          "text": "批評改建工程花費過高且缺乏實用價值"
+        },
+        {
+          "key": "C",
+          "text": "惋惜舊倉庫已被拆除而無法看到原本風貌"
+        },
+        {
+          "key": "D",
+          "text": "擔心藝術空間會讓周邊變得過於冷清"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Instead of tearing down... turned it into a lively space 充滿正向肯定語氣。",
+      "phraseNote": "tear down（拆除）；turn A into B（把 A 改造成 B）",
+      "tip": "注意 instead of（沒有……反而……），真正發生的動作在逗號後方。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "skilled",
+      "sentence": "Even though machines work much faster, this bakery still relies on skilled hands to shape every pastry.",
+      "sentenceZh": "儘管機器運作快得多，這家餅舖仍然仰賴熟練的手藝親手捏製每一塊糕點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m06.mp3",
+      "prompt": "說話者提到機器運作較快，主要用意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議老餅舖盡快引進機器以降低成本"
+        },
+        {
+          "key": "B",
+          "text": "說明這家餅舖因資金不足才無法購買機器"
+        },
+        {
+          "key": "C",
+          "text": "凸顯店家堅持手工技藝與品質的用心"
+        },
+        {
+          "key": "D",
+          "text": "抱怨手工製作導致顧客等待時間過長"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even though（儘管）先讓步，再以 still relies on skilled hands 強調店家對傳統手工的堅持。",
+      "phraseNote": "rely on（仰賴）；skilled hands（熟練的雙手／手藝）",
+      "tip": "讓步子句 Even though 後面的重點不在前半句，而在逗號後的轉折核心。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "in one's honor",
+      "sentence": "The community restored the old wooden house in honor of the teacher who taught three generations here.",
+      "sentenceZh": "社區修復了這棟老木屋，以紀念在這裡教導過三代人的老師。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m07.mp3",
+      "prompt": "社區修復這棟老木屋的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "打算把老木屋高價出售給外地投資客"
+        },
+        {
+          "key": "B",
+          "text": "為了向長年奉獻的在地老師表達敬意與懷念"
+        },
+        {
+          "key": "C",
+          "text": "想把木屋改建為大型現代化補習班"
+        },
+        {
+          "key": "D",
+          "text": "因為建築法規要求所有木屋都必須翻新"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "in honor of... 明確點出修復老屋是為了紀念並致敬這位老師。",
+      "phraseNote": "in honor of（為了紀念……；向……致敬）",
+      "tip": "honor 的 h 不發音，與前面的 in 連音聽起來像 in-on-er。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "step back in time",
+      "sentence": "Once I walked past the red gate of the old village, I felt as if I had stepped back in time.",
+      "sentenceZh": "一走過老聚落的紅門，我感覺自己彷彿穿越回到了過去。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m08.mp3",
+      "prompt": "說話者走進這座老聚落時有什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得園區設施太過老舊，動線讓人迷路"
+        },
+        {
+          "key": "B",
+          "text": "認為這裡重新裝修後變得十分摩登現代"
+        },
+        {
+          "key": "C",
+          "text": "覺得時間過得太慢，逛起來有些無聊"
+        },
+        {
+          "key": "D",
+          "text": "感受到濃厚的懷舊氣息，宛如回到早年時光"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "as if I had stepped back in time 生動傳達出沉浸於懷舊歷史氛圍的驚喜感。",
+      "phraseNote": "step back in time（彷彿穿越回過去）",
+      "tip": "as if（彷彿）常接過去完成式表達生動比喻，重點抓 step back in time 即可。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "mood",
+      "sentence": "The rain tapped softly on the wooden roof, creating a peaceful mood that made nobody want to leave.",
+      "sentenceZh": "雨水輕敲著木頭屋頂，營造出寧靜的氛圍，讓人完全不想離開。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m09.mp3",
+      "prompt": "這句話中，下雨對室內的人產生了什麼影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓屋內變得潮濕吵雜，大家急著提早散場"
+        },
+        {
+          "key": "B",
+          "text": "因為屋頂漏水，所有人被迫換到另一間店"
+        },
+        {
+          "key": "C",
+          "text": "帶來舒適平靜的氣氛，讓大家捨不得離去"
+        },
+        {
+          "key": "D",
+          "text": "讓遊客擔心交通受阻而焦慮地查看時間"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "peaceful mood 與 made nobody want to leave（沒人想離開）顯示雨天反而加分。",
+      "phraseNote": "create a peaceful mood（營造平和氛圍）",
+      "tip": "別一聽到 rain 就預設負面情境！後面的 softly 與 peaceful 才是決定態度的關鍵字。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "highlight",
+      "sentence": "We visited several famous malls, yet watching silver fish swirl at the aquarium was the true highlight.",
+      "sentenceZh": "我們逛了好幾家知名商場，但看著銀色魚群在水族館旋轉游動才是真正的亮點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m10.mp3",
+      "prompt": "在說話者的這趟行程中，哪個部分最令他印象深刻？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在水族館欣賞銀魚群旋轉游動的畫面"
+        },
+        {
+          "key": "B",
+          "text": "在大型購物商場裡買到許多特價商品"
+        },
+        {
+          "key": "C",
+          "text": "在商場美食街品嘗各式異國料理"
+        },
+        {
+          "key": "D",
+          "text": "整趟行程平淡無奇，沒有特別難忘之處"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "yet 帶出對比轉折，true highlight（真正的亮點）直接鎖定水族館的銀魚景象。",
+      "phraseNote": "the true highlight（真正的最大亮點）",
+      "tip": "連接詞 yet 在句中相當於 but，真正的重點一定落在 yet 之後。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "up close",
+      "sentence": "Photos never do those glowing jellyfish justice; you really have to observe them up close in the dark.",
+      "sentenceZh": "照片永遠無法展現那些發光水母真正的美，你真的得在暗處近距離觀察牠們。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m11.mp3",
+      "prompt": "說話者為什麼特別提到照片？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為館內禁止拍照，所以只能靠雙眼記憶"
+        },
+        {
+          "key": "B",
+          "text": "想稱讚自己拍的水母照片比現場還好看"
+        },
+        {
+          "key": "C",
+          "text": "認為透過網路看高清照片就足夠了解水母"
+        },
+        {
+          "key": "D",
+          "text": "強調親眼近距離觀賞的震撼遠勝照片呈現"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "never do ... justice 表示「無法充分展現其美」，強調親臨現場近距離觀賞的價值。",
+      "phraseNote": "do something justice（充分展現某物的美）；up close（近距離地）",
+      "tip": "就算沒聽過 do justice，後面的 you really have to observe them up close 也能清楚推斷立場。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "hidden gem",
+      "sentence": "At first glance the narrow noodle shop looks plain, but locals call it a true hidden gem.",
+      "sentenceZh": "乍看之下這間狹窄的麵店很樸素，但當地人都稱它是名副其實的隱藏版好店。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m12.mp3",
+      "prompt": "關於這間麵店，說話者想表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "店面太狹窄又普通，連當地人都不太光顧"
+        },
+        {
+          "key": "B",
+          "text": "雖然外表不起眼，卻深受在地人推崇與喜愛"
+        },
+        {
+          "key": "C",
+          "text": "因為裝潢華麗而成為觀光客必去的網美店"
+        },
+        {
+          "key": "D",
+          "text": "這間店最近剛搬家，所以很難找到正確位置"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "At first glance... plain（乍看樸素）與 but... hidden gem（但卻是隱藏珍寶）形成反差肯定。",
+      "phraseNote": "at first glance（乍看之下）；hidden gem（隱藏版好去處）",
+      "tip": "聽到 at first glance ... but ... 句型時，幾乎都是「先抑後揚」的評價結構。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "on foot",
+      "sentence": "You can drive across Zhongli in fifteen minutes, yet its real personality only shows up when you explore on foot.",
+      "sentenceZh": "你十五分鐘就能開車穿過中壢，但這座城市真正的個性只有在徒步探索時才會顯現。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m13.mp3",
+      "prompt": "說話者比較開車與步行，主要想強調什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "徒步慢走才能真正體會中壢獨特的在地風貌"
+        },
+        {
+          "key": "B",
+          "text": "中壢市區車流太順暢，開車比走路更省時好玩"
+        },
+        {
+          "key": "C",
+          "text": "因為停車位難找，所以大家被迫只能走路"
+        },
+        {
+          "key": "D",
+          "text": "十五分鐘的車程已足夠認識這座城市的文化"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "only shows up when you explore on foot 強調唯有步行放慢速度才能看見城市靈魂。",
+      "phraseNote": "explore on foot（徒步探索）；show up（顯現）",
+      "tip": "抓準轉折詞 yet 與限定詞 only，就能迅速抓到說話者真正推崇的方式。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "miss out on",
+      "sentence": "Don't stay glued to your phone on the train, or you'll miss out on the green tea hills rolling past.",
+      "sentenceZh": "搭火車時別一直盯著手機，否則你會錯過窗外綿延掠過的翠綠茶山。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m14.mp3",
+      "prompt": "說話者在火車上對同行夥伴提出了什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "車廂訊號不佳，最好先把手機切換成飛航模式"
+        },
+        {
+          "key": "B",
+          "text": "應該趕快拿起手機把茶山風景全拍下來"
+        },
+        {
+          "key": "C",
+          "text": "火車行駛速度太快，看窗外容易頭暈不適"
+        },
+        {
+          "key": "D",
+          "text": "暫時放下手機，抬頭欣賞窗外美麗的茶山景致"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Don't stay glued to your phone, or you'll miss out on... 勸夥伴抬頭看真實風景。",
+      "phraseNote": "stay glued to（緊盯著……不放）；miss out on（錯過）",
+      "tip": "祈使句加上 or（否則），後面通常是說話者希望你避免的遺憾。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "measure",
+      "sentence": "A great weekend trip isn't measured by how many checkpoints you rush through, but by how deeply you breathe and relax.",
+      "sentenceZh": "一趟棒透的週末旅行，不是用趕了幾個打卡點來衡量，而是看你有多深地呼吸與放鬆。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m15.mp3",
+      "prompt": "說話者認為好旅行的標準是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在有限時間內盡可能收集最多熱門打卡點"
+        },
+        {
+          "key": "B",
+          "text": "規劃分秒必爭的緊湊行程才不會浪費假期"
+        },
+        {
+          "key": "C",
+          "text": "能讓身心真正放鬆沉澱，而非追求景點數量"
+        },
+        {
+          "key": "D",
+          "text": "週末旅行應該選離家最遠的地方才有新鮮感"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "isn't measured by A, but by B（不是以 A 衡量，而是以 B）清楚對比出慢旅的價值觀。",
+      "phraseNote": "be measured by（以……來衡量）",
+      "tip": "not A, but B 是聽力超常出現的立場句型，答案幾乎都在 but 後面。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "soak up",
+      "sentence": "We had no strict plan for the afternoon; we just sat in the sunny courtyard to soak up the quiet rhythm.",
+      "sentenceZh": "我們下午沒有嚴格的行程計畫，只是坐在陽光灑落的庭院裡，盡情沉浸在寧靜的節奏中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m16.mp3",
+      "prompt": "說話者描述這個沒有行程的下午時，語氣偏向哪一種？",
+      "options": [
+        {
+          "key": "A",
+          "text": "懊惱沒先做好功課，導致下午無事可做"
+        },
+        {
+          "key": "B",
+          "text": "十分享受這種無拘無束、悠閒自在的時光"
+        },
+        {
+          "key": "C",
+          "text": "抱怨庭院裡太安靜，缺少熱鬧的活動表演"
+        },
+        {
+          "key": "D",
+          "text": "擔心陽光太強而提早結束了庭院行程"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "sunny courtyard 與 soak up the quiet rhythm 展現出滿足、放鬆的正面情緒。",
+      "phraseNote": "soak up（盡情感受；沉浸在）",
+      "tip": "no strict plan 在慢旅語境裡不是失敗，而是刻意留白的享受。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "ordinary",
+      "sentence": "What charmed me most about Yangmei wasn't any grand palace, but the warm smiles in ordinary morning markets.",
+      "sentenceZh": "楊梅最吸引我的不是什麼宏偉宮殿，而是日常早市裡溫暖的笑容。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m17.mp3",
+      "prompt": "楊梅最打動說話者的地方是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "當地保存了規模宏大且金碧輝煌的古宮殿"
+        },
+        {
+          "key": "B",
+          "text": "早市的商品價格比其他城市便宜非常多"
+        },
+        {
+          "key": "C",
+          "text": "小鎮缺乏觀光特色，只有普通的市場可逛"
+        },
+        {
+          "key": "D",
+          "text": "日常早市中自然流露的人情味與親切笑容"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "wasn't any grand palace, but the warm smiles in ordinary morning markets 明確指出人情味才是魅力所在。",
+      "phraseNote": "charm（迷住；吸引）；ordinary（日常的；平凡的）",
+      "tip": "注意句型 What charmed me most wasn't A, but B，焦點完全鎖定在 B。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "pass through",
+      "sentence": "For years I only passed through Taoyuan to catch flights, until a friend finally showed me its rich local heritage.",
+      "sentenceZh": "好幾年來我只是為了搭飛機才經過桃園，直到有位朋友終於帶我認識了它豐富的在地文化資產。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m18.mp3",
+      "prompt": "這句話透露說話者對桃園的印象有了什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "以前常在桃園深度旅遊，現在只去機場搭機"
+        },
+        {
+          "key": "B",
+          "text": "認為桃園機場周邊的設施這幾年變得更老舊"
+        },
+        {
+          "key": "C",
+          "text": "原本只把桃園當轉機過境處，如今看見了它的文化深度"
+        },
+        {
+          "key": "D",
+          "text": "因為朋友搬離桃園，以後不太會再造訪當地"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "For years I only passed through... until... 呈現「從過境印象轉為欣賞在地文化」的轉折。",
+      "phraseNote": "pass through（路過；過境）",
+      "tip": "留意時間轉折詞 until（直到……才），它代表過去習慣或觀念的改變。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "make one's way",
+      "sentence": "As the evening breeze cooled down, families slowly made their way toward the lively night market stalls.",
+      "sentenceZh": "隨著傍晚微風轉涼，一家大小緩步朝熱鬧的夜市攤販走去。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/m19.mp3",
+      "prompt": "這句話描繪出怎樣的傍晚畫面？",
+      "options": [
+        {
+          "key": "A",
+          "text": "天氣涼爽宜人，許多家庭悠閒地步行前往逛夜市"
+        },
+        {
+          "key": "B",
+          "text": "因為忽然降溫起風，大家趕緊跑回家躲避寒意"
+        },
+        {
+          "key": "C",
+          "text": "夜市攤販因為天氣太冷而提早收攤打烊"
+        },
+        {
+          "key": "D",
+          "text": "家庭遊客因為迷路而在街上走了很久才找到夜市"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "cooled down（轉涼舒適）搭配 slowly made their way（緩步前往）勾勒出愜意熱鬧的夏夜生活感。",
+      "phraseNote": "make one's way toward（緩步朝……走去）",
+      "tip": "cool down 在溫暖氣候的傍晚語境下通常是「暑氣消退、變涼爽」的正面描述。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "slow down",
+      "sentence": "Even a short train ride away from the city can remind us how good it feels to slow down.",
+      "sentenceZh": "哪怕只是搭一小段火車離開城市，都能提醒我們放慢腳步的感覺有多美好。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/m20.mp3",
+      "prompt": "說話者想透過這句話表達什麼想法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "唯有請長假出國遠行才能真正達到放鬆效果"
+        },
+        {
+          "key": "B",
+          "text": "不必走太遠，短程小旅行就能讓人重新體會慢活的美好"
+        },
+        {
+          "key": "C",
+          "text": "搭火車離開城市通常非常耗時，較適合長假安排"
+        },
+        {
+          "key": "D",
+          "text": "現代都市人其實已經不太需要刻意安排放假休息"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even a short train ride... can remind us how good it feels to slow down 強調近郊小旅行就很有療癒感。",
+      "phraseNote": "a short train ride away（搭一小段火車就能到的距離）；slow down（放慢腳步）",
+      "tip": "留意句首的 Even（即使只是……也……），用來強調門檻很低、輕鬆就能做到。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Should we head straight to Taipei right away, or stop by Yangmei for a few hours?",
+      "stemZh": "我們應該立刻直奔台北，還是在楊梅停幾個小時？",
+      "stemAudio": "sail-listening/audio/G1-L09/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The train leaves from platform three.",
+          "zh": "火車會從第三月台發車。",
+          "audio": "sail-listening/audio/G1-L09/r01_a.mp3",
+          "trap": "答非所問：只講月台，沒回應選擇題。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I brought my passport right away.",
+          "zh": "對，我立刻帶了護照。",
+          "audio": "sail-listening/audio/G1-L09/r01_b.mp3",
+          "trap": "同字陷阱：抓到 right away 就亂答護照。"
+        },
+        {
+          "key": "C",
+          "text": "Let's stop by Yangmei and grab some local snacks.",
+          "zh": "我們在楊梅停一下，順便吃點在地小吃吧。",
+          "audio": "sail-listening/audio/G1-L09/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Taipei is much larger than this town.",
+          "zh": "台北比這座小鎮大得多。",
+          "audio": "sail-listening/audio/G1-L09/r01_d.mp3",
+          "trap": "未回應提議：只陳述事實，沒做決定。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "stop by Yangmei ↔ stop by Yangmei and grab some local snacks",
+      "explanation": "題目是二選一的提議問句，(C) 直接選擇停在楊梅並加上具體理由最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Excuse me, how do I make my way to the old brick warehouse from the station?",
+      "stemZh": "不好意思，請問從車站要怎麼走到那座舊紅磚倉庫？",
+      "stemAudio": "sail-listening/audio/G1-L09/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Just follow the narrow alley behind the post office.",
+          "zh": "只要沿著郵局後方的窄巷走就能到了。",
+          "audio": "sail-listening/audio/G1-L09/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "We made a lot of pastries this morning.",
+          "zh": "我們今天早上做了很多糕點。",
+          "audio": "sail-listening/audio/G1-L09/r02_b.mp3",
+          "trap": "同字陷阱：把 make my way 的 make 誤會成「製作」。"
+        },
+        {
+          "key": "C",
+          "text": "The warehouse closes on Mondays.",
+          "zh": "這座倉庫週一公休。",
+          "audio": "sail-listening/audio/G1-L09/r02_c.mp3",
+          "trap": "未回答問路：只說公休日，沒指路。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I really love red brick walls.",
+          "zh": "沒錯，我真的很喜歡紅磚牆。",
+          "audio": "sail-listening/audio/G1-L09/r02_d.mp3",
+          "trap": "答非所問：只抓到關鍵字 brick。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "how do I make my way to ↔ Just follow the narrow alley behind...",
+      "explanation": "make one's way to 表「前往」，對方在問路，(A) 清楚指出路線最合適。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Is this old pastry shop really famous among people in Zhongli?",
+      "stemZh": "這家老糕餅店在中壢人之間真的很有名嗎？",
+      "stemAudio": "sail-listening/audio/G1-L09/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I haven't passed the exam yet.",
+          "zh": "不，我還沒通過考試。",
+          "audio": "sail-listening/audio/G1-L09/r03_a.mp3",
+          "trap": "音近陷阱：把 pastry 誤聽成 pass。"
+        },
+        {
+          "key": "B",
+          "text": "Definitely! Locals line up here before every holiday.",
+          "zh": "當然！每逢佳節前當地人都在這排隊。",
+          "audio": "sail-listening/audio/G1-L09/r03_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "It's about five minutes away on foot.",
+          "zh": "步行大約五分鐘就能到。",
+          "audio": "sail-listening/audio/G1-L09/r03_c.mp3",
+          "trap": "答非所問：回答的是距離而非知名度。"
+        },
+        {
+          "key": "D",
+          "text": "I bought two train tickets yesterday.",
+          "zh": "我昨天買了兩張火車票。",
+          "audio": "sail-listening/audio/G1-L09/r03_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "really famous among people in Zhongli ↔ Locals line up here before every holiday",
+      "explanation": "題目詢問老店是否在當地有名，(B) 用「當地人佳節前都會排隊」直接印證名氣。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "What was the highlight of your afternoon at the aquarium?",
+      "stemZh": "你下午去水族館最大的亮點是什麼？",
+      "stemAudio": "sail-listening/audio/G1-L09/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The ticket counter opens at ten o'clock.",
+          "zh": "售票處十點開門。",
+          "audio": "sail-listening/audio/G1-L09/r04_a.mp3",
+          "trap": "答非所問：問的是最精彩之處，不是營業時間。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the hallway light was very bright.",
+          "zh": "對，走廊的燈非常亮。",
+          "audio": "sail-listening/audio/G1-L09/r04_b.mp3",
+          "trap": "拆字陷阱：把 highlight 誤拆成 light（燈光）。"
+        },
+        {
+          "key": "C",
+          "text": "We took the rapid train back before dinner.",
+          "zh": "我們晚餐前搭快速列車回來。",
+          "audio": "sail-listening/audio/G1-L09/r04_c.mp3",
+          "trap": "偏離問題：回答的是交通而非參觀亮點。"
+        },
+        {
+          "key": "D",
+          "text": "Watching the glowing jellyfish drift up close amazed me.",
+          "zh": "近距離看發光水母漂浮真的讓我驚豔。",
+          "audio": "sail-listening/audio/G1-L09/r04_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "the highlight of your afternoon ↔ Watching the glowing jellyfish... amazed me",
+      "explanation": "highlight 指最精彩的片段，(D) 分享最令人驚豔的觀賞體驗最切題。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Why do you prefer exploring small towns on foot instead of renting a car?",
+      "stemZh": "為什麼你寧願徒步探索小鎮，而不是租車呢？",
+      "stemAudio": "sail-listening/audio/G1-L09/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My right foot still hurts from running.",
+          "zh": "我右腳跑步後現在還在痛。",
+          "audio": "sail-listening/audio/G1-L09/r05_a.mp3",
+          "trap": "同字陷阱：把 on foot（步行）誤連到腳痛。"
+        },
+        {
+          "key": "B",
+          "text": "Walking lets me notice cozy shops hidden in tiny alleys.",
+          "zh": "走路能讓我注意到藏在小巷裡的溫馨小店。",
+          "audio": "sail-listening/audio/G1-L09/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The car rental office is right next to Terminal Two.",
+          "zh": "租車處就在第二航廈旁邊。",
+          "audio": "sail-listening/audio/G1-L09/r05_c.mp3",
+          "trap": "答非所問：沒回答為什麼偏好步行。"
+        },
+        {
+          "key": "D",
+          "text": "I learned to drive two summers ago.",
+          "zh": "我兩年前的暑假學會開車的。",
+          "audio": "sail-listening/audio/G1-L09/r05_d.mp3",
+          "trap": "文意偏離：未解釋旅行偏好。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "prefer exploring on foot ↔ Walking lets me notice cozy shops...",
+      "explanation": "Why 問句問偏好步行的原因，(B) 說明走路能發現巷弄小店，回應精準自然。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Do you mind if we slow down a little? I want to take photos of the wooden houses.",
+      "stemZh": "你介意我們走慢一點嗎？我想拍一下這些木造老屋。",
+      "stemAudio": "sail-listening/audio/G1-L09/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I have a very clear mind today.",
+          "zh": "對，我今天頭腦很清楚。",
+          "audio": "sail-listening/audio/G1-L09/r06_a.mp3",
+          "trap": "同字陷阱：誤解 Do you mind（介意嗎）裡的 mind。"
+        },
+        {
+          "key": "B",
+          "text": "The train is running ten minutes slow.",
+          "zh": "火車誤點十分鐘。",
+          "audio": "sail-listening/audio/G1-L09/r06_b.mp3",
+          "trap": "同字陷阱：抓到 slow 就亂接誤點。"
+        },
+        {
+          "key": "C",
+          "text": "Not at all! Take your time and enjoy the view.",
+          "zh": "一點也不介意！慢慢拍，好好欣賞風景吧。",
+          "audio": "sail-listening/audio/G1-L09/r06_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Those wooden chairs are too heavy to carry.",
+          "zh": "那些木椅太重了搬不動。",
+          "audio": "sail-listening/audio/G1-L09/r06_d.mp3",
+          "trap": "同字陷阱：聽到 wooden 就偏題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Do you mind if we slow down ↔ Not at all! Take your time",
+      "explanation": "回應 Do you mind...? 表示「不介意」要用 Not at all!，(C) 最符合道地口語習慣。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "I heard this quiet village is home to several creative ceramic studios.",
+      "stemZh": "我聽說這座安靜的聚落有好幾間很有創意的陶藝工作室。",
+      "stemAudio": "sail-listening/audio/G1-L09/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "That's right! You can even join a weekend workshop there.",
+          "zh": "沒錯！你週末甚至可以去參加體驗工作坊。",
+          "audio": "sail-listening/audio/G1-L09/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I'm going home right after lunch.",
+          "zh": "對，我午餐後就要回家了。",
+          "audio": "sail-listening/audio/G1-L09/r07_b.mp3",
+          "trap": "同字陷阱：把 be home to（所在地）誤聽成回家。"
+        },
+        {
+          "key": "C",
+          "text": "No, my apartment is near the downtown station.",
+          "zh": "不是，我的公寓在市中心車站附近。",
+          "audio": "sail-listening/audio/G1-L09/r07_c.mp3",
+          "trap": "答非所問：把話題扯到自己住處。"
+        },
+        {
+          "key": "D",
+          "text": "I forgot to bring my umbrella this morning.",
+          "zh": "我今天早上忘了帶傘。",
+          "audio": "sail-listening/audio/G1-L09/r07_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "is home to several studios ↔ That's right! You can even join a workshop there",
+      "explanation": "be home to 表「擁有／聚集某事物」，(A) 順著肯定並補充週末工作坊資訊最自然。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "You seem really relaxed after your weekend trip to Yangmei.",
+      "stemZh": "你週末去完楊梅旅行後看起來真的很放鬆耶。",
+      "stemAudio": "sail-listening/audio/G1-L09/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm sorry you missed the last bus.",
+          "zh": "很抱歉你錯過了末班公車。",
+          "audio": "sail-listening/audio/G1-L09/r08_a.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the exam next week looks pretty tough.",
+          "zh": "對啊，下週的考試看起來蠻難的。",
+          "audio": "sail-listening/audio/G1-L09/r08_b.mp3",
+          "trap": "答非所問：情緒與話題都不符。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, I live near the airport terminal.",
+          "zh": "其實我住在機場航廈附近。",
+          "audio": "sail-listening/audio/G1-L09/r08_c.mp3",
+          "trap": "未回應對方對旅行心情的觀察。"
+        },
+        {
+          "key": "D",
+          "text": "I am! Stepping away from my screen worked wonders.",
+          "zh": "真的！暫時遠離螢幕真的超有效。",
+          "audio": "sail-listening/audio/G1-L09/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "seem really relaxed ↔ I am! Stepping away from my screen worked wonders",
+      "explanation": "對方稱讚你看起來很放鬆，(D) 認同並分享放鬆秘訣是最自然的日常應答。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Can you recommend a hidden gem for lunch near Zhongli Station?",
+      "stemZh": "你能推薦一家中壢車站附近的隱藏版午餐好去處嗎？",
+      "stemAudio": "sail-listening/audio/G1-L09/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Try the beef noodle stall tucked behind the old cinema.",
+          "zh": "試試藏在舊戲院後方的那間牛肉麵攤吧。",
+          "audio": "sail-listening/audio/G1-L09/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "That silver ring has a lovely red gem on it.",
+          "zh": "那枚銀戒上鑲著一顆漂亮的紅寶石。",
+          "audio": "sail-listening/audio/G1-L09/r09_b.mp3",
+          "trap": "字面陷阱：把 hidden gem 誤解成真正的寶石。"
+        },
+        {
+          "key": "C",
+          "text": "Lunch break starts at twelve thirty sharp.",
+          "zh": "午休時間十二點半準時開始。",
+          "audio": "sail-listening/audio/G1-L09/r09_c.mp3",
+          "trap": "答非所問：沒推薦餐廳。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the train station was built long ago.",
+          "zh": "對，火車站很久以前就建好了。",
+          "audio": "sail-listening/audio/G1-L09/r09_d.mp3",
+          "trap": "答非所問：只抓到 station。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "recommend a hidden gem for lunch ↔ Try the beef noodle stall tucked behind...",
+      "explanation": "hidden gem 指不為外人熟知的好去處，(A) 推薦巷弄內的牛肉麵攤完全符合需求。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Who was this little cultural center named in honor of?",
+      "stemZh": "這座小文化中心是為了紀念誰而命名的？",
+      "stemAudio": "sail-listening/audio/G1-L09/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It's open from nine to five every day.",
+          "zh": "它每天九點到五點開放。",
+          "audio": "sail-listening/audio/G1-L09/r10_a.mp3",
+          "trap": "答非所問：問的是「誰」，不是開放時間。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the owner lives right across the street.",
+          "zh": "是的，老闆就住在街對面。",
+          "audio": "sail-listening/audio/G1-L09/r10_b.mp3",
+          "trap": "音近陷阱：把 honor（致敬）誤聽成 owner（老闆）。"
+        },
+        {
+          "key": "C",
+          "text": "A local novelist who wrote warmly about Hakka village life.",
+          "zh": "一位溫暖書寫客家聚落生活的在地小說家。",
+          "audio": "sail-listening/audio/G1-L09/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "We honored our promise to arrive early.",
+          "zh": "我們遵守了提早抵達的承諾。",
+          "audio": "sail-listening/audio/G1-L09/r10_d.mp3",
+          "trap": "同字陷阱：誤用 honor 造出無關句。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "named in honor of (who) ↔ A local novelist who wrote...",
+      "explanation": "Who 問句問紀念的對象，(C) 直接指出是在地小說家，完全對應題意。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why didn't you visit the crowded theme park during the long weekend?",
+      "stemZh": "你連假怎麼沒去那座熱鬧的主題樂園玩？",
+      "stemAudio": "sail-listening/audio/G1-L09/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The park benches were freshly painted green.",
+          "zh": "公園長椅剛刷上綠色新漆。",
+          "audio": "sail-listening/audio/G1-L09/r11_a.mp3",
+          "trap": "同字陷阱：只抓到 park 就偏題。"
+        },
+        {
+          "key": "B",
+          "text": "I parked my scooter right by the bakery.",
+          "zh": "我把機車停在麵包店旁邊。",
+          "audio": "sail-listening/audio/G1-L09/r11_b.mp3",
+          "trap": "同字陷阱：把 theme park 的 park 誤接停車。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, let's meet at the main gate at nine.",
+          "zh": "好啊，我們九點在大門口見。",
+          "audio": "sail-listening/audio/G1-L09/r11_c.mp3",
+          "trap": "答非所問：未回答過去沒去的原因。"
+        },
+        {
+          "key": "D",
+          "text": "I prefer quieter places off the beaten path.",
+          "zh": "我比較喜歡遠離人潮的安靜秘境。",
+          "audio": "sail-listening/audio/G1-L09/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why didn't you visit the crowded park ↔ I prefer quieter places off the beaten path",
+      "explanation": "對方問為何沒去擁擠樂園，(D) 用偏好冷門安靜景點來解釋原因最合理。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "If we hurry back to the terminal now, won't we miss out on the sunset by the canal?",
+      "stemZh": "如果我們現在就趕回航廈，不就會錯過運河旁的日落嗎？",
+      "stemAudio": "sail-listening/audio/G1-L09/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I miss my hometown friends very much.",
+          "zh": "對啊，我非常想念家鄉的朋友。",
+          "audio": "sail-listening/audio/G1-L09/r12_a.mp3",
+          "trap": "同字陷阱：把 miss out on（錯過）誤當成想念。"
+        },
+        {
+          "key": "B",
+          "text": "You're right—we still have an hour, so let's stay a bit longer.",
+          "zh": "你說得對，我們還有一小時，多留一會兒吧。",
+          "audio": "sail-listening/audio/G1-L09/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The flight takes about three hours in total.",
+          "zh": "這趟班機總共大約要飛三個小時。",
+          "audio": "sail-listening/audio/G1-L09/r12_c.mp3",
+          "trap": "答非所問：沒回應要不要看日落。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't set the alarm clock yet.",
+          "zh": "還沒，我還沒設鬧鐘。",
+          "audio": "sail-listening/audio/G1-L09/r12_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "won't we miss out on the sunset ↔ we still have an hour, so let's stay a bit longer",
+      "explanation": "對方擔心太早回航廈會錯過夕陽，(B) 同意並提議多留一下最貼近真實對話。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Look at those silver fish swirling together—isn't that an amazing scene?",
+      "stemZh": "你看那些銀魚一起旋轉游動，這景象是不是超神奇的？",
+      "stemAudio": "sail-listening/audio/G1-L09/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I haven't seen my cousin since last winter.",
+          "zh": "我從去年冬天就沒見過我表哥了。",
+          "audio": "sail-listening/audio/G1-L09/r13_a.mp3",
+          "trap": "同音陷阱：把 scene（景象）誤聽成 seen（看見）。"
+        },
+        {
+          "key": "B",
+          "text": "No thanks, I already ate fish for lunch.",
+          "zh": "不用了謝謝，我午餐已經吃過魚了。",
+          "audio": "sail-listening/audio/G1-L09/r13_b.mp3",
+          "trap": "答非所問：把觀賞魚群當成要吃魚。"
+        },
+        {
+          "key": "C",
+          "text": "It really is! It looks like a living silver ribbon.",
+          "zh": "真的很美！看起來就像一條活生生的銀色絲帶。",
+          "audio": "sail-listening/audio/G1-L09/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Let's buy some silver forks at the mall.",
+          "zh": "我們去商場買幾把銀叉子吧。",
+          "audio": "sail-listening/audio/G1-L09/r13_d.mp3",
+          "trap": "同字陷阱：抓到 silver 就離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "isn't that an amazing scene ↔ It really is! It looks like a living silver ribbon",
+      "explanation": "對方讚嘆魚群旋轉的景象，(C) 附和讚美並用生動比喻回應最自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "How did you feel stepping into that century-old wooden tea house?",
+      "stemZh": "走進那間百年木造茶行時，你有什麼感覺？",
+      "stemAudio": "sail-listening/audio/G1-L09/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Like I had stepped back in time to my grandparents' youth.",
+          "zh": "感覺就像穿越回到我阿公阿嬤年輕的時候。",
+          "audio": "sail-listening/audio/G1-L09/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I usually drink iced green tea with no sugar.",
+          "zh": "我平常都喝無糖冰綠茶。",
+          "audio": "sail-listening/audio/G1-L09/r14_b.mp3",
+          "trap": "答非所問：問的是踏進老屋的感受，不是飲料習慣。"
+        },
+        {
+          "key": "C",
+          "text": "Watch your step because the stairs are wet.",
+          "zh": "樓梯濕滑，走路小心腳步。",
+          "audio": "sail-listening/audio/G1-L09/r14_c.mp3",
+          "trap": "同字陷阱：聽到 stepping 就聯想到小心腳步。"
+        },
+        {
+          "key": "D",
+          "text": "It took twenty minutes by local bus.",
+          "zh": "搭市區公車花了二十分鐘。",
+          "audio": "sail-listening/audio/G1-L09/r14_d.mp3",
+          "trap": "答非所問：回答的是車程時間。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How did you feel stepping into... ↔ Like I had stepped back in time...",
+      "explanation": "How did you feel 問感受，(A) 用「彷彿穿越回過去」生動呼應百年老茶行的氛圍。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Shall we take a slow stroll through the historic village before dinner?",
+      "stemZh": "晚餐前我們要不要在歷史聚落裡悠閒散散步？",
+      "stemAudio": "sail-listening/audio/G1-L09/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dinner is served on the second floor.",
+          "zh": "晚餐在二樓供應。",
+          "audio": "sail-listening/audio/G1-L09/r15_a.mp3",
+          "trap": "答非所問：沒回應散步的提議。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already read that history book.",
+          "zh": "不用了，我已經讀過那本歷史書了。",
+          "audio": "sail-listening/audio/G1-L09/r15_b.mp3",
+          "trap": "同字陷阱：抓到 historic 誤轉成歷史書。"
+        },
+        {
+          "key": "C",
+          "text": "The village bus stops running at eight.",
+          "zh": "聚落公車八點就停駛了。",
+          "audio": "sail-listening/audio/G1-L09/r15_c.mp3",
+          "trap": "未直接回應提議。"
+        },
+        {
+          "key": "D",
+          "text": "Sounds lovely! The evening breeze will feel great.",
+          "zh": "聽起來很棒！傍晚的微風一定很舒服。",
+          "audio": "sail-listening/audio/G1-L09/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Shall we take a slow stroll ↔ Sounds lovely! The evening breeze will feel great",
+      "explanation": "Shall we...? 是禮貌提議，(D) 欣然答應並延伸提到傍晚微風，互動最自然。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Did you buy these handmade pastries for any special occasion?",
+      "stemZh": "你買這些手工糕點是為了什麼特別的場合嗎？",
+      "stemAudio": "sail-listening/audio/G1-L09/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They taste great with hot oolong tea.",
+          "zh": "它們配熱烏龍茶超好吃。",
+          "audio": "sail-listening/audio/G1-L09/r16_a.mp3",
+          "trap": "未回答購買原因。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, my parents are celebrating their wedding anniversary.",
+          "zh": "對啊，我爸媽正在慶祝結婚紀念日。",
+          "audio": "sail-listening/audio/G1-L09/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The shop is located right across from the railway.",
+          "zh": "這家店就在鐵路正對面。",
+          "audio": "sail-listening/audio/G1-L09/r16_c.mp3",
+          "trap": "音近陷阱：把 occasion（場合）誤聽成 location（地點）。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't bake them by myself.",
+          "zh": "不是，這不是我自己烤的。",
+          "audio": "sail-listening/audio/G1-L09/r16_d.mp3",
+          "trap": "答非所問：沒回應是不是為了特別場合。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "for any special occasion ↔ celebrating their wedding anniversary",
+      "explanation": "對方問是否為了特別場合買糕點，(B) 回答慶祝父母結婚紀念日完全切題。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "I thought Taoyuan was just an airport city until we explored Yangmei today.",
+      "stemZh": "我本來以為桃園只是個機場城市，直到我們今天探索了楊梅。",
+      "stemAudio": "sail-listening/audio/G1-L09/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Same here! I had no idea there was so much local charm nearby.",
+          "zh": "我也是！我完全不知道附近藏了這麼多在地魅力。",
+          "audio": "sail-listening/audio/G1-L09/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Our flight leaves from Terminal One at dawn.",
+          "zh": "我們的班機清晨從第一航廈起飛。",
+          "audio": "sail-listening/audio/G1-L09/r17_b.mp3",
+          "trap": "答非所問：只抓到 airport 就聊班機。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the ticket price went up last month.",
+          "zh": "對，票價上個月漲價了。",
+          "audio": "sail-listening/audio/G1-L09/r17_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I usually pack my suitcase the night before.",
+          "zh": "我通常前一天晚上才收行李。",
+          "audio": "sail-listening/audio/G1-L09/r17_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "thought Taoyuan was just an airport city ↔ Same here! I had no idea there was so much local charm",
+      "explanation": "對方分享改觀的心得，(A) 用 Same here! 表達同感並呼應在地魅力，對話最流暢。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "What's the best way to soak up the morning mood in this small town?",
+      "stemZh": "要怎麼做才能最充分地感受這座小鎮早晨的氛圍？",
+      "stemAudio": "sail-listening/audio/G1-L09/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You should soak the beans in water overnight.",
+          "zh": "你應該把豆子泡在水裡一整晚。",
+          "audio": "sail-listening/audio/G1-L09/r18_a.mp3",
+          "trap": "字面陷阱：把 soak up（感受）誤會成浸泡食物。"
+        },
+        {
+          "key": "B",
+          "text": "I'm not in the mood for spicy food right now.",
+          "zh": "我現在沒心情吃辣的。",
+          "audio": "sail-listening/audio/G1-L09/r18_b.mp3",
+          "trap": "同字陷阱：把 morning mood 誤接成個人飲食心情。"
+        },
+        {
+          "key": "C",
+          "text": "The morning express train is usually quite full.",
+          "zh": "早班快車通常蠻客滿的。",
+          "audio": "sail-listening/audio/G1-L09/r18_c.mp3",
+          "trap": "答非所問：沒給建議。"
+        },
+        {
+          "key": "D",
+          "text": "Grab a warm breakfast at the market and chat with the neighbors.",
+          "zh": "去市場買份熱早餐，順便和在地居民聊聊天吧。",
+          "audio": "sail-listening/audio/G1-L09/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "soak up the morning mood ↔ Grab a warm breakfast at the market and chat with the neighbors",
+      "explanation": "題目問如何體驗小鎮晨間氛圍，(D) 提出逛早市吃早餐聊天的具體建議最對味。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Aren't you tired of rushing from one tourist spot to another on holidays?",
+      "stemZh": "放假時老是從一個觀光景點趕去下一個，你不會覺得累嗎？",
+      "stemAudio": "sail-listening/audio/G1-L09/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My bicycle tire needs more air.",
+          "zh": "我的腳踏車輪胎需要打氣。",
+          "audio": "sail-listening/audio/G1-L09/r19_a.mp3",
+          "trap": "同音／近音陷阱：把 tired（累的）誤聽成 tire（輪胎）。"
+        },
+        {
+          "key": "B",
+          "text": "Honestly, yes—next time I just want to pick one town and relax.",
+          "zh": "老實說會耶，下次我只想挑一座小鎮好好放鬆。",
+          "audio": "sail-listening/audio/G1-L09/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The spot on my jacket washed right off.",
+          "zh": "我外套上的污漬一下子就洗掉了。",
+          "audio": "sail-listening/audio/G1-L09/r19_c.mp3",
+          "trap": "同字陷阱：把 tourist spot 的 spot 誤當成污漬。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I bought a new travel map yesterday.",
+          "zh": "對，我昨天買了張新的旅遊地圖。",
+          "audio": "sail-listening/audio/G1-L09/r19_d.mp3",
+          "trap": "未回應是否對趕行程感到疲倦。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "tired of rushing from one spot to another ↔ next time I just want to pick one town and relax",
+      "explanation": "對方問會不會厭倦趕行程，(B) 坦白承認並表達下次想慢旅放鬆的想法最契合。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Could you tell me why this red brick alley feels so peaceful on weekdays?",
+      "stemZh": "你能告訴我為什麼這條紅磚小巷平日感覺這麼寧靜嗎？",
+      "stemAudio": "sail-listening/audio/G1-L09/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I work five days a week at a clinic.",
+          "zh": "我每週在診所上班五天。",
+          "audio": "sail-listening/audio/G1-L09/r20_a.mp3",
+          "trap": "答非所問：只抓到 weekday 就聊自己的班表。"
+        },
+        {
+          "key": "B",
+          "text": "No, I didn't buy any red apples today.",
+          "zh": "沒有，我今天沒買紅蘋果。",
+          "audio": "sail-listening/audio/G1-L09/r20_b.mp3",
+          "trap": "同字陷阱：只聽到 red 就亂答。"
+        },
+        {
+          "key": "C",
+          "text": "Most tour groups only visit on weekends, so locals have it to themselves.",
+          "zh": "多數旅行團只在週末來，所以平日都是當地人獨享這份靜謐。",
+          "audio": "sail-listening/audio/G1-L09/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Please pass me that piece of warm bread.",
+          "zh": "請把那片溫熱的麵包遞給我。",
+          "audio": "sail-listening/audio/G1-L09/r20_d.mp3",
+          "trap": "音近陷阱：把 peaceful 誤聽成 piece of。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "why this alley feels so peaceful on weekdays ↔ Most tour groups only visit on weekends",
+      "explanation": "題目問小巷平日安靜的原因，(C) 解釋旅行團多半週末才來，邏輯清楚自然。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Most travelers rush out of the airport terminal right away.",
+      "zh": "多數旅客一離開機場航廈就立刻趕著走。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd01.mp3",
+      "hint": "注意句首的複數主詞，以及句尾表示「立刻」的兩字片語。",
+      "phraseNote": "right away（立刻；馬上）",
+      "tip": "rush out of 三個字連音流暢，留意 right away 的 t 輕彈成閃音。"
+    },
+    {
+      "id": "fd02",
+      "text": "You risk missing local charm when you travel in a hurry.",
+      "zh": "當你匆忙旅行時，可能會冒著錯過在地魅力的風險。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd02.mp3",
+      "hint": "留意動詞後接動名詞的用法，以及句尾表示「匆忙」的三字片語。",
+      "phraseNote": "risk + V-ing（冒著……的風險）；in a hurry（匆忙地）",
+      "tip": "in a hurry 連音節奏很快，missing 尾音 -ng 要聽清楚。"
+    },
+    {
+      "id": "fd03",
+      "text": "We made our way down a narrow red brick alley.",
+      "zh": "我們沿著一條狹窄的紅磚小巷緩步前行。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd03.mp3",
+      "hint": "聽出過去式片語「緩步前往」，以及修飾小巷的三個形容詞。",
+      "phraseNote": "make one's way（緩步前往）",
+      "tip": "made our 連讀像 may-dour，narrow 與 alley 的重音都在第一音節。"
+    },
+    {
+      "id": "fd04",
+      "text": "This quiet railway town is home to many skilled bakers.",
+      "zh": "這座安靜的鐵道小鎮聚集了許多手藝純熟的烘焙師。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd04.mp3",
+      "hint": "抓準表示「是……的所在地」的三字片語與句尾複數名詞。",
+      "phraseNote": "be home to（是……的所在地）",
+      "tip": "skilled 尾音的 -ed 讀作 /d/，緊接 bakers 時發音短促。"
+    },
+    {
+      "id": "fd05",
+      "text": "Warm traditional pastries filled the street with a sweet smell.",
+      "zh": "剛出爐的傳統糕點讓整條街充滿了香甜氣味。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd05.mp3",
+      "hint": "注意過去式動詞與句尾兩個形容詞加名詞的組合。",
+      "phraseNote": "fill A with B（讓 A 充滿 B）",
+      "tip": "pastries 複數結尾 /z/ 與 filled 尾音 /d/ 都要留意拼寫。"
+    },
+    {
+      "id": "fd06",
+      "text": "The old warehouse beside the tracks became a bright gallery.",
+      "zh": "鐵軌旁的那座舊倉庫變成了一間明亮的藝廊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd06.mp3",
+      "hint": "注意介系詞「在……旁邊」與過去式連綴動詞 became。",
+      "phraseNote": "beside the tracks（在鐵軌旁）",
+      "tip": "tracks 複數 -s 音很清楚，warehouse 是一個複合字別拆開。"
+    },
+    {
+      "id": "fd07",
+      "text": "Locals restored the wooden house in the founder's honor.",
+      "zh": "當地人為了紀念創辦人而修復了這棟木造老屋。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd07.mp3",
+      "hint": "留意所有格名詞與句尾表示「為了紀念某人」的片語。",
+      "phraseNote": "in one's honor（為了紀念某人）",
+      "tip": "founder's 的 's 與不發音 h 的 honor 連讀，拼寫別漏掉撇號 s。"
+    },
+    {
+      "id": "fd08",
+      "text": "Walking into the village felt like stepping back in time.",
+      "zh": "走進這座聚落讓人感覺彷彿穿越回到了過去。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd08.mp3",
+      "hint": "句首用動名詞當主詞，句尾是四字懷舊慣用語。",
+      "phraseNote": "step back in time（彷彿穿越回過去）",
+      "tip": "felt like 的 t 常省略不爆破，stepping back 的兩個詞節奏緊湊。"
+    },
+    {
+      "id": "fd09",
+      "text": "Children watched playful penguins up close at the modern aquarium.",
+      "zh": "孩子們在現代化水族館裡近距離觀賞活潑的企鵝。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd09.mp3",
+      "hint": "留意表示「近距離地」的兩字片語以及最後的場所名詞。",
+      "phraseNote": "up close（近距離地）",
+      "tip": "watched 結尾 -ed 唸清音 /t/，aquarium 重音在第二音節。"
+    },
+    {
+      "id": "fd10",
+      "text": "Thousands of silver fish swirled together in a magical scene.",
+      "zh": "成千上萬條銀魚在神奇的景象中一起旋轉游動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd10.mp3",
+      "hint": "注意開頭數量片語的複數，以及動詞「旋轉」的過去式。",
+      "phraseNote": "thousands of（成千上萬的）",
+      "tip": "Thousands of 連音順暢，swirled 過去式結尾 -ed 讀作輕濁音 /d/。"
+    },
+    {
+      "id": "fd11",
+      "text": "That tiny noodle shop downtown is a true hidden gem.",
+      "zh": "市中心那間小巧的麵店真是個道地的隱藏版好去處。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd11.mp3",
+      "hint": "注意地點副詞 downtown 的位置與句尾比喻「秘境好店」的兩字片語。",
+      "phraseNote": "hidden gem（隱藏版好去處）",
+      "tip": "downtown 重音偏後，gem 母音為短音 /ɛ/，別拼成 gym。"
+    },
+    {
+      "id": "fd12",
+      "text": "Let us take a slow stroll through the shaded alley.",
+      "zh": "我們沿著這條樹蔭小巷悠閒散散步吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd12.mp3",
+      "hint": "這是個邀請祈使句，留意「散步」的三字搭配。",
+      "phraseNote": "take a stroll（散步；漫步）",
+      "tip": "take a 連音像 tay-kuh，shaded 的過去分詞結尾 -ed 要拼出來。"
+    },
+    {
+      "id": "fd13",
+      "text": "You will never find that bakery unless you slow down.",
+      "zh": "除非你放慢腳步，否則你永遠找不到那間麵包店。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd13.mp3",
+      "hint": "注意連接詞「除非」與句尾的兩字動詞片語。",
+      "phraseNote": "unless（除非）；slow down（放慢腳步）",
+      "tip": "You will 讀得輕快，unless 重音在第二音節，slow down 語氣放緩。"
+    },
+    {
+      "id": "fd14",
+      "text": "We sat quietly to soak up the peaceful afternoon mood.",
+      "zh": "我們安靜坐著，盡情沉浸在寧靜的午後氛圍中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd14.mp3",
+      "hint": "聽出不定詞後方的兩字片語「盡情感受」與句尾名詞 mood。",
+      "phraseNote": "soak up（盡情感受；沉浸在）",
+      "tip": "soak up 連音像 so-kup，peaceful 尾音 -ful 只有一個 l。"
+    },
+    {
+      "id": "fd15",
+      "text": "Exploring Zhongli on foot reveals its warm ordinary daily life.",
+      "zh": "徒步探索中壢能展現它溫暖而平凡的日常生活。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd15.mp3",
+      "hint": "主詞是動名詞片語，注意第三人稱單數動詞的結尾 -s。",
+      "phraseNote": "on foot（步行；徒步）",
+      "tip": "Exploring 動名詞開頭，reveals 結尾的 -s 別漏聽也別漏拼。"
+    },
+    {
+      "id": "fd16",
+      "text": "Many visitors only pass through Taoyuan to catch their flights.",
+      "zh": "許多訪客只是為了趕班機才路過桃園。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd16.mp3",
+      "hint": "注意表示「路過」的兩字動詞片語與句尾的複數名詞。",
+      "phraseNote": "pass through（路過；經過）",
+      "tip": "pass through 之間氣音銜接，flights 複數尾音 /ts/ 要聽準。"
+    },
+    {
+      "id": "fd17",
+      "text": "I prefer quiet towns off the beaten path on weekends.",
+      "zh": "我週末更喜歡造訪遠離熱門觀光人潮的寧靜小鎮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd17.mp3",
+      "hint": "留意表達「冷門秘境」的四字慣用語與句尾時間片語。",
+      "phraseNote": "off the beaten path（遠離熱門景點；冷門秘境的）",
+      "tip": "beaten 的 t 帶輕微喉塞音，path 咬舌 /θ/ 音要聽出來。"
+    },
+    {
+      "id": "fd18",
+      "text": "Pause for a moment to breathe the cool country air.",
+      "zh": "停下腳步片刻，呼吸一口涼爽的鄉間空氣吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd18.mp3",
+      "hint": "開頭是動詞祈使句，注意動詞「呼吸」的拼法結尾有 e。",
+      "phraseNote": "pause for a moment（停下來片刻）",
+      "tip": "breathe 長母音 /iː/ 加上尾音 /ð/，別誤寫成名詞 breath。"
+    },
+    {
+      "id": "fd19",
+      "text": "Do not miss out on handmade cakes during festive occasions.",
+      "zh": "在喜慶節日期間，千萬別錯過手工糕點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L09/fd19.mp3",
+      "hint": "否定祈使句搭配三字片語「錯過」，句尾名詞為複數。",
+      "phraseNote": "miss out on（錯過）",
+      "tip": "miss out on 三字緊密連讀，occasions 結尾的複數 -s 要聽清。"
+    },
+    {
+      "id": "fd20",
+      "text": "Never measure a joyful journey by speed alone.",
+      "zh": "永遠別只用速度來衡量一趟愉快的旅程。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L09/fd20.mp3",
+      "hint": "句首用 Never 加強語氣，留意動詞 measure 與介系詞 by。",
+      "phraseNote": "measure A by B（以 B 衡量 A）",
+      "tip": "joyful journey 雙重 j 頭韻節奏明快，alone 放在句尾表「僅僅」。"
+    }
+  ]
+}

@@ -1,0 +1,3097 @@
+{
+  "id": "G1-L07",
+  "num": 7,
+  "label": "第 07 回：阿姆斯特丹禁登肉類與高碳廣告",
+  "enTitle": "Clearing the Billboards: Amsterdam's Bold Ban on High-Carbon Ads",
+  "relatedReading": "對應高一閱讀第 7 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "billboard",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大型廣告看板；告示牌",
+      "colloc": "a roadside billboard（路邊的大型廣告看板）",
+      "ex": "A bright billboard stood right across from the train station.",
+      "exZh": "車站正對面立著一塊明亮的大型廣告看板。",
+      "audioW": "sail-listening/audio/G1-L07/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "bold",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "大膽的；果敢的",
+      "colloc": "a bold decision（大膽的決定）",
+      "ex": "City leaders made a bold choice to protect the climate.",
+      "exZh": "城市領導者為了保護氣候做出了大膽的選擇。",
+      "audioW": "sail-listening/audio/G1-L07/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "policy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "政策；方針",
+      "colloc": "a climate policy（氣候政策）",
+      "ex": "The new city policy focuses on cutting air pollution.",
+      "exZh": "這項新的城市政策著重於減少空氣污染。",
+      "audioW": "sail-listening/audio/G1-L07/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "ban",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "禁止；禁令",
+      "colloc": "ban smoking in parks（禁止在公園吸菸）",
+      "ex": "Several European cities plan to ban oil company ads.",
+      "exZh": "好幾個歐洲城市打算禁止石油公司的廣告。",
+      "audioW": "sail-listening/audio/G1-L07/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "carbon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "碳；碳排放",
+      "colloc": "cut carbon emissions（減少碳排放）",
+      "ex": "Taking the train creates far less carbon than flying.",
+      "exZh": "搭火車產生的碳排放比搭飛機少得多。",
+      "audioW": "sail-listening/audio/G1-L07/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "advertisement",
+      "type": "word",
+      "pos": "n.",
+      "zh": "廣告；廣告宣傳",
+      "colloc": "a street advertisement（街頭廣告）",
+      "ex": "That colorful advertisement caught every commuter's eye this morning.",
+      "exZh": "那則色彩繽紛的廣告今早吸引了每位通勤族的目光。",
+      "audioW": "sail-listening/audio/G1-L07/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "contract",
+      "type": "word",
+      "pos": "n.",
+      "zh": "合約；契約",
+      "colloc": "sign a contract（簽署合約）",
+      "ex": "The ad agency signed a five-year contract with the city.",
+      "exZh": "那家廣告公司與市政府簽了一份五年合約。",
+      "audioW": "sail-listening/audio/G1-L07/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "commercial",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "商業的；營利的",
+      "colloc": "a commercial area（商業區）",
+      "ex": "Bus shelters in commercial districts carry dozens of posters.",
+      "exZh": "商業區的公車候車亭貼著數十張海報。",
+      "audioW": "sail-listening/audio/G1-L07/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "fuel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "燃料",
+      "colloc": "clean fuel（潔淨燃料）",
+      "ex": "Modern electric buses no longer burn dirty fuel downtown.",
+      "exZh": "現代電動公車在市中心不再燃燒污染燃料。",
+      "audioW": "sail-listening/audio/G1-L07/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "cruise",
+      "type": "word",
+      "pos": "n.",
+      "zh": "郵輪之旅；乘船遊覽",
+      "colloc": "a luxury cruise（豪華郵輪之旅）",
+      "ex": "Large ocean cruises burn huge amounts of heavy oil.",
+      "exZh": "大型遠洋郵輪會消耗大量的重油。",
+      "audioW": "sail-listening/audio/G1-L07/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "remove",
+      "type": "word",
+      "pos": "v.",
+      "zh": "移除；撤除",
+      "colloc": "remove old posters（撤除舊海報）",
+      "ex": "Workers will remove the meat posters by Friday morning.",
+      "exZh": "工作人員將在週五上午前撤除這些肉類海報。",
+      "audioW": "sail-listening/audio/G1-L07/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "measure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "措施；辦法",
+      "colloc": "a safety measure（安全措施）",
+      "ex": "Officials introduced a fresh measure to cool the city.",
+      "exZh": "官員推出了一項為城市降溫的新措施。",
+      "audioW": "sail-listening/audio/G1-L07/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "support",
+      "type": "word",
+      "pos": "v.",
+      "zh": "支持；贊成",
+      "colloc": "support a green plan（支持環保計畫）",
+      "ex": "Many local voters support the cleaner street rules.",
+      "exZh": "許多當地選民支持更潔淨的街道規範。",
+      "audioW": "sail-listening/audio/G1-L07/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "advisor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "顧問；諮詢師",
+      "colloc": "a policy advisor（政策顧問）",
+      "ex": "Our club invited an environmental advisor to speak today.",
+      "exZh": "我們社團今天邀請了一位環境顧問來演講。",
+      "audioW": "sail-listening/audio/G1-L07/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "constant",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "持續的；不斷的",
+      "colloc": "constant noise（持續的噪音）",
+      "ex": "People grow tired of constant ads on every corner.",
+      "exZh": "人們對每個街角不間斷的廣告感到厭倦。",
+      "audioW": "sail-listening/audio/G1-L07/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "additional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "額外的；附加的",
+      "colloc": "additional costs（額外費用）",
+      "ex": "The town avoided charging residents any additional fees.",
+      "exZh": "該市避免向居民收取任何額外費用。",
+      "audioW": "sail-listening/audio/G1-L07/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "tax",
+      "type": "word",
+      "pos": "n.",
+      "zh": "稅；稅金",
+      "colloc": "a carbon tax（碳稅）",
+      "ex": "Shoppers dislike paying a higher tax on daily food.",
+      "exZh": "消費者不喜歡為日常食物支付更高的稅金。",
+      "audioW": "sail-listening/audio/G1-L07/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "advanced",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "先進的；進步的",
+      "colloc": "advanced technology（先進科技）",
+      "ex": "The city built an advanced bike network years ago.",
+      "exZh": "這座城市多年前就建置了先進的單車路網。",
+      "audioW": "sail-listening/audio/G1-L07/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "resident",
+      "type": "word",
+      "pos": "n.",
+      "zh": "居民；住戶",
+      "colloc": "local residents（當地居民）",
+      "ex": "Every resident received a flyer about the green rules.",
+      "exZh": "每位居民都收到了一張介紹環保規範的傳單。",
+      "audioW": "sail-listening/audio/G1-L07/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "advantage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "優勢；好處",
+      "colloc": "a clear advantage（明顯的優勢）",
+      "ex": "Quiet streets offer a big advantage for families nearby.",
+      "exZh": "安靜的街道對附近家庭來說是一大優勢。",
+      "audioW": "sail-listening/audio/G1-L07/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "positive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "正面的；積極的",
+      "colloc": "a positive change（正面的改變）",
+      "ex": "Students saw a positive shift in cafeteria food choices.",
+      "exZh": "學生看到學校餐廳餐點選擇出現了正面的轉變。",
+      "audioW": "sail-listening/audio/G1-L07/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "owner",
+      "type": "word",
+      "pos": "n.",
+      "zh": "店主；擁有者",
+      "colloc": "a shop owner（商店老闆）",
+      "ex": "The bakery owner switched to paper bags last spring.",
+      "exZh": "這家麵包店老闆去年春天改用紙袋了。",
+      "audioW": "sail-listening/audio/G1-L07/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "official",
+      "type": "word",
+      "pos": "n.",
+      "zh": "官員；公務員",
+      "colloc": "a city official（市政府官員）",
+      "ex": "A city official explained the new rules on television.",
+      "exZh": "一位市政府官員在電視上說明了這項新規。",
+      "audioW": "sail-listening/audio/G1-L07/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "budget",
+      "type": "word",
+      "pos": "n.",
+      "zh": "預算；經費",
+      "colloc": "a tight budget（吃緊的預算）",
+      "ex": "The school club runs its recycling drive on a small budget.",
+      "exZh": "學校社團靠著有限預算推動資源回收活動。",
+      "audioW": "sail-listening/audio/G1-L07/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "brand",
+      "type": "word",
+      "pos": "n.",
+      "zh": "品牌",
+      "colloc": "a well-known brand（知名品牌）",
+      "ex": "Young shoppers often check how green a brand is.",
+      "exZh": "年輕消費者經常會留意一個品牌夠不夠環保。",
+      "audioW": "sail-listening/audio/G1-L07/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "advertise",
+      "type": "word",
+      "pos": "v.",
+      "zh": "登廣告；宣傳",
+      "colloc": "advertise a product（替產品打廣告）",
+      "ex": "Car makers can still advertise electric models near stations.",
+      "exZh": "車商依然可以在車站附近為電動車款打廣告。",
+      "audioW": "sail-listening/audio/G1-L07/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "citizen",
+      "type": "word",
+      "pos": "n.",
+      "zh": "市民；公民",
+      "colloc": "an active citizen（積極的市民）",
+      "ex": "Ordinary citizens can join the meeting and share ideas.",
+      "exZh": "一般市民也能參加會議並分享想法。",
+      "audioW": "sail-listening/audio/G1-L07/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "worth",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "值得的",
+      "colloc": "be worth trying（值得一試）",
+      "ex": "Small green habits are always worth building early on.",
+      "exZh": "小小的環保習慣永遠值得趁早養成。",
+      "audioW": "sail-listening/audio/G1-L07/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "experiment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "實驗；新嘗試",
+      "colloc": "a bold experiment（大膽的新嘗試）",
+      "ex": "Other capitals are watching this urban climate experiment closely.",
+      "exZh": "其他首都正密切關注這場城市氣候實驗。",
+      "audioW": "sail-listening/audio/G1-L07/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "suggest",
+      "type": "word",
+      "pos": "v.",
+      "zh": "建議；提議",
+      "colloc": "suggest a solution（提出解決方案）",
+      "ex": "Critics suggest educating buyers instead of banning posters.",
+      "exZh": "反對者建議教育消費者，而不是禁止海報。",
+      "audioW": "sail-listening/audio/G1-L07/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "progress",
+      "type": "word",
+      "pos": "n.",
+      "zh": "進步；進展",
+      "colloc": "make real progress（取得實質進展）",
+      "ex": "The town made steady progress toward cleaner air.",
+      "exZh": "這座城鎮朝著更潔淨的空氣穩步前進。",
+      "audioW": "sail-listening/audio/G1-L07/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "require",
+      "type": "word",
+      "pos": "v.",
+      "zh": "要求；規定",
+      "colloc": "require less energy（需要較少能源）",
+      "ex": "The law will require bus stops to drop oil ads.",
+      "exZh": "這項法規將規定公車站撤下石油廣告。",
+      "audioW": "sail-listening/audio/G1-L07/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "high-carbon",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "高碳排的",
+      "colloc": "high-carbon products（高碳排產品）",
+      "ex": "Short flights and beef are both high-carbon choices.",
+      "exZh": "短程航班與牛肉都是高碳排的選擇。",
+      "audioW": "sail-listening/audio/G1-L07/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "eco-friendly",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "環保的；友善環境的",
+      "colloc": "eco-friendly packaging（環保包裝）",
+      "ex": "More cafes now reward customers for eco-friendly cups.",
+      "exZh": "現在有更多咖啡廳獎勵自帶環保杯的顧客。",
+      "audioW": "sail-listening/audio/G1-L07/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "decade",
+      "type": "word",
+      "pos": "n.",
+      "zh": "十年",
+      "colloc": "over the past decade（過去十年間）",
+      "ex": "Cycling grew rapidly across the city over the last decade.",
+      "exZh": "過去十年間，騎單車在這座城市迅速普及。",
+      "audioW": "sail-listening/audio/G1-L07/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "carbon neutral",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "碳中和的",
+      "colloc": "become carbon neutral（達成碳中和）",
+      "ex": "Amsterdam aims to become carbon neutral by twenty fifty.",
+      "exZh": "阿姆斯特丹目標在二〇五〇年前達成碳中和。",
+      "audioW": "sail-listening/audio/G1-L07/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "run on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "靠……動力運轉",
+      "colloc": "run on clean power（靠潔淨能源運轉）",
+      "ex": "All trams in this district run on wind power.",
+      "exZh": "這一區的所有電車都靠風力發電運轉。",
+      "audioW": "sail-listening/audio/G1-L07/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "lead to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "導致；促成",
+      "colloc": "lead to greener habits（促成更環保的習慣）",
+      "ex": "Fewer meat posters may lead to healthier lunch choices.",
+      "exZh": "減少肉類海報可能會促成更健康的午餐選擇。",
+      "audioW": "sail-listening/audio/G1-L07/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "over time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "隨著時間過去；長期下來",
+      "colloc": "change habits over time（長期下來改變習慣）",
+      "ex": "Public attitudes toward green travel soften over time.",
+      "exZh": "大眾對綠色旅遊的態度會隨著時間逐漸轉變。",
+      "audioW": "sail-listening/audio/G1-L07/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "cut out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "排除；戒除",
+      "colloc": "cut out red meat（戒除紅肉）",
+      "ex": "You do not need to cut out meat overnight.",
+      "exZh": "你不需要一夜之間就完全戒除肉類。",
+      "audioW": "sail-listening/audio/G1-L07/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "go too far",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "做得太過火；矯枉過正",
+      "colloc": "think a rule goes too far（認為規定太過火）",
+      "ex": "Some local merchants worry the ad ban goes too far.",
+      "exZh": "部分當地商家擔心這項廣告禁令做得太過火。",
+      "audioW": "sail-listening/audio/G1-L07/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "fossil fuel",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "化石燃料",
+      "colloc": "burn fossil fuel（燃燒化石燃料）",
+      "ex": "Burning fossil fuel warms our planet year after year.",
+      "exZh": "燃燒化石燃料讓我們的地球年復一年變暖。",
+      "audioW": "sail-listening/audio/G1-L07/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "public transport",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "大眾運輸",
+      "colloc": "use public transport（搭乘大眾運輸）",
+      "ex": "Affordable public transport helps drivers leave cars at home.",
+      "exZh": "平價的大眾運輸能幫助駕駛把車留在家裡。",
+      "audioW": "sail-listening/audio/G1-L07/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "plant-based diet",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "植物性飲食；蔬食飲食",
+      "colloc": "try a plant-based diet（嘗試蔬食飲食）",
+      "ex": "Trying a plant-based diet twice a week feels easy.",
+      "exZh": "每週嘗試兩天蔬食飲食其實很輕鬆。",
+      "audioW": "sail-listening/audio/G1-L07/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "take effect",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "生效；開始實施",
+      "colloc": "take effect next spring（明年春天生效）",
+      "ex": "The updated billboard rules take effect in May.",
+      "exZh": "更新後的廣告看板規定將於五月生效。",
+      "audioW": "sail-listening/audio/G1-L07/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "raise awareness",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "提升意識；喚起關注",
+      "colloc": "raise climate awareness（提升氣候意識）",
+      "ex": "School posters can raise awareness about wasted food.",
+      "exZh": "校園海報能提升大家對食物浪費的關注。",
+      "audioW": "sail-listening/audio/G1-L07/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "in the long run",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從長遠來看",
+      "colloc": "save money in the long run（從長遠來看省錢）",
+      "ex": "Cleaner streets benefit everyone's health in the long run.",
+      "exZh": "從長遠來看，更潔淨的街道有益於每個人的健康。",
+      "audioW": "sail-listening/audio/G1-L07/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "make sense",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "有道理；合情合理",
+      "colloc": "make complete sense（完全有道理）",
+      "ex": "Matching city billboards with green goals really makes sense.",
+      "exZh": "讓城市看板與環保目標保持一致真的很有道理。",
+      "audioW": "sail-listening/audio/G1-L07/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "rather than",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；與其……不如……",
+      "colloc": "bike rather than drive（騎車而不是開車）",
+      "ex": "Many commuters take the metro rather than driving downtown.",
+      "exZh": "許多通勤族選擇搭捷運，而不是開車進市中心。",
+      "audioW": "sail-listening/audio/G1-L07/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "take action",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "採取行動",
+      "colloc": "take bold action（採取大膽行動）",
+      "ex": "Young people want city halls to take action now.",
+      "exZh": "年輕人希望市政府現在就採取行動。",
+      "audioW": "sail-listening/audio/G1-L07/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L07/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Amsterdam introduced a bold policy to ban high-carbon posters from public billboards.",
+      "zh": "阿姆斯特丹推出了一項大膽政策，禁止在公共廣告看板上刊登高碳排海報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c01.mp3",
+      "tokens": [
+        "Amsterdam introduced a ",
+        {
+          "blank": "bold"
+        },
+        " ",
+        {
+          "blank": "policy"
+        },
+        " to ",
+        {
+          "blank": "ban"
+        },
+        " ",
+        {
+          "blank": "high-carbon"
+        },
+        " posters from public ",
+        {
+          "blank": "billboards"
+        },
+        "."
+      ],
+      "choices": [
+        "billboards",
+        "bold",
+        "high-carbon",
+        "police",
+        "boards",
+        "ban",
+        "band",
+        "build",
+        "policy"
+      ],
+      "phraseNote": "a bold policy（大膽政策）；ban A from B（禁止 A 出現在 B）。",
+      "tip": "注意 bold 與 build 母音不同，policy 重音在第一音節，別聽成 police。"
+    },
+    {
+      "id": "c02",
+      "text": "Workers began to remove meat advertisements from bus shelters across the commercial district.",
+      "zh": "工作人員開始撤除商業區公車候車亭裡的肉類廣告。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c02.mp3",
+      "tokens": [
+        "Workers began to ",
+        {
+          "blank": "remove"
+        },
+        " ",
+        {
+          "blank": "meat"
+        },
+        " ",
+        {
+          "blank": "advertisements"
+        },
+        " from bus ",
+        {
+          "blank": "shelters"
+        },
+        " across the ",
+        {
+          "blank": "commercial"
+        },
+        " district."
+      ],
+      "choices": [
+        "shelters",
+        "meet",
+        "meat",
+        "advertisements",
+        "commercial",
+        "move",
+        "advice",
+        "remove",
+        "common"
+      ],
+      "phraseNote": "remove A from B（從 B 移除 A）；commercial district（商業區）。",
+      "tip": "advertisements 音節較長，重音在 -ver- 或首音節，留意尾音複數 -s。"
+    },
+    {
+      "id": "c03",
+      "text": "Many local residents support this green measure because they want cleaner air downtown.",
+      "zh": "許多當地居民支持這項環保措施，因為他們想要市中心有更乾淨的空氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c03.mp3",
+      "tokens": [
+        "Many local ",
+        {
+          "blank": "residents"
+        },
+        " ",
+        {
+          "blank": "support"
+        },
+        " this green ",
+        {
+          "blank": "measure"
+        },
+        " because they want ",
+        {
+          "blank": "cleaner"
+        },
+        " air ",
+        {
+          "blank": "downtown"
+        },
+        "."
+      ],
+      "choices": [
+        "clearer",
+        "downtown",
+        "report",
+        "presidents",
+        "cleaner",
+        "measure",
+        "residents",
+        "treasure",
+        "support"
+      ],
+      "phraseNote": "support a measure（支持一項措施），這裡 measure 不是「測量」，而是「辦法／措施」。",
+      "tip": "注意 residents 和 presidents 差一個 p 音，measure 結尾是輕柔的 -sure。"
+    },
+    {
+      "id": "c04",
+      "text": "City officials explained that old ad contracts will expire before new rules take effect.",
+      "zh": "市政府官員說明，舊的廣告合約會在新規定生效前到期。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c04.mp3",
+      "tokens": [
+        "City ",
+        {
+          "blank": "officials"
+        },
+        " explained that old ad ",
+        {
+          "blank": "contracts"
+        },
+        " will ",
+        {
+          "blank": "expire"
+        },
+        " before new ",
+        {
+          "blank": "rules"
+        },
+        " take ",
+        {
+          "blank": "effect"
+        },
+        "."
+      ],
+      "choices": [
+        "rules",
+        "effect",
+        "officials",
+        "role",
+        "offices",
+        "contacts",
+        "affect",
+        "contracts",
+        "expire"
+      ],
+      "phraseNote": "take effect（生效、開始實施），是法規類聽力超高頻片語。",
+      "tip": "contracts 有 r 音，別跟 contacts（聯絡人）搞混；effect 在這裡是名詞。"
+    },
+    {
+      "id": "c05",
+      "text": "Every tram in the city center already runs on wind power rather than oil.",
+      "zh": "市中心的每輛電車都已經靠風力發電運轉，而不是石油。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c05.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "tram"
+        },
+        " in the city ",
+        {
+          "blank": "center"
+        },
+        " already ",
+        {
+          "blank": "runs"
+        },
+        " on wind ",
+        {
+          "blank": "power"
+        },
+        " ",
+        {
+          "blank": "rather"
+        },
+        " than oil."
+      ],
+      "choices": [
+        "power",
+        "runs",
+        "center",
+        "whether",
+        "train",
+        "tram",
+        "powder",
+        "rather",
+        "run"
+      ],
+      "phraseNote": "run on（靠……動力運轉）；rather than（而不是）。",
+      "tip": "runs on 會連音成 run-zon，注意第三人稱單數的 -s 尾音！"
+    },
+    {
+      "id": "c06",
+      "text": "Some shop owners worry that banning food ads could hurt their monthly budget badly.",
+      "zh": "部分商店老闆擔心，禁止食物廣告可能會嚴重影響他們的每月預算。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c06.mp3",
+      "tokens": [
+        "Some shop ",
+        {
+          "blank": "owners"
+        },
+        " worry that ",
+        {
+          "blank": "banning"
+        },
+        " food ads could ",
+        {
+          "blank": "hurt"
+        },
+        " their ",
+        {
+          "blank": "monthly"
+        },
+        " ",
+        {
+          "blank": "budget"
+        },
+        " badly."
+      ],
+      "choices": [
+        "budget",
+        "hurt",
+        "bucket",
+        "planning",
+        "banning",
+        "heart",
+        "monthly",
+        "owners",
+        "honors"
+      ],
+      "phraseNote": "shop owners（店主）；monthly budget（每月預算）。",
+      "tip": "owners 開頭是母音 o，沒有 h 音；budget 中的 d 不發音，別聽成 bucket。"
+    },
+    {
+      "id": "c07",
+      "text": "An environmental advisor argued that constant billboards quietly push people toward extra flights.",
+      "zh": "一位環境顧問主張，持續不斷的廣告看板會悄悄促使人們多搭飛機。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c07.mp3",
+      "tokens": [
+        "An environmental ",
+        {
+          "blank": "advisor"
+        },
+        " ",
+        {
+          "blank": "argued"
+        },
+        " that ",
+        {
+          "blank": "constant"
+        },
+        " billboards ",
+        {
+          "blank": "quietly"
+        },
+        " push people toward extra ",
+        {
+          "blank": "flights"
+        },
+        "."
+      ],
+      "choices": [
+        "argued",
+        "instant",
+        "quietly",
+        "agreed",
+        "advisor",
+        "flights",
+        "constant",
+        "advise",
+        "lights"
+      ],
+      "phraseNote": "constant billboards（無所不在的看板）；push people toward（促使人們傾向……）。",
+      "tip": "constant 和 instant 尾音相似，聽開頭的 con- 就能分辨；flights 結尾有 ts。"
+    },
+    {
+      "id": "c08",
+      "text": "Unlike an additional tax on beef, clearing street posters costs shoppers nothing at all.",
+      "zh": "不像對牛肉課徵額外稅金，撤除街頭海報完全不會讓消費者多花一毛錢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c08.mp3",
+      "tokens": [
+        "Unlike an ",
+        {
+          "blank": "additional"
+        },
+        " ",
+        {
+          "blank": "tax"
+        },
+        " on beef, ",
+        {
+          "blank": "clearing"
+        },
+        " street ",
+        {
+          "blank": "posters"
+        },
+        " costs shoppers ",
+        {
+          "blank": "nothing"
+        },
+        " at all."
+      ],
+      "choices": [
+        "tax",
+        "traditional",
+        "task",
+        "additional",
+        "posters",
+        "clearing",
+        "cleaning",
+        "pastors",
+        "nothing"
+      ],
+      "phraseNote": "an additional tax（額外稅金）；at all（完全不）。",
+      "tip": "tax 和 task 尾音順序相反（ks vs sk），additional 別聽成 traditional。"
+    },
+    {
+      "id": "c09",
+      "text": "Over time, fewer fossil fuel ads may lead to greener choices among young citizens.",
+      "zh": "長期下來，減少化石燃料廣告可能會促成年輕市民做出更環保的選擇。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c09.mp3",
+      "tokens": [
+        "Over time, ",
+        {
+          "blank": "fewer"
+        },
+        " ",
+        {
+          "blank": "fossil"
+        },
+        " fuel ads may ",
+        {
+          "blank": "lead"
+        },
+        " to ",
+        {
+          "blank": "greener"
+        },
+        " choices among young ",
+        {
+          "blank": "citizens"
+        },
+        "."
+      ],
+      "choices": [
+        "citizens",
+        "fossil",
+        "fewer",
+        "lead",
+        "greener",
+        "cities",
+        "cleaner",
+        "leave",
+        "fuel"
+      ],
+      "phraseNote": "Over time（隨著時間過去）；lead to（導致、促成）。",
+      "tip": "lead to 連音時 d 音會弱化，直接聽成 lee-to，要靠語境辨認。"
+    },
+    {
+      "id": "c10",
+      "text": "The city hopes to become carbon neutral within two decades through smart daily habits.",
+      "zh": "這座城市希望透過聰明的日常習慣，在二十年內達成碳中和。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c10.mp3",
+      "tokens": [
+        "The city hopes to ",
+        {
+          "blank": "become"
+        },
+        " ",
+        {
+          "blank": "carbon"
+        },
+        " ",
+        {
+          "blank": "neutral"
+        },
+        " within two ",
+        {
+          "blank": "decades"
+        },
+        " through smart daily ",
+        {
+          "blank": "habits"
+        },
+        "."
+      ],
+      "choices": [
+        "details",
+        "natural",
+        "rabbits",
+        "habits",
+        "become",
+        "neutral",
+        "decades",
+        "cartoon",
+        "carbon"
+      ],
+      "phraseNote": "carbon neutral（碳中和的）；within two decades（二十年內）。",
+      "tip": "neutral（中立的／中和的）和 natural（自然的）發音很近，注意首音節母音！"
+    },
+    {
+      "id": "c11",
+      "text": "Travel brands can no longer advertise ocean cruises near busy train stations downtown.",
+      "zh": "旅遊品牌再也不能在市中心繁忙的火車站附近宣傳遠洋郵輪之旅。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c11.mp3",
+      "tokens": [
+        "Travel ",
+        {
+          "blank": "brands"
+        },
+        " can no longer ",
+        {
+          "blank": "advertise"
+        },
+        " ocean ",
+        {
+          "blank": "cruises"
+        },
+        " near ",
+        {
+          "blank": "busy"
+        },
+        " train ",
+        {
+          "blank": "stations"
+        },
+        " downtown."
+      ],
+      "choices": [
+        "advise",
+        "cruises",
+        "brands",
+        "clues",
+        "stands",
+        "advertise",
+        "stations",
+        "busy",
+        "bands"
+      ],
+      "phraseNote": "no longer（不再）；advertise + 產品（替……打廣告）。",
+      "tip": "brands 有 r 音別聽成 bands；advertise 有三個音節，別和 advise 混淆。"
+    },
+    {
+      "id": "c12",
+      "text": "Critics claim the city council went too far by controlling what legal firms show.",
+      "zh": "批評者宣稱，市議會管制合法企業展示的內容做得太過火了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c12.mp3",
+      "tokens": [
+        "Critics ",
+        {
+          "blank": "claim"
+        },
+        " the city ",
+        {
+          "blank": "council"
+        },
+        " went too ",
+        {
+          "blank": "far"
+        },
+        " by ",
+        {
+          "blank": "controlling"
+        },
+        " what ",
+        {
+          "blank": "legal"
+        },
+        " firms show."
+      ],
+      "choices": [
+        "far",
+        "local",
+        "claim",
+        "calm",
+        "council",
+        "cancel",
+        "legal",
+        "controlling",
+        "fast"
+      ],
+      "phraseNote": "go too far（做得太過火、矯枉過正），過去式為 went too far。",
+      "tip": "council（議會）與 cancel（取消）極易聽混，注意首音節 /kaʊn/ 與 /kæn/。"
+    },
+    {
+      "id": "c13",
+      "text": "Supporters say the new rule makes sense because public spaces belong to every citizen.",
+      "zh": "支持者表示這項新規很有道理，因為公共空間屬於每一位市民。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Supporters"
+        },
+        " say the new rule ",
+        {
+          "blank": "makes"
+        },
+        " ",
+        {
+          "blank": "sense"
+        },
+        " because public ",
+        {
+          "blank": "spaces"
+        },
+        " ",
+        {
+          "blank": "belong"
+        },
+        " to every citizen."
+      ],
+      "choices": [
+        "since",
+        "sense",
+        "spaces",
+        "Reporters",
+        "makes",
+        "places",
+        "belong",
+        "takes",
+        "Supporters"
+      ],
+      "phraseNote": "make sense（有道理）；belong to（屬於）。",
+      "tip": "sense 與 since 母音相近，makes sense 的兩個 s 會連在一起念。"
+    },
+    {
+      "id": "c14",
+      "text": "A restaurant owner suggested promoting plant-based meals rather than banning steak signs outright.",
+      "zh": "一位餐廳老闆建議推廣蔬食餐點，而不是直接禁止牛排招牌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c14.mp3",
+      "tokens": [
+        "A restaurant owner ",
+        {
+          "blank": "suggested"
+        },
+        " ",
+        {
+          "blank": "promoting"
+        },
+        " ",
+        {
+          "blank": "plant-based"
+        },
+        " meals ",
+        {
+          "blank": "rather"
+        },
+        " than banning steak signs ",
+        {
+          "blank": "outright"
+        },
+        "."
+      ],
+      "choices": [
+        "removing",
+        "outright",
+        "rather",
+        "steak",
+        "protected",
+        "plant-based",
+        "promoting",
+        "alright",
+        "suggested"
+      ],
+      "phraseNote": "suggest + V-ing（建議做……）；rather than（而不是）。",
+      "tip": "suggested 結尾 -ed 念 /ɪd/，音節清楚；outright 意為「直接了當地」。"
+    },
+    {
+      "id": "c15",
+      "text": "This advanced public transport network gives riders a real advantage during rush hour.",
+      "zh": "這套先進的大眾運輸路網在尖峰時段為乘客帶來實質優勢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c15.mp3",
+      "tokens": [
+        "This ",
+        {
+          "blank": "advanced"
+        },
+        " public ",
+        {
+          "blank": "transport"
+        },
+        " ",
+        {
+          "blank": "network"
+        },
+        " gives riders a real ",
+        {
+          "blank": "advantage"
+        },
+        " during ",
+        {
+          "blank": "rush"
+        },
+        " hour."
+      ],
+      "choices": [
+        "transfer",
+        "transport",
+        "average",
+        "advanced",
+        "advice",
+        "homework",
+        "rush",
+        "network",
+        "advantage"
+      ],
+      "phraseNote": "public transport（大眾運輸）；give sb. an advantage（帶給某人優勢）。",
+      "tip": "advanced 與 advantage 同一字族，一個是形容詞，一個是名詞，留意重音位置。"
+    },
+    {
+      "id": "c16",
+      "text": "You do not need to cut out meat completely to make steady climate progress.",
+      "zh": "你不需要完全戒除肉類，也能在氣候行動上取得穩步進展。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c16.mp3",
+      "tokens": [
+        "You do not need to ",
+        {
+          "blank": "cut"
+        },
+        " out meat ",
+        {
+          "blank": "completely"
+        },
+        " to make ",
+        {
+          "blank": "steady"
+        },
+        " ",
+        {
+          "blank": "climate"
+        },
+        " ",
+        {
+          "blank": "progress"
+        },
+        "."
+      ],
+      "choices": [
+        "progress",
+        "commonly",
+        "cut",
+        "steady",
+        "put",
+        "climate",
+        "ready",
+        "process",
+        "completely"
+      ],
+      "phraseNote": "cut out（戒除、排除）；make steady progress（取得穩步進展）。",
+      "tip": "cut out 會連音成 cu-tout；progress（進展）與 process（過程）只差一個子音。"
+    },
+    {
+      "id": "c17",
+      "text": "Other European capitals see this bold experiment as a signal worth watching closely.",
+      "zh": "其他歐洲首都將這場大膽實驗視為值得密切觀察的訊號。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c17.mp3",
+      "tokens": [
+        "Other European ",
+        {
+          "blank": "capitals"
+        },
+        " see this bold ",
+        {
+          "blank": "experiment"
+        },
+        " as a ",
+        {
+          "blank": "signal"
+        },
+        " ",
+        {
+          "blank": "worth"
+        },
+        " watching ",
+        {
+          "blank": "closely"
+        },
+        "."
+      ],
+      "choices": [
+        "capitals",
+        "worse",
+        "experiment",
+        "closely",
+        "worth",
+        "experience",
+        "chapters",
+        "signal",
+        "single"
+      ],
+      "phraseNote": "see A as B（將 A 視為 B）；be worth + V-ing（值得做……）。",
+      "tip": "experiment（實驗）和 experience（經驗）開頭相同，要聽到結尾 -ment。"
+    },
+    {
+      "id": "c18",
+      "text": "In the long run, eco-friendly street posters could raise awareness among teenage commuters.",
+      "zh": "從長遠來看，環保的街頭海報能提升青少年通勤族的環保意識。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c18.mp3",
+      "tokens": [
+        "In the ",
+        {
+          "blank": "long"
+        },
+        " run, ",
+        {
+          "blank": "eco-friendly"
+        },
+        " street posters could ",
+        {
+          "blank": "raise"
+        },
+        " ",
+        {
+          "blank": "awareness"
+        },
+        " among teenage ",
+        {
+          "blank": "commuters"
+        },
+        "."
+      ],
+      "choices": [
+        "awareness",
+        "awake",
+        "rise",
+        "long",
+        "computers",
+        "eco-friendly",
+        "commuters",
+        "raise",
+        "wrong"
+      ],
+      "phraseNote": "in the long run（從長遠來看）；raise awareness（提升意識）。",
+      "tip": "commuters（通勤族）與 computers（電腦）只差一個 p 音，上下文能幫你秒判。"
+    },
+    {
+      "id": "c19",
+      "text": "The fresh policy requires ad agencies to replace gas car signs with electric models.",
+      "zh": "這項新政策要求廣告公司把燃油車看板換成電動車款。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/c19.mp3",
+      "tokens": [
+        "The fresh policy ",
+        {
+          "blank": "requires"
+        },
+        " ad ",
+        {
+          "blank": "agencies"
+        },
+        " to ",
+        {
+          "blank": "replace"
+        },
+        " gas car signs with ",
+        {
+          "blank": "electric"
+        },
+        " ",
+        {
+          "blank": "models"
+        },
+        "."
+      ],
+      "choices": [
+        "emergencies",
+        "medals",
+        "electric",
+        "requires",
+        "replace",
+        "repeat",
+        "retires",
+        "models",
+        "agencies"
+      ],
+      "phraseNote": "require sb. to V（要求某人做……）；replace A with B（用 B 取代 A）。",
+      "tip": "models（車款、模型）與 medals（獎牌）母音有別，replace 別聽成 repeat。"
+    },
+    {
+      "id": "c20",
+      "text": "Students felt positive when their mayor promised to take action on neighborhood air quality.",
+      "zh": "當市長承諾針對社區空氣品質採取行動時，學生們感到很正向。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/c20.mp3",
+      "tokens": [
+        "Students felt ",
+        {
+          "blank": "positive"
+        },
+        " when their ",
+        {
+          "blank": "mayor"
+        },
+        " ",
+        {
+          "blank": "promised"
+        },
+        " to take ",
+        {
+          "blank": "action"
+        },
+        " on neighborhood air ",
+        {
+          "blank": "quality"
+        },
+        "."
+      ],
+      "choices": [
+        "quality",
+        "major",
+        "promised",
+        "possible",
+        "practiced",
+        "action",
+        "quantity",
+        "positive",
+        "mayor"
+      ],
+      "phraseNote": "take action on（針對……採取行動）；air quality（空氣品質）。",
+      "tip": "quality（品質）和 quantity（數量）是高頻易混字，mayor 別聽成 major。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "make sense",
+      "sentence": "Honestly, clearing meat and oil posters from city bus stops makes complete sense to me.",
+      "sentenceZh": "說實話，把肉類和石油海報從市區公車站撤除，對我來說完全合情合理。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m01.mp3",
+      "prompt": "聽完這句話，說話者對撤除公車站高碳排海報抱持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這項做法過於激進，應該先開放討論"
+        },
+        {
+          "key": "B",
+          "text": "完全認同這項措施，覺得這做法合情合理"
+        },
+        {
+          "key": "C",
+          "text": "擔心撤除海報會讓通勤族錯過重要的旅遊資訊"
+        },
+        {
+          "key": "D",
+          "text": "認為這項規定只適合用在郊區，不適合市中心"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "聽到 makes complete sense to me（對我來說完全合理）就知道說話者明確支持。",
+      "phraseNote": "make sense（有道理；合情合理）",
+      "tip": "Honestly 開頭常引出個人真實立場，後面緊接的 makes complete sense 是關鍵句。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "go too far",
+      "sentence": "I care about the planet, but banning legal restaurant ads on street corners goes a bit too far.",
+      "sentenceZh": "我在乎地球環境，但連街角合法餐廳的廣告都要禁止，未免有點太過火了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m02.mp3",
+      "prompt": "說話者對禁止街角餐廳廣告的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為市政府應該立刻擴大禁止所有餐飲宣傳"
+        },
+        {
+          "key": "B",
+          "text": "覺得餐廳本來就不該在街角租用廣告看板"
+        },
+        {
+          "key": "C",
+          "text": "相信這項禁令很快就會帶動當地經濟成長"
+        },
+        {
+          "key": "D",
+          "text": "雖然關心環保，但覺得這項禁令管得太嚴苛了"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "句型「I care about..., but ... goes a bit too far」是經典的先讓步再反對，重點在 but 後面。",
+      "phraseNote": "go too far（做得太過火；矯枉過正）",
+      "tip": "聽到轉折詞 but 時要立刻提高警覺，說話者的真正立場通常出現在 but 之後。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "rather than",
+      "sentence": "Rather than raising food taxes, the city chose to remove high-carbon ads from public spaces.",
+      "sentenceZh": "市政府沒有調高食物稅，而是選擇把高碳排廣告從公共空間移除。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m03.mp3",
+      "prompt": "根據這句話，市政府採取了哪一種做法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "選擇撤除公共空間的高碳排廣告，而不是加徵食物稅"
+        },
+        {
+          "key": "B",
+          "text": "同時調高肉類稅金並拆除市區所有公車候車亭"
+        },
+        {
+          "key": "C",
+          "text": "決定改向廣告公司課徵重稅，以補貼當地農夫"
+        },
+        {
+          "key": "D",
+          "text": "暫緩撤除海報的計畫，先針對食物價格進行調查"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Rather than A, ... chose B 表示「沒有做 A，而是選擇做 B」，別把前後顛倒！",
+      "phraseNote": "rather than（而不是；與其……不如……）",
+      "tip": "聽力考題超愛考 rather than 與 instead of，聽到時先記住後面接的是「沒做」的選項。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "worth",
+      "sentence": "Even if the ad ban only shifts a few habits at first, this green experiment is still worth trying.",
+      "sentenceZh": "即使廣告禁令一開始只改變少數人的習慣，這場環保新嘗試依然值得一試。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m04.mp3",
+      "prompt": "說話者對這項廣告禁令實驗抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為如果無法立刻見效，就不該浪費預算推動"
+        },
+        {
+          "key": "B",
+          "text": "覺得民眾的飲食習慣根深蒂固，根本不可能改變"
+        },
+        {
+          "key": "C",
+          "text": "肯定這項嘗試的價值，認為就算初期成效有限也值得一試"
+        },
+        {
+          "key": "D",
+          "text": "建議等其他歐洲城市先成功後，再決定要不要跟進"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even if...（即使……）引出可能缺點，主句 is still worth trying 展現正面支持的態度。",
+      "phraseNote": "be worth + V-ing（值得做……）",
+      "tip": "留意 still worth trying 的重音落在 worth，千萬別和 worse（更糟的）聽混！"
+    },
+    {
+      "id": "m05",
+      "targetWord": "budget",
+      "sentence": "The city does not rely heavily on meat posters, so the ban will barely dent its annual budget.",
+      "sentenceZh": "這座城市並不高度依賴肉類海報的收入，因此禁令幾乎不會衝擊年度預算。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m05.mp3",
+      "prompt": "關於這項禁令對市政府預算的影響，說話者認為如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對市政府年度預算的衝擊微乎其微"
+        },
+        {
+          "key": "B",
+          "text": "會導致市政府損失將近一半的公共建設經費"
+        },
+        {
+          "key": "C",
+          "text": "迫使市政府必須縮減大眾運輸的班次來省錢"
+        },
+        {
+          "key": "D",
+          "text": "將讓肉類品牌必須支付更高的廣告租金"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "barely dent（幾乎不會造成衝擊）是溫和的否定語氣，加上前面說 does not rely heavily，可知影響極小。",
+      "phraseNote": "annual budget（年度預算）；barely（幾乎不）",
+      "tip": "聽到 barely、hardly 等準否定副詞時，要意識到整句意思偏向「幾乎沒有」。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "cut out",
+      "sentence": "You do not have to cut out beef completely; skipping it twice a week already helps.",
+      "sentenceZh": "你不必完全戒掉牛肉，每週少吃兩次就已經很有幫助了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m06.mp3",
+      "prompt": "說話者想給聽眾什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了身體健康，應該立刻徹底放棄所有肉類料理"
+        },
+        {
+          "key": "B",
+          "text": "每週至少要吃兩次牛肉，才能維持均衡的營養"
+        },
+        {
+          "key": "C",
+          "text": "不需要完全戒吃牛肉，每週減少幾次就有助於環保"
+        },
+        {
+          "key": "D",
+          "text": "在學校餐廳點餐時，應該優先選擇價格最低的餐點"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "do not have to（不必）點出彈性建議，後面 skipping it twice a week already helps 強調循序漸進。",
+      "phraseNote": "cut out（戒除；排除）",
+      "tip": "別一聽到 cut out beef 就選「完全戒掉」，前面的 do not have to 才是語氣關鍵。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "over time",
+      "sentence": "Critics doubt one rule can change minds overnight, yet fewer ads really reshape habits over time.",
+      "sentenceZh": "批評者懷疑單一法規無法一夜改變人心，但減少廣告長期下來確實會重塑習慣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m07.mp3",
+      "prompt": "說話者如何回應批評者的質疑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同意批評者的看法，認為廣告禁令完全無法影響消費行為"
+        },
+        {
+          "key": "B",
+          "text": "雖然不指望一夜見效，但相信減少廣告長期下來能改變習慣"
+        },
+        {
+          "key": "C",
+          "text": "認為只要加強罰則，就能在幾天內徹底改變市民的想法"
+        },
+        {
+          "key": "D",
+          "text": "主張應該改用電視廣告來取代街頭的大型看板"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "yet（然而）後面才是說話者自己的觀點：強調 over time（長期下來）會帶來實質改變。",
+      "phraseNote": "over time（隨著時間過去；長期下來）",
+      "tip": "注意轉折詞 yet 的功能等同於 but，聽到 yet 要專心抓後面的核心主張。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "contract",
+      "sentence": "No existing billboard contracts were broken, because the city waited until old deals ended naturally.",
+      "sentenceZh": "既有的廣告看板合約都沒有被違約終止，因為市政府等到舊合約自然到期。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m08.mp3",
+      "prompt": "關於市政府處理既有廣告合約的方式，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "市政府為了趕時間，提前解約並支付了高額違約金"
+        },
+        {
+          "key": "B",
+          "text": "廣告公司拒絕配合新規，決定把看板搬到鄰近城市"
+        },
+        {
+          "key": "C",
+          "text": "所有廣告業者都被迫免費替市政府張貼環保海報"
+        },
+        {
+          "key": "D",
+          "text": "市政府尊重既有合約，等舊合約自然期滿後才實施新規"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "No ... were broken 與 waited until old deals ended naturally 說明市政府沒有強行毀約。",
+      "phraseNote": "existing contract（既有合約）",
+      "tip": "聽懂開頭的 No existing... 很關鍵，避免漏聽否定詞而選成相反意思。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "run on",
+      "sentence": "Since our local buses already run on clean electricity, keeping fossil fuel ads felt out of place.",
+      "sentenceZh": "既然我們當地的公車都已經靠潔淨電力行駛，繼續留著化石燃料廣告就顯得格格不入。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m09.mp3",
+      "prompt": "說話者為什麼覺得公車站不適合留著化石燃料廣告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為當地公車已全面電動化，留著石化燃料廣告顯得矛盾"
+        },
+        {
+          "key": "B",
+          "text": "因為公車司機抱怨廣告看板擋住了靠站時的視線"
+        },
+        {
+          "key": "C",
+          "text": "因為化石燃料公司不願意負擔公車站的清潔維修費用"
+        },
+        {
+          "key": "D",
+          "text": "因為大多數乘客都改騎單車，根本沒人看公車站牌"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "out of place（格格不入、不協調）呼應前面「公車已用潔淨電力」，指出政策與廣告內容相衝突。",
+      "phraseNote": "run on（靠……動力運轉）；out of place（格格不入）",
+      "tip": "Since 放句首常表「既然、因為」，用來引出後面結論的理由。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "constant",
+      "sentence": "Walking to school feels much calmer without constant posters pushing cheap flights and fast food.",
+      "sentenceZh": "少了不斷推銷廉價機票和速食的海報，走路上學的感覺平靜多了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m10.mp3",
+      "prompt": "這句話透露出說話者有什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得走路上學的路線太遠，希望學校能加開接駁車"
+        },
+        {
+          "key": "B",
+          "text": "抱怨沒有優惠海報後，很難找到便宜的機票和餐廳"
+        },
+        {
+          "key": "C",
+          "text": "喜歡撤除高碳排推銷海報後，街頭變得更寧靜舒服"
+        },
+        {
+          "key": "D",
+          "text": "認為學生不該在通勤途中把注意力放在路邊商店"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "feels much calmer without...（少了……感覺平靜多了）清楚表達對減少街頭廣告的正面感受。",
+      "phraseNote": "constant（持續不斷的）",
+      "tip": "注意比較級 much calmer 的正向語氣，以及 without 表達「沒有了那些干擾」。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "suggest",
+      "sentence": "Rather than blaming individual drivers, the advisor suggested making public transport faster and cheaper.",
+      "sentenceZh": "那位顧問建議讓大眾運輸更快速且便宜，而不是一味責怪個別駕駛人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m11.mp3",
+      "prompt": "這位顧問認為改善交通排碳最好的方式是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對每天開車進市區的駕駛人開立高額罰單"
+        },
+        {
+          "key": "B",
+          "text": "全面禁止私家車在平日進入住宅區街道"
+        },
+        {
+          "key": "C",
+          "text": "要求每位市民每個月至少搭乘十次地鐵"
+        },
+        {
+          "key": "D",
+          "text": "提升大眾運輸的速度並降低票價，而非指責駕駛"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Rather than blaming... 排除「指責駕駛」，suggested 後面才是顧問真正提倡的做法。",
+      "phraseNote": "suggest + V-ing（建議做……）；public transport（大眾運輸）",
+      "tip": "遇到 Rather than A, B 結構時，直接把注意力鎖定在後半句 B 就能快速選出正解。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "advertise",
+      "sentence": "Keep in mind that firms can still advertise online; the rule only covers public streets and stations.",
+      "sentenceZh": "別忘了企業仍然可以在網路上打廣告，這項規定只涵蓋公共街道與車站。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m12.mp3",
+      "prompt": "說話者說這句話最主要是想澄清什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "市政府很快就會把廣告禁令擴大到所有社群網站"
+        },
+        {
+          "key": "B",
+          "text": "這項禁令僅限於公共街道與車站，並未禁止網路廣告"
+        },
+        {
+          "key": "C",
+          "text": "企業以後在網路上登廣告必須先向市政府申請執照"
+        },
+        {
+          "key": "D",
+          "text": "車站裡的廣告看板將全面改由網路電商業者承租"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Keep in mind（別忘了、請注意）用來澄清禁令範圍：only covers public streets and stations。",
+      "phraseNote": "keep in mind（記住；別忘了）；advertise online（在網路上打廣告）",
+      "tip": "注意限定副詞 only，它往往用來縮小範圍、反駁過度誇張的誤解。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "positive",
+      "sentence": "Most teenagers I spoke with reacted in a surprisingly positive way to the city's bold climate move.",
+      "sentenceZh": "我聊過的大多數青少年對市政府這項大膽的氣候行動都反應得出乎意料地正面。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m13.mp3",
+      "prompt": "根據說話者的觀察，青少年對這項城市氣候政策的反應如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "大多數青少年給予比預期更正面的支持與肯定"
+        },
+        {
+          "key": "B",
+          "text": "多數青少年因為太忙於課業，完全沒注意到這項新聞"
+        },
+        {
+          "key": "C",
+          "text": "只有少數參加環保社團的學生贊成這項新規定"
+        },
+        {
+          "key": "D",
+          "text": "許多青少年反對這項政策，認為它限制了消費自由"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "surprisingly positive way（出乎意料地正面）直接點出青少年的高度認同。",
+      "phraseNote": "react in a positive way（做出正面反應）",
+      "tip": "別漏聽 Most teenagers 與 positive，避免被「少數」或「反對」等干擾選項騙到。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "owner",
+      "sentence": "One local butcher admitted sales barely changed after the billboards disappeared from the subway.",
+      "sentenceZh": "一位當地肉舖老闆坦言，地鐵裡的大型看板撤除後，他的生意幾乎沒有改變。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m14.mp3",
+      "prompt": "這位當地肉舖老闆的說法說明了什麼情況？",
+      "options": [
+        {
+          "key": "A",
+          "text": "地鐵撤除肉類看板後，肉舖的營業額大幅下滑"
+        },
+        {
+          "key": "B",
+          "text": "為了彌補損失，肉舖決定改賣蔬食漢堡與沙拉"
+        },
+        {
+          "key": "C",
+          "text": "許多顧客特地跑來抗議市政府撤除廣告的做法"
+        },
+        {
+          "key": "D",
+          "text": "撤除地鐵看板並沒有對他的店面銷售造成明顯衝擊"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "admitted（坦言）搭配 sales barely changed（銷量幾乎沒變），顯示當地小店並未如擔憂般受創。",
+      "phraseNote": "barely changed（幾乎沒有改變）",
+      "tip": "聽到 barely 就要聯想到「幾乎沒有」，不要只聽到 changed 就以為生意大變！"
+    },
+    {
+      "id": "m15",
+      "targetWord": "experiment",
+      "sentence": "Mayors from Madrid to Tokyo are studying Amsterdam's experiment before drafting similar rules at home.",
+      "sentenceZh": "從馬德里到東京的市長都在研究阿姆斯特丹的這場實驗，再決定是否在自己城市擬定類似規範。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m15.mp3",
+      "prompt": "這句話說明其他國家的城市領袖對阿姆斯特丹的新規抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "公開批評阿姆斯特丹的做法不切實際，拒絕效法"
+        },
+        {
+          "key": "B",
+          "text": "正密切觀察研究其成效，作為自家制定類似政策的參考"
+        },
+        {
+          "key": "C",
+          "text": "已經聯合簽署協議，決定下個月同步實施相同禁令"
+        },
+        {
+          "key": "D",
+          "text": "認為這項政策只適用於人口稀少的小城鎮"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "studying ... before drafting similar rules 表示正在觀望研究、當作借鏡。",
+      "phraseNote": "draft a rule（擬定規範）",
+      "tip": "注意 before drafting（在擬定之前），表示還沒正式實施，不要選成「已經同步實施」。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "in the long run",
+      "sentence": "Switching to plant-based lunches takes a little effort now, but it saves money and lowers emissions in the long run.",
+      "sentenceZh": "改吃蔬食午餐現在需要一點適應，但從長遠來看既省錢又能減少排碳。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m16.mp3",
+      "prompt": "說話者如何看待改吃蔬食午餐這件事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為蔬食午餐價格偏高，不適合預算有限的學生"
+        },
+        {
+          "key": "B",
+          "text": "覺得改吃蔬食太花時間，因此不建議大家輕易嘗試"
+        },
+        {
+          "key": "C",
+          "text": "雖然初期需要一點努力，但長遠來看省錢又環保"
+        },
+        {
+          "key": "D",
+          "text": "指出只有餐廳廚師才懂得如何做出美味的蔬食餐點"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "takes a little effort now, but... 結構先承認短期不便，再強調長遠雙重好處（省錢＋減碳）。",
+      "phraseNote": "in the long run（從長遠來看）；plant-based（植物性的；蔬食的）",
+      "tip": "聽到 but 後的 saves money and lowers emissions，就能精準對應「省錢又環保」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "raise awareness",
+      "sentence": "Even a simple sticker on a bus stop cannot fix global warming alone, yet it definitely raises awareness.",
+      "sentenceZh": "即使公車站的一張簡單標語無法單獨解決全球暖化，它絕對能提升大眾的環保意識。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m17.mp3",
+      "prompt": "說話者對公車站環保標語的作用有何看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為光靠街頭標語就能徹底解決全球暖化危機"
+        },
+        {
+          "key": "B",
+          "text": "覺得在公車站貼標語毫無意義，只會製造更多垃圾"
+        },
+        {
+          "key": "C",
+          "text": "建議把標語改成電子螢幕，才能吸引年輕人的注意"
+        },
+        {
+          "key": "D",
+          "text": "雖無法單靠它解決暖化，但確實有助於喚起大眾關注"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "cannot fix ... alone, yet it definitely raises awareness 展現務實而肯定的看法。",
+      "phraseNote": "raise awareness（提升意識；喚起關注）",
+      "tip": "留意 alone（單獨）與 yet definitely（但絕對……）的語氣對比。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "require",
+      "sentence": "City planners noted that real climate progress requires both smarter laws and everyday citizen support.",
+      "sentenceZh": "城市規劃師指出，真正的氣候進展既需要更聰明的法規，也需要市民的日常支持。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m18.mp3",
+      "prompt": "根據城市規劃師的說法，推動氣候進展需要什麼條件？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同時仰賴完善的法規與市民在日常生活中的支持"
+        },
+        {
+          "key": "B",
+          "text": "完全交由市政府立法強制執行，不需要民眾參與"
+        },
+        {
+          "key": "C",
+          "text": "只要市民自發減少消費，就不需要制定任何新法規"
+        },
+        {
+          "key": "D",
+          "text": "必須先大幅提高公車票價，才能籌措足夠的環保經費"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "both A and B（A 與 B 兩者皆需要）點出政府立法與民眾支持缺一不可。",
+      "phraseNote": "require（需要；要求）；make progress（取得進展）",
+      "tip": "聽到 both ... and ... 結構時，選項中只強調單一方的說法通常都是陷阱！"
+    },
+    {
+      "id": "m19",
+      "targetWord": "advantage",
+      "sentence": "Because Amsterdam already has an advanced cycling network, residents enjoy a clear advantage when cutting car use.",
+      "sentenceZh": "因為阿姆斯特丹早已擁有先進的單車路網，居民在減少開車時享有明顯優勢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/m19.mp3",
+      "prompt": "為什麼阿姆斯特丹居民比較容易減少開車？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為當地油價是全歐洲最高的，很少人買得起汽車"
+        },
+        {
+          "key": "B",
+          "text": "因為市政府免費贈送每位成年市民一輛電動單車"
+        },
+        {
+          "key": "C",
+          "text": "因為這座城市原本就建置了完善先進的單車路網"
+        },
+        {
+          "key": "D",
+          "text": "因為市中心所有的馬路都已經全面改建成公園步道"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Because 清楚說明原因：already has an advanced cycling network（早已擁有先進的單車路網）。",
+      "phraseNote": "an advanced network（先進的路網）；a clear advantage（明顯優勢）",
+      "tip": "注意 already（已經）表達既有條件，別被「免費贈送單車」等沒提到的細節干擾。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "take action",
+      "sentence": "Waiting for a perfect policy only wastes precious years; cities need to take practical action today.",
+      "sentenceZh": "一味等待完美政策只會浪費寶貴的歲月；城市今天就必須採取務實行動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/m20.mp3",
+      "prompt": "說話者最想傳達什麼核心主張？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在找到毫無缺點的方案之前，各城市都應該按兵不動"
+        },
+        {
+          "key": "B",
+          "text": "不該為了追求完美而拖延，城市現在就該展開務實行動"
+        },
+        {
+          "key": "C",
+          "text": "氣候政策應該交由國際組織統一制定，地方政府不必介入"
+        },
+        {
+          "key": "D",
+          "text": "過去幾年各城市的環保政策已經足夠完善，無須再調整"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "only wastes precious years（只會浪費寶貴歲月）批判拖延，呼籲 take practical action today。",
+      "phraseNote": "take action（採取行動）；precious（寶貴的）",
+      "tip": "聽懂前半句的負面評價 wastes precious years，就能立刻對比出後半句的迫切呼籲。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you hear Amsterdam is banning meat and oil posters from public bus stops?",
+      "stemZh": "你聽說阿姆斯特丹要禁止公車站張貼肉類和石油海報了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I usually take the bus at seven thirty.",
+          "zh": "是的，我通常七點半搭公車。",
+          "audio": "sail-listening/audio/G1-L07/r01_a.mp3",
+          "trap": "同字陷阱：聽到 bus 就只回答自己搭公車的時間。"
+        },
+        {
+          "key": "B",
+          "text": "No, I had noodles instead of steak for lunch.",
+          "zh": "沒有，我午餐吃麵沒吃牛排。",
+          "audio": "sail-listening/audio/G1-L07/r01_b.mp3",
+          "trap": "答非所問：抓到 meat 卻聊起自己的午餐。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, I read about that bold climate policy this morning.",
+          "zh": "聽說了，我今天早上剛讀到那項大膽的氣候政策。",
+          "audio": "sail-listening/audio/G1-L07/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can stop by the post office after class.",
+          "zh": "當然，你下課後可以順路去郵局。",
+          "audio": "sail-listening/audio/G1-L07/r01_d.mp3",
+          "trap": "諧音陷阱：把 posters（海報）聽成 post office（郵局）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "banning meat and oil posters ↔ that bold climate policy",
+      "explanation": "對方問你有沒有聽說阿姆斯特丹的新禁令，(C) 用「今早剛讀到那項大膽的氣候政策」自然接話。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Do you think removing high-carbon billboards will really change how people shop?",
+      "stemZh": "你覺得撤除高碳排廣告看板真的會改變人們的消費方式嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Maybe not overnight, but it could shape habits over time.",
+          "zh": "也許不會一夜見效，但長期下來可能會影響習慣。",
+          "audio": "sail-listening/audio/G1-L07/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the shopping mall closes at ten tonight.",
+          "zh": "不，購物中心今晚十點就關門了。",
+          "audio": "sail-listening/audio/G1-L07/r02_b.mp3",
+          "trap": "同字陷阱：只抓到 shop，回答商場營業時間。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I paid the electricity bill yesterday.",
+          "zh": "對，我昨天已經繳了電費帳單。",
+          "audio": "sail-listening/audio/G1-L07/r02_c.mp3",
+          "trap": "拆字陷阱：聽到 billboard 就誤連到 bill（帳單）。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's move these chairs to the corner.",
+          "zh": "沒問題，我們把這些椅子搬到角落吧。",
+          "audio": "sail-listening/audio/G1-L07/r02_d.mp3",
+          "trap": "詞根陷阱：把 removing 聯想到搬椅子。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "really change how people shop ↔ shape habits over time",
+      "explanation": "問句詢問政策是否真的能改變消費習慣，(A) 提出務實的看法「長期下來可能影響習慣」最貼切。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "When does the city's new rule on fossil fuel ads actually take effect?",
+      "stemZh": "市政府針對化石燃料廣告的新規定到底什麼時候生效？",
+      "stemAudio": "sail-listening/audio/G1-L07/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The science museum has great dinosaur fossils.",
+          "zh": "科學博物館有很棒的恐龍化石。",
+          "audio": "sail-listening/audio/G1-L07/r03_a.mp3",
+          "trap": "同字陷阱：聽到 fossil 就歪樓到恐龍化石！"
+        },
+        {
+          "key": "B",
+          "text": "It had a very positive effect on my grades.",
+          "zh": "它對我的成績產生了很正面的影響。",
+          "audio": "sail-listening/audio/G1-L07/r03_b.mp3",
+          "trap": "同字陷阱：聽到 effect 卻回答成績影響，沒回答時間。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the new rule was passed by the council.",
+          "zh": "是的，新規已經通過議會表決。",
+          "audio": "sail-listening/audio/G1-L07/r03_c.mp3",
+          "trap": "答非所問：問句是 When 問時間，不能用 Yes 帶過。"
+        },
+        {
+          "key": "D",
+          "text": "Starting this May, once the old ad contracts expire.",
+          "zh": "從今年五月開始，等舊的廣告合約到期後就實施。",
+          "audio": "sail-listening/audio/G1-L07/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "When does ... take effect ↔ Starting this May",
+      "explanation": "When 問生效時間，(D) 明確回答「從今年五月、舊合約到期後開始」，精準對題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Wait, does the ban mean local burger shops can't even put up a menu outside?",
+      "stemZh": "等等，這項禁令的意思是當地漢堡店連在店外放菜單都不行嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'd love a veggie burger and iced tea, please.",
+          "zh": "請給我一個蔬食漢堡和冰紅茶。",
+          "audio": "sail-listening/audio/G1-L07/r04_a.mp3",
+          "trap": "同字陷阱：只抓到 burger 就開始點餐。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all—it only covers public billboards and bus shelters.",
+          "zh": "完全不是——它只管公共廣告看板和公車候車亭。",
+          "audio": "sail-listening/audio/G1-L07/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the local library has a quiet study room.",
+          "zh": "對，當地圖書館有安靜的自習室。",
+          "audio": "sail-listening/audio/G1-L07/r04_c.mp3",
+          "trap": "文意無關：只抓到 local 卻聊圖書館。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't waited outside in the rain.",
+          "zh": "沒有，我沒在外面淋雨等過。",
+          "audio": "sail-listening/audio/G1-L07/r04_d.mp3",
+          "trap": "字面陷阱：把開頭語氣詞 Wait 當成「等待」。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "can't even put up a menu ↔ Not at all—it only covers public billboards",
+      "explanation": "對方擔心禁令連店外菜單都禁止，(B) 立刻澄清「完全不是，只涵蓋公共看板與候車亭」，邏輯最清楚。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Why did the city choose an ad ban rather than adding an extra meat tax?",
+      "stemZh": "為什麼市政府選擇禁止廣告，而不是加徵額外的肉類稅？",
+      "stemAudio": "sail-listening/audio/G1-L07/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the taxi driver took a shorter route.",
+          "zh": "因為計程車司機走了比較近的路。",
+          "audio": "sail-listening/audio/G1-L07/r05_a.mp3",
+          "trap": "諧音陷阱：把 tax（稅）聽成 taxi（計程車）！"
+        },
+        {
+          "key": "B",
+          "text": "Let's meet at the station rather than the park.",
+          "zh": "我們約在車站見面，不要約在公園。",
+          "audio": "sail-listening/audio/G1-L07/r05_b.mp3",
+          "trap": "同字陷阱：誤用 rather than 聊約見面地點。"
+        },
+        {
+          "key": "C",
+          "text": "No, I rarely add extra salt to my soup.",
+          "zh": "不會，我很少在湯裡多加鹽。",
+          "audio": "sail-listening/audio/G1-L07/r05_c.mp3",
+          "trap": "同字陷阱：抓到 extra 卻聊調味。"
+        },
+        {
+          "key": "D",
+          "text": "Because officials didn't want to raise grocery prices for families.",
+          "zh": "因為官員不想害家庭的日常菜錢變貴。",
+          "audio": "sail-listening/audio/G1-L07/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "rather than adding an extra meat tax ↔ didn't want to raise grocery prices",
+      "explanation": "Why 問不課徵肉類稅的原因，(D) 解釋「官員不想拉高家庭買菜成本」最合乎常理。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Do all the trams in Amsterdam really run on wind energy now?",
+      "stemZh": "阿姆斯特丹的所有電車現在真的都靠風力發電行駛嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, they switched to clean electricity several years ago.",
+          "zh": "對啊，他們好幾年前就全面改用潔淨電力了。",
+          "audio": "sail-listening/audio/G1-L07/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I usually go for a quick run before breakfast.",
+          "zh": "我通常早餐前會去快跑一下。",
+          "audio": "sail-listening/audio/G1-L07/r06_b.mp3",
+          "trap": "同字陷阱：把 run on（靠……運轉）聽成跑步！"
+        },
+        {
+          "key": "C",
+          "text": "Be careful—the wind is blowing my umbrella away.",
+          "zh": "小心，風快把我的雨傘吹走了。",
+          "audio": "sail-listening/audio/G1-L07/r06_c.mp3",
+          "trap": "同字陷阱：聽到 wind 就聊起今天刮風。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't have enough energy to finish the race.",
+          "zh": "沒有，我沒足夠體力跑完比賽。",
+          "audio": "sail-listening/audio/G1-L07/r06_d.mp3",
+          "trap": "語境錯置：抓到 energy 卻聊跑步體力。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "run on wind energy ↔ switched to clean electricity",
+      "explanation": "問句確認電車是否靠風力運轉，(A) 直接證實「好幾年前就改用潔淨電力」最自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Would you support a similar eco-friendly billboard rule in our own town?",
+      "stemZh": "你會支持我們自己家鄉也推行類似的環保看板規定嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my brother plays sports every Saturday.",
+          "zh": "會啊，我哥哥每個週六都去運動。",
+          "audio": "sail-listening/audio/G1-L07/r07_a.mp3",
+          "trap": "諧音陷阱：把 support（支持）聽成 sports（運動）！"
+        },
+        {
+          "key": "B",
+          "text": "Sure, I can lend you my ruler for math class.",
+          "zh": "當然，我可以把尺借你上數學課。",
+          "audio": "sail-listening/audio/G1-L07/r07_b.mp3",
+          "trap": "諧音陷阱：把 rule（規定）聽成 ruler（尺）。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely, I'd much rather see green messages on my way to school.",
+          "zh": "當然會，我上學路上寧願多看到環保訊息。",
+          "audio": "sail-listening/audio/G1-L07/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, our town festival was canceled last month.",
+          "zh": "沒有，我們鎮上的節慶上個月取消了。",
+          "audio": "sail-listening/audio/G1-L07/r07_d.mp3",
+          "trap": "答非所問：只抓到 town 卻聊鎮上節慶。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "support a similar eco-friendly billboard rule ↔ Definitely, I'd much rather see green messages",
+      "explanation": "問句徵詢個人立場，(C) 用 Definitely 表態支持並說明理由，回應最流暢。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Isn't cutting out meat completely a little hard for most high school students?",
+      "stemZh": "對大多數高中生來說，完全戒掉肉類是不是有點太難了？",
+      "stemAudio": "sail-listening/audio/G1-L07/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Here, use these scissors to cut out the paper star.",
+          "zh": "來，用這把剪刀把紙星星剪下來。",
+          "audio": "sail-listening/audio/G1-L07/r08_a.mp3",
+          "trap": "一詞多義陷阱：把飲食語境的 cut out 誤當成「剪下」。"
+        },
+        {
+          "key": "B",
+          "text": "True, that's why starting with one meatless day a week works better.",
+          "zh": "沒錯，所以從每週一天蔬食日開始會比較可行。",
+          "audio": "sail-listening/audio/G1-L07/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, our high school is right next to the park.",
+          "zh": "對，我們高中就在公園旁邊。",
+          "audio": "sail-listening/audio/G1-L07/r08_c.mp3",
+          "trap": "答非所問：只抓到 high school 回答位置。"
+        },
+        {
+          "key": "D",
+          "text": "No, the math test wasn't hard at all.",
+          "zh": "不會，數學考試一點都不難。",
+          "audio": "sail-listening/audio/G1-L07/r08_d.mp3",
+          "trap": "同字陷阱：只抓到 hard 卻聊數學考卷。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "cutting out meat completely is hard ↔ starting with one meatless day works better",
+      "explanation": "對方認為完全戒肉太困難，(B) 先同意 True，再提出「每週一天蔬食日」的折衷辦法，對話最自然。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Some local shop owners say the ad ban goes too far. What's your take?",
+      "stemZh": "有些當地店主說廣告禁令做得太過火了。你的看法是什麼？",
+      "stemAudio": "sail-listening/audio/G1-L07/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It's not too far—just a ten-minute walk from here.",
+          "zh": "不會太遠，從這裡走路只要十分鐘。",
+          "audio": "sail-listening/audio/G1-L07/r09_a.mp3",
+          "trap": "字面陷阱：把慣用語 goes too far（太過火）誤聽成距離遠近！"
+        },
+        {
+          "key": "B",
+          "text": "I'll take the window seat if nobody minds.",
+          "zh": "如果沒人介意，我要坐靠窗的位置。",
+          "audio": "sail-listening/audio/G1-L07/r09_b.mp3",
+          "trap": "同字陷阱：把 What's your take（你的看法）的 take 誤當成「選座位」。"
+        },
+        {
+          "key": "C",
+          "text": "The bookstore owner is my aunt's neighbor.",
+          "zh": "那家書店老闆是我阿姨的鄰居。",
+          "audio": "sail-listening/audio/G1-L07/r09_c.mp3",
+          "trap": "答非所問：沒回答對政策的看法。"
+        },
+        {
+          "key": "D",
+          "text": "I understand their worry, yet public spaces should match our climate goals.",
+          "zh": "我理解他們的擔憂，但公共空間應該與氣候目標一致。",
+          "audio": "sail-listening/audio/G1-L07/r09_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What's your take ↔ I understand their worry, yet...",
+      "explanation": "What's your take? 意為「你的看法如何？」，(D) 先同理店家再陳述立場，是最道地的回應。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "How much money will the city lose from dropping high-carbon posters?",
+      "stemZh": "市政府撤掉高碳排海報會損失多少錢？",
+      "stemAudio": "sail-listening/audio/G1-L07/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Surprisingly little, since those ads were a tiny slice of the budget.",
+          "zh": "少得令人驚訝，因為那些廣告只佔預算的一小塊。",
+          "audio": "sail-listening/audio/G1-L07/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I dropped my wallet near the subway entrance.",
+          "zh": "我把皮夾掉在地鐵入口附近了。",
+          "audio": "sail-listening/audio/G1-L07/r10_b.mp3",
+          "trap": "一詞多義陷阱：把 dropping（取消／撤下）聽成掉東西。"
+        },
+        {
+          "key": "C",
+          "text": "The concert poster costs two hundred dollars.",
+          "zh": "那張演唱會海報賣兩百元。",
+          "audio": "sail-listening/audio/G1-L07/r10_c.mp3",
+          "trap": "答非所問：抓到 poster 卻聊買海報的價格。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, our school team lost the final game yesterday.",
+          "zh": "對，我們校隊昨天輸了決賽。",
+          "audio": "sail-listening/audio/G1-L07/r10_d.mp3",
+          "trap": "同字陷阱：把 lose money 聯想到輸球。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How much money will the city lose ↔ Surprisingly little ... tiny slice of the budget",
+      "explanation": "How much 問損失金額，(A) 回答「意外地少，只佔預算極小比例」，資訊精準對焦。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Should we invite an environmental advisor to speak at our green club meeting?",
+      "stemZh": "我們要不要邀請一位環境顧問來我們環保社的社課演講？",
+      "stemAudio": "sail-listening/audio/G1-L07/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thanks for the advice—I'll bring a warmer jacket.",
+          "zh": "謝謝你的建議，我會多帶件暖一點的外套。",
+          "audio": "sail-listening/audio/G1-L07/r11_a.mp3",
+          "trap": "詞族陷阱：把 advisor（顧問）混成 advice（給穿衣建議）。"
+        },
+        {
+          "key": "B",
+          "text": "Great idea! She could explain how urban climate policies actually work.",
+          "zh": "好主意！她可以說明城市氣候政策實際上怎麼運作。",
+          "audio": "sail-listening/audio/G1-L07/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I painted my bedroom walls light green.",
+          "zh": "沒有，我把我房間牆壁漆成淺綠色。",
+          "audio": "sail-listening/audio/G1-L07/r11_c.mp3",
+          "trap": "同字陷阱：聽到 green 就聊油漆顏色。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I forgot to invite Tom to the birthday dinner.",
+          "zh": "抱歉，我忘了邀請 Tom 來生日晚餐。",
+          "audio": "sail-listening/audio/G1-L07/r11_d.mp3",
+          "trap": "同字陷阱：只抓到 invite 卻聊生日餐會。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "invite an environmental advisor to speak ↔ Great idea! She could explain...",
+      "explanation": "Should we...? 是提議句，(B) 用 Great idea! 欣然附議並補充演講主題，最合語境。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Have you noticed fewer cruise commercials at the train station lately?",
+      "stemZh": "你最近有注意到火車站的郵輪廣告變少嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the morning train arrived five minutes late.",
+          "zh": "有啊，早班火車晚了五分鐘才到。",
+          "audio": "sail-listening/audio/G1-L07/r12_a.mp3",
+          "trap": "諧音陷阱：把 lately（最近）聽成 late（遲到）。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, my cousin works at a commercial bank.",
+          "zh": "當然，我表哥在商業銀行上班。",
+          "audio": "sail-listening/audio/G1-L07/r12_b.mp3",
+          "trap": "同字陷阱：聽到 commercial 就聯想到商業銀行。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, they replaced most of them with posters for bike tours.",
+          "zh": "有耶，他們把大部分都換成單車旅遊的海報了。",
+          "audio": "sail-listening/audio/G1-L07/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't notice your new backpack until now.",
+          "zh": "沒有，我直到現在才注意到你的新書包。",
+          "audio": "sail-listening/audio/G1-L07/r12_d.mp3",
+          "trap": "同字陷阱：只抓到 notice 卻聊新書包。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "noticed fewer cruise commercials ↔ replaced most of them with posters for bike tours",
+      "explanation": "對方問有沒有注意到車站郵輪廣告減少，(C) 補充觀察「大部分都換成單車旅遊海報了」，最自然。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "What's the main advantage of expanding the city's cycling paths?",
+      "stemZh": "擴建城市單車道最主要的好處是什麼？",
+      "stemAudio": "sail-listening/audio/G1-L07/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "More commuters feel safe biking rather than driving short trips.",
+          "zh": "更多通勤族在短程移動時會放心騎單車，而不是開車。",
+          "audio": "sail-listening/audio/G1-L07/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Take the narrow path behind the gym to reach the gate.",
+          "zh": "走體育館後面那條小路就能到大門。",
+          "audio": "sail-listening/audio/G1-L07/r13_b.mp3",
+          "trap": "同字陷阱：只抓到 path 卻在指路。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I bought an advanced dictionary for English class.",
+          "zh": "對，我替英文課買了一本進階字典。",
+          "audio": "sail-listening/audio/G1-L07/r13_c.mp3",
+          "trap": "諧音陷阱：把 advantage（優勢）聽成 advanced（進階的）。"
+        },
+        {
+          "key": "D",
+          "text": "My bike chain broke on the way home yesterday.",
+          "zh": "我的單車鏈條昨天回家路上斷了。",
+          "audio": "sail-listening/audio/G1-L07/r13_d.mp3",
+          "trap": "答非所問：沒回答擴建單車道的好處。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "main advantage of expanding cycling paths ↔ commuters feel safe biking rather than driving",
+      "explanation": "問句詢問擴建單車道的優點，(A) 指出能讓短程通勤族安心改騎單車，直接回應主旨。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Do you think our cafeteria could add more eco-friendly options next semester?",
+      "stemZh": "你覺得我們學校餐廳下學期能多增加一些環保餐點選項嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My new classmate is really friendly to everyone.",
+          "zh": "我的新同學對每個人都很友善。",
+          "audio": "sail-listening/audio/G1-L07/r14_a.mp3",
+          "trap": "拆字陷阱：只聽到 friendly 就誇同學友善。"
+        },
+        {
+          "key": "B",
+          "text": "No, I usually drink coffee after dinner.",
+          "zh": "不，我通常晚餐後才喝咖啡。",
+          "audio": "sail-listening/audio/G1-L07/r14_b.mp3",
+          "trap": "諧音陷阱：把 cafeteria（餐廳）聯想到喝咖啡。"
+        },
+        {
+          "key": "C",
+          "text": "The final exam is scheduled for the end of the semester.",
+          "zh": "期末考排在學期末。",
+          "audio": "sail-listening/audio/G1-L07/r14_c.mp3",
+          "trap": "同字陷阱：抓到 semester 卻聊考試時間。"
+        },
+        {
+          "key": "D",
+          "text": "I hope so—even a few hearty plant-based bowls would be awesome.",
+          "zh": "希望如此——就算只是多幾款有飽足感的蔬食碗也很棒。",
+          "audio": "sail-listening/audio/G1-L07/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "add more eco-friendly options ↔ a few hearty plant-based bowls would be awesome",
+      "explanation": "對方期待餐廳增加環保選項，(D) 用 I hope so 呼應並具體舉出蔬食碗，最貼合日常校園對話。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Is Amsterdam the only city trying to become carbon neutral by twenty fifty?",
+      "stemZh": "阿姆斯特丹是唯一一個想在二〇五〇年前達成碳中和的城市嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the shirt looks great in a neutral gray color.",
+          "zh": "對，這件襯衫中性灰色很好看。",
+          "audio": "sail-listening/audio/G1-L07/r15_a.mp3",
+          "trap": "一詞多義陷阱：把 carbon neutral 的 neutral 當成衣服色系。"
+        },
+        {
+          "key": "B",
+          "text": "No, the museum ticket costs fifty dollars.",
+          "zh": "不是，博物館門票要五十元。",
+          "audio": "sail-listening/audio/G1-L07/r15_b.mp3",
+          "trap": "數字陷阱：只抓到 fifty 卻聊票價。"
+        },
+        {
+          "key": "C",
+          "text": "Not at all—dozens of major cities share that same climate target.",
+          "zh": "完全不是——幾十個主要城市都有同樣的氣候目標。",
+          "audio": "sail-listening/audio/G1-L07/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I visited Amsterdam with my family two summers ago.",
+          "zh": "我兩年前的暑假跟家人去過阿姆斯特丹。",
+          "audio": "sail-listening/audio/G1-L07/r15_d.mp3",
+          "trap": "答非所問：沒回答是否為唯一城市。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "the only city trying to become carbon neutral ↔ Not at all—dozens of major cities share that target",
+      "explanation": "問句確認阿姆斯特丹是不是唯一目標碳中和的城市，(C) 否定並補充有幾十座大城共同響應，最準確。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "How can our class raise awareness about food waste without sounding preachy?",
+      "stemZh": "我們班要怎麼提升大家對食物浪費的關注，又不會聽起來像在說教？",
+      "stemAudio": "sail-listening/audio/G1-L07/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please raise your hand before asking a question.",
+          "zh": "發問前請先舉手。",
+          "audio": "sail-listening/audio/G1-L07/r16_a.mp3",
+          "trap": "一詞多義陷阱：把 raise awareness 誤當成 raise your hand（舉手）。"
+        },
+        {
+          "key": "B",
+          "text": "We could post fun leftover recipes on the hallway bulletin board.",
+          "zh": "我們可以在走廊佈告欄張貼有趣的剩食食譜。",
+          "audio": "sail-listening/audio/G1-L07/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The concert sounded much louder from the front row.",
+          "zh": "從第一排聽起來演唱會大聲多了。",
+          "audio": "sail-listening/audio/G1-L07/r16_c.mp3",
+          "trap": "同字陷阱：只抓到 sounding 卻聊演唱會音量。"
+        },
+        {
+          "key": "D",
+          "text": "Don't waste your afternoon playing video games.",
+          "zh": "別把整個下午都浪費在打電玩上。",
+          "audio": "sail-listening/audio/G1-L07/r16_d.mp3",
+          "trap": "同字陷阱：抓到 waste 卻變成訓話。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "raise awareness without sounding preachy ↔ post fun leftover recipes",
+      "explanation": "How 問具體做法，(B) 建議「張貼有趣的剩食食譜」，既能喚起關注又輕鬆不說教，最切題。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Does the new law require car brands to stop selling gas vehicles immediately?",
+      "stemZh": "這項新法規定車商必須立刻停止販售燃油車嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, it only stops them from advertising gas cars on public billboards.",
+          "zh": "沒有，它只是禁止他們在公共看板上幫燃油車打廣告。",
+          "audio": "sail-listening/audio/G1-L07/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I need to stop by the gas station on the way home.",
+          "zh": "對，我回家路上得順便去加油站。",
+          "audio": "sail-listening/audio/G1-L07/r17_b.mp3",
+          "trap": "同字陷阱：抓到 stop 和 gas 就聊去加油。"
+        },
+        {
+          "key": "C",
+          "text": "That new jacket brand is really popular this winter.",
+          "zh": "那個新外套品牌今年冬天很受歡迎。",
+          "audio": "sail-listening/audio/G1-L07/r17_c.mp3",
+          "trap": "同字陷阱：只抓到 brand 卻聊服飾品牌。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, this course requires two short essays.",
+          "zh": "當然，這門課規定要交兩篇短文。",
+          "audio": "sail-listening/audio/G1-L07/r17_d.mp3",
+          "trap": "同字陷阱：抓到 require 卻聊課堂作業。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "stop selling gas vehicles ↔ only stops them from advertising gas cars on public billboards",
+      "explanation": "問句把「禁廣告」誤當成「禁賣車」，(A) 精準更正「只是禁止在公共看板打廣告」，邏輯嚴密。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Do you really believe small daily habits make a difference in the long run?",
+      "stemZh": "你真的相信小小的日常習慣從長遠來看能帶來改變嗎？",
+      "stemAudio": "sail-listening/audio/G1-L07/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I ran five kilometers around the school track today.",
+          "zh": "我今天在學校操場跑了五公里。",
+          "audio": "sail-listening/audio/G1-L07/r18_a.mp3",
+          "trap": "字面陷阱：把 in the long run（長遠來看）誤當成跑長跑！"
+        },
+        {
+          "key": "B",
+          "text": "No, I can't tell the difference between those two twin sisters.",
+          "zh": "不行，我分不出那對雙胞胎姊妹的差別。",
+          "audio": "sail-listening/audio/G1-L07/r18_b.mp3",
+          "trap": "同字陷阱：聽到 difference 卻聊分辨雙胞胎。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my uncle lives in a small village near the coast.",
+          "zh": "是的，我叔叔住在海邊附近的小村莊。",
+          "audio": "sail-listening/audio/G1-L07/r18_c.mp3",
+          "trap": "文意無關：只抓到 small 卻聊叔叔住處。"
+        },
+        {
+          "key": "D",
+          "text": "Absolutely—when millions of residents join in, the progress adds up fast.",
+          "zh": "當然相信——當數百萬居民一起響應，進展很快就會累積起來。",
+          "audio": "sail-listening/audio/G1-L07/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "small daily habits make a difference ↔ when millions join in, progress adds up fast",
+      "explanation": "對方問是否相信日常小習慣長遠有效，(D) 用 Absolutely 肯定並說明「聚沙成塔」的道理，最有力。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Who came up with the idea to test this ad ban in Amsterdam first?",
+      "stemZh": "是誰想到要在阿姆斯特丹率先試行這項廣告禁令的？",
+      "stemAudio": "sail-listening/audio/G1-L07/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let's come up to the rooftop to watch the sunset.",
+          "zh": "我們上頂樓看日落吧。",
+          "audio": "sail-listening/audio/G1-L07/r19_a.mp3",
+          "trap": "字面陷阱：把 came up with（想出）聽成上樓。"
+        },
+        {
+          "key": "B",
+          "text": "Local city council members worked with climate groups to propose it.",
+          "zh": "當地的市議員與環保團體合作提出這項方案的。",
+          "audio": "sail-listening/audio/G1-L07/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I came first in the hundred-meter sprint last Friday.",
+          "zh": "我上週五百公尺短跑拿了第一名。",
+          "audio": "sail-listening/audio/G1-L07/r19_c.mp3",
+          "trap": "同字陷阱：抓到 first 卻聊賽跑名次。"
+        },
+        {
+          "key": "D",
+          "text": "The English listening test starts at nine o'clock sharp.",
+          "zh": "英文聽力測驗九點整準時開始。",
+          "audio": "sail-listening/audio/G1-L07/r19_d.mp3",
+          "trap": "一詞多義陷阱：把動詞 test（試行）聽成學校考試。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Who came up with the idea ↔ Local city council members worked with climate groups",
+      "explanation": "Who 問提案者是誰，(B) 直接說明是「當地市議員與環保團體合作提出」，完整答題。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What do you suggest we do if our school wants to cut its carbon footprint?",
+      "stemZh": "如果我們學校想減少碳足跡，你建議我們怎麼做？",
+      "stemAudio": "sail-listening/audio/G1-L07/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My left foot hurts after hiking up the mountain.",
+          "zh": "我爬山之後左腳好痛。",
+          "audio": "sail-listening/audio/G1-L07/r20_a.mp3",
+          "trap": "拆字陷阱：把 carbon footprint（碳足跡）聽成腳痛！"
+        },
+        {
+          "key": "B",
+          "text": "No, I didn't cut my hair at that new salon.",
+          "zh": "沒有，我不是在那家新髮廊剪頭髮的。",
+          "audio": "sail-listening/audio/G1-L07/r20_b.mp3",
+          "trap": "同字陷阱：把 cut carbon 聽成剪頭髮。"
+        },
+        {
+          "key": "C",
+          "text": "We could encourage biking to campus and turn off lights after class.",
+          "zh": "我們可以鼓勵騎單車上學，並在下課後隨手關燈。",
+          "audio": "sail-listening/audio/G1-L07/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, our school was built over sixty years ago.",
+          "zh": "對，我們學校已經蓋了六十多年了。",
+          "audio": "sail-listening/audio/G1-L07/r20_d.mp3",
+          "trap": "答非所問：問句是 What 問建議，不能只聊校史。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "suggest we do ... cut its carbon footprint ↔ encourage biking and turn off lights",
+      "explanation": "What do you suggest...? 詢問具體建議，(C) 提出「騎單車上學與隨手關燈」兩項校園可行做法，最切合題意。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Amsterdam decided to ban high-carbon posters from public billboards.",
+      "zh": "阿姆斯特丹決定禁止公共廣告看板刊登高碳排海報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd01.mp3",
+      "hint": "注意地名開頭、不定詞片語，以及複合形容詞與複數名詞尾音。",
+      "phraseNote": "ban A from B（禁止 A 出現在 B）；high-carbon（高碳排的）",
+      "tip": "decided to 連音流暢，留意 posters 和 billboards 兩處複數 -s。"
+    },
+    {
+      "id": "fd02",
+      "text": "City officials want street ads to match their climate goals.",
+      "zh": "市政府官員希望街頭廣告能與他們的氣候目標一致。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd02.mp3",
+      "hint": "留意主詞複數、動詞 want sb./sth. to V 句型，以及結尾複數名詞。",
+      "phraseNote": "match one's goals（符合某人的目標）",
+      "tip": "officials 和 ads 的複數尾音容易輕讀，goals 的 -s 也別漏拼。"
+    },
+    {
+      "id": "fd03",
+      "text": "Workers will remove the meat posters before next Friday.",
+      "zh": "工作人員將在下週五前撤除這些肉類海報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd03.mp3",
+      "hint": "注意未來式助動詞、動詞 remove，以及時間副詞片語。",
+      "phraseNote": "remove ... before（在……之前移除）",
+      "tip": "will remove 連讀很快，meat 別誤拼成 meet。"
+    },
+    {
+      "id": "fd04",
+      "text": "All local trams already run on clean wind power.",
+      "zh": "所有當地電車都已經靠潔淨的風力發電運轉。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd04.mp3",
+      "hint": "注意主詞複數、副詞 already，以及表示「靠……運轉」的動詞片語。",
+      "phraseNote": "run on（靠……動力運轉）",
+      "tip": "run on 連音成 ru-non，trams 別聽成 trains。"
+    },
+    {
+      "id": "fd05",
+      "text": "Some shop owners worry the rule goes too far.",
+      "zh": "部分商店老闆擔心這項規定做得太過火。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd05.mp3",
+      "hint": "留意省略 that 的名詞子句，以及句尾表「太過火」的慣用語。",
+      "phraseNote": "go too far（做得太過火；矯枉過正）",
+      "tip": "owners 的複數 -s 與第三人稱單數 goes 都要聽清楚。"
+    },
+    {
+      "id": "fd06",
+      "text": "The updated policy takes effect once old contracts end.",
+      "zh": "這項更新後的政策將在舊合約結束後生效。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd06.mp3",
+      "hint": "注意過去分詞當形容詞、片語「生效」，以及連接詞 once。",
+      "phraseNote": "take effect（生效）；old contracts（舊合約）",
+      "tip": "takes effect 會連音成 take-seffect，別把 effect 拼成 affect。"
+    },
+    {
+      "id": "fd07",
+      "text": "Fewer fossil fuel ads may lead to greener habits.",
+      "zh": "減少化石燃料廣告可能會促成更環保的習慣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd07.mp3",
+      "hint": "留意比較級 Fewer 開頭，以及表「導致、促成」的片語。",
+      "phraseNote": "fossil fuel（化石燃料）；lead to（導致；促成）",
+      "tip": "lead to 連音時 d 音會變輕，greener 結尾的 -er 要聽準。"
+    },
+    {
+      "id": "fd08",
+      "text": "Many residents support this bold measure for cleaner air.",
+      "zh": "許多居民為了更乾淨的空氣支持這項大膽措施。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd08.mp3",
+      "hint": "注意複數名詞 residents，以及名詞「措施」的拼法。",
+      "phraseNote": "support a bold measure（支持一項大膽措施）",
+      "tip": "residents 別漏掉結尾 -s，bold 別誤拼成 build。"
+    },
+    {
+      "id": "fd09",
+      "text": "Students do not have to cut out beef completely.",
+      "zh": "學生不必完全戒除牛肉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd09.mp3",
+      "hint": "留意否定片語 do not have to、動詞片語「戒除」，以及句尾副詞。",
+      "phraseNote": "cut out（戒除；排除）",
+      "tip": "cut out 連音成 cu-tout，completely 重音在第二音節。"
+    },
+    {
+      "id": "fd10",
+      "text": "Other cities are watching this urban climate experiment closely.",
+      "zh": "其他城市正密切關注這場城市氣候實驗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd10.mp3",
+      "hint": "注意現在進行式、名詞「實驗」，以及句尾副詞。",
+      "phraseNote": "watch ... closely（密切關注）",
+      "tip": "experiment 是「實驗」，別一時手快拼成 experience（經驗）。"
+    },
+    {
+      "id": "fd11",
+      "text": "Clearing street billboards costs ordinary shoppers nothing at all.",
+      "zh": "撤除街頭廣告看板完全不會讓一般消費者多花一毛錢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd11.mp3",
+      "hint": "注意動名詞當主詞、單數動詞 costs，以及句尾強調語氣。",
+      "phraseNote": "nothing at all（完全沒有）",
+      "tip": "動名詞當主詞時動詞要加 s（costs），at all 會連讀成 a-tall。"
+    },
+    {
+      "id": "fd12",
+      "text": "Matching public spaces with green goals really makes sense.",
+      "zh": "讓公共空間與環保目標保持一致真的很有道理。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd12.mp3",
+      "hint": "同樣是動名詞當主詞，留意結尾慣用語「有道理」。",
+      "phraseNote": "make sense（有道理；合情合理）",
+      "tip": "makes sense 的兩個 s 連在一起，寫作時別漏掉 makes 的 s。"
+    },
+    {
+      "id": "fd13",
+      "text": "Local leaders aim to make Amsterdam carbon neutral soon.",
+      "zh": "當地領袖希望讓阿姆斯特丹早日達成碳中和。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd13.mp3",
+      "hint": "注意動詞片語 aim to、受詞補語結構，以及複合詞「碳中和」。",
+      "phraseNote": "aim to V（目標做……）；carbon neutral（碳中和的）",
+      "tip": "neutral 別拼成 natural，leaders 結尾有複數 -s。"
+    },
+    {
+      "id": "fd14",
+      "text": "More commuters take public transport rather than driving downtown.",
+      "zh": "更多通勤族選擇搭乘大眾運輸，而不是開車進市中心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd14.mp3",
+      "hint": "留意「大眾運輸」與表「而不是」的片語，以及後面動詞形態。",
+      "phraseNote": "public transport（大眾運輸）；rather than（而不是）",
+      "tip": "commuters 是複數，注意與 computers 的拼字差別。"
+    },
+    {
+      "id": "fd15",
+      "text": "Our school cafeteria now serves a hearty plant-based diet.",
+      "zh": "我們學校餐廳現在提供營養飽足的蔬食飲食。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd15.mp3",
+      "hint": "留意主詞「學校餐廳」、現在簡單式動詞，以及連字號形容詞。",
+      "phraseNote": "plant-based diet（蔬食飲食）",
+      "tip": "serves 結尾有第三人稱單數 -s，hearty（豐盛飽足的）注意拼法。"
+    },
+    {
+      "id": "fd16",
+      "text": "School posters can raise awareness about wasted lunch food.",
+      "zh": "校園海報能提升大家對午餐食物浪費的關注。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd16.mp3",
+      "hint": "留意情態助動詞 can、片語「提升意識」，以及過去分詞 wasted。",
+      "phraseNote": "raise awareness（提升意識）",
+      "tip": "raise awareness 的 z 音會自然連到後面的 a，wasted 結尾有 -ed。"
+    },
+    {
+      "id": "fd17",
+      "text": "Quiet green streets benefit every resident in the long run.",
+      "zh": "安靜的綠色街道從長遠來看造福每一位居民。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd17.mp3",
+      "hint": "注意動詞 benefit、單數 every resident，以及句尾長遠片語。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "every 後面接單數名詞 resident，不要多加 s。"
+    },
+    {
+      "id": "fd18",
+      "text": "Clean urban air is always worth fighting for together.",
+      "zh": "潔淨的城市空氣永遠值得大家一起爭取。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd18.mp3",
+      "hint": "注意主詞為不可數名詞 air，以及 worth 後接動名詞的用法。",
+      "phraseNote": "be worth + V-ing（值得做……）；fight for（為……奮鬥）",
+      "tip": "worth 別聽成 worse，fighting for 連音流暢自然。"
+    },
+    {
+      "id": "fd19",
+      "text": "The new law requires firms to drop oil ads.",
+      "zh": "這項新法要求企業撤下石油廣告。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L07/fd19.mp3",
+      "hint": "留意動詞 require sb. to V 結構，以及簡短清晰的結尾名詞。",
+      "phraseNote": "require sb. to V（要求某人做……）",
+      "tip": "requires 和 firms 都是 s 結尾，ads 是 advertisements 的常見簡稱。"
+    },
+    {
+      "id": "fd20",
+      "text": "Young citizens want city leaders to take action today.",
+      "zh": "年輕市民希望城市領導者今天就採取行動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L07/fd20.mp3",
+      "hint": "注意 want sb. to V 句型，以及表「採取行動」的高頻片語。",
+      "phraseNote": "take action（採取行動）",
+      "tip": "citizens 和 leaders 都要加複數 s，take action 連音時 k 音較輕。"
+    }
+  ]
+}

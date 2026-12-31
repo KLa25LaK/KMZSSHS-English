@@ -1,5 +1,5 @@
 {
-  "version": "20270101-g1-listen-u06",
+  "version": "20270101-g1-listen-u10",
   "grade": "g1",
   "title": "115-1第三次段考範圍聽力",
   "subtitle": "全程戴耳機練聽力｜每回 50 個單字＋片語跟讀 → 4 大聽力關卡各 20 題（進度自動存檔，隨時切換）",
@@ -134,6 +134,94 @@
         "in advance"
       ],
       "dataUrl": "sail-listening/G1-L06.json",
+      "ready": true
+    },
+    {
+      "id": "G1-L07",
+      "num": 7,
+      "label": "第 07 回：阿姆斯特丹禁登肉類與高碳廣告",
+      "enTitle": "Clearing the Billboards: Amsterdam's Bold Ban on High-Carbon Ads",
+      "relatedReading": "對應高一閱讀第 7 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "make sense",
+        "go too far",
+        "rather than",
+        "worth",
+        "budget",
+        "cut out",
+        "over time",
+        "contract",
+        "run on",
+        "constant"
+      ],
+      "dataUrl": "sail-listening/G1-L07.json",
+      "ready": true
+    },
+    {
+      "id": "G1-L08",
+      "num": 8,
+      "label": "第 08 回：集體記錯？解開「曼德拉效應」腦科學",
+      "enTitle": "Memory or Mistake? Understanding the Science Behind the Mandela Effect",
+      "relatedReading": "對應高一閱讀第 8 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "convinced",
+        "in reality",
+        "puzzling",
+        "record accurately",
+        "fill in",
+        "fabricate",
+        "stereotype",
+        "conflict",
+        "vivid",
+        "digital"
+      ],
+      "dataUrl": "sail-listening/G1-L08.json",
+      "ready": true
+    },
+    {
+      "id": "G1-L09",
+      "num": 9,
+      "label": "第 09 回：慢旅發掘桃園楊梅中壢日常風景",
+      "enTitle": "Beyond the Airport: Discovering Local Heritage in Yangmei and Zhongli",
+      "relatedReading": "對應高一閱讀第 9 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "right away",
+        "risk",
+        "unless",
+        "off the beaten path",
+        "warehouse",
+        "skilled",
+        "in one's honor",
+        "step back in time",
+        "mood",
+        "highlight"
+      ],
+      "dataUrl": "sail-listening/G1-L09.json",
+      "ready": true
+    },
+    {
+      "id": "G1-L10",
+      "num": 10,
+      "label": "第 10 回：留白的藝術：日本花道與內心平靜",
+      "enTitle": "The Quiet Art of Ikebana: Finding Balance in Every Branch and Stem",
+      "relatedReading": "對應高一閱讀第 10 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "stand out",
+        "less is more",
+        "rather than",
+        "fade",
+        "set ... apart",
+        "plain",
+        "require",
+        "patient",
+        "decrease",
+        "inner peace"
+      ],
+      "dataUrl": "sail-listening/G1-L10.json",
       "ready": true
     }
   ]

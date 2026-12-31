@@ -1,0 +1,3098 @@
+{
+  "id": "G1-L08",
+  "num": 8,
+  "label": "第 08 回：集體記錯？解開「曼德拉效應」腦科學",
+  "enTitle": "Memory or Mistake? Understanding the Science Behind the Mandela Effect",
+  "relatedReading": "對應高一閱讀第 8 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "convinced",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "深信的；確信的",
+      "colloc": "be convinced of（深信……）",
+      "ex": "Many fans were convinced the cartoon character wore glasses.",
+      "exZh": "許多粉絲深信那個卡通角色戴著眼鏡。",
+      "audioW": "sail-listening/audio/G1-L08/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "prison",
+      "type": "word",
+      "pos": "n.",
+      "zh": "監獄；牢獄",
+      "colloc": "in prison（在獄中）",
+      "ex": "He spent nearly three decades in prison for his beliefs.",
+      "exZh": "他為了自己的信念在獄中度過了將近三十年。",
+      "audioW": "sail-listening/audio/G1-L08/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "recall",
+      "type": "word",
+      "pos": "v.",
+      "zh": "回憶；記起",
+      "colloc": "clearly recall（清楚記得）",
+      "ex": "Can you recall what you ate for lunch yesterday?",
+      "exZh": "你還記得你昨天午餐吃了什麼嗎？",
+      "audioW": "sail-listening/audio/G1-L08/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "mourn",
+      "type": "word",
+      "pos": "v.",
+      "zh": "哀悼；悼念",
+      "colloc": "mourn a great leader（哀悼一位偉大領袖）",
+      "ex": "Crowds gathered outside the hall to mourn the beloved leader.",
+      "exZh": "群眾聚集在大廳外，哀悼這位深受愛戴的領袖。",
+      "audioW": "sail-listening/audio/G1-L08/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "reality",
+      "type": "word",
+      "pos": "n.",
+      "zh": "現實；真實情況",
+      "colloc": "face reality（面對現實）",
+      "ex": "Sometimes our favorite childhood memories do not match reality.",
+      "exZh": "有時候我們最愛的童年回憶與現實並不相符。",
+      "audioW": "sail-listening/audio/G1-L08/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "racism",
+      "type": "word",
+      "pos": "n.",
+      "zh": "種族主義；種族歧視",
+      "colloc": "fight against racism（對抗種族歧視）",
+      "ex": "The speaker urged young people to stand up against racism.",
+      "exZh": "演講者呼籲年輕人挺身對抗種族歧視。",
+      "audioW": "sail-listening/audio/G1-L08/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "decade",
+      "type": "word",
+      "pos": "n.",
+      "zh": "十年；年代",
+      "colloc": "for over a decade（長達十多年）",
+      "ex": "Our school has held this science fair for a decade.",
+      "exZh": "我們學校已經連續十年舉辦這場科學展覽。",
+      "audioW": "sail-listening/audio/G1-L08/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "release",
+      "type": "word",
+      "pos": "v.",
+      "zh": "釋放；發行；公布",
+      "colloc": "release a new movie（上映新電影）",
+      "ex": "The studio will release the documentary online next Friday.",
+      "exZh": "這家工作室將於下週五在網路上發布這部紀錄片。",
+      "audioW": "sail-listening/audio/G1-L08/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "serve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "擔任；服務；服役",
+      "colloc": "serve as president（擔任總統／社長）",
+      "ex": "Maya will serve as our English club leader this year.",
+      "exZh": "瑪雅今年將擔任我們英文社的社長。",
+      "audioW": "sail-listening/audio/G1-L08/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "president",
+      "type": "word",
+      "pos": "n.",
+      "zh": "總統；社長；校長",
+      "colloc": "class president（班長）",
+      "ex": "The students voted for Leo to be their class president.",
+      "exZh": "同學們投票選出里歐擔任他們的班長。",
+      "audioW": "sail-listening/audio/G1-L08/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "memory",
+      "type": "word",
+      "pos": "n.",
+      "zh": "記憶；回憶",
+      "colloc": "false memory（錯誤記憶）",
+      "ex": "Human memory is not as reliable as a video camera.",
+      "exZh": "人類的記憶並不像攝影機一樣可靠。",
+      "audioW": "sail-listening/audio/G1-L08/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "coin",
+      "type": "word",
+      "pos": "v.",
+      "zh": "創造（新詞）；鑄造",
+      "colloc": "coin a new term（創造新用語）",
+      "ex": "A blogger coined a catchy phrase for this strange mistake.",
+      "exZh": "一位部落客為這種奇怪的誤記創造了朗朗上口的詞彙。",
+      "audioW": "sail-listening/audio/G1-L08/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "puzzling",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "令人困惑的；費解的",
+      "colloc": "a puzzling question（令人費解的問題）",
+      "ex": "Why strangers share the same wrong detail is truly puzzling.",
+      "exZh": "陌生人為何會共享同一個錯誤細節實在令人費解。",
+      "audioW": "sail-listening/audio/G1-L08/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "phenomenon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "現象；奇事",
+      "colloc": "a strange phenomenon（奇特的現象）",
+      "ex": "Scientists are studying this strange phenomenon around the world.",
+      "exZh": "科學家正在研究這個遍及全球的奇特現象。",
+      "audioW": "sail-listening/audio/G1-L08/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "similar",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "相似的；類似的",
+      "colloc": "be similar to（與……相似）",
+      "ex": "Your winter jacket looks very similar to my older brother's.",
+      "exZh": "你的冬日外套看起來跟我哥哥的那件非常相似。",
+      "audioW": "sail-listening/audio/G1-L08/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "mascot",
+      "type": "word",
+      "pos": "n.",
+      "zh": "吉祥物",
+      "colloc": "a team mascot（球隊吉祥物）",
+      "ex": "The cheerful bear mascot waved to children at the game.",
+      "exZh": "開朗的小熊吉祥物在比賽現場向小朋友揮手。",
+      "audioW": "sail-listening/audio/G1-L08/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "shelf",
+      "type": "word",
+      "pos": "n.",
+      "zh": "架子；書架；貨架",
+      "colloc": "on the top shelf（在最上層架子上）",
+      "ex": "Please put the dictionary back on the wooden shelf.",
+      "exZh": "請把這本字典放回木頭書架上。",
+      "audioW": "sail-listening/audio/G1-L08/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "monocle",
+      "type": "word",
+      "pos": "n.",
+      "zh": "單片眼鏡",
+      "colloc": "wear a monocle（戴單片眼鏡）",
+      "ex": "People often picture a wealthy gentleman wearing a shiny monocle.",
+      "exZh": "人們常想像一位富有的紳士戴著閃亮的單片眼鏡。",
+      "audioW": "sail-listening/audio/G1-L08/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "accessory",
+      "type": "word",
+      "pos": "n.",
+      "zh": "配件；飾品",
+      "colloc": "a fashion accessory（時尚配件）",
+      "ex": "A bright scarf is a simple accessory for cold mornings.",
+      "exZh": "亮色圍巾是寒冷早晨裡簡單又實用的配件。",
+      "audioW": "sail-listening/audio/G1-L08/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "appearance",
+      "type": "word",
+      "pos": "n.",
+      "zh": "外表；外貌；出現",
+      "colloc": "change one's appearance（改變外表）",
+      "ex": "The brand updated the appearance of its classic cereal box.",
+      "exZh": "這個品牌更新了經典麥片盒的外觀設計。",
+      "audioW": "sail-listening/audio/G1-L08/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "zh": "模式；規律；圖案",
+      "colloc": "notice a pattern（察覺規律）",
+      "ex": "Our brains naturally search for a clear pattern in everything.",
+      "exZh": "我們的大腦天生就會在萬事萬物中尋找清楚的規律。",
+      "audioW": "sail-listening/audio/G1-L08/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "stereotype",
+      "type": "word",
+      "pos": "n.",
+      "zh": "刻板印象",
+      "colloc": "break a stereotype（打破刻板印象）",
+      "ex": "That movie tries to break an old cultural stereotype.",
+      "exZh": "那部電影試圖打破一個陳舊的文化刻板印象。",
+      "audioW": "sail-listening/audio/G1-L08/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "record",
+      "type": "word",
+      "pos": "v.",
+      "zh": "記錄；錄製",
+      "colloc": "record every detail（記錄每個細節）",
+      "ex": "Does your brain record daily events like a digital camera?",
+      "exZh": "你的大腦會像數位相機一樣記錄日常事件嗎？",
+      "audioW": "sail-listening/audio/G1-L08/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "accurately",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "準確地；精確地",
+      "colloc": "remember accurately（準確記得）",
+      "ex": "Witnesses do not always recall the accident scene accurately.",
+      "exZh": "目擊者並不總能準確回想起事故現場的細節。",
+      "audioW": "sail-listening/audio/G1-L08/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "process",
+      "type": "word",
+      "pos": "n.",
+      "zh": "過程；程序",
+      "colloc": "a creative process（具創造力的過程）",
+      "ex": "Remembering the past is actually a very active mental process.",
+      "exZh": "回想過去其實是一個非常主動的心智過程。",
+      "audioW": "sail-listening/audio/G1-L08/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "rebuild",
+      "type": "word",
+      "pos": "v.",
+      "zh": "重建；重新建構",
+      "colloc": "rebuild a scene（重建畫面）",
+      "ex": "Each time you remember something, your brain rebuilds the picture.",
+      "exZh": "每次你回想一件事時，大腦都會重新建構那個畫面。",
+      "audioW": "sail-listening/audio/G1-L08/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "vivid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "鮮明的；生動的",
+      "colloc": "a vivid memory（鮮明的記憶）",
+      "ex": "I still have a vivid memory of my first concert.",
+      "exZh": "我對自己第一場演唱會仍有非常鮮明的記憶。",
+      "audioW": "sail-listening/audio/G1-L08/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "fabricate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "捏造；虛構",
+      "colloc": "fabricate a detail（捏造細節）",
+      "ex": "Without knowing it, our minds can quietly fabricate missing details.",
+      "exZh": "在我們不知情的情況下，大腦可能會悄悄捏造缺失的細節。",
+      "audioW": "sail-listening/audio/G1-L08/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "conflict",
+      "type": "word",
+      "pos": "v.",
+      "zh": "衝突；抵觸",
+      "colloc": "conflict with facts（與事實衝突）",
+      "ex": "His story conflicts with the dates written in my notebook.",
+      "exZh": "他的說法和我筆記本上寫的日期有所衝突。",
+      "audioW": "sail-listening/audio/G1-L08/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "directly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "直接地；徑直地",
+      "colloc": "speak directly to（直接向……說）",
+      "ex": "You should check the official website directly for true dates.",
+      "exZh": "你應該直接上官方網站確認正確日期。",
+      "audioW": "sail-listening/audio/G1-L08/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "historical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "歷史上的；與歷史有關的",
+      "colloc": "a historical event（歷史事件）",
+      "ex": "Students read diaries to understand this major historical event.",
+      "exZh": "學生閱讀日記來了解這場重大的歷史事件。",
+      "audioW": "sail-listening/audio/G1-L08/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "relate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "產生共鳴；聯繫",
+      "colloc": "relate to someone（對某人產生共鳴）",
+      "ex": "Many teenagers can easily relate to stories about exam stress.",
+      "exZh": "許多青少年很容易對考試壓力的故事產生共鳴。",
+      "audioW": "sail-listening/audio/G1-L08/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "digital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "數位的；電子化的",
+      "colloc": "the digital age（數位時代）",
+      "ex": "In our digital world, wrong rumors travel faster than facts.",
+      "exZh": "在我們的數位世界裡，錯誤謠言傳播得比事實還快。",
+      "audioW": "sail-listening/audio/G1-L08/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "aware",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "察覺的；意識到的",
+      "colloc": "be aware of（意識到……）",
+      "ex": "Are you aware that we often misquote famous movie lines?",
+      "exZh": "你有意識到我們常記錯著名電影台詞嗎？",
+      "audioW": "sail-listening/audio/G1-L08/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "trust",
+      "type": "word",
+      "pos": "v.",
+      "zh": "信任；信賴",
+      "colloc": "trust one's memory（相信自己的記憶）",
+      "ex": "You should not blindly trust every photo shared online.",
+      "exZh": "你不該盲目相信網路上分享的每一張照片。",
+      "audioW": "sail-listening/audio/G1-L08/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "pass away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "過世；辭世",
+      "colloc": "pass away peacefully（安詳離世）",
+      "ex": "Her grandfather passed away peacefully at the age of ninety.",
+      "exZh": "她的祖父在九十歲高齡安詳辭世。",
+      "audioW": "sail-listening/audio/G1-L08/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "in reality",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "實際上；事實上",
+      "colloc": "in reality, ...（實際上……）",
+      "ex": "The logo looks yellow, but in reality it is gold.",
+      "exZh": "這個標誌看起來像黃色，但實際上它是金色的。",
+      "audioW": "sail-listening/audio/G1-L08/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "as well",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "也；同樣地",
+      "colloc": "... as well（……也一樣，置句尾）",
+      "ex": "My sister got the song title wrong, and I did as well.",
+      "exZh": "我姊姊記錯了這首歌名，我也一樣記錯了。",
+      "audioW": "sail-listening/audio/G1-L08/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "in fact",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "事實上；其實",
+      "colloc": "in fact, ...（事實上……）",
+      "ex": "He seems shy at first; in fact, he loves public speaking.",
+      "exZh": "他一開始看起來很害羞；事實上他熱愛公開演講。",
+      "audioW": "sail-listening/audio/G1-L08/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "fill in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "填補；填寫",
+      "colloc": "fill in the gaps（填補空缺）",
+      "ex": "Our brains automatically fill in missing parts of old memories.",
+      "exZh": "我們的大腦會自動填補舊記憶裡缺少的部分。",
+      "audioW": "sail-listening/audio/G1-L08/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "pop culture",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "流行文化",
+      "colloc": "a pop culture icon（流行文化指標）",
+      "ex": "Classic cartoons and hit songs are huge parts of pop culture.",
+      "exZh": "經典卡通與熱門歌曲都是流行文化的重要部分。",
+      "audioW": "sail-listening/audio/G1-L08/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "bend the truth",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "扭曲事實；加油添醋",
+      "colloc": "slightly bend the truth（稍微扭曲事實）",
+      "ex": "Sometimes our minds bend the truth to make stories smoother.",
+      "exZh": "有時我們的大腦會扭曲事實，讓故事聽起來更順暢。",
+      "audioW": "sail-listening/audio/G1-L08/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "mix up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "弄混；搞錯",
+      "colloc": "mix up two names（把兩個名字搞混）",
+      "ex": "People frequently mix up the names of those twin brothers.",
+      "exZh": "大家常常把那對雙胞胎兄弟的名字搞混。",
+      "audioW": "sail-listening/audio/G1-L08/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "make up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "編造；虛構",
+      "colloc": "make up an excuse（編造藉口）",
+      "ex": "Did she really see that, or did she make it up?",
+      "exZh": "她真的看見了嗎，還是她自己編造出來的？",
+      "audioW": "sail-listening/audio/G1-L08/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "slip one's mind",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "被遺忘；一時忘了",
+      "colloc": "completely slip my mind（完全忘記了）",
+      "ex": "I am sorry, but your birthday totally slipped my mind.",
+      "exZh": "真抱歉，我完全把你的生日忘得一乾二淨。",
+      "audioW": "sail-listening/audio/G1-L08/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "jog one's memory",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "喚起某人的記憶",
+      "colloc": "help jog your memory（幫忙喚起你的記憶）",
+      "ex": "Looking at old class photos really helped jog my memory.",
+      "exZh": "翻看舊班級合照真的幫我喚起了許多記憶。",
+      "audioW": "sail-listening/audio/G1-L08/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "play tricks on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "捉弄；對……開玩笑",
+      "colloc": "play tricks on us（捉弄我們）",
+      "ex": "Sometimes our eyes and memories play strange tricks on us.",
+      "exZh": "有時候我們的眼睛和記憶會對我們開奇怪的玩笑。",
+      "audioW": "sail-listening/audio/G1-L08/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "look up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "查閱；上網查詢",
+      "colloc": "look up the facts（查證事實）",
+      "ex": "Let us look up the real movie quote on our phone.",
+      "exZh": "我們拿手機查一下真正的電影台詞吧。",
+      "audioW": "sail-listening/audio/G1-L08/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "come to mind",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "浮現腦海；想到",
+      "colloc": "first thing that comes to mind（最先想到的事）",
+      "ex": "What image comes to mind when you hear the word hero?",
+      "exZh": "當你聽到英雄這個字時，腦海會浮現什麼畫面？",
+      "audioW": "sail-listening/audio/G1-L08/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "turn out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "結果是；原來竟然",
+      "colloc": "turn out to be false（結果原來是假的）",
+      "ex": "It turned out the famous character never wore a hat.",
+      "exZh": "結果原來那位知名角色從來沒戴過帽子。",
+      "audioW": "sail-listening/audio/G1-L08/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L08/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Many people were convinced that the famous leader passed away in prison.",
+      "zh": "許多人深信那位著名領袖是在獄中過世的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c01.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "people"
+        },
+        " were ",
+        {
+          "blank": "convinced"
+        },
+        " that the ",
+        {
+          "blank": "famous"
+        },
+        " leader ",
+        {
+          "blank": "passed"
+        },
+        " away in ",
+        {
+          "blank": "prison"
+        },
+        "."
+      ],
+      "choices": [
+        "convinced",
+        "people",
+        "famous",
+        "confused",
+        "past",
+        "person",
+        "present",
+        "passed",
+        "prison"
+      ],
+      "phraseNote": "be convinced that ...（深信……）；pass away（過世）。",
+      "tip": "注意 convinced 尾音 -ed 唸 /t/，別聽成 confused；passed 和 past 同音要靠文法判斷。"
+    },
+    {
+      "id": "c02",
+      "text": "In reality, he was released after nearly three decades and served as president.",
+      "zh": "實際上，他在將近三十年後獲釋，並且擔任了總統。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c02.mp3",
+      "tokens": [
+        "In ",
+        {
+          "blank": "reality"
+        },
+        ", he was ",
+        {
+          "blank": "released"
+        },
+        " after ",
+        {
+          "blank": "nearly"
+        },
+        " three ",
+        {
+          "blank": "decades"
+        },
+        " and ",
+        {
+          "blank": "served"
+        },
+        " as president."
+      ],
+      "choices": [
+        "nearly",
+        "really",
+        "reality",
+        "released",
+        "realized",
+        "served",
+        "decides",
+        "decades",
+        "saved"
+      ],
+      "phraseNote": "in reality（實際上）；serve as ...（擔任……職務）。",
+      "tip": "released 與 realized 發音相近，重音位置不同；decades 注意複數 s。"
+    },
+    {
+      "id": "c03",
+      "text": "A blogger coined a catchy name for this puzzling group memory mistake.",
+      "zh": "一位部落客為這種令人費解的集體記憶錯誤創造了朗朗上口的名稱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c03.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "blogger"
+        },
+        " ",
+        {
+          "blank": "coined"
+        },
+        " a ",
+        {
+          "blank": "catchy"
+        },
+        " name for this ",
+        {
+          "blank": "puzzling"
+        },
+        " group ",
+        {
+          "blank": "memory"
+        },
+        " mistake."
+      ],
+      "choices": [
+        "calling",
+        "blogger",
+        "memory",
+        "joined",
+        "coined",
+        "catchy",
+        "members",
+        "puzzle",
+        "puzzling"
+      ],
+      "phraseNote": "coin a name / term（創造新詞或新名稱）。",
+      "tip": "coined 的開頭 /k/ 與 joined /dʒ/ 要分清；puzzling 字尾 -ing 表「令人困惑的」。"
+    },
+    {
+      "id": "c04",
+      "text": "Thousands of strangers recall the exact same scene, even when it never happened.",
+      "zh": "數千名陌生人記得一模一樣的場景，即使那件事從未發生過。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c04.mp3",
+      "tokens": [
+        "Thousands of ",
+        {
+          "blank": "strangers"
+        },
+        " ",
+        {
+          "blank": "recall"
+        },
+        " the ",
+        {
+          "blank": "exact"
+        },
+        " same ",
+        {
+          "blank": "scene"
+        },
+        ", even when it never ",
+        {
+          "blank": "happened"
+        },
+        "."
+      ],
+      "choices": [
+        "happens",
+        "scene",
+        "return",
+        "strangers",
+        "happened",
+        "stronger",
+        "recall",
+        "exact",
+        "seen"
+      ],
+      "phraseNote": "recall a scene（回想起某個場景）。",
+      "tip": "scene 與 seen 同音，看到前面有 the exact same 就知道這裡要填名詞 scene。"
+    },
+    {
+      "id": "c05",
+      "text": "Fans often picture the board game mascot wearing a shiny monocle on stage.",
+      "zh": "粉絲常想像那款桌遊吉祥物在舞臺上戴著亮晶晶的單片眼鏡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c05.mp3",
+      "tokens": [
+        "Fans ",
+        {
+          "blank": "often"
+        },
+        " ",
+        {
+          "blank": "picture"
+        },
+        " the board game ",
+        {
+          "blank": "mascot"
+        },
+        " wearing a ",
+        {
+          "blank": "shiny"
+        },
+        " ",
+        {
+          "blank": "monocle"
+        },
+        " on stage."
+      ],
+      "choices": [
+        "often",
+        "musical",
+        "monocle",
+        "picture",
+        "shiny",
+        "basket",
+        "picked",
+        "offer",
+        "mascot"
+      ],
+      "phraseNote": "picture sb V-ing（想像某人正在做……）。",
+      "tip": "mascot 重音在第一音節 /ˈmæskɑːt/；monocle 唸 /ˈmɑːnəkl/，別跟 musical 搞混。"
+    },
+    {
+      "id": "c06",
+      "text": "It turned out the wealthy character never wore that classic accessory at all.",
+      "zh": "結果原來這位富有的角色根本從來沒有戴過那個經典配件。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c06.mp3",
+      "tokens": [
+        "It ",
+        {
+          "blank": "turned"
+        },
+        " out the ",
+        {
+          "blank": "wealthy"
+        },
+        " character never ",
+        {
+          "blank": "wore"
+        },
+        " that ",
+        {
+          "blank": "classic"
+        },
+        " ",
+        {
+          "blank": "accessory"
+        },
+        " at all."
+      ],
+      "choices": [
+        "necessary",
+        "wore",
+        "wealthy",
+        "burned",
+        "accessory",
+        "healthy",
+        "classic",
+        "war",
+        "turned"
+      ],
+      "phraseNote": "turn out (that) ...（結果原來是……）；not ... at all（一點也不）。",
+      "tip": "wore（穿戴的過去式）與 war（戰爭）同音，需靠句意辨識；accessory 別聽成 necessary。"
+    },
+    {
+      "id": "c07",
+      "text": "Our brains naturally look for a familiar pattern to make sense of things.",
+      "zh": "我們的大腦天生會尋找熟悉的規律，好讓事情合理好懂。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c07.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "brains"
+        },
+        " ",
+        {
+          "blank": "naturally"
+        },
+        " look for a ",
+        {
+          "blank": "familiar"
+        },
+        " ",
+        {
+          "blank": "pattern"
+        },
+        " to make sense of ",
+        {
+          "blank": "things"
+        },
+        "."
+      ],
+      "choices": [
+        "familiar",
+        "brains",
+        "things",
+        "national",
+        "pattern",
+        "trains",
+        "partner",
+        "naturally",
+        "family"
+      ],
+      "phraseNote": "look for a pattern（尋找規律）；make sense of（理解）。",
+      "tip": "pattern（模式）與 partner（夥伴）拼字發音都很像，要仔細聽 r 的位置！"
+    },
+    {
+      "id": "c08",
+      "text": "A common stereotype can quietly shape how we remember a person's appearance.",
+      "zh": "常見的刻板印象會悄悄影響我們記憶一個人外表的方式。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c08.mp3",
+      "tokens": [
+        "A common ",
+        {
+          "blank": "stereotype"
+        },
+        " can ",
+        {
+          "blank": "quietly"
+        },
+        " ",
+        {
+          "blank": "shape"
+        },
+        " how we ",
+        {
+          "blank": "remember"
+        },
+        " a ",
+        {
+          "blank": "person's"
+        },
+        " appearance."
+      ],
+      "choices": [
+        "stereotype",
+        "remind",
+        "sharp",
+        "remember",
+        "quickly",
+        "quietly",
+        "person's",
+        "shape",
+        "personal"
+      ],
+      "phraseNote": "shape how ...（塑造／影響……的方式）。",
+      "tip": "quietly（悄悄地）有三音節，quickly（快速地）兩音節，聽音節數就能秒辨！"
+    },
+    {
+      "id": "c09",
+      "text": "Your mind does not record daily events as accurately as a digital camera.",
+      "zh": "你的大腦並不會像數位相機那樣精準地記錄日常事件。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c09.mp3",
+      "tokens": [
+        "Your ",
+        {
+          "blank": "mind"
+        },
+        " does not ",
+        {
+          "blank": "record"
+        },
+        " daily ",
+        {
+          "blank": "events"
+        },
+        " as ",
+        {
+          "blank": "accurately"
+        },
+        " as a ",
+        {
+          "blank": "digital"
+        },
+        " camera."
+      ],
+      "choices": [
+        "actually",
+        "record",
+        "digital",
+        "mine",
+        "events",
+        "report",
+        "mind",
+        "accurately",
+        "detail"
+      ],
+      "phraseNote": "as accurately as ...（像……一樣準確）。",
+      "tip": "accurately（準確地）和 actually（其實）常被混淆，注意中間 /kjʊr/ 的音。"
+    },
+    {
+      "id": "c10",
+      "text": "Instead, remembering is an active process where the brain rebuilds old pictures.",
+      "zh": "相反地，記憶是一個主動的過程，大腦會在其中重新建構舊畫面。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c10.mp3",
+      "tokens": [
+        "Instead, ",
+        {
+          "blank": "remembering"
+        },
+        " is an ",
+        {
+          "blank": "active"
+        },
+        " ",
+        {
+          "blank": "process"
+        },
+        " where the ",
+        {
+          "blank": "brain"
+        },
+        " ",
+        {
+          "blank": "rebuilds"
+        },
+        " old pictures."
+      ],
+      "choices": [
+        "rebuilds",
+        "builds",
+        "remembering",
+        "process",
+        "reminding",
+        "acting",
+        "progress",
+        "active",
+        "brain"
+      ],
+      "phraseNote": "an active process（一個主動的過程）。",
+      "tip": "process（過程）與 progress（進步）只差一個 g 的子音，聽清楚 /s/ 和 /gr/！"
+    },
+    {
+      "id": "c11",
+      "text": "When details are missing, your brain will automatically fill in the empty gaps.",
+      "zh": "當細節遺漏時，你的大腦會自動填補那些空白處。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c11.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "details"
+        },
+        " are ",
+        {
+          "blank": "missing"
+        },
+        ", your ",
+        {
+          "blank": "brain"
+        },
+        " will ",
+        {
+          "blank": "automatically"
+        },
+        " ",
+        {
+          "blank": "fill"
+        },
+        " in the empty gaps."
+      ],
+      "choices": [
+        "missing",
+        "automatically",
+        "fall",
+        "fill",
+        "deals",
+        "feel",
+        "details",
+        "brain",
+        "messing"
+      ],
+      "phraseNote": "fill in the gaps（填補空缺）。",
+      "tip": "fill 是短母音 /ɪ/，別聽成長母音 feel /iː/；details 重音在第一音節。"
+    },
+    {
+      "id": "c12",
+      "text": "Even a vivid memory can be wrong if your mind fabricated small parts.",
+      "zh": "如果你的大腦捏造了小部分細節，就算是鮮明的記憶也可能是錯的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c12.mp3",
+      "tokens": [
+        "Even a ",
+        {
+          "blank": "vivid"
+        },
+        " ",
+        {
+          "blank": "memory"
+        },
+        " can be ",
+        {
+          "blank": "wrong"
+        },
+        " if your mind ",
+        {
+          "blank": "fabricated"
+        },
+        " small ",
+        {
+          "blank": "parts"
+        },
+        "."
+      ],
+      "choices": [
+        "fabricated",
+        "visit",
+        "vivid",
+        "paths",
+        "celebrated",
+        "moment",
+        "memory",
+        "parts",
+        "wrong"
+      ],
+      "phraseNote": "a vivid memory（鮮明的記憶）。",
+      "tip": "vivid 兩個短 i 母音，別跟 visit 混淆；fabricated 尾音 -ed 唸 /ɪd/。"
+    },
+    {
+      "id": "c13",
+      "text": "Sometimes new stories conflict directly with official historical records from the past.",
+      "zh": "有時候新的說法會與過去官方的歷史紀錄直接衝突。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c13.mp3",
+      "tokens": [
+        "Sometimes new ",
+        {
+          "blank": "stories"
+        },
+        " ",
+        {
+          "blank": "conflict"
+        },
+        " ",
+        {
+          "blank": "directly"
+        },
+        " with ",
+        {
+          "blank": "official"
+        },
+        " ",
+        {
+          "blank": "historical"
+        },
+        " records from the past."
+      ],
+      "choices": [
+        "office",
+        "directly",
+        "historical",
+        "collect",
+        "stories",
+        "history",
+        "official",
+        "stores",
+        "conflict"
+      ],
+      "phraseNote": "conflict directly with ...（與……直接衝突）。",
+      "tip": "conflict 當動詞時重音在第二音節 /kənˈflɪkt/；historical 重音在第二音節。"
+    },
+    {
+      "id": "c14",
+      "text": "In our digital age, false rumors spread online faster than real facts.",
+      "zh": "在我們的數位時代，假謠言在網路上傳播得比真實事實還快。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c14.mp3",
+      "tokens": [
+        "In our ",
+        {
+          "blank": "digital"
+        },
+        " age, ",
+        {
+          "blank": "false"
+        },
+        " rumors ",
+        {
+          "blank": "spread"
+        },
+        " online ",
+        {
+          "blank": "faster"
+        },
+        " than ",
+        {
+          "blank": "real"
+        },
+        " facts."
+      ],
+      "choices": [
+        "speed",
+        "falls",
+        "spread",
+        "real",
+        "faster",
+        "digital",
+        "false",
+        "really",
+        "father"
+      ],
+      "phraseNote": "in our digital age（在我們的數位時代）。",
+      "tip": "false /fɔːls/（假的）別聽成 falls（掉落）；spread 過去式與原形同形。"
+    },
+    {
+      "id": "c15",
+      "text": "When others share a similar mistake, we start to trust it even more.",
+      "zh": "當別人也分享了相似的錯誤記憶時，我們就會更相信它是真的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c15.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "others"
+        },
+        " ",
+        {
+          "blank": "share"
+        },
+        " a ",
+        {
+          "blank": "similar"
+        },
+        " ",
+        {
+          "blank": "mistake"
+        },
+        ", we start to ",
+        {
+          "blank": "trust"
+        },
+        " it even more."
+      ],
+      "choices": [
+        "mistake",
+        "simple",
+        "trust",
+        "another",
+        "truth",
+        "others",
+        "stare",
+        "similar",
+        "share"
+      ],
+      "phraseNote": "share a similar mistake（有相似的誤記）。",
+      "tip": "trust（信任）尾音 /st/ 與 truth（真相）尾音 /θ/ 不同，注意氣音差別。"
+    },
+    {
+      "id": "c16",
+      "text": "A funny pop culture quiz can easily mix up famous movie lines.",
+      "zh": "一個有趣的流行文化測驗就能輕易讓人把著名電影台詞搞混。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c16.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "funny"
+        },
+        " pop ",
+        {
+          "blank": "culture"
+        },
+        " ",
+        {
+          "blank": "quiz"
+        },
+        " can ",
+        {
+          "blank": "easily"
+        },
+        " ",
+        {
+          "blank": "mix"
+        },
+        " up famous movie lines."
+      ],
+      "choices": [
+        "sunny",
+        "custom",
+        "easily",
+        "fix",
+        "funny",
+        "quick",
+        "mix",
+        "culture",
+        "quiz"
+      ],
+      "phraseNote": "pop culture（流行文化）；mix up（弄混）。",
+      "tip": "mix up 連唸像 mik-sup，注意開頭子音是 /m/ 不是 /f/（fix）。"
+    },
+    {
+      "id": "c17",
+      "text": "I nearly forgot the snack brand, but that shelf photo jogged my memory.",
+      "zh": "我差點忘了那個零食品牌，但那張貨架照片喚起了我的記憶。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c17.mp3",
+      "tokens": [
+        "I ",
+        {
+          "blank": "nearly"
+        },
+        " ",
+        {
+          "blank": "forgot"
+        },
+        " the ",
+        {
+          "blank": "snack"
+        },
+        " brand, but that ",
+        {
+          "blank": "shelf"
+        },
+        " ",
+        {
+          "blank": "photo"
+        },
+        " jogged my memory."
+      ],
+      "choices": [
+        "forgive",
+        "snake",
+        "shelf",
+        "snack",
+        "forgot",
+        "self",
+        "early",
+        "nearly",
+        "photo"
+      ],
+      "phraseNote": "jog one's memory（喚起某人的記憶）。",
+      "tip": "snack（點心）是短母音 /æ/，snake（蛇）是長母音 /eɪ/；shelf 有捲舌 /ʃ/ 別聽成 self。"
+    },
+    {
+      "id": "c18",
+      "text": "Do not assume a story is true; take a minute to look it up.",
+      "zh": "別直接假設一個故事是真的；花一分鐘上網查證一下吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c18.mp3",
+      "tokens": [
+        "Do not ",
+        {
+          "blank": "assume"
+        },
+        " a ",
+        {
+          "blank": "story"
+        },
+        " is ",
+        {
+          "blank": "true"
+        },
+        "; take a ",
+        {
+          "blank": "minute"
+        },
+        " to ",
+        {
+          "blank": "look"
+        },
+        " it up."
+      ],
+      "choices": [
+        "truth",
+        "true",
+        "minute",
+        "consume",
+        "lock",
+        "look",
+        "story",
+        "store",
+        "assume"
+      ],
+      "phraseNote": "look sth up（查詢某事）。",
+      "tip": "look it up 三字連音像 loo-ki-tup，母音短促，別跟 lock 混淆。"
+    },
+    {
+      "id": "c19",
+      "text": "Once you are aware of how memory works, you can check facts more carefully.",
+      "zh": "一旦你意識到記憶是如何運作的，你就能更謹慎地查核事實。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/c19.mp3",
+      "tokens": [
+        "Once you are ",
+        {
+          "blank": "aware"
+        },
+        " of how ",
+        {
+          "blank": "memory"
+        },
+        " ",
+        {
+          "blank": "works"
+        },
+        ", you can ",
+        {
+          "blank": "check"
+        },
+        " facts more ",
+        {
+          "blank": "carefully"
+        },
+        "."
+      ],
+      "choices": [
+        "check",
+        "works",
+        "cheek",
+        "carefully",
+        "memory",
+        "awake",
+        "aware",
+        "clearly",
+        "words"
+      ],
+      "phraseNote": "be aware of（意識到……）。",
+      "tip": "aware /əˈwer/（意識到的）與 awake /əˈweɪk/（醒著的）尾音不同；works 別聽成 words。"
+    },
+    {
+      "id": "c20",
+      "text": "Our minds sometimes bend the truth simply to keep a smooth story going.",
+      "zh": "我們的大腦有時會扭曲事實，只為了讓故事保持順暢連貫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/c20.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "minds"
+        },
+        " sometimes ",
+        {
+          "blank": "bend"
+        },
+        " the ",
+        {
+          "blank": "truth"
+        },
+        " ",
+        {
+          "blank": "simply"
+        },
+        " to keep a ",
+        {
+          "blank": "smooth"
+        },
+        " story going."
+      ],
+      "choices": [
+        "simple",
+        "find",
+        "bend",
+        "trust",
+        "truth",
+        "minds",
+        "band",
+        "smooth",
+        "simply"
+      ],
+      "phraseNote": "bend the truth（扭曲事實）。",
+      "tip": "bend /bend/（彎曲）是短 e，band /bænd/（樂團）是蝴蝶音 /æ/，要分清楚。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "convinced",
+      "sentence": "Even after seeing the old newspaper, my uncle was still convinced the singer passed away in 1995.",
+      "sentenceZh": "即使看到了舊報紙，我叔叔仍然深信那位歌手是在一九九五年過世的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m01.mp3",
+      "prompt": "聽完這句話，說話者的叔叔對這份舊報紙證據抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "看到舊報紙的日期後，立刻承認自己記錯了年份"
+        },
+        {
+          "key": "B",
+          "text": "即便有舊報紙作證，依然堅持自己原本記住的過世年份"
+        },
+        {
+          "key": "C",
+          "text": "懷疑那份舊報紙印刷太模糊，建議大家改查網路資料"
+        },
+        {
+          "key": "D",
+          "text": "表示自己當年根本沒聽過這位歌手，完全沒有印象"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even after seeing（即使看到……）搭配 still convinced（仍然深信），表示他完全不為證據所動、依然堅持己見。",
+      "phraseNote": "be convinced (that) ...（深信……）",
+      "tip": "聽到 even after + still 這個組合，就知道立場「沒有改變」！"
+    },
+    {
+      "id": "m02",
+      "targetWord": "in reality",
+      "sentence": "Most of my classmates think the Monopoly man wears a monocle, but in reality he never has.",
+      "sentenceZh": "我大多數同學以為地產大亨角色戴著單片眼鏡，但實際上他從來沒戴過。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m02.mp3",
+      "prompt": "說話者說這句話最主要想指出什麼事實？",
+      "options": [
+        {
+          "key": "A",
+          "text": "大多數同學對該角色外型的記憶與真實設計並不相符"
+        },
+        {
+          "key": "B",
+          "text": "該遊戲公司最近才決定幫這個角色拿掉單片眼鏡"
+        },
+        {
+          "key": "C",
+          "text": "只有少數幾位同學記得這個經典桌遊角色的外貌"
+        },
+        {
+          "key": "D",
+          "text": "戴著單片眼鏡的版本只在早期台灣發行的盒裝上出現"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "先說多數人的想法，接著用 but in reality（但實際上）翻轉，重點在於「大家的集體記憶錯了」。",
+      "phraseNote": "in reality（實際上；事實上）",
+      "tip": "聽力遇到 but in reality，後面才是說話者要強調的真相！"
+    },
+    {
+      "id": "m03",
+      "targetWord": "puzzling",
+      "sentence": "What I find most puzzling is that people from different countries remember the exact same wrong detail.",
+      "sentenceZh": "我覺得最令人困惑的是，來自不同國家的人竟然會記住一模一樣的錯誤細節。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m03.mp3",
+      "prompt": "說話者對於這個現象的感受是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為跨國網路謠言很容易查證，其實沒什麼好大驚小怪"
+        },
+        {
+          "key": "B",
+          "text": "覺得不同國家的人記憶落差很大，彼此很難溝通"
+        },
+        {
+          "key": "C",
+          "text": "對這些錯誤細節感到生氣，認為媒體應該出面道歉"
+        },
+        {
+          "key": "D",
+          "text": "對世界各地互不相識的人竟有完全相同的誤記感到相當不解"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "What I find most puzzling（我覺得最令人費解的）明確點出困惑與驚訝的立場。",
+      "phraseNote": "find sth puzzling（覺得某事令人困惑）",
+      "tip": "puzzling 來自 puzzle（謎題），當形容詞表「令人費解的」。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "record accurately",
+      "sentence": "Stop treating your memory like a video recorder; it hardly ever records every detail accurately.",
+      "sentenceZh": "別再把你的記憶當成攝影機了；它幾乎從來不會精準記下每個細節。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m04.mp3",
+      "prompt": "說話者對人類記憶的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為只要專心練習，人類大腦就能像攝影機般精準錄下畫面"
+        },
+        {
+          "key": "B",
+          "text": "建議大家以後出門都要隨身攜帶攝影機，以免忘記行程"
+        },
+        {
+          "key": "C",
+          "text": "認為人類記憶並不可靠，無法如實記住所有細節"
+        },
+        {
+          "key": "D",
+          "text": "覺得攝影機拍出的畫面往往不如人腦記憶來得生動"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Stop treating ... like（別再把……當成）加上 hardly ever（幾乎從不），語氣直接否定「記憶很精準」的想法。",
+      "phraseNote": "hardly ever（幾乎從不）；record accurately（準確記錄）",
+      "tip": "聽到 hardly ever 就是強烈否定，千萬別把 hardly 聽成「很努力」！"
+    },
+    {
+      "id": "m05",
+      "targetWord": "fill in",
+      "sentence": "Whenever part of a childhood memory fades, your brain simply fills in the blank with a guess.",
+      "sentenceZh": "每當童年記憶的一部分逐漸模糊時，你的大腦只會用猜測把空白補上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m05.mp3",
+      "prompt": "根據說話者的說法，大腦面對模糊的童年記憶時會怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "會自行推測並補上遺失的片段，讓記憶看起來完整"
+        },
+        {
+          "key": "B",
+          "text": "會徹底刪除整段模糊的回憶，只留下最清晰的畫面"
+        },
+        {
+          "key": "C",
+          "text": "會主動提醒人們這段記憶已經不可靠，不要輕易相信"
+        },
+        {
+          "key": "D",
+          "text": "會把近期的生活照片直接覆蓋掉原本的童年畫面"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "fills in the blank with a guess（用猜測填補空白）說明大腦會「自動腦補」缺失的細節。",
+      "phraseNote": "fill in the blank（填補空白）",
+      "tip": "fade 是「褪色、變模糊」，搭配 fill in 就能輕鬆抓出整個大腦補白機制。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "fabricate",
+      "sentence": "The scientist stressed that people are not lying on purpose; their minds quietly fabricate missing pieces.",
+      "sentenceZh": "這位科學家強調，人們並不是故意說謊；是他們的大腦悄悄捏造了缺失的片段。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m06.mp3",
+      "prompt": "關於人們說出錯誤記憶的原因，這位科學家抱持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為多數人為了讓故事更好聽而刻意編造不實內容"
+        },
+        {
+          "key": "B",
+          "text": "認為只有受過專業訓練的人才能察覺別人是否在說謊"
+        },
+        {
+          "key": "C",
+          "text": "認為人們並非蓄意欺騙，而是大腦在無意識下自行補造細節"
+        },
+        {
+          "key": "D",
+          "text": "認為科學實驗目前還無法解釋為何會出現缺失的記憶片段"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "stressed that ... not lying on purpose（強調不是故意說謊），把責任歸因於大腦無意識的運作。",
+      "phraseNote": "on purpose（故意地）；fabricate（捏造／虛構）",
+      "tip": "注意 not ... on purpose（不是故意的）與 quietly（悄悄地）的語氣提示！"
+    },
+    {
+      "id": "m07",
+      "targetWord": "stereotype",
+      "sentence": "Because we expect rich cartoon characters to wear monocles, that stereotype tricks us into picturing one.",
+      "sentenceZh": "因為我們預期富有的卡通角色會戴單片眼鏡，這種刻板印象便騙我們在腦中畫出了一副。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m07.mp3",
+      "prompt": "說話者認為為什麼大家會誤以為那個角色戴單片眼鏡？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為動畫師在早期廣告中不小心畫錯了角色的配件"
+        },
+        {
+          "key": "B",
+          "text": "因為人們對富有角色的既定印象影響了腦中的畫面建構"
+        },
+        {
+          "key": "C",
+          "text": "因為這個角色在續集電影裡曾經短暫戴過單片眼鏡"
+        },
+        {
+          "key": "D",
+          "text": "因為觀眾把兩部不同卡通裡的主角衣服顏色搞混了"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Because we expect ... that stereotype tricks us（因為我們預期……那個刻板印象欺騙我們），點出「刻板印象導致誤記」。",
+      "phraseNote": "trick sb into V-ing（誘使／欺騙某人做……）",
+      "tip": "聽到 tricks us into ... 就知道大腦被誤導了。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "conflict",
+      "sentence": "If your memory conflicts with official historical records, it is wiser to trust the written evidence.",
+      "sentenceZh": "如果你的記憶與官方歷史紀錄起衝突，相信書面證據會是更明智的選擇。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m08.mp3",
+      "prompt": "說話者在這句話中提出什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "如果記憶和歷史課本不同，應該堅持自己親身經歷的印象"
+        },
+        {
+          "key": "B",
+          "text": "官方歷史紀錄經常出現筆誤，不值得花時間仔細查證"
+        },
+        {
+          "key": "C",
+          "text": "遇到資料衝突時，最好把所有舊文件都重新整理一遍"
+        },
+        {
+          "key": "D",
+          "text": "當個人印象與正式史料不符時，應以書面證據為準"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "it is wiser to trust the written evidence（相信書面證據更明智）明確表達立場。",
+      "phraseNote": "conflict with ...（與……衝突）",
+      "tip": "wiser 是 wise 的比較級「更明智的」，常在聽力中用來引出說話者的建議。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "vivid",
+      "sentence": "Just because a memory feels super vivid does not mean the event actually happened that way.",
+      "sentenceZh": "光是某段記憶感覺無比鮮明，並不代表事情真的就是那樣發生的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m09.mp3",
+      "prompt": "說話者想提醒聽眾什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "記憶再怎麼清晰生動，也不能保證它完全符合事實"
+        },
+        {
+          "key": "B",
+          "text": "只要某段記憶非常鮮明，通常就代表事件確實如此發生"
+        },
+        {
+          "key": "C",
+          "text": "人們應該多記錄生動的生活細節，以免日後遺忘"
+        },
+        {
+          "key": "D",
+          "text": "模糊不清的回憶往往比鮮明的回憶更容易被證實"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Just because ... does not mean ...（光是……並不代表……）是英文裡極常見的「破除迷思」句型！",
+      "phraseNote": "Just because A does not mean B（不能只因為 A 就代表 B）",
+      "tip": "聽到 Just because ... does not mean ...，重點一定是「否定兩者的必然關係」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "digital",
+      "sentence": "In the digital age, one wrong post can quickly convince thousands of readers to doubt real facts.",
+      "sentenceZh": "在數位時代，一則錯誤貼文就能迅速讓數千名讀者懷疑真實的事實。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m10.mp3",
+      "prompt": "說話者對數位時代的資訊傳播抱持什麼擔憂？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心年輕人花太多時間閱讀長篇事實報導而忽略課業"
+        },
+        {
+          "key": "B",
+          "text": "認為數位平台已經能迅速刪除所有不實的網路貼文"
+        },
+        {
+          "key": "C",
+          "text": "憂心單一錯誤訊息在網路上就能輕易誤導大量讀者"
+        },
+        {
+          "key": "D",
+          "text": "覺得現代讀者比過去更不願意在網路上分享個人看法"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "one wrong post can quickly convince thousands ... to doubt real facts 呈現出對假訊息擴散威力的擔憂。",
+      "phraseNote": "convince sb to V（說服／使某人……）",
+      "tip": "doubt（懷疑）的 b 不發音，唸 /daʊt/，別沒聽出來！"
+    },
+    {
+      "id": "m11",
+      "targetWord": "play tricks on",
+      "sentence": "Honestly, I laughed when I realized my own brain had been playing tricks on me for ten years.",
+      "sentenceZh": "老實說，當我發現自己的大腦竟然捉弄了我十年時，我都笑了出來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m11.mp3",
+      "prompt": "說話者發現自己記錯長達十年後的反應是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得非常尷尬生氣，決定以後不再和朋友聊這個話題"
+        },
+        {
+          "key": "B",
+          "text": "擔心自己的記憶力退化，打算立刻去醫院做詳細檢查"
+        },
+        {
+          "key": "C",
+          "text": "懷疑是身邊的朋友這十年來一直故意拿這件事開玩笑"
+        },
+        {
+          "key": "D",
+          "text": "以輕鬆自嘲的心情看待自己被大腦耍了十年的事實"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Honestly, I laughed（老實說我笑了）顯示說話者採取輕鬆幽默、自我解嘲的態度。",
+      "phraseNote": "play tricks on sb（捉弄某人）",
+      "tip": "注意語氣關鍵字 laughed，直接透露說話者不生氣、反而覺得有趣。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "slip one's mind",
+      "sentence": "I meant to return your library book this morning, yet the whole thing completely slipped my mind.",
+      "sentenceZh": "我原本打算今天早上還你的圖書館借書，但整件事卻完全從我腦海溜走了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m12.mp3",
+      "prompt": "說話者對還書這件事的真實情況是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一大早就把書還給圖書館了，只是忘記傳訊息告知對方"
+        },
+        {
+          "key": "B",
+          "text": "原本記得要還書，結果卻徹底忘記、還沒去還"
+        },
+        {
+          "key": "C",
+          "text": "不小心把書弄丟在公車上，現在正急著回去尋找"
+        },
+        {
+          "key": "D",
+          "text": "打算把書多留幾天，等週末讀完之後再一起歸還"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "meant to（原本打算）加上 yet ... completely slipped my mind（卻完全忘了），典型「想做卻忘了做」。",
+      "phraseNote": "mean to V（打算做……）；slip one's mind（被遺忘）",
+      "tip": "聽到 meant to + 轉折詞，後面幾乎都是「沒做成」的原因！"
+    },
+    {
+      "id": "m13",
+      "targetWord": "jog one's memory",
+      "sentence": "I couldn't recall our junior high song until Mia hummed the chorus and finally jogged my memory.",
+      "sentenceZh": "我原本想不起我們的國中班歌，直到瑪雅哼起副歌才終於喚起我的記憶。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m13.mp3",
+      "prompt": "關於那首國中班歌，說話者最後的狀況是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "就算瑪雅把整首歌從頭唱到尾，他依然一點印象都沒有"
+        },
+        {
+          "key": "B",
+          "text": "他發現瑪雅哼的其實是另一首流行歌曲，而不是班歌"
+        },
+        {
+          "key": "C",
+          "text": "在瑪雅哼出副歌的提示下，他終於想起了那首歌"
+        },
+        {
+          "key": "D",
+          "text": "他和瑪雅都想不起旋律，只好上網搜尋當年的影片"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "couldn't recall ... until ... jogged my memory（原本想不起來，直到……才喚起記憶）。",
+      "phraseNote": "jog one's memory（喚起某人的記憶）",
+      "tip": "別聽到 jog 就想到「慢跑」！jog one's memory 是「喚起記憶」。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "mix up",
+      "sentence": "Don't feel bad—almost everyone mixes up those two movie quotes when they haven't watched them recently.",
+      "sentenceZh": "別覺得不好意思——只要最近沒重看，幾乎每個人都會把那兩句電影台詞搞混。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m14.mp3",
+      "prompt": "說話者對聽眾的語氣與態度是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "安慰對方不用自責，因為搞混那兩句台詞非常常見"
+        },
+        {
+          "key": "B",
+          "text": "責怪對方太久沒複習電影內容，才會連台詞都記錯"
+        },
+        {
+          "key": "C",
+          "text": "誇獎對方在大家都很容易搞混的情況下居然能答對"
+        },
+        {
+          "key": "D",
+          "text": "建議對方乾脆把所有看過的電影台詞都抄在筆記本裡"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Don't feel bad（別難過／別不好意思）加上 almost everyone mixes up（幾乎人人都會搞混），是典型的體貼安慰。",
+      "phraseNote": "mix up A and B（把 A 和 B 搞混）",
+      "tip": "開頭的 Don't feel bad 直接定調為「安慰與同理」。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "bend the truth",
+      "sentence": "The brain doesn't bend the truth to hurt us; it simply wants our memories to feel smooth and complete.",
+      "sentenceZh": "大腦扭曲事實並不是為了傷害我們；它只是希望我們的記憶感覺順暢又完整。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m15.mp3",
+      "prompt": "根據這句話，大腦「扭曲事實」的出發點是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了隱藏讓人難過的回憶，刻意把細節全部改寫"
+        },
+        {
+          "key": "B",
+          "text": "因為大腦過度疲勞，導致舊記憶彼此撞在一起"
+        },
+        {
+          "key": "C",
+          "text": "為了訓練人們的想像力，讓我們更能編出精彩故事"
+        },
+        {
+          "key": "D",
+          "text": "並非出於惡意，只是想讓回憶讀起來更連貫完整"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "doesn't ... to hurt us; it simply wants ... smooth and complete（並非要傷害我們，只是想讓記憶流暢完整）。",
+      "phraseNote": "bend the truth（扭曲事實）",
+      "tip": "注意否定＋肯定結構：not to A; simply to B，答案就在 B 裡面！"
+    },
+    {
+      "id": "m16",
+      "targetWord": "directly",
+      "sentence": "Rather than guessing from memory, you should go directly to the museum's website to check the opening hours.",
+      "sentenceZh": "與其憑記憶猜測，你應該直接上博物館官網查詢開放時間。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m16.mp3",
+      "prompt": "說話者建議對方採取哪一種做法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先問問曾經去過博物館的朋友，再決定幾點出門"
+        },
+        {
+          "key": "B",
+          "text": "別靠印象猜測，直接前往博物館官方網站確認時間"
+        },
+        {
+          "key": "C",
+          "text": "直接搭車前往博物館現場，到門口再看開放公告"
+        },
+        {
+          "key": "D",
+          "text": "把上次去博物館的票根找出來，確認上面的營業時間"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Rather than guessing ... go directly to the museum's website 給出非常明確的行動建議。",
+      "phraseNote": "rather than + V-ing（與其……不如……）",
+      "tip": "聽到 Rather than A, you should B，說話者支持的是 B、反對的是 A。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "make up",
+      "sentence": "No, I didn't make up that rule—if you check page twelve of the handbook, it's written right there.",
+      "sentenceZh": "不，那條規定不是我編造的——如果你翻開手冊第十二頁，它就清清楚楚寫在那裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m17.mp3",
+      "prompt": "說話者講這句話的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "澄清規定確有其事，並指出可以查證的頁數來證明自己沒亂編"
+        },
+        {
+          "key": "B",
+          "text": "承認這條規定是自己臨時想出來的，希望能補寫進手冊裡"
+        },
+        {
+          "key": "C",
+          "text": "抱怨手冊第十二頁的規定寫得太過嚴格，建議大家投票修改"
+        },
+        {
+          "key": "D",
+          "text": "提醒對方忘了把手冊帶到教室，所以才會找不到規定內容"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "No, I didn't make up ... check page twelve（我沒編造，去查第十二頁），明顯是在替自己辯護並提出證據。",
+      "phraseNote": "make up（編造；虛構）",
+      "tip": "make up 在這裡不是「化妝」也不是「和好」，搭配 rule 就是「編造規定」。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "turn out",
+      "sentence": "We argued for twenty minutes about the cartoon bear's name, and it turned out we were both wrong!",
+      "sentenceZh": "我們為了那隻卡通熊的名字爭論了二十分鐘，結果原來我們兩個都記錯了！",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m18.mp3",
+      "prompt": "這場持續二十分鐘的爭論最後結果如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "其中一人翻出舊照片，終於證明自己記住的名字才正確"
+        },
+        {
+          "key": "B",
+          "text": "兩人各退一步，決定不要再為這隻卡通熊的名字爭吵"
+        },
+        {
+          "key": "C",
+          "text": "他們發現那隻卡通熊其實在不同的年代有過兩個名字"
+        },
+        {
+          "key": "D",
+          "text": "最後查證的結果顯示，他們兩人原本記住的名字都不對"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "it turned out we were both wrong（結果原來我們倆都錯了），帶有出乎意料的轉折感。",
+      "phraseNote": "turn out (that) ...（結果竟然是……）",
+      "tip": "both wrong（兩個都錯）是關鍵字，別聽漏了 both！"
+    },
+    {
+      "id": "m19",
+      "targetWord": "aware",
+      "sentence": "Once students become aware of the Mandela Effect, they usually double-check surprising claims before sharing them.",
+      "sentenceZh": "學生一旦認識了曼德拉效應，在轉發驚人說法前通常都會再次查證。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/m19.mp3",
+      "prompt": "說話者認為認識曼德拉效應會對學生帶來什麼正面影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓學生對歷史課產生更大興趣，主動閱讀更多傳記"
+        },
+        {
+          "key": "B",
+          "text": "讓學生在分享聳動說法之前，更懂得先查證真偽"
+        },
+        {
+          "key": "C",
+          "text": "幫助學生記住更多電影台詞與流行文化小知識"
+        },
+        {
+          "key": "D",
+          "text": "讓學生發現自己記憶力很好，更有自信參與討論"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "become aware of ... double-check surprising claims before sharing 清楚點出「學會先查證再分享」的好習慣。",
+      "phraseNote": "be / become aware of（意識到／認識到……）",
+      "tip": "double-check（再次確認）與 before sharing（分享前）是這題的核心動作。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "relate",
+      "sentence": "Almost everyone in the classroom raised a hand because they could easily relate to the speaker's memory story.",
+      "sentenceZh": "教室裡幾乎每個人都舉起手來，因為他們很容易對講者的記憶故事產生共鳴。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/m20.mp3",
+      "prompt": "為什麼教室裡幾乎所有人都舉起了手？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為大家都對講者的內容有疑問，想舉手請教細節"
+        },
+        {
+          "key": "B",
+          "text": "因為大家都想自願上台分享自己的科學實驗報告"
+        },
+        {
+          "key": "C",
+          "text": "因為講者提到的記錯經驗讓大家非常有同感"
+        },
+        {
+          "key": "D",
+          "text": "因為講者請還沒聽過這個效應的同學先舉手示意"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "easily relate to the speaker's memory story（很容易對講者的記憶故事產生共鳴）解釋了大家舉手的原因。",
+      "phraseNote": "relate to ...（對……產生共鳴；理解）",
+      "tip": "relate to 在日常英文超常用，意思就是「很有同感、能體會」！"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "I'm totally convinced that the Monopoly mascot wears a monocle!",
+      "stemZh": "我完全深信地產大亨的吉祥物戴著單片眼鏡！",
+      "stemAudio": "sail-listening/audio/G1-L08/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a nice bicycle last weekend.",
+          "zh": "對啊，我上週末買了一台不錯的腳踏車。",
+          "audio": "sail-listening/audio/G1-L08/r01_a.mp3",
+          "trap": "近音陷阱：把 monocle 誤聽成 bicycle。"
+        },
+        {
+          "key": "B",
+          "text": "Really? I didn't know you lived in a mansion.",
+          "zh": "真的嗎？我不知道你住在豪宅裡。",
+          "audio": "sail-listening/audio/G1-L08/r01_b.mp3",
+          "trap": "近音陷阱：把 mascot 誤聽成 mansion。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, if you check the box, he doesn't wear one at all.",
+          "zh": "其實你去看盒子，他根本沒戴單片眼鏡。",
+          "audio": "sail-listening/audio/G1-L08/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's play basketball after school tomorrow.",
+          "zh": "好啊，我們明天放學後去打籃球吧。",
+          "audio": "sail-listening/audio/G1-L08/r01_d.mp3",
+          "trap": "文意無關：答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "totally convinced he wears a monocle ↔ check the box, he doesn't wear one",
+      "explanation": "對方深信桌遊吉祥物戴單片眼鏡，最自然的回應就是提醒他看盒子、事實上並沒有戴，故選 (C)。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why do so many strangers recall the exact same wrong detail?",
+      "stemZh": "為什麼這麼多陌生人會記起一模一樣的錯誤細節呢？",
+      "stemAudio": "sail-listening/audio/G1-L08/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Scientists say our brains share similar patterns when filling in gaps.",
+          "zh": "科學家說我們的大腦在填補空白時有相似的運作模式。",
+          "audio": "sail-listening/audio/G1-L08/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I called him back twenty minutes ago.",
+          "zh": "對啊，我二十分鐘前已經回電給他了。",
+          "audio": "sail-listening/audio/G1-L08/r02_b.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且把 recall 誤聽成 call。"
+        },
+        {
+          "key": "C",
+          "text": "No, the bookstore is right across from the station.",
+          "zh": "不，書店就在車站正對面。",
+          "audio": "sail-listening/audio/G1-L08/r02_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I forgot to bring my raincoat to school today.",
+          "zh": "我今天忘了帶雨衣來學校。",
+          "audio": "sail-listening/audio/G1-L08/r02_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why do strangers recall the same wrong detail ↔ brains share similar patterns",
+      "explanation": "針對 Why 問句必須解釋原因，說明大腦補白時有相似模式，故選 (A)。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Do you remember when Nelson Mandela actually passed away?",
+      "stemZh": "你記得納爾遜・曼德拉實際上是什麼時候過世的嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, he passed the math test on his first try.",
+          "zh": "對啊，他第一次就通過了數學考試。",
+          "audio": "sail-listening/audio/G1-L08/r03_a.mp3",
+          "trap": "同字陷阱：把 pass away（過世）誤聽成 pass a test（通過考試）。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, I'll pass the salt to you right away.",
+          "zh": "好啊，我馬上把鹽巴遞給你。",
+          "audio": "sail-listening/audio/G1-L08/r03_b.mp3",
+          "trap": "同字陷阱：聽到 pass 聯想遞東西。"
+        },
+        {
+          "key": "C",
+          "text": "No, the museum is closed on Mondays.",
+          "zh": "不，博物館星期一休館。",
+          "audio": "sail-listening/audio/G1-L08/r03_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, he died in 2013 after serving as president.",
+          "zh": "記得，他在擔任總統之後，於二零一三年過世。",
+          "audio": "sail-listening/audio/G1-L08/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "passed away（過世）↔ died in 2013",
+      "explanation": "pass away 是「過世」的委婉說法，對應 died in 2013，故選 (D)。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Excuse me, could you tell me where the history books are?",
+      "stemZh": "不好意思，請問可以告訴我歷史書在哪裡嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sorry, I don't know her real name either.",
+          "zh": "抱歉，我也不知道她的真名。",
+          "audio": "sail-listening/audio/G1-L08/r04_a.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, they're right over there on the top shelf.",
+          "zh": "當然，就在那邊最上層的書架上。",
+          "audio": "sail-listening/audio/G1-L08/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I finished reading my novel last night.",
+          "zh": "對啊，我昨晚剛把我的小說看完。",
+          "audio": "sail-listening/audio/G1-L08/r04_c.mp3",
+          "trap": "答非所問：沒回答地點。"
+        },
+        {
+          "key": "D",
+          "text": "No, she left the classroom five minutes ago.",
+          "zh": "不，她五分鐘前離開教室了。",
+          "audio": "sail-listening/audio/G1-L08/r04_d.mp3",
+          "trap": "近音陷阱：把 shelf 誤聽成 she left。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "where the history books are ↔ right over there on the top shelf",
+      "explanation": "對方詢問歷史書的位置，回答「就在那邊最上層書架上」最合理，故選 (B)。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "How long did he spend in prison before being released?",
+      "stemZh": "他在獲釋之前在監獄裡待了多久？",
+      "stemAudio": "sail-listening/audio/G1-L08/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thank you, this birthday present is lovely.",
+          "zh": "謝謝你，這個生日禮物真可愛。",
+          "audio": "sail-listening/audio/G1-L08/r05_a.mp3",
+          "trap": "近音陷阱：把 prison（監獄）誤聽成 present（禮物）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the new movie will come out next week.",
+          "zh": "對啊，那部新電影下週就會上映。",
+          "audio": "sail-listening/audio/G1-L08/r05_b.mp3",
+          "trap": "How long 問句不能用 Yes 回答，且把 release 誤解成電影上映。"
+        },
+        {
+          "key": "C",
+          "text": "He lives about two blocks from our school.",
+          "zh": "他住在離我們學校大約兩個街區遠的地方。",
+          "audio": "sail-listening/audio/G1-L08/r05_c.mp3",
+          "trap": "答非所問：回答距離而非時間。"
+        },
+        {
+          "key": "D",
+          "text": "Almost three decades—nearly twenty-seven years in total.",
+          "zh": "將近三十年——總共快二十七年。",
+          "audio": "sail-listening/audio/G1-L08/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How long（多久）↔ Almost three decades（將近三十年）",
+      "explanation": "How long 詢問時間長度，decade 是「十年」，回答將近三十年 (D) 最切題。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Wait, didn't you say you would bring the club poster today?",
+      "stemZh": "等等，你不是說你今天會把社團海報帶來嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I sent the letter at the post office.",
+          "zh": "對啊，我在郵局把信寄出去了。",
+          "audio": "sail-listening/audio/G1-L08/r06_a.mp3",
+          "trap": "近音陷阱：把 poster 誤聽成 post office。"
+        },
+        {
+          "key": "B",
+          "text": "Oh no! It completely slipped my mind this morning.",
+          "zh": "慘了！我今天早上完全把這件事忘掉了。",
+          "audio": "sail-listening/audio/G1-L08/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Thanks, I'm glad you enjoyed the school concert.",
+          "zh": "謝謝，很高興你喜歡學校的音樂會。",
+          "audio": "sail-listening/audio/G1-L08/r06_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the bus stops right in front of the gate.",
+          "zh": "當然，公車就停在校門口正前方。",
+          "audio": "sail-listening/audio/G1-L08/r06_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "didn't you say you would bring ... ↔ completely slipped my mind（完全忘了）",
+      "explanation": "對方提醒原本說好要帶海報，回應「完全忘記了」(B) 最符合日常對話邏輯。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Can you help jog my memory? What was our science teacher's last name?",
+      "stemZh": "你可以幫我喚起記憶嗎？我們自然老師姓什麼來著？",
+      "stemAudio": "sail-listening/audio/G1-L08/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, it was Mr. Lin—he always wore a green tie.",
+          "zh": "當然，他姓林——他總是打一條綠色領帶。",
+          "audio": "sail-listening/audio/G1-L08/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I usually go jogging in the park at six.",
+          "zh": "不，我通常六點去公園慢跑。",
+          "audio": "sail-listening/audio/G1-L08/r07_b.mp3",
+          "trap": "字面陷阱：聽到 jog 聯想慢跑！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the science fair starts this Saturday morning.",
+          "zh": "對啊，科學展覽這週六早上開始。",
+          "audio": "sail-listening/audio/G1-L08/r07_c.mp3",
+          "trap": "答非所問：沒回答老師姓氏。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I left my umbrella on the train.",
+          "zh": "抱歉，我把雨傘忘在火車上了。",
+          "audio": "sail-listening/audio/G1-L08/r07_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "help jog my memory / last name ↔ it was Mr. Lin",
+      "explanation": "jog one's memory 是「喚起某人的記憶」，接著具體回答老師姓氏與特徵，選 (A)。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "This movie quote sounds different from what I remember.",
+      "stemZh": "這句電影台詞聽起來跟我記得的不一樣耶。",
+      "stemAudio": "sail-listening/audio/G1-L08/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the winter coat fits you very well.",
+          "zh": "對啊，這件冬日大衣你穿起來很合身。",
+          "audio": "sail-listening/audio/G1-L08/r08_a.mp3",
+          "trap": "近音陷阱：把 quote（台詞／引句）誤聽成 coat（大衣）！"
+        },
+        {
+          "key": "B",
+          "text": "No, I don't have enough coins for the bus.",
+          "zh": "不，我沒有足夠的硬幣搭公車。",
+          "audio": "sail-listening/audio/G1-L08/r08_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "That happens a lot—people mix up famous lines all the time.",
+          "zh": "這種事很常見——大家老是把名台詞搞混。",
+          "audio": "sail-listening/audio/G1-L08/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Great, let's order two bowls of beef noodles.",
+          "zh": "太棒了，我們點兩碗牛肉麵吧。",
+          "audio": "sail-listening/audio/G1-L08/r08_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "sounds different from what I remember ↔ people mix up famous lines",
+      "explanation": "對方發現電影台詞跟印象中不同，回應「大家常常把名台詞搞混」(C) 最自然。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Does our brain really record life events like a digital camera?",
+      "stemZh": "我們的大腦真的像數位相機一樣記錄生活事件嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my brother bought a new camera yesterday.",
+          "zh": "對啊，我哥哥昨天買了一台新相機。",
+          "audio": "sail-listening/audio/G1-L08/r09_a.mp3",
+          "trap": "關鍵字陷阱：只抓到 camera 就亂答。"
+        },
+        {
+          "key": "B",
+          "text": "Not really—in fact, it rebuilds memories each time we recall them.",
+          "zh": "其實並不是——事實上，每次回想時大腦都會重新建構記憶。",
+          "audio": "sail-listening/audio/G1-L08/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can take a group photo for your class.",
+          "zh": "好啊，我可以幫你們班拍張合照。",
+          "audio": "sail-listening/audio/G1-L08/r09_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "No, the rain stopped about an hour ago.",
+          "zh": "不，雨大概在一小時前停了。",
+          "audio": "sail-listening/audio/G1-L08/r09_d.mp3",
+          "trap": "近音陷阱：把 brain 誤聽成 rain！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "record like a camera ↔ Not really; rebuilds memories each time",
+      "explanation": "回答大腦是否像相機一樣精準記錄，正確反駁並說明「每次回想都會重建記憶」，故選 (B)。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Your story conflicts with the date written in our class schedule.",
+      "stemZh": "你的說法和我們班級行事曆上寫的日期有衝突耶。",
+      "stemAudio": "sail-listening/audio/G1-L08/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thanks, I'm happy everyone agrees with my plan.",
+          "zh": "謝謝，我很高興大家都同意我的計畫。",
+          "audio": "sail-listening/audio/G1-L08/r10_a.mp3",
+          "trap": "語意相反：沒聽懂 conflicts with（衝突）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought a box of chocolates for my mom.",
+          "zh": "對啊，我買了一盒巧克力給我媽媽。",
+          "audio": "sail-listening/audio/G1-L08/r10_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "No, the math quiz is not difficult at all.",
+          "zh": "不，數學小考一點也不難。",
+          "audio": "sail-listening/audio/G1-L08/r10_c.mp3",
+          "trap": "近音陷阱：聽到 conflicts 聯想 difficult。"
+        },
+        {
+          "key": "D",
+          "text": "Oh, let me double-check—maybe I got the two weeks mixed up.",
+          "zh": "喔，讓我再確認一下——也許我把這兩個禮拜搞混了。",
+          "audio": "sail-listening/audio/G1-L08/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "conflicts with the schedule ↔ double-check / got the two weeks mixed up",
+      "explanation": "得知自己的說法與行事曆日期衝突，回應「讓我再確認一下，可能搞混了」(D) 最合情理。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Who coined the term 'Mandela Effect' in the first place?",
+      "stemZh": "「曼德拉效應」這個詞最初是誰創造的？",
+      "stemAudio": "sail-listening/audio/G1-L08/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "A writer named Fiona Broome came up with it in 2009.",
+          "zh": "一位名叫費歐娜・布魯姆的作家在二零零九年想出來的。",
+          "audio": "sail-listening/audio/G1-L08/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I only have paper bills in my wallet.",
+          "zh": "不，我皮夾裡只有紙鈔。",
+          "audio": "sail-listening/audio/G1-L08/r11_b.mp3",
+          "trap": "字面陷阱：把動詞 coin（創造新詞）誤會成硬幣！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the basketball team won first place today.",
+          "zh": "對啊，籃球隊今天拿了第一名。",
+          "audio": "sail-listening/audio/G1-L08/r11_c.mp3",
+          "trap": "Who 問句不能用 Yes 回答，且誤抓 first place。"
+        },
+        {
+          "key": "D",
+          "text": "It takes about twenty minutes by subway.",
+          "zh": "搭捷運大概需要二十分鐘。",
+          "audio": "sail-listening/audio/G1-L08/r11_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Who coined the term ↔ A writer ... came up with it",
+      "explanation": "coin a term 是「創造新詞」，換句話說就是 come up with it，回答人物 (A) 正確。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Are you aware that this viral photo was actually edited?",
+      "stemZh": "你有意識到這張瘋傳的照片其實是被修圖過的嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I usually wear a warm jacket in winter.",
+          "zh": "對啊，我冬天通常會穿保暖外套。",
+          "audio": "sail-listening/audio/G1-L08/r12_a.mp3",
+          "trap": "近音陷阱：把 aware 誤聽成 wear！"
+        },
+        {
+          "key": "B",
+          "text": "No, the flower shop closes at seven tonight.",
+          "zh": "不，花店今晚七點關門。",
+          "audio": "sail-listening/audio/G1-L08/r12_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Seriously? Good thing you told me before I shared it!",
+          "zh": "真的假的？幸好你在我轉發之前告訴我！",
+          "audio": "sail-listening/audio/G1-L08/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's take a picture near the library.",
+          "zh": "好啊，我們去圖書館附近拍張照吧。",
+          "audio": "sail-listening/audio/G1-L08/r12_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "aware that this photo was edited ↔ Good thing you told me before I shared it",
+      "explanation": "聽到別人提醒瘋傳照片是修圖的，驚訝並慶幸轉發前得知，選 (C) 最貼切。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why shouldn't we blindly trust every vivid memory we have?",
+      "stemZh": "為什麼我們不該盲目相信自己擁有的每一段鮮明記憶？",
+      "stemAudio": "sail-listening/audio/G1-L08/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I visited my grandparents last Sunday.",
+          "zh": "對啊，我上週日去拜訪了祖父母。",
+          "audio": "sail-listening/audio/G1-L08/r13_a.mp3",
+          "trap": "近音陷阱：把 vivid 誤聽成 visit，且 Why 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "B",
+          "text": "Because the trust fund opens at nine o'clock.",
+          "zh": "因為信託基金九點開始營業。",
+          "audio": "sail-listening/audio/G1-L08/r13_b.mp3",
+          "trap": "字面陷阱：亂抓 trust。"
+        },
+        {
+          "key": "C",
+          "text": "No, I never forget to lock the front door.",
+          "zh": "不，我從來不會忘記鎖大門。",
+          "audio": "sail-listening/audio/G1-L08/r13_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Because our minds can quietly fabricate details that feel real.",
+          "zh": "因為我們的大腦會悄悄捏造感覺很真實的細節。",
+          "audio": "sail-listening/audio/G1-L08/r13_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why shouldn't we trust vivid memory ↔ minds quietly fabricate details",
+      "explanation": "用 Because 說明原因：大腦會悄悄捏造看似真實的細節，故選 (D)。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Did you check the snack brand's real spelling online?",
+      "stemZh": "你有上網查過那個零食品牌的真正拼法嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yeah, and it turned out I had been spelling it wrong for years!",
+          "zh": "有啊，結果原來我好幾年來一直都拼錯了！",
+          "audio": "sail-listening/audio/G1-L08/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I'm scared of snakes in the mountains.",
+          "zh": "不，我很怕山上的蛇。",
+          "audio": "sail-listening/audio/G1-L08/r14_b.mp3",
+          "trap": "近音陷阱：把 snack（零食）誤聽成 snake（蛇）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the swimming pool is open until nine.",
+          "zh": "對啊，游泳池開到九點。",
+          "audio": "sail-listening/audio/G1-L08/r14_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can lend you my English dictionary.",
+          "zh": "好啊，我可以借你我的英文字典。",
+          "audio": "sail-listening/audio/G1-L08/r14_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "check the real spelling ↔ turned out I had been spelling it wrong",
+      "explanation": "詢問是否查了品牌真實拼法，回應查完後發現自己長年拼錯，故選 (A)。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What comes to mind when you hear the phrase 'pop culture'?",
+      "stemZh": "當你聽到「流行文化」這個詞時，腦海會浮現什麼？",
+      "stemAudio": "sail-listening/audio/G1-L08/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't mind waiting five more minutes.",
+          "zh": "不，我不介意再多等五分鐘。",
+          "audio": "sail-listening/audio/G1-L08/r15_a.mp3",
+          "trap": "同字陷阱：聽到 mind 聯想到「不介意（don't mind）」。"
+        },
+        {
+          "key": "B",
+          "text": "Hit songs, classic cartoons, and famous movie quotes.",
+          "zh": "熱門歌曲、經典卡通，還有著名的電影台詞。",
+          "audio": "sail-listening/audio/G1-L08/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, my father works near the train station.",
+          "zh": "對啊，我爸爸在火車站附近上班。",
+          "audio": "sail-listening/audio/G1-L08/r15_c.mp3",
+          "trap": "What 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "I'd like a cup of soda with less ice, please.",
+          "zh": "請給我一杯少冰的汽水。",
+          "audio": "sail-listening/audio/G1-L08/r15_d.mp3",
+          "trap": "字面陷阱：把 pop culture 的 pop 誤會成汽水（soda pop）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What comes to mind / pop culture ↔ Hit songs, classic cartoons, movie quotes",
+      "explanation": "come to mind 是「浮現腦海」，列舉流行文化代表事物 (B) 最切合題意。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Did Leo really make up that whole story about meeting the actor?",
+      "stemZh": "里歐真的自己編造了整個巧遇那位演員的故事嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, she always puts on light makeup before class.",
+          "zh": "對啊，她上課前總是會畫淡妝。",
+          "audio": "sail-listening/audio/G1-L08/r16_a.mp3",
+          "trap": "同字陷阱：把動詞 make up（編造）誤聽成名詞 makeup（化妝品）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the movie theater is on the fifth floor.",
+          "zh": "不，電影院在五樓。",
+          "audio": "sail-listening/audio/G1-L08/r16_b.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "No, in fact, he showed us a selfie with the actor!",
+          "zh": "沒有，事實上他還給我們看了跟那位演員的自拍照！",
+          "audio": "sail-listening/audio/G1-L08/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's meet outside the gym at four.",
+          "zh": "好啊，我們四點在體育館外碰面吧。",
+          "audio": "sail-listening/audio/G1-L08/r16_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "make up that story ↔ No, in fact, he showed us a selfie",
+      "explanation": "對方懷疑故事是不是編造的，用 in fact 反駁並拿出自拍照當證據，選 (C)。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "I thought you were joking about that strange memory phenomenon!",
+      "stemZh": "我還以為你剛剛是在拿那個奇怪的記憶現象開玩笑呢！",
+      "stemAudio": "sail-listening/audio/G1-L08/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the funny joke made everyone laugh.",
+          "zh": "對啊，那個好笑的笑話逗得大家哈哈大笑。",
+          "audio": "sail-listening/audio/G1-L08/r17_a.mp3",
+          "trap": "關鍵字陷阱：只聽到 joking 就亂接。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all—look it up online and you'll see thousands of examples.",
+          "zh": "一點也不是——你上網查查看，會看到數千個例子。",
+          "audio": "sail-listening/audio/G1-L08/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I already finished my history homework.",
+          "zh": "不，我已經寫完歷史作業了。",
+          "audio": "sail-listening/audio/G1-L08/r17_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll buy a new notebook after school.",
+          "zh": "好啊，我放學後去買一本新筆記本。",
+          "audio": "sail-listening/audio/G1-L08/r17_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "thought you were joking ↔ Not at all—look it up online",
+      "explanation": "對方以為你在開玩笑，嚴肅回應「一點也不是，上網查就看得到」並用 look it up 呼應，故選 (B)。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Did you and your sister both get the cartoon's appearance wrong?",
+      "stemZh": "你和你姊姊兩個人都把那個卡通角色的外貌記錯了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my parents arrived at the station early.",
+          "zh": "對啊，我爸媽很早就到車站了。",
+          "audio": "sail-listening/audio/G1-L08/r18_a.mp3",
+          "trap": "近音陷阱：把 appearance 誤聽成 parents！"
+        },
+        {
+          "key": "B",
+          "text": "No, we watched a soccer game on TV instead.",
+          "zh": "不，我們改在電視上看足球賽。",
+          "audio": "sail-listening/audio/G1-L08/r18_b.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "Thanks, I'm glad you like my new haircut.",
+          "zh": "謝謝，很高興你喜歡我的新髮型。",
+          "audio": "sail-listening/audio/G1-L08/r18_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, she pictured a black tail tip, and I did as well.",
+          "zh": "沒錯，她以為尾巴尖端是黑色的，我也一樣。",
+          "audio": "sail-listening/audio/G1-L08/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "both get the appearance wrong ↔ she pictured ..., and I did as well",
+      "explanation": "對方問兩人是否都記錯角色外型，回應「她也記錯，我也一樣（as well）」最契合，故選 (D)。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Could you relate to the speaker's talk about false memories?",
+      "stemZh": "你對講者談的錯誤記憶演講有共鳴嗎？",
+      "stemAudio": "sail-listening/audio/G1-L08/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sorry, I was ten minutes late for class today.",
+          "zh": "抱歉，我今天上課遲到了十分鐘。",
+          "audio": "sail-listening/audio/G1-L08/r19_a.mp3",
+          "trap": "近音陷阱：把 relate 誤聽成 late！"
+        },
+        {
+          "key": "B",
+          "text": "No, my relatives live in Kaohsiung.",
+          "zh": "不，我的親戚住在高雄。",
+          "audio": "sail-listening/audio/G1-L08/r19_b.mp3",
+          "trap": "近音陷阱：把動詞 relate（產生共鳴）誤聽成 relatives（親戚）。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely! I've mixed up song lyrics the exact same way.",
+          "zh": "當然有！我也曾用一模一樣的方式把歌詞搞混過。",
+          "audio": "sail-listening/audio/G1-L08/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the library has over five thousand books.",
+          "zh": "對啊，圖書館藏書超過五千本。",
+          "audio": "sail-listening/audio/G1-L08/r19_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "relate to（產生共鳴）↔ Definitely! I've mixed up ... the exact same way",
+      "explanation": "詢問是否對演講內容有同感，回答「當然有，我也有相同經驗」(C) 最自然。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Should we check the official site directly before posting this historical fact?",
+      "stemZh": "在張貼這則歷史知識之前，我們要不要先直接上官網查證一下？",
+      "stemAudio": "sail-listening/audio/G1-L08/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good idea—we shouldn't share anything until we're sure it's accurate.",
+          "zh": "好主意——在確定正確之前，我們不該隨便分享。",
+          "audio": "sail-listening/audio/G1-L08/r20_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the movie director won three awards last year.",
+          "zh": "不，那位電影導演去年拿了三個獎。",
+          "audio": "sail-listening/audio/G1-L08/r20_b.mp3",
+          "trap": "近音陷阱：把 directly 誤聽成 director！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the school website is too dark to read.",
+          "zh": "對啊，學校網站太暗看不清楚。",
+          "audio": "sail-listening/audio/G1-L08/r20_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's order pizza for the club meeting.",
+          "zh": "好啊，我們社團開會來訂披薩吧。",
+          "audio": "sail-listening/audio/G1-L08/r20_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "check the official site directly ↔ Good idea—make sure it's accurate",
+      "explanation": "對方提議發文前先直接上官網查證，贊同並強調要確認準確性，選 (A)。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Many fans were convinced the famous mascot wore a monocle.",
+      "zh": "許多粉絲深信那位知名吉祥物戴著單片眼鏡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd01.mp3",
+      "hint": "主詞是許多粉絲，中間有「深信」的形容詞，句尾是「單片眼鏡」。",
+      "phraseNote": "be convinced (that) ...（深信……）",
+      "tip": "convinced 的 -ed 發 /t/ 音，wore（穿戴的過去式）別寫成 war。"
+    },
+    {
+      "id": "fd02",
+      "text": "He spent nearly three decades in prison before his release.",
+      "zh": "他在獲釋前在獄中度過了將近三十年。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd02.mp3",
+      "hint": "注意「將近三十年」的複數名詞，以及句尾的名詞「釋放」。",
+      "phraseNote": "spend ... in prison（在獄中度過……）",
+      "tip": "decades 記得加 s；prison（監獄）拼字別寫成 present。"
+    },
+    {
+      "id": "fd03",
+      "text": "In reality, the leader served as president for five years.",
+      "zh": "實際上，這位領袖擔任了五年的總統。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd03.mp3",
+      "hint": "句首是兩字轉折片語「實際上」，動詞片語表示「擔任……」。",
+      "phraseNote": "in reality（實際上）；serve as ...（擔任……）",
+      "tip": "served 的 -ed 唸 /d/，與後面的 as 連音像 serv-daz。"
+    },
+    {
+      "id": "fd04",
+      "text": "Crowds gathered outside the hall to mourn the beloved president.",
+      "zh": "群眾聚集在大廳外，哀悼這位深受愛戴的總統。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd04.mp3",
+      "hint": "動詞有「聚集」和「哀悼」，注意 mourn 的拼法（有 u）。",
+      "phraseNote": "mourn sb（哀悼某人）",
+      "tip": "gathered 與 beloved 都是 -ed 結尾，mourn 唸 /mɔːrn/ 別拼成 morning。"
+    },
+    {
+      "id": "fd05",
+      "text": "A writer coined a catchy name for this puzzling phenomenon.",
+      "zh": "一位作家為這種令人費解的現象創造了響亮的名稱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd05.mp3",
+      "hint": "動詞是「創造新詞」的過去式，句尾是「令人困惑的現象」。",
+      "phraseNote": "coin a name（創造名稱）",
+      "tip": "coined 尾音 d 與 a 連音；phenomenon 拼字較長，分音節 phe-no-me-non 記！"
+    },
+    {
+      "id": "fd06",
+      "text": "Our brains naturally search for familiar patterns in daily life.",
+      "zh": "我們的大腦天生就會在日常生活中尋找熟悉的規律。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd06.mp3",
+      "hint": "副詞表示「天生地」，動詞片語為 search for，受詞是複數「模式」。",
+      "phraseNote": "search for patterns（尋找規律）",
+      "tip": "brains 與 patterns 都是複數要加 s，naturally 注意雙 l。"
+    },
+    {
+      "id": "fd07",
+      "text": "A cultural stereotype can quietly shape how we recall scenes.",
+      "zh": "文化刻板印象會悄悄影響我們回想場景的方式。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd07.mp3",
+      "hint": "主詞包含「刻板印象」，副詞是「悄悄地」（別聽成 quickly）。",
+      "phraseNote": "cultural stereotype（文化刻板印象）",
+      "tip": "quietly 三音節；scenes 是複數名詞，拼字別寫成 seen。"
+    },
+    {
+      "id": "fd08",
+      "text": "Human memory does not record events like a digital camera.",
+      "zh": "人類記憶並不會像數位相機一樣記錄事件。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd08.mp3",
+      "hint": "否定句使用 does not + 原形動詞，句尾是「數位相機」。",
+      "phraseNote": "record events（記錄事件）",
+      "tip": "record 當動詞重音在第二音節；events 是複數要加 s。"
+    },
+    {
+      "id": "fd09",
+      "text": "Each time you remember something, your brain rebuilds the picture.",
+      "zh": "每次你回想一件事時，你的大腦都會重新建構那個畫面。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd09.mp3",
+      "hint": "句首是 Each time 引導的時間子句，後半句動詞是「重建」。",
+      "phraseNote": "each time ...（每當……時）",
+      "tip": "rebuilds 第三人稱單數加 s，別漏掉字首的 re-。"
+    },
+    {
+      "id": "fd10",
+      "text": "Without knowing it, our minds quietly fill in missing gaps.",
+      "zh": "在我們不知情的情況下，大腦會悄悄填補缺少的空白。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd10.mp3",
+      "hint": "句首介系詞片語表示「不知不覺」，中間有兩字片語「填補」。",
+      "phraseNote": "fill in missing gaps（填補空缺）",
+      "tip": "fill in 連音像 fi-lin，母音短促別寫成 feel；gaps 是複數。"
+    },
+    {
+      "id": "fd11",
+      "text": "Even a vivid memory may contain details your brain fabricated.",
+      "zh": "即使是鮮明的記憶，也可能包含你大腦捏造的細節。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd11.mp3",
+      "hint": "主詞是「鮮明的記憶」，句尾動詞是「捏造」的過去式。",
+      "phraseNote": "a vivid memory（鮮明的記憶）",
+      "tip": "vivid 兩個短 i；fabricated 過去式字尾 -ed 唸 /ɪd/。"
+    },
+    {
+      "id": "fd12",
+      "text": "His personal story conflicts directly with official historical records.",
+      "zh": "他的個人說法與官方歷史紀錄直接衝突。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd12.mp3",
+      "hint": "動詞是「衝突」的第三人稱單數，後面有副詞「直接地」。",
+      "phraseNote": "conflict directly with（與……直接衝突）",
+      "tip": "conflicts 字尾 s 唸輕音；historical 與 records 注意拼字與複數 s。"
+    },
+    {
+      "id": "fd13",
+      "text": "My brother mixed up the movie quote, and I did as well.",
+      "zh": "我哥哥把電影台詞搞混了，我也一樣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd13.mp3",
+      "hint": "前半句有兩字片語「弄混」的過去式，句尾兩字片語表示「也」。",
+      "phraseNote": "mix up（弄混）；as well（也）",
+      "tip": "mixed up 連音像 mik-stup，quote（台詞）別寫成 coat。"
+    },
+    {
+      "id": "fd14",
+      "text": "I am sorry, but your phone number completely slipped my mind.",
+      "zh": "真抱歉，但我完全忘記你的電話號碼了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd14.mp3",
+      "hint": "後半句有四字慣用語表示「完全忘記了」，注意動詞時態。",
+      "phraseNote": "slip one's mind（被遺忘）",
+      "tip": "slipped 要重複字尾 p 再加 ed，發無聲 /t/ 音。"
+    },
+    {
+      "id": "fd15",
+      "text": "Looking at those old photos really helped jog my memory.",
+      "zh": "看著那些舊照片真的幫我喚起了記憶。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd15.mp3",
+      "hint": "動名詞片語當主詞，後半句是「喚起記憶」的慣用語。",
+      "phraseNote": "jog one's memory（喚起某人的記憶）",
+      "tip": "Looking at 連音快；helped 的 -ed 唸 /t/，與 jog 連在一起較輕。"
+    },
+    {
+      "id": "fd16",
+      "text": "Sometimes our eyes and memories play strange tricks on us.",
+      "zh": "有時候我們的眼睛和記憶會對我們開奇怪的玩笑。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd16.mp3",
+      "hint": "主詞是複數「眼睛與記憶」，動詞片語表示「捉弄」。",
+      "phraseNote": "play tricks on sb（捉弄某人）",
+      "tip": "memories 去 y 加 ies，tricks 記得複數 s；on us 連音像 o-nus。"
+    },
+    {
+      "id": "fd17",
+      "text": "In fact, it turned out the brand never changed its logo.",
+      "zh": "事實上，結果原來這個品牌從未改過它的標誌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd17.mp3",
+      "hint": "句首是兩字片語「事實上」，接著是「結果原來」的過去式片語。",
+      "phraseNote": "in fact（事實上）；turn out（結果原來）",
+      "tip": "turned out 連音像 turn-dout，its 所有格不加撇號！"
+    },
+    {
+      "id": "fd18",
+      "text": "Let us look up the real lyrics before we keep arguing.",
+      "zh": "在我們繼續爭論之前，先上網查一下真正的歌詞吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd18.mp3",
+      "hint": "祈使句用 Let us，接著是兩字動詞片語「查詢」，句尾為動名詞。",
+      "phraseNote": "look up（查詢）",
+      "tip": "look up 連音像 loo-kup；lyrics 複數加 s，arguing 去 e 加 ing。"
+    },
+    {
+      "id": "fd19",
+      "text": "Many teenagers can easily relate to stories about pop culture.",
+      "zh": "許多青少年很容易對有關流行文化的故事產生共鳴。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L08/fd19.mp3",
+      "hint": "動詞片語表示「產生共鳴」，句尾是兩字名詞「流行文化」。",
+      "phraseNote": "relate to（對……產生共鳴）；pop culture（流行文化）",
+      "tip": "teenagers 與 stories 都是複數；relate to 的兩個 t 連音只發一次音。"
+    },
+    {
+      "id": "fd20",
+      "text": "In the digital age, always check facts before you trust rumors.",
+      "zh": "在數位時代，在相信謠言之前務必要先查證事實。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L08/fd20.mp3",
+      "hint": "句首介系詞片語為「在數位時代」，後半句有「查證事實」與「相信謠言」。",
+      "phraseNote": "in the digital age（在數位時代）",
+      "tip": "check facts 尾音子音群唸得很快，facts 與 rumors 都要加 s。"
+    }
+  ]
+}
