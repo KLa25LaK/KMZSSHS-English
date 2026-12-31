@@ -1258,6 +1258,8 @@
         targetHash = prefix + '/listening/' + encodeURIComponent(ACTIVE_G1_ROUTE.id);
       } else if (ACTIVE_G1_ROUTE.view === 'listening') {
         targetHash = prefix + '/listening';
+      } else if (ACTIVE_G1_ROUTE.view === 'reading-list') {
+        targetHash = prefix + '/reading-list';
       } else if (ACTIVE_G1_ROUTE.view === 'quiz' && ACTIVE_G1_ROUTE.id) {
         targetHash = prefix + '/' + encodeURIComponent(ACTIVE_G1_ROUTE.id) + '/quiz';
       } else if (ACTIVE_G1_ROUTE.view === 'reading' && ACTIVE_G1_ROUTE.id) {
@@ -1282,6 +1284,7 @@
       var id = decodeURIComponent(rest[0] || '');
       if (id === 'listening' && rest[1]) return { grade: g, view: 'listening-unit', id: decodeURIComponent(rest[1]) };
       if (id === 'listening') return { grade: g, view: 'listening', id: '' };
+      if (id === 'reading-list') return { grade: g, view: 'reading-list', id: '' };
       if (id && rest[1] === 'quiz') return { grade: g, view: 'quiz', id: id };
       if (id && rest[1] === 'reading') return { grade: g, view: 'reading', id: id };
       if (id) return { grade: g, view: 'article', id: id };
@@ -1293,7 +1296,7 @@
       var raw = sessionStorage.getItem(G1_ROUTE_KEY);
       if (raw) {
         var parsed = JSON.parse(raw);
-        if (parsed && (parsed.view === 'folders' || parsed.view === 'listening' || ((parsed.view === 'article' || parsed.view === 'quiz' || parsed.view === 'reading' || parsed.view === 'listening-unit') && parsed.id))) {
+        if (parsed && (parsed.view === 'folders' || parsed.view === 'reading-list' || parsed.view === 'listening' || ((parsed.view === 'article' || parsed.view === 'quiz' || parsed.view === 'reading' || parsed.view === 'listening-unit') && parsed.id))) {
           parsed.grade = sailNormGrade(parsed.grade || (parsed.id && parsed.id.indexOf('G2-') === 0 ? 'g2' : 'g1'));
           return parsed;
         }
@@ -2925,24 +2928,36 @@
       return;
     }
     var gTitle = sailGradeTitle(g);
-    var activeSub = (g === 'g1' && subTab === 'listening') ? 'listening' : 'reading';
-    saveG1Route({ grade: g, view: activeSub === 'listening' ? 'listening' : 'folders', id: '' }, routeMode || 'push');
-    openG1CleanWindow(gTitle, function (view) {
-      view.body.replaceChildren();
-      var modeBar = null;
-      var contentHost = el('div', 'kmzG1Body');
-      if (g === 'g1') {
-        modeBar = el('div', 'kmzG1ModeTabs');
-        modeBar.setAttribute('role', 'tablist');
-        var readTabBtn = el('button', 'kmzG1ModeTabBtn' + (activeSub === 'reading' ? ' isActive' : ''));
-        readTabBtn.type = 'button';
-        readTabBtn.setAttribute('role', 'tab');
-        readTabBtn.append(el('span', '', '📖 115-1第三次段考範圍閱讀'), el('span', 'kmzG1ModeTabCount', '30 篇'));
-        var listenTabBtn = el('button', 'kmzG1ModeTabBtn' + (activeSub === 'listening' ? ' isActive' : ''));
-        listenTabBtn.type = 'button';
-        listenTabBtn.setAttribute('role', 'tab');
-        var listenCountEl = el('span', 'kmzG1ModeTabCount', '2 篇');
-        listenTabBtn.append(el('span', '', '🎧 115-1第三次段考範圍聽力'), listenCountEl);
+
+    // G1 entry hub: only two clean entry buttons (Reading / Listening); click into one to see its list
+    if (g === 'g1' && subTab !== 'reading' && subTab !== 'listening') {
+      saveG1Route({ grade: g, view: 'folders', id: '' }, routeMode || 'push');
+      openG1CleanWindow(gTitle, function (view) {
+        view.body.replaceChildren();
+        var hub = el('div', 'kmzG1HubGrid');
+
+        var readCard = el('button', 'kmzG1HubBtn isReading');
+        readCard.type = 'button';
+        readCard.append(
+          el('span', 'kmzG1HubIcon', '📖'),
+          el('span', 'kmzG1HubTitle', '115-1第三次段考範圍閱讀'),
+          el('span', 'kmzG1HubCount', '30 篇')
+        );
+        readCard.addEventListener('click', function () {
+          openG1CleanFolders('push', 'g1', 'reading');
+        });
+
+        var listenCard = el('button', 'kmzG1HubBtn isListening');
+        listenCard.type = 'button';
+        var listenCountEl = el('span', 'kmzG1HubCount', '2 篇');
+        listenCard.append(
+          el('span', 'kmzG1HubIcon', '🎧'),
+          el('span', 'kmzG1HubTitle', '115-1第三次段考範圍聽力'),
+          listenCountEl
+        );
+        listenCard.addEventListener('click', function () {
+          openG1CleanFolders('push', 'g1', 'listening');
+        });
         if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.loadIndex) {
           window.__KMZ_G1_LISTENING.loadIndex().then(function (idx) {
             if (idx && Array.isArray(idx.units) && idx.units.length) {
@@ -2951,35 +2966,35 @@
           }).catch(function () {});
         }
 
-        function syncTabButtons() {
-          readTabBtn.classList.toggle('isActive', activeSub === 'reading');
-          listenTabBtn.classList.toggle('isActive', activeSub === 'listening');
-        }
-        readTabBtn.addEventListener('click', function () {
-          if (activeSub === 'reading') return;
-          activeSub = 'reading';
-          syncTabButtons();
-          saveG1Route({ grade: g, view: 'folders', id: '' }, 'replace');
-          renderReadingPane();
+        hub.append(readCard, listenCard);
+        view.body.appendChild(hub);
+      });
+      return;
+    }
+
+    var activeSub = (g === 'g1' && subTab === 'listening') ? 'listening' : 'reading';
+    var routeView = (g === 'g1')
+      ? (activeSub === 'listening' ? 'listening' : 'reading-list')
+      : 'folders';
+    var winTitle = (g === 'g1')
+      ? (activeSub === 'listening' ? '115-1第三次段考範圍聽力' : '115-1第三次段考範圍閱讀')
+      : gTitle;
+    saveG1Route({ grade: g, view: routeView, id: '' }, routeMode || 'push');
+    openG1CleanWindow(winTitle, function (view) {
+      view.body.replaceChildren();
+      if (g === 'g1') {
+        var backHubBtn = el('button', 'kmzG1NavBtn', '← 回' + gTitle);
+        backHubBtn.type = 'button';
+        backHubBtn.addEventListener('click', function () {
+          openG1CleanFolders('push', 'g1', 'hub');
         });
-        listenTabBtn.addEventListener('click', function () {
-          if (activeSub === 'listening') return;
-          activeSub = 'listening';
-          syncTabButtons();
-          saveG1Route({ grade: g, view: 'listening', id: '' }, 'replace');
-          renderListeningPane();
-        });
-        modeBar.append(readTabBtn, listenTabBtn);
-        view.body.append(modeBar, contentHost);
-      } else {
-        view.body.appendChild(contentHost);
+        view.bar.insertBefore(backHubBtn, view.bar.firstChild);
       }
+      var contentHost = el('div', 'kmzG1Body');
+      view.body.appendChild(contentHost);
 
       function renderListeningPane() {
         contentHost.replaceChildren();
-        if (TEACHER_PREVIEW) {
-          contentHost.appendChild(el('p', 'kmzSGNotice', '👩‍🏫 教師帳號模式：可直接切換各關卡並一鍵展開聽力原稿與陷阱解析，操作不會寫進學生紀錄。'));
-        }
         var listenWrap = el('div', 'kmzG1Body');
         contentHost.appendChild(listenWrap);
         if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.renderUnitList) {
@@ -3068,9 +3083,9 @@
     var gTitle = sailGradeTitle(g);
     saveG1Route({ grade: g, view: 'article', id: folder.id }, routeMode || 'push');
     openG1CleanWindow(folder.label, function (view) {
-      var backBtn = el('button', 'kmzG1NavBtn', '回' + gTitle);
+      var backBtn = el('button', 'kmzG1NavBtn', g === 'g1' ? '← 回閱讀清單' : ('回' + gTitle));
       backBtn.type = 'button';
-      backBtn.addEventListener('click', function () { openG1CleanFolders('push', g); });
+      backBtn.addEventListener('click', function () { openG1CleanFolders('push', g, g === 'g1' ? 'reading' : ''); });
       view.bar.insertBefore(backBtn, view.bar.firstChild);
 
       function renderVocabList() {
@@ -3165,11 +3180,11 @@
         if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
         openG1CleanArticleVocab(folder, 'push', g);
       });
-      var listBackBtn = el('button', 'kmzG1NavBtn', '回' + gTitle);
+      var listBackBtn = el('button', 'kmzG1NavBtn', g === 'g1' ? '← 回閱讀清單' : ('回' + gTitle));
       listBackBtn.type = 'button';
       listBackBtn.addEventListener('click', function () {
         if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
-        openG1CleanFolders('push', g);
+        openG1CleanFolders('push', g, g === 'g1' ? 'reading' : '');
       });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
@@ -3440,9 +3455,9 @@
       var vocabBackBtn = el('button', 'kmzG1NavBtn', '← 單字表');
       vocabBackBtn.type = 'button';
       vocabBackBtn.addEventListener('click', function () { openG1CleanArticleVocab(folder, 'push', g); });
-      var listBackBtn = el('button', 'kmzG1NavBtn', gTitle);
+      var listBackBtn = el('button', 'kmzG1NavBtn', g === 'g1' ? '閱讀清單' : gTitle);
       listBackBtn.type = 'button';
-      listBackBtn.addEventListener('click', function () { openG1CleanFolders('push', g); });
+      listBackBtn.addEventListener('click', function () { openG1CleanFolders('push', g, g === 'g1' ? 'reading' : ''); });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
 
@@ -8012,6 +8027,11 @@
     if (g === 'g1' && saved.view === 'listening') {
       G1_RESTORING = false;
       openG1CleanFolders('replace', 'g1', 'listening');
+      return;
+    }
+    if (g === 'g1' && saved.view === 'reading-list') {
+      G1_RESTORING = false;
+      openG1CleanFolders('replace', 'g1', 'reading');
       return;
     }
     if ((saved.view === 'article' || saved.view === 'quiz' || saved.view === 'reading') && saved.id) {

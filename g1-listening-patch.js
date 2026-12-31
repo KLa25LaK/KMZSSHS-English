@@ -2636,6 +2636,13 @@
   var style = document.createElement('style');
   style.id = 'kmz-g1-listening-style';
   style.textContent = [
+    '.kmzG1HubGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:12px 0}',
+    '.kmzG1HubBtn{min-height:132px;padding:24px 20px;border-radius:16px;border:1px solid rgba(125,211,252,.42);background:linear-gradient(145deg,rgba(26,39,64,.92),rgba(15,23,42,.92));color:#f8fafc;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;transition:transform .15s,border-color .15s,box-shadow .15s,background .15s}',
+    '.kmzG1HubBtn:hover{transform:translateY(-2px);border-color:#7dd3fc;background:linear-gradient(145deg,rgba(30,58,95,.95),rgba(15,23,42,.95));box-shadow:0 8px 24px rgba(56,189,248,.18)}',
+    '.kmzG1HubIcon{font-size:34px;line-height:1}',
+    '.kmzG1HubTitle{font-size:20px;font-weight:900;color:#f8fafc;line-height:1.35}',
+    '.kmzG1HubCount{font-size:13px;font-weight:800;padding:3px 12px;border-radius:999px;background:rgba(56,189,248,.18);border:1px solid rgba(125,211,252,.45);color:#bae6fd}',
+    '@media(max-width:640px){.kmzG1HubGrid{grid-template-columns:1fr}.kmzG1HubBtn{min-height:108px}}',
     '.kmzG1ModeTabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:6px;border-radius:12px;background:rgba(15,23,42,.62);border:1px solid var(--line,#4a6085)}',
     '.kmzG1ModeTabBtn{min-height:50px;padding:10px 14px;border-radius:9px;border:1px solid transparent;background:transparent;color:var(--muted,#cbd5e1);font:inherit;font-size:17px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:all .15s}',
     '.kmzG1ModeTabBtn:hover{background:rgba(125,211,252,.1);color:var(--ink,#f4f7ff)}',
