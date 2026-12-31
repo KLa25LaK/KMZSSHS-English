@@ -388,11 +388,12 @@
     next();
   }
 
-  // === Free Instant Pronunciation Checker (Web Speech API, $0, with Homophone/Phonetic Tolerance & Pause Wait) ===
+  // === Free Instant Pronunciation Checker ===
+  // - Non-iOS browsers with Web Speech API (Mac Safari, Desktop/Android Chrome): $0 instant local SpeechRecognition
+  // - iPhone/iPad (Safari, Chrome, LINE) & browsers without SpeechRecognition: 16kHz PCM WAV -> Cloudflare Workers AI Whisper ($0, 10,000 free Neurons/day)
   var activeRec = null;
-  var lingeringRec = null;
-  var hadSpeechSession = false;
-  var isAppleWebKit = /iPad|iPhone|iPod/.test(navigator.userAgent || '') || (navigator.vendor && navigator.vendor.indexOf('Apple') !== -1);
+  var activeWavSession = null;
+  var isIOSDevice = /iPad|iPhone|iPod/.test(navigator.userAgent || '') || (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1);
   var activeRecKey = '';
   var activeRecTimer = null;
   var activeRecSilenceTimer = null;
@@ -490,8 +491,10 @@
       return;
     }
     var rec = activeRec;
+    var wavSess = activeWavSession;
     var cb = activeRecCancelCb;
     activeRec = null;
+    activeWavSession = null;
     activeRecKey = '';
     activeRecCancelCb = null;
     activeRecFinishNowCb = null;
@@ -504,12 +507,8 @@
         rec.abort();
       } catch (e) {}
     }
-    if (lingeringRec) {
-      try {
-        lingeringRec.onend = null;
-        lingeringRec.abort();
-      } catch (e) {}
-      lingeringRec = null;
+    if (wavSess && typeof wavSess.cleanup === 'function') {
+      try { wavSess.cleanup(); } catch (e) {}
     }
     if (cb) {
       try { cb(); } catch (e) {}
@@ -678,8 +677,348 @@
     return best;
   }
 
+  function encodePcmToWav16k(chunks, inputSampleRate) {
+    var totalLen = 0;
+    for (var i = 0; i < chunks.length; i++) totalLen += chunks[i].length;
+    if (!totalLen) return null;
+
+    var merged = new Float32Array(totalLen);
+    var offset = 0;
+    for (var j = 0; j < chunks.length; j++) {
+      merged.set(chunks[j], offset);
+      offset += chunks[j].length;
+    }
+
+    // Trim leading/trailing silence (keeping generous padding so clipped consonants are preserved)
+    var thresh = 0.012;
+    var first = 0;
+    while (first < totalLen && Math.abs(merged[first]) < thresh) first++;
+    var last = totalLen - 1;
+    while (last > first && Math.abs(merged[last]) < thresh) last--;
+    var padPre = Math.round(inputSampleRate * 0.25);
+    var padPost = Math.round(inputSampleRate * 0.30);
+    var startIdx = first < last ? Math.max(0, first - padPre) : 0;
+    var endIdx = first < last ? Math.min(totalLen, last + padPost) : totalLen;
+    var trimmedLen = endIdx - startIdx;
+    if (trimmedLen < Math.round(inputSampleRate * 0.15)) {
+      startIdx = 0;
+      endIdx = totalLen;
+      trimmedLen = totalLen;
+    }
+
+    // Gentle gain normalization for soft voices (up to 4x, capped at 0.85 peak)
+    var peakAbs = 0;
+    for (var p = startIdx; p < endIdx; p++) {
+      var a = Math.abs(merged[p]);
+      if (a > peakAbs) peakAbs = a;
+    }
+    var gain = (peakAbs > 0.005 && peakAbs < 0.25) ? Math.min(4.0, 0.72 / peakAbs) : 1.0;
+
+    // Downsample to 16,000 Hz mono via linear interpolation
+    var targetRate = 16000;
+    var ratio = inputSampleRate / targetRate;
+    var outLen = Math.max(1, Math.round(trimmedLen / ratio));
+    var buf = new ArrayBuffer(44 + outLen * 2);
+    var view = new DataView(buf);
+
+    function writeAscii(pos, str) {
+      for (var k = 0; k < str.length; k++) view.setUint8(pos + k, str.charCodeAt(k));
+    }
+
+    writeAscii(0, 'RIFF');
+    view.setUint32(4, 36 + outLen * 2, true);
+    writeAscii(8, 'WAVE');
+    writeAscii(12, 'fmt ');
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, 1, true);
+    view.setUint32(24, targetRate, true);
+    view.setUint32(28, targetRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    writeAscii(36, 'data');
+    view.setUint32(40, outLen * 2, true);
+
+    var writePos = 44;
+    for (var n = 0; n < outLen; n++) {
+      var srcPos = startIdx + n * ratio;
+      var idx0 = Math.floor(srcPos);
+      var idx1 = idx0 + 1 < endIdx ? idx0 + 1 : idx0;
+      var frac = srcPos - idx0;
+      var sample = (merged[idx0] + (merged[idx1] - merged[idx0]) * frac) * gain;
+      if (sample > 1) sample = 1;
+      else if (sample < -1) sample = -1;
+      view.setInt16(writePos, sample < 0 ? Math.round(sample * 0x8000) : Math.round(sample * 0x7fff), true);
+      writePos += 2;
+    }
+
+    return new Blob([buf], { type: 'audio/wav' });
+  }
+
+  function startWavSpeechCheck(checkKey, targetText, kind, onUpdate) {
+    if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== 'function') {
+      onUpdate({
+        state: 'unsupported',
+        message: '⚠️ 此瀏覽器無法存取麥克風，請改用 Safari 或 Chrome 開啟。'
+      });
+      return;
+    }
+    var AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) {
+      onUpdate({
+        state: 'unsupported',
+        message: '⚠️ 此瀏覽器不支援錄音格式，請更新 Safari 或 Chrome。'
+      });
+      return;
+    }
+
+    var settled = false;
+    var transcribing = false;
+    var heardVoice = false;
+    var peakRms = 0;
+    var startedAt = Date.now();
+    var lastVoiceAt = 0;
+    var chunks = [];
+    var sampleRate = 48000;
+    var stream = null;
+    var ctx = null;
+    var sourceNode = null;
+    var procNode = null;
+    var silentGain = null;
+
+    // Unlock AudioContext synchronously inside the user tap gesture (critical for iOS Safari & Chrome)
+    try {
+      ctx = new AudioCtx();
+      if (ctx.state === 'suspended') {
+        try { ctx.resume(); } catch (e) {}
+      }
+      sampleRate = ctx.sampleRate || 48000;
+    } catch (e) {
+      onUpdate({ state: 'error', message: '⚠️ 無法啟動錄音元件，請再點一次 🎤。' });
+      return;
+    }
+
+    function releaseHardware() {
+      if (activeRecTimer) { window.clearTimeout(activeRecTimer); activeRecTimer = null; }
+      if (activeRecSilenceTimer) { window.clearTimeout(activeRecSilenceTimer); activeRecSilenceTimer = null; }
+      if (procNode) {
+        try { procNode.onaudioprocess = null; procNode.disconnect(); } catch (e) {}
+        procNode = null;
+      }
+      if (sourceNode) {
+        try { sourceNode.disconnect(); } catch (e) {}
+        sourceNode = null;
+      }
+      if (silentGain) {
+        try { silentGain.disconnect(); } catch (e) {}
+        silentGain = null;
+      }
+      if (stream) {
+        try {
+          stream.getTracks().forEach(function (t) { t.stop(); });
+        } catch (e) {}
+        stream = null;
+      }
+      if (ctx) {
+        try { ctx.close(); } catch (e) {}
+        ctx = null;
+      }
+    }
+
+    function finish(payload) {
+      if (settled) return;
+      settled = true;
+      releaseHardware();
+      if (activeWavSession === sess) activeWavSession = null;
+      if (activeRecKey === checkKey) {
+        activeRecKey = '';
+        activeRecCancelCb = null;
+        activeRecFinishNowCb = null;
+      }
+      onUpdate(payload);
+    }
+
+    function stopAndTranscribe(fromUserStop) {
+      if (settled || transcribing) return;
+      transcribing = true;
+      releaseHardware();
+
+      if (!chunks.length || (!heardVoice && peakRms < 0.010 && !fromUserStop)) {
+        finish({ state: 'error', message: '🔇 沒有聽到聲音，請靠近麥克風再唸一次。' });
+        return;
+      }
+      if (!chunks.length || peakRms < 0.006) {
+        finish({ state: 'error', message: '🔇 沒有收到聲音，請再點 🎤 靠近麥克風唸一次。' });
+        return;
+      }
+
+      var wavBlob = encodePcmToWav16k(chunks, sampleRate);
+      chunks = [];
+      if (!wavBlob || wavBlob.size < 1600) {
+        finish({ state: 'error', message: '🔇 錄音時間太短，請再點 🎤 唸一次。' });
+        return;
+      }
+
+      onUpdate({
+        state: 'listening',
+        heard: '',
+        message: '⏳ 辨識中…'
+      });
+
+      fetch('/api/stt', {
+        method: 'POST',
+        headers: { 'Content-Type': 'audio/wav' },
+        body: wavBlob
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (settled) return;
+          if (!data || !data.ok) {
+            finish({
+              state: 'error',
+              message: (data && data.message) || '⚠️ 語音辨識失敗，請再點一次 🎤。'
+            });
+            return;
+          }
+          var text = String(data.text || '').trim();
+          if (!text) {
+            finish({ state: 'error', message: '🔇 沒有聽清楚英文，請再點 🎤 靠近麥克風唸一次。' });
+            return;
+          }
+          var evRes = evaluateSpokenBest(targetText, [text], kind);
+          finish({
+            state: evRes.pass ? 'pass' : 'retry',
+            heard: evRes.heard,
+            accuracy: evRes.accuracy,
+            hitCount: evRes.hitCount,
+            totalWords: evRes.totalWords,
+            tokens: evRes.tokens
+          });
+        })
+        .catch(function () {
+          if (settled) return;
+          finish({ state: 'error', message: '⚠️ 語音連線異常，請確認網路後再點 🎤。' });
+        });
+    }
+
+    var sess = { cleanup: releaseHardware };
+    activeWavSession = sess;
+    activeRecKey = checkKey;
+    activeRecCancelCb = function () {
+      if (!settled) {
+        settled = true;
+        releaseHardware();
+        onUpdate({ state: 'cancelled' });
+      }
+    };
+    activeRecFinishNowCb = function () {
+      if (!transcribing) stopAndTranscribe(true);
+    };
+
+    onUpdate({
+      state: 'listening',
+      heard: '',
+      message: '🎤 正在開啟麥克風…'
+    });
+
+    var constraints = {
+      audio: {
+        channelCount: 1,
+        echoCancellation: true,
+        noiseSuppression: true,
+        autoGainControl: true
+      }
+    };
+
+    navigator.mediaDevices.getUserMedia(constraints)
+      .catch(function () {
+        return navigator.mediaDevices.getUserMedia({ audio: true });
+      })
+      .then(function (mediaStream) {
+        if (settled) {
+          try { mediaStream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+          return;
+        }
+        stream = mediaStream;
+        if (!ctx) {
+          finish({ state: 'error', message: '⚠️ 錄音中斷，請再點一次 🎤。' });
+          return;
+        }
+        if (ctx.state === 'suspended') {
+          try { ctx.resume(); } catch (e) {}
+        }
+        sampleRate = ctx.sampleRate || 48000;
+        startedAt = Date.now();
+        sourceNode = ctx.createMediaStreamSource(stream);
+        procNode = ctx.createScriptProcessor(4096, 1, 1);
+        silentGain = ctx.createGain();
+        silentGain.gain.value = 0;
+
+        var silenceLimitMs = kind === 'word' ? 1050 : 1450;
+
+        procNode.onaudioprocess = function (ev) {
+          if (settled || transcribing) return;
+          var input = ev.inputBuffer.getChannelData(0);
+          var copy = new Float32Array(input.length);
+          var sumSq = 0;
+          for (var i = 0; i < input.length; i++) {
+            var v = input[i];
+            copy[i] = v;
+            sumSq += v * v;
+          }
+          chunks.push(copy);
+          var rms = Math.sqrt(sumSq / input.length);
+          if (rms > peakRms) peakRms = rms;
+
+          var now = Date.now();
+          if (rms >= 0.016) {
+            if (!heardVoice) {
+              heardVoice = true;
+              onUpdate({
+                state: 'listening',
+                heard: '',
+                message: kind === 'word'
+                  ? '🔴 收音中…（唸完自動評分，或點 ⏹）'
+                  : '🔴 收音中…（唸完停頓即自動評分，或點 ⏹）'
+              });
+            }
+            lastVoiceAt = now;
+          } else if (heardVoice && lastVoiceAt && (now - lastVoiceAt) >= silenceLimitMs && (now - startedAt) >= 850) {
+            stopAndTranscribe(false);
+          }
+        };
+
+        sourceNode.connect(procNode);
+        procNode.connect(silentGain);
+        silentGain.connect(ctx.destination);
+
+        onUpdate({
+          state: 'listening',
+          heard: '',
+          message: kind === 'word'
+            ? '🎤 請唸出字詞…（唸完自動評分，或點 ⏹）'
+            : '🎤 請唸出例句…（唸完自動評分，或點 ⏹）'
+        });
+
+        activeRecTimer = window.setTimeout(function () {
+          if (!settled && !transcribing) stopAndTranscribe(false);
+        }, kind === 'word' ? 6500 : 12500);
+      })
+      .catch(function (err) {
+        if (settled) return;
+        var name = (err && err.name) ? String(err.name) : '';
+        var msg = '⚠️ 無法開啟麥克風，請再點一次 🎤。';
+        if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {
+          msg = '⚠️ 請先允許瀏覽器存取麥克風權限，再點一次 🎤。';
+        } else if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
+          msg = '⚠️ 找不到麥克風裝置。';
+        }
+        finish({ state: 'error', message: msg });
+      });
+  }
+
   function startSpeechCheck(checkKey, targetText, kind, onUpdate) {
-    if (activeRecKey === checkKey && activeRec) {
+    if (activeRecKey === checkKey && (activeRec || activeWavSession)) {
       stopSpeechCheck(true);
       return;
     }
@@ -687,11 +1026,10 @@
     stopSpeechCheck(false);
 
     var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SR) {
-      onUpdate({
-        state: 'unsupported',
-        message: '⚠️ 此瀏覽器不支援語音檢測，請改用 Google Chrome（Android）或 Safari（iPhone）開啟。'
-      });
+    // On iPhone/iPad (both Safari & Chrome use iOS WebKit where webkitSpeechRecognition hangs after the 1st call)
+    // or any browser without SpeechRecognition, use reliable 16kHz PCM WAV -> Cloudflare Workers AI Whisper ($0).
+    if (isIOSDevice || !SR) {
+      startWavSpeechCheck(checkKey, targetText, kind, onUpdate);
       return;
     }
 
@@ -724,7 +1062,6 @@
     function finish(payload, forceAbort) {
       if (settled) return;
       settled = true;
-      hadSpeechSession = true;
       clearTimers();
       var r = currentRec;
       currentRec = null;
@@ -788,7 +1125,6 @@
       rec.onstart = function () {
         if (settled || currentRec !== rec) return;
         started = true;
-        hadSpeechSession = true;
         if (activeRecStartGuard) { window.clearTimeout(activeRecStartGuard); activeRecStartGuard = null; }
         onUpdate({
           state: 'listening',
@@ -800,7 +1136,6 @@
       rec.onresult = function (ev) {
         if (settled || currentRec !== rec) return;
         started = true;
-        hadSpeechSession = true;
         if (activeRecStartGuard) { window.clearTimeout(activeRecStartGuard); activeRecStartGuard = null; }
         var combined = [];
         var allFinal = ev.results.length > 0;
@@ -859,14 +1194,9 @@
           gradeAndStop(false);
           return;
         }
-        if (attemptNum === 0 && isAppleWebKit && (code === 'aborted' || code === 'audio-capture' || code === 'service-not-allowed')) {
-          teardownRec(rec, true);
-          window.setTimeout(function () { launchAttempt(1); }, 260);
-          return;
-        }
         var msg = '⚠️ 語音辨識未成功，請再點一次 🎤。';
         if (code === 'not-allowed' || code === 'service-not-allowed') {
-          msg = '⚠️ 請先允許 Safari 使用麥克風權限，再點一次 🎤。';
+          msg = '⚠️ 請先允許瀏覽器使用麥克風權限，再點一次 🎤。';
         } else if (code === 'no-speech') {
           msg = '🔇 沒有聽到聲音，請靠近麥克風再唸一次。';
         } else if (code === 'network') {
@@ -877,22 +1207,8 @@
 
       rec.onend = function () {
         if (settled || currentRec !== rec) return;
-        if (!started && !latestCandidates.length && attemptNum === 0 && isAppleWebKit) {
-          window.setTimeout(function () { launchAttempt(1); }, 260);
-          return;
-        }
         gradeAndStop(false);
       };
-
-      activeRecStartGuard = window.setTimeout(function () {
-        if (settled || currentRec !== rec || started) return;
-        if (attemptNum === 0) {
-          teardownRec(rec, true);
-          window.setTimeout(function () { launchAttempt(1); }, 260);
-        } else {
-          finish({ state: 'error', message: '⚠️ iPhone 麥克風忙碌中，請稍候 1 秒再點 🎤。' }, true);
-        }
-      }, 1700);
 
       activeRecTimer = window.setTimeout(function () {
         if (!settled && currentRec === rec) gradeAndStop(false);
@@ -910,31 +1226,7 @@
       }
     }
 
-    // On iOS Safari, playing <audio> or finishing a prior SpeechRecognition often locks AVAudioSession to Playback.
-    // Release <audio> and briefly prime getUserMedia({ audio: true }) to jolt AVAudioSession back to PlayAndRecord!
-    var needsJolt = isAppleWebKit && (audioWasPlayed || hadSpeechSession);
-    if (audioEl && audioWasPlayed) {
-      try {
-        audioEl.pause();
-        audioEl.removeAttribute('src');
-        audioEl.load();
-      } catch (e) {}
-      audioWasPlayed = false;
-    }
-    if (needsJolt && navigator.mediaDevices && typeof navigator.mediaDevices.getUserMedia === 'function') {
-      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
-        try {
-          stream.getTracks().forEach(function (t) { t.stop(); });
-        } catch (e) {}
-        if (!settled) {
-          window.setTimeout(function () { launchAttempt(0); }, 100);
-        }
-      }).catch(function () {
-        if (!settled) launchAttempt(0);
-      });
-    } else {
-      launchAttempt(0);
-    }
+    launchAttempt(0);
   }
 
   // === Step 4 Full-Sentence Dictation Smart Diff Engine ===
