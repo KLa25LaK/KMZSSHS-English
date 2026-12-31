@@ -695,10 +695,11 @@
     return Math.round(Math.max(4.5, Math.min(9.5, Math.ceil((c / 10.5 + 0.8) * 2) / 2)) * 10) / 10;
   }
 
-  function evaluateAzureAssessment(data, kind) {
+  function evaluateAzureAssessment(data, kind, targetText) {
     var sc = (data && data.scores) || {};
     var rawWords = Array.isArray(data && data.words) ? data.words : [];
     var targetWords = rawWords.filter(function (w) { return w && w.errorType !== 'Insertion'; });
+    var insertionCount = rawWords.length - targetWords.length;
     var n = targetWords.length;
     // Calibrated for Taiwanese EFL accents: clear intelligible pronunciation >=60, plus single-word dropped-phoneme check (<35)
     var wordPassCutoff = kind === 'word' ? 68 : 60;
@@ -737,6 +738,32 @@
     var prosScore = typeof sc.prosody === 'number' ? sc.prosody : null;
     var pronScore = typeof sc.pronScore === 'number' ? sc.pronScore : accScore;
 
+    // Cross-check Azure's raw transcript (best.Display) on words/phrases so "work" -> "works" or extra "-s/-ed" is caught!
+    var heardRaw = String((data && data.display) || '').trim();
+    var formMismatch = false;
+    if (kind === 'word') {
+      if (insertionCount > 0) {
+        formMismatch = true;
+      } else if (heardRaw && targetText) {
+        var expList = expandTextToWords(normalizeForSpeech(targetText));
+        var heardList = expandTextToWords(normalizeForSpeech(heardRaw));
+        if (expList.length === 1) {
+          if (heardList.length !== 1 || !speechWordEqual(expList[0], heardList[0])) {
+            formMismatch = true;
+          }
+        } else if (expList.length >= 2 && heardList.length) {
+          var lexEv = evaluateSpokenCandidate(targetText, heardRaw, 'word');
+          if (!lexEv.pass || heardList.length > expList.length + 1) {
+            formMismatch = true;
+          }
+        }
+      }
+      if (formMismatch && tokens.length === 1) {
+        tokens[0].hit = false;
+        tokens[0].tip = heardRaw ? ('聽到 ' + heardRaw.replace(/[.?!,]+$/, '')) : '字尾不符';
+      }
+    }
+
     // Live countdown already enforces overall sentence speed; Azure fluency <65 only catches big choppy mid-sentence gaps
     var choppyBreaks = (kind === 'sentence' && typeof fluScore === 'number' && fluScore < 65);
 
@@ -744,9 +771,9 @@
     var pass = false;
     if (kind === 'word') {
       if (n <= 1) {
-        pronOk = omissionCount === 0 && accScore >= 68 && droppedPhonemeCount === 0;
+        pronOk = omissionCount === 0 && accScore >= 68 && droppedPhonemeCount === 0 && !formMismatch;
       } else {
-        pronOk = omissionCount === 0 && accScore >= 65 && severeCount === 0 && droppedPhonemeCount === 0;
+        pronOk = omissionCount === 0 && accScore >= 65 && severeCount === 0 && droppedPhonemeCount === 0 && !formMismatch;
       }
       pass = pronOk;
     } else {
@@ -758,7 +785,7 @@
     return {
       state: pass ? 'pass' : 'retry',
       engine: 'azure',
-      heard: (data && data.display) || '',
+      heard: heardRaw,
       accuracy: accScore,
       pronScore: pronScore,
       fluency: fluScore,
@@ -767,6 +794,7 @@
       tooSlow: choppyBreaks,
       pronOk: pronOk,
       droppedPhoneme: droppedPhonemeCount > 0,
+      formMismatch: formMismatch,
       hitCount: hitCount,
       totalWords: n,
       tokens: tokens
@@ -1044,7 +1072,7 @@
             if (settled) return;
             if (data && data.ok) {
               azureStatus = 'ready';
-              finish(evaluateAzureAssessment(data, kind));
+              finish(evaluateAzureAssessment(data, kind, targetText));
               return;
             }
             var code = data && data.code ? String(data.code) : '';
@@ -2295,11 +2323,13 @@
               }
               var headTxt = isPass
                 ? ('✅ 通過！（' + scoreParts.join(' · ') + '）')
-                : (res.tooSlow && res.pronOk
-                  ? ('🐢 句中停頓太久了（' + scoreParts.join(' · ') + '）— 請把整句連起來再唸一次！')
-                  : (res.droppedPhoneme && kind === 'word'
-                    ? ('🔁 有漏音／吃掉尾音（' + scoreParts.join(' · ') + '）點紅字可發音')
-                    : ('🔁 再練一次（' + scoreParts.join(' · ') + '）點紅字可發音')));
+                : (res.formMismatch && kind === 'word'
+                  ? ('🔁 字尾或多唸了音（系統聽到：' + (res.heard || '不符') + '）點紅字可發音')
+                  : (res.tooSlow && res.pronOk
+                    ? ('🐢 句中停頓太久了（' + scoreParts.join(' · ') + '）— 請把整句連起來再唸一次！')
+                    : (res.droppedPhoneme && kind === 'word'
+                      ? ('🔁 有漏音／吃掉尾音（' + scoreParts.join(' · ') + '）點紅字可發音')
+                      : ('🔁 再練一次（' + scoreParts.join(' · ') + '）點紅字可發音'))));
               var msgRow = el('div', 'kmzLSpkMsg');
               msgRow.append(el('span', 'kmzLSpkBadge isAzure', modeTag), ' ', headTxt);
               holder.appendChild(msgRow);
