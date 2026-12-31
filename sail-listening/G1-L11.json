@@ -1,0 +1,3095 @@
+{
+  "id": "G1-L11",
+  "num": 11,
+  "label": "第 11 回：深海大師：奇特海洋生物的生存絕技",
+  "enTitle": "Masters of the Deep: Ocean Creatures with Extraordinary Survival Skills",
+  "relatedReading": "對應高一閱讀第 11 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "beneath",
+      "type": "word",
+      "pos": "prep.",
+      "zh": "在……之下；低於",
+      "colloc": "beneath the surface（在水面之下）",
+      "ex": "Strange glowing fish swim far beneath the dark ocean waves.",
+      "exZh": "奇特的發光魚類在漆黑的海浪深處游動。",
+      "audioW": "sail-listening/audio/G1-L11/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "stretch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "伸展；延伸；連綿",
+      "colloc": "stretch across（綿延橫跨）",
+      "ex": "Coral reefs stretch for miles along the warm sunny coast.",
+      "exZh": "珊瑚礁沿著溫暖晴朗的海岸綿延數英里。",
+      "audioW": "sail-listening/audio/G1-L11/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "mystery",
+      "type": "word",
+      "pos": "n.",
+      "zh": "謎；神祕事物",
+      "colloc": "a deep-sea mystery（深海之謎）",
+      "ex": "How deep-sea squid hunt in total darkness remains a mystery.",
+      "exZh": "深海魷魚如何在全黑中獵食至今仍是謎團。",
+      "audioW": "sail-listening/audio/G1-L11/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "deepen",
+      "type": "word",
+      "pos": "v.",
+      "zh": "加深；使更深",
+      "colloc": "deepen our understanding（加深我們的理解）",
+      "ex": "Every underwater trip helps scientists deepen their knowledge of sharks.",
+      "exZh": "每次水下探險都能幫助科學家加深對鯊魚的認識。",
+      "audioW": "sail-listening/audio/G1-L11/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "wonder",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "納悶；奇蹟",
+      "colloc": "a natural wonder（自然奇觀）",
+      "ex": "I often wonder how tiny shrimp survive near boiling vents.",
+      "exZh": "我常納悶微小的蝦子如何在滾燙噴口旁存活。",
+      "audioW": "sail-listening/audio/G1-L11/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "dive",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "潛水；俯衝",
+      "colloc": "dive deep（深潛）",
+      "ex": "Trained divers can dive safely to inspect sunken coral beds.",
+      "exZh": "受過訓練的潛水員能安全下潛檢查沉沒的珊瑚床。",
+      "audioW": "sail-listening/audio/G1-L11/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "creature",
+      "type": "word",
+      "pos": "n.",
+      "zh": "生物；動物",
+      "colloc": "a sea creature（海洋生物）",
+      "ex": "Many deep-sea creatures produce their own soft blue light.",
+      "exZh": "許多深海生物能自己發出柔和的藍光。",
+      "audioW": "sail-listening/audio/G1-L11/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "survival",
+      "type": "word",
+      "pos": "n.",
+      "zh": "生存；存活",
+      "colloc": "survival skills（生存技能）",
+      "ex": "Changing skin color quickly is vital for an octopus's survival.",
+      "exZh": "迅速變換膚色對章魚的生存至關重要。",
+      "audioW": "sail-listening/audio/G1-L11/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "shell",
+      "type": "word",
+      "pos": "n.",
+      "zh": "殼；貝殼；外殼",
+      "colloc": "a hard shell（堅硬的外殼）",
+      "ex": "The hermit crab hides inside an empty shell for safety.",
+      "exZh": "寄居蟹為了安全會躲進空貝殼裡。",
+      "audioW": "sail-listening/audio/G1-L11/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "skilled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟練的；技術精湛的",
+      "colloc": "a skilled hunter（熟練的獵手）",
+      "ex": "Dolphins are skilled swimmers that work together to catch fish.",
+      "exZh": "海豚是技術精湛的泳者，會合作捕捉魚群。",
+      "audioW": "sail-listening/audio/G1-L11/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "survivor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "倖存者；生存好手",
+      "colloc": "a tough survivor（頑強的生存好手）",
+      "ex": "Sea turtles are ancient survivors that outlived the giant dinosaurs.",
+      "exZh": "海龜是比巨型恐龍活得更久的古老生存好手。",
+      "audioW": "sail-listening/audio/G1-L11/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "evolve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "演化；逐漸發展",
+      "colloc": "evolve over time（隨時間演化）",
+      "ex": "Arctic fish evolved special blood to avoid freezing in ice.",
+      "exZh": "北極魚類演化出特殊血液，避免在冰水中結凍。",
+      "audioW": "sail-listening/audio/G1-L11/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "extreme",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極端的；極度的",
+      "colloc": "extreme cold（極度嚴寒）",
+      "ex": "Few animals can handle the extreme cold of deep trenches.",
+      "exZh": "很少動物能承受深海海溝的極度嚴寒。",
+      "audioW": "sail-listening/audio/G1-L11/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "rather",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "相當；寧可；反而",
+      "colloc": "rather unusual（相當罕見）",
+      "ex": "That transparent jellyfish looks rather delicate in the bright tank.",
+      "exZh": "那隻透明水母在明亮的水族箱裡看起來相當脆弱。",
+      "audioW": "sail-listening/audio/G1-L11/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "gill",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鰓",
+      "colloc": "breathe through gills（用鰓呼吸）",
+      "ex": "Fish pull fresh oxygen from seawater through their thin gills.",
+      "exZh": "魚類透過薄薄的鰓從海水中攝取新鮮氧氣。",
+      "audioW": "sail-listening/audio/G1-L11/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "pump",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "輸送；抽送；幫浦",
+      "colloc": "pump blood（輸送血液）",
+      "ex": "An octopus uses three hearts to pump blue blood efficiently.",
+      "exZh": "章魚用三顆心臟高效率地輸送藍色血液。",
+      "audioW": "sail-listening/audio/G1-L11/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "flow",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "流動；水流",
+      "colloc": "smooth blood flow（順暢的血流）",
+      "ex": "Warm ocean currents flow north and shape coastal weather patterns.",
+      "exZh": "溫暖的洋流向北流動，形塑沿海的天氣型態。",
+      "audioW": "sail-listening/audio/G1-L11/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "powerful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "強大的；有力的",
+      "colloc": "a powerful tail（強而有力的尾巴）",
+      "ex": "With one powerful flick of its tail, the shark vanished.",
+      "exZh": "鯊魚尾巴有力一擺，轉眼間便消失無蹤。",
+      "audioW": "sail-listening/audio/G1-L11/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "system",
+      "type": "word",
+      "pos": "n.",
+      "zh": "系統；體系",
+      "colloc": "a nervous system（神經系統）",
+      "ex": "Jellyfish drift through the sea without a complex brain system.",
+      "exZh": "水母沒有複雜的大腦系統，仍能在海中漂流。",
+      "audioW": "sail-listening/audio/G1-L11/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "amaze",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使驚訝；使驚嘆",
+      "colloc": "amaze the audience（令觀眾驚嘆）",
+      "ex": "The clever tricks of sea otters always amaze museum visitors.",
+      "exZh": "海獺聰明的小技巧總讓博物館遊客驚嘆不已。",
+      "audioW": "sail-listening/audio/G1-L11/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "hatch",
+      "type": "word",
+      "pos": "v.",
+      "zh": "孵化；破殼而出",
+      "colloc": "hatch from eggs（從蛋中孵化）",
+      "ex": "Baby turtles rush toward the moonlight right after they hatch.",
+      "exZh": "小海龜一破殼而出，便朝著月光方向奔去。",
+      "audioW": "sail-listening/audio/G1-L11/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "shore",
+      "type": "word",
+      "pos": "n.",
+      "zh": "海岸；岸邊",
+      "colloc": "along the shore（沿著海岸）",
+      "ex": "We walked along the rocky shore looking for tiny crabs.",
+      "exZh": "我們沿著多岩的海岸散步，尋找微小的螃蟹。",
+      "audioW": "sail-listening/audio/G1-L11/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "location",
+      "type": "word",
+      "pos": "n.",
+      "zh": "位置；地點",
+      "colloc": "an exact location（精確位置）",
+      "ex": "Salmon somehow remember the exact location of their birth stream.",
+      "exZh": "鮭魚不知怎的總能記得自己出生溪流的精確位置。",
+      "audioW": "sail-listening/audio/G1-L11/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "mate",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "配偶；伴侶；交配",
+      "colloc": "find a mate（尋找配偶）",
+      "ex": "Male seahorses flash bright colors to attract a healthy mate.",
+      "exZh": "公海馬會閃爍鮮豔色彩來吸引健康的伴侶。",
+      "audioW": "sail-listening/audio/G1-L11/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "magnetic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "磁性的；有吸引力的",
+      "colloc": "Earth's magnetic field（地球磁場）",
+      "ex": "Migrating whales can sense Earth's weak magnetic field while traveling.",
+      "exZh": "遷徙的鯨魚在長途旅行時能感應地球微弱的磁場。",
+      "audioW": "sail-listening/audio/G1-L11/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "grain",
+      "type": "word",
+      "pos": "n.",
+      "zh": "細粒；顆粒；穀粒",
+      "colloc": "a grain of sand（一粒沙子）",
+      "ex": "Some baby sea creatures are smaller than a grain of rice.",
+      "exZh": "有些海洋幼體生物比一粒米還要小。",
+      "audioW": "sail-listening/audio/G1-L11/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "internal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "內部的；體內的",
+      "colloc": "an internal clock（體內生理時鐘）",
+      "ex": "Migrating birds and turtles rely on an internal sense of direction.",
+      "exZh": "遷徙的鳥類和海龜仰賴體內的方向感。",
+      "audioW": "sail-listening/audio/G1-L11/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "compass",
+      "type": "word",
+      "pos": "n.",
+      "zh": "指南針；羅盤",
+      "colloc": "a built-in compass（內建羅盤）",
+      "ex": "Sea turtles cross whole oceans using a natural built-in compass.",
+      "exZh": "海龜運用天生的內建羅盤橫渡整片大洋。",
+      "audioW": "sail-listening/audio/G1-L11/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "strike",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "襲擊；打擊；突然發生",
+      "colloc": "strike with speed（高速出擊）",
+      "ex": "A mantis shrimp can strike a crab shell like lightning.",
+      "exZh": "螳螂蝦能像閃電般重擊螃蟹的外殼。",
+      "audioW": "sail-listening/audio/G1-L11/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "rate",
+      "type": "word",
+      "pos": "n.",
+      "zh": "速率；比率",
+      "colloc": "heart rate（心跳速率）",
+      "ex": "A diving seal lowers its heart rate to save oxygen.",
+      "exZh": "下潛的海豹會降低心跳速率以節省氧氣。",
+      "audioW": "sail-listening/audio/G1-L11/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "surface",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "表面；水面；浮出水面",
+      "colloc": "rise to the surface（浮上水面）",
+      "ex": "Whales must return to the surface every hour to breathe.",
+      "exZh": "鯨魚每隔一小時就必須浮上水面換氣。",
+      "audioW": "sail-listening/audio/G1-L11/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "breathe",
+      "type": "word",
+      "pos": "v.",
+      "zh": "呼吸；吸入",
+      "colloc": "breathe underwater（在水下呼吸）",
+      "ex": "Divers carry air tanks because humans cannot breathe underwater naturally.",
+      "exZh": "潛水員會攜帶氣瓶，因為人類天生無法在水下呼吸。",
+      "audioW": "sail-listening/audio/G1-L11/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "rare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "稀有的；罕見的",
+      "colloc": "a rare species（稀有物種）",
+      "ex": "Scientists were thrilled to film a rare giant squid alive.",
+      "exZh": "科學家拍到罕見大王烏賊的活體影像時非常興奮。",
+      "audioW": "sail-listening/audio/G1-L11/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "poison",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "毒藥；毒素；毒害",
+      "colloc": "deadly poison（致命毒素）",
+      "ex": "Bright blue rings warn enemies about the octopus's deadly poison.",
+      "exZh": "鮮豔的藍色環紋警告敵人這種章魚帶有致命毒素。",
+      "audioW": "sail-listening/audio/G1-L11/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；水壓；氣壓",
+      "colloc": "deep-sea pressure（深海壓力）",
+      "ex": "Special submarines protect researchers from crushing deep-sea water pressure.",
+      "exZh": "特製潛艇能保護研究人員不受致命的深海水壓影響。",
+      "audioW": "sail-listening/audio/G1-L11/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "dive in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "潛入水中；全心投入",
+      "colloc": "dive right in（立刻投入／跳入水中）",
+      "ex": "Let's dive in and explore how jellyfish survive without brains.",
+      "exZh": "讓我們立刻深入探索水母沒有大腦怎麼存活。",
+      "audioW": "sail-listening/audio/G1-L11/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "slow down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "減速；放慢步調",
+      "colloc": "slow down one's heart（放慢心跳）",
+      "ex": "Deep-diving whales slow down their heartbeat to stay underwater longer.",
+      "exZh": "深潛的鯨魚會放慢心跳，好在水下待得更久。",
+      "audioW": "sail-listening/audio/G1-L11/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "speed up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "加速；加快進行",
+      "colloc": "speed up the process（加快過程）",
+      "ex": "Warm water can speed up how quickly tiny fish eggs hatch.",
+      "exZh": "溫暖的海水會加快微小魚卵孵化的速度。",
+      "audioW": "sail-listening/audio/G1-L11/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "stay behind",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "留下來；留在原地",
+      "colloc": "stay behind to guard（留下來守護）",
+      "ex": "One diver chose to stay behind and check the camera gear.",
+      "exZh": "一名潛水員選擇留下來檢查攝影裝備。",
+      "audioW": "sail-listening/audio/G1-L11/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "push ... to the limit",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "把……逼到極限",
+      "colloc": "push one's body to the limit（把身體逼到極限）",
+      "ex": "Freezing ocean trenches push marine life to the absolute limit.",
+      "exZh": "冰冷的海溝把海洋生物的耐力逼到極限。",
+      "audioW": "sail-listening/audio/G1-L11/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "in search of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "尋找；搜尋",
+      "colloc": "travel in search of food（長途覓食）",
+      "ex": "Gray whales swim thousands of miles in search of warm waters.",
+      "exZh": "灰鯨為了尋找溫暖海域會游上數千英里。",
+      "audioW": "sail-listening/audio/G1-L11/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "adapt to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "適應……",
+      "colloc": "adapt to the dark（適應黑暗）",
+      "ex": "Deep-sea fish slowly adapt to life without any sunlight.",
+      "exZh": "深海魚類逐漸適應完全沒有陽光的生活。",
+      "audioW": "sail-listening/audio/G1-L11/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "blend in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "融入環境；隱藏身形",
+      "colloc": "blend in with rocks（與岩石融為一體）",
+      "ex": "Flatfish change color to blend in with the sandy seabed.",
+      "exZh": "比目魚會變色來與沙質海床融為一體。",
+      "audioW": "sail-listening/audio/G1-L11/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "under pressure",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在壓力下；承受水壓",
+      "colloc": "stay calm under pressure（在壓力下保持冷靜）",
+      "ex": "Deep-sea crabs do not get crushed even under extreme pressure.",
+      "exZh": "深海螃蟹即使承受極端水壓也不會被壓扁。",
+      "audioW": "sail-listening/audio/G1-L11/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "take a deep breath",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "深吸一口氣",
+      "colloc": "take a deep breath first（先深吸一口氣）",
+      "ex": "Before diving below the waves, seals take a deep breath.",
+      "exZh": "海豹在潛入浪下之前會先深吸一口氣。",
+      "audioW": "sail-listening/audio/G1-L11/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "rather than",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；與其……不如",
+      "colloc": "hide rather than fight（躲藏而非硬拚）",
+      "ex": "Smart octopuses escape in ink clouds rather than fight sharks.",
+      "exZh": "聰明的章魚會趁墨汁雲逃走，而不是和鯊魚硬拚。",
+      "audioW": "sail-listening/audio/G1-L11/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "out of sight",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "看不見；在視線之外",
+      "colloc": "vanish out of sight（消失在視線外）",
+      "ex": "The startled squid shot backward and vanished out of sight.",
+      "exZh": "受驚的魷魚向後噴射，瞬間消失在視線之外。",
+      "audioW": "sail-listening/audio/G1-L11/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "come to the surface",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "浮出水面；顯露出來",
+      "colloc": "come to the surface for air（浮出水面換氣）",
+      "ex": "Every few minutes, the sea turtle comes to the surface.",
+      "exZh": "海龜每隔幾分鐘就會浮出水面一次。",
+      "audioW": "sail-listening/audio/G1-L11/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "fight off",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "擊退；抵禦",
+      "colloc": "fight off a predator（擊退掠食者）",
+      "ex": "Some sea snails release bitter chemicals to fight off hungry crabs.",
+      "exZh": "有些海螺會釋放苦味化學物質來擊退飢餓的螃蟹。",
+      "audioW": "sail-listening/audio/G1-L11/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "in the wild",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在野外；在自然環境中",
+      "colloc": "survive in the wild（在野外存活）",
+      "ex": "It is rare to photograph this glowing jellyfish in the wild.",
+      "exZh": "在自然環境中拍到這種發光水母非常罕見。",
+      "audioW": "sail-listening/audio/G1-L11/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L11/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Scientists still wonder what strange creatures live far beneath the frozen ocean.",
+      "zh": "科學家至今仍好奇冰封海洋深處住著什麼奇特生物。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c01.mp3",
+      "tokens": [
+        "Scientists still ",
+        {
+          "blank": "wonder"
+        },
+        " what ",
+        {
+          "blank": "strange"
+        },
+        " ",
+        {
+          "blank": "creatures"
+        },
+        " live far ",
+        {
+          "blank": "beneath"
+        },
+        " the ",
+        {
+          "blank": "frozen"
+        },
+        " ocean."
+      ],
+      "choices": [
+        "strong",
+        "wander",
+        "beneath",
+        "behind",
+        "features",
+        "strange",
+        "wonder",
+        "creatures",
+        "frozen"
+      ],
+      "phraseNote": "wonder（好奇；納悶）常搭配 what / how 子句，注意與 wander（漫遊）發音差別。",
+      "tip": "聽辨重點：wonder 的母音像 /ʌ/，別和 wander /ɑ/ 搞混；creatures 結尾 s 音要聽出來。"
+    },
+    {
+      "id": "c02",
+      "text": "Before we dive in, let's check our cameras and review the safety rules.",
+      "zh": "在我們潛入水中之前，先檢查攝影機並複習安全規則吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c02.mp3",
+      "tokens": [
+        "Before we ",
+        {
+          "blank": "dive"
+        },
+        " in, let's ",
+        {
+          "blank": "check"
+        },
+        " our ",
+        {
+          "blank": "cameras"
+        },
+        " and ",
+        {
+          "blank": "review"
+        },
+        " the ",
+        {
+          "blank": "safety"
+        },
+        " rules."
+      ],
+      "choices": [
+        "safety",
+        "cameras",
+        "drive",
+        "dive",
+        "safely",
+        "review",
+        "check",
+        "canvas",
+        "cheek"
+      ],
+      "phraseNote": "dive in 可指「潛入水中」，在口語中也常指「立刻投入某項活動」。",
+      "tip": "連音重點：dive in 唸起來像 di-vin，in 很短促，要順著語意一起抓。"
+    },
+    {
+      "id": "c03",
+      "text": "This skilled octopus can change its skin color to blend in with rocks.",
+      "zh": "這隻技術精湛的章魚能改變膚色，與岩石融為一體。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c03.mp3",
+      "tokens": [
+        "This ",
+        {
+          "blank": "skilled"
+        },
+        " octopus can ",
+        {
+          "blank": "change"
+        },
+        " its ",
+        {
+          "blank": "skin"
+        },
+        " color to ",
+        {
+          "blank": "blend"
+        },
+        " in with ",
+        {
+          "blank": "rocks"
+        },
+        "."
+      ],
+      "choices": [
+        "skin",
+        "blend",
+        "blind",
+        "skill",
+        "change",
+        "chance",
+        "spin",
+        "skilled",
+        "rocks"
+      ],
+      "phraseNote": "blend in with ...（與……融為一體），形容偽裝或融入群體都非常實用。",
+      "tip": "注意 skilled 字尾 -ed 輕讀作 /d/，blend in 連音聽起來像 blen-din。"
+    },
+    {
+      "id": "c04",
+      "text": "During a deep dive, a whale slows down its heart rate to save air.",
+      "zh": "深潛時，鯨魚會放慢心跳速率以節省空氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c04.mp3",
+      "tokens": [
+        "During a ",
+        {
+          "blank": "deep"
+        },
+        " dive, a whale ",
+        {
+          "blank": "slows"
+        },
+        " down its ",
+        {
+          "blank": "heart"
+        },
+        " ",
+        {
+          "blank": "rate"
+        },
+        " to ",
+        {
+          "blank": "save"
+        },
+        " air."
+      ],
+      "choices": [
+        "late",
+        "slows",
+        "deep",
+        "shows",
+        "rate",
+        "keep",
+        "hard",
+        "heart",
+        "save"
+      ],
+      "phraseNote": "slow down（放慢；減速）＋ heart rate（心跳速率）是生理與運動常見搭配。",
+      "tip": "注意 slows 結尾的 /z/ 音和 rate 開頭的捲舌 r 音，避免與 late 混淆。"
+    },
+    {
+      "id": "c05",
+      "text": "Warm water can speed up the time it takes for tiny eggs to hatch.",
+      "zh": "溫暖的海水能加快微小魚卵孵化的時間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c05.mp3",
+      "tokens": [
+        {
+          "blank": "Warm"
+        },
+        " water can ",
+        {
+          "blank": "speed"
+        },
+        " up the time it takes for ",
+        {
+          "blank": "tiny"
+        },
+        " ",
+        {
+          "blank": "eggs"
+        },
+        " to ",
+        {
+          "blank": "hatch"
+        },
+        "."
+      ],
+      "choices": [
+        "Warn",
+        "hatch",
+        "tidy",
+        "tiny",
+        "Warm",
+        "speak",
+        "eggs",
+        "catch",
+        "speed"
+      ],
+      "phraseNote": "speed up（加速；加快），與 slow down 剛好是一對反義片語。",
+      "tip": "speed up 連音聽起來像 spee-dup；hatch 開頭的氣音 h 別聽成 catch。"
+    },
+    {
+      "id": "c06",
+      "text": "I decided to stay behind on the boat while the others went diving.",
+      "zh": "其他人去潛水時，我決定留在船上。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c06.mp3",
+      "tokens": [
+        "I ",
+        {
+          "blank": "decided"
+        },
+        " to ",
+        {
+          "blank": "stay"
+        },
+        " ",
+        {
+          "blank": "behind"
+        },
+        " on the ",
+        {
+          "blank": "boat"
+        },
+        " while the ",
+        {
+          "blank": "others"
+        },
+        " went diving."
+      ],
+      "choices": [
+        "others",
+        "boat",
+        "beneath",
+        "decided",
+        "stay",
+        "divided",
+        "behind",
+        "coat",
+        "play"
+      ],
+      "phraseNote": "stay behind（留下來；留在原地），常與 on the boat / at home 連用。",
+      "tip": "stay behind 與 stay beneath 發音接近，聽清楚重音音節是 -hind 還是 -neath。"
+    },
+    {
+      "id": "c07",
+      "text": "Freezing water and total darkness push deep-sea animals to the absolute limit.",
+      "zh": "冰冷的海水與全然的黑暗把深海動物逼到絕對極限。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c07.mp3",
+      "tokens": [
+        {
+          "blank": "Freezing"
+        },
+        " water and total ",
+        {
+          "blank": "darkness"
+        },
+        " ",
+        {
+          "blank": "push"
+        },
+        " deep-sea ",
+        {
+          "blank": "animals"
+        },
+        " to the absolute ",
+        {
+          "blank": "limit"
+        },
+        "."
+      ],
+      "choices": [
+        "Freezing",
+        "animals",
+        "darkness",
+        "minute",
+        "pull",
+        "limit",
+        "Breathing",
+        "hardness",
+        "push"
+      ],
+      "phraseNote": "push ... to the limit（把……逼到極限），形容環境或挑戰非常嚴峻。",
+      "tip": "注意 push 的短母音 /ʊ/ 和 limit 的重音在第一音節 LI-mit。"
+    },
+    {
+      "id": "c08",
+      "text": "Sea turtles use an internal compass to return to their exact birth location.",
+      "zh": "海龜利用體內羅盤回到牠們精確的出生地點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c08.mp3",
+      "tokens": [
+        "Sea turtles use an ",
+        {
+          "blank": "internal"
+        },
+        " ",
+        {
+          "blank": "compass"
+        },
+        " to ",
+        {
+          "blank": "return"
+        },
+        " to their ",
+        {
+          "blank": "exact"
+        },
+        " birth ",
+        {
+          "blank": "location"
+        },
+        "."
+      ],
+      "choices": [
+        "external",
+        "internal",
+        "compass",
+        "remain",
+        "exact",
+        "campus",
+        "return",
+        "vacation",
+        "location"
+      ],
+      "phraseNote": "internal compass（體內羅盤）＋ exact location（精確位置），常見於自然科普聽力。",
+      "tip": "別把 compass（羅盤）和 campus（校園）聽混，重音母音不同！"
+    },
+    {
+      "id": "c09",
+      "text": "Many ocean creatures travel thousands of miles in search of warmer feeding grounds.",
+      "zh": "許多海洋生物為了尋找更溫暖的覓食區會遷徙數千英里。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c09.mp3",
+      "tokens": [
+        "Many ocean creatures ",
+        {
+          "blank": "travel"
+        },
+        " ",
+        {
+          "blank": "thousands"
+        },
+        " of miles in ",
+        {
+          "blank": "search"
+        },
+        " of ",
+        {
+          "blank": "warmer"
+        },
+        " feeding ",
+        {
+          "blank": "grounds"
+        },
+        "."
+      ],
+      "choices": [
+        "grounds",
+        "reach",
+        "search",
+        "travel",
+        "water",
+        "trouble",
+        "hundreds",
+        "thousands",
+        "warmer"
+      ],
+      "phraseNote": "in search of ...（尋找……），比單用 looking for 更常見於紀錄片與閱讀。",
+      "tip": "in search of 唸快時 of 會弱化成 /əv/，聽起來像 in sear-chəv。"
+    },
+    {
+      "id": "c10",
+      "text": "Rather than fighting a shark, the clever squid vanished in a dark cloud.",
+      "zh": "與其和鯊魚硬拚，這隻聰明的魷魚躲進黑墨雲中消失無蹤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c10.mp3",
+      "tokens": [
+        {
+          "blank": "Rather"
+        },
+        " than ",
+        {
+          "blank": "fighting"
+        },
+        " a shark, the ",
+        {
+          "blank": "clever"
+        },
+        " squid ",
+        {
+          "blank": "vanished"
+        },
+        " in a dark ",
+        {
+          "blank": "cloud"
+        },
+        "."
+      ],
+      "choices": [
+        "vanished",
+        "clear",
+        "finding",
+        "Rather",
+        "crowd",
+        "Father",
+        "cloud",
+        "fighting",
+        "clever"
+      ],
+      "phraseNote": "rather than + V-ing（與其……不如……），常放句首表達對比選擇。",
+      "tip": "注意 cloud（雲）的 l 音和 crowd（人群）的 r 音，以及 vanished 字尾的 /t/。"
+    },
+    {
+      "id": "c11",
+      "text": "An octopus needs a powerful system of three hearts to pump its blood.",
+      "zh": "章魚需要三顆心臟組成的強大系統來輸送血液。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c11.mp3",
+      "tokens": [
+        "An octopus ",
+        {
+          "blank": "needs"
+        },
+        " a ",
+        {
+          "blank": "powerful"
+        },
+        " ",
+        {
+          "blank": "system"
+        },
+        " of three ",
+        {
+          "blank": "hearts"
+        },
+        " to ",
+        {
+          "blank": "pump"
+        },
+        " its blood."
+      ],
+      "choices": [
+        "careful",
+        "powerful",
+        "custom",
+        "leads",
+        "jump",
+        "system",
+        "pump",
+        "needs",
+        "hearts"
+      ],
+      "phraseNote": "pump blood（輸送血液）是核心動詞搭配，pump 也可當名詞「幫浦」。",
+      "tip": "聽清楚 pump 開頭的爆破音 p，不要聽成 jump；system 重音在 SYS-tem。"
+    },
+    {
+      "id": "c12",
+      "text": "Some rare sea snails carry deadly poison to fight off hungry crabs.",
+      "zh": "有些稀有的海螺帶有致命毒素，用來擊退飢餓的螃蟹。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c12.mp3",
+      "tokens": [
+        "Some ",
+        {
+          "blank": "rare"
+        },
+        " sea snails ",
+        {
+          "blank": "carry"
+        },
+        " ",
+        {
+          "blank": "deadly"
+        },
+        " ",
+        {
+          "blank": "poison"
+        },
+        " to ",
+        {
+          "blank": "fight"
+        },
+        " off hungry crabs."
+      ],
+      "choices": [
+        "deadly",
+        "poison",
+        "carry",
+        "real",
+        "hurry",
+        "rare",
+        "prison",
+        "daily",
+        "fight"
+      ],
+      "phraseNote": "fight off（擊退；抵禦），後面常接敵人、掠食者或疾病。",
+      "tip": "poison（毒素）與 prison（監獄）字形相近但母音完全不同，聽仔細雙母音 /ɔɪ/。"
+    },
+    {
+      "id": "c13",
+      "text": "Even under extreme pressure, deep-sea crabs still move smoothly along the seabed.",
+      "zh": "即使在極端水壓下，深海螃蟹依然能順暢地在海床移動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c13.mp3",
+      "tokens": [
+        "Even ",
+        {
+          "blank": "under"
+        },
+        " ",
+        {
+          "blank": "extreme"
+        },
+        " ",
+        {
+          "blank": "pressure"
+        },
+        ", deep-sea crabs still ",
+        {
+          "blank": "move"
+        },
+        " ",
+        {
+          "blank": "smoothly"
+        },
+        " along the seabed."
+      ],
+      "choices": [
+        "slowly",
+        "move",
+        "extra",
+        "extreme",
+        "under",
+        "pleasure",
+        "pressure",
+        "over",
+        "smoothly"
+      ],
+      "phraseNote": "under extreme pressure（在極端壓力下），pressure 既可指水壓也可指心理壓力。",
+      "tip": "pressure /pr/ 和 pleasure /pl/ 非常容易混淆，注意 r 與 l 的捲舌差異。"
+    },
+    {
+      "id": "c14",
+      "text": "Every twenty minutes, the sea turtle must come to the surface to breathe.",
+      "zh": "這隻海龜每隔二十分鐘就必須浮上水面呼吸。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c14.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "twenty"
+        },
+        " minutes, the sea ",
+        {
+          "blank": "turtle"
+        },
+        " must ",
+        {
+          "blank": "come"
+        },
+        " to the ",
+        {
+          "blank": "surface"
+        },
+        " to ",
+        {
+          "blank": "breathe"
+        },
+        "."
+      ],
+      "choices": [
+        "surface",
+        "breathe",
+        "turtle",
+        "come",
+        "breath",
+        "twelve",
+        "twenty",
+        "tunnel",
+        "swim"
+      ],
+      "phraseNote": "come to the surface（浮出水面）＋ breathe（動詞：呼吸），留意與名詞 breath 的讀音差異。",
+      "tip": "動詞 breathe 唸長音 /briːð/，名詞 breath 唸短音 /brɛθ/，聽尾音就能分出來。"
+    },
+    {
+      "id": "c15",
+      "text": "The colorful clownfish quickly slipped out of sight behind the waving coral.",
+      "zh": "色彩鮮豔的小丑魚迅速溜進搖曳的珊瑚後面，從視線中消失。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c15.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "colorful"
+        },
+        " clownfish ",
+        {
+          "blank": "quickly"
+        },
+        " ",
+        {
+          "blank": "slipped"
+        },
+        " out of ",
+        {
+          "blank": "sight"
+        },
+        " ",
+        {
+          "blank": "behind"
+        },
+        " the waving coral."
+      ],
+      "choices": [
+        "behind",
+        "slept",
+        "quickly",
+        "careful",
+        "sight",
+        "light",
+        "colorful",
+        "slipped",
+        "quietly"
+      ],
+      "phraseNote": "out of sight（看不見；在視線之外），slip out of sight 表「悄悄溜走」。",
+      "tip": "out of sight 唸快時 of 弱化，聽起來像 ou-təv sight；注意 slipped 字尾 /t/。"
+    },
+    {
+      "id": "c16",
+      "text": "It really amazed the students how fish breathe oxygen through their thin gills.",
+      "zh": "魚類如何透過薄薄的鰓呼吸氧氣，這點真的讓學生驚嘆不已。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c16.mp3",
+      "tokens": [
+        "It really ",
+        {
+          "blank": "amazed"
+        },
+        " the ",
+        {
+          "blank": "students"
+        },
+        " how fish breathe ",
+        {
+          "blank": "oxygen"
+        },
+        " ",
+        {
+          "blank": "through"
+        },
+        " their thin ",
+        {
+          "blank": "gills"
+        },
+        "."
+      ],
+      "choices": [
+        "ocean",
+        "amused",
+        "through",
+        "oxygen",
+        "hills",
+        "students",
+        "amazed",
+        "studies",
+        "gills"
+      ],
+      "phraseNote": "amaze sb（使某人驚嘆），與 amuse（逗樂）只差一個字母但意思完全不同。",
+      "tip": "注意 amazed（驚嘆）的長音 /eɪ/ 與 amused（逗樂）的 /juː/ 分辨清楚。"
+    },
+    {
+      "id": "c17",
+      "text": "Over millions of years, these tough survivors learned to adapt to freezing waters.",
+      "zh": "歷經數百萬年，這些頑強的生存好手學會了適應冰冷海域。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c17.mp3",
+      "tokens": [
+        "Over ",
+        {
+          "blank": "millions"
+        },
+        " of years, these ",
+        {
+          "blank": "tough"
+        },
+        " ",
+        {
+          "blank": "survivors"
+        },
+        " learned to ",
+        {
+          "blank": "adapt"
+        },
+        " to ",
+        {
+          "blank": "freezing"
+        },
+        " waters."
+      ],
+      "choices": [
+        "millions",
+        "survivors",
+        "freezing",
+        "billions",
+        "survival",
+        "rough",
+        "adopt",
+        "adapt",
+        "tough"
+      ],
+      "phraseNote": "adapt to（適應……）常與 adopt（收養；採用）在考試中成對出現。",
+      "tip": "adapt /əˈdæpt/（適應）和 adopt /əˈdɑːpt/（採用）重音母音不同，務必聽仔細。"
+    },
+    {
+      "id": "c18",
+      "text": "Before we jump off the boat, take a deep breath and stay calm.",
+      "zh": "在我們跳下船之前，深吸一口氣並保持冷靜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c18.mp3",
+      "tokens": [
+        "Before we ",
+        {
+          "blank": "jump"
+        },
+        " off the ",
+        {
+          "blank": "boat"
+        },
+        ", take a ",
+        {
+          "blank": "deep"
+        },
+        " ",
+        {
+          "blank": "breath"
+        },
+        " and stay ",
+        {
+          "blank": "calm"
+        },
+        "."
+      ],
+      "choices": [
+        "deep",
+        "pump",
+        "calm",
+        "coat",
+        "keep",
+        "jump",
+        "breathe",
+        "boat",
+        "breath"
+      ],
+      "phraseNote": "take a deep breath（深吸一口氣），名詞 breath 結尾沒有 e，唸短音。",
+      "tip": "注意 calm 的 l 不發音，唸作 /kɑːm/；take a 連音唸起來像 ta-kə。"
+    },
+    {
+      "id": "c19",
+      "text": "A mantis shrimp can strike a hard shell with shocking speed and power.",
+      "zh": "螳螂蝦能以驚人的速度與力量重擊堅硬的外殼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/c19.mp3",
+      "tokens": [
+        "A mantis shrimp can ",
+        {
+          "blank": "strike"
+        },
+        " a ",
+        {
+          "blank": "hard"
+        },
+        " ",
+        {
+          "blank": "shell"
+        },
+        " with ",
+        {
+          "blank": "shocking"
+        },
+        " speed and ",
+        {
+          "blank": "power"
+        },
+        "."
+      ],
+      "choices": [
+        "heart",
+        "stick",
+        "shocking",
+        "shaking",
+        "strike",
+        "shore",
+        "hard",
+        "shell",
+        "power"
+      ],
+      "phraseNote": "strike（重擊；襲擊）與 hard shell（堅硬外殼）生動描繪獵食瞬間。",
+      "tip": "注意 strike 的雙母音 /aɪ/ 與 shell 的短母音 /ɛ/，別和 shore 搞混。"
+    },
+    {
+      "id": "c20",
+      "text": "Scientists rarely see this glowing mystery creature swimming freely in the wild.",
+      "zh": "科學家很少在自然環境中親眼見到這種發光的神祕生物自由悠游。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/c20.mp3",
+      "tokens": [
+        "Scientists ",
+        {
+          "blank": "rarely"
+        },
+        " see this ",
+        {
+          "blank": "glowing"
+        },
+        " ",
+        {
+          "blank": "mystery"
+        },
+        " creature swimming ",
+        {
+          "blank": "freely"
+        },
+        " in the ",
+        {
+          "blank": "wild"
+        },
+        "."
+      ],
+      "choices": [
+        "mystery",
+        "freely",
+        "rarely",
+        "growing",
+        "glowing",
+        "wide",
+        "wild",
+        "history",
+        "really"
+      ],
+      "phraseNote": "in the wild（在野外；在自然環境中），常用來對比水族館或實驗室環境。",
+      "tip": "rarely（很少）和 really（真的）發音相近，但語意完全不同，一定要聽清！"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "beneath",
+      "sentence": "We think we know the planet well, yet most of the life beneath the ocean waves is still unknown to us.",
+      "sentenceZh": "我們以為自己很了解地球，但海浪之下的多數生命對我們來說仍是未知。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m01.mp3",
+      "prompt": "聽完這句話，說話者最想強調的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "人類已經完整記錄了大多數的深海物種"
+        },
+        {
+          "key": "B",
+          "text": "海洋深處仍有大量人類尚未了解的生命"
+        },
+        {
+          "key": "C",
+          "text": "陸地上的生態系統比海洋更難進行研究"
+        },
+        {
+          "key": "D",
+          "text": "海浪過大導致科學家無法靠近海面觀察"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "聽到 yet（然而）轉折後的 still unknown to us，就知道說話者強調海洋深處仍有許多未知。",
+      "phraseNote": "beneath the waves（在海浪之下）",
+      "tip": "聽力中 yet 和 but 一樣都是關鍵轉折詞，後面才是說話者真正的重點。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "stay behind",
+      "sentence": "The waves look a bit rough today, so I'd rather stay behind on the shore and watch your bags.",
+      "sentenceZh": "今天海浪看起來有點大，所以我寧可留在岸上幫大家顧包包。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m02.mp3",
+      "prompt": "說話者對於今天下水活動的決定是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為海浪偏大，決定不下水並留在岸邊顧東西"
+        },
+        {
+          "key": "B",
+          "text": "打算先下水游泳，等海浪變大再回到岸上休息"
+        },
+        {
+          "key": "C",
+          "text": "認為今天的浪很適合衝浪，鼓勵大家快點出發"
+        },
+        {
+          "key": "D",
+          "text": "想請朋友留在岸上幫忙看管包包，自己先去潛水"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "聽到 I'd rather stay behind（我寧可留下來），就能確定說話者選擇不下水。",
+      "phraseNote": "would rather + V（寧可……）；stay behind（留下來）",
+      "tip": "抓準主詞是誰要 stay behind，別和「請朋友留下」的選項搞混。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "slow down",
+      "sentence": "Don't rush through the aquarium exhibit; let's slow down and actually read how these deep-sea crabs survive.",
+      "sentenceZh": "別匆匆走過水族館展區；我們放慢腳步，好好讀一下這些深海螃蟹怎麼生存吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m03.mp3",
+      "prompt": "說話者給同伴的建議是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "趕快跳過深海螃蟹展區，直接去看下一場表演"
+        },
+        {
+          "key": "B",
+          "text": "把展區的介紹牌拍下來，回家之後再慢慢閱讀"
+        },
+        {
+          "key": "C",
+          "text": "放低說話音量，免得嚇到水族箱裡的深海螃蟹"
+        },
+        {
+          "key": "D",
+          "text": "不要走太快，放慢步調仔細閱讀展區的生存介紹"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Don't rush（別趕）搭配 let's slow down and actually read（放慢腳步好好讀），清楚表達建議。",
+      "phraseNote": "slow down（放慢腳步）；rush through（匆忙趕完）",
+      "tip": "聽到祈使句 Don't rush 和 let's slow down，馬上就能抓到建議方向。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "blend in",
+      "sentence": "I stared at the sandy tank for three whole minutes before I noticed the flatfish blending in right in front of me.",
+      "sentenceZh": "我盯著沙地水族箱看了整整三分鐘，才發現那隻比目魚就偽裝在我正前方。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m04.mp3",
+      "prompt": "說話者這句話主要想表達什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "抱怨水族箱的玻璃太髒，讓人看不清楚裡面的魚"
+        },
+        {
+          "key": "B",
+          "text": "提醒大家比目魚游得非常快，很難停下來觀察"
+        },
+        {
+          "key": "C",
+          "text": "驚訝於比目魚的偽裝能力極強，幾乎與沙地融為一體"
+        },
+        {
+          "key": "D",
+          "text": "後悔自己沒有提早到水族館，錯過了餵食比目魚的時段"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "盯了整整三分鐘才發現魚就在眼前，凸顯 blend in（融入環境）的偽裝效果驚人。",
+      "phraseNote": "blend in（融入環境；偽裝隱藏）",
+      "tip": "for three whole minutes 帶出強調語氣，暗示「真的很難察覺」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "rather than",
+      "sentence": "Rather than wasting energy chasing fast prey, this deep-sea anglerfish simply waits quietly with its glowing lure.",
+      "sentenceZh": "與其浪費體力追逐游得快的獵物，這隻深海鮟鱇魚只是安靜地用發光釣竿等待。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m05.mp3",
+      "prompt": "根據說話者的描述，這種深海魚的獵食方式有何特色？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不主動耗費體力追捕，而是安靜地靠發光誘餌守株待兔"
+        },
+        {
+          "key": "B",
+          "text": "會先用亮光嚇跑大型掠食者，再趁機追逐逃跑的魚群"
+        },
+        {
+          "key": "C",
+          "text": "每天都會消耗大量體力，在深海長距離追趕快速獵物"
+        },
+        {
+          "key": "D",
+          "text": "因為視力退化無法感應光線，只能靠觸覺盲目尋找食物"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Rather than + V-ing 表「不做前者，而是做後者」，重點落在 simply waits quietly。",
+      "phraseNote": "rather than（與其……不如；而不是）",
+      "tip": "聽到 Rather than 開頭，立刻排除「前者動作」，鎖定後半句才是真實行為！"
+    },
+    {
+      "id": "m06",
+      "targetWord": "push ... to the limit",
+      "sentence": "Writing a marine science report in one night really pushed our team to the limit, though we finished on time.",
+      "sentenceZh": "一個晚上趕完海洋科學報告真的把我們小組逼到極限，幸好還是準時完成了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m06.mp3",
+      "prompt": "關於這份海洋科學報告，下列敘述何者符合說話者的意思？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為時間太趕，他們最後不得不向老師申請延後繳交"
+        },
+        {
+          "key": "B",
+          "text": "報告內容非常簡單，小組輕鬆在一晚之內就完成了"
+        },
+        {
+          "key": "C",
+          "text": "趕工過程極度吃力疲憊，但團隊最終仍如期交出報告"
+        },
+        {
+          "key": "D",
+          "text": "組員之間意見嚴重分歧，最後只有說話者獨自完成報告"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "pushed our team to the limit 表極度吃力，後面 though we finished on time 補充「最後準時完成」。",
+      "phraseNote": "push ... to the limit（把……逼到極限）",
+      "tip": "別漏聽句尾的 though 子句，它會決定事情最後究竟成功還是失敗。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "amaze",
+      "sentence": "It never fails to amaze me how sea turtles cross entire oceans and still find the exact beach where they hatched.",
+      "sentenceZh": "海龜能橫渡整片大洋，還能找回自己孵化的那片海灘，這點總是讓我驚嘆不已。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m07.mp3",
+      "prompt": "說話者對海龜的導航能力抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "懷疑這個說法是否只是傳聞，缺乏科學證據支持"
+        },
+        {
+          "key": "B",
+          "text": "由衷感到驚奇讚嘆，認為這項找路本領十分了不起"
+        },
+        {
+          "key": "C",
+          "text": "擔心海龜長途遷徙太耗體力，難以平安回到原本海灘"
+        },
+        {
+          "key": "D",
+          "text": "覺得這只是海龜碰巧順著洋流漂流，並沒有特別之處"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "It never fails to amaze me 是雙重否定表強烈肯定，意思是「每次都讓我驚嘆不已」。",
+      "phraseNote": "never fail to + V（總是……；必定……）",
+      "tip": "聽到 never fails 別誤以為是否定意思！兩次否定合起來代表「毫無例外、總是如此」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "poison",
+      "sentence": "That little blue-ringed octopus looks cute in photos, but its poison is strong enough to stop a person from breathing.",
+      "sentenceZh": "那隻小藍環章魚在照片裡看起來很可愛，但牠的毒素強到足以讓人停止呼吸。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m08.mp3",
+      "prompt": "說話者最想傳達的警告是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提醒遊客在水族館拍照時，千萬別開啟閃光燈嚇到章魚"
+        },
+        {
+          "key": "B",
+          "text": "說明藍環章魚其實性情溫馴，只是外表看起來比較嚇人"
+        },
+        {
+          "key": "C",
+          "text": "指出藍環章魚因為體型太小，毒素對人類幾乎沒有影響"
+        },
+        {
+          "key": "D",
+          "text": "警告別被可愛外表迷惑，這種章魚其實帶有極度致命的毒素"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "先說 looks cute，接著用 but 轉折點出致命毒性，屬於典型「外表與危險形成反差」的提醒。",
+      "phraseNote": "strong enough to ...（強到足以……）",
+      "tip": "聽力中「看似正面 + but + 危險事實」的句型，答案幾乎都在強調警覺或反差。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "under pressure",
+      "sentence": "I used to panic during oral presentations, but practicing with my lab partner helped me stay calm under pressure.",
+      "sentenceZh": "我以前在口頭報告時總會慌張，但跟實驗夥伴一起練習讓我能在壓力下保持冷靜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m09.mp3",
+      "prompt": "說話者在口頭報告上的表現有了什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "現在依然非常害怕上台報告，決定改由夥伴獨自負責"
+        },
+        {
+          "key": "B",
+          "text": "發現實驗夥伴比自己更容易緊張，因此主動安慰對方"
+        },
+        {
+          "key": "C",
+          "text": "透過與夥伴反覆練習，已經比過去更能冷靜面對壓力"
+        },
+        {
+          "key": "D",
+          "text": "認為上台報告不需要事先練習，臨場發揮反而比較自然"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "used to panic（過去常慌張）對比 helped me stay calm under pressure（幫助我在壓力下冷靜）。",
+      "phraseNote": "stay calm under pressure（在壓力下保持冷靜）",
+      "tip": "抓到 used to（過去曾經）就代表「現在已經不同了」，立刻注意後面的改變。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "in the wild",
+      "sentence": "These glowing jellyfish look peaceful in the museum tank, yet spotting one alive in the wild is extremely rare.",
+      "sentenceZh": "這些發光水母在博物館的水族箱裡看起來很寧靜，但在自然環境中親眼見到活體卻極為罕見。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m10.mp3",
+      "prompt": "根據這句話，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這種發光水母在野外很難見到，不像在博物館裡容易觀察"
+        },
+        {
+          "key": "B",
+          "text": "博物館裡展示的發光水母全都是模型，並不是真正的活體"
+        },
+        {
+          "key": "C",
+          "text": "人們在近海沙灘上經常可以輕易看見這種發光水母出沒"
+        },
+        {
+          "key": "D",
+          "text": "這種水母在野外非常兇猛，只有在博物館裡才顯得平靜"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "in the museum tank 對比 in the wild，且後句強調 extremely rare（極為罕見）。",
+      "phraseNote": "in the wild（在野外；在自然環境中）",
+      "tip": "注意對比結構：博物館裡看得到，但「在野外」極罕見，別把兩個地點的敘述混在一起。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "speed up",
+      "sentence": "We're already behind schedule on our ocean poster, so we'll need to speed up if we want to finish before five.",
+      "sentenceZh": "我們的海洋海報進度已經落後了，如果想在五點前完成，就得加快腳步才行。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m11.mp3",
+      "prompt": "說話者認為小組目前最需要做什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把海報的主題縮減一半，五點以後再繼續補做"
+        },
+        {
+          "key": "B",
+          "text": "先停下來休息一會兒，等精神好一點再重新開始"
+        },
+        {
+          "key": "C",
+          "text": "向老師說明進度落後，請求把截止時間延到明天"
+        },
+        {
+          "key": "D",
+          "text": "加快製作速度，才有機會趕在五點之前完成海報"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "behind schedule（進度落後）加上 need to speed up（需要加快），明確表達催促進度。",
+      "phraseNote": "behind schedule（進度落後）；speed up（加速）",
+      "tip": "聽到 behind schedule 別翻成「在時間表後面」，它固定指「進度落後」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "adapt to",
+      "sentence": "Moving to a coastal town felt strange at first, but my family quickly adapted to the salty air and sudden rain.",
+      "sentenceZh": "剛搬到海邊小鎮時覺得很不習慣，但我們一家人很快就適應了鹹鹹的海風和突如其來的大雨。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m12.mp3",
+      "prompt": "說話者的家人對新環境的適應情況如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為受不了潮濕與海風，正考慮搬回原本居住的城市"
+        },
+        {
+          "key": "B",
+          "text": "起初雖覺得陌生不習慣，但很快就適應了當地的氣候"
+        },
+        {
+          "key": "C",
+          "text": "從搬來的第一天起就完全習慣，從未覺得有任何不便"
+        },
+        {
+          "key": "D",
+          "text": "到現在還是無法適應突然下雨的天氣，出門常忘記帶傘"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "at first（起初）覺得奇怪，but 後面接 quickly adapted to（很快適應），呈現順利轉變。",
+      "phraseNote": "adapt to（適應……）",
+      "tip": "聽清楚 at first ... but quickly 的時間對比，避免誤選「一開始就習慣」或「至今不習慣」。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "come to the surface",
+      "sentence": "I thought dolphins could stay underwater all day, until our guide explained they must come to the surface to breathe.",
+      "sentenceZh": "我原本以為海豚可以整天待在水下，直到導覽員解釋牠們必須浮出水面呼吸才明白。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m13.mp3",
+      "prompt": "說話者在聽完導覽員的說明後，學到了什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "海豚無法整天不換氣，必須浮到水面上才能呼吸"
+        },
+        {
+          "key": "B",
+          "text": "海豚和魚類一樣用鰓呼吸，不需要浮出水面換氣"
+        },
+        {
+          "key": "C",
+          "text": "導覽員認為海豚白天大多在海底睡覺，晚上才浮出水面"
+        },
+        {
+          "key": "D",
+          "text": "說話者早就知道海豚的呼吸方式，只是想測試導覽員"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "I thought ... until ... 是經典的「原本誤以為，後來才發現真相」句型。",
+      "phraseNote": "come to the surface（浮出水面）",
+      "tip": "聽到 I thought 加上過去式，通常暗示這個舊想法是錯的，後面 until 才是正確事實。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "dive in",
+      "sentence": "We have plenty of cool facts about deep-sea creatures, so let's stop chatting and dive right into our slides.",
+      "sentenceZh": "我們已經蒐集很多酷炫的深海生物資料了，別再閒聊，直接開始做簡報吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m14.mp3",
+      "prompt": "說話者希望組員接下來立刻做什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "去泳池或海邊練習潛水，順便拍攝簡報要用的影片"
+        },
+        {
+          "key": "B",
+          "text": "繼續上網搜尋更多深海資料，目前手邊的內容還不夠"
+        },
+        {
+          "key": "C",
+          "text": "停止閒聊，馬上專心投入製作這份深海主題的簡報"
+        },
+        {
+          "key": "D",
+          "text": "把簡報內容改得輕鬆一點，加入更多日常閒聊的橋段"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "這裡的 dive right into our slides 是比喻用法「立刻全心投入做簡報」，不是真的去潛水！",
+      "phraseNote": "dive right into sth（立刻投入某件事）",
+      "tip": "小心一詞多義陷阱！dive into 後面接任務或報告時，意思是「馬上投入開始做」。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "fight off",
+      "sentence": "Even though the sea snail looks slow and helpless, it releases a bitter chemical to fight off hungry crabs.",
+      "sentenceZh": "雖然這隻海螺看起來又慢又無助，但牠會釋放苦味化學物質來擊退飢餓的螃蟹。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m15.mp3",
+      "prompt": "說話者想藉這句話說明這種海螺的什麼特性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為動作太慢又缺乏防禦方式，很容易成為螃蟹的食物"
+        },
+        {
+          "key": "B",
+          "text": "外表看似弱小無助，實際上擁有能抵禦天敵的自衛招數"
+        },
+        {
+          "key": "C",
+          "text": "會主動追逐並獵食螃蟹，藉此吸收身上的苦味化學物質"
+        },
+        {
+          "key": "D",
+          "text": "平常游動速度很快，只有在遇到螃蟹時才會放慢動作"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even though（雖然）引出看似弱小的外表，主要子句點出牠其實能用化學物質擊退敵人。",
+      "phraseNote": "fight off（擊退；抵禦）",
+      "tip": "看到 Even though / Although 句子，重心永遠在逗號後面的主要子句！"
+    },
+    {
+      "id": "m16",
+      "targetWord": "out of sight",
+      "sentence": "The diver turned around for just one second, and the shy octopus was already out of sight under a coral ledge.",
+      "sentenceZh": "潛水員才轉頭短短一秒鐘，那隻害羞的章魚就已經躲到珊瑚岩架下不見蹤影了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m16.mp3",
+      "prompt": "這句話主要呈現出這隻章魚的什麼特徵？",
+      "options": [
+        {
+          "key": "A",
+          "text": "非常親近人類，主動游到潛水員身旁停留許久"
+        },
+        {
+          "key": "B",
+          "text": "因為體型過於龐大，沒辦法躲進狹窄的珊瑚岩架裡"
+        },
+        {
+          "key": "C",
+          "text": "為了保護珊瑚岩架，不斷在潛水員面前揮動觸手示威"
+        },
+        {
+          "key": "D",
+          "text": "相當膽小且動作敏捷，轉眼間便迅速藏身消失在視線外"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "for just one second（才一秒）搭配 already out of sight（已經不見蹤影），凸顯牠既害羞又動作極快。",
+      "phraseNote": "out of sight（看不見；在視線之外）",
+      "tip": "從 shy 和 just one second 兩處線索就能推論出「膽小且躲藏極快」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "take a deep breath",
+      "sentence": "When the quiz looks harder than you expected, just take a deep breath and read each question one word at a time.",
+      "sentenceZh": "當小考看起來比你預期的難時，只要深吸一口氣，把每一題逐字看清楚就好。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m17.mp3",
+      "prompt": "說話者在面對困難考試時給了什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先跳過看起來比較難的題目，最後有空再猜答案"
+        },
+        {
+          "key": "B",
+          "text": "不用浪費時間細看題目，憑第一直覺迅速作答最快"
+        },
+        {
+          "key": "C",
+          "text": "先讓自己冷靜下來深呼吸，再逐字仔細閱讀每個題目"
+        },
+        {
+          "key": "D",
+          "text": "考前把所有課文逐字背下來，才不會覺得題目太難"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "take a deep breath（深吸一口氣）代表穩住情緒，接著 one word at a time 強調細心閱讀。",
+      "phraseNote": "take a deep breath（深吸一口氣）；one word at a time（逐字地）",
+      "tip": "題目沒有提到跳題或背課文，緊扣句中兩個具體動作即可選出正解。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "rare",
+      "sentence": "Getting clear video of a giant squid used to be nearly impossible, so this new footage is a rare treat for scientists.",
+      "sentenceZh": "過去想拍到清晰的大王烏賊影片幾乎不可能，因此這段新影像對科學家而言是難得的珍貴收穫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m18.mp3",
+      "prompt": "科學家對這段大王烏賊的新影像可能有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得這段影片畫質太模糊，缺乏任何研究參考價值"
+        },
+        {
+          "key": "B",
+          "text": "認為這段清晰影像極為罕見珍貴，讓人非常欣喜"
+        },
+        {
+          "key": "C",
+          "text": "認為大王烏賊其實很常見，沒必要特地拍攝影片"
+        },
+        {
+          "key": "D",
+          "text": "懷疑這段影片是舊資料重播，並不算真正的最新發現"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "used to be nearly impossible（過去幾乎不可能）凸顯這次的 new footage 是 rare treat（難得的珍貴禮物）。",
+      "phraseNote": "a rare treat（難得的享受／珍貴收穫）",
+      "tip": "別把 treat 只想成「請客吃點心」，a rare treat 在口語中常指「難得的好事或珍貴體驗」。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "evolve",
+      "sentence": "Animals don't grow super skills overnight; it takes millions of years for deep-sea fish to evolve glowing organs.",
+      "sentenceZh": "動物不會在一夜之間長出超能力；深海魚演化出發光器官需要數百萬年的時間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/m19.mp3",
+      "prompt": "說話者想澄清關於動物演化的什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "特殊生存能力並非瞬間形成，而是經過極漫長的時間才演化出來"
+        },
+        {
+          "key": "B",
+          "text": "只要環境突然變暗，深海魚在幾天內就能長出發光器官"
+        },
+        {
+          "key": "C",
+          "text": "深海魚的發光器官會隨年齡消失，通常只能維持很短時間"
+        },
+        {
+          "key": "D",
+          "text": "只有生活在淺海的魚類需要演化，深海生物天生就具備超能力"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "don't ... overnight（不是一夜之間）直接對比 it takes millions of years（需要數百萬年）。",
+      "phraseNote": "overnight（一夜之間）；evolve（演化）",
+      "tip": "注意否定字 don't 與 overnight 的搭配，清楚點出「演化是非常漫長的過程」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "in search of",
+      "sentence": "We walked the whole rocky shore in search of hermit crabs, only to find a pile of empty shells instead.",
+      "sentenceZh": "我們走遍整片多岩海岸尋找寄居蟹，結果最後反而只找到一堆空貝殼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/m20.mp3",
+      "prompt": "說話者這趟海邊尋蟹之旅的結果如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "沿路發現了滿滿的寄居蟹，還順手撿回幾個空貝殼"
+        },
+        {
+          "key": "B",
+          "text": "因為海岸岩石太滑不好走，決定提早折返放棄尋找"
+        },
+        {
+          "key": "C",
+          "text": "找到許多寄居蟹後，幫忙把牠們放回原本的空貝殼裡"
+        },
+        {
+          "key": "D",
+          "text": "費盡力氣走完整片海岸尋找，最後卻只看到空殼而沒找到寄居蟹"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "only to find ... instead 是英文常見的「結果卻只發現……（出乎意料或令人失望）」句型。",
+      "phraseNote": "in search of（尋找……）；only to + V（結果卻只……）",
+      "tip": "聽到 only to + 動詞時，通常表示努力後的結果不如預期，這點在聽力中非常關鍵。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Do you want to dive right into our ocean science project after lunch?",
+      "stemZh": "你午餐後想立刻開始做我們的海洋科學專題嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No thanks, the swimming pool is closed for cleaning today.",
+          "zh": "不用了謝謝，游泳池今天清潔不開放。",
+          "audio": "sail-listening/audio/G1-L11/r01_a.mp3",
+          "trap": "一詞多義陷阱：把 dive right into（立刻投入工作）誤解成去游泳池跳水。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I ate fried rice at the cafeteria with Kevin.",
+          "zh": "對啊，我跟 Kevin 在餐廳吃了炒飯。",
+          "audio": "sail-listening/audio/G1-L11/r01_b.mp3",
+          "trap": "答非所問：只抓到 lunch，沒有回答是否開始做專題。"
+        },
+        {
+          "key": "C",
+          "text": "Sure! Let's meet in the library at one and start on the slides.",
+          "zh": "好啊！我們一點在圖書館碰面，開始做簡報吧。",
+          "audio": "sail-listening/audio/G1-L11/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I left my science textbook on the bus yesterday morning.",
+          "zh": "我昨天早上把自然課本忘在公車上了。",
+          "audio": "sail-listening/audio/G1-L11/r01_d.mp3",
+          "trap": "文意未直接回應提議。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "dive right into our project（立刻開始專題）↔ meet in the library ... and start on the slides",
+      "explanation": "dive right into 表示「立刻投入做某事」，(C) 爽快答應並約好時間開始做簡報最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Wait up! Could you slow down a little while reading the sea turtle notes?",
+      "stemZh": "等一下！你唸海龜筆記的時候可以放慢一點嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oh, sorry about that. Let me read that part again more clearly.",
+          "zh": "喔，真抱歉。我把那一段再唸清楚一點。",
+          "audio": "sail-listening/audio/G1-L11/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Sure, I can turn the music up if you can't hear it.",
+          "zh": "沒問題，如果你聽不到我可以把音樂轉大聲。",
+          "audio": "sail-listening/audio/G1-L11/r02_b.mp3",
+          "trap": "語意相反且答非所問：對方請你放慢唸筆記，不是調大音樂。"
+        },
+        {
+          "key": "C",
+          "text": "No, sea turtles swim pretty slowly when they are resting.",
+          "zh": "不，海龜休息的時候游得滿慢的。",
+          "audio": "sail-listening/audio/G1-L11/r02_c.mp3",
+          "trap": "同字陷阱：聽到 slow 與 sea turtle 就答成海龜游得慢。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I bought a new notebook at the bookstore last night.",
+          "zh": "對啊，我昨晚在書店買了一本新筆記本。",
+          "audio": "sail-listening/audio/G1-L11/r02_d.mp3",
+          "trap": "同字陷阱：抓到 notes 就聯想到買筆記本。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Could you slow down a little（可以放慢一點嗎）↔ sorry about that. Let me read that part again more clearly",
+      "explanation": "對方請求說話放慢速度，(A) 道歉並表示會再唸清楚一次最合乎日常禮貌回應。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why did Leo decide to stay behind instead of joining our beach trip?",
+      "stemZh": "Leo 為什麼決定留下來，不參加我們的海灘之旅呢？",
+      "stemAudio": "sail-listening/audio/G1-L11/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He stayed at a nice hotel right across from the beach.",
+          "zh": "他住在海灘正對面一間很棒的飯店。",
+          "audio": "sail-listening/audio/G1-L11/r03_a.mp3",
+          "trap": "同字陷阱：聽到 stay 和 beach 就答成住海邊飯店。"
+        },
+        {
+          "key": "B",
+          "text": "Because he stood behind me during the class photo.",
+          "zh": "因為拍班級合照時他站在我後面。",
+          "audio": "sail-listening/audio/G1-L11/r03_b.mp3",
+          "trap": "同字陷阱：聽到 behind 就聯想到站位置。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, he really loves collecting shells along the shore.",
+          "zh": "對啊，他真的很喜歡沿著岸邊撿貝殼。",
+          "audio": "sail-listening/audio/G1-L11/r03_c.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且語意矛盾。"
+        },
+        {
+          "key": "D",
+          "text": "He has a bad cold, so he needs to rest at home today.",
+          "zh": "他重感冒了，所以今天得在家休息。",
+          "audio": "sail-listening/audio/G1-L11/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why did Leo stay behind（為何留下不去）↔ He has a bad cold, so he needs to rest at home",
+      "explanation": "Why 問句必須說明留下來的原因，(D) 解釋他重感冒需要在家休息最合理。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How do you stay so calm under pressure before a big English speech?",
+      "stemZh": "你在大型英文演講前承受壓力時，怎麼能保持這麼冷靜？",
+      "stemAudio": "sail-listening/audio/G1-L11/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The air pressure usually drops right before a typhoon arrives.",
+          "zh": "颱風來之前氣壓通常會下降。",
+          "audio": "sail-listening/audio/G1-L11/r04_a.mp3",
+          "trap": "一詞多義陷阱：把 under pressure（承受壓力）誤解成天氣氣壓。"
+        },
+        {
+          "key": "B",
+          "text": "I take a few deep breaths and practice my opening line twice.",
+          "zh": "我會深呼吸幾次，並把開場白練習兩遍。",
+          "audio": "sail-listening/audio/G1-L11/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I felt very nervous during last month's contest.",
+          "zh": "是的，我上個月比賽時覺得非常緊張。",
+          "audio": "sail-listening/audio/G1-L11/r04_c.mp3",
+          "trap": "How 問句不能用 Yes 回答，且沒說明保持冷靜的方法。"
+        },
+        {
+          "key": "D",
+          "text": "Because the auditorium has really strong air conditioning.",
+          "zh": "因為大禮堂的冷氣開得非常強。",
+          "audio": "sail-listening/audio/G1-L11/r04_d.mp3",
+          "trap": "答非所問：沒回答如何克服演講壓力。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How do you stay so calm under pressure ↔ take a few deep breaths and practice",
+      "explanation": "對方詢問面對壓力時保持冷靜的「方法」，(B) 具體分享深呼吸與練習開場白最恰當。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Did you notice how that flatfish blended in with the sand so easily?",
+      "stemZh": "你有注意到那隻比目魚多輕易就融入沙地裡了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't think we need a blender for this fruit juice.",
+          "zh": "不用，我覺得打這杯果汁不需要果汁機。",
+          "audio": "sail-listening/audio/G1-L11/r05_a.mp3",
+          "trap": "諧音陷阱：聽到 blended 聯想到 blender（果汁機）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I love eating grilled fish with lemon for dinner.",
+          "zh": "對啊，我晚餐很喜歡吃加檸檬的烤魚。",
+          "audio": "sail-listening/audio/G1-L11/r05_b.mp3",
+          "trap": "答非所問：只抓到 fish 就聊起吃晚餐。"
+        },
+        {
+          "key": "C",
+          "text": "I know! I walked right past the tank twice without seeing it.",
+          "zh": "我知道！我經過水族箱兩次都沒看到牠。",
+          "audio": "sail-listening/audio/G1-L11/r05_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I forgot to bring my sandals to the beach.",
+          "zh": "抱歉，我忘了帶涼鞋去海邊。",
+          "audio": "sail-listening/audio/G1-L11/r05_d.mp3",
+          "trap": "諧音陷阱：聽到 sand 就聯想到 sandals（涼鞋）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "blended in with the sand so easily ↔ walked right past the tank twice without seeing it",
+      "explanation": "blend in 表「偽裝融入環境」，(C) 附和說自己經過兩次都沒看見，完全呼應對方的驚嘆。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Should we take the bus to the museum, or walk along the shore instead?",
+      "stemZh": "我們應該搭公車去博物館，還是改沿著海岸散步過去呢？",
+      "stemAudio": "sail-listening/audio/G1-L11/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bus ticket costs fifteen dollars each way.",
+          "zh": "對啊，公車票單程要十五元。",
+          "audio": "sail-listening/audio/G1-L11/r06_a.mp3",
+          "trap": "選擇問句不能只用 Yes 回答，且未做出選擇。"
+        },
+        {
+          "key": "B",
+          "text": "Let's walk! The sea breeze feels wonderful this afternoon.",
+          "zh": "我們用走的吧！今天下午的海風吹起來好舒服。",
+          "audio": "sail-listening/audio/G1-L11/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can show you my museum photos tomorrow.",
+          "zh": "好啊，我明天可以給你看我的博物館照片。",
+          "audio": "sail-listening/audio/G1-L11/r06_c.mp3",
+          "trap": "諧音陷阱：把 shore（海岸）聽成 show（展示）。"
+        },
+        {
+          "key": "D",
+          "text": "No, the museum isn't open on Monday mornings.",
+          "zh": "不，博物館星期一早上沒有開。",
+          "audio": "sail-listening/audio/G1-L11/r06_d.mp3",
+          "trap": "答非所問：沒有回應交通方式的選擇。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "take the bus or walk along the shore ↔ Let's walk! The sea breeze feels wonderful",
+      "explanation": "A or B 選擇問句要直接選其一，(B) 選擇走路並稱讚海風舒服，回應非常自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Are you amazed by how smart octopuses are in that documentary?",
+      "stemZh": "你有被那部紀錄片裡章魚的聰明程度驚艷到嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Totally! Watching one unscrew a jar lid blew my mind.",
+          "zh": "超驚艷！看到章魚轉開罐子蓋子讓我大開眼界。",
+          "audio": "sail-listening/audio/G1-L11/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I haven't finished writing my travel document yet.",
+          "zh": "還沒，我還沒寫完我的旅遊文件。",
+          "audio": "sail-listening/audio/G1-L11/r07_b.mp3",
+          "trap": "同字根陷阱：聽到 documentary 就聯想到 document（文件）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I think octopuses have eight long legs.",
+          "zh": "是的，我認為章魚有八隻長腳。",
+          "audio": "sail-listening/audio/G1-L11/r07_c.mp3",
+          "trap": "答非所問：只說出外型特徵，未回應「聰明與否」。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my umbrella if it rains later.",
+          "zh": "沒問題，等一下如果下雨你可以借我的傘。",
+          "audio": "sail-listening/audio/G1-L11/r07_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "amazed by how smart octopuses are ↔ Totally! Watching one unscrew a jar lid blew my mind",
+      "explanation": "amazed 表驚嘆，(A) 用 Totally 和具體例子「轉開罐蓋」回應，語意完全契合。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Could we speed up a bit? The dolphin show starts in ten minutes.",
+      "stemZh": "我們可以走快一點嗎？海豚表演十分鐘後就要開始了。",
+      "stemAudio": "sail-listening/audio/G1-L11/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No thanks, I already saw the speed limit sign on the road.",
+          "zh": "不用謝謝，我已經看到路上的速限標誌了。",
+          "audio": "sail-listening/audio/G1-L11/r08_a.mp3",
+          "trap": "同字陷阱：聽到 speed 就聯想到道路速限。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, the show lasted about forty minutes last weekend.",
+          "zh": "當然，上週末這場表演持續了大約四十分鐘。",
+          "audio": "sail-listening/audio/G1-L11/r08_b.mp3",
+          "trap": "時態與語意不符：回答成上週表演長度。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, dolphins can jump really high out of the water.",
+          "zh": "對啊，海豚可以跳出水面好高。",
+          "audio": "sail-listening/audio/G1-L11/r08_c.mp3",
+          "trap": "答非所問：只抓到 dolphin 卻忽略要趕時間。"
+        },
+        {
+          "key": "D",
+          "text": "Good idea! Let's take the shortcut past the gift shop.",
+          "zh": "好主意！我們從禮品店旁邊抄近路過去吧。",
+          "audio": "sail-listening/audio/G1-L11/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Could we speed up a bit ↔ Good idea! Let's take the shortcut",
+      "explanation": "對方因為表演快開始而提議加快腳步，(D) 贊同並提議抄近路最符合情境。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "What kind of creature did you spot beneath the pier this morning?",
+      "stemZh": "你今天早上在碼頭下方看到什麼樣的生物啊？",
+      "stemAudio": "sail-listening/audio/G1-L11/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I spotted my math teacher waiting at the bus stop.",
+          "zh": "我看到我的數學老師在公車站等車。",
+          "audio": "sail-listening/audio/G1-L11/r09_a.mp3",
+          "trap": "同字陷阱：重複 spot 但對象不是碼頭下的海洋生物。"
+        },
+        {
+          "key": "B",
+          "text": "It was a tiny crab hiding between two wet rocks.",
+          "zh": "是一隻躲在兩塊濕石頭之間的小螃蟹。",
+          "audio": "sail-listening/audio/G1-L11/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the wooden pier was built twenty years ago.",
+          "zh": "對啊，這座木頭碼頭是二十年前建的。",
+          "audio": "sail-listening/audio/G1-L11/r09_c.mp3",
+          "trap": "What 問句不能用 Yes 回答，且偏題。"
+        },
+        {
+          "key": "D",
+          "text": "I usually eat bread and fruit in the morning.",
+          "zh": "我早上通常吃麵包和水果。",
+          "audio": "sail-listening/audio/G1-L11/r09_d.mp3",
+          "trap": "答非所問：只抓到 morning。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What kind of creature did you spot ↔ It was a tiny crab hiding between two wet rocks",
+      "explanation": "What kind of creature 詢問看到的動物種類，(B) 回答「一隻小螃蟹」最精準。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Would you rather study marine biology or space science in college?",
+      "stemZh": "你上大學時比較想念海洋生物學還是太空科學？",
+      "stemAudio": "sail-listening/audio/G1-L11/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, both classes are held on the third floor.",
+          "zh": "對啊，這兩門課都在三樓上課。",
+          "audio": "sail-listening/audio/G1-L11/r10_a.mp3",
+          "trap": "選擇問句不能用 Yes 回答。"
+        },
+        {
+          "key": "B",
+          "text": "I need more space on my desk for my laptop.",
+          "zh": "我的書桌上需要更多空間來放筆電。",
+          "audio": "sail-listening/audio/G1-L11/r10_b.mp3",
+          "trap": "一詞多義陷阱：把 space science 的 space（太空）當成桌面空間。"
+        },
+        {
+          "key": "C",
+          "text": "Marine biology for sure. The deep ocean fascinates me.",
+          "zh": "絕對是海洋生物學。深海讓我非常著迷。",
+          "audio": "sail-listening/audio/G1-L11/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, my sister graduated from college two years ago.",
+          "zh": "不，我姊姊兩年前就大學畢業了。",
+          "audio": "sail-listening/audio/G1-L11/r10_d.mp3",
+          "trap": "答非所問：只抓到 college。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "rather study marine biology or space science ↔ Marine biology for sure",
+      "explanation": "Would you rather A or B 詢問偏好，(C) 明確選擇海洋生物學並說明原因，最為自然。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "How long can a sea turtle stay underwater before coming to the surface?",
+      "stemZh": "海龜浮出水面之前可以在水下待多久？",
+      "stemAudio": "sail-listening/audio/G1-L11/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "When it is resting, it can stay down for several hours.",
+          "zh": "牠在休息的時候，可以在水下待上好幾個小時。",
+          "audio": "sail-listening/audio/G1-L11/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "About fifty centimeters long from head to tail.",
+          "zh": "從頭到尾大約五十公分長。",
+          "audio": "sail-listening/audio/G1-L11/r11_b.mp3",
+          "trap": "一詞多義陷阱：把 How long（時間多久）誤當成長度多長。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, turtles love swimming near the sandy beach.",
+          "zh": "對啊，海龜很喜歡在沙灘附近游泳。",
+          "audio": "sail-listening/audio/G1-L11/r11_c.mp3",
+          "trap": "How long 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "The water surface looks super calm and blue today.",
+          "zh": "今天的水面看起來非常平靜湛藍。",
+          "audio": "sail-listening/audio/G1-L11/r11_d.mp3",
+          "trap": "同字陷阱：重複 surface 但沒回答時間。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How long can a sea turtle stay underwater ↔ stay down for several hours",
+      "explanation": "How long 在此問「待在水下的時間長度」，(A) 回答「好幾個小時」完全切題。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Have you ever seen a glowing jellyfish in the wild?",
+      "stemZh": "你曾經在自然環境中看過發光水母嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I put strawberry jelly on my toast every morning.",
+          "zh": "有啊，我每天早上都在吐司上塗草莓果醬。",
+          "audio": "sail-listening/audio/G1-L11/r12_a.mp3",
+          "trap": "拆字陷阱：聽到 jellyfish 聯想到果醬 jelly。"
+        },
+        {
+          "key": "B",
+          "text": "No, the wind was way too wild to go sailing.",
+          "zh": "沒有，那時風勢太狂暴沒辦法出海航行。",
+          "audio": "sail-listening/audio/G1-L11/r12_b.mp3",
+          "trap": "一詞多義陷阱：把 in the wild（在野外）誤解成 wild（狂暴的）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, let's watch that movie after dinner tonight.",
+          "zh": "好啊，我們今晚晚餐後再來看那部電影。",
+          "audio": "sail-listening/audio/G1-L11/r12_c.mp3",
+          "trap": "答非所問：沒回應是否親眼看過。"
+        },
+        {
+          "key": "D",
+          "text": "Never in person, only in videos and at the aquarium.",
+          "zh": "從沒親眼在野外見過，只在影片和水族館看過。",
+          "audio": "sail-listening/audio/G1-L11/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Have you ever seen ... in the wild ↔ Never in person, only in videos and at the aquarium",
+      "explanation": "Have you ever 詢問親身經驗，(D) 回答從未親眼在野外看過、只看過影片與水族館，最自然。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Is this little crab's shell really hard enough to protect it from birds?",
+      "stemZh": "這隻小螃蟹的殼真的夠硬，能保護牠不被鳥吃掉嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the math test was way too hard for me.",
+          "zh": "對啊，這份數學考卷對我來說太難了。",
+          "audio": "sail-listening/audio/G1-L11/r13_a.mp3",
+          "trap": "一詞多義陷阱：把 hard（堅硬的）誤解成「困難的」。"
+        },
+        {
+          "key": "B",
+          "text": "No, I don't think we should sell these seashells.",
+          "zh": "不，我覺得我們不應該賣這些貝殼。",
+          "audio": "sail-listening/audio/G1-L11/r13_b.mp3",
+          "trap": "諧音陷阱：把 shell（殼）聽成 sell（販賣）。"
+        },
+        {
+          "key": "C",
+          "text": "Not always, so it also hides under rocks when danger strikes.",
+          "zh": "不一定，所以危險來臨時牠也會躲到石頭底下。",
+          "audio": "sail-listening/audio/G1-L11/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can help you feed your pet bird tomorrow.",
+          "zh": "沒問題，我明天可以幫你餵你的寵物鳥。",
+          "audio": "sail-listening/audio/G1-L11/r13_d.mp3",
+          "trap": "答非所問：只抓到 bird。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "hard enough to protect it ↔ Not always, so it also hides under rocks",
+      "explanation": "詢問螃蟹殼是否夠硬能防禦天敵，(C) 補充「不一定，危險時還會躲石頭下」最合邏輯。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Did the sudden rain upset your plans for the coastal bike ride?",
+      "stemZh": "突如其來的大雨打亂了你們去海岸騎單車的計畫嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "A little, so we went to the marine museum instead.",
+          "zh": "有一點，所以我們改去海洋博物館了。",
+          "audio": "sail-listening/audio/G1-L11/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I felt really proud when I won the race.",
+          "zh": "對啊，我贏得比賽的時候覺得非常驕傲。",
+          "audio": "sail-listening/audio/G1-L11/r14_b.mp3",
+          "trap": "語意不符：沒回應計畫是否被打亂。"
+        },
+        {
+          "key": "C",
+          "text": "No, I forgot to lock my bicycle outside the gate.",
+          "zh": "不，我忘了把腳踏車鎖在大門外面。",
+          "audio": "sail-listening/audio/G1-L11/r14_c.mp3",
+          "trap": "答非所問：只抓到 bike。"
+        },
+        {
+          "key": "D",
+          "text": "I set my alarm for six thirty every school day.",
+          "zh": "我每個上學日都把鬧鐘設在六點半。",
+          "audio": "sail-listening/audio/G1-L11/r14_d.mp3",
+          "trap": "諧音陷阱：把 upset（打亂）聽成 set（設定）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "upset your plans（打亂計畫）↔ A little, so we went to the marine museum instead",
+      "explanation": "upset 動詞可表示「打亂（計畫）」，(A) 回應受了一點影響並改去博物館，最貼切。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Where did that colorful reef fish go? It was right here a second ago!",
+      "stemZh": "那隻色彩鮮豔的珊瑚礁魚跑去哪了？一秒前還在這兒啊！",
+      "stemAudio": "sail-listening/audio/G1-L11/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I bought this colorful poster at the museum gift shop.",
+          "zh": "我在博物館禮品店買了這張色彩鮮豔的海報。",
+          "audio": "sail-listening/audio/G1-L11/r15_a.mp3",
+          "trap": "同字陷阱：抓到 colorful 卻答成海報。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, it took second place in the school art contest.",
+          "zh": "對啊，它在校內美術比賽拿到第二名。",
+          "audio": "sail-listening/audio/G1-L11/r15_b.mp3",
+          "trap": "一詞多義陷阱：把 a second ago（一秒前）當成第二名。"
+        },
+        {
+          "key": "C",
+          "text": "We should go to the seafood market before five.",
+          "zh": "我們應該在五點前去海鮮市場。",
+          "audio": "sail-listening/audio/G1-L11/r15_c.mp3",
+          "trap": "答非所問：把 fish 聯想到海鮮市場。"
+        },
+        {
+          "key": "D",
+          "text": "It darted behind that coral and vanished out of sight.",
+          "zh": "牠咻一下躲到那塊珊瑚後面，從視線中消失了。",
+          "audio": "sail-listening/audio/G1-L11/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Where did that colorful reef fish go ↔ darted behind that coral and vanished out of sight",
+      "explanation": "Where 問句問魚跑到哪裡去了，(D) 說明牠躲進珊瑚後方消失在視線外，最符合情境。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "How do migrating whales find their exact location in such a huge ocean?",
+      "stemZh": "遷徙的鯨魚怎麼在這麼遼闊的海洋裡找到精確位置的？",
+      "stemAudio": "sail-listening/audio/G1-L11/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Our school is located right next to the train station.",
+          "zh": "我們學校就位在火車站正旁邊。",
+          "audio": "sail-listening/audio/G1-L11/r16_a.mp3",
+          "trap": "同字根陷阱：聽到 location 就說學校位置。"
+        },
+        {
+          "key": "B",
+          "text": "Scientists believe they sense Earth's magnetic field like a compass.",
+          "zh": "科學家相信牠們像羅盤一樣感應地球磁場。",
+          "audio": "sail-listening/audio/G1-L11/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, blue whales are the largest animals on Earth.",
+          "zh": "對啊，藍鯨是地球上體型最大的動物。",
+          "audio": "sail-listening/audio/G1-L11/r16_c.mp3",
+          "trap": "How 問句不能用 Yes 回答，且未說明如何導航。"
+        },
+        {
+          "key": "D",
+          "text": "I found my lost keys inside my backpack this morning.",
+          "zh": "我今天早上在背包裡找到我弄丟的鑰匙了。",
+          "audio": "sail-listening/audio/G1-L11/r16_d.mp3",
+          "trap": "同字陷阱：抓到 find 卻答成找鑰匙。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How do migrating whales find their exact location ↔ sense Earth's magnetic field like a compass",
+      "explanation": "How 問句詢問鯨魚導航的方式，(B) 以感應地球磁場如羅盤來回答，科學且自然。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why do divers carry heavy air tanks on their backs?",
+      "stemZh": "潛水員為什麼要在背上揹著笨重的氣瓶？",
+      "stemAudio": "sail-listening/audio/G1-L11/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because humans don't have gills to breathe underwater.",
+          "zh": "因為人類沒有鰓可以在水下呼吸。",
+          "audio": "sail-listening/audio/G1-L11/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Thanks a lot for helping me carry my heavy suitcase.",
+          "zh": "非常感謝你幫我搬這麼重的行李箱。",
+          "audio": "sail-listening/audio/G1-L11/r17_b.mp3",
+          "trap": "諧音與同字陷阱：把 tanks 聽成 thanks，又抓到 carry heavy。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my uncle works at a large fish tank store.",
+          "zh": "對啊，我叔叔在一間大型水族箱店工作。",
+          "audio": "sail-listening/audio/G1-L11/r17_c.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且把 air tank 當成 fish tank。"
+        },
+        {
+          "key": "D",
+          "text": "They usually get back to the hotel before sunset.",
+          "zh": "他們通常在日落前就會回到飯店。",
+          "audio": "sail-listening/audio/G1-L11/r17_d.mp3",
+          "trap": "同字陷阱：把 on their backs（在背上）聯想到 get back（回來）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why do divers carry heavy air tanks ↔ Because humans don't have gills to breathe underwater",
+      "explanation": "Why 問句要求原因，(A) 清楚解釋人類沒有鰓、需要氣瓶才能在水下呼吸。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Don't you think that long hike along the rocky shore pushed us to the limit?",
+      "stemZh": "你不覺得沿著多岩海岸那趟長途健行把我們逼到極限了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't like listening to rock music while hiking.",
+          "zh": "不，我健行時不喜歡聽搖滾樂。",
+          "audio": "sail-listening/audio/G1-L11/r18_a.mp3",
+          "trap": "同字陷阱：把 rocky shore（多岩海岸）聯想到 rock music。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, you should pull the door instead of pushing it.",
+          "zh": "對啊，那扇門應該要用拉的而不是用推的。",
+          "audio": "sail-listening/audio/G1-L11/r18_b.mp3",
+          "trap": "一詞多義陷阱：把 push to the limit 誤解成推門。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely! My legs are still sore from climbing those steep paths.",
+          "zh": "絕對有！走完那些陡峭小路，我的腿現在還痠著呢。",
+          "audio": "sail-listening/audio/G1-L11/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I'm sure the museum has a strict time limit for visitors.",
+          "zh": "我確定博物館對遊客有嚴格的時間限制。",
+          "audio": "sail-listening/audio/G1-L11/r18_d.mp3",
+          "trap": "同字陷阱：只抓到 limit 就聊博物館限時。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "pushed us to the limit（逼到極限）↔ Definitely! My legs are still sore",
+      "explanation": "反詰問句 Don't you think ... 尋求認同，(C) 表示完全同意並說腿還很痠，最自然。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "What's the best way to protect rare sea creatures from dying out?",
+      "stemZh": "保護稀有海洋生物免於滅絕的最佳方法是什麼？",
+      "stemAudio": "sail-listening/audio/G1-L11/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I prefer my steak medium rare with black pepper sauce.",
+          "zh": "我比較喜歡五分熟的牛排配黑胡椒醬。",
+          "audio": "sail-listening/audio/G1-L11/r19_a.mp3",
+          "trap": "一詞多義陷阱：把 rare（稀有的）當成牛排熟度「三分／半熟」。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, that movie about protecting oceans was really touching.",
+          "zh": "對啊，那部保護海洋的電影真的很感人。",
+          "audio": "sail-listening/audio/G1-L11/r19_b.mp3",
+          "trap": "What 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "We saw two cute seals playing near the dock yesterday.",
+          "zh": "我們昨天在碼頭附近看到兩隻可愛的海豹在玩。",
+          "audio": "sail-listening/audio/G1-L11/r19_c.mp3",
+          "trap": "答非所問：未提供保護方法。"
+        },
+        {
+          "key": "D",
+          "text": "Keeping plastic trash out of the ocean is a great start.",
+          "zh": "不讓塑膠垃圾流入海洋是一個很棒的起點。",
+          "audio": "sail-listening/audio/G1-L11/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "best way to protect rare sea creatures ↔ Keeping plastic trash out of the ocean",
+      "explanation": "問句詢問保護稀有海洋生物的方法，(D) 提出減少海洋塑膠垃圾最切合主題。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Are you ready to present our report on deep-sea survival skills?",
+      "stemZh": "你準備好要上台報告我們的深海生存技能主題了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L11/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thank you so much for the lovely birthday present!",
+          "zh": "非常謝謝你送我這麼棒的生日禮物！",
+          "audio": "sail-listening/audio/G1-L11/r20_a.mp3",
+          "trap": "一詞多義陷阱：把動詞 present（報告；呈現）聽成名詞「禮物」。"
+        },
+        {
+          "key": "B",
+          "text": "Almost! Let me take a deep breath and check my note cards once more.",
+          "zh": "差不多了！讓我深吸一口氣，再看一次提示卡。",
+          "audio": "sail-listening/audio/G1-L11/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I wasn't present in English class last Friday.",
+          "zh": "沒有，我上週五英文課請假沒有出席。",
+          "audio": "sail-listening/audio/G1-L11/r20_c.mp3",
+          "trap": "一詞多義陷阱：把動詞 present 誤當成形容詞「出席的」。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, we can buy fresh seafood near the harbor tonight.",
+          "zh": "好啊，我們今晚可以在港口附近買新鮮海鮮。",
+          "audio": "sail-listening/audio/G1-L11/r20_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "ready to present our report ↔ Almost! Let me take a deep breath and check my note cards",
+      "explanation": "present 在此為動詞「進行簡報」，(B) 回答「差不多準備好，再深呼吸看一眼卡片」最生動自然。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Many strange creatures live far beneath the dark ocean waves.",
+      "zh": "許多奇特的生物住在漆黑的海浪深處。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd01.mp3",
+      "hint": "注意表示「在……之下」的介系詞，以及最後兩個名詞的單複數。",
+      "phraseNote": "beneath the waves（在海浪之下）",
+      "tip": "creatures 和 waves 結尾都是複數 /z/ 音，聽寫時別漏掉 s。"
+    },
+    {
+      "id": "fd02",
+      "text": "Let's dive in and learn how deep-sea crabs survive extreme cold.",
+      "zh": "讓我們立刻深入探索深海螃蟹如何在極寒中存活。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd02.mp3",
+      "hint": "句首有常見縮寫與兩字片語，後面接著一個 how 引導的子句。",
+      "phraseNote": "dive in（投入；深入探索）",
+      "tip": "dive in 連音流暢，注意 deep-sea 中間有連字號，cold 字尾 d 要寫出來。"
+    },
+    {
+      "id": "fd03",
+      "text": "Smart octopuses change skin color to blend in with rocks.",
+      "zh": "聰明的章魚會變換膚色，好與岩石融為一體。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd03.mp3",
+      "hint": "聽清楚主詞複數形，以及句尾表達「融入環境」的動詞片語。",
+      "phraseNote": "blend in with ...（與……融為一體）",
+      "tip": "octopuses 複數結尾唸 /ɪz/；blend in 連音時注意 d 音。"
+    },
+    {
+      "id": "fd04",
+      "text": "Whales slow down their heart rate during every deep dive.",
+      "zh": "鯨魚在每次深潛時都會放慢心跳速率。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd04.mp3",
+      "hint": "注意表達「放慢」的片語，以及形容「心跳速率」的雙字名詞。",
+      "phraseNote": "slow down（放慢）；heart rate（心跳速率）",
+      "tip": "heart rate 兩個 t/r 音相連，唸快時 t 較輕，依搭配詞一起記更穩。"
+    },
+    {
+      "id": "fd05",
+      "text": "Warm ocean currents can speed up how quickly fish eggs hatch.",
+      "zh": "溫暖的洋流能加快魚卵孵化的速度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd05.mp3",
+      "hint": "聽清楚動詞片語「加速」，以及句尾表示「孵化」的動詞。",
+      "phraseNote": "speed up（加速）",
+      "tip": "currents 的複數 s 與 speed up 連音都要留心，hatch 拼法記得 tch。"
+    },
+    {
+      "id": "fd06",
+      "text": "One tired diver chose to stay behind on the small boat.",
+      "zh": "一名疲憊的潛水員選擇留在小船上。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd06.mp3",
+      "hint": "注意過去式動詞 chose，以及表示「留下來」的兩字片語。",
+      "phraseNote": "stay behind（留下來）",
+      "tip": "chose 是 choose 的過去式，只拼一個 o，唸作 /tʃoʊz/。"
+    },
+    {
+      "id": "fd07",
+      "text": "Deep ocean trenches push marine life to the absolute limit.",
+      "zh": "深海海溝把海洋生物的耐力逼到絕對極限。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd07.mp3",
+      "hint": "留意句尾常見片語「逼到極限」，中間加了一個強調程度形容詞。",
+      "phraseNote": "push ... to the limit（把……逼到極限）",
+      "tip": "trenches 複數結尾唸 /ɪz/，absolute 重音在第一音節 AB-so-lute。"
+    },
+    {
+      "id": "fd08",
+      "text": "Sea turtles use an internal compass to find their birth shore.",
+      "zh": "海龜運用體內羅盤尋找自己出生的海岸。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd08.mp3",
+      "hint": "注意冠詞 an 後接母音開頭形容詞，以及「羅盤」的拼法。",
+      "phraseNote": "an internal compass（體內羅盤）",
+      "tip": "compass 拼法是 o 不是 a，別誤拼成 campus（校園）。"
+    },
+    {
+      "id": "fd09",
+      "text": "Gray whales travel thousands of miles in search of warmer waters.",
+      "zh": "灰鯨為了尋找更溫暖的海域會游上數千英里。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd09.mp3",
+      "hint": "留意數量詞複數用法，以及三字片語「尋找」。",
+      "phraseNote": "in search of（尋找）",
+      "tip": "thousands of 唸快時 of 很弱，記得 miles 和 waters 都是複數。"
+    },
+    {
+      "id": "fd10",
+      "text": "Rather than fighting back, the clever squid vanished in dark ink.",
+      "zh": "與其反擊，這隻聰明的魷魚躲進黑墨裡消失了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd10.mp3",
+      "hint": "句首用對比片語開頭，主句動詞為過去式「消失」。",
+      "phraseNote": "rather than + V-ing（與其……不如）",
+      "tip": "vanished 過去式結尾 -ed 唸 /t/ 音，聽寫時別漏掉 ed。"
+    },
+    {
+      "id": "fd11",
+      "text": "An octopus uses three hearts to pump its blue blood smoothly.",
+      "zh": "章魚用三顆心臟順暢地輸送牠的藍色血液。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd11.mp3",
+      "hint": "注意三單動詞 uses、複數 hearts，以及句尾的副詞。",
+      "phraseNote": "pump blood（輸送血液）",
+      "tip": "smoothly 的 th 唸濁音 /ð/，副詞結尾 -ly 記得補齊。"
+    },
+    {
+      "id": "fd12",
+      "text": "Some rare sea snails use deadly poison to fight off crabs.",
+      "zh": "有些稀有的海螺用致命毒素來擊退螃蟹。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd12.mp3",
+      "hint": "注意形容詞 rare 與 deadly，以及句尾「擊退」的動詞片語。",
+      "phraseNote": "fight off（擊退；抵禦）",
+      "tip": "poison 拼法留意 oi，fight off 連音聽起來像 figh-toff。"
+    },
+    {
+      "id": "fd13",
+      "text": "Deep-sea crabs stay strong even under extreme water pressure.",
+      "zh": "深海螃蟹即使承受極端水壓依然十分強壯。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd13.mp3",
+      "hint": "聽清楚表示「在……壓力下」的片語與形容詞 extreme。",
+      "phraseNote": "under extreme pressure（在極端壓力下）",
+      "tip": "pressure 有雙 s 且結尾是 -ure，別和 pleasure 搞混。"
+    },
+    {
+      "id": "fd14",
+      "text": "Every sea turtle must come to the surface to breathe air.",
+      "zh": "每隻海龜都必須浮出水面呼吸空氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd14.mp3",
+      "hint": "注意動詞片語「浮出水面」，以及動詞「呼吸」的拼法。",
+      "phraseNote": "come to the surface（浮出水面）",
+      "tip": "動詞 breathe 字尾有 e，發長音 /iː/，與名詞 breath 不同。"
+    },
+    {
+      "id": "fd15",
+      "text": "The shy octopus slipped out of sight behind a coral rock.",
+      "zh": "害羞的章魚溜到珊瑚礁石後方，消失在視線之外。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd15.mp3",
+      "hint": "注意過去式雙寫字尾 slipped，以及三字片語「看不見」。",
+      "phraseNote": "out of sight（看不見；在視線外）",
+      "tip": "slipped 要雙寫 p 再加 ed，sight 中間的 gh 不發音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Fish pull fresh oxygen from seawater through their thin gills.",
+      "zh": "魚類透過薄薄的鰓從海水中攝取新鮮氧氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd16.mp3",
+      "hint": "留意介系詞 through 的拼法，以及句尾表示「鰓」的名詞複數。",
+      "phraseNote": "breathe / pull oxygen through gills（透過鰓攝取氧氣）",
+      "tip": "oxygen 拼法留意 y，through 與 threw 同音，依句意判斷拼法。"
+    },
+    {
+      "id": "fd17",
+      "text": "Tough ocean survivors slowly adapt to life without any sunlight.",
+      "zh": "頑強的海洋生存好手逐漸適應完全沒有陽光的生活。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd17.mp3",
+      "hint": "注意表示「倖存者」的名詞複數，以及動詞片語「適應」。",
+      "phraseNote": "adapt to（適應……）",
+      "tip": "survivors 結尾是 -ors，adapt 中間母音是 a 不是 o。"
+    },
+    {
+      "id": "fd18",
+      "text": "Take a deep breath and stay calm before your English speech.",
+      "zh": "英文演講前先深吸一口氣，保持冷靜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd18.mp3",
+      "hint": "這是兩個祈使句用 and 連接，留意名詞 breath 與 calm 的拼法。",
+      "phraseNote": "take a deep breath（深吸一口氣）",
+      "tip": "名詞 breath 沒有字尾 e；calm 的 l 不發音但拼字不能漏。"
+    },
+    {
+      "id": "fd19",
+      "text": "A mantis shrimp can strike a hard shell with shocking speed.",
+      "zh": "螳螂蝦能以驚人的速度重擊堅硬的外殼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L11/fd19.mp3",
+      "hint": "聽清楚動詞 strike「重擊」，以及修飾 speed 的形容詞。",
+      "phraseNote": "strike a hard shell（重擊硬殼）",
+      "tip": "mantis shrimp 是「螳螂蝦」，shocking 唸短音 /ɑː/ 別寫成 shaking。"
+    },
+    {
+      "id": "fd20",
+      "text": "Scientists rarely film this glowing mystery creature in the wild.",
+      "zh": "科學家很少在自然環境中拍到這種發光的神祕生物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L11/fd20.mp3",
+      "hint": "留意頻率副詞 rarely，以及句尾表示「在野外」的片語。",
+      "phraseNote": "in the wild（在野外；在自然環境中）",
+      "tip": "rarely 有兩個 r 與一個 e，film 在此當動詞「拍攝」，後面直接接受詞。"
+    }
+  ]
+}

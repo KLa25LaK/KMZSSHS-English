@@ -1,0 +1,3097 @@
+{
+  "id": "G1-L16",
+  "num": 16,
+  "label": "第 16 回：即時定位防跟蹤：保護與隱私的平衡",
+  "enTitle": "Safety vs. Privacy: South Korea's Real-Time Tracking App Against Stalking",
+  "relatedReading": "對應高一閱讀第 16 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "stalking",
+      "type": "word",
+      "pos": "n.",
+      "zh": "跟蹤騷擾；尾隨跟蹤",
+      "colloc": "stop stalking（制止跟蹤騷擾）",
+      "ex": "New laws help police take stalking reports much more seriously.",
+      "exZh": "新法律讓警方更嚴肅地處理跟蹤騷擾的報案。",
+      "audioW": "sail-listening/audio/G1-L16/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "ordinary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "普通的；平常的",
+      "colloc": "an ordinary evening（一個平常的夜晚）",
+      "ex": "It started like an ordinary walk home from the subway station.",
+      "exZh": "一開始那只是趟從捷運站走回家的平常路程。",
+      "audioW": "sail-listening/audio/G1-L16/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden noise（突然的聲響）",
+      "ex": "A sudden knock at the front door startled everyone inside.",
+      "exZh": "大門突然傳來的敲門聲嚇到了屋裡的每個人。",
+      "audioW": "sail-listening/audio/G1-L16/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "nearby",
+      "type": "word",
+      "pos": "adj./adv.",
+      "zh": "附近的；在附近",
+      "colloc": "a nearby shop（附近的商店）",
+      "ex": "She hurried into a nearby convenience store to call for help.",
+      "exZh": "她趕緊衝進附近的便利商店打電話求救。",
+      "audioW": "sail-listening/audio/G1-L16/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "scared",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "害怕的；受驚的",
+      "colloc": "feel scared（感到害怕）",
+      "ex": "He felt scared when the same stranger followed him twice.",
+      "exZh": "當同一個陌生人兩度尾隨他時，他感到非常害怕。",
+      "audioW": "sail-listening/audio/G1-L16/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "citizen",
+      "type": "word",
+      "pos": "n.",
+      "zh": "公民；市民",
+      "colloc": "local citizens（當地市民）",
+      "ex": "Every citizen deserves to walk safely through their own neighborhood.",
+      "exZh": "每位市民都應該能在自家社區裡安全行走。",
+      "audioW": "sail-listening/audio/G1-L16/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "beneath",
+      "type": "word",
+      "pos": "prep.",
+      "zh": "在……之下；低於",
+      "colloc": "beneath the table（在桌子底下）",
+      "ex": "The puppy hid quietly beneath the blanket during the loud storm.",
+      "exZh": "大雷雨來襲時，小狗安靜地躲在毛毯底下。",
+      "audioW": "sail-listening/audio/G1-L16/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；壓迫",
+      "colloc": "public pressure（公眾壓力）",
+      "ex": "Growing public pressure pushed lawmakers to pass stronger safety rules.",
+      "exZh": "日益增加的公眾壓力促使立法者通過更嚴格的安全規範。",
+      "audioW": "sail-listening/audio/G1-L16/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "reform",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "改革；改善",
+      "colloc": "legal reform（法律改革）",
+      "ex": "Many voters asked for quick reform in how courts handle threats.",
+      "exZh": "許多選民要求盡快改革法院處理威脅案件的方式。",
+      "audioW": "sail-listening/audio/G1-L16/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "painful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "令人痛苦的；疼痛的",
+      "colloc": "a painful memory（痛苦的回憶）",
+      "ex": "Talking about the frightening night brought back painful memories.",
+      "exZh": "談起那個可怕的夜晚勾起了令人痛苦的回憶。",
+      "audioW": "sail-listening/audio/G1-L16/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "afterward",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "之後；後來",
+      "colloc": "shortly afterward（不久之後）",
+      "ex": "Officers arrived within minutes and checked on the family afterward.",
+      "exZh": "警員幾分鐘內趕到現場，並在之後持續關心這家人。",
+      "audioW": "sail-listening/audio/G1-L16/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "official",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "官員；官方的",
+      "colloc": "city officials（市政府官員）",
+      "ex": "City officials held a meeting to explain the new safety plan.",
+      "exZh": "市政府官員召開會議，向民眾說明新的安全計畫。",
+      "audioW": "sail-listening/audio/G1-L16/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "launch",
+      "type": "word",
+      "pos": "v.",
+      "zh": "推出；啟動",
+      "colloc": "launch an app（推出應用程式）",
+      "ex": "The ministry plans to launch a free safety app next month.",
+      "exZh": "該部門計畫下個月推出一款免費的安全應用程式。",
+      "audioW": "sail-listening/audio/G1-L16/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "safety",
+      "type": "word",
+      "pos": "n.",
+      "zh": "安全；平安",
+      "colloc": "personal safety（人身安全）",
+      "ex": "Personal safety should always come first when walking alone at night.",
+      "exZh": "夜晚獨自步行時，人身安全永遠應該擺在第一位。",
+      "audioW": "sail-listening/audio/G1-L16/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "protect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保護；防護",
+      "colloc": "protect victims（保護受害者）",
+      "ex": "Strong passwords help protect your private accounts from strangers.",
+      "exZh": "高強度密碼有助於保護你的私人帳號不受陌生人入侵。",
+      "audioW": "sail-listening/audio/G1-L16/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "resident",
+      "type": "word",
+      "pos": "n.",
+      "zh": "居民；住戶",
+      "colloc": "local residents（當地居民）",
+      "ex": "Local residents welcomed the brighter streetlights along the narrow alley.",
+      "exZh": "當地居民對狹窄巷弄加裝更明亮的路燈表示歡迎。",
+      "audioW": "sail-listening/audio/G1-L16/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "system",
+      "type": "word",
+      "pos": "n.",
+      "zh": "系統；制度",
+      "colloc": "a warning system（預警系統）",
+      "ex": "The upgraded warning system sends messages faster than before.",
+      "exZh": "升級後的預警系統比以前能更迅速地傳送訊息。",
+      "audioW": "sail-listening/audio/G1-L16/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "connect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "連接；聯繫",
+      "colloc": "connect directly to（直接連接到）",
+      "ex": "The emergency button can connect your phone directly to local police.",
+      "exZh": "緊急按鈕能將你的手機直接連線到當地警方。",
+      "audioW": "sail-listening/audio/G1-L16/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "monitor",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "監控；監視器",
+      "colloc": "monitor movement（監控動向）",
+      "ex": "Staff monitor the campus cameras around the clock to prevent trouble.",
+      "exZh": "工作人員全天候監控校園攝影機，以防止意外發生。",
+      "audioW": "sail-listening/audio/G1-L16/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "device",
+      "type": "word",
+      "pos": "n.",
+      "zh": "裝置；設備",
+      "colloc": "a tracking device（追蹤裝置）",
+      "ex": "Each guard carries a small device that sends emergency signals.",
+      "exZh": "每位警衛都隨身攜帶一個能發送求救訊號的小型裝置。",
+      "audioW": "sail-listening/audio/G1-L16/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "offender",
+      "type": "word",
+      "pos": "n.",
+      "zh": "犯罪者；違法者",
+      "colloc": "a repeat offender（累犯）",
+      "ex": "The court ordered the offender to stay away from the neighborhood.",
+      "exZh": "法院下令該名違法者遠離這個社區。",
+      "audioW": "sail-listening/audio/G1-L16/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "probation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "緩刑；觀護期",
+      "colloc": "during probation（在緩刑期間）",
+      "ex": "During probation, he must report to his officer every single week.",
+      "exZh": "在緩刑期間，他每個星期都必須向觀護人報到。",
+      "audioW": "sail-listening/audio/G1-L16/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "directly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "直接地；立即地",
+      "colloc": "go directly to（直接前往）",
+      "ex": "If you feel unsafe, walk directly to the nearest police station.",
+      "exZh": "如果你覺得不安全，請直接走向最近的派出所。",
+      "audioW": "sail-listening/audio/G1-L16/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "track",
+      "type": "word",
+      "pos": "v.",
+      "zh": "追蹤；掌握動向",
+      "colloc": "track a location（追蹤位置）",
+      "ex": "Delivery apps let customers track their food orders on a map.",
+      "exZh": "外送應用程式讓顧客能在地圖上追蹤餐點的位置。",
+      "audioW": "sail-listening/audio/G1-L16/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "location",
+      "type": "word",
+      "pos": "n.",
+      "zh": "位置；地點",
+      "colloc": "share one's location（分享位置）",
+      "ex": "Please share your live location with Mom when you take a taxi.",
+      "exZh": "你搭計程車時，請把即時位置分享給媽媽。",
+      "audioW": "sail-listening/audio/G1-L16/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "radius",
+      "type": "word",
+      "pos": "n.",
+      "zh": "半徑；範圍",
+      "colloc": "within a narrow radius（在狹小半徑內）",
+      "ex": "The app sounds an alarm within a five-hundred-meter radius.",
+      "exZh": "這個應用程式會在五百公尺的半徑範圍內發出警報。",
+      "audioW": "sail-listening/audio/G1-L16/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "potential",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "潛在的；潛力",
+      "colloc": "potential danger（潛在危險）",
+      "ex": "Early warnings give people extra time to avoid potential danger.",
+      "exZh": "提前預警能讓民眾有額外時間避開潛在的危險。",
+      "audioW": "sail-listening/audio/G1-L16/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "alert",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "提醒；發出警報；警報",
+      "colloc": "send an alert（發送警報）",
+      "ex": "The watch will alert users whenever someone enters the restricted zone.",
+      "exZh": "只要有人進入管制區，這支手錶就會提醒使用者。",
+      "audioW": "sail-listening/audio/G1-L16/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "digital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "數位的；電子化的",
+      "colloc": "digital records（數位紀錄）",
+      "ex": "Digital maps make it easier for rescue teams to find callers.",
+      "exZh": "數位地圖讓救援團隊更容易找到報案人的位置。",
+      "audioW": "sail-listening/audio/G1-L16/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "rapid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "迅速的；快速的",
+      "colloc": "rapid action（迅速行動）",
+      "ex": "Rapid medical help saved the hiker who slipped on the trail.",
+      "exZh": "迅速的醫療救援救了那名在步道滑倒的登山客。",
+      "audioW": "sail-listening/audio/G1-L16/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "intervention",
+      "type": "word",
+      "pos": "n.",
+      "zh": "干預；介入",
+      "colloc": "police intervention（警方介入）",
+      "ex": "Quick intervention stopped the argument before anyone got hurt.",
+      "exZh": "及時的介入在有人受傷之前就阻止了這場爭執。",
+      "audioW": "sail-listening/audio/G1-L16/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "arrest",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "逮捕；拘捕",
+      "colloc": "make an arrest（進行逮捕）",
+      "ex": "Police arrived quickly and arrested the thief outside the bank.",
+      "exZh": "警方迅速趕到，在銀行外逮捕了這名竊賊。",
+      "audioW": "sail-listening/audio/G1-L16/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "praise",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "稱讚；讚美",
+      "colloc": "praise the program（稱讚這項計畫）",
+      "ex": "Many parents praised the school for adding safer crossing guards.",
+      "exZh": "許多家長稱讚學校增派更安全的交通導護人員。",
+      "audioW": "sail-listening/audio/G1-L16/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "critic",
+      "type": "word",
+      "pos": "n.",
+      "zh": "批評者；評論家",
+      "colloc": "privacy critics（隱私權批評者）",
+      "ex": "Some critics worry that constant tracking could go too far.",
+      "exZh": "部分批評者擔心持續追蹤可能會做得太過頭。",
+      "audioW": "sail-listening/audio/G1-L16/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "strict",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴格的；嚴密的",
+      "colloc": "strict rules（嚴格規定）",
+      "ex": "The hospital follows strict rules to keep patient files private.",
+      "exZh": "這家醫院遵守嚴格規定，以確保病患檔案的隱私。",
+      "audioW": "sail-listening/audio/G1-L16/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "take effect",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "（法律或規定）生效；開始實施",
+      "colloc": "take effect next month（下個月生效）",
+      "ex": "The new campus safety guidelines will take effect this Friday.",
+      "exZh": "新的校園安全指引將於本週五正式生效。",
+      "audioW": "sail-listening/audio/G1-L16/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "from a distance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從遠處；遠距離地",
+      "colloc": "watch from a distance（從遠處觀察）",
+      "ex": "Guards can check the entrance gate safely from a distance.",
+      "exZh": "警衛可以從遠處安全地查看大門口的狀況。",
+      "audioW": "sail-listening/audio/G1-L16/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "in real time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "即時地；同步更新地",
+      "colloc": "update in real time（即時更新）",
+      "ex": "The bus app shows every vehicle moving across town in real time.",
+      "exZh": "公車應用程式會即時顯示市區每輛車的行駛位置。",
+      "audioW": "sail-listening/audio/G1-L16/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "step in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "介入；出面干預",
+      "colloc": "step in to help（出面幫忙）",
+      "ex": "Officers had to step in when the crowd grew too noisy.",
+      "exZh": "當人群變得太吵雜時，警員不得不出面介入處理。",
+      "audioW": "sail-listening/audio/G1-L16/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "within range",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在範圍之內",
+      "colloc": "come within range（進入範圍內）",
+      "ex": "Your phone buzzes as soon as a tagged item comes within range.",
+      "exZh": "只要貼有標籤的物品進入範圍內，你的手機就會震動。",
+      "audioW": "sail-listening/audio/G1-L16/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "put pressure on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……施加壓力",
+      "colloc": "put pressure on leaders（對領導者施壓）",
+      "ex": "News reports put pressure on officials to fix the broken alarms.",
+      "exZh": "新聞報導對官員施加壓力，促使他們修復故障的警報器。",
+      "audioW": "sail-listening/audio/G1-L16/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "keep track of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "追蹤；掌握……的動態",
+      "colloc": "keep track of time（掌握時間）",
+      "ex": "Parents use shared calendars to keep track of family schedules.",
+      "exZh": "父母使用共享行事曆來掌握全家人的行程安排。",
+      "audioW": "sail-listening/audio/G1-L16/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "on probation",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在緩刑期間；接受觀護中",
+      "colloc": "be placed on probation（被判處緩刑）",
+      "ex": "People on probation must follow every condition set by the judge.",
+      "exZh": "處於緩刑期間的人必須遵守法官訂下的每一項條件。",
+      "audioW": "sail-listening/audio/G1-L16/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "stay alert",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "保持警覺；提高警惕",
+      "colloc": "stay alert at night（夜間保持警覺）",
+      "ex": "Please stay alert and avoid wearing loud headphones near traffic.",
+      "exZh": "請保持警覺，在車流附近避免戴音量太大的耳機。",
+      "audioW": "sail-listening/audio/G1-L16/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "strike a balance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "取得平衡",
+      "colloc": "strike a balance between（在……之間取得平衡）",
+      "ex": "Lawmakers hope to strike a balance between safety and personal privacy.",
+      "exZh": "立法者希望在安全與個人隱私之間取得平衡。",
+      "audioW": "sail-listening/audio/G1-L16/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "raise concerns",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "引發擔憂；提出疑慮",
+      "colloc": "raise serious concerns（引發嚴重擔憂）",
+      "ex": "Collecting too much location data can raise concerns among users.",
+      "exZh": "蒐集過多定位資料可能會在使用者之間引發擔憂。",
+      "audioW": "sail-listening/audio/G1-L16/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "respond to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "回應；對……做出反應",
+      "colloc": "respond to an emergency（回應緊急狀況）",
+      "ex": "Local rescue teams can respond to an emergency within five minutes.",
+      "exZh": "當地救援團隊能在五分鐘內對緊急狀況做出反應。",
+      "audioW": "sail-listening/audio/G1-L16/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "respect one's privacy",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "尊重某人的隱私",
+      "colloc": "respect citizens' privacy（尊重市民隱私）",
+      "ex": "Tech companies must respect users' privacy when building tracking tools.",
+      "exZh": "科技公司在開發追蹤工具時，必須尊重使用者的隱私。",
+      "audioW": "sail-listening/audio/G1-L16/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "build trust",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "建立信任",
+      "colloc": "build public trust（建立公眾信任）",
+      "ex": "Clear privacy policies help new safety apps build public trust.",
+      "exZh": "清楚的隱私政策有助於新的安全應用程式建立公眾信任。",
+      "audioW": "sail-listening/audio/G1-L16/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "under review",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "正在檢討中；審核中",
+      "colloc": "be under review（正在審核中）",
+      "ex": "The city's privacy rules are currently under review by legal experts.",
+      "exZh": "該市的隱私規定目前正由法律專家進行檢討。",
+      "audioW": "sail-listening/audio/G1-L16/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L16/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "City officials plan to launch a new safety app for local residents tomorrow.",
+      "zh": "市政府官員計畫明天為當地居民推出一款新的安全應用程式。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c01.mp3",
+      "tokens": [
+        "City ",
+        {
+          "blank": "officials"
+        },
+        " plan to ",
+        {
+          "blank": "launch"
+        },
+        " a new ",
+        {
+          "blank": "safety"
+        },
+        " app for ",
+        {
+          "blank": "local"
+        },
+        " ",
+        {
+          "blank": "residents"
+        },
+        " tomorrow."
+      ],
+      "choices": [
+        "residents",
+        "local",
+        "officials",
+        "launch",
+        "safety",
+        "offices",
+        "presidents",
+        "safely",
+        "lunch"
+      ],
+      "phraseNote": "launch an app（推出應用程式）：常搭配 new / free 使用。",
+      "tip": "注意辨別 launch /lɔːntʃ/（推出）和 lunch /lʌntʃ/（午餐），母音長度與嘴型不同！"
+    },
+    {
+      "id": "c02",
+      "text": "The updated tracking system sends an instant alert whenever danger comes within range.",
+      "zh": "升級後的追蹤系統只要危險進入範圍內，就會發送即時警報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c02.mp3",
+      "tokens": [
+        "The updated ",
+        {
+          "blank": "tracking"
+        },
+        " ",
+        {
+          "blank": "system"
+        },
+        " sends an instant ",
+        {
+          "blank": "alert"
+        },
+        " whenever ",
+        {
+          "blank": "danger"
+        },
+        " comes within ",
+        {
+          "blank": "range"
+        },
+        "."
+      ],
+      "choices": [
+        "alarm",
+        "alert",
+        "stranger",
+        "tracking",
+        "system",
+        "trucking",
+        "danger",
+        "change",
+        "range"
+      ],
+      "phraseNote": "within range（在範圍之內）：表示目標已進入偵測距離。",
+      "tip": "注意 tracking（追蹤）與 trucking（卡車運輸）母音不同；range 與 change 僅差字首子音。"
+    },
+    {
+      "id": "c03",
+      "text": "Growing public pressure pushed lawmakers to pass a strict reform bill this spring.",
+      "zh": "日益增加的公眾壓力促使立法者在今年春天通過嚴格的改革法案。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c03.mp3",
+      "tokens": [
+        "Growing public ",
+        {
+          "blank": "pressure"
+        },
+        " ",
+        {
+          "blank": "pushed"
+        },
+        " lawmakers to pass a ",
+        {
+          "blank": "strict"
+        },
+        " ",
+        {
+          "blank": "reform"
+        },
+        " ",
+        {
+          "blank": "bill"
+        },
+        " this spring."
+      ],
+      "choices": [
+        "pushed",
+        "pulled",
+        "bill",
+        "strict",
+        "street",
+        "reform",
+        "pleasure",
+        "pressure",
+        "inform"
+      ],
+      "phraseNote": "public pressure（公眾壓力）與 strict reform（嚴格改革）是新聞聽力高頻搭配。",
+      "tip": "pressure（壓力）和 pleasure（樂趣）發音非常相近，一定要聽清楚 r 與 l 的差別！"
+    },
+    {
+      "id": "c04",
+      "text": "Police can monitor an offender on probation from a distance using digital tools.",
+      "zh": "警方可以利用數位工具，從遠處監控處於緩刑期間的違法者。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c04.mp3",
+      "tokens": [
+        "Police can ",
+        {
+          "blank": "monitor"
+        },
+        " an ",
+        {
+          "blank": "offender"
+        },
+        " on ",
+        {
+          "blank": "probation"
+        },
+        " from a ",
+        {
+          "blank": "distance"
+        },
+        " using ",
+        {
+          "blank": "digital"
+        },
+        " tools."
+      ],
+      "choices": [
+        "district",
+        "promotion",
+        "manager",
+        "offender",
+        "probation",
+        "distance",
+        "defender",
+        "digital",
+        "monitor"
+      ],
+      "phraseNote": "on probation（在緩刑期間）；from a distance（從遠處）。",
+      "tip": "offender（違法者）開頭是 /əˈfendər/，別和 defender（防衛者）混在一起。"
+    },
+    {
+      "id": "c05",
+      "text": "If you hear a sudden noise outside, step into a nearby store directly.",
+      "zh": "如果你聽見外面傳來突然的聲響，請直接走進附近的商店。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c05.mp3",
+      "tokens": [
+        "If you hear a ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "noise"
+        },
+        " outside, ",
+        {
+          "blank": "step"
+        },
+        " into a ",
+        {
+          "blank": "nearby"
+        },
+        " store ",
+        {
+          "blank": "directly"
+        },
+        "."
+      ],
+      "choices": [
+        "nearly",
+        "directly",
+        "voice",
+        "sudden",
+        "stop",
+        "certain",
+        "nearby",
+        "noise",
+        "step"
+      ],
+      "phraseNote": "nearby（附近的）形容地點；directly（直接地）修飾動作。",
+      "tip": "nearby（附近的）與 nearly（幾乎）前音節相同，要仔細聽後段的 -by 和 -ly！"
+    },
+    {
+      "id": "c06",
+      "text": "The new privacy rules will take effect after the city finishes its review.",
+      "zh": "在市政府完成檢討之後，新的隱私規定將會正式生效。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c06.mp3",
+      "tokens": [
+        "The new ",
+        {
+          "blank": "privacy"
+        },
+        " ",
+        {
+          "blank": "rules"
+        },
+        " will ",
+        {
+          "blank": "take"
+        },
+        " ",
+        {
+          "blank": "effect"
+        },
+        " after the city finishes its ",
+        {
+          "blank": "review"
+        },
+        "."
+      ],
+      "choices": [
+        "review",
+        "effect",
+        "take",
+        "private",
+        "rules",
+        "privacy",
+        "tools",
+        "affect",
+        "view"
+      ],
+      "phraseNote": "take effect（生效；開始實施）：固定搭配名詞 effect。",
+      "tip": "effect（名詞：效力）與 affect（動詞：影響）字首母音弱化時很像，要靠文法位置判斷。"
+    },
+    {
+      "id": "c07",
+      "text": "A small device connects the victim's phone directly to officers in real time.",
+      "zh": "一個小型裝置能將受害者的手機直接與警員即時連線。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c07.mp3",
+      "tokens": [
+        "A small ",
+        {
+          "blank": "device"
+        },
+        " ",
+        {
+          "blank": "connects"
+        },
+        " the victim's phone ",
+        {
+          "blank": "directly"
+        },
+        " to ",
+        {
+          "blank": "officers"
+        },
+        " in ",
+        {
+          "blank": "real"
+        },
+        " time."
+      ],
+      "choices": [
+        "directly",
+        "advice",
+        "collects",
+        "really",
+        "offices",
+        "device",
+        "officers",
+        "real",
+        "connects"
+      ],
+      "phraseNote": "in real time（即時地；同步更新地）。",
+      "tip": "device（裝置）與 advice（建議）、connects（連接）與 collects（收集）都是經典近音陷阱！"
+    },
+    {
+      "id": "c08",
+      "text": "Many citizens praised the rapid intervention that prevented a painful incident last night.",
+      "zh": "許多市民稱讚昨晚阻止了一場痛苦事件的迅速介入行動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c08.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "citizens"
+        },
+        " ",
+        {
+          "blank": "praised"
+        },
+        " the ",
+        {
+          "blank": "rapid"
+        },
+        " ",
+        {
+          "blank": "intervention"
+        },
+        " that prevented a ",
+        {
+          "blank": "painful"
+        },
+        " incident last night."
+      ],
+      "choices": [
+        "invention",
+        "intervention",
+        "rabbit",
+        "citizens",
+        "praised",
+        "careful",
+        "painful",
+        "raised",
+        "rapid"
+      ],
+      "phraseNote": "rapid intervention（迅速介入）：形容警方或救援人員即時出面處理。",
+      "tip": "praised 結尾的 -ed 發 /d/，常與後面的 the 連音；也別把 rapid 聽成 rabbit！"
+    },
+    {
+      "id": "c09",
+      "text": "Lawmakers want to strike a balance between personal safety and strict privacy protection.",
+      "zh": "立法者希望在人身安全與嚴格的隱私保護之間取得平衡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c09.mp3",
+      "tokens": [
+        "Lawmakers want to ",
+        {
+          "blank": "strike"
+        },
+        " a ",
+        {
+          "blank": "balance"
+        },
+        " between ",
+        {
+          "blank": "personal"
+        },
+        " ",
+        {
+          "blank": "safety"
+        },
+        " and strict privacy ",
+        {
+          "blank": "protection"
+        },
+        "."
+      ],
+      "choices": [
+        "strict",
+        "production",
+        "personal",
+        "person",
+        "protection",
+        "balance",
+        "strike",
+        "safety",
+        "talent"
+      ],
+      "phraseNote": "strike a balance between A and B（在 A 與 B 之間取得平衡）。",
+      "tip": "protection（保護）和 production（生產）尾音相同，要鎖定中間的 -tect- 與 -duct-。"
+    },
+    {
+      "id": "c10",
+      "text": "Some critics raised concerns that constant location tracking could hurt ordinary residents.",
+      "zh": "部分批評者提出疑慮，認為持續的位置追蹤可能會傷害普通居民。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c10.mp3",
+      "tokens": [
+        "Some ",
+        {
+          "blank": "critics"
+        },
+        " ",
+        {
+          "blank": "raised"
+        },
+        " ",
+        {
+          "blank": "concerns"
+        },
+        " that constant ",
+        {
+          "blank": "location"
+        },
+        " tracking could hurt ",
+        {
+          "blank": "ordinary"
+        },
+        " residents."
+      ],
+      "choices": [
+        "praised",
+        "location",
+        "vacation",
+        "critics",
+        "orderly",
+        "concerns",
+        "raised",
+        "confirms",
+        "ordinary"
+      ],
+      "phraseNote": "raise concerns（引發擔憂；提出疑慮）。",
+      "tip": "location（位置）與 vacation（假期）押韻，開頭 lo- 要聽清楚！"
+    },
+    {
+      "id": "c11",
+      "text": "Whenever the tagged band enters a five-hundred-meter radius, the phone sends an alert.",
+      "zh": "每當配戴標籤的手環進入五百公尺半徑內，手機就會發送警報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c11.mp3",
+      "tokens": [
+        "Whenever the tagged ",
+        {
+          "blank": "band"
+        },
+        " ",
+        {
+          "blank": "enters"
+        },
+        " a five-hundred-meter ",
+        {
+          "blank": "radius"
+        },
+        ", the ",
+        {
+          "blank": "phone"
+        },
+        " sends an ",
+        {
+          "blank": "alert"
+        },
+        "."
+      ],
+      "choices": [
+        "phone",
+        "enters",
+        "centers",
+        "band",
+        "radius",
+        "radio",
+        "hand",
+        "alarm",
+        "alert"
+      ],
+      "phraseNote": "within / enter a ... radius（進入……半徑範圍內）。",
+      "tip": "radius（半徑）和 radio（收音機）前兩個音節幾乎一樣，要特別聽字尾的 -us！"
+    },
+    {
+      "id": "c12",
+      "text": "Officers had to step in immediately and arrest the stranger near the station.",
+      "zh": "警員不得不立即出面介入，並在車站附近逮捕那名陌生人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c12.mp3",
+      "tokens": [
+        "Officers had to ",
+        {
+          "blank": "step"
+        },
+        " in ",
+        {
+          "blank": "immediately"
+        },
+        " and ",
+        {
+          "blank": "arrest"
+        },
+        " the ",
+        {
+          "blank": "stranger"
+        },
+        " near the ",
+        {
+          "blank": "station"
+        },
+        "."
+      ],
+      "choices": [
+        "stop",
+        "nation",
+        "step",
+        "stranger",
+        "station",
+        "immediately",
+        "rest",
+        "stronger",
+        "arrest"
+      ],
+      "phraseNote": "step in（介入；出面干預）。",
+      "tip": "arrest 的重音在第二音節 /əˈrest/，唸快時開頭的 a- 很輕，別聽成 rest！"
+    },
+    {
+      "id": "c13",
+      "text": "She felt scared at first, but speaking with the helpful officer calmed her afterward.",
+      "zh": "她起初感到很害怕，但事後和熱心的警員交談讓她平靜下來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c13.mp3",
+      "tokens": [
+        "She felt ",
+        {
+          "blank": "scared"
+        },
+        " at ",
+        {
+          "blank": "first"
+        },
+        ", but speaking with the ",
+        {
+          "blank": "helpful"
+        },
+        " ",
+        {
+          "blank": "officer"
+        },
+        " calmed her ",
+        {
+          "blank": "afterward"
+        },
+        "."
+      ],
+      "choices": [
+        "scared",
+        "forward",
+        "helpful",
+        "hopeful",
+        "afterward",
+        "officer",
+        "fast",
+        "first",
+        "shared"
+      ],
+      "phraseNote": "afterward（之後；後來）：常用於句尾補充後續發展。",
+      "tip": "scared（害怕的）與 shared（分享的）僅差一音，留意 /sk/ 子音群！"
+    },
+    {
+      "id": "c14",
+      "text": "To build trust, the agency must respect users' privacy and protect digital records.",
+      "zh": "為了建立信任，該機構必須尊重使用者的隱私並保護數位紀錄。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c14.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "build"
+        },
+        " ",
+        {
+          "blank": "trust"
+        },
+        ", the agency must ",
+        {
+          "blank": "respect"
+        },
+        " users' privacy and ",
+        {
+          "blank": "protect"
+        },
+        " digital ",
+        {
+          "blank": "records"
+        },
+        "."
+      ],
+      "choices": [
+        "reports",
+        "built",
+        "build",
+        "records",
+        "truth",
+        "expect",
+        "trust",
+        "respect",
+        "protect"
+      ],
+      "phraseNote": "build trust（建立信任）；respect one's privacy（尊重某人的隱私）。",
+      "tip": "trust（信任）與 truth（真相）尾音分別是 /st/ 和 /θ/，留意氣音差別。"
+    },
+    {
+      "id": "c15",
+      "text": "Please stay alert on your walk home and avoid wearing loud headphones at night.",
+      "zh": "走路回家時請保持警覺，並且在夜間避免戴音量太大的耳機。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c15.mp3",
+      "tokens": [
+        "Please ",
+        {
+          "blank": "stay"
+        },
+        " ",
+        {
+          "blank": "alert"
+        },
+        " on your ",
+        {
+          "blank": "walk"
+        },
+        " home and ",
+        {
+          "blank": "avoid"
+        },
+        " wearing ",
+        {
+          "blank": "loud"
+        },
+        " headphones at night."
+      ],
+      "choices": [
+        "avoid",
+        "work",
+        "stay",
+        "alert",
+        "walk",
+        "cloud",
+        "award",
+        "loud",
+        "alive"
+      ],
+      "phraseNote": "stay alert（保持警覺）：日常生活中極實用的提醒語。",
+      "tip": "walk（走路）與 work（工作）是台灣學生最常混淆的母音組，留意 /ɔː/ 與 /ɜːr/！"
+    },
+    {
+      "id": "c16",
+      "text": "The rescue team promised to respond to any emergency call within three minutes.",
+      "zh": "救援團隊承諾會在三分鐘內回應任何緊急求救電話。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c16.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "rescue"
+        },
+        " team ",
+        {
+          "blank": "promised"
+        },
+        " to ",
+        {
+          "blank": "respond"
+        },
+        " to any ",
+        {
+          "blank": "emergency"
+        },
+        " call ",
+        {
+          "blank": "within"
+        },
+        " three minutes."
+      ],
+      "choices": [
+        "without",
+        "rescue",
+        "emergency",
+        "promised",
+        "respect",
+        "within",
+        "energy",
+        "respond",
+        "request"
+      ],
+      "phraseNote": "respond to（回應；對……做出反應）。",
+      "tip": "within（在……之內）與 without（沒有）意思完全相反，漏聽後半音節就會整句誤判！"
+    },
+    {
+      "id": "c17",
+      "text": "Parents often use family map apps to keep track of their kids after school.",
+      "zh": "父母常使用家庭地圖應用程式，在放學後掌握孩子的行蹤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c17.mp3",
+      "tokens": [
+        "Parents often use ",
+        {
+          "blank": "family"
+        },
+        " map ",
+        {
+          "blank": "apps"
+        },
+        " to ",
+        {
+          "blank": "keep"
+        },
+        " ",
+        {
+          "blank": "track"
+        },
+        " of their kids after ",
+        {
+          "blank": "school"
+        },
+        "."
+      ],
+      "choices": [
+        "maps",
+        "family",
+        "cool",
+        "school",
+        "apps",
+        "keep",
+        "sleep",
+        "track",
+        "trick"
+      ],
+      "phraseNote": "keep track of（追蹤；掌握……的動態）。",
+      "tip": "注意連音 keep track of：k 和 o 唸起來相當滑順，別把 track 聽成 trick。"
+    },
+    {
+      "id": "c18",
+      "text": "That scary stalking case is still under review by a team of legal experts.",
+      "zh": "那起可怕的跟蹤騷擾案件目前仍由一群法律專家進行檢討。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c18.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "scary"
+        },
+        " ",
+        {
+          "blank": "stalking"
+        },
+        " case is ",
+        {
+          "blank": "still"
+        },
+        " under ",
+        {
+          "blank": "review"
+        },
+        " by a team of legal ",
+        {
+          "blank": "experts"
+        },
+        "."
+      ],
+      "choices": [
+        "talking",
+        "steal",
+        "expects",
+        "still",
+        "scary",
+        "review",
+        "view",
+        "experts",
+        "stalking"
+      ],
+      "phraseNote": "under review（正在檢討中；審核中）。",
+      "tip": "stalking（跟蹤）比 talking（說話）多了一個開頭的 /s/，一定要專心聽！"
+    },
+    {
+      "id": "c19",
+      "text": "The frightened cat crawled beneath the warm sheet until the loud thunder stopped.",
+      "zh": "受驚嚇的貓咪鑽進溫暖的床單底下，直到巨大的雷聲停止。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/c19.mp3",
+      "tokens": [
+        "The frightened cat ",
+        {
+          "blank": "crawled"
+        },
+        " ",
+        {
+          "blank": "beneath"
+        },
+        " the ",
+        {
+          "blank": "warm"
+        },
+        " ",
+        {
+          "blank": "sheet"
+        },
+        " until the loud ",
+        {
+          "blank": "thunder"
+        },
+        " stopped."
+      ],
+      "choices": [
+        "seat",
+        "under",
+        "called",
+        "beneath",
+        "thunder",
+        "behind",
+        "warm",
+        "sheet",
+        "crawled"
+      ],
+      "phraseNote": "beneath（在……之下）：語氣比 under 略微正式或具畫面感。",
+      "tip": "sheet（床單，/ʃiːt/）和 seat（座位，/siːt/）字首捲舌與否決定意思！"
+    },
+    {
+      "id": "c20",
+      "text": "Early warnings give ordinary people enough time to spot and avoid potential threats.",
+      "zh": "提前預警能讓普通民眾有足夠時間察覺並避開潛在威脅。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Early"
+        },
+        " warnings give ",
+        {
+          "blank": "ordinary"
+        },
+        " people ",
+        {
+          "blank": "enough"
+        },
+        " time to ",
+        {
+          "blank": "spot"
+        },
+        " and avoid ",
+        {
+          "blank": "potential"
+        },
+        " threats."
+      ],
+      "choices": [
+        "orderly",
+        "patient",
+        "potential",
+        "enough",
+        "stop",
+        "Easily",
+        "Early",
+        "spot",
+        "ordinary"
+      ],
+      "phraseNote": "potential threats（潛在威脅）：安全與新聞議題必考搭配。",
+      "tip": "spot（察覺；發現）和 stop（停止）母音相同、子音順序相反，聽音時要特別留心。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "strike a balance",
+      "sentence": "The tracking app definitely improves safety, yet lawmakers still need to strike a balance with personal privacy.",
+      "sentenceZh": "這款追蹤應用程式確實提升了安全性，但立法者仍需要在個人隱私之間取得平衡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m01.mp3",
+      "prompt": "聽完這句話，說話者對這款追蹤應用程式的整體立場是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "肯定它能提升安全，但認為仍須兼顧個人隱私保護"
+        },
+        {
+          "key": "B",
+          "text": "認為隱私爭議過於嚴重，應該立即停止開發這項工具"
+        },
+        {
+          "key": "C",
+          "text": "覺得目前的安全功能還不夠強，應該擴大監控的對象"
+        },
+        {
+          "key": "D",
+          "text": "主張讓民眾自行決定是否遵守隱私規範，無須立法介入"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "先用 definitely improves 肯定安全效益，再用 yet 轉折強調 strike a balance（取得平衡），屬於兼顧兩面的審慎立場。",
+      "phraseNote": "strike a balance（取得平衡）",
+      "tip": "聽到 yet / but 等轉折詞時，後面的觀點往往才是說話者真正想強調的重點！"
+    },
+    {
+      "id": "m02",
+      "targetWord": "put pressure on",
+      "sentence": "After several frightening incidents, angry residents put pressure on city officials to pass stronger safety reforms.",
+      "sentenceZh": "在幾起令人恐懼的事件後，憤怒的居民對市政府官員施壓，要求通過更強有力的安全改革。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m02.mp3",
+      "prompt": "居民採取這項行動的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "希望市政府縮減監視設備的預算，減少對日常生活的干擾"
+        },
+        {
+          "key": "B",
+          "text": "請求官員舉辦社區說明會，向大眾澄清近期的安全謠言"
+        },
+        {
+          "key": "C",
+          "text": "督促官員盡快推動更嚴格的安全改革，回應接連發生的事件"
+        },
+        {
+          "key": "D",
+          "text": "建議把安全防護的責任交由民間業者管理，以減輕公部門負擔"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "angry residents put pressure on officials to pass stronger reforms，明確表達居民要求推動更嚴格改革的訴求。",
+      "phraseNote": "put pressure on sb to V（對某人施壓以促使其……）",
+      "tip": "pressure（壓力）搭配 to pass（通過法案），就能馬上聽懂行動目的。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "take effect",
+      "sentence": "Even though the safety bill was signed today, the stricter tracking rules will not take effect until next month.",
+      "sentenceZh": "即使安全法案今天已經簽署，但更嚴格的追蹤規定要到下個月才會生效。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m03.mp3",
+      "prompt": "關於這些更嚴格的追蹤規定，聽完後可以確定什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "由於法案尚未完成簽署，所有規定都暫時無限期延後"
+        },
+        {
+          "key": "B",
+          "text": "法案雖已簽署，但新規定必須等到下個月才開始正式實施"
+        },
+        {
+          "key": "C",
+          "text": "新規定從今天起就會全面上路，下個月再進行首次檢討"
+        },
+        {
+          "key": "D",
+          "text": "只有在特定社區內，這項規定才會提前於本月試辦推行"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "will not take effect until next month（直到下個月才生效）是時間點考題的典型句型。",
+      "phraseNote": "not ... until ...（直到……才……）；take effect（生效）",
+      "tip": "聽到 not ... until 要特別注意，事件是到後面的時間點才真正開始！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "within range",
+      "sentence": "The watch stayed quiet all morning because no restricted device ever came within range.",
+      "sentenceZh": "這支手錶整個早上都很安靜，因為完全沒有受管制裝置進入偵測範圍內。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m04.mp3",
+      "prompt": "這支手錶整個早上都沒有發出聲響的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "手錶的電池電量不足，導致警報功能在上午暫時失效"
+        },
+        {
+          "key": "B",
+          "text": "使用者為了避免吵到旁人，主動把警報提示調成靜音模式"
+        },
+        {
+          "key": "C",
+          "text": "系統正在進行例行更新，因此上午暫停接收任何外部訊號"
+        },
+        {
+          "key": "D",
+          "text": "沒有任何受管制的裝置靠近到足以觸發警報的距離範圍內"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "because no restricted device ever came within range 直接說明沒有警報是因為安全無虞、未進入範圍。",
+      "phraseNote": "come within range（進入範圍之內）",
+      "tip": "聽清否定詞 no，千萬別把「沒有裝置進入範圍」誤聽成「裝置故障」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "raise concerns",
+      "sentence": "While many parents welcome the tracking bracelet, legal experts have raised concerns about how long the data is stored.",
+      "sentenceZh": "雖然許多家長歡迎這款追蹤手環，但法律專家對資料會被保存多久提出了疑慮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m05.mp3",
+      "prompt": "法律專家對這款追蹤手環最擔心的是哪一點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心手環的售價過高，一般家庭可能難以長期負擔"
+        },
+        {
+          "key": "B",
+          "text": "擔憂系統保存個人定位資料的時間長度缺乏妥善規範"
+        },
+        {
+          "key": "C",
+          "text": "擔心家長過度依賴科技，忽略平時對孩子的安全教育"
+        },
+        {
+          "key": "D",
+          "text": "擔憂手環的訊號容易中斷，緊急時刻無法即時通知警方"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "raised concerns about how long the data is stored 精準點出「資料保存期限」的隱私顧慮。",
+      "phraseNote": "raise concerns about ...（對……提出疑慮）",
+      "tip": "遇到 while 引導的讓步子句，前後立場通常相反：家長歡迎 vs 專家擔憂。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "in real time",
+      "sentence": "Instead of waiting for a slow text message, the new app lets users view an offender's location in real time.",
+      "sentenceZh": "新應用程式不再讓使用者苦等緩慢的簡訊，而是能即時查看違法者的位置。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m06.mp3",
+      "prompt": "與過去的做法相比，這款新應用程式最大的優勢是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能即時掌握位置動態，不必再被動等待延遲的簡訊通知"
+        },
+        {
+          "key": "B",
+          "text": "改成以語音通話取代文字簡訊，讓長輩也能輕鬆操作"
+        },
+        {
+          "key": "C",
+          "text": "自動封鎖所有陌生人的簡訊，避免使用者受到訊息騷擾"
+        },
+        {
+          "key": "D",
+          "text": "只在緊急狀況下才開啟定位功能，大幅節省手機的耗電量"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Instead of waiting for a slow text（不再等待慢吞吞的簡訊），改為 view ... in real time（即時查看）。",
+      "phraseNote": "instead of（而不是……）；in real time（即時地）",
+      "tip": "Instead of 後面講的是舊缺點，逗號後面才是新優勢，抓住對比結構最穩！"
+    },
+    {
+      "id": "m07",
+      "targetWord": "from a distance",
+      "sentence": "Thanks to the digital alert system, police can monitor risky situations from a distance and step in before anyone gets hurt.",
+      "sentenceZh": "多虧了數位警報系統，警方能從遠處監控高風險狀況，並在有人受傷前出面介入。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m07.mp3",
+      "prompt": "說話者認為這套數位警報系統對警方有什麼幫助？",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以大幅減少巡邏人力，讓警員不必再前往社區值勤"
+        },
+        {
+          "key": "B",
+          "text": "能在事件結束後自動整理筆錄，縮短後續的辦案流程"
+        },
+        {
+          "key": "C",
+          "text": "讓報案人自行聯繫附近鄰居，先在遠處協助穩定現場"
+        },
+        {
+          "key": "D",
+          "text": "讓警方能遠距掌握風險，並及早介入以避免人員受傷"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Thanks to 帶出正面肯定，monitor ... from a distance and step in before anyone gets hurt 說明能提前預防傷害。",
+      "phraseNote": "from a distance（從遠處）；step in（出面介入）",
+      "tip": "聽到 Thanks to ... 就代表說話者抱持肯定與感謝的正面態度。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "on probation",
+      "sentence": "The judge warned that any offender who removes the ankle device while on probation will face an immediate arrest.",
+      "sentenceZh": "法官警告，任何在緩刑期間拆下電子腳鐐裝置的違法者，都將面臨立即逮捕。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m08.mp3",
+      "prompt": "法官這番話傳達出什麼樣的立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "如果配戴裝置造成身體不適，可以向法院申請暫時取下"
+        },
+        {
+          "key": "B",
+          "text": "只要在緩刑期間表現良好，就能提早解除電子監控的規定"
+        },
+        {
+          "key": "C",
+          "text": "對破壞監控裝置採取零容忍態度，違規就會立刻遭到逮捕"
+        },
+        {
+          "key": "D",
+          "text": "建議警方先以口頭勸導為主，若屢次再犯才採取拘捕行動"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "warned（警告）搭配 immediate arrest（立即逮捕），顯示法官態度極為強硬、毫不寬貸。",
+      "phraseNote": "while on probation（在緩刑期間）；face an arrest（面臨逮捕）",
+      "tip": "聽到 warned 與 immediate，立刻鎖定「嚴厲警告、絕不寬貸」的選項。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "stay alert",
+      "sentence": "Even with a helpful safety app on your phone, you should still stay alert when walking down a dark street alone.",
+      "sentenceZh": "就算手機裡裝了實用的安全應用程式，獨自走在昏暗街道時你仍應該保持警覺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m09.mp3",
+      "prompt": "說話者想提醒聽眾什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不能因為裝了安全工具就掉以輕心，獨行時仍要提高警覺"
+        },
+        {
+          "key": "B",
+          "text": "這款安全應用程式在昏暗街道收訊不佳，夜晚不建議使用"
+        },
+        {
+          "key": "C",
+          "text": "只要手機隨身帶著並開啟定位，晚上獨自出門就完全安全"
+        },
+        {
+          "key": "D",
+          "text": "夜間外出時最好不要一直低頭看手機，以免錯過公車班次"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Even with ... you should still stay alert 提醒科技只是輔助，自身警覺心依然不可或缺。",
+      "phraseNote": "stay alert（保持警覺）",
+      "tip": "Even with（即使有……）加上 still（仍然），是考「不可過度依賴」的高頻句型。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "under review",
+      "sentence": "Several privacy policies are still under review, so the agency has not shared the final version with the public yet.",
+      "sentenceZh": "有幾項隱私政策仍在檢討中，因此該機構目前尚未向大眾公布最終版本。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m10.mp3",
+      "prompt": "為什麼大眾目前還看不到最終版本的隱私政策？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為新政策遭到多數民眾反對，機構決定暫時撤回整份草案"
+        },
+        {
+          "key": "B",
+          "text": "因為最終版本只提供給政府內部官員查閱，不對外公開"
+        },
+        {
+          "key": "C",
+          "text": "因為網站系統剛完成升級，尚未將檔案上傳至公開頁面"
+        },
+        {
+          "key": "D",
+          "text": "因為部分條文還在審核檢討階段，最終內容尚未完全定案"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "still under review（仍在審核檢討中）直接解釋了尚未公布最終版本的原因。",
+      "phraseNote": "under review（正在檢討／審核中）",
+      "tip": "注意 not ... yet（尚未……），代表事情還在進行中，不是取消或永遠不公開。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "rapid",
+      "sentence": "Neighbors were relieved by the officers' rapid response, which ended the disturbance in less than five minutes.",
+      "sentenceZh": "鄰居們對警員的迅速回應感到安心，這場騷動在不到五分鐘內就平息了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m11.mp3",
+      "prompt": "鄰居們對警方這次的處理表現有什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得警方雖然很快就到場，但現場處理的時間拖得太長"
+        },
+        {
+          "key": "B",
+          "text": "因警方反應迅速並很快平息騷動，而感到放心與寬慰"
+        },
+        {
+          "key": "C",
+          "text": "埋怨警車鳴笛聲太大，反而讓整條街的住戶更加緊張"
+        },
+        {
+          "key": "D",
+          "text": "認為社區內的小爭執原本就能自行化解，不必勞動警方"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "were relieved（感到鬆一口氣／安心）搭配 rapid response（迅速回應），明確表達高度肯定與安心。",
+      "phraseNote": "be relieved by ...（因……而感到安心）",
+      "tip": "relieved（寬慰的）常和 believed（相信的）混聽，要從前後文「五分鐘平息」確認情緒！"
+    },
+    {
+      "id": "m12",
+      "targetWord": "build trust",
+      "sentence": "If the city explains clearly how digital records are protected, it will be much easier to build trust among citizens.",
+      "sentenceZh": "如果市政府清楚說明數位紀錄如何受到保護，在市民之間建立信任就會容易得多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m12.mp3",
+      "prompt": "根據說話者的看法，市政府該怎麼做才能贏得市民信任？",
+      "options": [
+        {
+          "key": "A",
+          "text": "全面刪除所有數位檔案，改回傳統紙本方式保存民眾資料"
+        },
+        {
+          "key": "B",
+          "text": "邀請知名科技公司代言，藉此宣傳新安全系統的先進功能"
+        },
+        {
+          "key": "C",
+          "text": "公開且清楚地說明保護數位紀錄的具體做法，讓市民放心"
+        },
+        {
+          "key": "D",
+          "text": "限制新聞媒體報導隱私爭議，避免引發市民不必要的恐慌"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "explains clearly how digital records are protected 是條件，結果是 easier to build trust（更容易建立信任）。",
+      "phraseNote": "build trust among ...（在……之間建立信任）",
+      "tip": "If 條件子句講的是「解決方法」，主句講的是「達成的好處」，拆開聽最清楚！"
+    },
+    {
+      "id": "m13",
+      "targetWord": "critic",
+      "sentence": "Critics argue that labeling every minor mistake as a serious threat could make ordinary people feel watched all the time.",
+      "sentenceZh": "批評者主張，把每個小錯誤都貼上嚴重威脅的標籤，可能會讓普通民眾覺得無時無刻被監視。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m13.mp3",
+      "prompt": "批評者反對這項做法的主要理由是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為系統無法正確辨識真正的重大威脅，容易錯放違法者"
+        },
+        {
+          "key": "B",
+          "text": "認為維護全天候監控系統的費用太高，會排擠其他福利預算"
+        },
+        {
+          "key": "C",
+          "text": "認為大多數民眾根本不了解這套系統的運作方式與收費標準"
+        },
+        {
+          "key": "D",
+          "text": "擔心標準過於寬鬆浮濫，反而讓一般市民陷入隨時被監控的壓力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Critics argue that ... make ordinary people feel watched all the time，明確指出過度監控的隱憂。",
+      "phraseNote": "feel watched all the time（覺得無時無刻被監視）",
+      "tip": "聽到 Critics argue that 就知道接下來會講「反對派的憂慮或質疑」。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "afterward",
+      "sentence": "He stayed calm while reporting the strange follower, though he admitted afterward that his hands were shaking.",
+      "sentenceZh": "他在通報那名奇怪的尾隨者時保持冷靜，不過他事後坦言當時雙手一直在發抖。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m14.mp3",
+      "prompt": "關於這位報案者的反應，聽完這句話能推斷出什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他當下努力維持鎮定完成報案，但內心其實非常緊張害怕"
+        },
+        {
+          "key": "B",
+          "text": "他因為太過驚慌失措，直到警方抵達後才勉強說出經過"
+        },
+        {
+          "key": "C",
+          "text": "他對這種突發狀況早已習以為常，從頭到尾都毫不畏懼"
+        },
+        {
+          "key": "D",
+          "text": "他事後覺得自己小題大做，對打電話報警感到相當不好意思"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "stayed calm（保持冷靜）與 though ... hands were shaking（不過事後坦言手在發抖）呈現外冷內驚的對比。",
+      "phraseNote": "admit afterward（事後坦言）",
+      "tip": "though（雖然／不過）後面的細節常常藏著人物的「真實內心感受」！"
+    },
+    {
+      "id": "m15",
+      "targetWord": "strict",
+      "sentence": "Only trained officers with special clearance are allowed to check the tracking logs under our strict privacy policy.",
+      "sentenceZh": "在我們嚴格的隱私政策下，只有受過訓練且具備特殊權限的警員才能查閱追蹤紀錄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m15.mp3",
+      "prompt": "說話者強調這項規定的主要用意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提醒新進警員盡快報名系統操作課程，才能調閱相關檔案"
+        },
+        {
+          "key": "B",
+          "text": "抱怨調閱紀錄的申請流程過於繁瑣，常耽誤第一線的救援"
+        },
+        {
+          "key": "C",
+          "text": "說明追蹤紀錄受到嚴格權限控管，並非任何人都能隨意查看"
+        },
+        {
+          "key": "D",
+          "text": "建議民眾定期向警局申請查閱紀錄，確認個人資料沒有外洩"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Only trained officers with special clearance（僅限受訓且具特殊權限的警員）強調資料存取管控極為嚴密。",
+      "phraseNote": "under a strict policy（在嚴格政策規範下）",
+      "tip": "句首的 Only 帶有強烈限定語氣，選項中要找「嚴格限制、僅限特定人員」的敘述。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "praise",
+      "sentence": "Most community leaders praised the free workshop for teaching teenagers how to spot stalking behavior early.",
+      "sentenceZh": "多數社區領袖稱讚這場免費工作坊，因為它教導青少年如何及早辨識跟蹤騷擾行為。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m16.mp3",
+      "prompt": "社區領袖為什麼肯定這場免費工作坊？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為活動吸引大量家庭參與，成功活絡了社區中心的氣氛"
+        },
+        {
+          "key": "B",
+          "text": "因為它能幫助青少年及早察覺跟蹤騷擾的警訊，提升警覺"
+        },
+        {
+          "key": "C",
+          "text": "因為工作坊贈送每位參加者免費的安全手環與定位設備"
+        },
+        {
+          "key": "D",
+          "text": "因為課程特別邀請法律學者，協助修訂校園內的紀律規定"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "praised ... for teaching teenagers how to spot stalking behavior early 直接點出肯定原因。",
+      "phraseNote": "praise A for B（因 B 而稱讚 A）",
+      "tip": "聽到 praise ... for + V-ing 時，for 後面緊接著的就是被稱讚的具體原因！"
+    },
+    {
+      "id": "m17",
+      "targetWord": "keep track of",
+      "sentence": "Mia turned on location sharing just for her evening train ride so her parents could keep track of her trip.",
+      "sentenceZh": "Mia 只在晚上搭火車這段路程開啟位置分享，好讓父母掌握她的行程動態。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m17.mp3",
+      "prompt": "Mia 開啟位置分享的做法有什麼特點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她為了讓父母徹底放心，決定全天候二十四小時都開著定位"
+        },
+        {
+          "key": "B",
+          "text": "她在父母的強烈要求下，才不情願地安裝了追蹤應用程式"
+        },
+        {
+          "key": "C",
+          "text": "她只在夜間搭車期間暫時開啟定位，兼顧安全與平時的隱私"
+        },
+        {
+          "key": "D",
+          "text": "她忘了在下車後關閉位置分享，導致手機電量很快耗盡"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "just for her evening train ride（只限晚間搭火車這段期間）代表是「有時間限定的分享」，不是全天候開啟。",
+      "phraseNote": "keep track of one's trip（掌握某人的行程）",
+      "tip": "留意副詞 just（只、僅僅），在聽力選擇題裡常常是排除「全天候」陷阱的關鍵！"
+    },
+    {
+      "id": "m18",
+      "targetWord": "painful",
+      "sentence": "Reforming the old law took years of hard work, largely because survivors bravely spoke up about their painful stories.",
+      "sentenceZh": "改革這項舊法耗費了數年努力，很大程度上是因為倖存者勇敢說出他們痛苦的經歷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m18.mp3",
+      "prompt": "根據這句話，促成舊法改革最重要的推動力之一是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "政府官員主動檢視過往判例，並迅速提出完整的修法草案"
+        },
+        {
+          "key": "B",
+          "text": "科技業者開發出更精準的定位工具，讓修法變得更容易執行"
+        },
+        {
+          "key": "C",
+          "text": "國際媒體持續報導相關新聞，迫使法院改變原本的審理標準"
+        },
+        {
+          "key": "D",
+          "text": "倖存者勇敢挺身分享自身痛苦經歷，長期累積出改革的力量"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "largely because survivors bravely spoke up about their painful stories 點出倖存者勇敢發聲是修法關鍵。",
+      "phraseNote": "speak up about ...（勇敢為……發聲）",
+      "tip": "largely because（很大程度上是因為）後面就是最核心的原因！"
+    },
+    {
+      "id": "m19",
+      "targetWord": "respond to",
+      "sentence": "The mayor admitted that the old alert line was too slow to respond to urgent calls during busy weekend nights.",
+      "sentenceZh": "市長坦言，舊的警報專線在繁忙的週末夜晚回應緊急電話的速度太慢了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/m19.mp3",
+      "prompt": "市長對舊警報專線的態度是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "坦承舊專線在週末尖峰時段反應過慢，確實有待改進"
+        },
+        {
+          "key": "B",
+          "text": "替舊專線辯護，強調週末夜晚的報案量原本就遠超負荷"
+        },
+        {
+          "key": "C",
+          "text": "認為只要在週末加派接線人員，就不必花錢建置新系統"
+        },
+        {
+          "key": "D",
+          "text": "指出多數週末來電並非真正的緊急狀況，造成線路壅塞"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "The mayor admitted that ... was too slow（市長坦言速度太慢），顯示其正面承認系統缺陷。",
+      "phraseNote": "respond to urgent calls（回應緊急來電）",
+      "tip": "聽到 admitted（承認、坦言），通常代表說話者承認某個缺點或失誤。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "respect one's privacy",
+      "sentence": "A smart safety tool should protect residents from danger while still respecting their privacy in everyday life.",
+      "sentenceZh": "一款聰明的安全工具應該在保護居民遠離危險的同時，依然尊重他們日常生活中的隱私。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/m20.mp3",
+      "prompt": "說話者認為理想的安全工具應該具備什麼條件？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了徹底杜絕任何潛在危險，居民在日常生活中應配合公開行蹤"
+        },
+        {
+          "key": "B",
+          "text": "既能有效保護居民免於危險，又能尊重日常生活的個人隱私"
+        },
+        {
+          "key": "C",
+          "text": "應以保護個人隱私為最高原則，即使犧牲部分預警速度也沒關係"
+        },
+        {
+          "key": "D",
+          "text": "只在居民主動撥打求救電話時才啟動，平常完全不需任何功能"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "protect residents from danger while still respecting their privacy 明確指出安全與隱私兩者並重。",
+      "phraseNote": "while still + V-ing（在同時依然……）",
+      "tip": "while still 在這裡表示「同時兼顧」，不是轉折否定，聽清楚就能輕鬆選出正解！"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "When does the city's new anti-stalking safety app officially launch?",
+      "stemZh": "市政府的新款防跟蹤安全應用程式什麼時候正式推出？",
+      "stemAudio": "sail-listening/audio/G1-L16/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We usually eat lunch around twelve fifteen.",
+          "zh": "我們通常在十二點十五分左右吃午餐。",
+          "audio": "sail-listening/audio/G1-L16/r01_a.mp3",
+          "trap": "近音陷阱：把 launch（推出）誤聽成 lunch（午餐）！"
+        },
+        {
+          "key": "B",
+          "text": "Officials announced it will be ready for download next Monday.",
+          "zh": "官員宣布下週一就會開放下載。",
+          "audio": "sail-listening/audio/G1-L16/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the new city library has a quiet reading room.",
+          "zh": "是的，新市立圖書館有一間安靜的閱覽室。",
+          "audio": "sail-listening/audio/G1-L16/r01_c.mp3",
+          "trap": "When 問句不能答 Yes，且文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I prefer taking the morning train into the city.",
+          "zh": "我比較喜歡搭早班火車進城。",
+          "audio": "sail-listening/audio/G1-L16/r01_d.mp3",
+          "trap": "同字陷阱：只抓到 city 就離題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "When does ... officially launch ↔ it will be ready for download next Monday",
+      "explanation": "題目問新 App 何時推出（When ... launch），(B) 明確回答下週一開放下載，最直接自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Should I share my live location with you while I walk back from cram school?",
+      "stemZh": "我從補習班走回家時，要把即時位置分享給你嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my summer vacation starts at the end of June.",
+          "zh": "不，我的暑假六月底才開始。",
+          "audio": "sail-listening/audio/G1-L16/r02_a.mp3",
+          "trap": "近音陷阱：把 location（位置）混成 vacation（假期）！"
+        },
+        {
+          "key": "B",
+          "text": "The bakery on the corner sells fresh bread every morning.",
+          "zh": "轉角那間麵包店每天早上都賣新鮮麵包。",
+          "audio": "sail-listening/audio/G1-L16/r02_b.mp3",
+          "trap": "答非所問，與安全回報無關。"
+        },
+        {
+          "key": "C",
+          "text": "I already finished my math homework before dinner.",
+          "zh": "我吃晚餐前就寫完數學作業了。",
+          "audio": "sail-listening/audio/G1-L16/r02_c.mp3",
+          "trap": "聯想陷阱：聽到 cram school 就扯到寫作業。"
+        },
+        {
+          "key": "D",
+          "text": "Please do! That way I'll know you made it home safely.",
+          "zh": "一定要喔！這樣我就能確定你平安到家了。",
+          "audio": "sail-listening/audio/G1-L16/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "share my live location ↔ Please do! ... know you made it home safely",
+      "explanation": "對方貼心詢問要不要分享即時定位，(D) 用 Please do! 欣然同意並說出關心理由，最符合真實對話。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why are some privacy critics worried about the new tracking system?",
+      "stemZh": "為什麼有些隱私權評論者對這套新的追蹤系統感到擔憂？",
+      "stemAudio": "sail-listening/audio/G1-L16/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They're afraid personal location data might be stored for too long.",
+          "zh": "他們擔心個人定位資料可能會被保存太久。",
+          "audio": "sail-listening/audio/G1-L16/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the subway system runs until midnight on weekends.",
+          "zh": "是的，捷運系統週末會營運到午夜。",
+          "audio": "sail-listening/audio/G1-L16/r03_b.mp3",
+          "trap": "Why 問句不能答 Yes，且把追蹤系統混成捷運系統。"
+        },
+        {
+          "key": "C",
+          "text": "The movie critics gave that thriller five stars.",
+          "zh": "影評人給那部驚悚片五顆星。",
+          "audio": "sail-listening/audio/G1-L16/r03_c.mp3",
+          "trap": "同字陷阱：只抓到 critics 就離題談影評。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I forgot to bring my umbrella this morning.",
+          "zh": "抱歉，我今天早上忘了帶傘。",
+          "audio": "sail-listening/audio/G1-L16/r03_d.mp3",
+          "trap": "文意完全無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why are some privacy critics worried ↔ afraid personal location data might be stored for too long",
+      "explanation": "針對 Why 詢問擔憂的原因，(A) 直接說出「擔心定位資料保存過久」，完整呼應隱私議題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Did the police respond quickly when your neighbor pressed the emergency alert?",
+      "stemZh": "你鄰居按下緊急警報時，警方回應得很快嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I didn't read the book report yet.",
+          "zh": "沒有，我還沒看那份讀書報告。",
+          "audio": "sail-listening/audio/G1-L16/r04_a.mp3",
+          "trap": "近音／字面聯想陷阱：偏離緊急報案主題。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, let's meet at the neighborhood park after class.",
+          "zh": "好啊，下課後我們在社區公園見吧。",
+          "audio": "sail-listening/audio/G1-L16/r04_b.mp3",
+          "trap": "同字陷阱：抓到 neighbor 衍伸成社區公園。"
+        },
+        {
+          "key": "C",
+          "text": "Amazingly fast—two officers arrived within four minutes.",
+          "zh": "快得驚人——兩名警員在四分鐘內就趕到了。",
+          "audio": "sail-listening/audio/G1-L16/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, she always presses her school uniform on Sunday.",
+          "zh": "對，她星期天都會熨燙她的學校制服。",
+          "audio": "sail-listening/audio/G1-L16/r04_d.mp3",
+          "trap": "一詞多義陷阱：把 press（按下）誤當成「熨燙衣服」。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "respond quickly ↔ Amazingly fast—two officers arrived within four minutes",
+      "explanation": "問警方回應快不快，(C) 用 Amazingly fast 與四分鐘內趕到具體印證，回應最道地。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Has the new stalking reform law taken effect yet?",
+      "stemZh": "新的跟蹤騷擾改革法案生效了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not yet, it officially starts on the first of next month.",
+          "zh": "還沒，它要到下個月一號才正式上路。",
+          "audio": "sail-listening/audio/G1-L16/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the speaker talked about school clubs for an hour.",
+          "zh": "對，講者談了一個小時的學校社團。",
+          "audio": "sail-listening/audio/G1-L16/r05_b.mp3",
+          "trap": "近音陷阱：把 stalking（跟蹤）混成 talking（談話）！"
+        },
+        {
+          "key": "C",
+          "text": "That cold medicine had a really strong side effect.",
+          "zh": "那款感冒藥的副作用真的很強。",
+          "audio": "sail-listening/audio/G1-L16/r05_c.mp3",
+          "trap": "同字陷阱：抓到 effect 卻扯到藥品副作用。"
+        },
+        {
+          "key": "D",
+          "text": "No, I already filled out the registration form online.",
+          "zh": "不，我已經在網路上填好報名表了。",
+          "audio": "sail-listening/audio/G1-L16/r05_d.mp3",
+          "trap": "近音陷阱：把 reform（改革）混成 form（表格）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Has ... taken effect yet ↔ Not yet, it officially starts on the first of next month",
+      "explanation": "現在完成式問句問「生效了嗎」，(A) 用 Not yet 搭配確切上路日期回答，最精準！"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "How close does the tracked device have to be before the alarm goes off?",
+      "stemZh": "被追蹤的裝置要靠近到多近，警報才會響起？",
+      "stemAudio": "sail-listening/audio/G1-L16/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please close the window before the rain blows inside.",
+          "zh": "下雨前請先把窗戶關上，免得雨水飄進來。",
+          "audio": "sail-listening/audio/G1-L16/r06_a.mp3",
+          "trap": "一詞多義陷阱：把 close（靠近）混成動詞「關閉」。"
+        },
+        {
+          "key": "B",
+          "text": "It alerts your phone as soon as it enters a five-hundred-meter radius.",
+          "zh": "只要一進入五百公尺半徑範圍，它就會提醒你的手機。",
+          "audio": "sail-listening/audio/G1-L16/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "My alarm clock usually wakes me up at six thirty.",
+          "zh": "我的鬧鐘通常在六點半叫醒我。",
+          "audio": "sail-listening/audio/G1-L16/r06_c.mp3",
+          "trap": "同字陷阱：只抓到 alarm 就聊起床鬧鐘。"
+        },
+        {
+          "key": "D",
+          "text": "Thanks for the helpful advice about my science project.",
+          "zh": "謝謝你對我科展專題提供的實用建議。",
+          "audio": "sail-listening/audio/G1-L16/r06_d.mp3",
+          "trap": "近音陷阱：把 device（裝置）誤聽成 advice（建議）！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How close ... before the alarm goes off ↔ enters a five-hundred-meter radius",
+      "explanation": "問距離多近會觸發警報（How close），(B) 明確回答進入五百公尺半徑內就會提醒，正確無誤。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Wait—did you hear that sudden bang outside the front gate?",
+      "stemZh": "等等——你剛剛有聽見大門外傳來那聲突然的巨響嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bank closes at three thirty every afternoon.",
+          "zh": "對，銀行每天下午三點半關門。",
+          "audio": "sail-listening/audio/G1-L16/r07_a.mp3",
+          "trap": "近音陷阱：把 bang（巨響）混成 bank（銀行）！"
+        },
+        {
+          "key": "B",
+          "text": "I usually buy snacks at the store near the school gate.",
+          "zh": "我通常在學校大門旁的商店買零食。",
+          "audio": "sail-listening/audio/G1-L16/r07_b.mp3",
+          "trap": "同字陷阱：只抓到 gate 就偏題。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, I did! Let's check the security camera from inside first.",
+          "zh": "有，我聽到了！我們先從屋裡看一下監視器畫面吧。",
+          "audio": "sail-listening/audio/G1-L16/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, she suddenly decided to join the tennis club.",
+          "zh": "沒有，她突然決定加入網球社。",
+          "audio": "sail-listening/audio/G1-L16/r07_d.mp3",
+          "trap": "字面陷阱：只抓到 sudden 就答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "hear that sudden bang ↔ Yeah, I did! Let's check the security camera",
+      "explanation": "對方驚覺門外有突然巨響，(C) 先確認有聽到並提出安全查看監視器的做法，非常自然。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How can tech companies build more trust with everyday app users?",
+      "stemZh": "科技公司要怎麼做，才能在一般應用程式使用者之間建立更多信任？",
+      "stemAudio": "sail-listening/audio/G1-L16/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The builders finished painting the new gym yesterday.",
+          "zh": "建築工人昨天剛把新體育館粉刷完畢。",
+          "audio": "sail-listening/audio/G1-L16/r08_a.mp3",
+          "trap": "詞形陷阱：把 build（建立）混成 builders（建築工人）。"
+        },
+        {
+          "key": "B",
+          "text": "I really liked that company's new headphones.",
+          "zh": "我真的很喜歡那家公司的新款耳機。",
+          "audio": "sail-listening/audio/G1-L16/r08_b.mp3",
+          "trap": "答非所問，未回答「如何建立信任」。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I told her the complete truth right away.",
+          "zh": "是的，我馬上把完整的真相告訴她了。",
+          "audio": "sail-listening/audio/G1-L16/r08_c.mp3",
+          "trap": "How 問句不能答 Yes，且把 trust 混成 truth！"
+        },
+        {
+          "key": "D",
+          "text": "By explaining clearly how private data is protected and never misused.",
+          "zh": "透過清楚說明私人資料如何受到保護，且絕不會遭到濫用。",
+          "audio": "sail-listening/audio/G1-L16/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How can ... build more trust ↔ By explaining clearly how private data is protected",
+      "explanation": "問方法（How），(D) 用 By + V-ing 具體回答「清楚說明隱私保護做法」，標準滿分答法。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Were you scared when that stranger kept walking behind you last night?",
+      "stemZh": "昨晚那個陌生人一直跟在你後面走時，你會害怕嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we shared a large pizza after practice.",
+          "zh": "對，我們練習結束後一起分了一個大披薩。",
+          "audio": "sail-listening/audio/G1-L16/r09_a.mp3",
+          "trap": "近音陷阱：把 scared（害怕的）聽成 shared（分享的）！"
+        },
+        {
+          "key": "B",
+          "text": "He seems much stronger than he was last semester.",
+          "zh": "他看起來比上學期強壯多了。",
+          "audio": "sail-listening/audio/G1-L16/r09_b.mp3",
+          "trap": "近音陷阱：把 stranger（陌生人）混成 stronger（更強壯的）！"
+        },
+        {
+          "key": "C",
+          "text": "Honestly, yes—I hurried straight into a bright convenience store.",
+          "zh": "老實說會——我立刻快步走進一間明亮的便利商店。",
+          "audio": "sail-listening/audio/G1-L16/r09_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the concert lasted until nearly ten o'clock.",
+          "zh": "沒有，演唱會一路持續到快十點。",
+          "audio": "sail-listening/audio/G1-L16/r09_d.mp3",
+          "trap": "同字陷阱：抓到 last 就離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Were you scared ↔ Honestly, yes—I hurried straight into a bright convenience store",
+      "explanation": "對方關心昨晚遇到尾隨會不會害怕，(C) 坦白回答「老實說會」並補充當下的避險動作，最合情理。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Are the privacy rules for this monitoring program final already?",
+      "stemZh": "這項監控計畫的隱私規定已經定案了嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not quite—they're still under review by a panel of legal experts.",
+          "zh": "還沒完全定案——法律專家小組目前仍在檢討中。",
+          "audio": "sail-listening/audio/G1-L16/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, our final exams start next Wednesday morning.",
+          "zh": "對，我們的期末考下週三早上開始。",
+          "audio": "sail-listening/audio/G1-L16/r10_b.mp3",
+          "trap": "一詞多義陷阱：把 final（最終定案的）混成期末考（final exams）。"
+        },
+        {
+          "key": "C",
+          "text": "I really enjoyed the documentary program on TV last night.",
+          "zh": "我昨晚真的很喜歡電視上那部紀錄片節目。",
+          "audio": "sail-listening/audio/G1-L16/r10_c.mp3",
+          "trap": "一詞多義陷阱：把計畫（program）當成電視節目。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can help you review Chapter Five tonight.",
+          "zh": "好啊，我今晚可以幫你複習第五章。",
+          "audio": "sail-listening/audio/G1-L16/r10_d.mp3",
+          "trap": "一詞多義陷阱：把審核（review）混成考前複習。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Are the privacy rules ... final already ↔ Not quite—they're still under review",
+      "explanation": "問規定定案了沒，(A) 用 Not quite 加上「仍在檢討中（under review）」精準回應！"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why did local residents praise the police department this week?",
+      "stemZh": "當地居民這週為什麼稱讚警察局？",
+      "stemAudio": "sail-listening/audio/G1-L16/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the grocery store raised its fruit prices again.",
+          "zh": "因為雜貨店又調漲水果價格了。",
+          "audio": "sail-listening/audio/G1-L16/r11_a.mp3",
+          "trap": "近音陷阱：把 praised（稱讚）混成 raised（調漲）和 prices（價格）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the new president will visit our city next month.",
+          "zh": "是的，新任總統下個月會造訪我們的城市。",
+          "audio": "sail-listening/audio/G1-L16/r11_b.mp3",
+          "trap": "Why 問句不能答 Yes，且把 residents（居民）聽成 president（總統）！"
+        },
+        {
+          "key": "C",
+          "text": "The art department is holding a student show on Friday.",
+          "zh": "美術系週五要舉辦一場學生作品展。",
+          "audio": "sail-listening/audio/G1-L16/r11_c.mp3",
+          "trap": "同字陷阱：抓到 department 就偏題。"
+        },
+        {
+          "key": "D",
+          "text": "For their rapid intervention that kept a frightened student safe.",
+          "zh": "因為他們迅速出面介入，保護了一名受驚嚇的學生安全。",
+          "audio": "sail-listening/audio/G1-L16/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why did ... praise ↔ For their rapid intervention that kept a frightened student safe",
+      "explanation": "Why 詢問稱讚理由，(D) 用 For ... 簡潔有力地點出「迅速介入保護學生」，最符合口語習慣。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Do you think tracking apps can completely replace staying alert on your own?",
+      "stemZh": "你覺得追蹤應用程式能完全取代自己保持警覺嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I need to replace the batteries in my wireless mouse.",
+          "zh": "我需要更換無線滑鼠裡的電池。",
+          "audio": "sail-listening/audio/G1-L16/r12_a.mp3",
+          "trap": "同字陷阱：只抓到 replace 就轉移話題。"
+        },
+        {
+          "key": "B",
+          "text": "No way—technology helps, but personal awareness still matters most.",
+          "zh": "絕對不行——科技有幫助，但個人警覺意識依然最重要。",
+          "audio": "sail-listening/audio/G1-L16/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the track team practices every Tuesday afternoon.",
+          "zh": "是的，田徑隊每週二下午都會練習。",
+          "audio": "sail-listening/audio/G1-L16/r12_c.mp3",
+          "trap": "一詞多義陷阱：把 tracking（追蹤）混成田徑（track team）。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I'm not completely sure where the train platform is.",
+          "zh": "抱歉，我不太確定火車月台在哪裡。",
+          "audio": "sail-listening/audio/G1-L16/r12_d.mp3",
+          "trap": "同字陷阱：只抓到 completely 就離題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "completely replace staying alert ↔ No way—technology helps, but personal awareness still matters most",
+      "explanation": "問科技能否「完全取代」自我警覺，(B) 用 No way 斷然否定並強調自身警覺最重要，立場鮮明！"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "What happens if an offender on probation ignores the court's tracking rules?",
+      "stemZh": "如果處於緩刑期間的違法者無視法院的追蹤規定，會發生什麼事？",
+      "stemAudio": "sail-listening/audio/G1-L16/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Our basketball court is getting repainted this weekend.",
+          "zh": "我們的籃球場這週末正在重新粉刷。",
+          "audio": "sail-listening/audio/G1-L16/r13_a.mp3",
+          "trap": "一詞多義陷阱：把法院（court）混成球場！"
+        },
+        {
+          "key": "B",
+          "text": "She got a well-deserved promotion at work last month.",
+          "zh": "她上個月在工作上獲得了實至名歸的升遷。",
+          "audio": "sail-listening/audio/G1-L16/r13_b.mp3",
+          "trap": "近音陷阱：把 probation（緩刑）聽成 promotion（升遷）！"
+        },
+        {
+          "key": "C",
+          "text": "Police are notified right away, and the person can face immediate arrest.",
+          "zh": "警方會立刻收到通知，而且當事人可能面臨立即逮捕。",
+          "audio": "sail-listening/audio/G1-L16/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I usually ignore spam calls during study hall.",
+          "zh": "我自習時間通常都會忽略推銷電話。",
+          "audio": "sail-listening/audio/G1-L16/r13_d.mp3",
+          "trap": "同字陷阱：抓到 ignore 就聊推銷電話。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "ignores the court's tracking rules ↔ Police are notified right away ... face immediate arrest",
+      "explanation": "問違反緩刑追蹤規定的後果，(C) 直接說明「警方立即接獲通知並可能立刻逮捕」，完全切題。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Could you explain how this safety app connects directly to the police?",
+      "stemZh": "你能說明一下這款安全應用程式怎麼直接連線到警方嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I love collecting vintage postcards from my trips.",
+          "zh": "是的，我很喜歡收集旅行買來的復古明信片。",
+          "audio": "sail-listening/audio/G1-L16/r14_a.mp3",
+          "trap": "近音陷阱：把 connects（連接）誤聽成 collecting（收集）！"
+        },
+        {
+          "key": "B",
+          "text": "Sure—once you tap the panic button, it sends your live map link straight to them.",
+          "zh": "當然——只要一按緊急按鈕，它就會直接把你的即時地圖連結傳給警方。",
+          "audio": "sail-listening/audio/G1-L16/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Go straight down this street and turn left at the hospital.",
+          "zh": "沿著這條街直走，在醫院那裡左轉。",
+          "audio": "sail-listening/audio/G1-L16/r14_c.mp3",
+          "trap": "字面陷阱：把 directly 聯想成報路。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, the science fair is next Saturday afternoon.",
+          "zh": "抱歉，科學展覽在下週六下午。",
+          "audio": "sail-listening/audio/G1-L16/r14_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "explain how ... connects directly ↔ tap the panic button, it sends your live map link straight to them",
+      "explanation": "對方請你說明連線原理，(B) 用 Sure 親切答應並清楚說明一鍵傳送即時位置給警方的流程。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why didn't the city approve the wider surveillance camera plan?",
+      "stemZh": "市政府為什麼沒有核准擴大監視攝影機的計畫？",
+      "stemAudio": "sail-listening/audio/G1-L16/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my new phone camera takes great night photos.",
+          "zh": "對，我的新手機相機夜拍效果很棒。",
+          "audio": "sail-listening/audio/G1-L16/r15_a.mp3",
+          "trap": "Why 問句不能答 Yes，且把監視器混成手機相機。"
+        },
+        {
+          "key": "B",
+          "text": "Because the wide road near the river is under repair.",
+          "zh": "因為河邊那條寬敞的馬路正在整修。",
+          "audio": "sail-listening/audio/G1-L16/r15_b.mp3",
+          "trap": "近音／同字陷阱：只抓到 wider 聯想成寬馬路。"
+        },
+        {
+          "key": "C",
+          "text": "Let's plan a study session at the café tomorrow.",
+          "zh": "我們明天在咖啡廳安排一場讀書會吧。",
+          "audio": "sail-listening/audio/G1-L16/r15_c.mp3",
+          "trap": "同字陷阱：把名詞 plan 混成動詞「計畫讀書會」。"
+        },
+        {
+          "key": "D",
+          "text": "Too many citizens felt it crossed the line on everyday privacy.",
+          "zh": "太多市民覺得那已經越過了日常隱私的界線。",
+          "audio": "sail-listening/audio/G1-L16/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why didn't the city approve ↔ Too many citizens felt it crossed the line on everyday privacy",
+      "explanation": "問擴大監視計畫沒過關的原因，(D) 清楚點出市民認為過度侵犯日常隱私，合情合理。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Can we keep track of our group's locations during the mountain hike?",
+      "stemZh": "我們去爬山的時候，可以互相掌握隊員的位置嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good idea—let's turn on the family map app before we hit the trail.",
+          "zh": "好主意——我們上步道前先把家庭地圖應用程式打開吧。",
+          "audio": "sail-listening/audio/G1-L16/r16_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, that magic trick was too fast for me to see.",
+          "zh": "不，那個魔術把戲太快了，我沒看清楚。",
+          "audio": "sail-listening/audio/G1-L16/r16_b.mp3",
+          "trap": "近音陷阱：把 track（追蹤）誤聽成 trick（把戲）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the mountain view from the top is breathtaking.",
+          "zh": "對，從山頂看出去的山景美得令人屏息。",
+          "audio": "sail-listening/audio/G1-L16/r16_c.mp3",
+          "trap": "答非所問，只順著 mountain 聊風景。"
+        },
+        {
+          "key": "D",
+          "text": "I packed extra water bottles and sandwiches for everyone.",
+          "zh": "我幫大家多準備了水壺和三明治。",
+          "audio": "sail-listening/audio/G1-L16/r16_d.mp3",
+          "trap": "未正面回應定位提議。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "keep track of our group's locations ↔ turn on the family map app before we hit the trail",
+      "explanation": "對方提議爬山時互相掌握位置，(A) 贊同並提議上山前開啟地圖分享功能，最自然！"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Did the court's strict order finally put an end to the harassment?",
+      "stemZh": "法院的嚴格禁令最後有成功制止那起騷擾事件嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I already ordered two cups of iced green tea.",
+          "zh": "是的，我已經點了兩杯冰綠茶了。",
+          "audio": "sail-listening/audio/G1-L16/r17_a.mp3",
+          "trap": "一詞多義陷阱：把法院命令（order）混成「點餐」！"
+        },
+        {
+          "key": "B",
+          "text": "The street outside our school is quiet after six.",
+          "zh": "我們學校外面的街道六點過後就很安靜。",
+          "audio": "sail-listening/audio/G1-L16/r17_b.mp3",
+          "trap": "近音陷阱：把 strict（嚴格的）混成 street（街道）！"
+        },
+        {
+          "key": "C",
+          "text": "No, the movie doesn't end until nine forty-five.",
+          "zh": "不，電影要到九點四十五分才會結束。",
+          "audio": "sail-listening/audio/G1-L16/r17_c.mp3",
+          "trap": "同字陷阱：抓到 end 就聊電影散場時間。"
+        },
+        {
+          "key": "D",
+          "text": "Thankfully, yes—the offender hasn't come near her workplace since.",
+          "zh": "謝天謝地，有——那名違法者從那之後就沒再靠近過她的工作地點。",
+          "audio": "sail-listening/audio/G1-L16/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "put an end to the harassment ↔ Thankfully, yes—the offender hasn't come near her workplace since",
+      "explanation": "問禁令是否奏效，(D) 用 Thankfully, yes 表達欣慰並補充對方已不再靠近，回應最到位。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Where did the frightened puppy hide during the loud fireworks?",
+      "stemZh": "放巨大煙火的時候，受驚嚇的小狗躲到哪裡去了？",
+      "stemAudio": "sail-listening/audio/G1-L16/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It crawled right beneath the bed sheet in my sister's room.",
+          "zh": "牠直接鑽進我妹妹房間的床單底下了。",
+          "audio": "sail-listening/audio/G1-L16/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the fireworks show starts at eight by the harbor.",
+          "zh": "是的，煙火秀八點會在海港邊開始。",
+          "audio": "sail-listening/audio/G1-L16/r18_b.mp3",
+          "trap": "Where 問句不能答 Yes，且未回答躲在哪裡。"
+        },
+        {
+          "key": "C",
+          "text": "Please hand me a clean sheet of drawing paper.",
+          "zh": "請遞給我一張乾淨的圖畫紙。",
+          "audio": "sail-listening/audio/G1-L16/r18_c.mp3",
+          "trap": "一詞多義陷阱：把床單（sheet）聯想成紙張，且答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "I'm sure the loud music will stop in a few minutes.",
+          "zh": "我相信大聲的音樂再過幾分鐘就會停了。",
+          "audio": "sail-listening/audio/G1-L16/r18_d.mp3",
+          "trap": "同字陷阱：只抓到 loud 就離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Where did ... hide ↔ crawled right beneath the bed sheet in my sister's room",
+      "explanation": "問躲在哪裡（Where），(A) 用本課核心字 beneath 與 sheet 明確指出地點，最精準！"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Do you feel safer walking around the neighborhood now that the lights are brighter?",
+      "stemZh": "現在路燈變亮了，你在社區附近走路有覺得比較安全嗎？",
+      "stemAudio": "sail-listening/audio/G1-L16/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my backpack feels much lighter after I cleaned it out.",
+          "zh": "沒有，我整理完之後背包感覺輕多了。",
+          "audio": "sail-listening/audio/G1-L16/r19_a.mp3",
+          "trap": "近音陷阱：把 brighter（更亮）聯想成 lighter（更輕）！"
+        },
+        {
+          "key": "B",
+          "text": "Definitely! I also notice more police patrols passing by at night.",
+          "zh": "絕對有！我也注意到晚上經過的巡邏警車變多了。",
+          "audio": "sail-listening/audio/G1-L16/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, she is one of the brightest students in our class.",
+          "zh": "是的，她是我們班最聰明的學生之一。",
+          "audio": "sail-listening/audio/G1-L16/r19_c.mp3",
+          "trap": "一詞多義陷阱：把燈光明亮（brighter）混成「聰明」。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, I can't go for a walk because I hurt my ankle.",
+          "zh": "抱歉，我扭到腳踝了，沒辦法去散步。",
+          "audio": "sail-listening/audio/G1-L16/r19_d.mp3",
+          "trap": "答非所問，對方不是在約散步。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "feel safer ... lights are brighter ↔ Definitely! I also notice more police patrols",
+      "explanation": "對方問環境變亮後是否覺得更安全，(B) 用 Definitely! 肯定回答並補充夜間巡邏增加，非常流暢。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What makes balancing public safety and personal privacy so difficult?",
+      "stemZh": "是什麼讓「在公共安全與個人隱私之間取得平衡」變得這麼困難？",
+      "stemAudio": "sail-listening/audio/G1-L16/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I lost my balance and almost slipped on the wet stairs.",
+          "zh": "我失去平衡，差點在濕滑的樓梯上滑倒。",
+          "audio": "sail-listening/audio/G1-L16/r20_a.mp3",
+          "trap": "一詞多義陷阱：把權衡（balancing）混成身體平衡。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, this is a private study room for club members only.",
+          "zh": "是的，這是一間只給社團成員使用的私人自習室。",
+          "audio": "sail-listening/audio/G1-L16/r20_b.mp3",
+          "trap": "What 問句不能答 Yes，且只抓到 private。"
+        },
+        {
+          "key": "C",
+          "text": "Tools that protect people well often need sensitive location data to work.",
+          "zh": "能有效保護民眾的工具，往往需要敏感的定位資料才能運作。",
+          "audio": "sail-listening/audio/G1-L16/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The math test yesterday was way more difficult than I expected.",
+          "zh": "昨天的數學考試比我預期的難多了。",
+          "audio": "sail-listening/audio/G1-L16/r20_d.mp3",
+          "trap": "同字陷阱：只抓到 difficult 就扯到數學考卷。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What makes balancing ... so difficult ↔ Tools that protect people well often need sensitive location data",
+      "explanation": "問為什麼難以兼顧安全與隱私，(C) 一語道破核心矛盾「強大保護往往需要敏感定位資料」，水準極高！"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "City officials plan to launch a new safety app next week.",
+      "zh": "市政府官員計畫下週推出一款新的安全應用程式。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd01.mp3",
+      "hint": "注意主詞是複數名詞，以及表示「推出」的動詞（別寫成午餐）。",
+      "phraseNote": "launch an app（推出應用程式）",
+      "tip": "launch /lɔːntʃ/ 是長母音，與 a new 連音流暢，留意 officials 結尾的 s。"
+    },
+    {
+      "id": "fd02",
+      "text": "The tracking system alerts users in real time when danger nears.",
+      "zh": "當危險逼近時，追蹤系統會即時提醒使用者。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd02.mp3",
+      "hint": "句中有一個表示「即時地」的三字片語，注意動詞第三人稱單數。",
+      "phraseNote": "in real time（即時地）",
+      "tip": "alerts users 連音時 t 會弱化，聽清楚複數 users 的字尾 /z/。"
+    },
+    {
+      "id": "fd03",
+      "text": "New privacy rules will officially take effect on Monday morning.",
+      "zh": "新的隱私規定將於週一早上正式生效。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd03.mp3",
+      "hint": "留意表示「生效」的兩字片語，以及星期幾的大小寫拼法。",
+      "phraseNote": "take effect（生效；開始實施）",
+      "tip": "take effect 的 k 與 e 會連成類似 ta-keffect 的滑順音節。"
+    },
+    {
+      "id": "fd04",
+      "text": "Growing public pressure pushed lawmakers to pass a strict reform.",
+      "zh": "日益增加的公眾壓力促使立法者通過嚴格的改革。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd04.mp3",
+      "hint": "聽清楚句首的名詞「壓力」，以及過去式動詞的 -ed 尾音。",
+      "phraseNote": "public pressure（公眾壓力）",
+      "tip": "pressure 的 /r/ 與 pushed 結尾的 /t/ 都是容易漏聽的關鍵音。"
+    },
+    {
+      "id": "fd05",
+      "text": "Police can monitor an offender on probation from a distance.",
+      "zh": "警方能從遠處監控處於緩刑期間的違法者。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd05.mp3",
+      "hint": "這句包含兩個重要片語：一個表示「在緩刑期間」，一個表示「從遠處」。",
+      "phraseNote": "on probation（在緩刑期間）；from a distance（從遠處）",
+      "tip": "an offender 連音念作 a-noffender，from a distance 則是一整組語塊。"
+    },
+    {
+      "id": "fd06",
+      "text": "Please stay alert when you walk home alone at night.",
+      "zh": "晚上獨自走路回家時，請保持警覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd06.mp3",
+      "hint": "句首是祈使句提醒，留意表示「保持警覺」的兩字搭配。",
+      "phraseNote": "stay alert（保持警覺）",
+      "tip": "walk home 的 k 唸得較輕，alert 重音在第二音節 /əˈlɜːrt/。"
+    },
+    {
+      "id": "fd07",
+      "text": "The device connects your phone directly to local police officers.",
+      "zh": "這個裝置會把你的手機直接連線到當地警員。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd07.mp3",
+      "hint": "注意主詞是單數「裝置」（不是建議），動詞要加 s。",
+      "phraseNote": "connect directly to（直接連接到）",
+      "tip": "connects 的字尾 -cts 唸快時容易聽模糊，要靠單數主詞 device 輔助拼寫。"
+    },
+    {
+      "id": "fd08",
+      "text": "An alarm rings whenever a tagged person enters the radius.",
+      "zh": "每當配戴標籤的人進入半徑範圍內，警報就會響起。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd08.mp3",
+      "hint": "句尾名詞的意思是「半徑」，拼字時留意母音順序。",
+      "phraseNote": "",
+      "tip": "tagged person 的 d 會與 p 連讀變輕，radius 重音在第一音節 /ˈreɪdiəs/。"
+    },
+    {
+      "id": "fd09",
+      "text": "Lawmakers must strike a balance between safety and personal privacy.",
+      "zh": "立法者必須在安全與個人隱私之間取得平衡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd09.mp3",
+      "hint": "聽清楚助動詞後面表示「取得平衡」的三字片語。",
+      "phraseNote": "strike a balance（取得平衡）",
+      "tip": "strike a balance 連唸時 k 與 a 連音，between 後面接兩個對稱名詞。"
+    },
+    {
+      "id": "fd10",
+      "text": "Several critics raised serious concerns about storing digital location records.",
+      "zh": "幾位批評者對保存數位定位紀錄提出了嚴重擔憂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd10.mp3",
+      "hint": "注意動詞過去式「提出（疑慮）」，以及句尾三個連用的名詞片語。",
+      "phraseNote": "raise concerns（引發擔憂；提出疑慮）",
+      "tip": "critics 與 concerns 都是複數，留意 raised 結尾 /d/ 與 serious 的連音。"
+    },
+    {
+      "id": "fd11",
+      "text": "Officers had to step in and arrest the noisy stranger.",
+      "zh": "警員不得不出面介入並逮捕那名吵鬧的陌生人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd11.mp3",
+      "hint": "句中有一個表示「介入」的兩字動詞片語，後面接著動詞「逮捕」。",
+      "phraseNote": "step in（介入；出面干預）",
+      "tip": "step in 連音成 ste-pin，arrest 重音在後，開頭的 a- 唸得很輕。"
+    },
+    {
+      "id": "fd12",
+      "text": "Quick police intervention saved the scared resident from real harm.",
+      "zh": "警方的迅速介入救了這名受驚嚇的居民免於實質傷害。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd12.mp3",
+      "hint": "主詞是較長的名詞「介入」，受詞前有個形容詞表示「害怕的」。",
+      "phraseNote": "",
+      "tip": "intervention 共四個音節 in-ter-VEN-tion，scared 的 /sk/ 要拼對。"
+    },
+    {
+      "id": "fd13",
+      "text": "Clear privacy rules help new tracking tools build public trust.",
+      "zh": "清楚的隱私規定有助於新的追蹤工具建立公眾信任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd13.mp3",
+      "hint": "留意 help 後面直接接原形動詞，句尾是「建立公眾信任」。",
+      "phraseNote": "build trust（建立信任）",
+      "tip": "trust 結尾是清晰的 /st/，千萬別拼成 truth！"
+    },
+    {
+      "id": "fd14",
+      "text": "The rescue team promised to respond to urgent calls rapidly.",
+      "zh": "救援團隊承諾會迅速回應緊急來電。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd14.mp3",
+      "hint": "注意「回應」後面一定要搭配的介系詞，以及句尾的副詞。",
+      "phraseNote": "respond to（回應……）",
+      "tip": "promised to 的 d 與 t 合併發音，respond to 也是同樣的連音現象！"
+    },
+    {
+      "id": "fd15",
+      "text": "Parents use shared maps to keep track of their children.",
+      "zh": "父母使用共享地圖來掌握孩子的行蹤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd15.mp3",
+      "hint": "句中有一個表示「追蹤；掌握動態」的三字片語。",
+      "phraseNote": "keep track of（追蹤；掌握動態）",
+      "tip": "shared maps 注意過去分詞 -ed，track of 連唸成 tra-kof。"
+    },
+    {
+      "id": "fd16",
+      "text": "That important privacy policy is still under review this month.",
+      "zh": "那項重要的隱私政策這個月仍在檢討中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd16.mp3",
+      "hint": "聽清楚 be 動詞後面的副詞與表示「檢討中」的兩字片語。",
+      "phraseNote": "under review（正在檢討中）",
+      "tip": "still under 連音流暢，policy 重音在第一音節 /ˈpɑːləsi/。"
+    },
+    {
+      "id": "fd17",
+      "text": "Many citizens praised the mayor for supporting safer neighborhood streets.",
+      "zh": "許多市民稱讚市長支持打造更安全的社區街道。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd17.mp3",
+      "hint": "留意過去式動詞「稱讚」，以及介系詞 for 後面的動名詞。",
+      "phraseNote": "praise sb for V-ing（因……而稱讚某人）",
+      "tip": "praised 結尾的 -ed 緊接 the 時很輕，neighborhood 拼字別漏掉 gh。"
+    },
+    {
+      "id": "fd18",
+      "text": "Early warnings give ordinary people time to avoid potential danger.",
+      "zh": "提前預警能讓普通民眾有時間避開潛在危險。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd18.mp3",
+      "hint": "句中有兩個重要形容詞：「普通的」與「潛在的」。",
+      "phraseNote": "",
+      "tip": "ordinary 有四個音節，potential 重音在第二音節 /pəˈtenʃl/。"
+    },
+    {
+      "id": "fd19",
+      "text": "Every safety app should respect users' privacy in daily life.",
+      "zh": "每一款安全應用程式在日常生活中都應該尊重使用者的隱私。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L16/fd19.mp3",
+      "hint": "注意複數名詞的所有格撇號位置（users'），以及動詞「尊重」。",
+      "phraseNote": "respect one's privacy（尊重某人的隱私）",
+      "tip": "respect 的字尾 /t/ 遇到下個字時常略讀，依文法就能正確拼出。"
+    },
+    {
+      "id": "fd20",
+      "text": "She felt calm afterward once the helpful officers arrived nearby.",
+      "zh": "熱心的警員趕到附近之後，她事後便感到平靜下來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L16/fd20.mp3",
+      "hint": "留意兩個副詞：表示「之後」的字與句尾表示「在附近」的字。",
+      "phraseNote": "",
+      "tip": "calm 的字母 l 不發音，afterward 與 nearby 都是本單元必背重點字。"
+    }
+  ]
+}

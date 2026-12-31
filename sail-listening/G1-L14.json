@@ -1,0 +1,3093 @@
+{
+  "id": "G1-L14",
+  "num": 14,
+  "label": "第 14 回：告別密碼的數位安全時代",
+  "enTitle": "Goodbye Passwords, Hello Passkeys: The Future of Digital Security",
+  "relatedReading": "對應高一閱讀第 14 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "ordinary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "普通的；平常的",
+      "colloc": "an ordinary user（一般使用者）",
+      "ex": "Even an ordinary phone can run this new security tool.",
+      "exZh": "即使是普通的手機也能執行這項新的安全工具。",
+      "audioW": "sail-listening/audio/G1-L14/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "user",
+      "type": "word",
+      "pos": "n.",
+      "zh": "使用者；用戶",
+      "colloc": "a registered user（註冊用戶）",
+      "ex": "Every user should update their app to stay safe online.",
+      "exZh": "每位使用者都應該更新應用程式以維持上網安全。",
+      "audioW": "sail-listening/audio/G1-L14/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "manage",
+      "type": "word",
+      "pos": "v.",
+      "zh": "管理；設法應付",
+      "colloc": "manage accounts（管理帳號）",
+      "ex": "It is hard to manage twenty different logins by yourself.",
+      "exZh": "要靠自己管理二十個不同的登入資訊並不容易。",
+      "audioW": "sail-listening/audio/G1-L14/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "password",
+      "type": "word",
+      "pos": "n.",
+      "zh": "密碼；通行碼",
+      "colloc": "a strong password（高強度密碼）",
+      "ex": "Never share your email password with anyone you meet online.",
+      "exZh": "絕對不要把你的電子郵件密碼告訴網友。",
+      "audioW": "sail-listening/audio/G1-L14/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "burden",
+      "type": "word",
+      "pos": "n.",
+      "zh": "負擔；重擔",
+      "colloc": "a heavy burden（沉重的負擔）",
+      "ex": "Remembering dozens of long codes has become a daily burden.",
+      "exZh": "記住幾十組長長的密碼已經成了日常負擔。",
+      "audioW": "sail-listening/audio/G1-L14/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "code",
+      "type": "word",
+      "pos": "n.",
+      "zh": "代碼；密碼；驗證碼",
+      "colloc": "a security code（安全驗證碼）",
+      "ex": "Enter the six-digit code sent to your mobile phone.",
+      "exZh": "請輸入寄到你手機裡的六位數驗證碼。",
+      "audioW": "sail-listening/audio/G1-L14/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "platform",
+      "type": "word",
+      "pos": "n.",
+      "zh": "平台；月台",
+      "colloc": "a streaming platform（串流平台）",
+      "ex": "Our school uses an online platform for homework and grades.",
+      "exZh": "我們學校使用線上平台來處理作業和成績。",
+      "audioW": "sail-listening/audio/G1-L14/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "private",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "私人的；私密的",
+      "colloc": "private data（私密資料）",
+      "ex": "Keep your private notes locked inside a protected folder.",
+      "exZh": "把你的私密筆記鎖在受保護的資料夾裡。",
+      "audioW": "sail-listening/audio/G1-L14/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "hacker",
+      "type": "word",
+      "pos": "n.",
+      "zh": "駭客",
+      "colloc": "a skilled hacker（技術高超的駭客）",
+      "ex": "A hacker tried to steal student emails from the website.",
+      "exZh": "有駭客試圖從那個網站竊取學生的電子郵件。",
+      "audioW": "sail-listening/audio/G1-L14/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "thief",
+      "type": "word",
+      "pos": "n.",
+      "zh": "竊賊；小偷",
+      "colloc": "an online thief（網路竊賊）",
+      "ex": "A clever thief can guess weak birthdays in seconds.",
+      "exZh": "聰明的竊賊幾秒鐘內就能猜出脆弱的生日密碼。",
+      "audioW": "sail-listening/audio/G1-L14/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "pretend",
+      "type": "word",
+      "pos": "v.",
+      "zh": "假裝；偽裝",
+      "colloc": "pretend to be（假裝成……）",
+      "ex": "Scam messages often pretend to come from your local bank.",
+      "exZh": "詐騙訊息經常偽裝成來自你的當地銀行。",
+      "audioW": "sail-listening/audio/G1-L14/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "trust",
+      "type": "word",
+      "pos": "v.",
+      "zh": "信任；信賴",
+      "colloc": "trust a website（信任某個網站）",
+      "ex": "Do not trust strange links sent by unknown callers.",
+      "exZh": "不要信任陌生來電者傳來的奇怪連結。",
+      "audioW": "sail-listening/audio/G1-L14/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "secret",
+      "type": "word",
+      "pos": "n.",
+      "zh": "秘密；機密",
+      "colloc": "keep a secret（保守秘密）",
+      "ex": "Treat your login details like a valuable family secret.",
+      "exZh": "要把你的登入資料當成珍貴的家族秘密來守護。",
+      "audioW": "sail-listening/audio/G1-L14/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "approve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "核准；批准；贊成",
+      "colloc": "approve a request（核准請求）",
+      "ex": "Tap the green button to approve this sign-in request.",
+      "exZh": "點選綠色按鈕來核准這次的登入請求。",
+      "audioW": "sail-listening/audio/G1-L14/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "protective",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "保護的；防護的",
+      "colloc": "a protective layer（防護層）",
+      "ex": "Good software adds a strong protective wall around your files.",
+      "exZh": "好的軟體會在你的檔案周圍加上堅固的防護牆。",
+      "audioW": "sail-listening/audio/G1-L14/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "system",
+      "type": "word",
+      "pos": "n.",
+      "zh": "系統；制度",
+      "colloc": "a security system（安全系統）",
+      "ex": "The new login system works much faster than the old one.",
+      "exZh": "新的登入系統運作起來比舊的快上許多。",
+      "audioW": "sail-listening/audio/G1-L14/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "split",
+      "type": "word",
+      "pos": "v.",
+      "zh": "拆分；分開",
+      "colloc": "split into two parts（分成兩部分）",
+      "ex": "The digital key is split between your phone and the site.",
+      "exZh": "這把數位鑰匙被拆成兩半，分別存在手機和網站上。",
+      "audioW": "sail-listening/audio/G1-L14/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "remain",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保持；留下",
+      "colloc": "remain safe（保持安全）",
+      "ex": "Your private key will always remain inside your own device.",
+      "exZh": "你的私密金鑰永遠只會留在你自己的裝置裡。",
+      "audioW": "sail-listening/audio/G1-L14/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "protect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保護；守護",
+      "colloc": "protect your account（保護帳號）",
+      "ex": "Two-step checks help protect your account from sudden attacks.",
+      "exZh": "兩步驟驗證有助於保護你的帳號免於突襲攻擊。",
+      "audioW": "sail-listening/audio/G1-L14/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "tablet",
+      "type": "word",
+      "pos": "n.",
+      "zh": "平板電腦",
+      "colloc": "use a tablet（使用平板電腦）",
+      "ex": "Ben brought his tablet to take notes during science class.",
+      "exZh": "班帶了他的平板電腦在自然課上做筆記。",
+      "audioW": "sail-listening/audio/G1-L14/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "device",
+      "type": "word",
+      "pos": "n.",
+      "zh": "裝置；設備",
+      "colloc": "a personal device（個人裝置）",
+      "ex": "Check which devices are currently linked to your main account.",
+      "exZh": "檢查目前有哪些裝置連結到你的主要帳號。",
+      "audioW": "sail-listening/audio/G1-L14/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "access",
+      "type": "word",
+      "pos": "v.",
+      "zh": "存取；進入；使用",
+      "colloc": "access your files（存取你的檔案）",
+      "ex": "Students can access class slides from home after dinner.",
+      "exZh": "學生晚餐後可以在家裡存取課堂簡報。",
+      "audioW": "sail-listening/audio/G1-L14/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "unlock",
+      "type": "word",
+      "pos": "v.",
+      "zh": "解鎖；開鎖",
+      "colloc": "unlock a screen（解鎖螢幕）",
+      "ex": "She smiled at the camera to unlock her new phone.",
+      "exZh": "她對著鏡頭微笑，解鎖了她的新手機。",
+      "audioW": "sail-listening/audio/G1-L14/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "scan",
+      "type": "word",
+      "pos": "v.",
+      "zh": "掃描；瀏覽",
+      "colloc": "scan a face（掃描臉部）",
+      "ex": "Just scan the square code to join our class group.",
+      "exZh": "只要掃描這個方形條碼就能加入我們班的群組。",
+      "audioW": "sail-listening/audio/G1-L14/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "fingerprint",
+      "type": "word",
+      "pos": "n.",
+      "zh": "指紋",
+      "colloc": "a fingerprint sensor（指紋感應器）",
+      "ex": "Place your thumb gently on the fingerprint reader to pay.",
+      "exZh": "把大拇指輕輕放在指紋辨識器上就能付款。",
+      "audioW": "sail-listening/audio/G1-L14/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "confirm",
+      "type": "word",
+      "pos": "v.",
+      "zh": "確認；證實",
+      "colloc": "confirm your identity（確認身分）",
+      "ex": "Please confirm your phone number before finishing the setup.",
+      "exZh": "完成設定前，請先確認你的手機號碼。",
+      "audioW": "sail-listening/audio/G1-L14/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "digital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "數位的",
+      "colloc": "digital safety（數位安全）",
+      "ex": "Schools now teach digital safety alongside math and English.",
+      "exZh": "學校現在把數位安全和數學、英文一起納入教學。",
+      "audioW": "sail-listening/audio/G1-L14/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "signature",
+      "type": "word",
+      "pos": "n.",
+      "zh": "簽名；署名",
+      "colloc": "a digital signature（數位簽章）",
+      "ex": "The app creates a unique digital signature for every visit.",
+      "exZh": "這個應用程式每次造訪都會產生獨一無二的數位簽章。",
+      "audioW": "sail-listening/audio/G1-L14/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "network",
+      "type": "word",
+      "pos": "n.",
+      "zh": "網路；系統網",
+      "colloc": "a public network（公共網路）",
+      "ex": "Avoid banking apps when using a free public network.",
+      "exZh": "使用免費公共網路時，要避免開啟銀行應用程式。",
+      "audioW": "sail-listening/audio/G1-L14/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "enable",
+      "type": "word",
+      "pos": "v.",
+      "zh": "啟用；使能夠",
+      "colloc": "enable passkeys（啟用通行密鑰）",
+      "ex": "You can enable face login in the settings menu today.",
+      "exZh": "你今天就能在設定選單裡啟用臉部登入。",
+      "audioW": "sail-listening/audio/G1-L14/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "appeal",
+      "type": "word",
+      "pos": "n.",
+      "zh": "吸引力；呼籲",
+      "colloc": "broad appeal（廣泛吸引力）",
+      "ex": "Fast one-tap login explains the growing appeal of passkeys.",
+      "exZh": "一鍵快速登入說明了通行密鑰越來越受歡迎的原因。",
+      "audioW": "sail-listening/audio/G1-L14/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "synchronize",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使同步；同步更新",
+      "colloc": "synchronize across devices（跨裝置同步）",
+      "ex": "Cloud tools synchronize your photos across phones and laptops.",
+      "exZh": "雲端工具會讓你的照片在手機和筆電之間同步。",
+      "audioW": "sail-listening/audio/G1-L14/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "reduce",
+      "type": "word",
+      "pos": "v.",
+      "zh": "減少；降低",
+      "colloc": "reduce the risk（降低風險）",
+      "ex": "New login tools greatly reduce the risk of stolen accounts.",
+      "exZh": "新的登入工具大幅降低了帳號被盜的風險。",
+      "audioW": "sail-listening/audio/G1-L14/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "switch",
+      "type": "word",
+      "pos": "v.",
+      "zh": "轉換；切換",
+      "colloc": "switch settings（切換設定）",
+      "ex": "Many major companies plan to switch away from typed passwords.",
+      "exZh": "許多大公司計畫改掉需要手動輸入密碼的方式。",
+      "audioW": "sail-listening/audio/G1-L14/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "decade",
+      "type": "word",
+      "pos": "n.",
+      "zh": "十年",
+      "colloc": "within a decade（十年之內）",
+      "ex": "Typed passwords may disappear completely within the next decade.",
+      "exZh": "手動輸入的密碼可能會在未來十年內完全消失。",
+      "audioW": "sail-listening/audio/G1-L14/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "sign in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "登入（帳號或系統）",
+      "colloc": "sign in to an account（登入帳號）",
+      "ex": "Click the top corner to sign in with your fingerprint.",
+      "exZh": "點選右上角就能用指紋登入。",
+      "audioW": "sail-listening/audio/G1-L14/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "in danger",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "處於危險之中",
+      "colloc": "put data in danger（使資料陷入危險）",
+      "ex": "Reusing one weak code puts all your accounts in danger.",
+      "exZh": "重複使用一組脆弱密碼會讓你所有帳號陷入危險。",
+      "audioW": "sail-listening/audio/G1-L14/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "at once",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "同時；立刻",
+      "colloc": "all at once（同時；一口氣）",
+      "ex": "Do not open five heavy programs on one laptop at once.",
+      "exZh": "別在一台筆電上同時開啟五個大型程式。",
+      "audioW": "sail-listening/audio/G1-L14/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "even if",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "即使；就算",
+      "colloc": "even if sth happens（即使某事發生）",
+      "ex": "Your account stays locked even if someone knows your email.",
+      "exZh": "就算有人知道你的信箱，你的帳號依然保持鎖定。",
+      "audioW": "sail-listening/audio/G1-L14/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "fall into the wrong hands",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "落入壞人手中",
+      "colloc": "data falls into the wrong hands（資料落入壞人手中）",
+      "ex": "Sensitive school records must never fall into the wrong hands.",
+      "exZh": "敏感的學校紀錄絕對不能落入壞人手中。",
+      "audioW": "sail-listening/audio/G1-L14/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "instead of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；代替",
+      "colloc": "instead of typing（而不是打字）",
+      "ex": "Use your thumbprint instead of typing a twelve-letter password.",
+      "exZh": "用你的指紋代替輸入十二個字母的密碼。",
+      "audioW": "sail-listening/audio/G1-L14/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "switch to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "改用；轉換成",
+      "colloc": "switch to passkeys（改用通行密鑰）",
+      "ex": "Our whole family decided to switch to passkeys last weekend.",
+      "exZh": "我們全家人上週末決定改用通行密鑰。",
+      "audioW": "sail-listening/audio/G1-L14/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "break into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "入侵；闖入",
+      "colloc": "break into an account（入侵帳號）",
+      "ex": "Criminals tried to break into the store website last night.",
+      "exZh": "昨晚有不法分子試圖入侵那家商店的網站。",
+      "audioW": "sail-listening/audio/G1-L14/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "keep track of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "記住；追蹤掌握",
+      "colloc": "keep track of logins（記住登入資訊）",
+      "ex": "Nobody can easily keep track of fifty separate passwords.",
+      "exZh": "沒有人能輕鬆記住五十組各自獨立的密碼。",
+      "audioW": "sail-listening/audio/G1-L14/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "rely on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "依賴；仰賴",
+      "colloc": "rely on passwords（依賴密碼）",
+      "ex": "For years, people had to rely on tricky letter combinations.",
+      "exZh": "多年來，人們不得不依賴複雜的字母組合。",
+      "audioW": "sail-listening/audio/G1-L14/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "set up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "設定；建立",
+      "colloc": "set up a passkey（設定通行密鑰）",
+      "ex": "It takes less than one minute to set up face unlock.",
+      "exZh": "設定臉部解鎖只需要不到一分鐘的時間。",
+      "audioW": "sail-listening/audio/G1-L14/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "on the surface",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在表面上；乍看之下",
+      "colloc": "seem simple on the surface（表面上看起來簡單）",
+      "ex": "The fake login page looked completely real on the surface.",
+      "exZh": "那個假登入頁面表面上看起來完全像真的。",
+      "audioW": "sail-listening/audio/G1-L14/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take over",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "取代；接管",
+      "colloc": "take over the market（取代市場）",
+      "ex": "Experts think safer biometric logins will soon take over.",
+      "exZh": "專家認為更安全的生物辨識登入很快就會成為主流。",
+      "audioW": "sail-listening/audio/G1-L14/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "log out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "登出（帳號）",
+      "colloc": "log out of a computer（登出電腦）",
+      "ex": "Always log out after using a shared computer at school.",
+      "exZh": "在學校用完公用電腦後一定要記得登出。",
+      "audioW": "sail-listening/audio/G1-L14/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "in the long run",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從長遠來看",
+      "colloc": "save time in the long run（長遠來看省時間）",
+      "ex": "Learning better digital habits protects everyone in the long run.",
+      "exZh": "養成更好的數位習慣從長遠來看能保護每個人。",
+      "audioW": "sail-listening/audio/G1-L14/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L14/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "An ordinary user often has to manage dozens of different passwords every week.",
+      "zh": "普通使用者每週經常得管理幾十組不同的密碼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c01.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "ordinary"
+        },
+        " ",
+        {
+          "blank": "user"
+        },
+        " often has to ",
+        {
+          "blank": "manage"
+        },
+        " ",
+        {
+          "blank": "dozens"
+        },
+        " of different ",
+        {
+          "blank": "passwords"
+        },
+        " every week."
+      ],
+      "choices": [
+        "dozens",
+        "orderly",
+        "manager",
+        "passwords",
+        "ordinary",
+        "user",
+        "usage",
+        "passports",
+        "manage"
+      ],
+      "phraseNote": "manage dozens of（管理幾十個……）：dozens 搭配 of 表「數十個」。",
+      "tip": "注意 passwords 結尾的 -s 輕微濁音，以及 ordinary 四個音節的弱讀。"
+    },
+    {
+      "id": "c02",
+      "text": "Typing long secret codes on every shopping platform feels like a heavy burden.",
+      "zh": "在每個購物平台上輸入長長的機密代碼，感覺像個沉重的負擔。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Typing"
+        },
+        " long ",
+        {
+          "blank": "secret"
+        },
+        " ",
+        {
+          "blank": "codes"
+        },
+        " on every shopping ",
+        {
+          "blank": "platform"
+        },
+        " feels like a heavy ",
+        {
+          "blank": "burden"
+        },
+        "."
+      ],
+      "choices": [
+        "burden",
+        "Tapping",
+        "platform",
+        "secret",
+        "border",
+        "coats",
+        "sacred",
+        "codes",
+        "Typing"
+      ],
+      "phraseNote": "a heavy burden（沉重的負擔）：常用來形容心理或日常工作壓力。",
+      "tip": "留意 codes 的尾音 /dz/ 與 coats 的 /ts/ 差別，別被相近音混淆。"
+    },
+    {
+      "id": "c03",
+      "text": "Reusing one single password puts your private photos and school files in danger.",
+      "zh": "重複使用單一密碼會讓你的私密照片和學校檔案陷入危險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c03.mp3",
+      "tokens": [
+        "Reusing one ",
+        {
+          "blank": "single"
+        },
+        " ",
+        {
+          "blank": "password"
+        },
+        " puts your ",
+        {
+          "blank": "private"
+        },
+        " photos and school ",
+        {
+          "blank": "files"
+        },
+        " in ",
+        {
+          "blank": "danger"
+        },
+        "."
+      ],
+      "choices": [
+        "signal",
+        "single",
+        "password",
+        "files",
+        "anger",
+        "privacy",
+        "danger",
+        "private",
+        "passcode"
+      ],
+      "phraseNote": "put ... in danger（使……陷入危險）：in danger 是固定介系詞片語。",
+      "tip": "注意 single 與 signal 發音相近，但後面直接接名詞 password 表「單一的」。"
+    },
+    {
+      "id": "c04",
+      "text": "If hackers break into one website, several accounts can be stolen at once.",
+      "zh": "如果駭客入侵一個網站，好幾個帳號可能會同時被盜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c04.mp3",
+      "tokens": [
+        "If ",
+        {
+          "blank": "hackers"
+        },
+        " ",
+        {
+          "blank": "break"
+        },
+        " into one ",
+        {
+          "blank": "website"
+        },
+        ", several accounts can be ",
+        {
+          "blank": "stolen"
+        },
+        " at ",
+        {
+          "blank": "once"
+        },
+        "."
+      ],
+      "choices": [
+        "once",
+        "webcast",
+        "break",
+        "hikers",
+        "ones",
+        "website",
+        "hackers",
+        "brake",
+        "stolen"
+      ],
+      "phraseNote": "break into（入侵；闖入）＋ at once（同時；立刻）。",
+      "tip": "留意 break into 連音聽起來像 brea-kinto，at once 常連讀成 a-twunce。"
+    },
+    {
+      "id": "c05",
+      "text": "An online thief may pretend to be your bank and ask for codes.",
+      "zh": "網路竊賊可能會假裝成你的銀行並索取驗證碼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c05.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "online"
+        },
+        " ",
+        {
+          "blank": "thief"
+        },
+        " may ",
+        {
+          "blank": "pretend"
+        },
+        " to be your ",
+        {
+          "blank": "bank"
+        },
+        " and ask for ",
+        {
+          "blank": "codes"
+        },
+        "."
+      ],
+      "choices": [
+        "codes",
+        "cards",
+        "prevent",
+        "pretend",
+        "offline",
+        "thief",
+        "chief",
+        "online",
+        "bank"
+      ],
+      "phraseNote": "pretend to be（假裝成……）：後面可接身分或職業。",
+      "tip": "注意 thief 的字首咬舌音 /θ/ 與 chief 的 /tʃ/ 完全不同。"
+    },
+    {
+      "id": "c06",
+      "text": "Even if a fake message looks polite, never trust links from unknown senders.",
+      "zh": "即使假訊息看起來很有禮貌，也絕不要信任陌生寄件者的連結。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c06.mp3",
+      "tokens": [
+        {
+          "blank": "Even"
+        },
+        " if a ",
+        {
+          "blank": "fake"
+        },
+        " message looks ",
+        {
+          "blank": "polite"
+        },
+        ", never ",
+        {
+          "blank": "trust"
+        },
+        " links from ",
+        {
+          "blank": "unknown"
+        },
+        " senders."
+      ],
+      "choices": [
+        "face",
+        "Ever",
+        "truth",
+        "police",
+        "trust",
+        "fake",
+        "Even",
+        "unknown",
+        "polite"
+      ],
+      "phraseNote": "even if（即使；就算）：引導讓步子句，語氣比 if 更強調轉折。",
+      "tip": "留意 trust 結尾的 /st/ 與 truth 的咬舌音 /θ/，可搭配動詞位置判斷。"
+    },
+    {
+      "id": "c07",
+      "text": "You should protect your account so personal notes never fall into wrong hands.",
+      "zh": "你應該保護好帳號，讓個人筆記永遠不會落入壞人手中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c07.mp3",
+      "tokens": [
+        "You should ",
+        {
+          "blank": "protect"
+        },
+        " your ",
+        {
+          "blank": "account"
+        },
+        " so ",
+        {
+          "blank": "personal"
+        },
+        " notes never ",
+        {
+          "blank": "fall"
+        },
+        " into wrong ",
+        {
+          "blank": "hands"
+        },
+        "."
+      ],
+      "choices": [
+        "fall",
+        "hands",
+        "protect",
+        "personal",
+        "person",
+        "project",
+        "fail",
+        "amount",
+        "account"
+      ],
+      "phraseNote": "fall into the wrong hands（落入壞人手中）：常用於機密或貴重物品。",
+      "tip": "注意 protect 與 project 僅差一個子音，聽清楚中間的 /t/ 音。"
+    },
+    {
+      "id": "c08",
+      "text": "This protective system splits every digital key into two separate halves for safety.",
+      "zh": "這套防護系統為了安全，會把每把數位金鑰拆成兩個獨立的部分。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c08.mp3",
+      "tokens": [
+        "This ",
+        {
+          "blank": "protective"
+        },
+        " ",
+        {
+          "blank": "system"
+        },
+        " ",
+        {
+          "blank": "splits"
+        },
+        " every ",
+        {
+          "blank": "digital"
+        },
+        " key into two separate halves for ",
+        {
+          "blank": "safety"
+        },
+        "."
+      ],
+      "choices": [
+        "splits",
+        "safety",
+        "system",
+        "protective",
+        "digital",
+        "symbol",
+        "safely",
+        "productive",
+        "slips"
+      ],
+      "phraseNote": "split ... into（把……拆分成……）：三單現在式要加 -s。",
+      "tip": "留意 protective（保護的）與 productive（有生產力的）字首發音差異。"
+    },
+    {
+      "id": "c09",
+      "text": "Your private key must remain locked inside your own phone or home tablet.",
+      "zh": "你的私密金鑰必須一直鎖在你自己的手機或家用平板裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c09.mp3",
+      "tokens": [
+        "Your ",
+        {
+          "blank": "private"
+        },
+        " key must ",
+        {
+          "blank": "remain"
+        },
+        " ",
+        {
+          "blank": "locked"
+        },
+        " inside your own ",
+        {
+          "blank": "phone"
+        },
+        " or home ",
+        {
+          "blank": "tablet"
+        },
+        "."
+      ],
+      "choices": [
+        "phone",
+        "table",
+        "locked",
+        "private",
+        "remind",
+        "remain",
+        "tablet",
+        "pirate",
+        "looked"
+      ],
+      "phraseNote": "remain + 過去分詞（保持在某種狀態）：這裡指「保持鎖定」。",
+      "tip": "注意 remain（保持）與 remind（提醒）的尾音不同，locked 尾音唸輕 /t/。"
+    },
+    {
+      "id": "c10",
+      "text": "Now you can simply unlock your device and scan your fingerprint to enter.",
+      "zh": "現在你只要簡單解鎖裝置並掃描指紋就能進入。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c10.mp3",
+      "tokens": [
+        "Now you can ",
+        {
+          "blank": "simply"
+        },
+        " ",
+        {
+          "blank": "unlock"
+        },
+        " your ",
+        {
+          "blank": "device"
+        },
+        " and ",
+        {
+          "blank": "scan"
+        },
+        " your ",
+        {
+          "blank": "fingerprint"
+        },
+        " to enter."
+      ],
+      "choices": [
+        "unlock",
+        "advice",
+        "device",
+        "skin",
+        "fingerprint",
+        "scan",
+        "simply",
+        "simple",
+        "unblock"
+      ],
+      "phraseNote": "unlock a device（解鎖裝置）＋ scan a fingerprint（掃描指紋）。",
+      "tip": "留意 device（裝置）與 advice（建議）韻母相同，要靠開頭 /d/ 音區分。"
+    },
+    {
+      "id": "c11",
+      "text": "Tap the screen to approve the login and confirm your identity right away.",
+      "zh": "點選螢幕以核准登入，並立刻確認你的身分。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c11.mp3",
+      "tokens": [
+        "Tap the ",
+        {
+          "blank": "screen"
+        },
+        " to ",
+        {
+          "blank": "approve"
+        },
+        " the ",
+        {
+          "blank": "login"
+        },
+        " and ",
+        {
+          "blank": "confirm"
+        },
+        " your ",
+        {
+          "blank": "identity"
+        },
+        " right away."
+      ],
+      "choices": [
+        "scream",
+        "logout",
+        "screen",
+        "control",
+        "approve",
+        "identity",
+        "improve",
+        "login",
+        "confirm"
+      ],
+      "phraseNote": "approve the login（核准登入）＋ confirm your identity（確認身分）。",
+      "tip": "注意 approve 與 improve 只有開頭母音不同，確認語境是「核准」。"
+    },
+    {
+      "id": "c12",
+      "text": "Each time you sign in, your phone sends a fresh digital signature safely.",
+      "zh": "每次你登入時，你的手機都會安全地傳送一組全新的數位簽章。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c12.mp3",
+      "tokens": [
+        "Each time you ",
+        {
+          "blank": "sign"
+        },
+        " in, your ",
+        {
+          "blank": "phone"
+        },
+        " sends a ",
+        {
+          "blank": "fresh"
+        },
+        " ",
+        {
+          "blank": "digital"
+        },
+        " ",
+        {
+          "blank": "signature"
+        },
+        " safely."
+      ],
+      "choices": [
+        "digital",
+        "signal",
+        "sing",
+        "tone",
+        "sign",
+        "phone",
+        "flash",
+        "signature",
+        "fresh"
+      ],
+      "phraseNote": "sign in（登入）：與 log in 同義，常用於網站或應用程式。",
+      "tip": "留意 sign in 連音唸起來像 sigh-nin，不要跟 sing 搞混。"
+    },
+    {
+      "id": "c13",
+      "text": "Many students struggle to keep track of usernames across every school learning platform.",
+      "zh": "許多學生很難記住每個學校學習平台上的使用者名稱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c13.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "students"
+        },
+        " ",
+        {
+          "blank": "struggle"
+        },
+        " to keep ",
+        {
+          "blank": "track"
+        },
+        " of ",
+        {
+          "blank": "usernames"
+        },
+        " across every school learning ",
+        {
+          "blank": "platform"
+        },
+        "."
+      ],
+      "choices": [
+        "platform",
+        "studies",
+        "struggle",
+        "perform",
+        "truck",
+        "usernames",
+        "stranger",
+        "students",
+        "track"
+      ],
+      "phraseNote": "keep track of（記住；掌握進度）：後面常接大量資訊或花費。",
+      "tip": "注意 track（軌跡；追蹤）的短母音 /æ/ 與 truck（卡車）的 /ʌ/ 不同。"
+    },
+    {
+      "id": "c14",
+      "text": "Instead of typing messy symbols, you can switch to fast face login today.",
+      "zh": "與其輸入凌亂的符號，你今天就能改用快速的臉部登入。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c14.mp3",
+      "tokens": [
+        {
+          "blank": "Instead"
+        },
+        " of ",
+        {
+          "blank": "typing"
+        },
+        " ",
+        {
+          "blank": "messy"
+        },
+        " symbols, you can ",
+        {
+          "blank": "switch"
+        },
+        " to fast face login ",
+        {
+          "blank": "today"
+        },
+        "."
+      ],
+      "choices": [
+        "Instead",
+        "swift",
+        "noisy",
+        "messy",
+        "Inside",
+        "today",
+        "taping",
+        "typing",
+        "switch"
+      ],
+      "phraseNote": "instead of + V-ing（代替；而不是）＋ switch to（改用）。",
+      "tip": "留意 instead of 連讀時 d 與 o 連音，聽起來像 in-stea-dov。"
+    },
+    {
+      "id": "c15",
+      "text": "Free cloud tools synchronize your keys so you can access websites from anywhere.",
+      "zh": "免費雲端工具會同步你的金鑰，讓你隨時隨地都能存取網站。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c15.mp3",
+      "tokens": [
+        "Free ",
+        {
+          "blank": "cloud"
+        },
+        " tools ",
+        {
+          "blank": "synchronize"
+        },
+        " your ",
+        {
+          "blank": "keys"
+        },
+        " so you can ",
+        {
+          "blank": "access"
+        },
+        " websites from ",
+        {
+          "blank": "anywhere"
+        },
+        "."
+      ],
+      "choices": [
+        "cloud",
+        "synchronize",
+        "kiss",
+        "symbolize",
+        "keys",
+        "anywhere",
+        "crowd",
+        "access",
+        "accept"
+      ],
+      "phraseNote": "synchronize across/your keys（同步金鑰）＋ access websites（存取網站）。",
+      "tip": "注意 access（存取）與 accept（接受）尾音不同，synchronize 重音在第一音節。"
+    },
+    {
+      "id": "c16",
+      "text": "Setting up a passkey takes one minute and helps reduce online theft risks.",
+      "zh": "設定通行密鑰只要一分鐘，而且有助於降低網路盜竊風險。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c16.mp3",
+      "tokens": [
+        {
+          "blank": "Setting"
+        },
+        " up a ",
+        {
+          "blank": "passkey"
+        },
+        " takes one ",
+        {
+          "blank": "minute"
+        },
+        " and helps ",
+        {
+          "blank": "reduce"
+        },
+        " online theft ",
+        {
+          "blank": "risks"
+        },
+        "."
+      ],
+      "choices": [
+        "passkey",
+        "reduce",
+        "mental",
+        "passage",
+        "Setting",
+        "refuse",
+        "minute",
+        "risks",
+        "Sitting"
+      ],
+      "phraseNote": "set up（設定；建立）＋ reduce risks（降低風險）。",
+      "tip": "留意 Setting（設定）與 Sitting（坐著）母音差別，以及 risks 尾音 /sks/。"
+    },
+    {
+      "id": "c17",
+      "text": "You should enable extra security checks before connecting to a public Wi-Fi network.",
+      "zh": "在連上公共無線網路之前，你應該啟用額外的安全檢查。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c17.mp3",
+      "tokens": [
+        "You should ",
+        {
+          "blank": "enable"
+        },
+        " ",
+        {
+          "blank": "extra"
+        },
+        " security ",
+        {
+          "blank": "checks"
+        },
+        " before connecting to a ",
+        {
+          "blank": "public"
+        },
+        " Wi-Fi ",
+        {
+          "blank": "network"
+        },
+        "."
+      ],
+      "choices": [
+        "public",
+        "network",
+        "exit",
+        "cheeks",
+        "homework",
+        "unable",
+        "extra",
+        "checks",
+        "enable"
+      ],
+      "phraseNote": "enable ... checks（啟用檢查）＋ public network（公共網路）。",
+      "tip": "注意 enable（啟用）是動詞，與形容詞 unable（無法的）開頭母音不同。"
+    },
+    {
+      "id": "c18",
+      "text": "On the surface, that fake website looked real, so we warned every classmate.",
+      "zh": "表面上那個假網站看起來很逼真，所以我們警告了每位同學。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c18.mp3",
+      "tokens": [
+        "On the ",
+        {
+          "blank": "surface"
+        },
+        ", that ",
+        {
+          "blank": "fake"
+        },
+        " website ",
+        {
+          "blank": "looked"
+        },
+        " real, so we ",
+        {
+          "blank": "warned"
+        },
+        " every ",
+        {
+          "blank": "classmate"
+        },
+        "."
+      ],
+      "choices": [
+        "looked",
+        "fake",
+        "locked",
+        "fact",
+        "service",
+        "warmed",
+        "classmate",
+        "warned",
+        "surface"
+      ],
+      "phraseNote": "on the surface（在表面上；乍看之下）：常暗示實際情況並非如此。",
+      "tip": "留意 surface（表面）與 service（服務）發音相近，聽清楚中間的 /f/ 與 /v/。"
+    },
+    {
+      "id": "c19",
+      "text": "Always log out after class because we should not rely on shared computers.",
+      "zh": "下課後一定要記得登出，因為我們不該依賴公用電腦。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Always"
+        },
+        " ",
+        {
+          "blank": "log"
+        },
+        " out ",
+        {
+          "blank": "after"
+        },
+        " class because we should not ",
+        {
+          "blank": "rely"
+        },
+        " on ",
+        {
+          "blank": "shared"
+        },
+        " computers."
+      ],
+      "choices": [
+        "often",
+        "Already",
+        "Always",
+        "reply",
+        "after",
+        "log",
+        "lock",
+        "rely",
+        "shared"
+      ],
+      "phraseNote": "log out（登出）＋ rely on（依賴；仰賴）。",
+      "tip": "注意 rely（依賴）與 reply（回覆）差一個 /p/ 音，log out 常連音唸成 lo-gout。"
+    },
+    {
+      "id": "c20",
+      "text": "Strong appeal and easy design mean passkeys may take over within a decade.",
+      "zh": "強大的吸引力與簡易的設計，意味著通行密鑰可能在十年內成為主流。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/c20.mp3",
+      "tokens": [
+        "Strong ",
+        {
+          "blank": "appeal"
+        },
+        " and easy ",
+        {
+          "blank": "design"
+        },
+        " ",
+        {
+          "blank": "mean"
+        },
+        " passkeys may take ",
+        {
+          "blank": "over"
+        },
+        " within a ",
+        {
+          "blank": "decade"
+        },
+        "."
+      ],
+      "choices": [
+        "main",
+        "decide",
+        "mean",
+        "design",
+        "decade",
+        "appeal",
+        "degree",
+        "appear",
+        "over"
+      ],
+      "phraseNote": "take over（取代；接管）＋ within a decade（在十年內）。",
+      "tip": "留意 appeal（吸引力）結尾是 /l/，與 appear（出現）結尾 /r/ 要分清楚。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "burden",
+      "sentence": "Remembering twenty different passwords for school and shopping has honestly become a huge burden for me.",
+      "sentenceZh": "為了學校和購物要記住二十組不同的密碼，老實說對我已經成了很大的負擔。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m01.mp3",
+      "prompt": "說話者對於記住大量密碼的感受是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得這件事造成很大的困擾與壓力"
+        },
+        {
+          "key": "B",
+          "text": "覺得多記幾組密碼有助於訓練記憶力"
+        },
+        {
+          "key": "C",
+          "text": "認為學校帳號根本不需要設定任何密碼"
+        },
+        {
+          "key": "D",
+          "text": "表示自己已經完全習慣使用二十組密碼"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "聽到 a huge burden（巨大的負擔）並加上 honestly（老實說），明確表達困擾與疲憊感。",
+      "phraseNote": "become a burden for sb（成為某人的負擔）",
+      "tip": "注意 burden 並非「預算」（budget），而是指沉重的負擔。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "in danger",
+      "sentence": "Using the same birthday code on every shopping site puts all your private data in danger.",
+      "sentenceZh": "在每個購物網站都用同一組生日密碼，會讓你所有的私密資料陷入危險。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m02.mp3",
+      "prompt": "說話者對「到處共用同一組生日密碼」的態度是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這樣既方便又不容易忘記登入方式"
+        },
+        {
+          "key": "B",
+          "text": "警告這種做法會讓所有個人資料面臨風險"
+        },
+        {
+          "key": "C",
+          "text": "建議大家把生日改成家人的出生年份"
+        },
+        {
+          "key": "D",
+          "text": "覺得只有購物網站才需要擔心資料外洩"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "put ... in danger（使……陷入危險）是明顯的警告語氣，提醒聽者別共用弱密碼。",
+      "phraseNote": "put sth in danger（使某事陷入危險）",
+      "tip": "聽清楚句尾的 in danger，以及前面的 same birthday code（同樣的生日密碼）。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "pretend",
+      "sentence": "Careful! That email only pretends to be from our school library, so don't click the link.",
+      "sentenceZh": "小心！那封信只是假裝來自我們學校圖書館，所以別點那個連結。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m03.mp3",
+      "prompt": "關於這封電子郵件，說話者最想提醒聽者什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "圖書館通知還書期限已經快到了"
+        },
+        {
+          "key": "B",
+          "text": "應該立刻點開連結確認借書紀錄"
+        },
+        {
+          "key": "C",
+          "text": "這封信是冒充的假訊息，千萬不要點擊連結"
+        },
+        {
+          "key": "D",
+          "text": "學校圖書館最近更換了新的官方信箱"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "開頭先喊 Careful!，再點出 only pretends to be（只是假裝是），並明確交代別點連結。",
+      "phraseNote": "pretend to be（假裝成……）",
+      "tip": "不要把 pretend（假裝）和 prevent（預防）聽混了！"
+    },
+    {
+      "id": "m04",
+      "targetWord": "at once",
+      "sentence": "If one stolen password works on five platforms, a hacker can empty all five accounts at once.",
+      "sentenceZh": "如果一組被盜的密碼在五個平台都通用，駭客就能一次清空這五個帳號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m04.mp3",
+      "prompt": "說話者舉這個例子是為了說明什麼風險？",
+      "options": [
+        {
+          "key": "A",
+          "text": "駭客一次最多只能攻擊單一個網站"
+        },
+        {
+          "key": "B",
+          "text": "註冊五個以上平台會拖慢電腦的速度"
+        },
+        {
+          "key": "C",
+          "text": "忘記密碼時可以同時向五個平台申請重設"
+        },
+        {
+          "key": "D",
+          "text": "密碼重複使用可能導致多個帳號同時失守"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "If 假設語氣搭配 at once（同時；一口氣），強調連鎖失竊的嚴重後果。",
+      "phraseNote": "at once（同時；立刻）",
+      "tip": "at once 在這裡不是指「立刻馬上」，而是「同時間一口氣」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "even if",
+      "sentence": "With a passkey, your account stays protected even if a thief somehow learns your email address.",
+      "sentenceZh": "使用通行密鑰的話，就算竊賊設法得知你的電子郵件地址，你的帳號依然受到保護。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m05.mp3",
+      "prompt": "說話者對通行密鑰的安全性抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為即使信箱曝光，帳號仍能維持安全"
+        },
+        {
+          "key": "B",
+          "text": "認為只要信箱外洩，通行密鑰就會立刻失效"
+        },
+        {
+          "key": "C",
+          "text": "認為竊賊通常對電子郵件地址不感興趣"
+        },
+        {
+          "key": "D",
+          "text": "認為只有完全不留信箱才能保護帳號"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "stays protected（保持受保護）加上 even if（即使），展現對新安全機制的高度信心。",
+      "phraseNote": "even if（即使；就算）",
+      "tip": "聽到 even if 要知道後面接的是「最壞假設」，重點是前面依然成立的結果。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "remain",
+      "sentence": "What I like most about this system is that my secret key always remains inside my own phone.",
+      "sentenceZh": "我最喜歡這套系統的地方在於，我的私密金鑰永遠只會留在自己的手機裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m06.mp3",
+      "prompt": "說話者最欣賞這套系統的哪一點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以自動把金鑰備份給班上的同學"
+        },
+        {
+          "key": "B",
+          "text": "私密金鑰不會外傳，始終保存在自己的手機內"
+        },
+        {
+          "key": "C",
+          "text": "不需要手機也能在任何地方直接登入"
+        },
+        {
+          "key": "D",
+          "text": "系統每天都會自動更換一組新的手機號碼"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "What I like most（我最喜歡的是）直接點出正向評價，理由是 always remains inside my own phone。",
+      "phraseNote": "remain inside（留在……內部）",
+      "tip": "抓準 What I like most 後面的子句，就是說話者真正稱讚的核心。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "instead of",
+      "sentence": "I switched to fingerprint login so I can tap once instead of typing twelve random characters.",
+      "sentenceZh": "我改用指紋登入，這樣只要輕點一下，就不用輸入十二個隨機字元。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m07.mp3",
+      "prompt": "說話者為什麼改用指紋登入？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為忘記原本的帳號名稱無法重新註冊"
+        },
+        {
+          "key": "B",
+          "text": "因為覺得指紋登入看起來比打字更專業"
+        },
+        {
+          "key": "C",
+          "text": "因為輕點一下比輸入一長串字元省事得多"
+        },
+        {
+          "key": "D",
+          "text": "因為原本的鍵盤壞掉暫時無法輸入字母"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "tap once instead of typing...（點一下而不是打字）強烈對比出便利性。",
+      "phraseNote": "instead of + V-ing（而不是……）",
+      "tip": "instead of 後面的動作是「被取代掉、不想做的事」，別搞反重點！"
+    },
+    {
+      "id": "m08",
+      "targetWord": "approve",
+      "sentence": "Never approve a login alert on your phone if you were not trying to sign in yourself.",
+      "sentenceZh": "如果你自己當下並沒有要登入，千萬不要核准手機上跳出來的登入通知。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m08.mp3",
+      "prompt": "說話者給了聽者什麼安全建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "看到登入通知跳出來就應該立刻按同意"
+        },
+        {
+          "key": "B",
+          "text": "每天晚上都應該主動點選一次登入通知"
+        },
+        {
+          "key": "C",
+          "text": "收到奇怪通知時只需把手機調成靜音即可"
+        },
+        {
+          "key": "D",
+          "text": "不是本人操作登入時，絕不能按下核准按鈕"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "祈使句 Never approve（絕不要核准）清楚傳達防範盜用的行動準則。",
+      "phraseNote": "approve a login alert（核准登入通知）",
+      "tip": "注意句首的否定副詞 Never，漏聽就會把意思完全反過來！"
+    },
+    {
+      "id": "m09",
+      "targetWord": "on the surface",
+      "sentence": "On the surface, the shopping site looked totally trustworthy, yet the web address was misspelled.",
+      "sentenceZh": "表面上那個購物網站看起來完全值得信賴，但網址卻拼錯了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m09.mp3",
+      "prompt": "說話者對這個購物網站的判斷是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然外觀看起來正常，但從拼錯的網址來看很可疑"
+        },
+        {
+          "key": "B",
+          "text": "因為版面設計得很乾淨，所以可以放心下單購物"
+        },
+        {
+          "key": "C",
+          "text": "只是工程師不小心打錯網址，不影響付款安全"
+        },
+        {
+          "key": "D",
+          "text": "網站表面看起來很簡陋，但其實是官方正版頁面"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "On the surface（表面上）搭配轉折詞 yet（然而），揭露這個網站其實是假冒的陷阱。",
+      "phraseNote": "on the surface（在表面上；乍看之下）",
+      "tip": "聽到 on the surface 通常後面緊接著轉折，真正的關鍵在 yet 之後。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "fall into the wrong hands",
+      "sentence": "We locked the club spreadsheet right away so members' phone numbers wouldn't fall into the wrong hands.",
+      "sentenceZh": "我們立刻鎖住了社團試算表，以免社員的電話號碼落入壞人手中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m10.mp3",
+      "prompt": "說話者等人立刻鎖住試算表的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "避免社員自己不小心把表格內容刪掉"
+        },
+        {
+          "key": "B",
+          "text": "防止社員的聯絡方式外流給不懷好意的人"
+        },
+        {
+          "key": "C",
+          "text": "因為社團活動結束後已經不再需要名單"
+        },
+        {
+          "key": "D",
+          "text": "為了讓新加入的社員不能看到舊活動紀錄"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "so ... wouldn't fall into the wrong hands 清楚交代目的：保護隱私不被惡意利用。",
+      "phraseNote": "fall into the wrong hands（落入壞人手中）",
+      "tip": "right away 表示「立刻」，點出這件事的急迫性。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "synchronize",
+      "sentence": "Even if I leave my tablet at home, my passkeys synchronize automatically with my phone.",
+      "sentenceZh": "就算我把平板電腦忘在家裡，我的通行密鑰也會自動和手機同步。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m11.mp3",
+      "prompt": "關於忘記帶平板這件事，說話者的反應是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "非常著急，因為所有帳號都只能在平板上登入"
+        },
+        {
+          "key": "B",
+          "text": "打算請家人幫忙把平板送到學校來"
+        },
+        {
+          "key": "C",
+          "text": "並不擔心，因為密鑰已經自動同步到手機上了"
+        },
+        {
+          "key": "D",
+          "text": "決定乾脆明天再處理需要登入的作業"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even if 引出小狀況，但 synchronize automatically 說明問題早已透過同步解決，語氣輕鬆放心。",
+      "phraseNote": "synchronize with（與……同步）",
+      "tip": "留意 automatically（自動地），代表使用者不用自己手動重新設定。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "keep track of",
+      "sentence": "Honestly, I gave up trying to keep track of every school portal login in my head.",
+      "sentenceZh": "老實說，我已經放棄靠大腦記住每一個學校入口網站的登入資訊了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m12.mp3",
+      "prompt": "說話者對自己記憶學校登入資訊的能力有何看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為只要多背幾次就能把所有帳號記得很牢"
+        },
+        {
+          "key": "B",
+          "text": "表示學校只有單一個網站所以根本不用記"
+        },
+        {
+          "key": "C",
+          "text": "覺得靠大腦記憶比使用任何工具都來得可靠"
+        },
+        {
+          "key": "D",
+          "text": "坦言自己記不住那麼多登入資訊，已經決定放棄硬背"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "gave up trying to keep track of（放棄試圖記住）展現無奈與放棄硬背的態度。",
+      "phraseNote": "keep track of（記住；追蹤掌握）",
+      "tip": "注意動詞片語 gave up（放棄），它直接決定說話者的立場。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "network",
+      "sentence": "I never check my online bank account when I'm connected to a free cafe network.",
+      "sentenceZh": "當我連上咖啡廳的免費網路時，我從來不會查看我的網路銀行帳號。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m13.mp3",
+      "prompt": "說話者在咖啡廳使用免費網路時的習慣是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了安全，絕不在免費公共網路下開啟網銀"
+        },
+        {
+          "key": "B",
+          "text": "習慣一邊喝咖啡一邊處理所有銀行轉帳"
+        },
+        {
+          "key": "C",
+          "text": "認為只要網路免費就一定有完善的加密保護"
+        },
+        {
+          "key": "D",
+          "text": "只在咖啡廳人少的時候才會查看銀行餘額"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "I never check...（我從不查看）表明說話者對公共網路抱持高度戒心。",
+      "phraseNote": "a free cafe network（咖啡廳免費網路）",
+      "tip": "留意頻率副詞 never，它清楚表達堅決避免的態度。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "enable",
+      "sentence": "It only took me thirty seconds to enable fingerprint sign-in, and I wish I had done it sooner.",
+      "sentenceZh": "我只花三十秒就啟用了指紋登入，真希望我早點這麼做。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m14.mp3",
+      "prompt": "說話者啟用指紋登入後有什麼感想？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得設定步驟太複雜，浪費了不少時間"
+        },
+        {
+          "key": "B",
+          "text": "覺得過程非常快，很滿意而且後悔沒早點使用"
+        },
+        {
+          "key": "C",
+          "text": "擔心指紋辨識太快會導致不小心誤觸登入"
+        },
+        {
+          "key": "D",
+          "text": "覺得還是傳統密碼比較符合自己的使用習慣"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "only took thirty seconds（只花三十秒）加 I wish I had done it sooner（真希望早點做），高度滿意！",
+      "phraseNote": "enable fingerprint sign-in（啟用指紋登入）",
+      "tip": "I wish I had done it sooner 是英文常見的「相見恨晚」表達法。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "log out",
+      "sentence": "Make sure you log out of the computer lab screen before the next class walks in.",
+      "sentenceZh": "在下一個班級走進來之前，務必登出電腦教室的畫面。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m15.mp3",
+      "prompt": "說話者要求聽者在離開電腦教室前做什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把螢幕亮度調低以節省教室電力"
+        },
+        {
+          "key": "B",
+          "text": "幫下一堂課的同學先把網頁開好"
+        },
+        {
+          "key": "C",
+          "text": "先登出個人帳號，以免被下一班的人看到或使用"
+        },
+        {
+          "key": "D",
+          "text": "把電腦裡剛做完的作業檔案全部刪除"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Make sure you log out（務必登出）是明確的提醒與要求，確保公用電腦不留登入狀態。",
+      "phraseNote": "log out of（登出……）",
+      "tip": "注意 log out（登出）和 lock（鎖定）在公用電腦情境下各有含義。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "reduce",
+      "sentence": "Switching to passkeys won't solve every online problem, yet it can greatly reduce stolen accounts.",
+      "sentenceZh": "改用通行密鑰不會解決所有網路問題，但卻能大幅減少帳號被盜的情況。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m16.mp3",
+      "prompt": "說話者對通行密鑰的效果持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為它能徹底消滅網路上所有類型的犯罪"
+        },
+        {
+          "key": "B",
+          "text": "認為它對防止帳號被盜幾乎沒有實質幫助"
+        },
+        {
+          "key": "C",
+          "text": "認為大家不應該急著嘗試這項尚未成熟的技術"
+        },
+        {
+          "key": "D",
+          "text": "客觀肯定它雖非萬能，但能顯著降低帳號遭盜風險"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "先讓步 won't solve every problem，再用 yet 轉折肯定 greatly reduce stolen accounts，屬於理性客觀的正面肯定。",
+      "phraseNote": "greatly reduce（大幅減少）",
+      "tip": "英文常先講「不是萬能」再講「但是很有效」，這類平衡說法要聽完整句。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "set up",
+      "sentence": "Don't worry if you've never tried passkeys; I can help you set up your first one after lunch.",
+      "sentenceZh": "如果你從沒試過通行密鑰別擔心，午餐後我可以幫你設定第一個。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m17.mp3",
+      "prompt": "說話者對聽者展現出什麼樣的態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "體貼安撫對方，並主動提議午飯後協助設定"
+        },
+        {
+          "key": "B",
+          "text": "責怪對方太晚才開始學習使用新的安全工具"
+        },
+        {
+          "key": "C",
+          "text": "建議對方午餐時間先自己上網查設定教學"
+        },
+        {
+          "key": "D",
+          "text": "表示設定過程太花時間，今天可能沒空幫忙"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Don't worry（別擔心）搭配 I can help you set up（我可以幫你設定），態度友善且主動幫忙。",
+      "phraseNote": "set up（設定；建立）",
+      "tip": "聽清楚時間點 after lunch 和主動伸出援手的語氣。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "take over",
+      "sentence": "Once more websites support biometric login, passkeys are very likely to take over within a decade.",
+      "sentenceZh": "一旦更多網站支援生物辨識登入，通行密鑰很有可能在十年內成為主流。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m18.mp3",
+      "prompt": "說話者對通行密鑰未來的發展預測是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為大部分網站會因為成本考量拒絕支援"
+        },
+        {
+          "key": "B",
+          "text": "預測隨著網站支援度提高，它將在十年內取代舊方式"
+        },
+        {
+          "key": "C",
+          "text": "認為至少還需要半個世紀才能看到明顯改變"
+        },
+        {
+          "key": "D",
+          "text": "覺得生物辨識只會流行一兩年就被淘汰"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "very likely to take over within a decade（很有可能在十年內接管／成為主流）表達樂觀預測。",
+      "phraseNote": "take over（取代；接管）＋ within a decade（十年內）",
+      "tip": "注意 decade 是「十年」，不要和 century（一百年）搞混！"
+    },
+    {
+      "id": "m19",
+      "targetWord": "rely on",
+      "sentence": "We shouldn't rely on easy-to-guess passwords like one-two-three-four anymore when better tools exist.",
+      "sentenceZh": "既然現在已經有更好的工具，我們就不該再依賴像一二三四這種好猜的密碼了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/m19.mp3",
+      "prompt": "說話者想勸導大家改變什麼習慣？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不要把密碼寫在筆記本上，應該全部背起來"
+        },
+        {
+          "key": "B",
+          "text": "應該把數字密碼改成更短的英文字母組合"
+        },
+        {
+          "key": "C",
+          "text": "別再繼續使用簡單好猜的舊密碼，該善用更好的安全工具"
+        },
+        {
+          "key": "D",
+          "text": "暫時不要下載任何新的安全工具以免系統當機"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "shouldn't rely on ... anymore（不該再依賴……）直接呼籲淘汰過時且脆弱的做法。",
+      "phraseNote": "rely on（依賴；仰賴）",
+      "tip": "留意句尾的 anymore 與 when better tools exist（既然更好的工具已存在）。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "in the long run",
+      "sentence": "Learning how to spot fake login pages takes a little practice, but it protects you in the long run.",
+      "sentenceZh": "學習如何辨識假登入頁面需要一點練習，但從長遠來看能保護你自己。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/m20.mp3",
+      "prompt": "說話者對「學習辨識假登入頁面」的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得這件事太專業，一般學生根本學不來"
+        },
+        {
+          "key": "B",
+          "text": "認為只要練習一次就永遠不會再遇到詐騙"
+        },
+        {
+          "key": "C",
+          "text": "覺得花時間練習這件事太麻煩而且沒有必要"
+        },
+        {
+          "key": "D",
+          "text": "認為雖然需要一點練習，但長遠來說相當值得且有益"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "takes a little practice, but ... protects you in the long run（需一點練習但長遠能保護你），鼓勵大家投入學習。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "in the long run 不是「長跑比賽」，而是指「長遠來看；久而久之」。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "How do you manage to keep track of all your school and shopping passwords?",
+      "stemZh": "你都怎麼設法記住你所有學校和購物的密碼啊？",
+      "stemAudio": "sail-listening/audio/G1-L14/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I switched to passkeys on my phone so I barely type them now.",
+          "zh": "我改用手機上的通行密鑰了，所以現在幾乎不用打密碼。",
+          "audio": "sail-listening/audio/G1-L14/r01_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I usually go shopping at the mall on Sunday afternoons.",
+          "zh": "對啊，我通常週日下午會去商場購物。",
+          "audio": "sail-listening/audio/G1-L14/r01_b.mp3",
+          "trap": "答非所問：How 問句不能用 Yes 回答，且只抓到 shopping。"
+        },
+        {
+          "key": "C",
+          "text": "The school track team practices every morning before first period.",
+          "zh": "學校田徑隊每天第一節課前都會練習。",
+          "audio": "sail-listening/audio/G1-L14/r01_c.mp3",
+          "trap": "同字陷阱：聽到 track 就誤當成田徑隊（track team）！"
+        },
+        {
+          "key": "D",
+          "text": "I managed to finish my math report before dinner last night.",
+          "zh": "我昨晚晚餐前設法寫完了數學報告。",
+          "audio": "sail-listening/audio/G1-L14/r01_d.mp3",
+          "trap": "離題回應：聽到 manage 就跳去講寫報告，沒回答密碼問題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How do you manage to keep track of passwords ↔ I switched to passkeys so I barely type them",
+      "explanation": "問句詢問「如何管理這麼多密碼」，(A) 回答「改用手機通行密鑰，現在幾乎不用手動輸入」最自然切題。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did you tell Mia not to click that email from the bank?",
+      "stemZh": "你為什麼叫 Mia 別點那封銀行寄來的信？",
+      "stemAudio": "sail-listening/audio/G1-L14/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the bank near our school closes at three thirty.",
+          "zh": "因為我們學校附近的銀行三點半就關門了。",
+          "audio": "sail-listening/audio/G1-L14/r02_a.mp3",
+          "trap": "答非所問：只抓到 bank，沒解釋為何不能點郵件。"
+        },
+        {
+          "key": "B",
+          "text": "It only pretended to be from the bank, and the address looked fake.",
+          "zh": "它只是假裝來自銀行，而且網址看起來是假的。",
+          "audio": "sail-listening/audio/G1-L14/r02_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "She clicked her pen loudly during the quiet reading class.",
+          "zh": "她在安靜的閱讀課上一直大聲按原子筆。",
+          "audio": "sail-listening/audio/G1-L14/r02_c.mp3",
+          "trap": "同字陷阱：聽到 click 就聯想到按原子筆。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, Mia received two emails from her English teacher today.",
+          "zh": "是的，Mia 今天收到英文老師寄來的兩封信。",
+          "audio": "sail-listening/audio/G1-L14/r02_d.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且內容無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why ... not to click that email ↔ It only pretended to be from the bank",
+      "explanation": "Why 問句要說明阻止點擊的原因，(B) 點出那是假冒銀行的詐騙信，邏輯最完整。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Wait, did you just approve a sign-in request from another city?",
+      "stemZh": "等等，你剛剛是不是核准了一個來自別座城市的登入請求？",
+      "stemAudio": "sail-listening/audio/G1-L14/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'd love to visit that city with my cousins next summer.",
+          "zh": "我明年夏天很想跟表兄弟姊妹去那座城市玩。",
+          "audio": "sail-listening/audio/G1-L14/r03_a.mp3",
+          "trap": "答非所問：只抓到 city，完全忽略資安警訊。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the teacher approved our science project topic yesterday.",
+          "zh": "對啊，老師昨天批准了我們的科展題目。",
+          "audio": "sail-listening/audio/G1-L14/r03_b.mp3",
+          "trap": "一詞多義陷阱：把 approve sign-in（核准登入）誤當成老師批准報告。"
+        },
+        {
+          "key": "C",
+          "text": "No way! Let me deny it right now and check my account.",
+          "zh": "不可能！我現在馬上拒絕它，順便檢查我的帳號。",
+          "audio": "sail-listening/audio/G1-L14/r03_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Please sign your name at the bottom of this permission form.",
+          "zh": "請在這張同意書底部簽下你的名字。",
+          "audio": "sail-listening/audio/G1-L14/r03_d.mp3",
+          "trap": "同字陷阱：聽到 sign in 就反射想到簽名（sign your name）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "approve a sign-in request from another city ↔ No way! Let me deny it right now",
+      "explanation": "面對異常城市的登入提醒，(C) 立刻否認並說要拒絕及檢查帳號，最符合真實情境。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Could you show me how to set up a passkey on my new tablet?",
+      "stemZh": "你可以教我怎麼在我的新平板上設定通行密鑰嗎？",
+      "stemAudio": "sail-listening/audio/G1-L14/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Take one tablet with warm water after dinner tonight.",
+          "zh": "今晚晚餐後配溫開水吃一顆藥片。",
+          "audio": "sail-listening/audio/G1-L14/r04_a.mp3",
+          "trap": "一詞多義陷阱：把 tablet（平板電腦）誤當成藥片！"
+        },
+        {
+          "key": "B",
+          "text": "I set the cups up on the top shelf in the kitchen.",
+          "zh": "我把杯子擺到廚房最上層的架子上了。",
+          "audio": "sail-listening/audio/G1-L14/r04_b.mp3",
+          "trap": "同字陷阱：聽到 set up 誤解成擺放物品。"
+        },
+        {
+          "key": "C",
+          "text": "No, I already bought a new table for my study room.",
+          "zh": "不用，我已經幫書房買了一張新書桌了。",
+          "audio": "sail-listening/audio/G1-L14/r04_c.mp3",
+          "trap": "近音陷阱：把 tablet（平板）聽成 table（桌子）。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, open the security settings and scan your fingerprint first.",
+          "zh": "當然可以，先打開安全設定並掃描你的指紋。",
+          "audio": "sail-listening/audio/G1-L14/r04_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "show me how to set up a passkey ↔ Sure, open the security settings and scan your fingerprint",
+      "explanation": "對方請求教學如何設定通行密鑰，(D) 親切答應並給出第一步操作指令，最恰當。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Aren't you worried about using the same code on every platform?",
+      "stemZh": "你在每個平台都用同一組密碼，都不會擔心嗎？",
+      "stemAudio": "sail-listening/audio/G1-L14/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You're right—if one site gets hacked, all my accounts are in danger.",
+          "zh": "你說得對——只要一個網站被駭，我所有帳號都會陷入危險。",
+          "audio": "sail-listening/audio/G1-L14/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The train will arrive at platform three in five minutes.",
+          "zh": "火車五分鐘後會抵達第三月台。",
+          "audio": "sail-listening/audio/G1-L14/r05_b.mp3",
+          "trap": "一詞多義陷阱：把 platform（網路平台）聽成火車月台！"
+        },
+        {
+          "key": "C",
+          "text": "It's pretty cold today, so I wore my thick winter coat.",
+          "zh": "今天滿冷的，所以我穿了厚冬衣。",
+          "audio": "sail-listening/audio/G1-L14/r05_c.mp3",
+          "trap": "近音陷阱：把 code（密碼）誤聽成 coat（外套）。"
+        },
+        {
+          "key": "D",
+          "text": "I'm not worried because the math test was much easier.",
+          "zh": "我不擔心，因為數學考試簡單多了。",
+          "audio": "sail-listening/audio/G1-L14/r05_d.mp3",
+          "trap": "文意無關：沒回應重複使用密碼的風險。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "worried about using the same code ↔ if one site gets hacked, all my accounts are in danger",
+      "explanation": "對方提醒共用密碼的風險，(A) 認同並說出「一個網站被駭、全部帳號遭殃」，銜接最自然。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why do you unlock your phone with your face instead of typing a code?",
+      "stemZh": "你為什麼用臉部解鎖手機，而不是輸入密碼？",
+      "stemAudio": "sail-listening/audio/G1-L14/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I forgot to lock the front door before leaving this morning.",
+          "zh": "我今天早上出門前忘了鎖前門。",
+          "audio": "sail-listening/audio/G1-L14/r06_a.mp3",
+          "trap": "同字陷阱：聽到 unlock 聯想到鎖門（lock the door）。"
+        },
+        {
+          "key": "B",
+          "text": "It's much faster, and nobody standing nearby can peek at my password.",
+          "zh": "這樣快多了，而且站在旁邊的人也偷看不到我的密碼。",
+          "audio": "sail-listening/audio/G1-L14/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "She has a very friendly face and always smiles at everyone.",
+          "zh": "她長得非常親切，總是對每個人微笑。",
+          "audio": "sail-listening/audio/G1-L14/r06_c.mp3",
+          "trap": "同字陷阱：只抓到 face 就誇讚長相，答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I type about fifty English words per minute in class.",
+          "zh": "對啊，我上課一分鐘大概可以打五十個英文字。",
+          "audio": "sail-listening/audio/G1-L14/r06_d.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且偏題講打字速度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why ... with your face instead of typing ↔ It's much faster, and nobody ... can peek",
+      "explanation": "回答 Why 問句須給理由，(B) 具體指出臉部解鎖既快速又防偷窺，是最佳回應。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Should I log out before leaving the library computer?",
+      "stemZh": "我離開圖書館電腦前應該先登出嗎？",
+      "stemAudio": "sail-listening/audio/G1-L14/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the library has lots of wooden logs outside the garden.",
+          "zh": "對啊，圖書館花園外面有很多木頭原木。",
+          "audio": "sail-listening/audio/G1-L14/r07_a.mp3",
+          "trap": "一詞多義陷阱：把 log out（登出）誤解成木頭（log）！"
+        },
+        {
+          "key": "B",
+          "text": "You can check out three more books with your student card.",
+          "zh": "你可以用學生證再多借三本書。",
+          "audio": "sail-listening/audio/G1-L14/r07_b.mp3",
+          "trap": "近義混淆：把電腦登出（log out）扯到圖書館借書（check out）。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely! Otherwise the next student could access your private files.",
+          "zh": "一定要！不然下一位學生就能存取你的私密檔案。",
+          "audio": "sail-listening/audio/G1-L14/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the library doesn't open until nine o'clock on Saturdays.",
+          "zh": "不，圖書館週六要到九點才開門。",
+          "audio": "sail-listening/audio/G1-L14/r07_d.mp3",
+          "trap": "答非所問：沒回答要不要登出電腦。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Should I log out before leaving ↔ Definitely! Otherwise the next student could access your files",
+      "explanation": "公用電腦離開前務必登出，(C) 強烈建議一定要登出並說明隱私風險，最合理。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "What happens to my passkey if I buy a brand-new phone next month?",
+      "stemZh": "如果我下個月換了一支全新手機，我的通行密鑰會怎麼樣？",
+      "stemAudio": "sail-listening/audio/G1-L14/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "That phone store is having a big weekend sale next month.",
+          "zh": "那家手機店下個月週末會有大特價。",
+          "audio": "sail-listening/audio/G1-L14/r08_a.mp3",
+          "trap": "答非所問：只回應到 buy a phone 和 next month。"
+        },
+        {
+          "key": "B",
+          "text": "You can leave your house keys on the kitchen counter.",
+          "zh": "你可以把家裡鑰匙放在廚房流理台上。",
+          "audio": "sail-listening/audio/G1-L14/r08_b.mp3",
+          "trap": "同字陷阱：把 passkey（通行密鑰）誤當成實體鑰匙（house keys）。"
+        },
+        {
+          "key": "C",
+          "text": "I happened to meet my old neighbor at the subway station.",
+          "zh": "我剛好在捷運站遇到我的老鄰居。",
+          "audio": "sail-listening/audio/G1-L14/r08_c.mp3",
+          "trap": "同字陷阱：聽到 happens 就套用 happened to 造句，離題。"
+        },
+        {
+          "key": "D",
+          "text": "Don't worry—your cloud account will synchronize it to your new device.",
+          "zh": "別擔心——你的雲端帳號會把它同步到你的新裝置上。",
+          "audio": "sail-listening/audio/G1-L14/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What happens to my passkey if I buy a new phone ↔ cloud account will synchronize it",
+      "explanation": "問句擔心換機後密鑰遺失，(D) 說明雲端帳號會自動同步到新裝置，直接解答疑問。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Do you think I should check my bank app on this free cafe Wi-Fi?",
+      "stemZh": "你覺得我應該用這家咖啡廳的免費無線網路查銀行應用程式嗎？",
+      "stemAudio": "sail-listening/audio/G1-L14/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I wouldn't do that—a public network isn't safe for private banking.",
+          "zh": "我不會那麼做——公共網路對私人銀行操作並不安全。",
+          "audio": "sail-listening/audio/G1-L14/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Sure, the iced latte at this cafe tastes amazing.",
+          "zh": "當然，這家咖啡廳的冰拿鐵超好喝的。",
+          "audio": "sail-listening/audio/G1-L14/r09_b.mp3",
+          "trap": "答非所問：只抓到 cafe，沒回答網路安全問題。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I have a free period after English class today.",
+          "zh": "對啊，我今天英文課後有一節空堂。",
+          "audio": "sail-listening/audio/G1-L14/r09_c.mp3",
+          "trap": "一詞多義陷阱：把 free Wi-Fi（免費網路）誤聽成 free period（空堂）。"
+        },
+        {
+          "key": "D",
+          "text": "Wait until I finish checking the math answers with Kevin.",
+          "zh": "等我跟 Kevin 對完數學答案再說。",
+          "audio": "sail-listening/audio/G1-L14/r09_d.mp3",
+          "trap": "同字陷阱：聽到 check 聯想到對答案，離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "check my bank app on free cafe Wi-Fi ↔ public network isn't safe for private banking",
+      "explanation": "對方詢問在公共免費網路使用網銀妥不妥當，(A) 勸阻並點出公共網路不安全，最符合常識與語境。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Is this passkey system really safer than a long, tricky password?",
+      "stemZh": "這套通行密鑰系統真的比又長又複雜的密碼更安全嗎？",
+      "stemAudio": "sail-listening/audio/G1-L14/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, our classroom projector system was fixed this morning.",
+          "zh": "對啊，我們教室的投影機系統今天早上修好了。",
+          "audio": "sail-listening/audio/G1-L14/r10_a.mp3",
+          "trap": "同字陷阱：聽到 system 就離題講投影機系統。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, because the private key stays on your device and can't be phished.",
+          "zh": "是的，因為私密金鑰留在你的裝置裡，不會被釣魚騙走。",
+          "audio": "sail-listening/audio/G1-L14/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "That math problem was way too tricky for me to solve.",
+          "zh": "那題數學對我來說太刁鑽，根本解不出來。",
+          "audio": "sail-listening/audio/G1-L14/r10_c.mp3",
+          "trap": "同字陷阱：只抓到 tricky 就去聊數學題。"
+        },
+        {
+          "key": "D",
+          "text": "I passed the ball to Leo right before the final whistle.",
+          "zh": "我在終場哨聲前把球傳給了 Leo。",
+          "audio": "sail-listening/audio/G1-L14/r10_d.mp3",
+          "trap": "近音陷阱：把 passkey 誤聽成 passed（傳球）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "really safer than a password ↔ Yes, because the private key stays on your device",
+      "explanation": "問句比較通行密鑰與傳統密碼的安全性，(B) 給予肯定並說明私密金鑰留在裝置內的原因，最完整。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why didn't you trust that website? It looked totally real to me.",
+      "stemZh": "你為什麼不信任那個網站？我看起來覺得它完全像真的耶。",
+      "stemAudio": "sail-listening/audio/G1-L14/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I really enjoyed visiting that historical site during our field trip.",
+          "zh": "我很喜歡校外教學去參觀的那個歷史古蹟。",
+          "audio": "sail-listening/audio/G1-L14/r11_a.mp3",
+          "trap": "一詞多義陷阱：把 website（網站）誤當成古蹟景點（site）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I trust my best friend with all my secrets.",
+          "zh": "對啊，我把我所有的秘密都放心告訴我最好的朋友。",
+          "audio": "sail-listening/audio/G1-L14/r11_b.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且偏題談友情。"
+        },
+        {
+          "key": "C",
+          "text": "On the surface it looked fine, but the web link was slightly misspelled.",
+          "zh": "表面上它看起來沒問題，但網址連結有一點拼錯。",
+          "audio": "sail-listening/audio/G1-L14/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Because I forgot to bring my wallet to the bookstore.",
+          "zh": "因為我忘了帶錢包去書店。",
+          "audio": "sail-listening/audio/G1-L14/r11_d.mp3",
+          "trap": "文意無關：沒說明不信任網站的原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "looked totally real ↔ On the surface it looked fine, but the web link was slightly misspelled",
+      "explanation": "對方納悶為何不信任逼真的網站，(C) 用「表面上沒問題，但網址拼錯」精準回應。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "How long does it take to enable fingerprint login on this app?",
+      "stemZh": "在這個應用程式上啟用指紋登入要花多久時間？",
+      "stemAudio": "sail-listening/audio/G1-L14/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My thumb is about five centimeters long.",
+          "zh": "我的大拇指大概五公分長。",
+          "audio": "sail-listening/audio/G1-L14/r12_a.mp3",
+          "trap": "一詞多義陷阱：把 How long（多久）誤當成詢問長度！"
+        },
+        {
+          "key": "B",
+          "text": "It takes twenty minutes to walk from my house to school.",
+          "zh": "從我家走到學校要花二十分鐘。",
+          "audio": "sail-listening/audio/G1-L14/r12_b.mp3",
+          "trap": "答非所問：沒回答應用程式設定時間。"
+        },
+        {
+          "key": "C",
+          "text": "I'm unable to join the basketball game this Friday.",
+          "zh": "我這週五沒辦法參加籃球比賽。",
+          "audio": "sail-listening/audio/G1-L14/r12_c.mp3",
+          "trap": "近音陷阱：把 enable（啟用）聽成 unable（無法）。"
+        },
+        {
+          "key": "D",
+          "text": "Less than a minute—just tap settings and scan your thumb once.",
+          "zh": "不到一分鐘——只要點選設定並掃描一次大拇指就好。",
+          "audio": "sail-listening/audio/G1-L14/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How long does it take to enable ↔ Less than a minute—just tap settings and scan",
+      "explanation": "How long 問所需時間，(D) 回答「不到一分鐘」並補充操作步驟，最自然精準。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "What should I do if a hacker tries to break into my school email?",
+      "stemZh": "如果駭客試圖入侵我的學校信箱，我該怎麼辦？",
+      "stemAudio": "sail-listening/audio/G1-L14/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Change your login right away and enable two-step verification.",
+          "zh": "立刻更改你的登入方式，並啟用兩步驟驗證。",
+          "audio": "sail-listening/audio/G1-L14/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Let's take a ten-minute break after finishing this chapter.",
+          "zh": "我們讀完這一章後休息十分鐘吧。",
+          "audio": "sail-listening/audio/G1-L14/r13_b.mp3",
+          "trap": "一詞多義陷阱：把 break into（入侵）誤聽成 take a break（休息）！"
+        },
+        {
+          "key": "C",
+          "text": "I broke my favorite coffee mug on the floor yesterday.",
+          "zh": "我昨天把最喜歡的馬克杯摔破在地板上了。",
+          "audio": "sail-listening/audio/G1-L14/r13_c.mp3",
+          "trap": "同字陷阱：聽到 break 就去講打破杯子。"
+        },
+        {
+          "key": "D",
+          "text": "The hiking club plans to climb the mountain early Sunday.",
+          "zh": "健行社計畫週日一早去爬山。",
+          "audio": "sail-listening/audio/G1-L14/r13_d.mp3",
+          "trap": "近音陷阱：把 hacker（駭客）聽成 hiker（健行者）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "if a hacker tries to break into ↔ Change your login right away and enable two-step verification",
+      "explanation": "對方詢問帳號遭入侵威脅時的應對方式，(A) 提出立刻改密碼與啟用兩步驟驗證，最正確實用。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Do you think typed passwords will still be common ten years from now?",
+      "stemZh": "你覺得十年後手動輸入的密碼還會很常見嗎？",
+      "stemAudio": "sail-listening/audio/G1-L14/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I typed three whole pages for my history essay last night.",
+          "zh": "我昨晚為歷史報告打了整整三頁。",
+          "audio": "sail-listening/audio/G1-L14/r14_a.mp3",
+          "trap": "同字陷阱：只抓到 typed 就聊打報告。"
+        },
+        {
+          "key": "B",
+          "text": "Probably not—passkeys are already starting to take over.",
+          "zh": "大概不會了——通行密鑰已經開始成為主流了。",
+          "audio": "sail-listening/audio/G1-L14/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, our class reunion is scheduled for next weekend.",
+          "zh": "對啊，我們班的同學會排在下週末。",
+          "audio": "sail-listening/audio/G1-L14/r14_c.mp3",
+          "trap": "文意無關：時間與主題皆不符。"
+        },
+        {
+          "key": "D",
+          "text": "We have many common interests, like music and cycling.",
+          "zh": "我們有很多共同興趣，像是音樂和騎單車。",
+          "audio": "sail-listening/audio/G1-L14/r14_d.mp3",
+          "trap": "一詞多義陷阱：把 common（常見的）誤當成共同興趣。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "still be common ten years from now ↔ Probably not—passkeys are already starting to take over",
+      "explanation": "問句詢問十年後的趨勢預測，(B) 以「大概不會，通行密鑰正逐漸取代」回應，最切題。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why did the teacher lock the class contact list with a private code?",
+      "stemZh": "老師為什麼要用私密密碼把班級聯絡表鎖起來？",
+      "stemAudio": "sail-listening/audio/G1-L14/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the classroom door lock got stuck this morning.",
+          "zh": "因為教室門鎖今天早上卡住了。",
+          "audio": "sail-listening/audio/G1-L14/r15_a.mp3",
+          "trap": "同字陷阱：把資料上鎖誤當成教室門鎖壞掉。"
+        },
+        {
+          "key": "B",
+          "text": "I lost my contact lens during gym class yesterday.",
+          "zh": "我昨天上體育課時弄丟了隱形眼鏡。",
+          "audio": "sail-listening/audio/G1-L14/r15_b.mp3",
+          "trap": "一詞多義陷阱：把 contact list（聯絡表）聽成 contact lens（隱形眼鏡）！"
+        },
+        {
+          "key": "C",
+          "text": "She didn't want students' phone numbers to fall into the wrong hands.",
+          "zh": "她不希望學生的電話號碼落入壞人手中。",
+          "audio": "sail-listening/audio/G1-L14/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, every student on the list joined the science fair.",
+          "zh": "是的，名單上每位學生都參加了科展。",
+          "audio": "sail-listening/audio/G1-L14/r15_d.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why ... lock the class contact list ↔ didn't want students' phone numbers to fall into the wrong hands",
+      "explanation": "回答 Why 需交代動機，(C) 說明老師不想讓學生電話號碼外流給壞人，最合邏輯。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Can I access our group slides from my phone while riding the bus?",
+      "stemZh": "我搭公車的時候可以用手機存取我們小組的簡報嗎？",
+      "stemAudio": "sail-listening/audio/G1-L14/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The children loved playing on the yellow slide at the park.",
+          "zh": "小朋友超愛玩公園裡那座黃色溜滑梯。",
+          "audio": "sail-listening/audio/G1-L14/r16_a.mp3",
+          "trap": "一詞多義陷阱：把 presentation slides（簡報）誤當成溜滑梯！"
+        },
+        {
+          "key": "B",
+          "text": "No, the bus stops right in front of the train station.",
+          "zh": "不，公車剛好停在火車站正前方。",
+          "audio": "sail-listening/audio/G1-L14/r16_b.mp3",
+          "trap": "答非所問：只抓到 bus，沒回答簡報存取問題。"
+        },
+        {
+          "key": "C",
+          "text": "I gladly accepted her invitation to the weekend concert.",
+          "zh": "我欣然接受了她去週末音樂會的邀請。",
+          "audio": "sail-listening/audio/G1-L14/r16_c.mp3",
+          "trap": "近音陷阱：把 access（存取）聽成 accept（接受）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, just sign in to the school platform and open the shared folder.",
+          "zh": "可以啊，只要登入學校平台並打開共用資料夾就好。",
+          "audio": "sail-listening/audio/G1-L14/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Can I access our group slides from my phone ↔ Yes, just sign in to the school platform",
+      "explanation": "問句詢問能否用手機看小組簡報，(D) 肯定回答並說明登入平台開啟資料夾的方式，最貼切。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Did the website ask you to confirm your identity before changing your email?",
+      "stemZh": "那個網站有沒有要求你在更改電子郵件之前先確認身分？",
+      "stemAudio": "sail-listening/audio/G1-L14/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yeah, I had to scan my fingerprint to approve the change.",
+          "zh": "有啊，我必須掃描指紋才能核准這次變更。",
+          "audio": "sail-listening/audio/G1-L14/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I didn't bring enough change to pay for lunch.",
+          "zh": "沒有，我沒帶夠零錢付午餐費。",
+          "audio": "sail-listening/audio/G1-L14/r17_b.mp3",
+          "trap": "一詞多義陷阱：把 changing email（更改信箱）聽成零錢（change）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the flight time was confirmed by the travel agent.",
+          "zh": "對，旅行社人員已經確認了班機時間。",
+          "audio": "sail-listening/audio/G1-L14/r17_c.mp3",
+          "trap": "離題回應：雖然用到 confirm，但情境完全無關。"
+        },
+        {
+          "key": "D",
+          "text": "I checked my email box twice before heading to bed.",
+          "zh": "我睡前檢查了兩次電子郵件信箱。",
+          "audio": "sail-listening/audio/G1-L14/r17_d.mp3",
+          "trap": "答非所問：沒回答有沒有要求驗證身分。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "confirm your identity before changing ↔ had to scan my fingerprint to approve the change",
+      "explanation": "問句詢問改信箱前是否需驗證身分，(A) 回答需要掃描指紋來核准變更，最精準。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "What's the biggest appeal of passkeys for an ordinary user like my mom?",
+      "stemZh": "對像我媽這樣的一般使用者來說，通行密鑰最大的吸引力是什麼？",
+      "stemAudio": "sail-listening/audio/G1-L14/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She peeled three sweet apples for our afternoon snack.",
+          "zh": "她削了三顆甜蘋果當我們下午的點心。",
+          "audio": "sail-listening/audio/G1-L14/r18_a.mp3",
+          "trap": "近音陷阱：把 appeal（吸引力）聽成 peel（削皮）！"
+        },
+        {
+          "key": "B",
+          "text": "She won't have to memorize hard codes—just unlock her phone and go.",
+          "zh": "她不用背很難的密碼——只要解鎖手機就能直接登入。",
+          "audio": "sail-listening/audio/G1-L14/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "My mom usually goes to the market early on Sunday mornings.",
+          "zh": "我媽通常週日一大早會去市場買菜。",
+          "audio": "sail-listening/audio/G1-L14/r18_c.mp3",
+          "trap": "答非所問：只抓到 mom，未提及通行密鑰優點。"
+        },
+        {
+          "key": "D",
+          "text": "The actor appeared in two popular action movies last year.",
+          "zh": "那位演員去年演了兩部很紅的動作片。",
+          "audio": "sail-listening/audio/G1-L14/r18_d.mp3",
+          "trap": "近音陷阱：把 appeal（吸引力）聽成 appear（出現）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "biggest appeal for an ordinary user ↔ won't have to memorize hard codes—just unlock",
+      "explanation": "問句問通行密鑰對一般人的最大優點，(B) 點出免背複雜密碼、解鎖即登入，完全切中要害。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Won't switching to a new login system take too much effort at first?",
+      "stemZh": "一開始換成新的登入系統，會不會太費工夫啊？",
+      "stemAudio": "sail-listening/audio/G1-L14/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please switch off the classroom lights when everyone leaves.",
+          "zh": "大家離開時請把教室的燈關掉。",
+          "audio": "sail-listening/audio/G1-L14/r19_a.mp3",
+          "trap": "同字陷阱：把 switch to（改用）誤當成關燈（switch off）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I arrived at the station first and waited for Ben.",
+          "zh": "對啊，我第一個到車站然後等 Ben。",
+          "audio": "sail-listening/audio/G1-L14/r19_b.mp3",
+          "trap": "答非所問：只抓到 at first 就偏題。"
+        },
+        {
+          "key": "C",
+          "text": "Not really—it's quick to set up and saves lots of time in the long run.",
+          "zh": "其實不會——設定很快，而且長遠來看能省下很多時間。",
+          "audio": "sail-listening/audio/G1-L14/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished painting the first wall yet.",
+          "zh": "還沒，我還沒油漆完第一面牆。",
+          "audio": "sail-listening/audio/G1-L14/r19_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "take too much effort at first ↔ Not really—quick to set up and saves time in the long run",
+      "explanation": "對方擔心轉換系統很麻煩，(C) 先安撫「其實不會」，再強調設定快又長遠省時，最具說服力。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "How does splitting the digital key into two parts protect our accounts?",
+      "stemZh": "把數位金鑰拆成兩部分是怎麼保護我們帳號的？",
+      "stemAudio": "sail-listening/audio/G1-L14/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let's split the pizza bill equally among the four of us.",
+          "zh": "我們四個人平分這份披薩的帳單吧。",
+          "audio": "sail-listening/audio/G1-L14/r20_a.mp3",
+          "trap": "一詞多義陷阱：把 split the key（拆分金鑰）誤當成分帳（split the bill）！"
+        },
+        {
+          "key": "B",
+          "text": "My phone screen split right down the middle when I dropped it.",
+          "zh": "我摔到手機時，螢幕從正中間裂開了。",
+          "audio": "sail-listening/audio/G1-L14/r20_b.mp3",
+          "trap": "同字陷阱：只抓到 split 就聊摔裂螢幕。"
+        },
+        {
+          "key": "C",
+          "text": "You can buy spare car parts at the shop down the street.",
+          "zh": "你可以在街尾那家店買到備用汽車零件。",
+          "audio": "sail-listening/audio/G1-L14/r20_c.mp3",
+          "trap": "一詞多義陷阱：把 two parts（兩部分）誤當成汽車零件。"
+        },
+        {
+          "key": "D",
+          "text": "Because a hacker can't sign in without the private half on your own device.",
+          "zh": "因為駭客沒有你裝置上那一半私密金鑰，就無法登入。",
+          "audio": "sail-listening/audio/G1-L14/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How does splitting the digital key protect ↔ hacker can't sign in without the private half",
+      "explanation": "問句詢問拆分金鑰的防護原理，(D) 清楚說明少了使用者裝置裡的私密那一半駭客就進不去，最精準。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Many ordinary users feel tired of managing dozens of passwords.",
+      "zh": "許多普通使用者對管理幾十組密碼感到厭煩。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd01.mp3",
+      "hint": "聽清楚主詞複數 users，以及介系詞 of 後面接的動名詞。",
+      "phraseNote": "feel tired of + V-ing（對……感到厭煩）",
+      "tip": "users 與 passwords 都是複數，結尾 -s 輕音別漏拼。"
+    },
+    {
+      "id": "fd02",
+      "text": "Reusing one simple code puts your private accounts in danger.",
+      "zh": "重複使用一組簡單密碼會讓你的私密帳號陷入危險。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd02.mp3",
+      "hint": "注意句首的動名詞當主詞，以及句尾表示「處於危險中」的片語。",
+      "phraseNote": "put ... in danger（使……陷入危險）",
+      "tip": "puts 的三單 -s 連著 your 唸得很快，打字時記得加上。"
+    },
+    {
+      "id": "fd03",
+      "text": "A clever thief may pretend to be your local bank.",
+      "zh": "聰明的竊賊可能會假裝成你的當地銀行。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd03.mp3",
+      "hint": "留心字首咬舌音的主詞，以及「假裝成……」的動詞片語。",
+      "phraseNote": "pretend to be（假裝成……）",
+      "tip": "thief 拼字是 i 在 e 前面，別拼成 theif。"
+    },
+    {
+      "id": "fd04",
+      "text": "Never trust strange links sent from an unknown email address.",
+      "zh": "絕對不要信任陌生電子郵件地址寄來的奇怪連結。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd04.mp3",
+      "hint": "注意祈使句開頭的否定副詞，以及過去分詞 sent 的位置。",
+      "phraseNote": "unknown email address（陌生的電子郵件地址）",
+      "tip": "strange links 尾音 s 要留意，unknown 的第一個 n 與 k 不發音。"
+    },
+    {
+      "id": "fd05",
+      "text": "Your private key always remains safe inside your own phone.",
+      "zh": "你的私密金鑰永遠安全地留在你自己的手機裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd05.mp3",
+      "hint": "聽清楚第三人稱單數動詞 remains 後面接的形容詞與地點片語。",
+      "phraseNote": "remain safe（保持安全）",
+      "tip": "always remains 連讀很滑順，留意 remains 結尾的 -s。"
+    },
+    {
+      "id": "fd06",
+      "text": "Simply unlock your device and scan your fingerprint to enter.",
+      "zh": "只要簡單解鎖你的裝置並掃描指紋就能進入。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd06.mp3",
+      "hint": "這句有兩個並列的動作：先「解鎖」，再「掃描」指紋。",
+      "phraseNote": "unlock a device（解鎖裝置）",
+      "tip": "fingerprint 是複合字（finger + print），中間不加空格。"
+    },
+    {
+      "id": "fd07",
+      "text": "Each digital key is split into two separate protective halves.",
+      "zh": "每把數位金鑰都被拆成兩個獨立的防護部分。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd07.mp3",
+      "hint": "注意被動語態 is split，以及句尾「一半」的複數拼法。",
+      "phraseNote": "be split into（被拆分成……）",
+      "tip": "half 的複數要改 f 為 v 加 es，拼作 halves。"
+    },
+    {
+      "id": "fd08",
+      "text": "Tap the green button to approve your new login request.",
+      "zh": "點選綠色按鈕來核准你新的登入請求。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd08.mp3",
+      "hint": "聽清楚動作對象是「綠色按鈕」，後面用不定詞說明目的。",
+      "phraseNote": "approve a request（核准請求）",
+      "tip": "button 與 approve 都有雙子音（tt 與 pp），拼字時多檢查。"
+    },
+    {
+      "id": "fd09",
+      "text": "Please confirm your phone number before finishing the quick setup.",
+      "zh": "完成快速設定之前，請先確認你的手機號碼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd09.mp3",
+      "hint": "注意 before 後面接動名詞，以及句尾「設定」的名詞拼法。",
+      "phraseNote": "confirm your phone number（確認手機號碼）",
+      "tip": "confirm 重音在第二音節 con-FIRM，setup 當名詞可合寫。"
+    },
+    {
+      "id": "fd10",
+      "text": "Even if someone steals your email, your files stay locked.",
+      "zh": "即使有人偷走你的電子郵件，你的檔案仍保持鎖定。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd10.mp3",
+      "hint": "句首是讓步連接詞片語，主句動詞後面接著形容狀態的過去分詞。",
+      "phraseNote": "even if（即使；就算）",
+      "tip": "steals 結尾有 -s，locked 結尾的 -ed 唸輕音 /t/。"
+    },
+    {
+      "id": "fd11",
+      "text": "We locked the list so numbers wouldn't fall into wrong hands.",
+      "zh": "我們鎖住了名單，好讓號碼不會落入壞人手中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd11.mp3",
+      "hint": "聽清楚過去式 locked、縮寫 wouldn't，以及句尾慣用語。",
+      "phraseNote": "fall into the wrong hands（落入壞人手中）",
+      "tip": "wouldn't 的撇號要打對，fall into 連音聽起來像 fa-linto。"
+    },
+    {
+      "id": "fd12",
+      "text": "You can sign in much faster instead of typing symbols.",
+      "zh": "你可以登入得快很多，而不用輸入符號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd12.mp3",
+      "hint": "注意比較級副詞 much faster，以及「而不是」後面加動名詞。",
+      "phraseNote": "sign in（登入）＋ instead of（而不是）",
+      "tip": "symbols 的 y 唸短母音 /ɪ/，別和 simple 拼混。"
+    },
+    {
+      "id": "fd13",
+      "text": "Cloud tools synchronize your passkeys across your phone and tablet.",
+      "zh": "雲端工具會讓你的通行密鑰在手機與平板之間同步。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd13.mp3",
+      "hint": "這句核心是五音節動詞「同步」，後面列出兩種行動裝置。",
+      "phraseNote": "synchronize across devices（跨裝置同步）",
+      "tip": "synchronize 拼字較長：syn-chro-nize，注意 ch 唸 /k/。"
+    },
+    {
+      "id": "fd14",
+      "text": "Avoid checking private bank accounts on a free public network.",
+      "zh": "避免在免費公共網路上查看私人銀行帳號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd14.mp3",
+      "hint": "注意動詞 Avoid 後面直接接 V-ing，以及句尾的「公共網路」。",
+      "phraseNote": "avoid + V-ing（避免做某事）",
+      "tip": "accounts 是複數，network 由 net 與 work 組成。"
+    },
+    {
+      "id": "fd15",
+      "text": "It takes one minute to set up a safer digital signature.",
+      "zh": "設定更安全的數位簽章只需要一分鐘。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd15.mp3",
+      "hint": "用虛主詞 It takes 開頭表示花費時間，句尾是「數位簽章」。",
+      "phraseNote": "set up（設定；建立）＋ digital signature（數位簽章）",
+      "tip": "signature 結尾是 -ture，發音較輕，拼字別漏掉 g。"
+    },
+    {
+      "id": "fd16",
+      "text": "Remember to log out before leaving the school computer lab.",
+      "zh": "離開學校電腦教室之前，記得要先登出。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd16.mp3",
+      "hint": "句首用 Remember to 開頭，before 後面記得搭配動名詞 leaving。",
+      "phraseNote": "log out（登出）",
+      "tip": "log out 連讀成 lo-gout，before leaving 的連音流暢自然。"
+    },
+    {
+      "id": "fd17",
+      "text": "That fake page looked completely honest on the surface yesterday.",
+      "zh": "那個假頁面昨天在表面上看起來完全誠實可信。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd17.mp3",
+      "hint": "聽清楚副詞 completely 修飾 honest，以及表示「表面上」的片語。",
+      "phraseNote": "on the surface（在表面上；乍看之下）",
+      "tip": "honest 的字首 h 不發音，surface 結尾是 -ace。"
+    },
+    {
+      "id": "fd18",
+      "text": "Passkeys greatly reduce the risk of hackers breaking into accounts.",
+      "zh": "通行密鑰大幅降低了駭客入侵帳號的風險。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd18.mp3",
+      "hint": "注意副詞 greatly 修飾動詞 reduce，後面還有「入侵」片語。",
+      "phraseNote": "reduce the risk of（降低……的風險）＋ break into（入侵）",
+      "tip": "reduce 的 c 唸 /s/，breaking into 連讀很快要聽仔細。"
+    },
+    {
+      "id": "fd19",
+      "text": "Many major platforms now enable students to switch to passkeys.",
+      "zh": "許多大型平台現在讓學生能夠改用通行密鑰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L14/fd19.mp3",
+      "hint": "句型是 enable + 人 + to V，後面搭配「改用」片語。",
+      "phraseNote": "enable sb to V（使某人能夠……）＋ switch to（改用）",
+      "tip": "platforms 與 passkeys 都是複數，結尾 -s 別忘記。"
+    },
+    {
+      "id": "fd20",
+      "text": "Safer biometric tools will probably take over within a decade.",
+      "zh": "更安全的生物辨識工具可能會在十年內成為主流。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L14/fd20.mp3",
+      "hint": "聽清楚副詞 probably、動詞片語 take over，以及時間「十年內」。",
+      "phraseNote": "take over（取代；接管）＋ within a decade（十年內）",
+      "tip": "biometric 拆音節很好拼：bio-met-ric；decade 重音在前。"
+    }
+  ]
+}
