@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-learning-system-v83-energy-bars";
+const CACHE_NAME = "english-learning-system-v84-ios-mic-fix";
 const BASE = self.location.pathname.replace(/\/sw\.js$/, "").replace(/\/$/, "") || "";
 const STATIC_ASSETS = [`${BASE}/manifest.webmanifest`, `${BASE}/icon.svg`];
 

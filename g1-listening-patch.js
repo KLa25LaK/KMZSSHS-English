@@ -224,12 +224,16 @@
         audioEl.onerror = null;
         audioEl.onloadedmetadata = null;
         audioEl.onplay = null;
-        audioEl.pause();
-        audioEl.currentTime = 0;
+        if (!audioEl.paused) {
+          audioEl.pause();
+          audioEl.currentTime = 0;
+        }
       } catch (e) {}
     }
     try {
-      if (window.speechSynthesis) window.speechSynthesis.cancel();
+      if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+        window.speechSynthesis.cancel();
+      }
     } catch (e) {}
   }
 
@@ -351,9 +355,11 @@
 
   // === Free Instant Pronunciation Checker (Web Speech API, $0, with Homophone/Phonetic Tolerance & Pause Wait) ===
   var activeRec = null;
+  var lingeringRec = null;
   var activeRecKey = '';
   var activeRecTimer = null;
   var activeRecSilenceTimer = null;
+  var activeRecStartGuard = null;
   var activeRecCancelCb = null;
   var activeRecFinishNowCb = null;
   var POSSESSIVES = ['my', 'your', 'his', 'her', 'its', 'our', 'their', 'ones', 'one'];
@@ -436,6 +442,10 @@
       window.clearTimeout(activeRecSilenceTimer);
       activeRecSilenceTimer = null;
     }
+    if (activeRecStartGuard) {
+      window.clearTimeout(activeRecStartGuard);
+      activeRecStartGuard = null;
+    }
     if (gradeIfSpoken && activeRecFinishNowCb) {
       var fin = activeRecFinishNowCb;
       activeRecFinishNowCb = null;
@@ -450,11 +460,19 @@
     activeRecFinishNowCb = null;
     if (rec) {
       try {
+        rec.onstart = null;
         rec.onresult = null;
         rec.onerror = null;
         rec.onend = null;
         rec.abort();
       } catch (e) {}
+    }
+    if (lingeringRec) {
+      try {
+        lingeringRec.onend = null;
+        lingeringRec.abort();
+      } catch (e) {}
+      lingeringRec = null;
     }
     if (cb) {
       try { cb(); } catch (e) {}
@@ -649,10 +667,37 @@
     activeRec = rec;
     activeRecKey = checkKey;
     var settled = false;
+    var started = false;
     var latestCandidates = [];
     var lastHeardText = '';
 
-    function finish(payload) {
+    function releaseRec(abortIt) {
+      try {
+        rec.onstart = null;
+        rec.onresult = null;
+        rec.onerror = null;
+      } catch (e) {}
+      if (abortIt) {
+        try {
+          rec.onend = null;
+          rec.abort();
+        } catch (e) {}
+      } else {
+        // Let iOS Safari finish native end-of-speech teardown cleanly before next tap
+        lingeringRec = rec;
+        rec.onend = function () {
+          if (lingeringRec === rec) lingeringRec = null;
+        };
+        window.setTimeout(function () {
+          if (lingeringRec === rec) {
+            try { rec.abort(); } catch (e) {}
+            lingeringRec = null;
+          }
+        }, 700);
+      }
+    }
+
+    function finish(payload, abortIt) {
       if (settled) return;
       settled = true;
       if (activeRecTimer) {
@@ -663,12 +708,17 @@
         window.clearTimeout(activeRecSilenceTimer);
         activeRecSilenceTimer = null;
       }
+      if (activeRecStartGuard) {
+        window.clearTimeout(activeRecStartGuard);
+        activeRecStartGuard = null;
+      }
       if (activeRec === rec) {
         activeRec = null;
         activeRecKey = '';
         activeRecCancelCb = null;
         activeRecFinishNowCb = null;
       }
+      releaseRec(!!abortIt);
       onUpdate(payload);
     }
 
@@ -683,13 +733,10 @@
           hitCount: evRes.hitCount,
           totalWords: evRes.totalWords,
           tokens: evRes.tokens
-        });
-      } else if (fromUserStop) {
-        finish({ state: 'error', message: '🔇 還沒收到聲音，請再點 🎤 靠近麥克風唸一次。' });
+        }, !!fromUserStop);
       } else {
-        finish({ state: 'error', message: '🔇 沒有收到聲音，請再點 🎤 靠近麥克風唸一次。' });
+        finish({ state: 'error', message: '🔇 沒有收到聲音，請再點 🎤 靠近麥克風唸一次。' }, true);
       }
-      try { rec.stop(); } catch (e) {}
     }
 
     activeRecCancelCb = function () {
@@ -703,11 +750,30 @@
     onUpdate({
       state: 'listening',
       heard: '',
-      message: kind === 'word' ? '🎤 請唸出字詞…' : '🎤 請唸出例句…（唸完會自動評分，或點 ⏹）'
+      message: '🎤 正在開啟麥克風…'
     });
+
+    rec.onstart = function () {
+      if (settled) return;
+      started = true;
+      if (activeRecStartGuard) {
+        window.clearTimeout(activeRecStartGuard);
+        activeRecStartGuard = null;
+      }
+      onUpdate({
+        state: 'listening',
+        heard: '',
+        message: kind === 'word' ? '🎤 請唸出字詞…' : '🎤 請唸出例句…（唸完自動評分，或點 ⏹）'
+      });
+    };
 
     rec.onresult = function (ev) {
       if (settled) return;
+      started = true;
+      if (activeRecStartGuard) {
+        window.clearTimeout(activeRecStartGuard);
+        activeRecStartGuard = null;
+      }
       var combined = [];
       var allFinal = ev.results.length > 0;
       for (var i = 0; i < ev.results.length; i++) {
@@ -745,8 +811,7 @@
             hitCount: evRes.hitCount,
             totalWords: evRes.totalWords,
             tokens: evRes.tokens
-          });
-          try { rec.stop(); } catch (e) {}
+          }, false);
           return;
         }
 
@@ -765,15 +830,15 @@
         gradeAndStop(false);
         return;
       }
-      var msg = '⚠️ 語音辨識未成功，請再試一次。';
+      var msg = '⚠️ 語音辨識未成功，請再點一次 🎤。';
       if (code === 'not-allowed' || code === 'service-not-allowed') {
-        msg = '⚠️ 請先允許瀏覽器使用麥克風權限，再點一次 🎤。';
+        msg = '⚠️ 請先允許 Safari 使用麥克風權限，再點一次 🎤。';
       } else if (code === 'no-speech') {
         msg = '🔇 沒有聽到聲音，請靠近麥克風再唸一次。';
       } else if (code === 'network') {
         msg = '⚠️ 語音檢測需要網路連線，請確認連線後再試。';
       }
-      finish({ state: 'error', message: msg });
+      finish({ state: 'error', message: msg }, true);
     };
 
     rec.onend = function () {
@@ -781,14 +846,20 @@
       gradeAndStop(false);
     };
 
+    activeRecStartGuard = window.setTimeout(function () {
+      if (!settled && !started) {
+        finish({ state: 'error', message: '⚠️ 麥克風忙碌中，請等 1 秒再點一次 🎤。' }, true);
+      }
+    }, 2500);
+
     activeRecTimer = window.setTimeout(function () {
       if (!settled) gradeAndStop(false);
-    }, kind === 'word' ? 7500 : 12000);
+    }, kind === 'word' ? 8000 : 13000);
 
     try {
       rec.start();
     } catch (e) {
-      finish({ state: 'error', message: '⚠️ 無法啟動麥克風，請確認瀏覽器權限或重新整理後再試。' });
+      finish({ state: 'error', message: '⚠️ 麥克風尚未就緒，請再點一次 🎤。' }, true);
     }
   }
 
