@@ -1,608 +1,608 @@
 {
   "id": "G1-L02",
   "num": 2,
-  "label": "第 02 回：臺英早午餐與生活步調",
-  "enTitle": "Morning Plates: Taiwan vs. Britain",
-  "relatedReading": "對應高一閱讀第 6 篇（4U 12月核心字與片語）",
+  "label": "第 02 回：一杯咖啡背後的公平貿易",
+  "enTitle": "Brewing Fairness: How Ethical Coffee Trade Helps Smallholder Farmers",
+  "relatedReading": "對應高一閱讀第 2 篇",
   "estimatedMin": 15,
   "vocabBank": [
     {
       "id": "vb01",
-      "w": "entirely",
+      "w": "brew",
       "type": "word",
-      "pos": "adv.",
-      "zh": "完全地；徹底地",
-      "colloc": "entirely different（截然不同）",
-      "ex": "Two cultures can treat breakfast in entirely different ways.",
-      "exZh": "兩種文化對待早餐的方式可能截然不同。",
+      "pos": "v.",
+      "zh": "沖泡；煮（咖啡、茶）",
+      "colloc": "brew a fresh cup of coffee（沖一杯新鮮咖啡）",
+      "ex": "My dad brews a pot of black coffee every morning.",
+      "exZh": "我爸爸每天早上都會沖一壺黑咖啡。",
       "audioW": "sail-listening/audio/G1-L02/vb01-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb01-ex.mp3"
     },
     {
       "id": "vb02",
-      "w": "beneath",
+      "w": "journey",
       "type": "word",
-      "pos": "prep.",
-      "zh": "在……之下；隱藏在背後",
-      "colloc": "beneath daily dishes（在日常料理背後）",
-      "ex": "Beneath simple meals lie clues about local culture.",
-      "exZh": "簡單的餐點背後藏著在地文化的線索。",
+      "pos": "n.",
+      "zh": "旅程；歷程",
+      "colloc": "a long journey from farm to cup（從農場到杯中的漫長旅程）",
+      "ex": "Every coffee bean takes a long journey before reaching your cup.",
+      "exZh": "每顆咖啡豆在進到你杯中前都歷經一段漫長旅程。",
       "audioW": "sail-listening/audio/G1-L02/vb02-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb02-ex.mp3"
     },
     {
       "id": "vb03",
-      "w": "pace",
+      "w": "product",
       "type": "word",
       "pos": "n.",
-      "zh": "步調；速度",
-      "colloc": "fast pace（快步調）",
-      "ex": "Corner shops match the fast pace of city mornings.",
-      "exZh": "街角早餐店符合都市早晨的快步調。",
+      "zh": "產品；產物",
+      "colloc": "an ethical product（符合倫理的產品）",
+      "ex": "Shoppers today want to know how each product is made.",
+      "exZh": "現今消費者想知道每項產品是如何製造的。",
       "audioW": "sail-listening/audio/G1-L02/vb03-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb03-ex.mp3"
     },
     {
       "id": "vb04",
-      "w": "flavor",
+      "w": "brand",
       "type": "word",
       "pos": "n.",
-      "zh": "風味；味道",
-      "colloc": "rich flavor（濃郁風味）",
-      "ex": "Garlic sauce adds rich flavor to a warm egg pancake.",
-      "exZh": "蒜蓉醬替熱蛋餅增添濃郁風味。",
+      "zh": "品牌",
+      "colloc": "a well-known coffee brand（知名咖啡品牌）",
+      "ex": "This café only works with brands that treat farmers fairly.",
+      "exZh": "這家咖啡廳只和善待農民的品牌合作。",
       "audioW": "sail-listening/audio/G1-L02/vb04-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb04-ex.mp3"
     },
     {
       "id": "vb05",
-      "w": "customization",
+      "w": "earn",
       "type": "word",
-      "pos": "n.",
-      "zh": "客製化",
-      "colloc": "endless customization（無止盡客製化）",
-      "ex": "Endless customization lets every diner choose their own toppings.",
-      "exZh": "無止盡的客製化讓每位客人挑選自己的配料。",
+      "pos": "v.",
+      "zh": "賺取；獲得",
+      "colloc": "earn a fair income（賺取合理收入）",
+      "ex": "Small farmers work hard all year to earn a living.",
+      "exZh": "小農全年辛勤耕作以賺取微薄生計。",
       "audioW": "sail-listening/audio/G1-L02/vb05-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb05-ex.mp3"
     },
     {
       "id": "vb06",
-      "w": "selection",
+      "w": "profit",
       "type": "word",
       "pos": "n.",
-      "zh": "選擇；供挑選的品項",
-      "colloc": "a huge selection of（種類繁多的……）",
-      "ex": "This shop offers a huge selection of warm drinks.",
-      "exZh": "這家店提供種類繁多的熱飲選擇。",
+      "zh": "利潤；獲益",
+      "colloc": "make a huge profit（賺取龐大利潤）",
+      "ex": "Large companies often keep most of the profit for themselves.",
+      "exZh": "大型企業往往將大部分利潤留給自己。",
       "audioW": "sail-listening/audio/G1-L02/vb06-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb06-ex.mp3"
     },
     {
       "id": "vb07",
-      "w": "directly",
+      "w": "retail",
       "type": "word",
-      "pos": "adv.",
-      "zh": "直接地",
-      "colloc": "cooked directly on（直接在……烹調）",
-      "ex": "The cook poured fresh egg directly onto the hot griddle.",
-      "exZh": "廚師把新鮮蛋液直接倒在滾燙鐵板上。",
+      "pos": "adj.",
+      "zh": "零售的",
+      "colloc": "the retail price（零售價格）",
+      "ex": "Farmers usually receive a tiny share of the retail price.",
+      "exZh": "農民通常只分得零售價格中極小的比例。",
       "audioW": "sail-listening/audio/G1-L02/vb07-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb07-ex.mp3"
     },
     {
       "id": "vb08",
-      "w": "griddle",
+      "w": "produce",
       "type": "word",
-      "pos": "n.",
-      "zh": "鐵板；煎盤",
-      "colloc": "on a hot griddle（在熱鐵板上）",
-      "ex": "Toast and pancakes sizzled side by side on the griddle.",
-      "exZh": "吐司和蛋餅在鐵板上並排滋滋作響。",
+      "pos": "v.",
+      "zh": "生產；出產",
+      "colloc": "produce high-quality beans（生產高品質咖啡豆）",
+      "ex": "Mountain farms in Colombia produce some of the richest beans.",
+      "exZh": "哥倫比亞的山區農場出產風味最醇厚的咖啡豆。",
       "audioW": "sail-listening/audio/G1-L02/vb08-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb08-ex.mp3"
     },
     {
       "id": "vb09",
-      "w": "customize",
+      "w": "struggle",
       "type": "word",
       "pos": "v.",
-      "zh": "客製化；按需求調整",
-      "colloc": "customize an order（客製點餐）",
-      "ex": "Customers can customize their pancake with corn or cheese.",
-      "exZh": "顧客可以把蛋餅客製加玉米或起司。",
+      "zh": "掙扎；苦苦支撐",
+      "colloc": "struggle to pay bills（勉強支付帳單）",
+      "ex": "Many rural families struggle to cover their basic living costs.",
+      "exZh": "許多鄉村家庭苦苦支撐著基本生活開銷。",
       "audioW": "sail-listening/audio/G1-L02/vb09-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb09-ex.mp3"
     },
     {
       "id": "vb10",
-      "w": "flour",
+      "w": "survive",
       "type": "word",
-      "pos": "n.",
-      "zh": "麵粉",
-      "colloc": "soft flour（軟嫩麵粉）",
-      "ex": "A thin sheet of flour forms the base of the pancake.",
-      "exZh": "薄薄一層麵粉皮構成蛋餅的基底。",
+      "pos": "v.",
+      "zh": "生存；挺過",
+      "colloc": "barely survive on low wages（靠微薄工資勉強糊口）",
+      "ex": "Without steady income, small farms can barely survive bad seasons.",
+      "exZh": "若沒有穩定收入，小農場很難撐過欠收季節。",
       "audioW": "sail-listening/audio/G1-L02/vb10-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb10-ex.mp3"
     },
     {
       "id": "vb11",
-      "w": "salty",
+      "w": "region",
       "type": "word",
-      "pos": "adj.",
-      "zh": "鹹的；含鹽的",
-      "colloc": "a salty dish（鹹食）",
-      "ex": "I prefer a salty dish over sweet toast in the morning.",
-      "exZh": "早上比起甜吐司，我更喜歡吃鹹食。",
+      "pos": "n.",
+      "zh": "地區；產區",
+      "colloc": "a coffee-growing region（咖啡產區）",
+      "ex": "Cool nights make this mountain region ideal for growing coffee.",
+      "exZh": "涼爽的夜晚讓這個山區非常適合種植咖啡。",
       "audioW": "sail-listening/audio/G1-L02/vb11-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb11-ex.mp3"
     },
     {
       "id": "vb12",
-      "w": "sauce",
+      "w": "remain",
       "type": "word",
-      "pos": "n.",
-      "zh": "醬汁；調味醬",
-      "colloc": "soy sauce（醬油）",
-      "ex": "A spoon of thick soy sauce completes the classic flavor.",
-      "exZh": "一匙濃郁醬油點亮了這道經典風味。",
+      "pos": "v.",
+      "zh": "依然處於；保持",
+      "colloc": "remain stuck in debt（依然深陷債務）",
+      "ex": "Even after good harvests, some growers remain poor for years.",
+      "exZh": "即使迎來豐收，有些農民仍多年擺脫不了貧困。",
       "audioW": "sail-listening/audio/G1-L02/vb12-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb12-ex.mp3"
     },
     {
       "id": "vb13",
-      "w": "soybean",
+      "w": "trap",
       "type": "word",
-      "pos": "n.",
-      "zh": "大豆；黃豆",
-      "colloc": "soybean milk（豆漿）",
-      "ex": "Warm soybean milk is a favorite drink at corner shops.",
-      "exZh": "熱豆漿是街角早餐店很受歡迎的飲品。",
+      "pos": "v.",
+      "zh": "困住；使陷入",
+      "colloc": "be trapped in poverty（深陷貧困）",
+      "ex": "Unfair market prices can trap farming families for generations.",
+      "exZh": "不公平的市場價格會讓農家世代深陷困境。",
       "audioW": "sail-listening/audio/G1-L02/vb13-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb13-ex.mp3"
     },
     {
       "id": "vb14",
-      "w": "flexibility",
+      "w": "poverty",
       "type": "word",
       "pos": "n.",
-      "zh": "彈性；靈活度",
-      "colloc": "great flexibility（極佳的彈性）",
-      "ex": "Students love the flexibility of grabbing food on the way.",
-      "exZh": "學生喜歡順路買早餐的靈活彈性。",
+      "zh": "貧困；貧窮",
+      "colloc": "escape from poverty（脫離貧困）",
+      "ex": "Fair trade programs help rural communities move out of poverty.",
+      "exZh": "公平貿易計畫協助鄉村社區逐步脫離貧困。",
       "audioW": "sail-listening/audio/G1-L02/vb14-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb14-ex.mp3"
     },
     {
       "id": "vb15",
-      "w": "cafeteria",
+      "w": "condition",
       "type": "word",
       "pos": "n.",
-      "zh": "學校餐廳；自助餐廳",
-      "colloc": "school cafeteria（學校餐廳）",
-      "ex": "Many students pick up sandwiches near the school cafeteria.",
-      "exZh": "許多學生會在學校餐廳附近買三明治。",
+      "zh": "狀況；條件",
+      "colloc": "safe working conditions（安全的工作環境）",
+      "ex": "Ethical labels promise safer working conditions for farm workers.",
+      "exZh": "倫理認證標章承諾提供農場工人更安全的工作條件。",
       "audioW": "sail-listening/audio/G1-L02/vb15-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb15-ex.mp3"
     },
     {
       "id": "vb16",
-      "w": "physical",
+      "w": "conventional",
       "type": "word",
       "pos": "adj.",
-      "zh": "體力的；身體的",
-      "colloc": "physical work（體力工作）",
-      "ex": "Farm workers needed heavy meals for long physical work.",
-      "exZh": "農民需要豐盛餐點來支撐長時間體力工作。",
+      "zh": "傳統的；慣常的",
+      "colloc": "conventional trade（傳統貿易模式）",
+      "ex": "Under conventional trade, growers rarely set their own prices.",
+      "exZh": "在傳統貿易體制下，農民幾乎無法自行定價。",
       "audioW": "sail-listening/audio/G1-L02/vb16-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb16-ex.mp3"
     },
     {
       "id": "vb17",
-      "w": "pile",
+      "w": "economy",
       "type": "word",
-      "pos": "v.",
-      "zh": "堆疊；堆放",
-      "colloc": "pile A onto B（把 A 堆到 B 上）",
-      "ex": "Cooks pile eggs, beans, and meat onto one warm plate.",
-      "exZh": "廚師把蛋、烤豆和肉堆在同一個溫熱盤子上。",
+      "pos": "n.",
+      "zh": "經濟；經濟體",
+      "colloc": "the local economy（當地經濟）",
+      "ex": "Strong coffee exports play a major role in the local economy.",
+      "exZh": "穩健的咖啡出口在當地經濟中扮演關鍵角色。",
       "audioW": "sail-listening/audio/G1-L02/vb17-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb17-ex.mp3"
     },
     {
       "id": "vb18",
-      "w": "plenty",
+      "w": "afford",
       "type": "word",
-      "pos": "pron.",
-      "zh": "大量；充足",
-      "colloc": "plenty of time（充足時間）",
-      "ex": "Relax! We still have plenty of time before the bell.",
-      "exZh": "別急！打鐘前我們還有很充足的時間。",
+      "pos": "v.",
+      "zh": "負擔得起",
+      "colloc": "afford school supplies（負擔得起學用品）",
+      "ex": "With better pay, parents can finally afford books for their kids.",
+      "exZh": "收入改善後，父母終於能負擔孩子買書的費用。",
       "audioW": "sail-listening/audio/G1-L02/vb18-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb18-ex.mp3"
     },
     {
       "id": "vb19",
-      "w": "protein",
+      "w": "lack",
       "type": "word",
-      "pos": "n.",
-      "zh": "蛋白質",
-      "colloc": "plenty of protein（大量蛋白質）",
-      "ex": "Eggs and beans give your body steady protein all morning.",
-      "exZh": "蛋和豆類提供身體一整個上午穩定的蛋白質。",
+      "pos": "v.",
+      "zh": "缺乏；不足",
+      "colloc": "lack clean water（缺乏乾淨水源）",
+      "ex": "Remote farming villages often lack modern roads and clinics.",
+      "exZh": "偏遠農村經常缺乏現代化道路與診所。",
       "audioW": "sail-listening/audio/G1-L02/vb19-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb19-ex.mp3"
     },
     {
       "id": "vb20",
-      "w": "feature",
+      "w": "crop",
       "type": "word",
-      "pos": "v.",
-      "zh": "以……為特色；主打",
-      "colloc": "feature grilled mushrooms（主打烤蘑菇）",
-      "ex": "This weekend cafe features crispy bacon and grilled mushrooms.",
-      "exZh": "這家週末咖啡館主打香脆培根與烤蘑菇。",
+      "pos": "n.",
+      "zh": "農作物；收成",
+      "colloc": "protect a fragile crop（保護脆弱的作物）",
+      "ex": "Heavy rain damaged half of the coffee crop this autumn.",
+      "exZh": "今年秋天的豪雨毀掉了一半的咖啡收成。",
       "audioW": "sail-listening/audio/G1-L02/vb20-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb20-ex.mp3"
     },
     {
       "id": "vb21",
-      "w": "bacon",
+      "w": "offer",
       "type": "word",
-      "pos": "n.",
-      "zh": "培根；燻肉",
-      "colloc": "crispy bacon（香脆培根）",
-      "ex": "The smell of frying bacon filled the warm kitchen.",
-      "exZh": "煎培根的香氣充滿整個溫暖的廚房。",
+      "pos": "v.",
+      "zh": "提供；開價",
+      "colloc": "offer a fair price（開出合理價格）",
+      "ex": "Local buyers sometimes offer much less than the beans are worth.",
+      "exZh": "當地收購商有時開出的價格遠低於咖啡豆的價值。",
       "audioW": "sail-listening/audio/G1-L02/vb21-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb21-ex.mp3"
     },
     {
       "id": "vb22",
-      "w": "sausage",
+      "w": "quality",
       "type": "word",
       "pos": "n.",
-      "zh": "香腸；臘腸",
-      "colloc": "grilled sausages（烤香腸）",
-      "ex": "Two grilled sausages sat beside the baked beans.",
-      "exZh": "兩根烤香腸擺在烤豆旁邊。",
+      "zh": "品質；素質",
+      "colloc": "improve bean quality（提升咖啡豆品質）",
+      "ex": "Careful drying helps farmers raise the quality of every batch.",
+      "exZh": "細心的日曬乾燥有助農民提升每一批豆子的品質。",
       "audioW": "sail-listening/audio/G1-L02/vb22-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb22-ex.mp3"
     },
     {
       "id": "vb23",
-      "w": "grilled",
+      "w": "yield",
       "type": "word",
-      "pos": "adj.",
-      "zh": "炙烤的；炭烤的",
-      "colloc": "grilled mushrooms（烤蘑菇）",
-      "ex": "Grilled mushrooms add a rich earthy taste to brunch.",
-      "exZh": "烤蘑菇替早午餐增添濃郁的香氣。",
+      "pos": "n.",
+      "zh": "產量；收穫量",
+      "colloc": "boost the annual yield（提高年產量）",
+      "ex": "Healthy trees produce a stronger yield over many seasons.",
+      "exZh": "健康的咖啡樹能在多個產季帶來更穩定的產量。",
       "audioW": "sail-listening/audio/G1-L02/vb23-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb23-ex.mp3"
     },
     {
       "id": "vb24",
-      "w": "mushroom",
+      "w": "soil",
       "type": "word",
       "pos": "n.",
-      "zh": "蘑菇",
-      "colloc": "add mushrooms（加蘑菇）",
-      "ex": "What about adding some fresh mushrooms to the rice?",
-      "exZh": "在飯裡加一點新鮮蘑菇怎麼樣？",
+      "zh": "土壤；土地",
+      "colloc": "rich volcanic soil（肥沃的火山土壤）",
+      "ex": "Chemical sprays slowly weaken the soil on steep hillsides.",
+      "exZh": "化學噴劑會逐漸耗損陡峭山坡上的土壤肥力。",
       "audioW": "sail-listening/audio/G1-L02/vb24-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb24-ex.mp3"
     },
     {
       "id": "vb25",
-      "w": "occupy",
+      "w": "pesticide",
       "type": "word",
-      "pos": "v.",
-      "zh": "佔用；佔據（時間／空間）",
-      "colloc": "occupy a slow hour（佔據悠閒一小時）",
-      "ex": "A relaxed weekend brunch can happily occupy an hour.",
-      "exZh": "悠閒的週末早午餐可以愉快地佔去一小時。",
+      "pos": "n.",
+      "zh": "農藥；殺蟲劑",
+      "colloc": "cut down on pesticides（減少使用農藥）",
+      "ex": "Many growers avoid harsh pesticides to keep their water clean.",
+      "exZh": "許多農民避免使用強烈農藥以維護水源潔淨。",
       "audioW": "sail-listening/audio/G1-L02/vb25-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb25-ex.mp3"
     },
     {
       "id": "vb26",
-      "w": "routine",
+      "w": "seek",
       "type": "word",
-      "pos": "n.",
-      "zh": "日常慣例；作息",
-      "colloc": "morning routine（早晨習慣）",
-      "ex": "A simple morning routine reveals a lot about a culture.",
-      "exZh": "簡單的早晨作息能反映許多文化特色。",
+      "pos": "v.",
+      "zh": "尋求；尋找",
+      "colloc": "seek a better solution（尋求更好的解方）",
+      "ex": "Young farmers are seeking fairer ways to sell their harvest.",
+      "exZh": "年輕農民正積極尋求更公平的方式銷售收成。",
       "audioW": "sail-listening/audio/G1-L02/vb26-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb26-ex.mp3"
     },
     {
       "id": "vb27",
-      "w": "blend",
+      "w": "solution",
       "type": "word",
-      "pos": "v.",
-      "zh": "融合；混合",
-      "colloc": "blend two styles（融合兩種風格）",
-      "ex": "Modern brunch spots blend Taiwanese and British dishes.",
-      "exZh": "現代早午餐店融合了臺式與英式料理。",
+      "pos": "n.",
+      "zh": "解決方案；辦法",
+      "colloc": "a lasting solution（長久的解決方案）",
+      "ex": "Direct trade offers a hopeful solution to unstable bean prices.",
+      "exZh": "直接貿易為不穩定的豆價帶來充滿希望的解方。",
       "audioW": "sail-listening/audio/G1-L02/vb27-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb27-ex.mp3"
     },
     {
       "id": "vb28",
-      "w": "suit",
+      "w": "ensure",
       "type": "word",
       "pos": "v.",
-      "zh": "適合；符合",
-      "colloc": "suit busy students（適合忙碌學生）",
-      "ex": "Quick corner shops really suit busy high school students.",
-      "exZh": "快速的街角早餐店非常適合忙碌的高中生。",
+      "zh": "確保；保證",
+      "colloc": "ensure a minimum price（確保最低收購價）",
+      "ex": "Clear contracts ensure that growers get paid on time.",
+      "exZh": "明確的合約能確保種植者準時拿到應得款項。",
       "audioW": "sail-listening/audio/G1-L02/vb28-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb28-ex.mp3"
     },
     {
       "id": "vb29",
-      "w": "release",
+      "w": "benefit",
       "type": "word",
       "pos": "v.",
-      "zh": "釋放；讓……出院；發行",
-      "colloc": "be released from the hospital（出院）",
-      "ex": "Brian is getting better and will be released soon.",
-      "exZh": "Brian 越來越好轉，很快就能出院了。",
+      "zh": "使受益；對……有益",
+      "colloc": "benefit the whole village（造福整個村莊）",
+      "ex": "Community funds benefit both farmers and their neighbors.",
+      "exZh": "社區基金讓農民與鄰里鄉親都能一同受益。",
       "audioW": "sail-listening/audio/G1-L02/vb29-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb29-ex.mp3"
     },
     {
       "id": "vb30",
-      "w": "fuel",
+      "w": "infrastructure",
       "type": "word",
-      "pos": "n./v.",
-      "zh": "燃料；替……提供能量",
-      "colloc": "fuel hours of work（支撐數小時工作）",
-      "ex": "A warm breakfast helps fuel your brain for morning classes.",
-      "exZh": "熱騰騰的早餐替你上午上課的大腦補充能量。",
+      "pos": "n.",
+      "zh": "基礎設施",
+      "colloc": "invest in infrastructure（投資基礎建設）",
+      "ex": "Extra trade money helps build basic infrastructure like bridges.",
+      "exZh": "額外的貿易回饋金有助興建橋梁等基礎設施。",
       "audioW": "sail-listening/audio/G1-L02/vb30-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb30-ex.mp3"
     },
     {
       "id": "vb31",
-      "w": "offer",
+      "w": "access",
       "type": "word",
-      "pos": "v./n.",
-      "zh": "提供；主動給予",
-      "colloc": "offer free samples（提供免費試吃）",
-      "ex": "The company offered free bean samples in eighteen eighty-six.",
-      "exZh": "這家公司在一八八六年提供免費烤豆試吃。",
+      "pos": "n.",
+      "zh": "取得管道；使用權",
+      "colloc": "access to clean water（取得乾淨水源的管道）",
+      "ex": "Fair wages give children better access to high school education.",
+      "exZh": "合理薪資讓孩子有更多機會接受高中教育。",
       "audioW": "sail-listening/audio/G1-L02/vb31-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb31-ex.mp3"
     },
     {
       "id": "vb32",
-      "w": "tradition",
+      "w": "organic",
       "type": "word",
-      "pos": "n.",
-      "zh": "傳統",
-      "colloc": "a proud tradition（引以為傲的傳統）",
-      "ex": "Eating a full Sunday brunch is a proud family tradition.",
-      "exZh": "享用豐盛週日早午餐是全家引以為傲的傳統。",
+      "pos": "adj.",
+      "zh": "有機的；天然的",
+      "colloc": "organic farming methods（有機耕作方式）",
+      "ex": "Organic coffee grows without synthetic sprays or harsh chemicals.",
+      "exZh": "有機咖啡在不使用人工噴劑與劇烈化學藥劑下栽培。",
       "audioW": "sail-listening/audio/G1-L02/vb32-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb32-ex.mp3"
     },
     {
       "id": "vb33",
-      "w": "honest",
+      "w": "practical",
       "type": "word",
       "pos": "adj.",
-      "zh": "誠實的；老實說的",
-      "colloc": "to be honest（老實說）",
-      "ex": "To be honest, I'm too sleepy to cook on weekday mornings.",
-      "exZh": "老實說，平日早上我太睏了根本沒辦法自己煮。",
+      "zh": "實際的；切實可行的",
+      "colloc": "take practical steps（採取實際行動）",
+      "ex": "Checking for a fair trade seal is one practical choice.",
+      "exZh": "購物時留意公平貿易標章是相當實際的選擇。",
       "audioW": "sail-listening/audio/G1-L02/vb33-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb33-ex.mp3"
     },
     {
       "id": "vb34",
-      "w": "unhurried",
+      "w": "smallholder",
       "type": "word",
-      "pos": "adj.",
-      "zh": "從容的；不慌不忙的",
-      "colloc": "unhurried time（從容的時光）",
-      "ex": "British brunch honors unhurried time with family.",
-      "exZh": "英式早午餐珍視與家人從容共度的時光。",
+      "pos": "n.",
+      "zh": "小農；小規模農戶",
+      "colloc": "support smallholder farmers（支持小規模農戶）",
+      "ex": "Most of the world's coffee is grown by smallholder families.",
+      "exZh": "全球絕大多數咖啡都是由小農家庭所栽種。",
       "audioW": "sail-listening/audio/G1-L02/vb34-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb34-ex.mp3"
     },
     {
       "id": "vb35",
-      "w": "comfort",
+      "w": "middleman",
       "type": "word",
       "pos": "n.",
-      "zh": "舒適；慰藉",
-      "colloc": "a symbol of comfort（舒適的象徵）",
-      "ex": "Hot soup on a rainy morning brings instant comfort.",
-      "exZh": "下雨天早上一碗熱湯帶來立刻的慰藉。",
+      "zh": "中間商；仲介",
+      "colloc": "depend on a middleman（依賴中間商）",
+      "ex": "Without trucks of their own, growers rely on a middleman.",
+      "exZh": "由於沒有自己的貨車，農民只得仰賴中間商收購。",
       "audioW": "sail-listening/audio/G1-L02/vb35-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb35-ex.mp3"
     },
     {
       "id": "vb36",
-      "w": "set the tone",
+      "w": "let alone",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "（替某事物）定下基調",
-      "colloc": "set the tone for the day",
-      "ex": "A calm morning meal can set the tone for the whole day.",
-      "exZh": "一頓平靜的早餐能為整天定下基調。",
+      "zh": "更不用說；遑論",
+      "colloc": "can barely eat, let alone save money（勉強溫飽，更別說存錢）",
+      "ex": "Some farmers can barely buy food, let alone new tools.",
+      "exZh": "有些農民連買食物都吃力，更不用說添購新農具。",
       "audioW": "sail-listening/audio/G1-L02/vb36-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb36-ex.mp3"
     },
     {
       "id": "vb37",
-      "w": "take a look at",
+      "w": "vicious circle",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "看一看；檢視……",
-      "colloc": "take a look at the menu",
-      "ex": "Take a look at the menu before you decide what to order.",
-      "exZh": "決定點什麼之前先看一看菜單吧。",
+      "zh": "惡性循環",
+      "colloc": "break a vicious circle（打破惡性循環）",
+      "ex": "Low prices and poor soil create a painful vicious circle.",
+      "exZh": "低廉售價與貧瘠土壤形成了令人無奈的惡性循環。",
       "audioW": "sail-listening/audio/G1-L02/vb37-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb37-ex.mp3"
     },
     {
       "id": "vb38",
-      "w": "ask for",
+      "w": "from the ground up",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "要求……；點餐指定……",
-      "colloc": "ask for less sugar",
-      "ex": "I always ask for less sugar in my warm soybean milk.",
-      "exZh": "我點熱豆漿時總是會要求少糖。",
+      "zh": "從頭開始；從根本重建",
+      "colloc": "rebuild a system from the ground up（從根本重建制度）",
+      "ex": "They built their coffee cooperative from the ground up.",
+      "exZh": "他們從零開始一手建立起自己的咖啡合作社。",
       "audioW": "sail-listening/audio/G1-L02/vb38-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb38-ex.mp3"
     },
     {
       "id": "vb39",
-      "w": "grow out of",
+      "w": "as well",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "發展自……；源自……",
-      "colloc": "grow out of farm life",
-      "ex": "The classic full breakfast grew out of farm working life.",
-      "exZh": "經典英式全餐發展自農耕勞動生活。",
+      "zh": "也；同樣地",
+      "colloc": "protect nature as well（同時也保護自然）",
+      "ex": "Fair trade helps workers and protects local rivers as well.",
+      "exZh": "公平貿易不僅幫助工人，同時也保護當地河川。",
       "audioW": "sail-listening/audio/G1-L02/vb39-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb39-ex.mp3"
     },
     {
       "id": "vb40",
-      "w": "run on",
+      "w": "at once",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "以……為動力運轉",
-      "colloc": "run on electricity",
-      "ex": "This new kitchen machine runs on a lot of electricity.",
-      "exZh": "這台新廚房機器運轉時消耗大量電力。",
+      "zh": "同時；立刻",
+      "colloc": "solve everything at once（一次解決所有問題）",
+      "ex": "No single label can fix global poverty all at once.",
+      "exZh": "沒有任何單一標章能一口氣解決全球貧窮問題。",
       "audioW": "sail-listening/audio/G1-L02/vb40-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb40-ex.mp3"
     },
     {
       "id": "vb41",
-      "w": "go well with",
+      "w": "in the end",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "與……很搭；很配",
-      "colloc": "go well with toast",
-      "ex": "Garlic soy sauce goes really well with an egg pancake.",
-      "exZh": "蒜蓉醬油跟蛋餅非常搭。",
+      "zh": "最後；說到底",
+      "colloc": "pay off in the end（最終獲得回報）",
+      "ex": "In the end, honest trade helps both growers and drinkers.",
+      "exZh": "說到底，誠信貿易對種植者與消費者都有好處。",
       "audioW": "sail-listening/audio/G1-L02/vb41-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb41-ex.mp3"
     },
     {
       "id": "vb42",
-      "w": "in short supply",
+      "w": "in return",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "供應短缺；缺貨",
-      "colloc": "be in short supply",
-      "ex": "Fresh meat was in short supply during the war.",
-      "exZh": "戰爭期間新鮮肉類供應嚴重短缺。",
+      "zh": "作為回報；相對地",
+      "colloc": "deliver finer beans in return（以更優質的豆子作為回報）",
+      "ex": "Buyers pay fair rates, and farmers deliver better beans in return.",
+      "exZh": "買家支付合理價格，農民則以更優質的咖啡豆作為回報。",
       "audioW": "sail-listening/audio/G1-L02/vb42-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb42-ex.mp3"
     },
     {
       "id": "vb43",
-      "w": "instead of",
+      "w": "make ends meet",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "而不是……；代替……",
-      "colloc": "instead of sweet toast",
-      "ex": "Today I picked salty dumplings instead of sweet toast.",
-      "exZh": "今天我選了鹹水餃而不是甜吐司。",
+      "zh": "維持生計；收支平衡",
+      "colloc": "struggle to make ends meet（勉強維持生計）",
+      "ex": "When market prices drop, small farms struggle to make ends meet.",
+      "exZh": "當市場價格下跌時，小農場便難以維持基本生計。",
       "audioW": "sail-listening/audio/G1-L02/vb43-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb43-ex.mp3"
     },
     {
       "id": "vb44",
-      "w": "look forward to",
+      "w": "in the long run",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "期待……（後接名詞／V-ing）",
-      "colloc": "look forward to trying",
-      "ex": "I'm looking forward to trying that new brunch cafe.",
-      "exZh": "我很期待去試試那家新的早午餐店。",
+      "zh": "從長遠來看",
+      "colloc": "save money in the long run（長遠來看更省錢）",
+      "ex": "Caring for the soil brings healthier crops in the long run.",
+      "exZh": "悉心照料土壤從長遠來看能帶來更健康的作物。",
       "audioW": "sail-listening/audio/G1-L02/vb44-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb44-ex.mp3"
     },
     {
       "id": "vb45",
-      "w": "in advance",
+      "w": "pay off",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "事先；提前",
-      "colloc": "order in advance",
-      "ex": "Let's order our breakfast online ten minutes in advance.",
-      "exZh": "我們提前十分鐘在線上點早餐吧。",
+      "zh": "獲得回報；奏效",
+      "colloc": "hard work pays off（努力終有回報）",
+      "ex": "Years of organic farming finally paid off with better prices.",
+      "exZh": "多年來投入有機耕作終於在更佳的售價上得到回報。",
       "audioW": "sail-listening/audio/G1-L02/vb45-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb45-ex.mp3"
     },
     {
       "id": "vb46",
-      "w": "on one's way to",
+      "w": "break free from",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "在去……的路上",
-      "colloc": "on the way to school",
-      "ex": "Students grab warm buns on their way to school.",
-      "exZh": "學生在上學路上順手買熱包子。",
+      "zh": "擺脫；掙脫",
+      "colloc": "break free from debt（擺脫債務）",
+      "ex": "Stable contracts helped the village break free from heavy debt.",
+      "exZh": "穩定的合約幫助這個村莊擺脫沉重的債務壓力。",
       "audioW": "sail-listening/audio/G1-L02/vb46-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb46-ex.mp3"
     },
     {
       "id": "vb47",
-      "w": "side by side",
+      "w": "on top of that",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "並排地；肩並肩地",
-      "colloc": "cook side by side",
-      "ex": "Egg pancakes and hash browns sizzled side by side.",
-      "exZh": "蛋餅和薯餅在鐵板上並排滋滋煎著。",
+      "zh": "除此之外；更有甚者",
+      "colloc": "and on top of that（而且除此之外）",
+      "ex": "The harvest was small, and on top of that, prices fell.",
+      "exZh": "收成已經欠佳，雪上加霜的是收購價又跟著下跌。",
       "audioW": "sail-listening/audio/G1-L02/vb47-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb47-ex.mp3"
     },
     {
       "id": "vb48",
-      "w": "a bunch of",
+      "w": "go hand in hand",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "一群；許多",
-      "colloc": "a bunch of brunch spots",
-      "ex": "A bunch of new brunch spots opened near the station.",
-      "exZh": "車站附近開了許多家新的早午餐店。",
+      "zh": "息息相關；相輔相成",
+      "colloc": "quality and fairness go hand in hand（品質與公平相輔相成）",
+      "ex": "Better farmer pay and tastier coffee often go hand in hand.",
+      "exZh": "較佳的農民報酬與更美味的咖啡往往相輔相成。",
       "audioW": "sail-listening/audio/G1-L02/vb48-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb48-ex.mp3"
     },
     {
       "id": "vb49",
-      "w": "rather than",
+      "w": "make a difference",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "與其……不如；而不是",
-      "colloc": "rather than rushing out",
-      "ex": "She prefers sitting down for tea rather than rushing out.",
-      "exZh": "比起匆忙出門，她更喜歡坐下來喝杯茶。",
+      "zh": "帶來改變；發揮影響力",
+      "colloc": "make a real difference（帶來實質改變）",
+      "ex": "Even choosing one ethical bag of beans can make a difference.",
+      "exZh": "哪怕只是挑一包公平貿易咖啡豆，也能帶來改變。",
       "audioW": "sail-listening/audio/G1-L02/vb49-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb49-ex.mp3"
     },
     {
       "id": "vb50",
-      "w": "hardly anymore",
+      "w": "stand behind",
       "type": "phrase",
       "pos": "phr.",
-      "zh": "如今幾乎不再……",
-      "colloc": "eat it hardly anymore",
-      "ex": "Most busy workers cook heavy fried meals hardly anymore.",
-      "exZh": "多數忙碌上班族如今幾乎不再煮油煎大餐了。",
+      "zh": "支持；力挺",
+      "colloc": "stand behind local growers（力挺在地農民）",
+      "ex": "Customers love brands that truly stand behind their growers.",
+      "exZh": "消費者喜愛真正力挺自家農民的咖啡品牌。",
       "audioW": "sail-listening/audio/G1-L02/vb50-w.mp3",
       "audioEx": "sail-listening/audio/G1-L02/vb50-ex.mp3"
     }
@@ -610,2482 +610,2488 @@
   "step1_cloze": [
     {
       "id": "c01",
-      "text": "This corner shop offers a huge selection of hot drinks and snacks.",
-      "zh": "這家街角小店提供種類繁多的熱飲與點心。",
+      "text": "Before you brew your morning coffee, think about its long journey here.",
+      "zh": "在你沖泡早安咖啡前，不妨想想它來到這裡的漫長旅程。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c01.mp3",
       "tokens": [
-        "This ",
+        "Before you ",
         {
-          "blank": "corner"
+          "blank": "brew"
         },
-        " shop ",
-        {
-          "blank": "offers"
-        },
-        " a huge ",
-        {
-          "blank": "selection"
-        },
-        " of hot ",
-        {
-          "blank": "drinks"
-        },
-        " and ",
-        {
-          "blank": "snacks"
-        },
-        "."
-      ],
-      "choices": [
-        "section",
-        "drinks",
-        "station",
-        "corner",
-        "snacks",
-        "offers",
-        "selection",
-        "brings",
-        "dishes"
-      ],
-      "phraseNote": "a huge selection of ...（種類繁多的……）",
-      "tip": "注意音節數：selection（三音節，選擇）vs section（兩音節，區塊）。"
-    },
-    {
-      "id": "c02",
-      "text": "Excuse me, could I ask for less sugar in my soybean milk?",
-      "zh": "不好意思，我的豆漿可以少糖嗎？",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c02.mp3",
-      "tokens": [
-        {
-          "blank": "Excuse"
-        },
-        " me, could I ",
-        {
-          "blank": "ask"
-        },
-        " for ",
-        {
-          "blank": "less"
-        },
-        " ",
-        {
-          "blank": "sugar"
-        },
-        " in my ",
-        {
-          "blank": "soybean"
-        },
-        " milk?"
-      ],
-      "choices": [
-        "sugar",
-        "Excuse",
-        "salt",
-        "soybean",
-        "answer",
-        "ask",
-        "sauce",
-        "act",
-        "less"
-      ],
-      "phraseNote": "ask for + 名詞（點餐指定／要求……）：如 ask for less sugar / less ice。",
-      "tip": "ask for 連音時 k 音輕化，聽起來很像 as-for。"
-    },
-    {
-      "id": "c03",
-      "text": "Relax! We still have plenty of time before the eight fifteen bus.",
-      "zh": "放輕鬆！八點十五分的公車來之前我們還有很多時間。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/c03.mp3",
-      "tokens": [
-        {
-          "blank": "Relax"
-        },
-        "! We still have ",
-        {
-          "blank": "plenty"
-        },
-        " of ",
-        {
-          "blank": "time"
-        },
-        " before the ",
-        {
-          "blank": "eight"
-        },
-        " ",
-        {
-          "blank": "fifteen"
-        },
-        " bus."
-      ],
-      "choices": [
-        "twenty",
-        "Relax",
-        "fifty",
-        "time",
-        "eighteen",
-        "eight",
-        "fifteen",
-        "empty",
-        "plenty"
-      ],
-      "phraseNote": "plenty of + 名詞（大量／充足的……）",
-      "tip": "經典近音陷阱：plenty（很多）vs twenty（二十）；eight fifteen 別聽成 eighteen。"
-    },
-    {
-      "id": "c04",
-      "text": "Farm workers needed heavy meals for long hours of physical work.",
-      "zh": "農民需要豐盛餐點來支撐數小時的體力勞動。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c04.mp3",
-      "tokens": [
-        "Farm ",
-        {
-          "blank": "workers"
-        },
-        " ",
-        {
-          "blank": "needed"
-        },
-        " ",
-        {
-          "blank": "heavy"
-        },
-        " meals for long hours of ",
-        {
-          "blank": "physical"
-        },
-        " ",
-        {
-          "blank": "work"
-        },
-        "."
-      ],
-      "choices": [
-        "heavy",
-        "work",
-        "local",
-        "walk",
-        "needed",
-        "week",
-        "physical",
-        "typical",
-        "workers"
-      ],
-      "phraseNote": "",
-      "tip": "work /wɜːrk/ 有捲舌音，walk /wɔːk/ 沒有，搭配 Farm workers 語境很清楚。"
-    },
-    {
-      "id": "c05",
-      "text": "The cafe features grilled mushrooms beside warm buttered toast.",
-      "zh": "這家咖啡館主打在熱奶油吐司旁搭配烤蘑菇。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/c05.mp3",
-      "tokens": [
-        "The ",
-        {
-          "blank": "cafe"
-        },
-        " ",
-        {
-          "blank": "features"
-        },
-        " ",
-        {
-          "blank": "grilled"
-        },
-        " ",
-        {
-          "blank": "mushrooms"
-        },
-        " beside warm buttered ",
-        {
-          "blank": "toast"
-        },
-        "."
-      ],
-      "choices": [
-        "sausages",
-        "cafe",
-        "mushrooms",
-        "features",
-        "grilled",
-        "teachers",
-        "noodles",
-        "pictures",
-        "toast"
-      ],
-      "phraseNote": "feature + 菜色（主打／以……為特色）",
-      "tip": "features 長母音 fee-，別和 pictures 或 teachers 聽混了。"
-    },
-    {
-      "id": "c06",
-      "text": "Few Britons eat a full fried breakfast on busy weekdays anymore.",
-      "zh": "如今已很少有英國人在忙碌的平日吃一整盤油煎英式早餐。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c06.mp3",
-      "tokens": [
-        {
-          "blank": "Few"
-        },
-        " Britons eat a ",
-        {
-          "blank": "full"
-        },
-        " ",
-        {
-          "blank": "fried"
-        },
-        " breakfast on ",
-        {
-          "blank": "busy"
-        },
-        " ",
-        {
-          "blank": "weekdays"
-        },
-        " anymore."
-      ],
-      "choices": [
-        "Two",
-        "rainy",
-        "full",
-        "Few",
-        "fried",
-        "busy",
-        "True",
-        "weekdays",
-        "lazy"
-      ],
-      "phraseNote": "Few + 複數名詞 ... anymore（如今幾乎很少人再……）：Few 帶有否定含義！",
-      "tip": "漏聽句首 Few 會把整句聽成肯定，務必留意！"
-    },
-    {
-      "id": "c07",
-      "text": "A calm morning meal can set the tone for your whole day.",
-      "zh": "一頓平靜的早餐能為你整天定下基調。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/c07.mp3",
-      "tokens": [
-        "A ",
-        {
-          "blank": "calm"
-        },
-        " ",
+        " your ",
         {
           "blank": "morning"
         },
-        " meal can ",
+        " coffee, ",
         {
-          "blank": "set"
+          "blank": "think"
         },
-        " the ",
+        " about its ",
         {
-          "blank": "tone"
+          "blank": "long"
         },
-        " for your ",
+        " ",
         {
-          "blank": "whole"
+          "blank": "journey"
         },
-        " day."
+        " here."
       ],
       "choices": [
-        "sit",
-        "tone",
-        "town",
-        "set",
-        "whole",
-        "send",
-        "calm",
-        "time",
-        "morning"
+        "moving",
+        "long",
+        "journey",
+        "think",
+        "journal",
+        "morning",
+        "brew",
+        "blue",
+        "thank"
       ],
-      "phraseNote": "set the tone for ...（為……定下基調）",
-      "tip": "tone /toʊn/ 注意長母音 o，別誤聽成 town 或 time。"
+      "phraseNote": "brew coffee（沖煮咖啡）；think about（思考……）",
+      "tip": "注意 brew 的 r 捲舌音別聽成 blue，journey 尾音輕柔別和 journal 混淆。"
+    },
+    {
+      "id": "c02",
+      "text": "Big brands earn large profits while farmers receive a tiny retail share.",
+      "zh": "大品牌賺取龐大利潤，而農民只分得極小的零售比例。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c02.mp3",
+      "tokens": [
+        "Big ",
+        {
+          "blank": "brands"
+        },
+        " ",
+        {
+          "blank": "earn"
+        },
+        " large ",
+        {
+          "blank": "profits"
+        },
+        " while farmers receive a ",
+        {
+          "blank": "tiny"
+        },
+        " ",
+        {
+          "blank": "retail"
+        },
+        " share."
+      ],
+      "choices": [
+        "learn",
+        "earn",
+        "products",
+        "retail",
+        "detail",
+        "tiny",
+        "brands",
+        "blends",
+        "profits"
+      ],
+      "phraseNote": "earn profits（賺取利潤）；retail share（零售分潤）",
+      "tip": "brands 與 blends、retail 與 detail 發音相近，聽力時要搭配前後文辨別。"
+    },
+    {
+      "id": "c03",
+      "text": "Many smallholder families struggle each year just to make ends meet.",
+      "zh": "許多小農家庭每年都苦苦掙扎，只求勉強維持生計。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/c03.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "smallholder"
+        },
+        " families ",
+        {
+          "blank": "struggle"
+        },
+        " ",
+        {
+          "blank": "each"
+        },
+        " year just to ",
+        {
+          "blank": "make"
+        },
+        " ends ",
+        {
+          "blank": "meet"
+        },
+        "."
+      ],
+      "choices": [
+        "struggle",
+        "meat",
+        "each",
+        "take",
+        "smallholder",
+        "meet",
+        "stranger",
+        "make",
+        "smaller"
+      ],
+      "phraseNote": "make ends meet（維持生計、收支相抵）",
+      "tip": "make ends meet 唸快時 ends 的 d 會弱化，聽起來像 make enz meet。"
+    },
+    {
+      "id": "c04",
+      "text": "Under conventional trade, growers often remain trapped in deep poverty.",
+      "zh": "在傳統貿易模式下，種植者往往依然深陷嚴重貧困。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c04.mp3",
+      "tokens": [
+        "Under ",
+        {
+          "blank": "conventional"
+        },
+        " trade, ",
+        {
+          "blank": "growers"
+        },
+        " often ",
+        {
+          "blank": "remain"
+        },
+        " ",
+        {
+          "blank": "trapped"
+        },
+        " in deep ",
+        {
+          "blank": "poverty"
+        },
+        "."
+      ],
+      "choices": [
+        "trapped",
+        "property",
+        "remain",
+        "growers",
+        "poverty",
+        "dropped",
+        "remind",
+        "conventional",
+        "convenient"
+      ],
+      "phraseNote": "remain trapped in ...（依然受困於……）",
+      "tip": "注意 conventional（傳統的）有四個音節，千萬別聽成 convenient（方便的）。"
+    },
+    {
+      "id": "c05",
+      "text": "Some villages cannot afford clean water, let alone modern farming tools.",
+      "zh": "有些村莊連乾淨的水源都負擔不起，更不用說現代農具了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/c05.mp3",
+      "tokens": [
+        "Some ",
+        {
+          "blank": "villages"
+        },
+        " cannot ",
+        {
+          "blank": "afford"
+        },
+        " ",
+        {
+          "blank": "clean"
+        },
+        " water, let ",
+        {
+          "blank": "alone"
+        },
+        " modern farming ",
+        {
+          "blank": "tools"
+        },
+        "."
+      ],
+      "choices": [
+        "alone",
+        "tools",
+        "effort",
+        "valleys",
+        "rules",
+        "villages",
+        "clean",
+        "afford",
+        "along"
+      ],
+      "phraseNote": "let alone（更不用說）：常用於否定句後半部加強語氣。",
+      "tip": "let alone 連音時 t 會彈舌變輕，聽起來像 le-dalone，靠前文否定詞就能預判。"
+    },
+    {
+      "id": "c06",
+      "text": "Because they lack trucks, remote farmers depend heavily on a middleman.",
+      "zh": "由於缺乏貨車，偏遠農民高度依賴中間商來收購作物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c06.mp3",
+      "tokens": [
+        "Because they ",
+        {
+          "blank": "lack"
+        },
+        " ",
+        {
+          "blank": "trucks"
+        },
+        ", ",
+        {
+          "blank": "remote"
+        },
+        " farmers ",
+        {
+          "blank": "depend"
+        },
+        " heavily on a ",
+        {
+          "blank": "middleman"
+        },
+        "."
+      ],
+      "choices": [
+        "middleman",
+        "trucks",
+        "lock",
+        "lack",
+        "tracks",
+        "remote",
+        "defend",
+        "depend",
+        "remove"
+      ],
+      "phraseNote": "depend heavily on（高度依賴）；lack + N（缺乏……）",
+      "tip": "lack 的母音較扁，別聽成 lock；trucks 和 tracks 也要靠母音區分。"
+    },
+    {
+      "id": "c07",
+      "text": "When buyers offer low prices, growers barely survive a difficult harvest season.",
+      "zh": "當買家開出低價時，農民很難撐過艱辛的收成季節。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/c07.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "buyers"
+        },
+        " ",
+        {
+          "blank": "offer"
+        },
+        " low ",
+        {
+          "blank": "prices"
+        },
+        ", growers barely ",
+        {
+          "blank": "survive"
+        },
+        " a difficult harvest ",
+        {
+          "blank": "season"
+        },
+        "."
+      ],
+      "choices": [
+        "offer",
+        "season",
+        "survive",
+        "service",
+        "buyers",
+        "prices",
+        "prizes",
+        "reason",
+        "often"
+      ],
+      "phraseNote": "offer low prices（開出低價）；barely survive（勉強撐過）",
+      "tip": "prices（價格）的結尾是無聲 s，prizes（獎品）是有聲 z，聽清尾音！"
     },
     {
       "id": "c08",
-      "text": "Customers can customize their egg pancake with extra cheese.",
-      "zh": "顧客可以把他們的蛋餅客製化加上雙倍起司。",
+      "text": "Poor soil and harsh pesticides can slowly hurt the annual crop yield.",
+      "zh": "貧瘠的土壤和強烈農藥會慢慢損害每年的作物產量。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c08.mp3",
       "tokens": [
+        "Poor ",
         {
-          "blank": "Customers"
+          "blank": "soil"
         },
-        " can ",
+        " and ",
         {
-          "blank": "customize"
-        },
-        " their egg ",
-        {
-          "blank": "pancake"
-        },
-        " with ",
-        {
-          "blank": "extra"
+          "blank": "harsh"
         },
         " ",
         {
-          "blank": "cheese"
+          "blank": "pesticides"
+        },
+        " can slowly ",
+        {
+          "blank": "hurt"
+        },
+        " the annual crop ",
+        {
+          "blank": "yield"
         },
         "."
       ],
       "choices": [
-        "pancake",
-        "cheese",
-        "empty",
-        "enter",
-        "custom",
-        "Customers",
-        "customize",
-        "extra",
-        "customer"
+        "oil",
+        "practices",
+        "hurt",
+        "field",
+        "soil",
+        "harsh",
+        "yield",
+        "heart",
+        "pesticides"
       ],
-      "phraseNote": "",
-      "tip": "聽清字尾 -ize（動詞「客製化」），別和名詞 customer（顧客）混淆！"
+      "phraseNote": "annual crop yield（年作物產量）",
+      "tip": "soil 開頭的 s 音要聽清楚，yield（產量）別和 field（田地）搞混。"
     },
     {
       "id": "c09",
-      "text": "Garlic soy sauce goes really well with a warm egg pancake.",
-      "zh": "蒜蓉醬油跟熱蛋餅非常搭。",
+      "text": "Falling bean quality and lower pay often create a painful vicious circle.",
+      "zh": "咖啡豆品質下滑與收入降低，常常形成令人苦惱的惡性循環。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c09.mp3",
       "tokens": [
+        "Falling bean ",
         {
-          "blank": "Garlic"
+          "blank": "quality"
         },
-        " soy ",
+        " and ",
         {
-          "blank": "sauce"
+          "blank": "lower"
         },
-        " ",
+        " pay often ",
         {
-          "blank": "goes"
+          "blank": "create"
         },
-        " really ",
+        " a painful ",
         {
-          "blank": "well"
-        },
-        " with a ",
-        {
-          "blank": "warm"
-        },
-        " egg pancake."
-      ],
-      "choices": [
-        "wall",
-        "goes",
-        "Garlic",
-        "warm",
-        "salt",
-        "sour",
-        "well",
-        "will",
-        "sauce"
-      ],
-      "phraseNote": "go well with ...（與……非常搭）",
-      "tip": "sauce /sɔːs/ 與 salt /sɔːlt/ 只差結尾的 t 音，仔細聽！"
-    },
-    {
-      "id": "c10",
-      "text": "This new kitchen machine runs on a huge amount of electricity.",
-      "zh": "這台新廚房機器運轉時消耗大量電力。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c10.mp3",
-      "tokens": [
-        "This new ",
-        {
-          "blank": "kitchen"
+          "blank": "vicious"
         },
         " ",
         {
-          "blank": "machine"
-        },
-        " ",
-        {
-          "blank": "runs"
-        },
-        " on a ",
-        {
-          "blank": "huge"
-        },
-        " amount of ",
-        {
-          "blank": "electricity"
+          "blank": "circle"
         },
         "."
       ],
       "choices": [
-        "machine",
-        "energy",
-        "runs",
-        "rings",
-        "kitchen",
-        "activity",
-        "turns",
-        "electricity",
-        "huge"
+        "quality",
+        "cycle",
+        "visual",
+        "vicious",
+        "lower",
+        "credit",
+        "circle",
+        "create",
+        "quantity"
       ],
-      "phraseNote": "run on ...（以……為動力運轉）",
-      "tip": "runs on 連唸像 run-zon，是機器／交通工具考題高頻片語。"
+      "phraseNote": "vicious circle（惡性循環）",
+      "tip": "quality（品質）和 quantity（數量）只差中間音節，務必仔細聽辨！"
+    },
+    {
+      "id": "c10",
+      "text": "Young producers are seeking a practical solution to unstable coffee markets.",
+      "zh": "年輕生產者正尋求切實可行的辦法，以應對不穩定的咖啡市場。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c10.mp3",
+      "tokens": [
+        "Young ",
+        {
+          "blank": "producers"
+        },
+        " are ",
+        {
+          "blank": "seeking"
+        },
+        " a ",
+        {
+          "blank": "practical"
+        },
+        " ",
+        {
+          "blank": "solution"
+        },
+        " to unstable coffee ",
+        {
+          "blank": "markets"
+        },
+        "."
+      ],
+      "choices": [
+        "speaking",
+        "seeking",
+        "practical",
+        "markets",
+        "solution",
+        "partial",
+        "producers",
+        "products",
+        "pollution"
+      ],
+      "phraseNote": "seek a practical solution（尋求實際解方）",
+      "tip": "producers（生產者）和 products（產品）字尾不同，solution 也別聽成 pollution。"
     },
     {
       "id": "c11",
-      "text": "Fresh meat was in short supply during the second world war.",
-      "zh": "第二次世界大戰期間新鮮肉類供應短缺。",
+      "text": "Fair trade groups work to ensure a minimum price during weak markets.",
+      "zh": "公平貿易組織致力於在市場低迷時確保最低收購價格。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c11.mp3",
       "tokens": [
+        "Fair ",
         {
-          "blank": "Fresh"
+          "blank": "trade"
+        },
+        " groups work to ",
+        {
+          "blank": "ensure"
+        },
+        " a ",
+        {
+          "blank": "minimum"
+        },
+        " price ",
+        {
+          "blank": "during"
         },
         " ",
         {
-          "blank": "meat"
+          "blank": "weak"
         },
-        " was in ",
-        {
-          "blank": "short"
-        },
-        " ",
-        {
-          "blank": "supply"
-        },
-        " during the ",
-        {
-          "blank": "second"
-        },
-        " world war."
+        " markets."
       ],
       "choices": [
-        "second",
-        "seven",
-        "Fresh",
-        "short",
-        "several",
-        "meat",
-        "shirt",
-        "shop",
-        "supply"
+        "during",
+        "ensure",
+        "minimum",
+        "week",
+        "grade",
+        "insure",
+        "trade",
+        "maximum",
+        "weak"
       ],
-      "phraseNote": "in short supply（供應短缺；缺貨）",
-      "tip": "short /ʃɔːrt/ 與 shirt /ʃɜːrt/ 母音不同，搭配 supply 一聽就懂。"
+      "phraseNote": "ensure a minimum price（確保最低收購價）",
+      "tip": "weak（低迷的）和 week（星期）完全同音，必須依後面名詞 markets 判斷。"
     },
     {
       "id": "c12",
-      "text": "Let's order our sandwiches ten minutes in advance online.",
-      "zh": "我們提前十分鐘在線上預訂三明治吧。",
+      "text": "Buyers pay honest rates, and farmers deliver richer beans in return.",
+      "zh": "買家支付誠實的價格，農民則以風味更醇厚的咖啡豆作為回報。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c12.mp3",
       "tokens": [
-        "Let's ",
+        "Buyers pay ",
         {
-          "blank": "order"
+          "blank": "honest"
         },
-        " our ",
+        " ",
         {
-          "blank": "sandwiches"
+          "blank": "rates"
         },
-        " ten ",
+        ", and farmers ",
         {
-          "blank": "minutes"
+          "blank": "deliver"
+        },
+        " ",
+        {
+          "blank": "richer"
+        },
+        " beans in ",
+        {
+          "blank": "return"
+        },
+        "."
+      ],
+      "choices": [
+        "deliver",
+        "harvest",
+        "turn",
+        "dates",
+        "richer",
+        "rates",
+        "return",
+        "develop",
+        "honest"
+      ],
+      "phraseNote": "in return（作為回報）",
+      "tip": "honest 的字首 h 不發音，deliver 的重音在第二音節 de-LI-ver。"
+    },
+    {
+      "id": "c13",
+      "text": "Extra community funds benefit the whole village by improving local infrastructure.",
+      "zh": "額外的社區基金透過改善當地基礎設施，造福整個村莊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/c13.mp3",
+      "tokens": [
+        "Extra community ",
+        {
+          "blank": "funds"
+        },
+        " ",
+        {
+          "blank": "benefit"
+        },
+        " the ",
+        {
+          "blank": "whole"
+        },
+        " village by ",
+        {
+          "blank": "improving"
+        },
+        " local ",
+        {
+          "blank": "infrastructure"
+        },
+        "."
+      ],
+      "choices": [
+        "whole",
+        "instruction",
+        "finds",
+        "infrastructure",
+        "benefit",
+        "removing",
+        "funds",
+        "hole",
+        "improving"
+      ],
+      "phraseNote": "benefit the whole village（造福全村）；local infrastructure（當地基礎設施）",
+      "tip": "whole 的 w 不發音，和 hole 同音；infrastructure 音節較長，抓重音 IN-fra-struc-ture。"
+    },
+    {
+      "id": "c14",
+      "text": "Steady income gives rural children better access to safe schools as well.",
+      "zh": "穩定的收入也讓鄉村孩子更容易進入安全校園就讀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c14.mp3",
+      "tokens": [
+        {
+          "blank": "Steady"
+        },
+        " income gives ",
+        {
+          "blank": "rural"
+        },
+        " children better ",
+        {
+          "blank": "access"
+        },
+        " to ",
+        {
+          "blank": "safe"
+        },
+        " schools as ",
+        {
+          "blank": "well"
+        },
+        "."
+      ],
+      "choices": [
+        "Steady",
+        "excess",
+        "rural",
+        "Study",
+        "royal",
+        "save",
+        "safe",
+        "well",
+        "access"
+      ],
+      "phraseNote": "access to ...（取得……的管道）；as well（也）",
+      "tip": "access（管道）重音在第一音節，excess（過量）重音在第二音節，別混淆！"
+    },
+    {
+      "id": "c15",
+      "text": "Growing organic crops protects nearby rivers and saves money in the long run.",
+      "zh": "種植有機作物能保護鄰近河川，從長遠來看也更省錢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/c15.mp3",
+      "tokens": [
+        "Growing ",
+        {
+          "blank": "organic"
+        },
+        " crops ",
+        {
+          "blank": "protects"
+        },
+        " ",
+        {
+          "blank": "nearby"
+        },
+        " rivers and saves money in the ",
+        {
+          "blank": "long"
+        },
+        " ",
+        {
+          "blank": "run"
+        },
+        "."
+      ],
+      "choices": [
+        "organize",
+        "wrong",
+        "nearby",
+        "run",
+        "organic",
+        "projects",
+        "nearly",
+        "long",
+        "protects"
+      ],
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "protects（動詞：保護）和 projects（計畫）字形音近，留意中間 t 與 j 的差別。"
+    },
+    {
+      "id": "c16",
+      "text": "Years of patient farming finally paid off when their beans won awards.",
+      "zh": "當他們的咖啡豆贏得大獎時，多年的耐心耕作終於有了回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c16.mp3",
+      "tokens": [
+        "Years of ",
+        {
+          "blank": "patient"
+        },
+        " farming ",
+        {
+          "blank": "finally"
+        },
+        " ",
+        {
+          "blank": "paid"
+        },
+        " ",
+        {
+          "blank": "off"
+        },
+        " when their beans won ",
+        {
+          "blank": "awards"
+        },
+        "."
+      ],
+      "choices": [
+        "awards",
+        "off",
+        "out",
+        "patient",
+        "finally",
+        "parent",
+        "rewards",
+        "paid",
+        "played"
+      ],
+      "phraseNote": "pay off（獲得回報、奏效）",
+      "tip": "paid off 連讀成 pai-doff，別誤聽成 played out；awards 與 rewards 也要分清字首。"
+    },
+    {
+      "id": "c17",
+      "text": "They rebuilt their local coffee group from the ground up last summer.",
+      "zh": "去年夏天他們從頭開始重建當地的咖啡合作團體。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/c17.mp3",
+      "tokens": [
+        "They ",
+        {
+          "blank": "rebuilt"
+        },
+        " their local coffee ",
+        {
+          "blank": "group"
+        },
+        " from the ",
+        {
+          "blank": "ground"
+        },
+        " ",
+        {
+          "blank": "up"
+        },
+        " last ",
+        {
+          "blank": "summer"
+        },
+        "."
+      ],
+      "choices": [
+        "summer",
+        "ground",
+        "crop",
+        "rebuilt",
+        "out",
+        "group",
+        "built",
+        "around",
+        "up"
+      ],
+      "phraseNote": "from the ground up（從頭開始、從根本建立）",
+      "tip": "from the ground up 唸快時 ground 的 d 會與 up 連音，像 groun-dup。"
+    },
+    {
+      "id": "c18",
+      "text": "Fair contracts helped these growers break free from years of heavy debt.",
+      "zh": "公平的合約幫助這些農民擺脫了多年的沉重債務。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c18.mp3",
+      "tokens": [
+        "Fair ",
+        {
+          "blank": "contracts"
+        },
+        " ",
+        {
+          "blank": "helped"
+        },
+        " these growers ",
+        {
+          "blank": "break"
+        },
+        " ",
+        {
+          "blank": "free"
+        },
+        " from years of heavy ",
+        {
+          "blank": "debt"
+        },
+        "."
+      ],
+      "choices": [
+        "free",
+        "helped",
+        "dead",
+        "contracts",
+        "three",
+        "contacts",
+        "debt",
+        "held",
+        "break"
+      ],
+      "phraseNote": "break free from（擺脫、掙脫）",
+      "tip": "debt 中的 b 不發音，唸作 /dɛt/，小心別聽成 dead！"
+    },
+    {
+      "id": "c19",
+      "text": "No single program can fix every economic problem in the world at once.",
+      "zh": "沒有任何單一計畫能一下子解決全球所有的經濟問題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/c19.mp3",
+      "tokens": [
+        "No ",
+        {
+          "blank": "single"
+        },
+        " program can ",
+        {
+          "blank": "fix"
+        },
+        " every ",
+        {
+          "blank": "economic"
+        },
+        " problem in the ",
+        {
+          "blank": "world"
+        },
+        " at ",
+        {
+          "blank": "once"
+        },
+        "."
+      ],
+      "choices": [
+        "ones",
+        "simple",
+        "once",
+        "word",
+        "economy",
+        "economic",
+        "fix",
+        "world",
+        "single"
+      ],
+      "phraseNote": "at once（同時、一下子）",
+      "tip": "economic 是形容詞，修飾後面的 problem；at once 唸快時像 a-twunce。"
+    },
+    {
+      "id": "c20",
+      "text": "In the end, ethical shopping and better coffee truly go hand in hand.",
+      "zh": "說到底，倫理消費與更美味的咖啡確實相輔相成。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/c20.mp3",
+      "tokens": [
+        "In the ",
+        {
+          "blank": "end"
+        },
+        ", ",
+        {
+          "blank": "ethical"
+        },
+        " shopping and better coffee ",
+        {
+          "blank": "truly"
+        },
+        " go ",
+        {
+          "blank": "hand"
         },
         " ",
         {
           "blank": "in"
         },
-        " ",
-        {
-          "blank": "advance"
-        },
-        " online."
+        " hand."
       ],
       "choices": [
-        "event",
-        "at",
-        "minutes",
-        "sandwiches",
-        "advance",
-        "order",
-        "in",
-        "advice",
-        "on"
-      ],
-      "phraseNote": "in advance（事先；提前）",
-      "tip": "advance（提前）與 advice（建議）拼字發音都超像，注意聽子音 n！"
-    },
-    {
-      "id": "c13",
-      "text": "Students grab warm buns on their way to the school cafeteria.",
-      "zh": "學生在前往學校餐廳的路上順手買熱包子。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/c13.mp3",
-      "tokens": [
-        {
-          "blank": "Students"
-        },
-        " ",
-        {
-          "blank": "grab"
-        },
-        " warm buns ",
-        {
-          "blank": "on"
-        },
-        " their ",
-        {
-          "blank": "way"
-        },
-        " to the school ",
-        {
-          "blank": "cafeteria"
-        },
-        "."
-      ],
-      "choices": [
-        "in",
-        "grab",
         "on",
-        "Students",
-        "wait",
-        "cafeteria",
-        "way",
-        "by",
-        "day"
+        "end",
+        "and",
+        "typical",
+        "hand",
+        "truly",
+        "in",
+        "ethical",
+        "hard"
       ],
-      "phraseNote": "on one's way to ...（在前往……的路上）",
-      "tip": "on their way 連音很快，常在通勤與校園對話中出現。"
-    },
-    {
-      "id": "c14",
-      "text": "The classic English meal grew out of a farm working tradition.",
-      "zh": "經典英式早餐發展自一種農耕勞動傳統。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c14.mp3",
-      "tokens": [
-        "The ",
-        {
-          "blank": "classic"
-        },
-        " English meal ",
-        {
-          "blank": "grew"
-        },
-        " ",
-        {
-          "blank": "out"
-        },
-        " of a ",
-        {
-          "blank": "farm"
-        },
-        " working ",
-        {
-          "blank": "tradition"
-        },
-        "."
-      ],
-      "choices": [
-        "form",
-        "group",
-        "farm",
-        "green",
-        "classic",
-        "tradition",
-        "firm",
-        "grew",
-        "out"
-      ],
-      "phraseNote": "grow out of ...（發展自……；源自……）",
-      "tip": "grew out 連唸像 grew-wout；farm（農場）別聽成 form（表格）。"
-    },
-    {
-      "id": "c15",
-      "text": "Today I picked a salty tuna pancake instead of sweet toast.",
-      "zh": "今天我選了鹹的鮪魚蛋餅，而不是甜吐司。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/c15.mp3",
-      "tokens": [
-        "Today I ",
-        {
-          "blank": "picked"
-        },
-        " a ",
-        {
-          "blank": "salty"
-        },
-        " ",
-        {
-          "blank": "tuna"
-        },
-        " pancake ",
-        {
-          "blank": "instead"
-        },
-        " of ",
-        {
-          "blank": "sweet"
-        },
-        " toast."
-      ],
-      "choices": [
-        "instead",
-        "tuna",
-        "soft",
-        "salty",
-        "picked",
-        "inside",
-        "indeed",
-        "sweet",
-        "sorry"
-      ],
-      "phraseNote": "instead of ...（而不是……；代替……）",
-      "tip": "instead of 連音快且關鍵，後面講的東西是「沒選的」那一項！"
-    },
-    {
-      "id": "c16",
-      "text": "Brian is feeling much better and will be released from the hospital soon.",
-      "zh": "Brian 感覺好多了，很快就能出院了。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c16.mp3",
-      "tokens": [
-        "Brian is ",
-        {
-          "blank": "feeling"
-        },
-        " much ",
-        {
-          "blank": "better"
-        },
-        " and will be ",
-        {
-          "blank": "released"
-        },
-        " from the ",
-        {
-          "blank": "hospital"
-        },
-        " ",
-        {
-          "blank": "soon"
-        },
-        "."
-      ],
-      "choices": [
-        "hospital",
-        "noon",
-        "released",
-        "soon",
-        "realized",
-        "better",
-        "relaxed",
-        "feeling",
-        "spoon"
-      ],
-      "phraseNote": "be released from the hospital（出院）",
-      "tip": "released（釋放／出院）常被誤聽成 relaxed（放鬆），搭配 hospital 就能秒判！"
-    },
-    {
-      "id": "c17",
-      "text": "I'm really looking forward to trying that new brunch cafe.",
-      "zh": "我真的很期待去試試那家新的早午餐店。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/c17.mp3",
-      "tokens": [
-        "I'm really ",
-        {
-          "blank": "looking"
-        },
-        " ",
-        {
-          "blank": "forward"
-        },
-        " to ",
-        {
-          "blank": "trying"
-        },
-        " that ",
-        {
-          "blank": "new"
-        },
-        " ",
-        {
-          "blank": "brunch"
-        },
-        " cafe."
-      ],
-      "choices": [
-        "forward",
-        "looking",
-        "new",
-        "near",
-        "toward",
-        "brunch",
-        "for",
-        "trying",
-        "noon"
-      ],
-      "phraseNote": "look forward to + V-ing（期待做某事）",
-      "tip": "forward to trying 連唸很快，注意 to 後面一定接 V-ing！"
-    },
-    {
-      "id": "c18",
-      "text": "A relaxed Sunday brunch can happily occupy an entire hour.",
-      "zh": "悠閒的週日早午餐可以愉快地佔去整整一小時。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c18.mp3",
-      "tokens": [
-        "A ",
-        {
-          "blank": "relaxed"
-        },
-        " ",
-        {
-          "blank": "Sunday"
-        },
-        " brunch can ",
-        {
-          "blank": "happily"
-        },
-        " ",
-        {
-          "blank": "occupy"
-        },
-        " an ",
-        {
-          "blank": "entire"
-        },
-        " hour."
-      ],
-      "choices": [
-        "open",
-        "relaxed",
-        "happily",
-        "Sunday",
-        "occupy",
-        "copy",
-        "early",
-        "entire",
-        "empty"
-      ],
-      "phraseNote": "",
-      "tip": "occupy（佔用）重音在第一音節 OC-cu-py，別聽成 copy（影印）。"
-    },
-    {
-      "id": "c19",
-      "text": "The two cooking styles are blending in modern city cafes.",
-      "zh": "這兩種烹調風格正在現代城市咖啡館中相互融合。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/c19.mp3",
-      "tokens": [
-        "The two ",
-        {
-          "blank": "cooking"
-        },
-        " ",
-        {
-          "blank": "styles"
-        },
-        " are ",
-        {
-          "blank": "blending"
-        },
-        " in ",
-        {
-          "blank": "modern"
-        },
-        " city ",
-        {
-          "blank": "cafes"
-        },
-        "."
-      ],
-      "choices": [
-        "model",
-        "building",
-        "modern",
-        "blending",
-        "morning",
-        "cooking",
-        "styles",
-        "cafes",
-        "bending"
-      ],
-      "phraseNote": "",
-      "tip": "blending（融合）有 l 音，別誤聽成 bending（彎曲）。"
-    },
-    {
-      "id": "c20",
-      "text": "The cafe does not open until nine thirty on Saturdays.",
-      "zh": "這家咖啡館週六要到九點半才開門。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/c20.mp3",
-      "tokens": [
-        "The ",
-        {
-          "blank": "cafe"
-        },
-        " does ",
-        {
-          "blank": "not"
-        },
-        " ",
-        {
-          "blank": "open"
-        },
-        " until ",
-        {
-          "blank": "nine"
-        },
-        " ",
-        {
-          "blank": "thirty"
-        },
-        " on Saturdays."
-      ],
-      "choices": [
-        "no",
-        "cafe",
-        "thirty",
-        "not",
-        "thirteen",
-        "five",
-        "now",
-        "open",
-        "nine"
-      ],
-      "phraseNote": "not ... until ...（直到……才……）",
-      "tip": "時間陷阱：not open until nine thirty 代表九點還沒開門！"
+      "phraseNote": "in the end（說到底、最終）；go hand in hand（相輔相成）",
+      "tip": "hand in hand 的第一個 d 會和 in 連讀，第二個 hand 結尾輕收。"
     }
   ],
   "step2_stance": [
     {
       "id": "m01",
-      "targetWord": "set the tone",
-      "sentence": "A calm morning meal does far more than fill your stomach; it sets the tone for the whole day.",
-      "sentenceZh": "一頓平靜的早餐遠不只是填飽肚子；它為整天定下基調。",
+      "targetWord": "let alone",
+      "sentence": "After this terrible harvest, most growers can barely pay for food, let alone buy new machines.",
+      "sentenceZh": "這次收成如此慘淡之後，多數農民連飯錢都勉強付得出來，更不用說買新機器了。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/m01.mp3",
-      "prompt": "這句話主要想表達說話者對「吃早餐」抱持什麼看法？",
+      "prompt": "聽完這句話，說話者認為多數農民目前的財務狀況如何？",
       "options": [
         {
           "key": "A",
-          "text": "認為從容吃頓早餐不只填飽肚子，更能定調一整天的狀態"
+          "text": "連基本溫飽都很吃力，完全無力添購新機器"
         },
         {
           "key": "B",
-          "text": "覺得早餐只要能快速填飽肚子就夠了，不必花太多時間講究"
+          "text": "決定先把餐費省下來，好存錢買新機器"
         },
         {
           "key": "C",
-          "text": "認為早起吃得太豐盛容易想睡，反而會影響上午的工作效率"
+          "text": "雖然欠收，但靠舊機器還是輕鬆存下一筆錢"
         },
         {
           "key": "D",
-          "text": "覺得一天過得順不順利，主要還是取決於前一晚的睡眠品質"
+          "text": "打算向鄰居借錢來同時解決食物和機器問題"
         }
       ],
       "answer": "A",
-      "stanceNote": "far more than（遠不只）搭配 sets the tone（定下基調），強調早餐影響整天狀態。",
-      "phraseNote": "set the tone for ...（為……定下基調）",
-      "tip": "聽到 far more than 後面分號接的才是真正重點！"
+      "stanceNote": "聽到 barely（勉強）加上 let alone（更不用說），就知道農民連第一件事都做不到，第二件事更是不可能。",
+      "phraseNote": "let alone（更不用說）",
+      "tip": "let alone 前面通常有否定或 barely / hardly，用來強調後者更不可能發生。"
     },
     {
       "id": "m02",
-      "targetWord": "instead of",
-      "sentence": "I usually buy sweet toast, but today I picked a warm salty pancake instead.",
-      "sentenceZh": "我平常都買甜吐司，但今天我改選了一份熱鹹蛋餅。",
+      "targetWord": "retail",
+      "sentence": "When you spend five dollars on a latte, the farmer often sees less than ten cents of that retail price.",
+      "sentenceZh": "當你花五美元買一杯拿鐵時，農民從那個零售價格裡往往分不到十分錢。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/m02.mp3",
-      "prompt": "說話者今天早餐最後買了什麼？",
+      "prompt": "說話者舉出拿鐵價格的例子，主要想凸顯什麼現象？",
       "options": [
         {
           "key": "A",
-          "text": "跟往常一樣買了甜吐司，不過多加點了一份熱鹹蛋餅"
+          "text": "市區咖啡廳的拿鐵定價比以前便宜許多"
         },
         {
           "key": "B",
-          "text": "原本打算換換口味買鹹蛋餅，最後還是習慣性買了甜吐司"
+          "text": "咖啡農通常直接把拿鐵賣給市區顧客"
         },
         {
           "key": "C",
-          "text": "因為今天想買的甜吐司賣完了，只好空著肚子直接去上課"
+          "text": "農民在咖啡零售利潤中分得的比例極為微薄"
         },
         {
           "key": "D",
-          "text": "平常習慣買甜吐司，但今天改選了一份熱呼呼的鹹蛋餅"
+          "text": "消費者應該多點黑咖啡而不是加奶的拿鐵"
         }
       ],
-      "answer": "D",
-      "stanceNote": "usually 是「平常習慣」，but today ... instead 才是「今天的實際選擇」。",
-      "phraseNote": "instead（反而；改而）",
-      "tip": "點餐題最常考「平常吃 A，但今天改吃 B」，一定要抓 but today！"
+      "answer": "C",
+      "stanceNote": "把 five dollars 與 less than ten cents 形成強烈對比，點出利潤分配嚴重不均。",
+      "phraseNote": "retail price（零售價格）",
+      "tip": "聽力中出現兩個懸殊數字（5 美元 vs. 不到 10 美分），通常是在強調落差或不公。"
     },
     {
       "id": "m03",
-      "targetWord": "not ... until",
-      "sentence": "Don't arrive at nine—that British brunch cafe doesn't open until nine thirty on Saturdays.",
-      "sentenceZh": "別九點就到——那家英式早午餐店週六要到九點半才開門。",
+      "targetWord": "vicious circle",
+      "sentence": "Without fair pay, growers skip soil care, which lowers bean quality and keeps them stuck in a vicious circle.",
+      "sentenceZh": "沒有合理報酬，農民就省去土壤照護，這會拉低豆子品質，讓他們困在惡性循環裡。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/m03.mp3",
-      "prompt": "說話者在提醒對方什麼時間資訊？",
+      "prompt": "根據說話者的說明，農民為什麼會陷入困境？",
       "options": [
         {
           "key": "A",
-          "text": "週六的早餐時段只供應到九點半，建議九點前就先過去排隊"
+          "text": "因為當地氣候太冷，根本不適合種植咖啡"
         },
         {
           "key": "B",
-          "text": "那家早午餐店週六九點準時開門，但熱門餐點九點半就賣完"
+          "text": "低報酬導致無力顧好土壤與品質，進而讓收入更難提升"
         },
         {
           "key": "C",
-          "text": "週六九點到會撲空，那家早午餐店要等到九點半才開始營業"
+          "text": "因為農民太重視品質，反而花光了所有資金"
         },
         {
           "key": "D",
-          "text": "這家店平日九點營業，不過這個週六因內部整修延後至中午"
+          "text": "因為消費者不喜歡有機土壤種出來的咖啡豆"
         }
       ],
-      "answer": "C",
-      "stanceNote": "doesn't open until nine thirty 表示九點半才開門，九點到只能乾等。",
-      "phraseNote": "not ... until ...（直到……才……）",
-      "tip": "聽到時間題一定要注意前面有沒有 doesn't ... until！"
+      "answer": "B",
+      "stanceNote": "這句話完整呈現因果鏈：低收入→省去護土→品質下降→繼續低收入，也就是 vicious circle。",
+      "phraseNote": "vicious circle（惡性循環）",
+      "tip": "抓出因果連接詞 which lowers 和 keeps them stuck，就能掌握整句邏輯。"
     },
     {
       "id": "m04",
-      "targetWord": "hardly anymore",
-      "sentence": "Busy workers in Britain eat a full fried breakfast on weekday mornings hardly anymore.",
-      "sentenceZh": "英國忙碌的上班族平日早上如今幾乎不再吃油煎英式全餐了。",
+      "targetWord": "make ends meet",
+      "sentence": "Even though Luis works ten hours a day on his hillside farm, he still struggles to make ends meet.",
+      "sentenceZh": "雖然 Luis 每天在山坡農場工作十小時，他仍難以維持生計。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/m04.mp3",
-      "prompt": "關於現代英國上班族平日的早餐習慣，何者符合這句話？",
+      "prompt": "關於 Luis 的處境，說話者想表達什麼？",
       "options": [
         {
           "key": "A",
-          "text": "現代英國上班族平日早上幾乎已經不再吃豐盛的油煎全餐"
+          "text": "他只要再多加班幾小時就能輕鬆致富"
         },
         {
           "key": "B",
-          "text": "大多數英國上班族平日依然習慣先吃一頓油煎全餐再去上班"
+          "text": "他打算辭去農場工作，改到城市裡上班"
         },
         {
           "key": "C",
-          "text": "英國上班族平日早餐吃得相當豐盛，週末反而傾向簡單解決"
+          "text": "他每天工作十小時，已經存到足夠的退休金"
         },
         {
           "key": "D",
-          "text": "因為飲食觀念改變，英國的餐廳已經全面停賣傳統油煎早餐"
+          "text": "儘管他非常勤奮工作，收入依然勉強只能糊口"
         }
       ],
-      "answer": "A",
-      "stanceNote": "hardly anymore（幾乎不再）是關鍵否定詞，表示現在平日很少這樣吃。",
-      "phraseNote": "hardly anymore（幾乎不再……）",
-      "tip": "注意否定副詞 hardly，它會把整句意思翻轉成「幾乎沒有」。"
+      "answer": "D",
+      "stanceNote": "Even though（雖然）帶出強烈反差：工時很長，卻還是 struggle to make ends meet。",
+      "phraseNote": "make ends meet（勉強維持生計）",
+      "tip": "聽到 Even though ... still ... 結構時，重點一定落在後半句的無奈現實。"
     },
     {
       "id": "m05",
-      "targetWord": "plenty",
-      "sentence": "Take your time finishing your soybean milk; we still have plenty of time before class.",
-      "sentenceZh": "慢慢喝完你的豆漿吧；上課前我們還有很充足的時間。",
+      "targetWord": "middleman",
+      "sentence": "Because our village has no road for big trucks, we have no choice but to accept whatever the middleman offers.",
+      "sentenceZh": "因為我們村子沒有大貨車能走的路，我們別無選擇，只能接受中間商開出的任何價格。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/m05.mp3",
-      "prompt": "說話者此刻的語氣與立場是什麼？",
+      "prompt": "說話者對村子依賴中間商這件事抱持什麼態度？",
       "options": [
         {
           "key": "A",
-          "text": "建議對方把豆漿帶進教室慢慢喝，免得在店裡耽誤太多時間"
+          "text": "感到無奈，因為缺乏交通條件而失去議價空間"
         },
         {
           "key": "B",
-          "text": "擔心等一下排隊買早餐來不及，提議先去教室放書包再買"
+          "text": "感到滿意，認為中間商幫村子省下運費很划算"
         },
         {
           "key": "C",
-          "text": "安撫對方慢慢把豆漿喝完就好，距離上課時間還很充裕"
+          "text": "覺得村子應該立刻集資買下所有中間商的卡車"
         },
         {
           "key": "D",
-          "text": "提醒對方上課鐘快響了，趕緊把剩下的豆漿喝完比較保險"
+          "text": "認為村裡的道路其實已經夠寬，只是大家不愛用"
         }
       ],
-      "answer": "C",
-      "stanceNote": "Take your time（慢慢來）＋ plenty of time（充足時間）都是安撫別緊張。",
-      "phraseNote": "Take your time（慢慢來）；plenty of time（充足時間）",
-      "tip": "別把 plenty 聽成 twenty，聽到 Take your time 就確定不用趕！"
+      "answer": "A",
+      "stanceNote": "have no choice but to（別無選擇只好）搭配 whatever（不管多少），透露出強烈的無奈與被動。",
+      "phraseNote": "have no choice but to V（別無選擇只能……）",
+      "tip": "聽到 whatever the middleman offers，別誤以為中間商開價很慷慨！"
     },
     {
       "id": "m06",
-      "targetWord": "customize",
-      "sentence": "What I love most about Taiwanese breakfast shops is that you can customize almost every dish.",
-      "sentenceZh": "我最喜歡臺灣早餐店的一點，就是幾乎每道餐點都能客製化調整。",
+      "targetWord": "in the long run",
+      "sentence": "Switching to organic methods takes extra work at first, yet it protects the land and saves money in the long run.",
+      "sentenceZh": "改用有機耕作一開始需要多花心力，但從長遠來看既保護土地又省錢。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/m06.mp3",
-      "prompt": "說話者最欣賞臺灣早餐店的哪一項特色？",
+      "prompt": "說話者對「改用有機耕作」的整體看法為何？",
       "options": [
         {
           "key": "A",
-          "text": "最欣賞臺灣早餐店餐點份量十足，而且價格相當平實親民"
+          "text": "覺得初期太費工，建議農民還是維持原狀"
         },
         {
           "key": "B",
-          "text": "最喜歡幾乎每道餐點都能照個人喜好客製調整配料與口味"
+          "text": "認為有機耕作雖然環保，但永遠無法幫農民省錢"
         },
         {
           "key": "C",
-          "text": "最喜歡臺灣早餐店保留固定經典菜單，每次去味道都很一致"
+          "text": "雖然起步辛苦，但肯定它對土地與財務的長遠好處"
         },
         {
           "key": "D",
-          "text": "最佩服店員出餐速度極快，幾乎不用排隊就能拿到熱早餐"
+          "text": "懷疑農民沒有足夠耐心完成第一年的耕作"
         }
       ],
-      "answer": "B",
-      "stanceNote": "customize almost every dish 直接對應「依個人喜好調整餐點」。",
-      "phraseNote": "customize（客製化；依需求調整）",
-      "tip": "聽到 What I love most about ... 後面就是說話者的核心立場。"
+      "answer": "C",
+      "stanceNote": "先承認缺點（takes extra work at first），再用 yet 轉折肯定長遠效益，是典型的正向支持立場。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "聽力中 yet / but 後面的子句才是說話者真正想強調的立場！"
     },
     {
       "id": "m07",
-      "targetWord": "in short supply",
-      "sentence": "Because fresh meat was in short supply during the war, the company removed it from the cans.",
-      "sentenceZh": "因為戰爭期間新鮮肉類供應短缺，這家公司把它從罐頭裡移除了。",
+      "targetWord": "ensure",
+      "sentence": "A fair trade contract ensures a minimum price, so a sudden market crash won't wipe out a family's whole year.",
+      "sentenceZh": "公平貿易合約確保了最低收購價，因此市場突然崩盤時不會讓農家整年的心血付諸流水。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/m07.mp3",
-      "prompt": "這家公司當初為什麼改變罐頭的配方？",
+      "prompt": "說話者認為公平貿易合約最重要的功能是什麼？",
       "options": [
         {
           "key": "A",
-          "text": "因為戰爭期間生鮮肉類短缺，公司才把肉從罐頭配方中移除"
+          "text": "讓咖啡豆的市場價格永遠不會有任何波動"
         },
         {
           "key": "B",
-          "text": "因為戰後肉價大幅上漲，公司為了壓低成本才減少罐頭裡的肉"
+          "text": "在市場價格暴跌時，為農家提供基本的收入保障"
         },
         {
           "key": "C",
-          "text": "因為肉類罐頭保存期限較短，公司決定改成另外單獨包裝販售"
+          "text": "幫農民在一年內賺到比平常多十倍的利潤"
         },
         {
           "key": "D",
-          "text": "因為戰時消費者偏好清淡蔬食，公司順勢推出了無肉新口味"
+          "text": "規定農家每年都必須把全部作物賣給同一家公司"
         }
       ],
-      "answer": "A",
-      "stanceNote": "Because ... in short supply（供應短缺）直接交代移除肉類的原因。",
-      "phraseNote": "in short supply（供應短缺；缺貨）",
-      "tip": "supply 是「供應」，in short supply 就是「供不應求、缺貨」。"
+      "answer": "B",
+      "stanceNote": "ensures a minimum price（確保最低價）是為了防止市場暴跌毀掉農家一整年的生計，意即「保底」。",
+      "phraseNote": "ensure a minimum price（確保最低價格）",
+      "tip": "注意 minimum 是「最低限度」，不是「保證大賺特賺」。"
     },
     {
       "id": "m08",
-      "targetWord": "released",
-      "sentence": "Good news! Uncle Tom is recovering fast and should be released from the hospital this Friday.",
-      "sentenceZh": "好消息！湯姆叔叔恢復得很快，這週五應該就能出院了。",
+      "targetWord": "at once",
+      "sentence": "Buying one fair trade bag won't end global poverty at once, but it is still a meaningful first step.",
+      "sentenceZh": "買一包公平貿易咖啡豆不會立刻終結全球貧窮，但這仍然是有意義的第一步。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/m08.mp3",
-      "prompt": "這句話主要在傳達什麼好消息？",
+      "prompt": "說話者對消費者購買公平貿易咖啡抱持什麼看法？",
       "options": [
         {
           "key": "A",
-          "text": "醫生評估叔叔狀況穩定，這週五就可以從加護病房轉普通病房"
+          "text": "覺得這只是杯水車薪，消費者根本沒必要多花錢"
         },
         {
           "key": "B",
-          "text": "叔叔復原進度很順利，預計這個週五就可以辦理出院"
+          "text": "相信只要每個人買一包，全球貧窮就能馬上消失"
         },
         {
           "key": "C",
-          "text": "叔叔預計這週五住進醫院，安排做一場後續追蹤的小手術"
+          "text": "認為應該等政府先解決問題，消費者再來參與"
         },
         {
           "key": "D",
-          "text": "叔叔雖然感覺好多了，但醫生仍建議他多留院觀察到下週五"
+          "text": "務實看待其限制，但仍鼓勵大家從這一步開始支持"
         }
       ],
-      "answer": "B",
-      "stanceNote": "recovering fast（恢復很快）＋ released from the hospital（出院）都是好消息。",
-      "phraseNote": "be released from the hospital（出院）",
-      "tip": "在醫院情境聽到 released，換句話說就是 leave the hospital（出院）！"
+      "answer": "D",
+      "stanceNote": "先務實指出不會立刻見效（won't ... at once），再用 but it is still a meaningful first step 表達肯定。",
+      "phraseNote": "at once（立刻、一下子）",
+      "tip": "這種「先退一步承認限制、再用 but 肯定價值」的語氣在高中聽力非常常見。"
     },
     {
       "id": "m09",
-      "targetWord": "run on",
-      "sentence": "Our new oven cooks twice as fast, but it runs on so much electricity that we must unplug old machines.",
-      "sentenceZh": "我們的新烤箱煮得快兩倍，但它耗電量太大，我們得把舊機器拔掉。",
+      "targetWord": "in return",
+      "sentence": "Our roaster pays twenty percent above market rates, and the farmers deliver cleaner, riper beans in return.",
+      "sentenceZh": "我們的烘焙商支付高於市價兩成的價格，農民則以更乾淨、更熟成的咖啡豆作為回報。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/m09.mp3",
-      "prompt": "關於這台新烤箱，說話者點出了什麼問題？",
+      "prompt": "說話者想說明這段合作關係有什麼特點？",
       "options": [
         {
           "key": "A",
-          "text": "舊電器因為使用太久已經故障，換成新烤箱後就能省下不少電"
+          "text": "雙方互惠共贏，合理加價換來了更優質的咖啡豆"
         },
         {
           "key": "B",
-          "text": "新烤箱為了節省電力而降低火力，烘烤時間比舊款慢了一倍"
+          "text": "烘焙商付了太多錢，但農民交出的豆子品質不穩"
         },
         {
           "key": "C",
-          "text": "新烤箱耗電量太大，剛買回來就造成廚房跳電而無法使用"
+          "text": "農民被迫免費多送兩成的咖啡豆給烘焙商"
         },
         {
           "key": "D",
-          "text": "新烤箱雖然加熱速度加倍，但太耗電而必須先拔掉其他舊電器"
+          "text": "這家烘焙商決定明年把收購價降回市場行情"
         }
       ],
-      "answer": "D",
-      "stanceNote": "but 轉折點出問題：runs on so much electricity（耗電量過大）。",
-      "phraseNote": "run on electricity（以電力運轉）",
-      "tip": "注意聽 but 後面的缺點，這正是對話考題最愛考的重點！"
+      "answer": "A",
+      "stanceNote": "pays above market rates 對應 deliver cleaner, riper beans in return，呈現正向雙贏。",
+      "phraseNote": "in return（作為回報）",
+      "tip": "聽到 in return 時要對照前半句「先付出了什麼」與後半句「換回了什麼」。"
     },
     {
       "id": "m10",
-      "targetWord": "in advance",
-      "sentence": "If we order online ten minutes in advance, we won't have to stand in line outside the shop.",
-      "sentenceZh": "如果我們提前十分鐘在線上點餐，就不用站在店門口排隊了。",
+      "targetWord": "infrastructure",
+      "sentence": "With the extra community premium, the cooperative didn't just split cash—they built a clinic and repaired the bridge.",
+      "sentenceZh": "有了額外的社區回饋金，合作社不只是把現金分掉，還蓋了一間診所並修好了橋梁。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/m10.mp3",
-      "prompt": "說話者提出這項建議的好處是什麼？",
+      "prompt": "說話者對這個合作社運用資金的方式有何評價？",
       "options": [
         {
           "key": "A",
-          "text": "提前十分鐘線上預訂餐點，可以享有店家提供的早鳥折扣"
+          "text": "覺得把錢花在修橋太浪費，不如直接發給農民"
         },
         {
           "key": "B",
-          "text": "現場點餐至少要等十分鐘以上，所以店家現在只接受線上點單"
+          "text": "抱怨合作社沒有向村民公開資金的流向"
         },
         {
           "key": "C",
-          "text": "如果線上點餐後超過十分鐘還沒取餐，訂單就會自動取消"
+          "text": "肯定他們把資金投入診所與橋梁等公共基礎建設"
         },
         {
           "key": "D",
-          "text": "提早十分鐘線上點餐，到了店裡就不用在外面花時間排隊"
+          "text": "認為診所和橋梁應該由外國買家全額出資興建"
         }
       ],
-      "answer": "D",
-      "stanceNote": "ten minutes in advance（提早十分鐘）換來的結果是 won't have to stand in line（不用排隊）。",
-      "phraseNote": "in advance（提前）；stand in line（排隊）",
-      "tip": "If 條件句的後半句就是這個建議想達成的目的！"
+      "answer": "C",
+      "stanceNote": "didn't just split cash（不只是分現金）對比 built a clinic and repaired the bridge，展現高度肯定。",
+      "phraseNote": "community premium（社區回饋金）",
+      "tip": "留意 didn't just ... 結構，後面破折號接的才是真正亮點！"
     },
     {
       "id": "m11",
-      "targetWord": "grow out of",
-      "sentence": "The heavy British breakfast grew out of farm life, when workers needed energy for long hours outside.",
-      "sentenceZh": "豐盛的英式早餐源自農耕生活，當時工人需要能量支撐長時間戶外勞動。",
+      "targetWord": "from the ground up",
+      "sentence": "Ten years ago, twelve young farmers started this cooperative from the ground up with almost zero savings.",
+      "sentenceZh": "十年前，十二位年輕農民幾乎毫無積蓄，卻從零開始創立了這間合作社。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/m11.mp3",
-      "prompt": "說話者在解釋英式早餐的什麼背景？",
+      "prompt": "說話者提到這群年輕農民的故事，語氣上帶有什麼感受？",
       "options": [
         {
           "key": "A",
-          "text": "比較早期英國鄉村與現代城市在早餐食材取得上的明顯差異"
+          "text": "批評他們在沒有存款的情況下貿然創業太衝動"
         },
         {
           "key": "B",
-          "text": "指出隨著農業機械化，英式早餐的食材種類比過去更豐富多樣"
+          "text": "佩服他們在資源極少的情況下白手起家的毅力"
         },
         {
           "key": "C",
-          "text": "解釋傳統英式早餐之所以如此豐盛，源於早期農民耗費體力的生活"
+          "text": "遺憾這間合作社撐了十年最後還是宣告解散"
         },
         {
           "key": "D",
-          "text": "說明現代英國農民依然每天天未亮就必須吃飽才能出門幹活"
+          "text": "懷疑他們其實背後有大型企業提供龐大資金"
         }
       ],
-      "answer": "C",
-      "stanceNote": "grew out of farm life + needed energy for long hours 解釋了高份量背後的歷史原因。",
-      "phraseNote": "grow out of ...（源自……；發展自……）",
-      "tip": "不要把 grow out of 想成種菜長出來，這裡是「發展源自於」。"
+      "answer": "B",
+      "stanceNote": "強調 from the ground up（從頭建立）與 almost zero savings（幾乎零積蓄），語氣明顯是讚賞。",
+      "phraseNote": "from the ground up（從頭開始、白手起家）",
+      "tip": "from the ground up 不是字面上的「從地上撿起來」，而是比喻「從零開始建立」。"
     },
     {
       "id": "m12",
-      "targetWord": "occupy",
-      "sentence": "On lazy weekends, my family lets breakfast occupy a whole peaceful hour with hot tea and stories.",
-      "sentenceZh": "在慵懶的週末，我們家會配著熱茶與聊天，讓早餐悠閒地佔去整整一小時。",
+      "targetWord": "on top of that",
+      "sentence": "Heavy storms ruined half our beans, and on top of that, global coffee prices dropped the very next week.",
+      "sentenceZh": "猛烈的暴風雨毀掉我們一半的咖啡豆，雪上加霜的是，隔週全球咖啡價格又跟著暴跌。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/m12.mp3",
-      "prompt": "說話者一家人在週末吃早餐的氣氛是如何？",
+      "prompt": "這句話主要表達農民當時面臨什麼樣的處境？",
       "options": [
         {
           "key": "A",
-          "text": "週末早晨悠閒從容，全家人會花上一小時邊喝熱茶邊聊天"
+          "text": "雖然遭遇暴風雨，但幸好全球豆價隨即大漲"
         },
         {
           "key": "B",
-          "text": "雖然週末不用上班，但全家人吃完早餐一小時後就會各自出門"
+          "text": "風雨來得正是時候，幫咖啡樹補充足夠水分"
         },
         {
           "key": "C",
-          "text": "週末因為熱門早餐店大排長龍，全家人常得等上一小時才吃得到"
+          "text": "豆價下跌其實發生在暴風雨來臨的好幾個月前"
         },
         {
           "key": "D",
-          "text": "家人週末習慣睡得比較晚，通常要過一小時才開始準備早餐"
+          "text": "接連遭受天災與跌價的雙重打擊，處境十分艱難"
         }
       ],
-      "answer": "A",
-      "stanceNote": "lazy weekends + peaceful hour + stories 營造非常溫馨從容的畫面。",
-      "phraseNote": "occupy a peaceful hour（佔據一段平靜的一小時）",
-      "tip": "occupy 除了佔領，在生活話題裡常指「享受／佔用一段時光」。"
+      "answer": "D",
+      "stanceNote": "ruined half（毀掉一半）加上 on top of that（除此之外／雪上加霜），表示壞事接二連三。",
+      "phraseNote": "on top of that（除此之外、更有甚者）",
+      "tip": "on top of that 用來疊加同方向的資訊：前面是壞消息，後面通常也是更糟的消息。"
     },
     {
       "id": "m13",
-      "targetWord": "go well with",
-      "sentence": "You don't need heavy butter here—fresh grilled mushrooms go really well with simple toast.",
-      "sentenceZh": "這裡不需要抹厚重的奶油——新鮮烤蘑菇配簡單吐司就已經非常搭了。",
+      "targetWord": "pay off",
+      "sentence": "Switching away from chemical sprays lowered our yield for two seasons, but the healthier soil finally paid off.",
+      "sentenceZh": "停用化學噴劑頭兩季讓我們的產量變少，但更健康的土壤最終帶來了回報。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/m13.mp3",
-      "prompt": "說話者的烹調建議是什麼？",
+      "prompt": "關於停用化學噴劑的結果，說話者的意思是？",
       "options": [
         {
           "key": "A",
-          "text": "建議烤蘑菇前先在吐司上塗一層厚奶油，香氣會更有層次"
+          "text": "雖然前兩季產量暫時下滑，但後來證明這個決定很值得"
         },
         {
           "key": "B",
-          "text": "認為吐司配現烤蘑菇本身就很對味，不需要再塗厚重奶油"
+          "text": "停用噴劑後產量持續下滑，農民後悔當初的決定"
         },
         {
           "key": "C",
-          "text": "提醒對方蘑菇本身水分較多，最好不要和烤吐司放在一起吃"
+          "text": "才停用第一季產量就立刻翻倍，完全沒有陣痛期"
         },
         {
           "key": "D",
-          "text": "覺得單純烤蘑菇味道太清淡，搭配重口味奶油吐司才不會膩"
-        }
-      ],
-      "answer": "B",
-      "stanceNote": "You don't need ... 否定厚奶油，肯定烤蘑菇跟簡單吐司很搭（go really well with）。",
-      "phraseNote": "go well with ...（與……非常搭）",
-      "tip": "聽到 You don't need 就知道說話者不建議加那個材料！"
-    },
-    {
-      "id": "m14",
-      "targetWord": "rather than",
-      "sentence": "Rather than rushing out the door with cold coffee, try waking up ten minutes earlier for a warm meal.",
-      "sentenceZh": "與其拿著冰咖啡匆忙衝出門，不如試著早起十分鐘吃頓熱早餐。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/m14.mp3",
-      "prompt": "說話者對聽眾的建議是？",
-      "options": [
-        {
-          "key": "A",
-          "text": "認為多睡十分鐘補充體力更重要，早餐帶冷食在路上吃即可"
-        },
-        {
-          "key": "B",
-          "text": "建議早起十分鐘好好吃頓熱早餐，別總是拿著冷咖啡倉促出門"
-        },
-        {
-          "key": "C",
-          "text": "提醒大家咖啡放涼了不好喝，最好提前十分鐘泡好馬上喝完"
-        },
-        {
-          "key": "D",
-          "text": "建議早上出門前順手買杯熱咖啡，比花時間坐下來吃早餐省事"
-        }
-      ],
-      "answer": "B",
-      "stanceNote": "Rather than A, try B 的結構，說話者真正推薦的永遠是 B（逗號後面）！",
-      "phraseNote": "Rather than V-ing, ...（與其……不如……）",
-      "tip": "聽到 Rather than 開頭，前面那個是被否定的選項，後面才是建議！"
-    },
-    {
-      "id": "m15",
-      "targetWord": "blend",
-      "sentence": "In modern cities, many brunch cafes now blend Taiwanese egg pancakes with British sausages on one menu.",
-      "sentenceZh": "在現代城市裡，許多早午餐咖啡館現在把臺式蛋餅和英式香腸融合在同一份菜單裡。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/m15.mp3",
-      "prompt": "這句話點出現代早午餐店的什麼新趨勢？",
-      "options": [
-        {
-          "key": "A",
-          "text": "現代城市早午餐店開始把臺式蛋餅與英式香腸融合在同一份菜單"
-        },
-        {
-          "key": "B",
-          "text": "隨著英式早午餐大受歡迎，傳統臺式蛋餅店正逐漸在城市消失"
-        },
-        {
-          "key": "C",
-          "text": "顧客必須分別走訪不同風格的餐廳，才能同時嚐到臺式與英式早餐"
-        },
-        {
-          "key": "D",
-          "text": "現代早午餐店雖然菜色多元，但臺式與英式餐點仍分開時段供應"
+          "text": "土壤雖然變健康了，但咖啡豆始終賣不出好價錢"
         }
       ],
       "answer": "A",
-      "stanceNote": "blend A with B on one menu 說明臺英飲食文化正在早午餐店融合。",
-      "phraseNote": "blend A with B（將 A 與 B 融合）",
-      "tip": "blend 在文化語境是「風格融合」，不是拿果汁機打碎喔！"
+      "stanceNote": "lowered our yield for two seasons 是短期陣痛，but ... finally paid off 表示最後成果豐碩。",
+      "phraseNote": "pay off（奏效、獲得回報）",
+      "tip": "pay off 在這裡不是「付清帳單」，而是「努力或投資終有回報」。"
     },
     {
-      "id": "m16",
-      "targetWord": "flexibility",
-      "sentence": "Corner shops offer remarkable flexibility, which really suits high schoolers catching the seven-ten bus.",
-      "sentenceZh": "街角早餐店提供驚人的彈性，非常適合要趕七點十分公車的高中生。",
+      "id": "m14",
+      "targetWord": "go hand in hand",
+      "sentence": "People think ethical coffee costs more for nothing, yet fair farmer pay and richer flavor often go hand in hand.",
+      "sentenceZh": "大家以為倫理咖啡只是白白比較貴，但合理的農民報酬與更醇厚的風味往往相輔相成。",
       "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/m16.mp3",
-      "prompt": "為什麼街角早餐店特別適合這位說話者提到的高中生？",
+      "audio": "sail-listening/audio/G1-L02/m14.mp3",
+      "prompt": "說話者對「倫理咖啡比較貴」這件事持什麼觀點？",
       "options": [
         {
           "key": "A",
-          "text": "高中生喜歡七點十分就到街角早餐店集合，慢慢聊天吃完再搭車"
+          "text": "同意倫理咖啡定價過高，味道和一般咖啡沒兩樣"
         },
         {
           "key": "B",
-          "text": "那家早餐店七點十分前提供學生優惠，所以高中生都特別早去排隊"
+          "text": "認為只要價格賣得貴，咖啡豆的味道就會自動變好"
         },
         {
           "key": "C",
-          "text": "街角早餐店就在七點十分公車站牌正對面，下課時買點心最方便"
+          "text": "反駁「白花錢」的看法，指出好報酬往往能換來更棒的風味"
         },
         {
           "key": "D",
-          "text": "街角早餐店點餐取餐彈性又快速，非常適合趕七點十分公車的高中生"
-        }
-      ],
-      "answer": "D",
-      "stanceNote": "flexibility（彈性）＋ suits high schoolers catching the 7:10 bus 點出快速便利。",
-      "phraseNote": "suit + 對象（非常適合……）",
-      "tip": "聽到 which 引導的補充句，常會解釋前面特色到底好在哪裡。"
-    },
-    {
-      "id": "m17",
-      "targetWord": "beneath",
-      "sentence": "Beneath these everyday breakfast dishes lie clear clues about how a society balances work and rest.",
-      "sentenceZh": "在這些日常早餐料理背後，藏著一個社會如何平衡工作與休息的清楚線索。",
-      "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/m17.mp3",
-      "prompt": "說話者想強調的核心觀點是什麼？",
-      "options": [
-        {
-          "key": "A",
-          "text": "現代社會工作與休息界線模糊，導致大家越來越忽略早餐的營養"
-        },
-        {
-          "key": "B",
-          "text": "只要願意花時間研究早餐食譜，就能有效改善日常的工作壓力"
-        },
-        {
-          "key": "C",
-          "text": "日常早餐看似平凡，其實隱藏著一個社會看待工作與休息的步調"
-        },
-        {
-          "key": "D",
-          "text": "各地早餐的差別主要反映氣候與物產，和工作型態關聯並不大"
+          "text": "建議烘焙商把倫理咖啡降價，才能吸引更多學生購買"
         }
       ],
       "answer": "C",
-      "stanceNote": "Beneath ... lie clear clues（背後藏著清楚線索）指出飲食反映社會生活觀。",
-      "phraseNote": "Beneath A lie B（倒裝句：在 A 背後隱藏著 B）",
-      "tip": "Beneath 不只指物理「在下面」，也常指抽象的「在表象背後」。"
+      "stanceNote": "People think ... for nothing 是常見迷思，yet 後面才是說話者觀點：公平報酬與好風味相輔相成。",
+      "phraseNote": "go hand in hand（息息相關、相輔相成）",
+      "tip": "聽到 People think ... yet ... 時，前面幾乎都是說話者要反駁的刻板印象。"
     },
     {
-      "id": "m18",
-      "targetWord": "ask for",
-      "sentence": "Regular guests at this shop almost always ask for less ice and half sugar in their drinks.",
-      "sentenceZh": "這家店的常客點飲料時幾乎總是會要求少冰半糖。",
-      "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/m18.mp3",
-      "prompt": "這句話說明這家店的常客有什麼共同點餐習慣？",
-      "options": [
-        {
-          "key": "A",
-          "text": "店家為了加快出餐速度，建議熟客直接照招牌比例點飲料就好"
-        },
-        {
-          "key": "B",
-          "text": "多數客人第一次來都會點全糖正常冰，熟客才會改喝無糖熱飲"
-        },
-        {
-          "key": "C",
-          "text": "這家店的飲料固定做成微冰半糖，不接受客人額外調整比例"
-        },
-        {
-          "key": "D",
-          "text": "這家店的熟客點飲料時，幾乎都習慣客製調整冰塊量與甜度"
-        }
-      ],
-      "answer": "D",
-      "stanceNote": "ask for less ice and half sugar 是臺灣人最熟悉的客製化飲料習慣。",
-      "phraseNote": "ask for less ice / half sugar（要求少冰／半糖）",
-      "tip": "regular guests 指的是「常客、老顧客」。"
-    },
-    {
-      "id": "m19",
-      "targetWord": "to be honest",
-      "sentence": "To be honest, I'm way too sleepy to fry bacon on weekday mornings, so I just grab a bun.",
-      "sentenceZh": "老實說，平日早上我實在太睏了沒辦法煎培根，所以我都只順手買個包子。",
+      "id": "m15",
+      "targetWord": "break free from",
+      "sentence": "Once the village joined the fair trade network, families slowly broke free from high-interest loans.",
+      "sentenceZh": "自從村莊加入公平貿易網絡後，各家各戶便逐漸擺脫了高利貸的束縛。",
       "voice": "female",
-      "audio": "sail-listening/audio/G1-L02/m19.mp3",
-      "prompt": "說話者平日早上為什麼選擇買包子？",
+      "audio": "sail-listening/audio/G1-L02/m15.mp3",
+      "prompt": "加入公平貿易網絡為這個村莊帶來了什麼改變？",
       "options": [
         {
           "key": "A",
-          "text": "雖然很想自己煎培根，但早上出門才發現冰箱裡的培根已經用完"
+          "text": "村民開始向銀行申請更高利息的貸款來擴建農場"
         },
         {
           "key": "B",
-          "text": "平日早上太想睡了沒精力開火煎培根，乾脆順路買個包子比較省事"
+          "text": "農家逐步走出沉重借貸的壓力，財務狀況好轉"
         },
         {
           "key": "C",
-          "text": "因為前一天晚上準備考試太晚睡，今天只好買個包子在午休吃"
+          "text": "整個村莊立刻就還清了所有借款並買下新工廠"
         },
         {
           "key": "D",
-          "text": "平常其實不太喜歡煎培根的油膩味道，所以早上都改吃清淡包子"
+          "text": "村民發現公平貿易網絡反而增加了他們的借款負擔"
         }
       ],
       "answer": "B",
-      "stanceNote": "too sleepy to fry bacon（太睏以致無法煎培根）直接說明懶得自己煮的原因。",
-      "phraseNote": "To be honest（老實說）；too ... to V（太……以致不能……）",
-      "tip": "too ... to ... 句型本身帶有「無法做到」的否定含義！"
+      "stanceNote": "slowly broke free from high-interest loans 說明是「逐步擺脫高利貸」，切忌選「立刻全數還清」。",
+      "phraseNote": "break free from（擺脫、掙脫）",
+      "tip": "注意副詞 slowly（逐漸地），選項若寫「立刻、馬上」通常是過度推論陷阱。"
     },
     {
-      "id": "m20",
-      "targetWord": "look forward to",
-      "sentence": "After a long week of exams, I'm really looking forward to a slow Sunday brunch with my friends.",
-      "sentenceZh": "考完一整週的試之後，我真的很期待週日跟朋友悠閒吃頓早午餐。",
+      "id": "m16",
+      "targetWord": "stand behind",
+      "sentence": "I don't mind paying fifty cents more at this café because I know the owner truly stands behind her growers.",
+      "sentenceZh": "我不介意在這家咖啡廳多付五十美分，因為我知道老闆娘真心力挺她的種植農民。",
       "voice": "male",
-      "audio": "sail-listening/audio/G1-L02/m20.mp3",
-      "prompt": "說話者現在的心情是如何？",
+      "audio": "sail-listening/audio/G1-L02/m16.mp3",
+      "prompt": "說話者為什麼願意在這家咖啡廳多花一點錢？",
       "options": [
         {
           "key": "A",
-          "text": "剛和朋友悠閒吃完週日早午餐，現在正準備收心迎接下週考試"
+          "text": "因為這家咖啡廳就在他家樓下，走路最方便"
         },
         {
           "key": "B",
-          "text": "覺得考完試後應該在家好好補眠，不太想花時間出門吃早午餐"
+          "text": "因為老闆娘答應每次消費都會送他免費甜點"
         },
         {
           "key": "C",
-          "text": "考完一週試後終於鬆口氣，非常期待週日跟朋友悠閒吃早午餐"
+          "text": "因為這家店賣的其實是附近最便宜的咖啡"
         },
         {
           "key": "D",
-          "text": "雖然很想參加週日早午餐聚會，但下週還有考試讓他有點猶豫"
+          "text": "因為他認同老闆娘真心支持農民的經營理念"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "don't mind paying more（不介意多付）的原因是老闆娘 truly stands behind her growers（真心力挺農民）。",
+      "phraseNote": "stand behind（支持、力挺）",
+      "tip": "stand behind 在口語中常指「在背後支持某人或理念」，不是字面上的「站在身後」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "access",
+      "sentence": "Better coffee earnings meant Maya was the first girl in her mountain village with access to a university degree.",
+      "sentenceZh": "較佳的咖啡收入意味著 Maya 成為她山村裡第一位有機會攻讀大學學位的女孩。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/m17.mp3",
+      "prompt": "說話者舉出 Maya 的例子，主要是為了說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "公平的咖啡收入能為農村下一代打開接受高等教育的機會"
+        },
+        {
+          "key": "B",
+          "text": "這位女孩畢業後打算離開家鄉，再也不碰咖啡農業"
+        },
+        {
+          "key": "C",
+          "text": "山村裡原本就有很多女孩輕鬆考上外地大學"
+        },
+        {
+          "key": "D",
+          "text": "大學學費近年大幅調降，和咖啡收入沒有關聯"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Better coffee earnings 與 access to a university degree 直接相連，說明收入改善帶動教育機會。",
+      "phraseNote": "have access to（有機會取得／使用）",
+      "tip": "access to 在閱讀與聽力中常搭配教育、醫療、乾淨水源等基本權益。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "pesticide",
+      "sentence": "After switching to natural shade trees, the farm cut its pesticide use in half without losing a single sack of beans.",
+      "sentenceZh": "改種天然遮蔭樹之後，這座農場將農藥用量減半，而且連一袋咖啡豆都沒少收。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/m18.mp3",
+      "prompt": "關於改種天然遮蔭樹的效果，說話者傳達了什麼訊息？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然少用了一半農藥，但咖啡收成也跟著減半"
+        },
+        {
+          "key": "B",
+          "text": "遮蔭樹擋住了太多陽光，導致咖啡豆無法成熟"
+        },
+        {
+          "key": "C",
+          "text": "既大幅減少了農藥使用，又完整保住了原本的產量"
+        },
+        {
+          "key": "D",
+          "text": "農場決定明年把遮蔭樹全部砍掉，恢復噴灑農藥"
         }
       ],
       "answer": "C",
-      "stanceNote": "After a long week of exams + really looking forward to 展現考完試後滿滿的期待感。",
-      "phraseNote": "look forward to + 名詞／V-ing（滿懷期待……）",
-      "tip": "聽到 looking forward to 就能馬上抓出說話者正向期待的情緒！"
+      "stanceNote": "cut its pesticide use in half（農藥減半）加上 without losing a single sack（一袋都沒少），是雙重好消息。",
+      "phraseNote": "cut ... in half（將……減半）",
+      "tip": "聽力務必聽清楚 without losing...（沒有損失），別漏聽否定詞 without！"
+    },
+    {
+      "id": "m19",
+      "targetWord": "conventional",
+      "sentence": "Unlike conventional buyers who vanish when prices fall, direct-trade partners stick with the same farms year after year.",
+      "sentenceZh": "不像傳統買家在跌價時就消失無蹤，直接貿易夥伴會年復一年持續和同一批農場合作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L02/m19.mp3",
+      "prompt": "根據說話者，直接貿易夥伴與傳統買家最大的差別是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "直接貿易夥伴只在咖啡豆漲價的時候才來收購"
+        },
+        {
+          "key": "B",
+          "text": "直接貿易夥伴重視長期穩定合作，不會因跌價就撤走"
+        },
+        {
+          "key": "C",
+          "text": "傳統買家通常會簽署長達十年的固定收購合約"
+        },
+        {
+          "key": "D",
+          "text": "直接貿易夥伴每年都會更換不同地區的新農場"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Unlike（不像……）明確對比兩者：傳統買家跌價就消失（vanish），直接貿易夥伴則長期相守（stick with）。",
+      "phraseNote": "stick with（持續支持／合作）",
+      "tip": "聽到 Unlike A, B... 時，立刻把 A 和 B 的特徵區分清楚，免得選項張冠李戴。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "make a difference",
+      "sentence": "Every time our school club orders fair trade beans for the bake sale, students see how small choices make a difference.",
+      "sentenceZh": "每次我們學校社團為義賣會訂購公平貿易咖啡豆，學生都能看見小選擇如何帶來改變。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L02/m20.mp3",
+      "prompt": "說話者對學校社團訂購公平貿易咖啡豆的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得社團訂的量太少，對農民完全沒有幫助"
+        },
+        {
+          "key": "B",
+          "text": "認為學生只關心義賣會的甜點，根本不在乎咖啡來源"
+        },
+        {
+          "key": "C",
+          "text": "擔心訂購公平貿易咖啡豆會讓社團義賣虧錢"
+        },
+        {
+          "key": "D",
+          "text": "肯定這項行動能讓學生體會日常小選擇也能發揮正面影響"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "see how small choices make a difference 直接點出活動的教育意義與正面影響力。",
+      "phraseNote": "make a difference（帶來改變、發揮影響力）",
+      "tip": "make a difference 永遠是正面語氣，指「帶來有意義的改變」，別誤解為「製造分歧」。"
     }
   ],
   "step3_response": [
     {
       "id": "r01",
-      "voice": "male",
-      "stem": "What do you think of the flavor of this new garlic soy sauce?",
-      "stemZh": "你覺得這款新蒜蓉醬油的味道怎麼樣？",
+      "voice": "female",
+      "stem": "Why did you pick this bag of coffee over the cheaper brand?",
+      "stemZh": "你為什麼選這包咖啡，而不是旁邊比較便宜的品牌？",
       "stemAudio": "sail-listening/audio/G1-L02/r01_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "I like it. It's a bit salty and really tasty.",
-          "zh": "我喜歡，有一點鹹而且很香。",
+          "text": "It carries a fair trade label that supports small farmers.",
+          "zh": "它有公平貿易標章，能支持小農。",
           "audio": "sail-listening/audio/G1-L02/r01_a.mp3",
           "trap": ""
         },
         {
           "key": "B",
-          "text": "Sure, let's buy two more paper cups.",
-          "zh": "好啊，我們再多買兩個紙杯吧。",
+          "text": "I usually brew tea right after dinner.",
+          "zh": "我通常晚餐後立刻泡茶。",
           "audio": "sail-listening/audio/G1-L02/r01_b.mp3",
-          "trap": "文意無關。"
+          "trap": "答非所問：沒解釋為何選這包咖啡。"
         },
         {
           "key": "C",
-          "text": "Yes, the white flour is on the top shelf.",
-          "zh": "是的，白麵粉在最上層架子上。",
+          "text": "Yes, the supermarket opens at eight every morning.",
+          "zh": "是的，超市每天早上八點開門。",
           "audio": "sail-listening/audio/G1-L02/r01_c.mp3",
-          "trap": "近音陷阱：把 flavor（味道）誤聽成 flour（麵粉）！"
+          "trap": "Why 問句不能用 Yes 回答，且文意無關。"
         },
         {
           "key": "D",
-          "text": "No, I didn't see the cook pour it.",
-          "zh": "不，我沒看到廚師倒它。",
+          "text": "I picked up the bag from the floor for you.",
+          "zh": "我幫你把袋子從地上撿起來了。",
           "audio": "sail-listening/audio/G1-L02/r01_d.mp3",
-          "trap": "答非所問：What do you think 問看法，不能答 No。"
+          "trap": "一詞多義陷阱：把 pick（挑選）誤當成 pick up（撿起）。"
         }
       ],
       "answer": "A",
-      "paraphrase": "flavor（味道）↔ a bit salty and really tasty",
-      "explanation": "問醬油的味道（flavor），回應鹹香口感的 (A) 最正確。(C) 是經典 flavor/flour 近音陷阱。"
+      "paraphrase": "Why did you pick ... over the cheaper brand ↔ carries a fair trade label that supports small farmers",
+      "explanation": "問句詢問「為何選擇較貴的這包咖啡」，(A) 說明原因（有公平貿易標章、支持小農）最貼切。"
     },
     {
       "id": "r02",
-      "voice": "female",
-      "stem": "Can I customize my egg pancake with corn and extra cheese?",
-      "stemZh": "我的蛋餅可以客製加玉米跟雙倍起司嗎？",
+      "voice": "male",
+      "stem": "Do farmers really receive such a small share of the retail price?",
+      "stemZh": "農民真的只分得零售價格裡這麼小一部分嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r02_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Yes, we close at ten o'clock on Sundays.",
-          "zh": "是的，我們週日十點打烊。",
+          "text": "Sure, I can share my coffee cup with you.",
+          "zh": "當然，我可以把我的咖啡杯分你喝。",
           "audio": "sail-listening/audio/G1-L02/r02_a.mp3",
-          "trap": "答非所問。"
+          "trap": "同字陷阱：聽到 share 就誤聯想到分享杯子。"
         },
         {
           "key": "B",
-          "text": "Of course! Just mark both boxes on the order slip.",
-          "zh": "當然可以！在點餐單上把那兩格都勾起來就好。",
+          "text": "The retail store is right across from the station.",
+          "zh": "那家零售店就在車站正對面。",
           "audio": "sail-listening/audio/G1-L02/r02_b.mp3",
-          "trap": ""
+          "trap": "關鍵字陷阱：只抓到 retail，未回應農民分潤問題。"
         },
         {
           "key": "C",
-          "text": "No, that customer left five minutes ago.",
-          "zh": "不，那位客人五分鐘前就離開了。",
+          "text": "Sadly, yes—most of the money goes to middlemen and big brands.",
+          "zh": "很遺憾，是的——大部分的錢都流向中間商和大品牌了。",
           "audio": "sail-listening/audio/G1-L02/r02_c.mp3",
-          "trap": "近音陷阱：聽到 customize 就誤當成 customer（客人）！"
+          "trap": ""
         },
         {
           "key": "D",
-          "text": "Sorry, we don't sell winter coats here.",
-          "zh": "抱歉，我們這裡不賣冬衣。",
+          "text": "No, I haven't received your email yet.",
+          "zh": "還沒，我還沒收到你的電子郵件。",
           "audio": "sail-listening/audio/G1-L02/r02_d.mp3",
-          "trap": "文意無關。"
+          "trap": "同字陷阱：聽到 receive 就聯想收信。"
         }
       ],
-      "answer": "B",
-      "paraphrase": "customize with corn and extra cheese ↔ mark both boxes on the order slip",
-      "explanation": "客人問能否客製加兩種料，店員回「當然，勾選點餐單兩格」(B) 最自然。"
+      "answer": "C",
+      "paraphrase": "receive such a small share ↔ Sadly, yes—most of the money goes to middlemen and big brands",
+      "explanation": "問句確認農民分潤是否真的極少，(C) 正面回應並補充錢的流向，最自然合理。"
     },
     {
       "id": "r03",
-      "voice": "male",
-      "stem": "Hurry up! Are we going to miss the school bus?",
-      "stemZh": "快一點！我們是不是快錯過校車了？",
+      "voice": "female",
+      "stem": "How does fair trade help smallholder families break free from poverty?",
+      "stemZh": "公平貿易如何幫助小農家庭擺脫貧困？",
       "stemAudio": "sail-listening/audio/G1-L02/r03_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Actually, the plate is already empty.",
-          "zh": "其實盤子已經空了。",
+          "text": "I took a short break after finishing my homework.",
+          "zh": "我寫完作業後稍微休息了一下。",
           "audio": "sail-listening/audio/G1-L02/r03_a.mp3",
-          "trap": "近音陷阱：把 plenty 混成 plate / empty。"
+          "trap": "同字陷阱：把 break free（擺脫）誤聽成 take a break（休息）。"
         },
         {
           "key": "B",
-          "text": "Sure, I'll buy a bus ticket tomorrow.",
-          "zh": "好，我明天會買公車票。",
+          "text": "It guarantees a fair minimum price and funds local schools.",
+          "zh": "它保障合理的最低收購價，並資助當地學校。",
           "audio": "sail-listening/audio/G1-L02/r03_b.mp3",
-          "trap": "時態不合。"
+          "trap": ""
         },
         {
           "key": "C",
-          "text": "Yes, there are twenty buses on this street.",
-          "zh": "對，這條街上有二十輛公車。",
+          "text": "You can trade your old phone for a newer one.",
+          "zh": "你可以把舊手機拿去貼錢換新機。",
           "audio": "sail-listening/audio/G1-L02/r03_c.mp3",
-          "trap": "近音陷阱：把 plenty 混成 twenty！"
+          "trap": "同字陷阱：把 fair trade（公平貿易）誤當成一般交換物品。"
         },
         {
           "key": "D",
-          "text": "Don't worry. We still have plenty of time.",
-          "zh": "別擔心，我們還有很充足的時間。",
+          "text": "The coffee beans are completely free today.",
+          "zh": "今天的咖啡豆完全免費。",
           "audio": "sail-listening/audio/G1-L02/r03_d.mp3",
-          "trap": ""
+          "trap": "一詞多義陷阱：聽到 free 就誤以為是免費。"
         }
       ],
-      "answer": "D",
-      "paraphrase": "miss the school bus ↔ Don't worry. We still have plenty of time.",
-      "explanation": "對方擔心趕不上校車，安撫說還有很多時間 (D) 最合邏輯。"
+      "answer": "B",
+      "paraphrase": "How does fair trade help ... break free from poverty ↔ guarantees a fair minimum price and funds local schools",
+      "explanation": "How 問句詢問「如何協助脫貧」，(B) 具體說出保底價格與教育基金兩大作法，為正解。"
     },
     {
       "id": "r04",
-      "voice": "female",
-      "stem": "What does this weekend brunch cafe feature on its menu?",
-      "stemZh": "這家週末早午餐咖啡館菜單主打什麼？",
+      "voice": "male",
+      "stem": "Can this village afford to repair its roads without extra funding?",
+      "stemZh": "如果沒有額外經費，這個村莊負擔得起修路費用嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r04_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "No, I didn't take any pictures of the menu.",
-          "zh": "不，我沒有拍菜單的照片。",
+          "text": "Turn left at the end of this quiet road.",
+          "zh": "在這條安靜的路底向左轉。",
           "audio": "sail-listening/audio/G1-L02/r04_a.mp3",
-          "trap": "近音陷阱：把 feature 誤聽成 picture！"
+          "trap": "關鍵字陷阱：聽到 road 就直接報路。"
         },
         {
           "key": "B",
-          "text": "Yes, our English teacher eats here every Sunday.",
-          "zh": "對，我們的英文老師每個週日都在這吃。",
+          "text": "Yes, the village has a very beautiful waterfall.",
+          "zh": "是的，這座村莊有非常美麗的瀑布。",
           "audio": "sail-listening/audio/G1-L02/r04_b.mp3",
-          "trap": "近音陷阱：把 feature 誤聽成 teacher！"
+          "trap": "答非所問：沒回應是否有錢修路。"
         },
         {
           "key": "C",
-          "text": "Sure, the future looks very bright for this cafe.",
-          "zh": "當然，這家咖啡館的未來看起來很光明。",
+          "text": "I have an extra pen if you need one.",
+          "zh": "如果你需要的話，我有多一支筆。",
           "audio": "sail-listening/audio/G1-L02/r04_c.mp3",
-          "trap": "近音陷阱：把 feature 誤聽成 future！"
+          "trap": "同字陷阱：只抓到 extra，與村莊經費無關。"
         },
         {
           "key": "D",
-          "text": "It features crispy bacon, sausages, and grilled mushrooms.",
-          "zh": "它主打香脆培根、香腸和烤蘑菇。",
+          "text": "Not really—they can barely pay for basic supplies, let alone roads.",
+          "zh": "恐怕不行——他們連基本物資都快付不出來了，更不用說修路。",
           "audio": "sail-listening/audio/G1-L02/r04_d.mp3",
           "trap": ""
         }
       ],
       "answer": "D",
-      "paraphrase": "feature on its menu ↔ features crispy bacon, sausages, and grilled mushrooms",
-      "explanation": "問菜單「主打什麼（feature）」，直接列出主打菜色的 (D) 為正解。"
+      "paraphrase": "Can this village afford ... ↔ Not really—barely pay for basic supplies, let alone roads",
+      "explanation": "問句問村莊是否負擔得起修路，(D) 用 let alone 說明連基本物資都很吃力，精準回應。"
     },
     {
       "id": "r05",
-      "voice": "male",
-      "stem": "How would you like your warm soybean milk?",
-      "stemZh": "您的熱豆漿甜度冰塊要怎麼調整呢？",
+      "voice": "female",
+      "stem": "Isn't organic coffee farming much harder work at the beginning?",
+      "stemZh": "有機咖啡耕作一開始不是辛苦得多嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r05_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "No, the cows live on a green farm.",
-          "zh": "不，乳牛住在綠色農場上。",
+          "text": "It is, but healthier soil really pays off in the long run.",
+          "zh": "沒錯，但更健康的土壤從長遠來看真的很值得。",
           "audio": "sail-listening/audio/G1-L02/r05_a.mp3",
-          "trap": "字面聯想陷阱：只抓到 milk。"
-        },
-        {
-          "key": "B",
-          "text": "Could I ask for half sugar, please?",
-          "zh": "請問可以幫我做半糖嗎？",
-          "audio": "sail-listening/audio/G1-L02/r05_b.mp3",
           "trap": ""
         },
         {
+          "key": "B",
+          "text": "No, I didn't pay for the coffee with cash.",
+          "zh": "不，我沒有用現金付咖啡錢。",
+          "audio": "sail-listening/audio/G1-L02/r05_b.mp3",
+          "trap": "同字陷阱：誤把 pay off 想成付錢。"
+        },
+        {
           "key": "C",
-          "text": "Sure, please put it directly on the griddle.",
-          "zh": "好，請直接放在鐵板上。",
+          "text": "The runner finished first in the long race.",
+          "zh": "那位跑者在長跑比賽中拿到第一名。",
           "audio": "sail-listening/audio/G1-L02/r05_c.mp3",
-          "trap": "語意荒謬：豆漿不會放鐵板上煎。"
+          "trap": "文意無關。"
         },
         {
           "key": "D",
-          "text": "Yes, I really liked the movie last night.",
-          "zh": "對啊，我昨晚很喜歡那部電影。",
+          "text": "Yes, the music began right at seven o'clock.",
+          "zh": "是的，音樂七點整就開始了。",
           "audio": "sail-listening/audio/G1-L02/r05_d.mp3",
-          "trap": "答非所問：沒聽懂點餐用語 How would you like ...。"
+          "trap": "關鍵字陷阱：只抓到 beginning 就聊演出時間。"
         }
       ],
-      "answer": "B",
-      "paraphrase": "How would you like your drink ↔ ask for half sugar",
-      "explanation": "店員問飲料如何客製（How would you like ...），點餐回答半糖 (B) 最道地。"
+      "answer": "A",
+      "paraphrase": "much harder work at the beginning ↔ It is, but healthier soil really pays off in the long run",
+      "explanation": "反詰問句「一開始不是很辛苦嗎？」，(A) 先肯定辛苦再補充長遠回報，語氣最道地。"
     },
     {
       "id": "r06",
-      "voice": "female",
-      "stem": "Brian is still in the hospital, right? When will he be released?",
-      "stemZh": "Brian 還在醫院對吧？他什麼時候會出院？",
+      "voice": "male",
+      "stem": "Would you like me to brew a fresh pot of fair trade coffee?",
+      "stemZh": "要我幫大家沖一壺新鮮的公平貿易咖啡嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r06_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "No, he looks really relaxed on the sofa.",
-          "zh": "不，他在沙發上看起來很放鬆。",
+          "text": "The flower pot on the balcony broke yesterday.",
+          "zh": "陽台上的花盆昨天破掉了。",
           "audio": "sail-listening/audio/G1-L02/r06_a.mp3",
-          "trap": "近音陷阱：把 released 誤聽成 relaxed！"
+          "trap": "一詞多義陷阱：把 pot（咖啡壺）聽成花盆。"
         },
         {
           "key": "B",
-          "text": "He's much better now, so he should leave the hospital this week.",
-          "zh": "他現在好多了，這週應該就能離開醫院。",
+          "text": "I prefer wearing my blue jacket in winter.",
+          "zh": "我冬天比較喜歡穿藍色外套。",
           "audio": "sail-listening/audio/G1-L02/r06_b.mp3",
-          "trap": ""
+          "trap": "近音陷阱：把 brew 誤聽成 blue。"
         },
         {
           "key": "C",
-          "text": "Yes, the new movie will be released next month.",
-          "zh": "對，那部新電影下個月上映。",
+          "text": "That sounds wonderful—I'd love a warm cup right now.",
+          "zh": "聽起來太棒了——我現在正好想喝一杯熱的。",
           "audio": "sail-listening/audio/G1-L02/r06_c.mp3",
-          "trap": "一詞多義陷阱：把醫院情境的 release 誤當成電影上映！"
+          "trap": ""
         },
         {
           "key": "D",
-          "text": "Sure, let's buy some bread at the bakery.",
-          "zh": "好啊，我們去麵包店買點麵包吧。",
+          "text": "No, I didn't buy any fresh fruit at the market.",
+          "zh": "沒有，我沒在市場買新鮮水果。",
           "audio": "sail-listening/audio/G1-L02/r06_d.mp3",
-          "trap": "文意無關。"
+          "trap": "關鍵字陷阱：聽到 fresh 就聯想水果。"
         }
       ],
-      "answer": "B",
-      "paraphrase": "be released (from hospital) ↔ leave the hospital this week",
-      "explanation": "醫院情境下的 released 是「出院」，換句話說就是 leave the hospital (B)。"
+      "answer": "C",
+      "paraphrase": "Would you like me to brew a fresh pot ↔ That sounds wonderful—I'd love a warm cup",
+      "explanation": "對方主動提議沖咖啡，(C) 開心接受並表達正想喝一杯熱咖啡，最符合日常禮儀。"
     },
     {
       "id": "r07",
-      "voice": "male",
-      "stem": "What goes well with this plain buttered toast?",
-      "stemZh": "這份原味奶油吐司配什麼最搭？",
+      "voice": "female",
+      "stem": "Why do remote growers depend so heavily on a middleman?",
+      "stemZh": "為什麼偏遠地區的種植者這麼依賴中間商？",
       "stemAudio": "sail-listening/audio/G1-L02/r07_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Yes, I'm feeling very well today, thanks.",
-          "zh": "對，我今天身體很好，謝謝。",
+          "text": "He sat right in the middle of the front row.",
+          "zh": "他正好坐在第一排正中間。",
           "audio": "sail-listening/audio/G1-L02/r07_a.mp3",
-          "trap": "一詞多義陷阱：把 go well with 誤當成身體健康 well！"
+          "trap": "同字陷阱：聽到 middleman 就聯想坐在中間。"
         },
         {
           "key": "B",
-          "text": "No, we should go to the park right now.",
-          "zh": "不，我們應該現在就去公園。",
+          "text": "They lack trucks to carry their beans to city buyers.",
+          "zh": "他們缺乏貨車把咖啡豆運去賣給城市買家。",
           "audio": "sail-listening/audio/G1-L02/r07_b.mp3",
-          "trap": "同字陷阱：只抓到 go。"
+          "trap": ""
         },
         {
           "key": "C",
-          "text": "Sure, the airplane landed on the runway.",
-          "zh": "當然，飛機降落在跑道上了。",
+          "text": "Yes, the remote control needs new batteries.",
+          "zh": "是的，遙控器需要換新電池了。",
           "audio": "sail-listening/audio/G1-L02/r07_c.mp3",
-          "trap": "近音陷阱：把 plain（原味）誤聽成 plane（飛機）！"
+          "trap": "一詞多義陷阱：把 remote（偏遠的）誤當成遙控器。"
         },
         {
           "key": "D",
-          "text": "Try adding grilled mushrooms or warm baked beans!",
-          "zh": "試試加烤蘑菇或熱烤豆吧！",
+          "text": "The box was too heavy for me to lift alone.",
+          "zh": "那箱東西太重，我一個人搬不動。",
           "audio": "sail-listening/audio/G1-L02/r07_d.mp3",
-          "trap": ""
+          "trap": "同字陷阱：聽到 heavily 就聯想搬重物。"
         }
       ],
-      "answer": "D",
-      "paraphrase": "goes well with toast ↔ adding grilled mushrooms or warm baked beans",
-      "explanation": "問吐司跟什麼最搭（goes well with），推薦配料的 (D) 最正確。"
+      "answer": "B",
+      "paraphrase": "Why do remote growers depend ... on a middleman ↔ lack trucks to carry their beans to city buyers",
+      "explanation": "Why 問句問依賴中間商的原因，(B) 指出缺乏運輸貨車，切中要點。"
     },
     {
       "id": "r08",
-      "voice": "female",
-      "stem": "Why do we need to unplug two old machines in the kitchen?",
-      "stemZh": "為什麼我們得把廚房裡兩台舊機器拔掉插頭？",
+      "voice": "male",
+      "stem": "Did the heavy storm hurt this year's coffee yield?",
+      "stemZh": "這場猛烈的暴風雨有影響今年的咖啡產量嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r08_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Yes, I ran two miles around the school track.",
-          "zh": "是的，我繞著學校操場跑了兩英里。",
+          "text": "Please yield to pedestrians at the crosswalk.",
+          "zh": "過斑馬線時請禮讓行人。",
           "audio": "sail-listening/audio/G1-L02/r08_a.mp3",
-          "trap": "字面陷阱：聽到 run 就想到跑步！"
+          "trap": "一詞多義陷阱：把 yield（產量）誤當成「禮讓」。"
         },
         {
           "key": "B",
-          "text": "Because the new oven runs on a huge amount of electricity.",
-          "zh": "因為新烤箱運轉時耗電量非常大。",
+          "text": "My knee still hurts from yesterday's basketball game.",
+          "zh": "我膝蓋因為昨天打籃球現在還在痛。",
           "audio": "sail-listening/audio/G1-L02/r08_b.mp3",
-          "trap": ""
+          "trap": "同字陷阱：聽到 hurt 就聊身體疼痛。"
         },
         {
           "key": "C",
-          "text": "Sure, let's buy two more big ovens tomorrow.",
-          "zh": "好啊，我們明天再多買兩台大烤箱吧。",
+          "text": "The weather report says it will be sunny tomorrow.",
+          "zh": "氣象預報說明天會放晴。",
           "audio": "sail-listening/audio/G1-L02/r08_c.mp3",
-          "trap": "語意相反。"
+          "trap": "答非所問：沒回答今年收成是否受損。"
         },
         {
           "key": "D",
-          "text": "No, the kitchen floor is already clean.",
-          "zh": "不，廚房地板已經很乾淨了。",
+          "text": "Yes, we lost nearly a third of our beans on the hillside.",
+          "zh": "有，我們在山坡上損失了將近三分之一的咖啡豆。",
           "audio": "sail-listening/audio/G1-L02/r08_d.mp3",
-          "trap": "答非所問。"
+          "trap": ""
         }
       ],
-      "answer": "B",
-      "paraphrase": "unplug old machines ↔ new oven runs on a huge amount of electricity",
-      "explanation": "回答 Why 問句，點出新烤箱太耗電（runs on a huge amount of electricity）的 (B) 為正解。"
+      "answer": "D",
+      "paraphrase": "hurt this year's coffee yield ↔ Yes, we lost nearly a third of our beans",
+      "explanation": "問句關心暴風雨是否損害產量，(D) 明確回答損失近三分之一咖啡豆，最合乎邏輯。"
     },
     {
       "id": "r09",
-      "voice": "male",
-      "stem": "Do you want to order breakfast online ten minutes in advance?",
-      "stemZh": "你要不要提前十分鐘在線上先點早餐？",
+      "voice": "female",
+      "stem": "How did the village cooperative spend its community bonus?",
+      "stemZh": "村裡的合作社怎麼運用那筆社區回饋金？",
       "stemAudio": "sail-listening/audio/G1-L02/r09_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Good idea! Then we won't have to wait in a long line.",
-          "zh": "好主意！這樣我們就不用排長隊了。",
+          "text": "They built a clean water system and bought schoolbooks.",
+          "zh": "他們興建了乾淨水源系統，還買了學校課本。",
           "audio": "sail-listening/audio/G1-L02/r09_a.mp3",
           "trap": ""
         },
         {
           "key": "B",
-          "text": "Thanks for your helpful advice about English class.",
-          "zh": "謝謝你給我有用的英文課建議。",
+          "text": "I spent almost two hours waiting for the bus.",
+          "zh": "我等公車等了將近兩個小時。",
           "audio": "sail-listening/audio/G1-L02/r09_b.mp3",
-          "trap": "近音陷阱：把 advance（提前）誤聽成 advice（建議）！"
+          "trap": "同字陷阱：聽到 spend 就聯想花時間等車。"
         },
         {
           "key": "C",
-          "text": "No, the class starts in forty minutes.",
-          "zh": "不，四十分鐘後才上課。",
+          "text": "Yes, everyone in our community loves drinking tea.",
+          "zh": "是的，我們社區每個人都愛喝茶。",
           "audio": "sail-listening/audio/G1-L02/r09_c.mp3",
-          "trap": "答非所問。"
+          "trap": "How 問句不能用 Yes 回答，且文意無關。"
         },
         {
           "key": "D",
-          "text": "Yes, I always advance to the next level in games.",
-          "zh": "對，我在遊戲裡總是晉級到下一關。",
+          "text": "The train will arrive at the village before noon.",
+          "zh": "火車中午前就會抵達那座村莊。",
           "audio": "sail-listening/audio/G1-L02/r09_d.mp3",
-          "trap": "一詞多義陷阱：混用動詞 advance。"
+          "trap": "關鍵字陷阱：只抓到 village，未回答資金用途。"
         }
       ],
       "answer": "A",
-      "paraphrase": "order in advance ↔ won't have to wait in a long line",
-      "explanation": "提議提前十分鐘線上點餐，回應「好主意，省去排隊」(A) 最自然。"
+      "paraphrase": "How did ... spend its community bonus ↔ built a clean water system and bought schoolbooks",
+      "explanation": "How 問句詢問回饋金的用途，(A) 具體交代興建供水系統與購書，為正確答案。"
     },
     {
       "id": "r10",
-      "voice": "female",
-      "stem": "Why did the company stop putting meat into its canned beans during the war?",
-      "stemZh": "這家公司為什麼在戰爭期間停止在烤豆罐頭裡放肉？",
+      "voice": "male",
+      "stem": "Don't you think paying a little more for ethical coffee is worth it?",
+      "stemZh": "你不覺得多花一點錢買倫理咖啡很值得嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r10_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Sure, let's meet outside the school gate.",
-          "zh": "好啊，我們在校門口碰面吧。",
+          "text": "No, I already finished my math report last night.",
+          "zh": "不，我昨晚就寫完數學報告了。",
           "audio": "sail-listening/audio/G1-L02/r10_a.mp3",
-          "trap": "近音陷阱：把 meat 誤聽成 meet！"
+          "trap": "文意無關。"
         },
         {
           "key": "B",
-          "text": "No, the beans tasted way too sweet.",
-          "zh": "不，烤豆吃起來太甜了。",
+          "text": "This antique watch is worth five hundred dollars.",
+          "zh": "這支古董錶價值五百美元。",
           "audio": "sail-listening/audio/G1-L02/r10_b.mp3",
-          "trap": "Why 問句不能答 No。"
+          "trap": "同字陷阱：聽到 worth 就聊手錶估價。"
         },
         {
           "key": "C",
-          "text": "Because fresh meat was in short supply at that time.",
-          "zh": "因為當時新鮮肉類供應短缺。",
+          "text": "Definitely—it tastes great and helps farmers support their families.",
+          "zh": "當然值得——既好喝又能幫助農民養家。",
           "audio": "sail-listening/audio/G1-L02/r10_c.mp3",
           "trap": ""
         },
         {
           "key": "D",
-          "text": "Yes, I wore a short shirt yesterday.",
-          "zh": "對，我昨天穿了件短袖襯衫。",
+          "text": "The coffee shop closes at nine on weekdays.",
+          "zh": "那家咖啡廳平日晚上九點打烊。",
           "audio": "sail-listening/audio/G1-L02/r10_d.mp3",
-          "trap": "近音陷阱：把 short supply 混成 short shirt！"
+          "trap": "答非所問：沒表達是否值得。"
         }
       ],
       "answer": "C",
-      "paraphrase": "stop putting meat ↔ fresh meat was in short supply",
-      "explanation": "回應戰爭時期停放肉類的原因，(C) 精準指出肉類供應短缺（in short supply）。"
+      "paraphrase": "paying a little more ... is worth it ↔ Definitely—tastes great and helps farmers support their families",
+      "explanation": "問句詢問是否認同多付一點錢很值得，(C) 強烈贊同並說出好喝又助農兩個理由。"
     },
     {
       "id": "r11",
-      "voice": "male",
-      "stem": "Aren't you going to eat your usual sweet jam toast today?",
-      "stemZh": "你今天不吃你平常吃的甜果醬吐司嗎？",
+      "voice": "female",
+      "stem": "What happens when market prices drop suddenly during harvest?",
+      "stemZh": "如果收成期間市場價格突然暴跌會發生什麼事？",
       "stemAudio": "sail-listening/audio/G1-L02/r11_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Yes, the traffic jam was terrible this morning.",
-          "zh": "對啊，今天早上塞車超嚴重的。",
+          "text": "Careful, don't drop your glass on the kitchen floor.",
+          "zh": "小心，別把杯子掉在廚房地板上。",
           "audio": "sail-listening/audio/G1-L02/r11_a.mp3",
-          "trap": "一詞多義陷阱：把 jam（果醬）誤當成塞車 traffic jam！"
+          "trap": "一詞多義陷阱：把價格 drop（下跌）誤當成東西掉落。"
         },
         {
           "key": "B",
-          "text": "Sure, the cafeteria sells cold noodles.",
-          "zh": "當然，學校餐廳有賣涼麵。",
+          "text": "Small farms struggle to cover their costs and make ends meet.",
+          "zh": "小農場會難以打平成本，連生計都成問題。",
           "audio": "sail-listening/audio/G1-L02/r11_b.mp3",
-          "trap": "答非所問。"
-        },
-        {
-          "key": "C",
-          "text": "Not today. I want a salty egg pancake instead.",
-          "zh": "今天不了，我想改吃鹹的蛋餅。",
-          "audio": "sail-listening/audio/G1-L02/r11_c.mp3",
           "trap": ""
         },
         {
+          "key": "C",
+          "text": "The night market is super crowded on Saturday nights.",
+          "zh": "夜市星期六晚上人超多。",
+          "audio": "sail-listening/audio/G1-L02/r11_c.mp3",
+          "trap": "同字陷阱：聽到 market 就聊夜市。"
+        },
+        {
           "key": "D",
-          "text": "No, I didn't toast any bread for dinner.",
-          "zh": "不，我晚餐沒有烤吐司。",
+          "text": "Yes, I dropped by the library after class.",
+          "zh": "是的，我下課後順道去了一趟圖書館。",
           "audio": "sail-listening/audio/G1-L02/r11_d.mp3",
-          "trap": "時態與情境不合。"
+          "trap": "What 問句不能用 Yes 回答，且把 drop 聽成 drop by。"
         }
       ],
-      "answer": "C",
-      "paraphrase": "usual sweet toast ↔ Not today. I want a salty egg pancake instead.",
-      "explanation": "否定問句問今天是不是不吃平常的甜吐司，(C) 回「今天不了，改吃鹹蛋餅」超自然。"
+      "answer": "B",
+      "paraphrase": "What happens when market prices drop ↔ Small farms struggle to cover their costs and make ends meet",
+      "explanation": "問句詢問收成期跌價的後果，(B) 說明小農場難以打平成本與糊口，最切題。"
     },
     {
       "id": "r12",
-      "voice": "female",
-      "stem": "Are we still meeting at the British cafe at nine o'clock sharp?",
-      "stemZh": "我們週六九點整還是在那家英式咖啡館集合嗎？",
+      "voice": "male",
+      "stem": "Could our school café start offering fair trade drinks next semester?",
+      "stemZh": "我們學校的咖啡吧下學期能開始供應公平貿易飲品嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r12_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Actually, let's make it nine thirty—they don't open until then.",
-          "zh": "其實改成九點半吧——他們那時候才開門。",
+          "text": "Thanks for offering me a ride home in the rain.",
+          "zh": "謝謝你在雨天願意載我回家。",
           "audio": "sail-listening/audio/G1-L02/r12_a.mp3",
-          "trap": ""
+          "trap": "一詞多義陷阱：把 offer drinks（供應飲品）混淆成提議載人。"
         },
         {
           "key": "B",
-          "text": "Yes, this kitchen knife is very sharp.",
-          "zh": "是的，這把菜刀非常鋒利。",
+          "text": "Next semester starts on the second Monday of February.",
+          "zh": "下學期從二月第二個星期一開始。",
           "audio": "sail-listening/audio/G1-L02/r12_b.mp3",
-          "trap": "一詞多義陷阱：把九點整（nine sharp）誤當成刀子鋒利！"
+          "trap": "關鍵字陷阱：只抓到 next semester 就報開學日。"
         },
         {
           "key": "C",
-          "text": "No, I already met her last Tuesday.",
-          "zh": "不，我上週二就見過她了。",
+          "text": "No, I don't drink coffee late at night.",
+          "zh": "不，我深夜不喝咖啡。",
           "audio": "sail-listening/audio/G1-L02/r12_c.mp3",
-          "trap": "時態錯置。"
+          "trap": "答非所問：沒回應校園咖啡吧的提案。"
         },
         {
           "key": "D",
-          "text": "Sure, I love drinking British black tea.",
-          "zh": "當然，我超愛喝英式紅茶。",
+          "text": "Great idea—let's bring a short proposal to the student council.",
+          "zh": "好主意——我們寫份簡短提案交給學生會吧。",
           "audio": "sail-listening/audio/G1-L02/r12_d.mp3",
-          "trap": "答非所問。"
+          "trap": ""
         }
       ],
-      "answer": "A",
-      "paraphrase": "meeting at nine ↔ let's make it nine thirty—they don't open until then",
-      "explanation": "時間確認對話常有 Actually 修正時間，(A) 改約九點半最合理。"
+      "answer": "D",
+      "paraphrase": "Could our school café start offering ... ↔ Great idea—let's bring a short proposal to the student council",
+      "explanation": "對方提出校園引入公平貿易飲品的點子，(D) 贊成並提出下一步具體行動，最自然。"
     },
     {
       "id": "r13",
-      "voice": "male",
-      "stem": "What kind of food gives you steady energy for long physical work?",
-      "stemZh": "哪種食物能給你穩定的能量來應付長時間體力工作？",
+      "voice": "female",
+      "stem": "Why are so many growers stopping their use of harsh pesticides?",
+      "stemZh": "為什麼有這麼多種植者不再使用強烈農藥了？",
       "stemAudio": "sail-listening/audio/G1-L02/r13_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "A plate packed with plenty of protein, like eggs and beans.",
-          "zh": "一整盤富含大量蛋白質的餐點，像是蛋和豆類。",
+          "text": "They want to protect their soil, rivers, and family health.",
+          "zh": "他們想保護土壤、河川以及家人的健康。",
           "audio": "sail-listening/audio/G1-L02/r13_a.mp3",
           "trap": ""
         },
         {
           "key": "B",
-          "text": "Sure, you should rest on the quiet bench.",
-          "zh": "當然，你應該在安靜的長椅上休息。",
+          "text": "The bus stops right outside the school gate.",
+          "zh": "公車就停在校門正外面。",
           "audio": "sail-listening/audio/G1-L02/r13_b.mp3",
-          "trap": "答非所問。"
+          "trap": "同字陷阱：聽到 stopping 就聊公車站牌。"
         },
         {
           "key": "C",
-          "text": "Yes, physics is my favorite subject at school.",
-          "zh": "對，物理是我在學校最喜歡的科目。",
+          "text": "Yes, I use this dictionary app every evening.",
+          "zh": "是的，我每天晚上都用這個字典程式。",
           "audio": "sail-listening/audio/G1-L02/r13_c.mp3",
-          "trap": "近音陷阱：把 physical（體力的）誤聽成 physics（物理）！"
+          "trap": "Why 問句不能用 Yes 回答，且把 use 誤套到手機程式。"
         },
         {
           "key": "D",
-          "text": "No, I walked to school for twenty minutes.",
-          "zh": "不，我走路二十分鐘去上學。",
+          "text": "The winter wind felt really harsh this morning.",
+          "zh": "今天早上的冬風吹起來好刺骨。",
           "audio": "sail-listening/audio/G1-L02/r13_d.mp3",
-          "trap": "近音陷阱：把 work 誤聽成 walk！"
+          "trap": "同字陷阱：只抓到 harsh 就聊冷風。"
         }
       ],
       "answer": "A",
-      "paraphrase": "steady energy for physical work ↔ packed with plenty of protein",
-      "explanation": "問什麼食物支撐體力工作，回答富含蛋白質（protein）的 (A) 為正解。"
+      "paraphrase": "Why ... stopping their use of harsh pesticides ↔ protect their soil, rivers, and family health",
+      "explanation": "Why 問句問停用強烈農藥的原因，(A) 指出為了保護環境與健康，完全正確。"
     },
     {
       "id": "r14",
-      "voice": "female",
-      "stem": "Does this street-corner shop have a big selection of hot drinks?",
-      "stemZh": "這家街角早餐店有很多種熱飲可以選嗎？",
+      "voice": "male",
+      "stem": "How did twelve farmers manage to build that cooperative from the ground up?",
+      "stemZh": "那十二位農民到底是怎麼從零開始建立那間合作社的？",
       "stemAudio": "sail-listening/audio/G1-L02/r14_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "No, the math section of the test was quite hard.",
-          "zh": "不，考試的數學部分相當難。",
+          "text": "There are twelve months in a calendar year.",
+          "zh": "一年日曆上有十二個月。",
           "audio": "sail-listening/audio/G1-L02/r14_a.mp3",
-          "trap": "近音陷阱：把 selection（選擇）誤聽成 section（部分）！"
+          "trap": "文意無關。"
         },
         {
           "key": "B",
-          "text": "Sure, I'll bring two hot dishes tonight.",
-          "zh": "好啊，我今晚會帶兩道熱菜。",
+          "text": "The baseball hit the ground just outside the line.",
+          "zh": "棒球正好落在邊線外的地上。",
           "audio": "sail-listening/audio/G1-L02/r14_b.mp3",
-          "trap": "近音陷阱：把 drinks 混成 dishes。"
+          "trap": "字面陷阱：把 from the ground up 誤聽成球掉在地上。"
         },
         {
           "key": "C",
-          "text": "Yes, the bus stops right at the corner.",
-          "zh": "對，公車就停在轉角處。",
+          "text": "They pooled their harvests together and sold directly to roasters.",
+          "zh": "他們把彼此的收成集結起來，直接賣給烘焙商。",
           "audio": "sail-listening/audio/G1-L02/r14_c.mp3",
-          "trap": "同字陷阱：只抓到 corner。"
+          "trap": ""
         },
         {
           "key": "D",
-          "text": "Yes! From soybean milk and black tea to warm milk tea.",
-          "zh": "有喔！從豆漿、紅茶到熱奶茶通通都有。",
+          "text": "Yes, the building has twelve floors in total.",
+          "zh": "是的，這棟建築總共有十二層樓。",
           "audio": "sail-listening/audio/G1-L02/r14_d.mp3",
-          "trap": ""
+          "trap": "How 問句不能用 Yes 回答，且把 build 聯想成大樓樓層。"
         }
       ],
-      "answer": "D",
-      "paraphrase": "big selection of hot drinks ↔ soybean milk, black tea, warm milk tea",
-      "explanation": "列舉多種熱飲品項來回應選擇很多，(D) 完美切題。"
+      "answer": "C",
+      "paraphrase": "How did ... build that cooperative from the ground up ↔ pooled their harvests together and sold directly",
+      "explanation": "How 問句詢問白手起家的作法，(C) 說明他們集結收成並直接銷售，精準回應。"
     },
     {
       "id": "r15",
-      "voice": "male",
-      "stem": "Why do so many students love grabbing breakfast on their way to school?",
-      "stemZh": "為什麼這麼多學生喜歡在上學路上順手買早餐？",
+      "voice": "female",
+      "stem": "Does one person's coffee choice really make a difference in the end?",
+      "stemZh": "說到底，一個人的咖啡選擇真的能帶來改變嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r15_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Because the speed and flexibility really suit their busy mornings.",
-          "zh": "因為速度和彈性非常適合他們忙碌的早晨。",
+          "text": "I can't tell the difference between these two jackets.",
+          "zh": "我分不出這兩件外套有什麼差別。",
           "audio": "sail-listening/audio/G1-L02/r15_a.mp3",
-          "trap": ""
+          "trap": "同字陷阱：把 make a difference（帶來影響）混淆成 tell the difference（分辨差異）。"
         },
         {
           "key": "B",
-          "text": "Yes, his dark blue suit looks very neat.",
-          "zh": "對，他的深藍色西裝看起來很整齊。",
+          "text": "Yes, when millions of shoppers choose fairly, brands have to listen.",
+          "zh": "會的，當數百萬消費者做出公平選擇，品牌就不得不傾聽。",
           "audio": "sail-listening/audio/G1-L02/r15_b.mp3",
-          "trap": "一詞多義陷阱：把動詞 suit（適合）誤當成名詞西裝！"
+          "trap": ""
         },
         {
           "key": "C",
-          "text": "No, the road to school is closed today.",
-          "zh": "不，去學校的路今天封閉了。",
+          "text": "The movie had a really surprising ending.",
+          "zh": "這部電影的結局真的很令人意外。",
           "audio": "sail-listening/audio/G1-L02/r15_c.mp3",
-          "trap": "Why 問句不能答 No。"
+          "trap": "關鍵字陷阱：聽到 in the end 就聯想電影結局。"
         },
         {
           "key": "D",
-          "text": "Sure, let's weigh these apples first.",
-          "zh": "好啊，我們先把這些蘋果秤重吧。",
+          "text": "I choose the window seat whenever I fly.",
+          "zh": "我每次搭飛機都會選靠窗的座位。",
           "audio": "sail-listening/audio/G1-L02/r15_d.mp3",
-          "trap": "近音陷阱：把 way 混成 weigh！"
+          "trap": "答非所問：只抓到 choice 卻聊搭飛機選位。"
         }
       ],
-      "answer": "A",
-      "paraphrase": "love grabbing breakfast on their way ↔ speed and flexibility suit busy mornings",
-      "explanation": "回答 Why，指出速度與彈性適合忙碌早晨的 (A) 最正確。"
+      "answer": "B",
+      "paraphrase": "Does one person's choice really make a difference ↔ Yes, when millions choose fairly, brands have to listen",
+      "explanation": "問句懷疑個人選擇是否真有影響力，(B) 說明眾人累積起來就能促使品牌改變，為正解。"
     },
     {
       "id": "r16",
-      "voice": "female",
-      "stem": "Do British people still eat a full fried breakfast every weekday?",
-      "stemZh": "英國人現在平日每天都還吃一整盤油煎英式早餐嗎？",
+      "voice": "male",
+      "stem": "Why does this local roaster stand behind the same mountain farms every year?",
+      "stemZh": "這家在地烘焙商為什麼每年都力挺同一批山區農場？",
       "stemAudio": "sail-listening/audio/G1-L02/r16_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Sure, the plate is completely full of rice.",
-          "zh": "當然，盤子裡裝得滿滿都是飯。",
+          "text": "Please stand behind the yellow line while waiting.",
+          "zh": "候車時請站在黃線後方。",
           "audio": "sail-listening/audio/G1-L02/r16_a.mp3",
-          "trap": "同字陷阱：只抓到 full。"
+          "trap": "字面陷阱：把 stand behind（支持）誤當成「站在後面」。"
         },
         {
           "key": "B",
-          "text": "Yes, Friday is my favorite day of the week.",
-          "zh": "對，星期五是我一週裡最喜歡的日子。",
+          "text": "We hiked up that mountain during spring break.",
+          "zh": "我們春假時爬了那座山。",
           "audio": "sail-listening/audio/G1-L02/r16_b.mp3",
-          "trap": "近音陷阱：把 fried（油煎）誤聽成 Friday！"
+          "trap": "關鍵字陷阱：只抓到 mountain 就聊爬山。"
         },
         {
           "key": "C",
-          "text": "Hardly anymore—most save it for a relaxed weekend brunch.",
-          "zh": "幾乎不會了——多數人留到悠閒的週末早午餐才吃。",
+          "text": "Yes, the store opens every day except Monday.",
+          "zh": "是的，這家店除了週一每天都開門。",
           "audio": "sail-listening/audio/G1-L02/r16_c.mp3",
-          "trap": ""
+          "trap": "Why 問句不能用 Yes 回答，且文意無關。"
         },
         {
           "key": "D",
-          "text": "No, they work very hard every weekday.",
-          "zh": "不，他們每個平日都非常努力工作。",
+          "text": "Long-term trust helps growers invest in better drying and higher quality.",
+          "zh": "長期信任能讓農民安心投資更好的乾燥設備與更高品質。",
           "audio": "sail-listening/audio/G1-L02/r16_d.mp3",
-          "trap": "近音陷阱：把 hardly 混成 hard！"
-        }
-      ],
-      "answer": "C",
-      "paraphrase": "eat it every weekday ↔ Hardly anymore—most save it for a weekend brunch",
-      "explanation": "用 Hardly anymore 精準回應平日已很少吃、改在週末吃，選 (C)。"
-    },
-    {
-      "id": "r17",
-      "voice": "male",
-      "stem": "How long does your family usually spend on Sunday brunch?",
-      "stemZh": "你們家週日早午餐通常都會吃多久？",
-      "stemAudio": "sail-listening/audio/G1-L02/r17_stem.mp3",
-      "options": [
-        {
-          "key": "A",
-          "text": "About three hundred dollars per person.",
-          "zh": "一個人大概三百元。",
-          "audio": "sail-listening/audio/G1-L02/r17_a.mp3",
-          "trap": "答非所問：把 How long（多久）誤聽成 How much（多少錢）！"
-        },
-        {
-          "key": "B",
-          "text": "Yes, please make a copy of this brunch menu.",
-          "zh": "好的，請幫我影印這份早午餐菜單。",
-          "audio": "sail-listening/audio/G1-L02/r17_b.mp3",
-          "trap": "近音陷阱：把 occupy 混成 copy！"
-        },
-        {
-          "key": "C",
-          "text": "It easily occupies a whole unhurried hour with tea and chatting.",
-          "zh": "喝喝茶聊聊天，輕鬆就能佔去一整段從容的一小時。",
-          "audio": "sail-listening/audio/G1-L02/r17_c.mp3",
-          "trap": ""
-        },
-        {
-          "key": "D",
-          "text": "No, the table is already occupied by another family.",
-          "zh": "不，那張桌子已經被另一家人坐走了。",
-          "audio": "sail-listening/audio/G1-L02/r17_d.mp3",
-          "trap": "一詞多義陷阱：How long 問多久，不能答 No。"
-        }
-      ],
-      "answer": "C",
-      "paraphrase": "How long spend ↔ occupies a whole unhurried hour",
-      "explanation": "How long 問時間長度，回答「佔去一小時」(C) 正確；注意別掉進 (A) 價錢陷阱。"
-    },
-    {
-      "id": "r18",
-      "voice": "female",
-      "stem": "What are you looking forward to most this weekend?",
-      "stemZh": "這個週末你最期待做什麼？",
-      "stemAudio": "sail-listening/audio/G1-L02/r18_stem.mp3",
-      "options": [
-        {
-          "key": "A",
-          "text": "Yes, I looked for my keys all morning.",
-          "zh": "對，我找了一整個早上的鑰匙。",
-          "audio": "sail-listening/audio/G1-L02/r18_a.mp3",
-          "trap": "近音片語陷阱：look forward to（期待）vs look for（尋找）！"
-        },
-        {
-          "key": "B",
-          "text": "Please step forward so everyone can hear you.",
-          "zh": "請往前站一步好讓大家聽見你。",
-          "audio": "sail-listening/audio/G1-L02/r18_b.mp3",
-          "trap": "字面陷阱：把 look forward to 誤當成往前走！"
-        },
-        {
-          "key": "C",
-          "text": "No, the weekend starts tomorrow evening.",
-          "zh": "不，週末明天晚上才開始。",
-          "audio": "sail-listening/audio/G1-L02/r18_c.mp3",
-          "trap": "What 問句不能答 No。"
-        },
-        {
-          "key": "D",
-          "text": "Trying that new brunch spot that blends Taiwanese and British dishes!",
-          "zh": "去試試那家融合臺英料理的新早午餐店！",
-          "audio": "sail-listening/audio/G1-L02/r18_d.mp3",
           "trap": ""
         }
       ],
       "answer": "D",
-      "paraphrase": "looking forward to most ↔ Trying that new brunch spot",
-      "explanation": "回答最期待的週末活動，(D) 直接說出想試新早午餐店最切題。"
+      "paraphrase": "Why ... stand behind the same farms ↔ Long-term trust helps growers invest in ... higher quality",
+      "explanation": "Why 問句詢問長期支持同一批農場的原因，(D) 指出長期信任有助提升品質，最合理。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Have working conditions improved since the village joined Fairtrade?",
+      "stemZh": "自從村莊加入公平貿易後，工作條件有改善嗎？",
+      "stemAudio": "sail-listening/audio/G1-L02/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, workers now have safe gear, clean water, and fair hours.",
+          "zh": "有，工人現在有安全裝備、乾淨水源和合理工時。",
+          "audio": "sail-listening/audio/G1-L02/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "My bike is still in pretty good condition.",
+          "zh": "我的腳踏車車況還是滿好的。",
+          "audio": "sail-listening/audio/G1-L02/r17_b.mp3",
+          "trap": "一詞多義陷阱：把 working conditions（工作條件）誤聯想成車況。"
+        },
+        {
+          "key": "C",
+          "text": "I joined the school guitar club last September.",
+          "zh": "我去年九月加入了學校吉他社。",
+          "audio": "sail-listening/audio/G1-L02/r17_c.mp3",
+          "trap": "同字陷阱：聽到 joined 就聊社團。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished my homework yet.",
+          "zh": "還沒，我還沒寫完功課。",
+          "audio": "sail-listening/audio/G1-L02/r17_d.mp3",
+          "trap": "答非所問：只抓到現在完成式句型。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Have working conditions improved ↔ Yes, workers now have safe gear, clean water, and fair hours",
+      "explanation": "問句詢問加入公平貿易後工作環境是否改善，(A) 具體舉出安全裝備、水源與合理工時，最貼切。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "What can high school students do to support ethical coffee trade?",
+      "stemZh": "高中生可以做些什麼來支持符合倫理的咖啡貿易？",
+      "stemAudio": "sail-listening/audio/G1-L02/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The new bridge can support twenty heavy trucks.",
+          "zh": "這座新橋能承受二十輛重型貨車。",
+          "audio": "sail-listening/audio/G1-L02/r18_a.mp3",
+          "trap": "一詞多義陷阱：把 support（支持）誤當成橋梁承重。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, my brother goes to a high school downtown.",
+          "zh": "是的，我哥哥在市區唸高中。",
+          "audio": "sail-listening/audio/G1-L02/r18_b.mp3",
+          "trap": "What 問句不能用 Yes 回答，且文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "We can check labels, learn where beans come from, and spread the word.",
+          "zh": "我們可以留意標章、了解豆子來源，並把理念分享出去。",
+          "audio": "sail-listening/audio/G1-L02/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I usually drink iced milk tea after school.",
+          "zh": "我放學後通常喝冰奶茶。",
+          "audio": "sail-listening/audio/G1-L02/r18_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What can high school students do to support ... ↔ check labels, learn where beans come from, and spread the word",
+      "explanation": "問句詢問高中生能採取的實際行動，(C) 提出查標章、了解來源與推廣三項可行作法。"
     },
     {
       "id": "r19",
-      "voice": "male",
-      "stem": "Can we take a look at the breakfast menu before ordering?",
-      "stemZh": "我們點餐前可以先看一眼早餐菜單嗎？",
+      "voice": "female",
+      "stem": "Isn't it difficult to solve global poverty all at once?",
+      "stemZh": "要一下子解決全球貧窮問題不是很困難嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r19_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Yes, the chef looks very cheerful today.",
-          "zh": "對，主廚今天看起來非常開朗。",
+          "text": "I solved the last math puzzle in five minutes.",
+          "zh": "我五分鐘就解出最後一題數學謎題了。",
           "audio": "sail-listening/audio/G1-L02/r19_a.mp3",
-          "trap": "一詞多義陷阱：只抓到 look。"
+          "trap": "同字陷阱：把 solve poverty 聯想成解數學題。"
         },
         {
           "key": "B",
-          "text": "Of course! Here are two menus—take your time.",
-          "zh": "當然！這兩份菜單給你們，慢慢看。",
+          "text": "Of course, but steady practical steps still help thousands of families.",
+          "zh": "當然困難，但穩健實際的行動仍能幫助成千上萬的家庭。",
           "audio": "sail-listening/audio/G1-L02/r19_b.mp3",
           "trap": ""
         },
         {
           "key": "C",
-          "text": "Sure, let's lock the front door before leaving.",
-          "zh": "好，我們離開前把前門鎖上吧。",
+          "text": "I only visited that coffee farm once last year.",
+          "zh": "我去年只去過那座咖啡農場一次。",
           "audio": "sail-listening/audio/G1-L02/r19_c.mp3",
-          "trap": "近音陷阱：把 look 誤聽成 lock！"
+          "trap": "字面陷阱：把 all at once（一下子）誤聽成 once（一次）。"
         },
         {
           "key": "D",
-          "text": "No, I didn't take your notebook from the desk.",
-          "zh": "不，我沒有從桌上拿走你的筆記本。",
+          "text": "Yes, the globe on the teacher's desk is spinning.",
+          "zh": "是的，老師桌上的地球儀正在轉。",
           "audio": "sail-listening/audio/G1-L02/r19_d.mp3",
-          "trap": "字面陷阱：只抓到 take。"
+          "trap": "關鍵字陷阱：聽到 global 就聯想地球儀。"
         }
       ],
       "answer": "B",
-      "paraphrase": "take a look at the menu ↔ Here are two menus—take your time.",
-      "explanation": "客人禮貌要求看菜單，店員遞上菜單請慢慢看 (B) 最自然。"
+      "paraphrase": "difficult to solve ... all at once ↔ Of course, but steady practical steps still help thousands of families",
+      "explanation": "對方感嘆無法一口氣解決全球貧窮，(B) 認同並強調穩健實際步伐的價值，回應最成熟自然。"
     },
     {
       "id": "r20",
-      "voice": "female",
-      "stem": "Why did you wake up fifteen minutes earlier this morning?",
-      "stemZh": "你今天早上怎麼提早了十五分鐘起床？",
+      "voice": "male",
+      "stem": "Do you notice any difference in taste when beans are grown with care?",
+      "stemZh": "當咖啡豆被細心栽種時，你喝得出味道上有什麼不同嗎？",
       "stemAudio": "sail-listening/audio/G1-L02/r20_stem.mp3",
       "options": [
         {
           "key": "A",
-          "text": "Yes, my alarm clock rang at six o'clock.",
-          "zh": "對，我的鬧鐘六點響了。",
+          "text": "Take care on your walk home tonight.",
+          "zh": "今晚走路回家要小心喔。",
           "audio": "sail-listening/audio/G1-L02/r20_a.mp3",
-          "trap": "Why 問句不能答 Yes。"
+          "trap": "一詞多義陷阱：把 with care（細心）聯想成道別語 take care。"
         },
         {
           "key": "B",
-          "text": "Because the bread cost fifty dollars at the shop.",
-          "zh": "因為那家店的麵包要五十元。",
+          "text": "I didn't notice the sign on the classroom door.",
+          "zh": "我沒注意到教室門上的告示。",
           "audio": "sail-listening/audio/G1-L02/r20_b.mp3",
-          "trap": "近音陷阱：把 fifteen 誤聽成 fifty！"
+          "trap": "同字陷阱：聽到 notice 就聊門上告示。"
         },
         {
           "key": "C",
-          "text": "Rather than rushing out hungry, I wanted a calm breakfast to set the tone.",
-          "zh": "與其餓著肚子衝出門，我想悠閒吃頓早餐為今天定下好基調。",
+          "text": "My grandmother grows tomatoes in her backyard.",
+          "zh": "我奶奶在後院種番茄。",
           "audio": "sail-listening/audio/G1-L02/r20_c.mp3",
-          "trap": ""
+          "trap": "關鍵字陷阱：聽到 grown 就聊種番茄。"
         },
         {
           "key": "D",
-          "text": "No, I slept until noon on Saturday.",
-          "zh": "不，我週六睡到中午才起。",
+          "text": "Definitely—the flavor feels much cleaner, smoother, and naturally sweet.",
+          "zh": "絕對喝得出來——風味更乾淨順口，還帶著自然甜感。",
           "audio": "sail-listening/audio/G1-L02/r20_d.mp3",
-          "trap": "時態與情境不合。"
+          "trap": ""
         }
       ],
-      "answer": "C",
-      "paraphrase": "wake up earlier ↔ Rather than rushing out hungry, wanted a calm breakfast",
-      "explanation": "解釋提早起床的原因是為了好好吃頓早餐、為一天定下基調，選 (C)。"
+      "answer": "D",
+      "paraphrase": "notice any difference in taste ↔ Definitely—flavor feels much cleaner, smoother, and naturally sweet",
+      "explanation": "問句詢問細心栽種的咖啡豆喝起來是否不同，(D) 直接描述口感與風味的差異，為正解。"
     }
   ],
   "step4_fullDict": [
     {
       "id": "fd01",
-      "text": "Breakfast can set the tone for your entire day.",
-      "zh": "早餐能為你的整天定下基調。",
+      "text": "Every cup of coffee begins with a smallholder farmer's hard work.",
+      "zh": "每一杯咖啡都始於小農辛勤的付出。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd01.mp3",
-      "hint": "注意中間的三字片語「定下基調」，以及結尾表示「整個」的形容詞。",
-      "phraseNote": "set the tone for ...（為……定下基調）",
-      "tip": "can set 與 for your 唸得很快，entire 注意拼法。"
+      "hint": "留意句中複合字「小農」以及所有格結尾的 s。",
+      "phraseNote": "smallholder farmer（小規模農戶）",
+      "tip": "cup of 連音成 cu-pov，begins with 尾音 z 與 w 自然相接。"
     },
     {
       "id": "fd02",
-      "text": "In Taiwan, corner shops focus on speed, flavor, and flexibility.",
-      "zh": "在臺灣，街角早餐店重視速度、風味與彈性。",
+      "text": "Big coffee brands keep most of the final retail profit.",
+      "zh": "大型咖啡品牌留住了絕大部分的最終零售利潤。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd02.mp3",
-      "hint": "focus on 後面並列三個名詞特色，最後一個長字意思是「彈性」。",
-      "phraseNote": "focus on ...（專注於……）",
-      "tip": "flavor 與 flexibility 都是本回核心字，注意拼寫。"
+      "hint": "聽清楚「品牌」是複數，以及句尾的「零售利潤」。",
+      "phraseNote": "retail profit（零售利潤）",
+      "tip": "most of 唸快時 t 會輕化，留意 retail 別拼成 detail。"
     },
     {
       "id": "fd03",
-      "text": "Students can customize an egg pancake in under three minutes.",
-      "zh": "學生不到三分鐘就能客製一份蛋餅。",
+      "text": "Many farming families struggle each season to make ends meet.",
+      "zh": "許多農家每個產季都苦苦掙扎以維持生計。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd03.mp3",
-      "hint": "動詞表示「客製化」，句尾時間片語有介系詞 in under + 數字。",
-      "phraseNote": "",
-      "tip": "in under 連音很快，很容易漏掉其中一個介系詞！"
+      "hint": "句尾是一個由三個字組成的常見慣用語，表示「收支相抵」。",
+      "phraseNote": "make ends meet（維持生計）",
+      "tip": "make ends meet 連讀時 ends 的 d 很輕，別漏掉複數 s。"
     },
     {
       "id": "fd04",
-      "text": "The classic full breakfast grew out of farm working life.",
-      "zh": "經典英式全餐是從農耕勞動生活發展出來的。",
+      "text": "Unfair market prices can trap whole villages in deep poverty.",
+      "zh": "不公平的市場價格會讓整個村莊深陷嚴重貧困。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd04.mp3",
-      "hint": "動詞片語是過去式「發展自……」（三個字），後面是農耕生活。",
-      "phraseNote": "grow out of ...（發展自……；源自……）",
-      "tip": "grew out of 連唸像 grew-wout-ov，of 弱讀特別輕！"
+      "hint": "注意形容詞「整個的」拼法有個不發音的 w。",
+      "phraseNote": "trap ... in poverty（使……陷入貧困）",
+      "tip": "trap whole 連音順暢，villages 結尾 -es 唸 /ɪz/。"
     },
     {
       "id": "fd05",
-      "text": "It piled plenty of protein on one warm plate.",
-      "zh": "它在一個溫熱盤子上堆滿大量蛋白質。",
+      "text": "Some rural families barely buy food, let alone new farm tools.",
+      "zh": "有些鄉村家庭連食物都勉強買得起，更不用說新農具了。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd05.mp3",
-      "hint": "注意過去式動詞 piled，以及表示「大量」的三字量詞片語。",
-      "phraseNote": "plenty of + 名詞（大量的……）",
-      "tip": "piled plenty 連續兩個 p 開頭字，plenty of 唸快像 plen-ty-ov。"
+      "hint": "留意逗點後的片語「更不用說」，以及結尾複數名詞。",
+      "phraseNote": "let alone（更不用說）",
+      "tip": "let alone 連音像 le-dalone，barely 的 r 音要聽清。"
     },
     {
       "id": "fd06",
-      "text": "Today, few Britons eat it on busy weekdays anymore.",
-      "zh": "如今很少英國人在忙碌的平日再吃這頓大餐了。",
+      "text": "Remote growers often lack trucks and rely on a local middleman.",
+      "zh": "偏遠種植者往往缺乏貨車，只能仰賴當地中間商。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd06.mp3",
-      "hint": "逗號後面是一個表示「幾乎沒有」的字，句尾有 anymore。",
-      "phraseNote": "few ... anymore（幾乎不再……）",
-      "tip": "eat it on 連音很快，三個短字一個都不能少打！"
+      "hint": "句中有兩個並列動詞「缺乏」和「仰賴」，結尾是「中間商」。",
+      "phraseNote": "rely on a middleman（仰賴中間商）",
+      "tip": "lack trucks 連音時 k 音略為停頓，rely on 唸起來像 re-ly-on。"
     },
     {
       "id": "fd07",
-      "text": "Excuse me, could I ask for less sugar in my drink?",
-      "zh": "不好意思，請問我的飲料可以少糖嗎？",
+      "text": "Low pay and weak soil quickly create a painful vicious circle.",
+      "zh": "微薄收入與貧瘠土壤很快會形成令人無奈的惡性循環。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd07.mp3",
-      "hint": "禮貌點餐問句，中間有兩字片語「要求……」，接著是「少糖」。",
-      "phraseNote": "ask for ...（要求……）",
-      "tip": "could I ask for 連唸像 cou-dai as-for，介系詞 for 別漏掉！"
+      "hint": "句尾是一個兩字片語，意思是「惡性循環」。",
+      "phraseNote": "vicious circle（惡性循環）",
+      "tip": "vicious 拼法是 v-i-c-i-o-u-s，別和 visual 混淆。"
     },
     {
       "id": "fd08",
-      "text": "We still have plenty of time before the first class.",
-      "zh": "第一節課開始前我們還有很充足的時間。",
+      "text": "Fair trade contracts ensure a minimum price when markets fall.",
+      "zh": "公平貿易合約在市場下跌時確保最低收購價格。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd08.mp3",
-      "hint": "留意「充足時間」的三字片語，以及句尾的序數詞「第一」。",
-      "phraseNote": "plenty of time（充足時間）",
-      "tip": "have plenty of 連音流暢，the first class 別漏了 the。"
+      "hint": "注意動詞「確保」和名詞「最低價格」的拼字。",
+      "phraseNote": "ensure a minimum price（確保最低價格）",
+      "tip": "ensure 開頭是 en-，minimum 注意三個 m 與兩個 i 的順序。"
     },
     {
       "id": "fd09",
-      "text": "This cafe features crispy bacon and grilled mushrooms on Sundays.",
-      "zh": "這家咖啡館週日主打香脆培根與烤蘑菇。",
+      "text": "Buyers pay honest prices, and growers deliver richer beans in return.",
+      "zh": "買家支付誠實價格，農民則以更醇厚的豆子作為回報。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd09.mp3",
-      "hint": "動詞表示「主打」（第三人稱單數加 s），最後注意複數時間 on Sundays。",
-      "phraseNote": "feature ...（主打……）",
-      "tip": "features 結尾有 s，mushrooms 和 Sundays 也都是複數！"
+      "hint": "留意形容詞「誠實的」有個不發音的 h，以及句尾片語。",
+      "phraseNote": "in return（作為回報）",
+      "tip": "honest prices 注意 s/z 尾音，deliver 重音在第二音節。"
     },
     {
       "id": "fd10",
-      "text": "Garlic soy sauce goes really well with an egg pancake.",
-      "zh": "蒜蓉醬油跟蛋餅非常搭。",
+      "text": "Community funds help build safer roads, clinics, and clean water access.",
+      "zh": "社區基金協助興建更安全的道路、診所與乾淨水源設施。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd10.mp3",
-      "hint": "主詞是三字醬料，動詞片語表示「與……非常搭」。",
-      "phraseNote": "go well with ...（與……很搭）",
-      "tip": "with an egg 連唸像 wi-than-egg，冠詞 an 常被漏聽！"
+      "hint": "句中並列了三項村莊建設，最後一個詞是「取得管道」。",
+      "phraseNote": "clean water access（乾淨水源取得管道）",
+      "tip": "safer roads 與 clinics 都是複數，access 是雙 c 雙 s。"
     },
     {
       "id": "fd11",
-      "text": "This new machine runs on a huge amount of electricity.",
-      "zh": "這台新機器運轉時消耗大量電力。",
+      "text": "Better wages give village children real access to high school education.",
+      "zh": "較佳的工資讓村莊孩子真正有機會接受高中教育。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd11.mp3",
-      "hint": "動詞片語「以……為動力」（兩字，第三人稱加 s），後面是「大量電力」。",
-      "phraseNote": "run on ...（以……為動力運轉）",
-      "tip": "a huge amount of 裡的 a 和 of 都是弱讀字，仔細補齊！"
+      "hint": "注意開頭「工資」是複數，搭配介系詞 to 引出「教育」。",
+      "phraseNote": "access to education（受教機會）",
+      "tip": "village children 連唸自然，education 結尾 -tion 唸 /ʃən/。"
     },
     {
       "id": "fd12",
-      "text": "Fresh meat was in short supply during the second war.",
-      "zh": "第二次大戰期間新鮮肉類供應短缺。",
+      "text": "Organic coffee farms avoid harsh pesticides to protect nearby rivers.",
+      "zh": "有機咖啡農場避免使用強烈農藥，以保護鄰近河川。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd12.mp3",
-      "hint": "was 後面有一個三字片語表示「供應短缺」。",
-      "phraseNote": "in short supply（供應短缺）",
-      "tip": "was in short 連唸快，in 容易弱讀被漏掉。"
+      "hint": "留意「有機的」與複數名詞「農藥」的正確拼法。",
+      "phraseNote": "harsh pesticides（強烈農藥）",
+      "tip": "pesticides 重音在第一音節 PES-ti-cides，別漏掉結尾 s。"
     },
     {
       "id": "fd13",
-      "text": "Let us order breakfast ten minutes in advance online.",
-      "zh": "我們提前十分鐘在線上點早餐吧。",
+      "text": "Caring for the soil brings stronger harvests in the long run.",
+      "zh": "悉心照料土壤從長遠來看能帶來更豐碩的收成。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd13.mp3",
-      "hint": "句中有時間「十分鐘」加上兩字片語「提前、事先」。",
-      "phraseNote": "in advance（提前；事先）",
-      "tip": "Let us 或 Let's 都會判對，minutes 注意複數 s。"
+      "hint": "主詞是動名詞片語「照料土壤」，句尾是四字片語「長遠來看」。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "Caring for 連音輕快，harvests 結尾 ts 音較輕要靠文法補上。"
     },
     {
       "id": "fd14",
-      "text": "Today I picked salty dumplings instead of sweet toast.",
-      "zh": "今天我選了鹹水餃而不是甜吐司。",
+      "text": "Years of patient organic farming finally paid off for the village.",
+      "zh": "多年的耐心有機耕作終於為這座村莊帶來回報。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd14.mp3",
-      "hint": "兩個食物中間有一個兩字片語表示「而不是……」。",
-      "phraseNote": "instead of ...（而不是……）",
-      "tip": "picked 結尾 -ed 發 /t/ 音；instead of 連唸像 in-stea-dov。"
+      "hint": "留意過去式片語動詞「獲得回報」以及形容詞「耐心的」。",
+      "phraseNote": "pay off（獲得回報）",
+      "tip": "paid off 連音成 pai-doff，patient 結尾 -tient 唸 /ʃənt/。"
     },
     {
       "id": "fd15",
-      "text": "Brian is feeling better and will be released soon.",
-      "zh": "Brian 感覺好多了，很快就能出院了。",
+      "text": "Young farmers built this coffee cooperative from the ground up.",
+      "zh": "年輕農民從零開始建立起這間咖啡合作社。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd15.mp3",
-      "hint": "後半句是被動語態「將會被釋放／出院」（will be + p.p.）。",
-      "phraseNote": "be released（出院；獲釋）",
-      "tip": "will be released 的 be 唸得很輕，千萬別漏打！"
+      "hint": "注意過去式動詞 built，以及句尾四字片語「從頭開始」。",
+      "phraseNote": "from the ground up（從頭開始）",
+      "tip": "cooperative 有五個音節 co-OP-er-a-tive，ground up 連讀成 groun-dup。"
     },
     {
       "id": "fd16",
-      "text": "I am looking forward to trying that new brunch cafe.",
-      "zh": "我很期待去試試那家新的早午餐店。",
+      "text": "Steady income helped rural families break free from heavy debt.",
+      "zh": "穩定的收入幫助鄉村家庭擺脫了沉重的債務。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd16.mp3",
-      "hint": "這句用到「期待做某事」的三字片語，to 後面接動名詞。",
-      "phraseNote": "look forward to + V-ing（期待……）",
-      "tip": "I am 或 I'm 都算對，forward to trying 的 to 容易弱讀。"
+      "hint": "句尾名詞「債務」裡有一個不發音的字母 b。",
+      "phraseNote": "break free from debt（擺脫債務）",
+      "tip": "helped 的 -ed 唸輕聲 /t/，debt 唸 /dɛt/ 千萬別拼成 dead。"
     },
     {
       "id": "fd17",
-      "text": "Students grab warm buns on their way to school.",
-      "zh": "學生在上學路上順手買熱包子。",
+      "text": "No single program can end global poverty all at once.",
+      "zh": "沒有任何單一計畫能一下子終結全球貧窮。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd17.mp3",
-      "hint": "後半句有一個四字片語「在他們去學校的路上」。",
-      "phraseNote": "on one's way to ...（在前往……的路上）",
-      "tip": "on their way to 裡的 on / their / to 連唸很快，要逐字聽清！"
+      "hint": "留意句尾的三字片語「一口氣、立刻」。",
+      "phraseNote": "all at once（一下子、立刻）",
+      "tip": "all at once 連音非常流暢，聽起來像 aw-la-twunce。"
     },
     {
       "id": "fd18",
-      "text": "Take a look at the menu before you decide.",
-      "zh": "在你決定之前先看一看這份菜單吧。",
+      "text": "Fair farmer pay and tastier coffee often go hand in hand.",
+      "zh": "合理的農民報酬與更美味的咖啡往往相輔相成。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd18.mp3",
-      "hint": "句首是一個四字祈使片語「看一看……」。",
-      "phraseNote": "take a look at ...（看一看……）",
-      "tip": "Take a look at 連唸像 ta-ka loo-kat，冠詞 a 和介系詞 at 最容易漏！"
+      "hint": "主詞包含兩件事，句尾是片語「相輔相成」。",
+      "phraseNote": "go hand in hand（相輔相成）",
+      "tip": "hand in hand 第一個 d 與 in 連音，tastier 是 tasty 的比較級。"
     },
     {
       "id": "fd19",
-      "text": "A relaxed weekend brunch can happily occupy an entire hour.",
-      "zh": "一頓悠閒的週末早午餐能愉快地佔去整整一小時。",
+      "text": "Smart shoppers love brands that truly stand behind their coffee growers.",
+      "zh": "聰明的消費者喜愛真正力挺自家咖啡農民的品牌。",
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/fd19.mp3",
-      "hint": "動詞意思是「佔用（時間）」，句尾有冠詞 an + entire + 時間單位。",
-      "phraseNote": "",
-      "tip": "occupy an entire 連音流暢，注意 an 與 hour 的 h 不發音。"
+      "hint": "注意關係子句裡的兩字片語，意思是「支持、力挺」。",
+      "phraseNote": "stand behind（支持、力挺）",
+      "tip": "stand behind 唸快時 stand 的 d 會弱化，growers 別漏複數 s。"
     },
     {
       "id": "fd20",
-      "text": "That British cafe does not open until nine thirty.",
-      "zh": "那家英式咖啡館要到九點半才開門。",
+      "text": "In the end, even one ethical choice can make a difference.",
+      "zh": "說到底，哪怕一個符合倫理的選擇也能帶來改變。",
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/fd20.mp3",
-      "hint": "注意否定句型「直到……才開門」（does not ... until ...）。",
-      "phraseNote": "not ... until ...（直到……才……）",
-      "tip": "does not 或 doesn't 系統都會判對，nine thirty 兩個字都要打出來！"
+      "hint": "句首與句尾各有一個高頻慣用語：「說到底」與「帶來改變」。",
+      "phraseNote": "in the end（說到底）；make a difference（帶來改變）",
+      "tip": "make a difference 連音像 may-ka DIF-ference，difference 注意雙 f。"
     }
   ]
 }

@@ -1,0 +1,3096 @@
+{
+  "id": "G1-L03",
+  "num": 3,
+  "label": "第 03 回：為什麼「對不起」這麼難說？真誠道歉心理學",
+  "enTitle": "The Courage to Apologize: How Sincere Apologies Rebuild Trust",
+  "relatedReading": "對應高一閱讀第 3 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "apologize",
+      "type": "word",
+      "pos": "v.",
+      "zh": "道歉；致歉",
+      "colloc": "apologize for being late（為遲到道歉）",
+      "ex": "Jason called his lab partner to apologize for arriving late.",
+      "exZh": "Jason 打電話給實驗搭檔，為自己遲到而道歉。",
+      "audioW": "sail-listening/audio/G1-L03/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "apology",
+      "type": "word",
+      "pos": "n.",
+      "zh": "道歉；歉意",
+      "colloc": "offer a sincere apology（致上真誠的道歉）",
+      "ex": "A sincere apology shows that you truly care about others.",
+      "exZh": "真誠的道歉能展現你真心在乎對方。",
+      "audioW": "sail-listening/audio/G1-L03/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "realize",
+      "type": "word",
+      "pos": "v.",
+      "zh": "意識到；了解",
+      "colloc": "realize one's mistake（意識到自己的錯誤）",
+      "ex": "It took me hours to realize how much I hurt her.",
+      "exZh": "我花了好幾個小時才意識到自己傷她多深。",
+      "audioW": "sail-listening/audio/G1-L03/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "behave",
+      "type": "word",
+      "pos": "v.",
+      "zh": "表現；舉止",
+      "colloc": "behave badly toward（對……舉止失當）",
+      "ex": "Stress is never a good excuse to behave rudely to friends.",
+      "exZh": "壓力絕不是對朋友表現無禮的好藉口。",
+      "audioW": "sail-listening/audio/G1-L03/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "behavior",
+      "type": "word",
+      "pos": "n.",
+      "zh": "行為；舉止",
+      "colloc": "change one's behavior（改變行為）",
+      "ex": "People trust your words more when your behavior really changes.",
+      "exZh": "當你的行為真正改變時，別人會更相信你的話。",
+      "audioW": "sail-listening/audio/G1-L03/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "owe",
+      "type": "word",
+      "pos": "v.",
+      "zh": "欠；虧欠",
+      "colloc": "owe someone an apology（欠某人一個道歉）",
+      "ex": "You definitely owe Emma an apology for breaking her notebook.",
+      "exZh": "你弄壞了 Emma 的筆記本，絕對欠她一個道歉。",
+      "audioW": "sail-listening/audio/G1-L03/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "partner",
+      "type": "word",
+      "pos": "n.",
+      "zh": "夥伴；搭檔",
+      "colloc": "a project partner（專題搭檔）",
+      "ex": "My debate partner stayed after school to help me practice.",
+      "exZh": "我的辯論搭檔放學後留下來幫我練習。",
+      "audioW": "sail-listening/audio/G1-L03/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "emotion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "情緒；情感",
+      "colloc": "hide one's emotions（隱藏情緒）",
+      "ex": "Honest conversations are easier when we name our true emotions.",
+      "exZh": "當我們說出內心真實的情緒時，坦誠溝通會容易得多。",
+      "audioW": "sail-listening/audio/G1-L03/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "emotional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "情緒的；感性的",
+      "colloc": "emotional support（情緒支持）",
+      "ex": "After a tense argument, everyone needs a little emotional space.",
+      "exZh": "在一場緊繃的爭吵後，每個人都需要一點情緒空間。",
+      "audioW": "sail-listening/audio/G1-L03/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "pride",
+      "type": "word",
+      "pos": "n.",
+      "zh": "驕傲；自尊心",
+      "colloc": "hurt one's pride（傷到自尊心）",
+      "ex": "Strong pride often stops people from admitting a simple mistake.",
+      "exZh": "太強的自尊心常常讓人無法承認一個簡單的錯誤。",
+      "audioW": "sail-listening/audio/G1-L03/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "shame",
+      "type": "word",
+      "pos": "n.",
+      "zh": "羞恥；愧疚感",
+      "colloc": "feel deep shame（感到深深的羞愧）",
+      "ex": "He felt quiet shame after snapping at his younger sister.",
+      "exZh": "對妹妹發脾氣之後，他內心感到一陣羞愧。",
+      "audioW": "sail-listening/audio/G1-L03/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "refuse",
+      "type": "word",
+      "pos": "v.",
+      "zh": "拒絕；不願",
+      "colloc": "refuse to admit（拒絕承認）",
+      "ex": "Why do some people stubbornly refuse to say sorry?",
+      "exZh": "為什麼有些人會固執地拒絕說對不起呢？",
+      "audioW": "sail-listening/audio/G1-L03/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "threat",
+      "type": "word",
+      "pos": "n.",
+      "zh": "威脅；恐嚇",
+      "colloc": "a threat to trust（對信任的威脅）",
+      "ex": "Small lies can become a serious threat to close friendships.",
+      "exZh": "小謊言可能會對親密友誼造成嚴重的威脅。",
+      "audioW": "sail-listening/audio/G1-L03/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "threaten",
+      "type": "word",
+      "pos": "v.",
+      "zh": "威脅；危及",
+      "colloc": "threaten a friendship（危及友誼）",
+      "ex": "Holding onto anger for weeks can threaten your closest friendships.",
+      "exZh": "把怒氣憋在心裡好幾週可能會危及你最親近的友誼。",
+      "audioW": "sail-listening/audio/G1-L03/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "image",
+      "type": "word",
+      "pos": "n.",
+      "zh": "形象；印象",
+      "colloc": "protect one's self-image（維護自我形象）",
+      "ex": "Admitting fault does not ruin your image in front of classmates.",
+      "exZh": "承認過錯並不會毀掉你在同學面前的形象。",
+      "audioW": "sail-listening/audio/G1-L03/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "regret",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "後悔；遺憾",
+      "colloc": "regret saying something（後悔說了某句話）",
+      "ex": "I deeply regret sending that angry text message last night.",
+      "exZh": "我非常後悔昨晚傳了那則生氣的簡訊。",
+      "audioW": "sail-listening/audio/G1-L03/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "guilt",
+      "type": "word",
+      "pos": "n.",
+      "zh": "罪惡感；愧疚",
+      "colloc": "carry a sense of guilt（背負罪惡感）",
+      "ex": "Ignoring the mistake only made his guilt grow heavier.",
+      "exZh": "忽視這個錯誤只讓他的罪惡感變得更加沉重。",
+      "audioW": "sail-listening/audio/G1-L03/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "guilty",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "感到愧疚的；有罪的",
+      "colloc": "feel guilty about（對……感到愧疚）",
+      "ex": "Mia felt guilty about forgetting her best friend's birthday.",
+      "exZh": "Mia 因為忘了摯友的生日而感到非常愧疚。",
+      "audioW": "sail-listening/audio/G1-L03/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "overwhelm",
+      "type": "word",
+      "pos": "v.",
+      "zh": "壓倒；使不知所措",
+      "colloc": "overwhelm someone with pressure（用壓力壓垮某人）",
+      "ex": "Too many sharp complaints at once can overwhelm a sensitive listener.",
+      "exZh": "一次拋出太多尖銳的抱怨可能會讓敏感的聽者招架不住。",
+      "audioW": "sail-listening/audio/G1-L03/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "overwhelmed",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不知所措的；難以招架的",
+      "colloc": "feel overwhelmed by（被……壓得喘不過氣）",
+      "ex": "Kevin felt overwhelmed by schoolwork and forgot our group meeting.",
+      "exZh": "Kevin 被課業壓得喘不過氣，結果忘了我們的小組會議。",
+      "audioW": "sail-listening/audio/G1-L03/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "tense",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "緊張的；緊繃的",
+      "colloc": "a tense atmosphere（緊繃的氣氛）",
+      "ex": "The classroom grew tense right after the two captains argued.",
+      "exZh": "兩位隊長吵架之後，教室裡的氣氛立刻變得緊繃。",
+      "audioW": "sail-listening/audio/G1-L03/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "respect",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "尊重；尊敬",
+      "colloc": "show respect for（對……展現尊重）",
+      "ex": "Listening patiently without interrupting shows genuine respect for your friend.",
+      "exZh": "不打斷地耐心傾聽能展現你對朋友真正的尊重。",
+      "audioW": "sail-listening/audio/G1-L03/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "attempt",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "嘗試；企圖",
+      "colloc": "make an honest attempt（做出真誠的嘗試）",
+      "ex": "Her calm message was an honest attempt to fix the misunderstanding.",
+      "exZh": "她冷靜的訊息是一次想化解誤會的真誠嘗試。",
+      "audioW": "sail-listening/audio/G1-L03/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "blame",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "責怪；歸咎",
+      "colloc": "blame someone for（為了……責怪某人）",
+      "ex": "Instead of blaming others, let's check what actually went wrong.",
+      "exZh": "與其責怪別人，不如我們來看看究竟哪裡出錯了。",
+      "audioW": "sail-listening/audio/G1-L03/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "handle",
+      "type": "word",
+      "pos": "v.",
+      "zh": "處理；應付",
+      "colloc": "handle a conflict（處理衝突）",
+      "ex": "Learning how to handle conflict calmly takes real everyday practice.",
+      "exZh": "學會冷靜處理衝突需要日常生活中真正的練習。",
+      "audioW": "sail-listening/audio/G1-L03/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "silence",
+      "type": "word",
+      "pos": "n.",
+      "zh": "沉默；安靜",
+      "colloc": "break the awkward silence（打破尷尬的沉默）",
+      "ex": "Nobody spoke for a minute until Leo broke the awkward silence.",
+      "exZh": "大家一分鐘沒說話，直到 Leo 打破了尷尬的沉默。",
+      "audioW": "sail-listening/audio/G1-L03/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "manipulate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "操縱；操控",
+      "colloc": "manipulate someone's feelings（操控某人的情緒）",
+      "ex": "Using tears to escape blame is a way to manipulate others.",
+      "exZh": "用眼淚逃避責任是一種操控別人的手段。",
+      "audioW": "sail-listening/audio/G1-L03/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "selfish",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "自私的；只顧自己的",
+      "colloc": "a selfish excuse（自私的藉口）",
+      "ex": "Canceling our trip at the last minute seemed rather selfish.",
+      "exZh": "在最後一刻取消我們的旅行看起來相當自私。",
+      "audioW": "sail-listening/audio/G1-L03/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "trust",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "信任；信賴",
+      "colloc": "rebuild broken trust（重建破裂的信任）",
+      "ex": "Rebuilding trust takes more time than making a quick excuse.",
+      "exZh": "重建信任比隨口找個藉口需要更多時間。",
+      "audioW": "sail-listening/audio/G1-L03/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "relationship",
+      "type": "word",
+      "pos": "n.",
+      "zh": "關係；人際關係",
+      "colloc": "a healthy relationship（健康的人際關係）",
+      "ex": "Honest communication keeps every close relationship strong and balanced.",
+      "exZh": "坦誠的溝通能讓每段親密關係保持穩固與平衡。",
+      "audioW": "sail-listening/audio/G1-L03/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "exhausting",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "令人筋疲力盡的；耗費心力的",
+      "colloc": "an exhausting argument（耗盡心力的爭吵）",
+      "ex": "Arguing over the same small mistake every week is truly exhausting.",
+      "exZh": "每週都為了同一個小錯爭吵真的令人筋疲力盡。",
+      "audioW": "sail-listening/audio/G1-L03/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "struggle",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "掙扎；努力應付",
+      "colloc": "struggle to apologize（難以啟齒道歉）",
+      "ex": "Many teenagers struggle to express regret when they feel embarrassed.",
+      "exZh": "許多青少年在感到難為情時很難開口表達歉意。",
+      "audioW": "sail-listening/audio/G1-L03/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "responsible",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "負責的；可靠的",
+      "colloc": "be responsible for（為……負責）",
+      "ex": "A mature teammate stays responsible for both wins and mistakes.",
+      "exZh": "成熟的隊友對勝利和失誤都會一肩扛起責任。",
+      "audioW": "sail-listening/audio/G1-L03/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "responsibility",
+      "type": "word",
+      "pos": "n.",
+      "zh": "責任；職責",
+      "colloc": "accept responsibility（承擔責任）",
+      "ex": "Accepting responsibility quickly helps stop a small problem from growing.",
+      "exZh": "迅速承擔責任能防止小問題越滾越大。",
+      "audioW": "sail-listening/audio/G1-L03/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "awkward",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "尷尬的；笨拙的",
+      "colloc": "an awkward moment（尷尬的時刻）",
+      "ex": "Walking past him in the hallway felt super awkward today.",
+      "exZh": "今天在走廊上從他身邊走過感覺超級尷尬。",
+      "audioW": "sail-listening/audio/G1-L03/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "talk through",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "把……談清楚；詳細討論",
+      "colloc": "talk through a problem（把問題談清楚）",
+      "ex": "Let's grab tea after class and talk through what happened.",
+      "exZh": "我們下課後去買杯茶，把發生的事情好好談清楚吧。",
+      "audioW": "sail-listening/audio/G1-L03/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "in the meantime",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "同時；在此期間",
+      "colloc": "in the meantime, wait patiently（在此期間耐心等待）",
+      "ex": "Give her space tonight; in the meantime, think about your words.",
+      "exZh": "今晚先給她一點空間，同時也想想自己說過的話。",
+      "audioW": "sail-listening/audio/G1-L03/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "make up for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "彌補；補償",
+      "colloc": "make up for lost time（彌補錯失的時光）",
+      "ex": "I missed your concert, so let me make up for it.",
+      "exZh": "我錯過了你的音樂會，所以讓我好好彌補你吧。",
+      "audioW": "sail-listening/audio/G1-L03/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "emotional blackmail",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "情緒勒索",
+      "colloc": "use emotional blackmail（使用情緒勒索）",
+      "ex": "Making friends feel guilty for saying no is emotional blackmail.",
+      "exZh": "讓朋友因為拒絕而產生罪惡感就是一種情緒勒索。",
+      "audioW": "sail-listening/audio/G1-L03/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "swallow one's pride",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "放下自尊；吞下驕傲",
+      "colloc": "swallow your pride and apologize（放下自尊道歉）",
+      "ex": "Sometimes you have to swallow your pride and admit you erred.",
+      "exZh": "有時候你得放下自尊，承認自己確實做錯了。",
+      "audioW": "sail-listening/audio/G1-L03/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "take responsibility for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "為……負起責任",
+      "colloc": "take responsibility for one's actions（為自己的行為負責）",
+      "ex": "Real leaders take responsibility for their choices instead of hiding.",
+      "exZh": "真正的領導者會為自己的選擇負責，而不是逃避。",
+      "audioW": "sail-listening/audio/G1-L03/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "own up to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "坦白承認（錯誤）",
+      "colloc": "own up to a mistake（坦白承認錯誤）",
+      "ex": "Sam decided to own up to losing the club camera.",
+      "exZh": "Sam 決定坦白承認自己弄丟了社團的相機。",
+      "audioW": "sail-listening/audio/G1-L03/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "clear the air",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "消除誤會；化解僵局",
+      "colloc": "have a chat to clear the air（聊聊以化解誤會）",
+      "ex": "A five-minute talk after lunch helped us clear the air.",
+      "exZh": "午飯後五分鐘的談話幫我們徹底化解了誤會。",
+      "audioW": "sail-listening/audio/G1-L03/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "give someone the silent treatment",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對某人冷戰；刻意不理睬",
+      "colloc": "give a friend the silent treatment（對朋友冷戰）",
+      "ex": "Giving your teammate the silent treatment will never solve anything.",
+      "exZh": "對隊友冷戰絕對無法解決任何問題。",
+      "audioW": "sail-listening/audio/G1-L03/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "put oneself in someone's shoes",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "設身處地為某人著想",
+      "colloc": "put yourself in her shoes（站在她的立場想想）",
+      "ex": "Try to put yourself in her shoes before getting upset.",
+      "exZh": "在生氣之前，試著站在她的立場想一想吧。",
+      "audioW": "sail-listening/audio/G1-L03/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "let someone down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "讓某人失望",
+      "colloc": "let the team down（讓團隊失望）",
+      "ex": "I promised to finish the slides and really let you down.",
+      "exZh": "我答應會做好簡報，結果真的讓你失望了。",
+      "audioW": "sail-listening/audio/G1-L03/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "shift the blame",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "推卸責任；怪罪他人",
+      "colloc": "shift the blame onto others（把錯推給別人）",
+      "ex": "Don't shift the blame when everyone knows who forgot the file.",
+      "exZh": "大家都知道是誰忘了帶檔案，別再推卸責任了。",
+      "audioW": "sail-listening/audio/G1-L03/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "make amends",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "彌補過錯；賠禮",
+      "colloc": "try to make amends（設法彌補過錯）",
+      "ex": "He stayed late to clean the studio and make amends.",
+      "exZh": "他留到很晚打掃練團室，希望能彌補自己的過錯。",
+      "audioW": "sail-listening/audio/G1-L03/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "hurt someone's feelings",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "傷害某人的感情",
+      "colloc": "accidentally hurt her feelings（無意中傷了她的心）",
+      "ex": "My careless joke accidentally hurt Chloe's feelings during lunch.",
+      "exZh": "我午餐時開的粗心玩笑不小心傷了 Chloe 的心。",
+      "audioW": "sail-listening/audio/G1-L03/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "keep one's promise",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "信守承諾",
+      "colloc": "keep a promise to a friend（信守對朋友的承諾）",
+      "ex": "Keeping your promise next time matters more than ten excuses.",
+      "exZh": "下次信守承諾比十個藉口都還要重要。",
+      "audioW": "sail-listening/audio/G1-L03/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G1-L03/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "After our group presentation failed, I realized I owed my partner a sincere apology.",
+      "zh": "在我們的小組報告出包後，我意識到自己欠搭檔一個真誠的道歉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c01.mp3",
+      "tokens": [
+        "After our group presentation failed, I ",
+        {
+          "blank": "realized"
+        },
+        " I ",
+        {
+          "blank": "owed"
+        },
+        " my ",
+        {
+          "blank": "partner"
+        },
+        " a ",
+        {
+          "blank": "sincere"
+        },
+        " ",
+        {
+          "blank": "apology"
+        },
+        "."
+      ],
+      "choices": [
+        "owned",
+        "realize",
+        "realized",
+        "apology",
+        "owed",
+        "sincere",
+        "serious",
+        "parent",
+        "partner"
+      ],
+      "phraseNote": "owe sb an apology（欠某人一個道歉）：注意 owed 是 owe 的過去式，別和 owned（擁有）搞混。",
+      "tip": "連音重點：owed my 與 partner a 唸快時母音銜接緊密，留心 realized 與 owed 的過去式尾音 -d。"
+    },
+    {
+      "id": "c02",
+      "text": "Too much pride often makes people refuse to admit even a small mistake.",
+      "zh": "太強的自尊心常讓人連一個小錯誤都不願意承認。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c02.mp3",
+      "tokens": [
+        "Too much ",
+        {
+          "blank": "pride"
+        },
+        " ",
+        {
+          "blank": "often"
+        },
+        " makes people ",
+        {
+          "blank": "refuse"
+        },
+        " to ",
+        {
+          "blank": "admit"
+        },
+        " even a small ",
+        {
+          "blank": "mistake"
+        },
+        "."
+      ],
+      "choices": [
+        "permit",
+        "mistakes",
+        "mistake",
+        "admit",
+        "pride",
+        "refuse",
+        "bride",
+        "often",
+        "refused"
+      ],
+      "phraseNote": "refuse to + V（拒絕做……）：後面固定接不定詞，表達不願意。",
+      "tip": "注意 pride 和 bride 只有字首清濁音差別，refuse 的重音在第二音節 re-FUSE。"
+    },
+    {
+      "id": "c03",
+      "text": "You should swallow your pride and apologize before the tension ruins your friendship.",
+      "zh": "你應該在緊繃氣氛毀掉友誼前放下自尊去道歉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c03.mp3",
+      "tokens": [
+        "You should ",
+        {
+          "blank": "swallow"
+        },
+        " your ",
+        {
+          "blank": "pride"
+        },
+        " and ",
+        {
+          "blank": "apologize"
+        },
+        " before the ",
+        {
+          "blank": "tension"
+        },
+        " ruins your ",
+        {
+          "blank": "friendship"
+        },
+        "."
+      ],
+      "choices": [
+        "tension",
+        "friendly",
+        "apologize",
+        "apology",
+        "swallow",
+        "friendship",
+        "pride",
+        "follow",
+        "attention"
+      ],
+      "phraseNote": "swallow one's pride（放下自尊、低頭認錯）：口語極常用的高頻慣用語。",
+      "tip": "apologize 是動詞（四音節 a-POL-o-gize），不要跟名詞 apology 混用。"
+    },
+    {
+      "id": "c04",
+      "text": "When shame overwhelms us, we sometimes hide behind excuses instead of speaking honestly.",
+      "zh": "當羞愧感淹沒我們時，我們有時會躲在藉口後面而不坦誠說話。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c04.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "shame"
+        },
+        " ",
+        {
+          "blank": "overwhelms"
+        },
+        " us, we sometimes ",
+        {
+          "blank": "hide"
+        },
+        " behind ",
+        {
+          "blank": "excuses"
+        },
+        " instead of speaking ",
+        {
+          "blank": "honestly"
+        },
+        "."
+      ],
+      "choices": [
+        "shame",
+        "same",
+        "overwhelms",
+        "honest",
+        "hide",
+        "honestly",
+        "excuses",
+        "excuse",
+        "overwhelmed"
+      ],
+      "phraseNote": "instead of + V-ing（而不是……）：後面遇到動詞要加 -ing。",
+      "tip": "聽力辨音：shame 開頭是 /ʃ/，別聽成 same；注意 excuses 複數尾音 /ɪz/。"
+    },
+    {
+      "id": "c05",
+      "text": "The hallway felt awkward because neither of us wanted to break the silence.",
+      "zh": "走廊氣氛很尷尬，因為我們兩個都不想先打破沉默。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c05.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "hallway"
+        },
+        " felt ",
+        {
+          "blank": "awkward"
+        },
+        " because ",
+        {
+          "blank": "neither"
+        },
+        " of us wanted to ",
+        {
+          "blank": "break"
+        },
+        " the ",
+        {
+          "blank": "silence"
+        },
+        "."
+      ],
+      "choices": [
+        "backward",
+        "breaks",
+        "silent",
+        "awkward",
+        "neither",
+        "silence",
+        "hallway",
+        "break",
+        "either"
+      ],
+      "phraseNote": "break the silence（打破沉默）：形容僵持或冷場時率先開口。",
+      "tip": "awkward 的 w 不發音，唸作 /ˈɔːkwərd/；silence 是名詞，結尾是 -ce 而非 -t。"
+    },
+    {
+      "id": "c06",
+      "text": "Giving your teammate the silent treatment only deepens the wound between you two.",
+      "zh": "對你的隊友冷戰只會加深你們兩人之間的裂痕。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c06.mp3",
+      "tokens": [
+        "Giving your ",
+        {
+          "blank": "teammate"
+        },
+        " the ",
+        {
+          "blank": "silent"
+        },
+        " ",
+        {
+          "blank": "treatment"
+        },
+        " only ",
+        {
+          "blank": "deepens"
+        },
+        " the ",
+        {
+          "blank": "wound"
+        },
+        " between you two."
+      ],
+      "choices": [
+        "treatment",
+        "teammate",
+        "depends",
+        "deepens",
+        "wound",
+        "silence",
+        "treat",
+        "silent",
+        "sound"
+      ],
+      "phraseNote": "give sb the silent treatment（對某人冷戰、刻意不理睬）。",
+      "tip": "辨音陷阱：deepens（加深）與 depends（取決於）發音相近，wound 在此讀 /wuːnd/（傷口）。"
+    },
+    {
+      "id": "c07",
+      "text": "Instead of shifting the blame, a mature student takes responsibility for careless actions.",
+      "zh": "成熟的高中生會為粗心的行為負責，而不是把錯推給別人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c07.mp3",
+      "tokens": [
+        "Instead of ",
+        {
+          "blank": "shifting"
+        },
+        " the ",
+        {
+          "blank": "blame"
+        },
+        ", a ",
+        {
+          "blank": "mature"
+        },
+        " student takes ",
+        {
+          "blank": "responsibility"
+        },
+        " for careless ",
+        {
+          "blank": "actions"
+        },
+        "."
+      ],
+      "choices": [
+        "mature",
+        "responsible",
+        "flame",
+        "active",
+        "shifting",
+        "responsibility",
+        "actions",
+        "lifting",
+        "blame"
+      ],
+      "phraseNote": "shift the blame（推卸責任）；take responsibility for（為……負責）。",
+      "tip": "responsibility 有六個音節，重音在第四音節 -BIL-，仔細分辨與形容詞 responsible 的結尾。"
+    },
+    {
+      "id": "c08",
+      "text": "My careless comment hurt her feelings, so I stayed after school to talk.",
+      "zh": "我粗心的評論傷了她的心，所以我放學後留下來跟她談談。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c08.mp3",
+      "tokens": [
+        "My ",
+        {
+          "blank": "careless"
+        },
+        " ",
+        {
+          "blank": "comment"
+        },
+        " ",
+        {
+          "blank": "hurt"
+        },
+        " her ",
+        {
+          "blank": "feelings"
+        },
+        ", so I ",
+        {
+          "blank": "stayed"
+        },
+        " after school to talk."
+      ],
+      "choices": [
+        "feelings",
+        "feeling",
+        "comment",
+        "hurt",
+        "stayed",
+        "heard",
+        "common",
+        "careless",
+        "careful"
+      ],
+      "phraseNote": "hurt someone's feelings（傷害某人的感情）：feelings 習慣用複數形。",
+      "tip": "hurt 在此為過去式，三態同形，聽句尾 stayed 可確認整句皆為過去時態。"
+    },
+    {
+      "id": "c09",
+      "text": "Let's grab a drink after practice and talk through the whole misunderstanding calmly.",
+      "zh": "我們練習後去買杯飲料，冷靜地把整場誤會徹底談清楚吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c09.mp3",
+      "tokens": [
+        "Let's grab a drink after ",
+        {
+          "blank": "practice"
+        },
+        " and ",
+        {
+          "blank": "talk"
+        },
+        " ",
+        {
+          "blank": "through"
+        },
+        " the whole ",
+        {
+          "blank": "misunderstanding"
+        },
+        " ",
+        {
+          "blank": "calmly"
+        },
+        "."
+      ],
+      "choices": [
+        "calm",
+        "understanding",
+        "through",
+        "though",
+        "calmly",
+        "misunderstanding",
+        "talk",
+        "walk",
+        "practice"
+      ],
+      "phraseNote": "talk through（把事情從頭到尾談清楚）：常用於化解衝突或討論方案。",
+      "tip": "辨音重點：through（穿過、徹底）和 though（雖然）差一個 r 音，務必聽仔細。"
+    },
+    {
+      "id": "c10",
+      "text": "Making your best friend feel guilty for saying no is emotional blackmail.",
+      "zh": "讓最好的朋友因為拒絕而感到內疚，其實就是一種情緒勒索。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c10.mp3",
+      "tokens": [
+        "Making your best ",
+        {
+          "blank": "friend"
+        },
+        " feel ",
+        {
+          "blank": "guilty"
+        },
+        " for ",
+        {
+          "blank": "saying"
+        },
+        " no is ",
+        {
+          "blank": "emotional"
+        },
+        " ",
+        {
+          "blank": "blackmail"
+        },
+        "."
+      ],
+      "choices": [
+        "blackmail",
+        "saying",
+        "email",
+        "friend",
+        "guilt",
+        "emotion",
+        "guilty",
+        "emotional",
+        "seeing"
+      ],
+      "phraseNote": "emotional blackmail（情緒勒索）：透過愧疚感或恐懼操控對方的行為。",
+      "tip": "guilty 是形容詞（有罪惡感的），別和名詞 guilt 混淆；blackmail 重音在前。"
+    },
+    {
+      "id": "c11",
+      "text": "Using tears to manipulate your partner destroys trust faster than any sharp argument.",
+      "zh": "用眼淚去操縱搭檔比任何激烈的爭吵都更快摧毀信任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c11.mp3",
+      "tokens": [
+        "Using ",
+        {
+          "blank": "tears"
+        },
+        " to ",
+        {
+          "blank": "manipulate"
+        },
+        " your ",
+        {
+          "blank": "partner"
+        },
+        " ",
+        {
+          "blank": "destroys"
+        },
+        " trust faster than any sharp ",
+        {
+          "blank": "argument"
+        },
+        "."
+      ],
+      "choices": [
+        "fears",
+        "destroys",
+        "tears",
+        "managed",
+        "partner",
+        "manipulate",
+        "agree",
+        "destroy",
+        "argument"
+      ],
+      "phraseNote": "manipulate sb（操縱、操控某人）：多含負面語氣，指暗中影響他人。",
+      "tip": "注意 tears（眼淚）讀 /tɪrz/，destroys 第三人稱單數尾音 /z/ 要聽清楚。"
+    },
+    {
+      "id": "c12",
+      "text": "He felt completely overwhelmed by guilt after breaking his promise to the team.",
+      "zh": "在違背對團隊的承諾之後，他感到完全被罪惡感壓得喘不過氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c12.mp3",
+      "tokens": [
+        "He felt ",
+        {
+          "blank": "completely"
+        },
+        " ",
+        {
+          "blank": "overwhelmed"
+        },
+        " by ",
+        {
+          "blank": "guilt"
+        },
+        " after ",
+        {
+          "blank": "breaking"
+        },
+        " his ",
+        {
+          "blank": "promise"
+        },
+        " to the team."
+      ],
+      "choices": [
+        "completely",
+        "guilty",
+        "broken",
+        "breaking",
+        "overwhelmed",
+        "overwhelm",
+        "promised",
+        "promise",
+        "guilt"
+      ],
+      "phraseNote": "be overwhelmed by + N（被……壓得不知所措）；break one's promise（違背承諾）。",
+      "tip": "overwhelmed 結尾的 -ed 唸 /d/，與後面的 by 連音時容易變輕，靠句型 be + p.p. 判斷。"
+    },
+    {
+      "id": "c13",
+      "text": "Try to put yourself in her shoes before judging why she reacted angrily.",
+      "zh": "在評斷她為何生氣回應之前，試著設身處地站在她的立場想想。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c13.mp3",
+      "tokens": [
+        "Try to put ",
+        {
+          "blank": "yourself"
+        },
+        " in her ",
+        {
+          "blank": "shoes"
+        },
+        " before ",
+        {
+          "blank": "judging"
+        },
+        " why she ",
+        {
+          "blank": "reacted"
+        },
+        " ",
+        {
+          "blank": "angrily"
+        },
+        "."
+      ],
+      "choices": [
+        "myself",
+        "reacted",
+        "angrily",
+        "yourself",
+        "judging",
+        "choose",
+        "angry",
+        "shoes",
+        "react"
+      ],
+      "phraseNote": "put oneself in someone's shoes（設身處地為某人著想）。",
+      "tip": "shoes（鞋子）與 choose（選擇）字首分別為 /ʃ/ 和 /tʃ/，聽力中要靠字首與片語搭配辨識。"
+    },
+    {
+      "id": "c14",
+      "text": "We had a short chat after class to clear the air between us.",
+      "zh": "我們下課後簡短聊了一下，化解彼此之間的僵局與誤會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c14.mp3",
+      "tokens": [
+        "We had a ",
+        {
+          "blank": "short"
+        },
+        " ",
+        {
+          "blank": "chat"
+        },
+        " after class to ",
+        {
+          "blank": "clear"
+        },
+        " the ",
+        {
+          "blank": "air"
+        },
+        " ",
+        {
+          "blank": "between"
+        },
+        " us."
+      ],
+      "choices": [
+        "air",
+        "between",
+        "short",
+        "behind",
+        "clear",
+        "chat",
+        "check",
+        "hair",
+        "clean"
+      ],
+      "phraseNote": "clear the air（消除誤會、化解緊繃氣氛）：比喻讓混濁的空氣重新流通。",
+      "tip": "注意 clear the air 中 the 在母音前唸 /ði/，聽起來像 clear thee air。"
+    },
+    {
+      "id": "c15",
+      "text": "Saying I am sorry means very little if your selfish behavior stays unchanged.",
+      "zh": "如果你的自私行為依然故我，口頭說對不起其實沒什麼意義。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c15.mp3",
+      "tokens": [
+        "Saying I am ",
+        {
+          "blank": "sorry"
+        },
+        " means very ",
+        {
+          "blank": "little"
+        },
+        " if your ",
+        {
+          "blank": "selfish"
+        },
+        " ",
+        {
+          "blank": "behavior"
+        },
+        " stays ",
+        {
+          "blank": "unchanged"
+        },
+        "."
+      ],
+      "choices": [
+        "little",
+        "letter",
+        "behavior",
+        "self",
+        "selfish",
+        "sorry",
+        "changed",
+        "unchanged",
+        "behave"
+      ],
+      "phraseNote": "behavior 為不可數名詞，搭配單數動詞 stays。",
+      "tip": "selfish（自私的）重音在第一音節 SELF-ish，留意 un- 字首表否定意義。"
+    },
+    {
+      "id": "c16",
+      "text": "I deeply regret letting you down when you needed a reliable partner most.",
+      "zh": "我非常後悔在你最需要可靠搭檔的時候讓你失望了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c16.mp3",
+      "tokens": [
+        "I ",
+        {
+          "blank": "deeply"
+        },
+        " ",
+        {
+          "blank": "regret"
+        },
+        " ",
+        {
+          "blank": "letting"
+        },
+        " you down when you needed a ",
+        {
+          "blank": "reliable"
+        },
+        " ",
+        {
+          "blank": "partner"
+        },
+        " most."
+      ],
+      "choices": [
+        "deeply",
+        "letting",
+        "leaving",
+        "realize",
+        "deep",
+        "forget",
+        "regret",
+        "reliable",
+        "partner"
+      ],
+      "phraseNote": "regret + V-ing（後悔做過某事）；let sb down（讓某人失望）。",
+      "tip": "辨音陷阱：regret（後悔）和 forget（忘記）押韻，注意字首 /r/ 與 /f/ 的差別。"
+    },
+    {
+      "id": "c17",
+      "text": "Give Ethan a day to cool down; in the meantime, write your thoughts.",
+      "zh": "給 Ethan 一天時間冷靜下來；在此期間，先把你的想法寫下來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c17.mp3",
+      "tokens": [
+        "Give Ethan a day to ",
+        {
+          "blank": "cool"
+        },
+        " ",
+        {
+          "blank": "down"
+        },
+        "; in the ",
+        {
+          "blank": "meantime"
+        },
+        ", ",
+        {
+          "blank": "write"
+        },
+        " your ",
+        {
+          "blank": "thoughts"
+        },
+        "."
+      ],
+      "choices": [
+        "cool",
+        "thoughts",
+        "though",
+        "right",
+        "call",
+        "down",
+        "write",
+        "meantime",
+        "meanwhile"
+      ],
+      "phraseNote": "in the meantime（同時、在此期間）；cool down（冷靜下來）。",
+      "tip": "注意同音字 write（寫）與 right（正確的），以及 thoughts（想法）結尾的 /ts/ 音。"
+    },
+    {
+      "id": "c18",
+      "text": "To make up for missing rehearsal, Mia brought snacks and stayed late cleaning.",
+      "zh": "為了彌補缺席排練，Mia 帶了點心，還留到很晚幫忙打掃。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c18.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "make"
+        },
+        " up for ",
+        {
+          "blank": "missing"
+        },
+        " ",
+        {
+          "blank": "rehearsal"
+        },
+        ", Mia ",
+        {
+          "blank": "brought"
+        },
+        " snacks and stayed late ",
+        {
+          "blank": "cleaning"
+        },
+        "."
+      ],
+      "choices": [
+        "brought",
+        "missed",
+        "clearing",
+        "made",
+        "cleaning",
+        "missing",
+        "bought",
+        "rehearsal",
+        "make"
+      ],
+      "phraseNote": "make up for + V-ing（彌補……）：介系詞 for 後面動詞要改為動名詞。",
+      "tip": "辨音重點：brought（帶來，bring 過去式）有 /r/ 音，別聽成 bought（買）。"
+    },
+    {
+      "id": "c19",
+      "text": "Owning up to a mistake takes courage, yet it earns genuine respect quickly.",
+      "zh": "坦白承認錯誤需要勇氣，但它能很快贏得別人真正的尊重。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Owning"
+        },
+        " up to a ",
+        {
+          "blank": "mistake"
+        },
+        " takes ",
+        {
+          "blank": "courage"
+        },
+        ", yet it ",
+        {
+          "blank": "earns"
+        },
+        " genuine ",
+        {
+          "blank": "respect"
+        },
+        " quickly."
+      ],
+      "choices": [
+        "mistake",
+        "expect",
+        "Owning",
+        "Owing",
+        "learn",
+        "encourage",
+        "respect",
+        "earns",
+        "courage"
+      ],
+      "phraseNote": "own up to（坦白承認）；earn respect（贏得尊重）。",
+      "tip": "注意 Owning（承認／擁有）與 Owing（虧欠）差一個 n 音；respect 勿聽成 expect。"
+    },
+    {
+      "id": "c20",
+      "text": "Rebuilding broken trust is exhausting at first, but honest effort makes peace possible.",
+      "zh": "重建破裂的信任一開始很耗費心力，但真誠的努力能讓和好成為可能。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Rebuilding"
+        },
+        " broken ",
+        {
+          "blank": "trust"
+        },
+        " is ",
+        {
+          "blank": "exhausting"
+        },
+        " at first, but honest ",
+        {
+          "blank": "effort"
+        },
+        " makes ",
+        {
+          "blank": "peace"
+        },
+        " possible."
+      ],
+      "choices": [
+        "piece",
+        "trust",
+        "exhausted",
+        "Rebuilding",
+        "Building",
+        "effort",
+        "exhausting",
+        "peace",
+        "offer"
+      ],
+      "phraseNote": "exhausting（令人筋疲力盡的，修飾事物）vs. exhausted（感到精疲力竭的，修飾人）。",
+      "tip": "同音陷阱：peace（和平、和睦）和 piece（一片）發音完全相同，要靠文意判斷！"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "owe someone an apology",
+      "sentence": "You snapped at Claire in front of the whole class, so you really owe her an apology.",
+      "sentenceZh": "你在全班面前對 Claire 大吼，所以你真的欠她一個道歉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m01.mp3",
+      "prompt": "說話者認為聽者接下來最應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "主動向對方誠懇道歉，為剛才的失態負責"
+        },
+        {
+          "key": "B",
+          "text": "等全班同學忘記這件事後，再找機會私下聊天"
+        },
+        {
+          "key": "C",
+          "text": "先借筆記給對方，用實際行動代替口頭認錯"
+        },
+        {
+          "key": "D",
+          "text": "請班長出面調解，避免兩人在教室裡再度衝突"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "owe someone an apology 表示「欠某人一個道歉」，說話者明確指出聽者有錯在先，應該主動道歉。",
+      "phraseNote": "owe sb an apology（欠某人一個道歉）",
+      "tip": "聽到 snap at（對某人大聲發脾氣）就能立刻判斷語氣偏向責備與提醒。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "swallow one's pride",
+      "sentence": "I know admitting you forgot the deadline hurts, but it's time to swallow your pride and text the group.",
+      "sentenceZh": "我知道承認自己忘了截止日很不好受，但該放下自尊傳訊息給組員了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m02.mp3",
+      "prompt": "說話者建議對方採取什麼樣的態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "堅持自己沒錯，要求小組延長原本的報告期限"
+        },
+        {
+          "key": "B",
+          "text": "放下過強的自尊心，坦然聯絡組員承認疏失"
+        },
+        {
+          "key": "C",
+          "text": "先不要回覆訊息，等情緒平復後隔天再討論"
+        },
+        {
+          "key": "D",
+          "text": "主動退出這個分組，免得繼續拖累其他組員"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "swallow your pride 意思是「吞下驕傲、放下自尊」，說話者鼓勵對方勇敢認錯，不要愛面子。",
+      "phraseNote": "swallow one's pride（放下自尊）",
+      "tip": "注意 it's time to 後面才是說話者真正提出的建議。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "refuse",
+      "sentence": "Even after everyone saw the broken tripod, Mark still refused to admit he had touched it.",
+      "sentenceZh": "就算大家都看到壞掉的三腳架了，Mark 還是拒絕承認自己碰過它。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m03.mp3",
+      "prompt": "說話者對這位同學的表現有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為他是不小心弄壞器材，只是太緊張忘了報備"
+        },
+        {
+          "key": "B",
+          "text": "覺得他很有擔當，願意替大家扛下器材損壞的責任"
+        },
+        {
+          "key": "C",
+          "text": "覺得他明明有嫌疑卻固執否認，不願面對事實"
+        },
+        {
+          "key": "D",
+          "text": "認為器材本來就老舊，不應該把過錯怪在他頭上"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even after... still refused to admit（即使……仍然拒絕承認）帶有明顯的無奈與不認同。",
+      "phraseNote": "refuse to admit（拒絕承認）",
+      "tip": "聽到 Even after... still... 這種讓步轉折句，通常在強調某人的固執或不合理。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "emotional blackmail",
+      "sentence": "Whenever I say I'm too busy to hang out, he sighs and says nobody cares about him anymore—it feels like emotional blackmail.",
+      "sentenceZh": "每當我說太忙沒空出門，他就嘆氣說沒人在乎他了，這感覺就像情緒勒索。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m04.mp3",
+      "prompt": "說話者對朋友的反應有什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得朋友只是開個玩笑，私下其實很體諒自己很忙"
+        },
+        {
+          "key": "B",
+          "text": "認為自己確實太冷落對方，應該馬上取消手邊安排"
+        },
+        {
+          "key": "C",
+          "text": "覺得朋友最近心情特別低落，打算找大家一起安慰他"
+        },
+        {
+          "key": "D",
+          "text": "覺得對方刻意製造罪惡感來施壓，讓自己感到很不舒服"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "emotional blackmail 指「情緒勒索」，說話者點出對方用嘆氣和誇張的話語讓自己產生愧疚。",
+      "phraseNote": "emotional blackmail（情緒勒索）",
+      "tip": "聽清楚說話者舉的例子與最後的結論詞 emotional blackmail，即可掌握立場。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "silent treatment",
+      "sentence": "Giving me the silent treatment for three days won't fix anything; just tell me why you're upset.",
+      "sentenceZh": "對我冷戰三天根本解決不了任何事，直接告訴我你為什麼生氣吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m05.mp3",
+      "prompt": "說話者希望對方做出什麼改變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "再安靜冷靜三天，等雙方都消氣後再重新見面"
+        },
+        {
+          "key": "B",
+          "text": "停止刻意不理睬的做法，直接說出內心不滿的原因"
+        },
+        {
+          "key": "C",
+          "text": "請共同朋友代為轉達想法，避免兩人正面對話"
+        },
+        {
+          "key": "D",
+          "text": "假裝這件事從未發生，馬上恢復過去的相處模式"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "won't fix anything 否定冷戰（silent treatment）的做法，接著用 just tell me 直接要求坦誠溝通。",
+      "phraseNote": "give sb the silent treatment（對某人冷戰）",
+      "tip": "silent treatment 並不是「安靜的治療」，而是人際關係中的「冷戰、刻意不理人」。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "shift the blame",
+      "sentence": "Stop shifting the blame onto the printer; you waited until ten minutes before class to start printing.",
+      "sentenceZh": "別再把錯推給印表機了，你是拖到上課前十分鐘才開始印的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m06.mp3",
+      "prompt": "說話者認為這場失誤真正的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對方自己太晚動手處理，卻想找藉口推卸責任"
+        },
+        {
+          "key": "B",
+          "text": "教室外的印表機長期故障，大家早該換一台新的"
+        },
+        {
+          "key": "C",
+          "text": "老師宣布交作業的時間太臨時，讓大家措手不及"
+        },
+        {
+          "key": "D",
+          "text": "兩個人事先沒溝通好分工，才導致報告來不及印"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Stop shifting the blame onto... 直接拆穿對方想怪罪外在因素的行為，指出真正問題在於拖延。",
+      "phraseNote": "shift the blame onto ...（把過錯推到……身上）",
+      "tip": "祈使句 Stop + V-ing 語氣直接，通常表示說話者已經失去耐心或覺得藉口不合理。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "put oneself in someone's shoes",
+      "sentence": "Before you complain about Nora canceling dinner, try putting yourself in her shoes—she just had two exams today.",
+      "sentenceZh": "在你抱怨 Nora 取消晚餐之前，試著站在她的立場想想，她今天剛考完兩科。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m07.mp3",
+      "prompt": "說話者說這句話的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提醒聽者下次約聚餐前要先確認餐廳的訂位時間"
+        },
+        {
+          "key": "B",
+          "text": "認同聽者的不滿，認為臨時爽約非常不尊重朋友"
+        },
+        {
+          "key": "C",
+          "text": "建議聽者改約其他比較有空的同學一起去吃晚餐"
+        },
+        {
+          "key": "D",
+          "text": "希望聽者多一點同理心，體諒對方考試後的疲憊"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "putting yourself in her shoes 是「設身處地著想」，說話者在替剛考完試的朋友緩頰。",
+      "phraseNote": "put oneself in someone's shoes（設身處地為某人著想）",
+      "tip": "聽到 shoes 別聯想到買鞋，這個片語專門用來勸人換位思考。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "clear the air",
+      "sentence": "Things have been tense since the club vote, so I asked Daniel to meet after lunch to clear the air.",
+      "sentenceZh": "自從社團投票後氣氛一直很緊繃，所以我約了 Daniel 午飯後見面把話說開。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m08.mp3",
+      "prompt": "說話者約對方見面的主要用意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "要求對方重新舉辦社團投票，以確保結果更加公平"
+        },
+        {
+          "key": "B",
+          "text": "想藉著午飯時間討論下學期社團成發的經費分配"
+        },
+        {
+          "key": "C",
+          "text": "希望能化解彼此之間緊繃的誤會，讓關係恢復自然"
+        },
+        {
+          "key": "D",
+          "text": "打算正式通知對方自己即將退出社團幹部的職務"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "tense 指出氣氛僵硬，clear the air 就是「把話說開、消除誤會」，展現主動修補關係的態度。",
+      "phraseNote": "clear the air（化解僵局、消除誤會）",
+      "tip": "注意空氣變清澈（clear the air）的比喻義，不是開窗透氣喔！"
+    },
+    {
+      "id": "m09",
+      "targetWord": "sincere apology",
+      "sentence": "Saying 'I'm sorry you felt that way' doesn't sound like a real apology to me.",
+      "sentenceZh": "說「很抱歉你會這樣覺得」對我來說聽起來根本不像真正的道歉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m09.mp3",
+      "prompt": "說話者對這句道歉抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這種說法避重就輕，缺乏真正認錯的誠意"
+        },
+        {
+          "key": "B",
+          "text": "覺得這句話非常溫柔體貼，成功安撫了自己的情緒"
+        },
+        {
+          "key": "C",
+          "text": "認為對方雖然語氣生硬，但已經誠懇承認全部過錯"
+        },
+        {
+          "key": "D",
+          "text": "覺得雙方都有不對的地方，不需要特別計較用詞"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "doesn't sound like a real apology 明確批評「抱歉你這樣覺得」這種假道歉，沒有承擔責任。",
+      "phraseNote": "a real / sincere apology（真正的／真誠的道歉）",
+      "tip": "聽力題常考「假道歉」的弦外之音，留意 doesn't sound like 表否定評價。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "overwhelmed",
+      "sentence": "I didn't ignore your message on purpose; I was just completely overwhelmed by lab reports all weekend.",
+      "sentenceZh": "我不是故意不回你訊息的，我整個週末真的被實驗報告壓得喘不過氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m10.mp3",
+      "prompt": "說話者想向對方解釋什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "週末手機剛好故障送修，所以完全沒收到對方的訊息"
+        },
+        {
+          "key": "B",
+          "text": "因為對上次的爭吵還在生氣，才故意延後回覆時間"
+        },
+        {
+          "key": "C",
+          "text": "沒有回覆並非刻意冷落，而是被繁重課業壓到分身乏術"
+        },
+        {
+          "key": "D",
+          "text": "希望對方能幫忙分擔實驗報告，讓自己週末輕鬆一點"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "didn't... on purpose（不是故意的）搭配 completely overwhelmed（完全被壓垮），屬於誠懇解釋原因。",
+      "phraseNote": "be overwhelmed by（被……壓得不知所措）",
+      "tip": "not on purpose 是「無意的、並非故意」，在道歉與解釋語境中非常常見。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "manipulate",
+      "sentence": "Whenever he makes a mistake, he brings up old favors to manipulate us into dropping the topic.",
+      "sentenceZh": "每次他犯錯時，就會提起以前幫過的忙，想操縱我們不要再追究這件事。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m11.mp3",
+      "prompt": "說話者認為這個人面對錯誤時慣用什麼手法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "大方承認自己的疏失，並且立刻提出具體的補償方案"
+        },
+        {
+          "key": "B",
+          "text": "請其他資深同學出面幫忙說明，降低大家的責備情緒"
+        },
+        {
+          "key": "C",
+          "text": "用幽默的自嘲方式化解尷尬，讓大家笑著原諒他的失誤"
+        },
+        {
+          "key": "D",
+          "text": "搬出過去的人情來影響大家，藉此逃避該負的責任"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "brings up old favors（重提舊人情）加上 manipulate us into dropping the topic（操縱我們放棄追究），批判對方逃避責任。",
+      "phraseNote": "manipulate sb into + V-ing（操縱某人去做……）",
+      "tip": "drop the topic 意思是「不再談這個話題」，不是把東西掉到地上。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "make up for",
+      "sentence": "I know I missed your guitar solo, so let me treat you to dinner tonight to make up for it.",
+      "sentenceZh": "我知道我錯過了你的吉他獨奏，今晚讓我請你吃晚餐彌補一下吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m12.mp3",
+      "prompt": "說話者提出請吃晚餐的目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "慶祝對方在吉他表演中拿下了全場最高的評審分數"
+        },
+        {
+          "key": "B",
+          "text": "因為錯過對方的演出感到過意不去，想藉此表達補償"
+        },
+        {
+          "key": "C",
+          "text": "想趁吃飯時討論下次社團成發要挑選哪一首合奏曲"
+        },
+        {
+          "key": "D",
+          "text": "因為上次對方請客，所以這次剛好輪到自己回請一頓"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "missed your guitar solo 點出遺憾，make up for it 表示「補償這件事」，語氣溫暖且具誠意。",
+      "phraseNote": "make up for（彌補；補償）",
+      "tip": "聽到 treat you to dinner（請你吃晚餐）加上 make up for，就能迅速鎖定補償意圖。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "exhausting",
+      "sentence": "Having the exact same fight every Friday without anyone changing is honestly exhausting.",
+      "sentenceZh": "每個星期五都在吵一模一樣的事，卻沒有人願意改變，老實說真的讓人筋疲力盡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m13.mp3",
+      "prompt": "說話者對目前這段互動關係的感受是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為每週固定把問題吵清楚，有助於彼此快速成長"
+        },
+        {
+          "key": "B",
+          "text": "覺得偶爾為小事鬥嘴無傷大雅，能增添生活樂趣"
+        },
+        {
+          "key": "C",
+          "text": "覺得雙方反覆爭執卻毫無改善，讓人感到非常疲憊無力"
+        },
+        {
+          "key": "D",
+          "text": "希望把討論改到週末進行，這樣大家比較有精神溝通"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "exact same fight... without anyone changing 搭配 exhausting（耗盡心力的），表達深深的疲憊與挫折。",
+      "phraseNote": "exhausting（令人筋疲力盡的）",
+      "tip": "honestly 常用來引出說話者壓抑已久的真心話。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "own up to",
+      "sentence": "I respect Maya a lot because she immediately owned up to forgetting the tickets instead of making up excuses.",
+      "sentenceZh": "我很佩服 Maya，因為她立刻坦白承認自己忘了帶票，而不是編造藉口。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m14.mp3",
+      "prompt": "說話者為什麼特別佩服這位朋友？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她第一時間誠實承認忘記帶票，沒有找藉口推託"
+        },
+        {
+          "key": "B",
+          "text": "她雖然忘了帶票，卻機智地向主辦單位爭取到補發"
+        },
+        {
+          "key": "C",
+          "text": "她總是細心提醒大家出門前檢查隨身物品，從不遺漏"
+        },
+        {
+          "key": "D",
+          "text": "她願意幫忘了帶票的同學出錢重買，表現十分大方"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "respect... because she immediately owned up to（佩服她立刻坦白承認）明顯肯定坦誠負責的態度。",
+      "phraseNote": "own up to + V-ing（坦白承認某件錯事）",
+      "tip": "instead of making up excuses（而不是編藉口）反襯出她的誠實。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "in the meantime",
+      "sentence": "She isn't ready to talk yet, so give her a little space; in the meantime, think about how your joke sounded.",
+      "sentenceZh": "她還沒準備好談這件事，所以給她一點空間；與此同時，你也想想自己的玩笑聽起來有多傷人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m15.mp3",
+      "prompt": "說話者給了聽者哪兩項建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻去對方教室門口道歉，並準備一張親手寫的卡片"
+        },
+        {
+          "key": "B",
+          "text": "先暫時給對方冷靜的空間，同時反省自己失言的地方"
+        },
+        {
+          "key": "C",
+          "text": "先別理會對方的情緒，過幾天等她自己主動來找你聊天"
+        },
+        {
+          "key": "D",
+          "text": "請共同朋友先去安撫對方，自己則繼續準備下次的笑話"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "give her a little space（給她空間）與 in the meantime, think about（同時好好反省）是並行的兩個建議。",
+      "phraseNote": "in the meantime（同時；在此期間）",
+      "tip": "聽到 in the meantime 表示接下來會補充「等待期間該做的另一件事」。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "self-image",
+      "sentence": "People often dodge apologies because admitting fault feels like a threat to their self-image.",
+      "sentenceZh": "人們常常閃躲道歉，因為承認過錯感覺像是在威脅他們的自我形象。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m16.mp3",
+      "prompt": "根據說話者的觀點，許多人為什麼不敢道歉？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心一旦開口道歉，就會被迫替別人承擔更多工作"
+        },
+        {
+          "key": "B",
+          "text": "覺得口頭道歉太過正式，會讓朋友之間的距離變遠"
+        },
+        {
+          "key": "C",
+          "text": "認為錯本來就不在自己身上，沒必要委屈自己低頭"
+        },
+        {
+          "key": "D",
+          "text": "害怕承認錯誤會損及自己心中維持已久的良好形象"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "dodge apologies（閃躲道歉）的原因是覺得認錯構成 a threat to their self-image（對自我形象的威脅）。",
+      "phraseNote": "a threat to one's self-image（對自我形象的威脅）",
+      "tip": "聽到 because 後面就是核心心理原因，關鍵字是 threat 與 self-image。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "keep one's promise",
+      "sentence": "Saying sorry is a good start, but keeping your promise next time is what actually rebuilds trust.",
+      "sentenceZh": "說對不起是個好的開始，但下次信守承諾才是真正能重建信任的關鍵。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m17.mp3",
+      "prompt": "說話者最強調哪一件事的重要性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要態度誠懇地說出對不起，過往的裂痕就能立刻消失"
+        },
+        {
+          "key": "B",
+          "text": "一旦破壞了彼此的信任，之後再怎麼努力都很難挽回"
+        },
+        {
+          "key": "C",
+          "text": "道歉前應該先寫下書面保證，才能讓對方真正安心"
+        },
+        {
+          "key": "D",
+          "text": "除了口頭道歉之外，後續用實際守信的行動證明才最關鍵"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "is a good start, but... is what actually rebuilds trust 用轉折強調「後續守信的行動」比口頭道歉更重要。",
+      "phraseNote": "keep one's promise（信守承諾）；rebuild trust（重建信任）",
+      "tip": "遇到 A is a good start, but B... 句型時，說話者的核心重點一定在 B！"
+    },
+    {
+      "id": "m18",
+      "targetWord": "talk through",
+      "sentence": "We're both calmer now, so why don't we sit down and talk through what went wrong yesterday?",
+      "sentenceZh": "我們現在都比較冷靜了，不如坐下來把昨天出錯的地方好好談清楚吧？",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m18.mp3",
+      "prompt": "說話者現在最想做什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "假裝昨天的爭執沒發生過，以免再次破壞彼此的心情"
+        },
+        {
+          "key": "B",
+          "text": "各自寫下對方的三個缺點，交給班導師幫忙評理"
+        },
+        {
+          "key": "C",
+          "text": "趁雙方情緒都緩和下來時，理性坐下來把誤會談開"
+        },
+        {
+          "key": "D",
+          "text": "先暫時分開一週不要聯絡，等下個月再重新開始合作"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "why don't we sit down and talk through... 語氣平和具建設性，主動邀約趁冷靜時溝通解決問題。",
+      "phraseNote": "talk through（詳細討論、把事情談清楚）",
+      "tip": "Why don't we... 是英文口語中非常溫和的「提議」，並不是真的在問為什麼。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "guilt",
+      "sentence": "I couldn't focus in math class because the guilt of lying to my mom kept bothering me.",
+      "sentenceZh": "我數學課根本無法專心，因為對媽媽說謊的罪惡感一直困擾著我。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/m19.mp3",
+      "prompt": "說話者數學課無法專心的主要原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "前一天晚上熬夜準備數學小考，上課時精神太過疲憊"
+        },
+        {
+          "key": "B",
+          "text": "因為對母親撒了謊，內心一直被強烈的愧疚感折磨"
+        },
+        {
+          "key": "C",
+          "text": "數學老師上課講得太快，讓自己完全跟不上解題步驟"
+        },
+        {
+          "key": "D",
+          "text": "剛跟媽媽在出門前吵了一架，還在生對方的氣"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "the guilt of lying... kept bothering me（說謊的罪惡感一直困擾我）清楚交代了分心的內在原因。",
+      "phraseNote": "the guilt of + V-ing（做某事的罪惡感）",
+      "tip": "留意 couldn't focus because... 的因果架構，重點落在 guilt（愧疚感）。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "make amends",
+      "sentence": "After realizing how rude he had been, Leo offered to clean the art room alone to make amends.",
+      "sentenceZh": "意識到自己剛剛有多無禮之後，Leo 主動提出獨自打掃美術教室來彌補過錯。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/m20.mp3",
+      "prompt": "根據這句話，這位同學事後的表現如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "察覺自己言行失當，主動用承擔打掃工作來賠罪補償"
+        },
+        {
+          "key": "B",
+          "text": "覺得打掃美術教室本來就是自己的值日生工作，沒什麼特別"
+        },
+        {
+          "key": "C",
+          "text": "雖然覺得自己語氣太重，但還是找藉口提早離開教室"
+        },
+        {
+          "key": "D",
+          "text": "希望透過幫忙打掃，讓美術老師替自己的作品加分"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "After realizing how rude he had been 搭配 offered to... to make amends，呈現自省與具體彌補的誠意。",
+      "phraseNote": "make amends（彌補過錯、賠禮）",
+      "tip": "amends 固定以複數形態出現，make amends 是指用行動修補犯下的錯。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Hey, I'm really sorry I snapped at you during rehearsal earlier.",
+      "stemZh": "嘿，我真的很抱歉剛才排練時對你發脾氣。",
+      "stemAudio": "sail-listening/audio/G1-L03/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No problem, the rehearsal starts at four tomorrow.",
+          "zh": "沒問題，排練明天四點開始。",
+          "audio": "sail-listening/audio/G1-L03/r01_a.mp3",
+          "trap": "答非所問：只抓到 rehearsal，沒有回應對方的道歉。"
+        },
+        {
+          "key": "B",
+          "text": "Thanks for saying that. I know you were under a lot of pressure.",
+          "zh": "謝謝你這樣說，我知道你當時壓力很大。",
+          "audio": "sail-listening/audio/G1-L03/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I bought a new camera strap yesterday.",
+          "zh": "對啊，我昨天買了一條新相機背帶。",
+          "audio": "sail-listening/audio/G1-L03/r01_c.mp3",
+          "trap": "諧音陷阱：把 snapped（發脾氣）誤聽成 strap（背帶）或拍照。"
+        },
+        {
+          "key": "D",
+          "text": "I'm sorry, I haven't finished reading that novel yet.",
+          "zh": "抱歉，我還沒看完那本小說。",
+          "audio": "sail-listening/audio/G1-L03/r01_d.mp3",
+          "trap": "文意無關：把對方的道歉當成問進度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "sorry I snapped at you（抱歉發脾氣）↔ Thanks for saying that. I know you were under pressure",
+      "explanation": "對方為排練時發脾氣真誠道歉，(B) 接受道歉並同理對方的壓力，回應最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Don't you think I owe Kevin an apology for forgetting his birthday?",
+      "stemZh": "你不覺得我忘了 Kevin 的生日，欠他一個道歉嗎？",
+      "stemAudio": "sail-listening/audio/G1-L03/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely. Just text him honestly and offer to buy him lunch.",
+          "zh": "絕對應該。誠實傳訊息給他，順便請他吃頓午餐吧。",
+          "audio": "sail-listening/audio/G1-L03/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, he already paid me back the two hundred dollars.",
+          "zh": "不用，他已經還我那兩百塊了。",
+          "audio": "sail-listening/audio/G1-L03/r02_b.mp3",
+          "trap": "一詞多義陷阱：把 owe an apology（欠道歉）誤解成欠錢！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I'll wrap the birthday cake right after class.",
+          "zh": "當然，我下課後立刻把生日蛋糕包好。",
+          "audio": "sail-listening/audio/G1-L03/r02_c.mp3",
+          "trap": "答非所問：只抓到 birthday，沒回應是否該道歉。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I own two jackets in that exact color.",
+          "zh": "其實，我有兩件一模一樣顏色的外套。",
+          "audio": "sail-listening/audio/G1-L03/r02_d.mp3",
+          "trap": "近音陷阱：把 owe（虧欠）誤聽成 own（擁有）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "owe Kevin an apology（欠他一個道歉）↔ Definitely. Just text him honestly",
+      "explanation": "owe someone an apology 是「欠某人一個道歉」，並非欠錢，(A) 贊同並給出具體道歉建議最合理。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why has Mia been giving you the silent treatment all morning?",
+      "stemZh": "Mia 整個早上為什麼都在對你冷戰？",
+      "stemAudio": "sail-listening/audio/G1-L03/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the clinic offers great treatment for sore throats.",
+          "zh": "因為那間診所對喉嚨痛的治療效果很好。",
+          "audio": "sail-listening/audio/G1-L03/r03_a.mp3",
+          "trap": "字面陷阱：把 silent treatment（冷戰）誤解成醫療治療！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the library is always quiet in the morning.",
+          "zh": "對啊，圖書館早上總是很安靜。",
+          "audio": "sail-listening/audio/G1-L03/r03_b.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且只抓到 silent 聯想到安靜。"
+        },
+        {
+          "key": "C",
+          "text": "She's giving a short speech in English class today.",
+          "zh": "她今天要在英文課上做簡短演講。",
+          "audio": "sail-listening/audio/G1-L03/r03_c.mp3",
+          "trap": "同字陷阱：聽到 giving 就聯想到發表演講。"
+        },
+        {
+          "key": "D",
+          "text": "I accidentally spoiled the ending of her favorite show last night.",
+          "zh": "我昨晚不小心把她最愛影集的結局暴雷了。",
+          "audio": "sail-listening/audio/G1-L03/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why ... giving you the silent treatment（為何對你冷戰）↔ accidentally spoiled the ending（不小心暴雷）",
+      "explanation": "silent treatment 指「冷戰、不理人」，回應 Why 問句必須說明惹對方生氣的原因，選 (D)。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How can I make up for missing our study group yesterday?",
+      "stemZh": "我要怎麼彌補昨天缺席讀書會的事呢？",
+      "stemAudio": "sail-listening/audio/G1-L03/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually put on light makeup before class photos.",
+          "zh": "我拍班級合照前通常會化淡妝。",
+          "audio": "sail-listening/audio/G1-L03/r04_a.mp3",
+          "trap": "近音陷阱：把片語 make up for（彌補）誤聽成化妝品 makeup！"
+        },
+        {
+          "key": "B",
+          "text": "Yesterday's study group was held on the third floor.",
+          "zh": "昨天的讀書會是在三樓舉行的。",
+          "audio": "sail-listening/audio/G1-L03/r04_b.mp3",
+          "trap": "答非所問：回答地點，而非如何彌補。"
+        },
+        {
+          "key": "C",
+          "text": "You could organize the review notes for next week's quiz.",
+          "zh": "你可以幫忙整理下週小考的複習筆記。",
+          "audio": "sail-listening/audio/G1-L03/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No thanks, I already made up my mind to join.",
+          "zh": "不用了謝謝，我已經下定決心要參加了。",
+          "audio": "sail-listening/audio/G1-L03/r04_d.mp3",
+          "trap": "片語混淆：把 make up for（彌補）和 make up one's mind（決定）混在一起。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How can I make up for（如何彌補）↔ You could organize the review notes（幫忙整理筆記）",
+      "explanation": "對方詢問如何彌補缺席，(C) 提出具體幫忙整理筆記的方式，回應最貼切。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Should we sit down after lunch and talk through what happened?",
+      "stemZh": "我們午飯後要不要坐下來，把發生的事好好談清楚？",
+      "stemAudio": "sail-listening/audio/G1-L03/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good idea. I'd really like to clear up this misunderstanding.",
+          "zh": "好主意，我真的很想把這場誤會解開。",
+          "audio": "sail-listening/audio/G1-L03/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I already walked through the park this morning.",
+          "zh": "不用，我今天早上已經走過公園了。",
+          "audio": "sail-listening/audio/G1-L03/r05_b.mp3",
+          "trap": "近音陷阱：把 talk through（談清楚）誤聽成 walk through（走過）。"
+        },
+        {
+          "key": "C",
+          "text": "Sorry, the cafeteria ran out of chicken rice.",
+          "zh": "抱歉，餐廳的雞肉飯已經賣完了。",
+          "audio": "sail-listening/audio/G1-L03/r05_c.mp3",
+          "trap": "答非所問：只抓到 lunch 聯想到餐點。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I talked to my cousin on the phone last night.",
+          "zh": "對啊，我昨晚跟表哥講電話了。",
+          "audio": "sail-listening/audio/G1-L03/r05_d.mp3",
+          "trap": "時態與對象錯誤：沒回應午飯後溝通的提議。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "talk through what happened（談清楚）↔ clear up this misunderstanding（解開誤會）",
+      "explanation": "talk through 表示「把事情徹底談開」，(A) 贊同並表達想解開誤會的意願，最符合語境。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Do you think I should just swallow my pride and call her first?",
+      "stemZh": "你覺得我應該乾脆放下自尊，先打電話給她嗎？",
+      "stemAudio": "sail-listening/audio/G1-L03/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Careful, don't swallow your water too fast after running.",
+          "zh": "小心，跑完步喝水不要吞太快。",
+          "audio": "sail-listening/audio/G1-L03/r06_a.mp3",
+          "trap": "字面陷阱：把 swallow one's pride（放下自尊）誤當成吞嚥喝水！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, our school takes great pride in the band.",
+          "zh": "是的，我們學校非常以樂隊為榮。",
+          "audio": "sail-listening/audio/G1-L03/r06_b.mp3",
+          "trap": "同字陷阱：聽到 pride 卻接成學校自豪，偏離人際衝突情境。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, waiting longer will only make things more awkward.",
+          "zh": "對啊，拖得越久只會讓氣氛更尷尬而已。",
+          "audio": "sail-listening/audio/G1-L03/r06_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I called the bookstore, and they're open until nine.",
+          "zh": "我打去書店問了，他們開到九點。",
+          "audio": "sail-listening/audio/G1-L03/r06_d.mp3",
+          "trap": "同字陷阱：只抓到 call 卻談書店。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "swallow my pride and call her（放下自尊主動聯絡）↔ waiting longer will only make things more awkward",
+      "explanation": "swallow one's pride 指「放下自尊低頭」，(C) 建議別再拖延免得更尷尬，回應自然合理。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "I feel terrible about letting the team down at the last minute.",
+      "stemZh": "我在最後一刻讓團隊失望了，覺得心裡超難受的。",
+      "stemAudio": "sail-listening/audio/G1-L03/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please put the heavy box down near the door.",
+          "zh": "請把那個重箱子放在門邊。",
+          "audio": "sail-listening/audio/G1-L03/r07_a.mp3",
+          "trap": "片語字面陷阱：把 let ... down（讓某人失望）誤解成放下東西！"
+        },
+        {
+          "key": "B",
+          "text": "Don't be too hard on yourself. You were genuinely sick.",
+          "zh": "別對自己太嚴苛了，你當時是真的生病了。",
+          "audio": "sail-listening/audio/G1-L03/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, the basketball team practices every Tuesday.",
+          "zh": "當然，籃球隊每週二都會練習。",
+          "audio": "sail-listening/audio/G1-L03/r07_c.mp3",
+          "trap": "答非所問：只抓到 team，未安慰對方的自責。"
+        },
+        {
+          "key": "D",
+          "text": "No, I turned the music down ten minutes ago.",
+          "zh": "沒有，我十分鐘前就把音樂關小聲了。",
+          "audio": "sail-listening/audio/G1-L03/r07_d.mp3",
+          "trap": "字詞混淆：聽到 down 卻聯想到調低音量。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "feel terrible about letting the team down（自責讓團隊失望）↔ Don't be too hard on yourself（別太苛責自己）",
+      "explanation": "對方因臨時拖累團隊而自責，(B) 安慰對方別太苛責自己並體諒生病，符合真實對話。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why did Leo look so embarrassed when the teacher asked about the poster?",
+      "stemZh": "老師問起海報的事時，Leo 為什麼看起來那麼難為情？",
+      "stemAudio": "sail-listening/audio/G1-L03/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He posted a funny photo of his dog online.",
+          "zh": "他在網路上發了一張他狗狗的搞笑照片。",
+          "audio": "sail-listening/audio/G1-L03/r08_a.mp3",
+          "trap": "同源詞陷阱：把 poster（海報）誤聯想到 post（發文）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the teacher really liked the colorful design.",
+          "zh": "對啊，老師真的很喜歡那個繽紛的設計。",
+          "audio": "sail-listening/audio/G1-L03/r08_b.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且語意不符難為情。"
+        },
+        {
+          "key": "C",
+          "text": "Because he asked where the art room is located.",
+          "zh": "因為他問美術教室在哪裡。",
+          "audio": "sail-listening/audio/G1-L03/r08_c.mp3",
+          "trap": "答非所問：未解釋尷尬原因。"
+        },
+        {
+          "key": "D",
+          "text": "He forgot to bring it and tried to shift the blame to Sam.",
+          "zh": "他忘了帶海報，還想把錯推給 Sam。",
+          "audio": "sail-listening/audio/G1-L03/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why did Leo look so embarrassed（為何尷尬）↔ forgot to bring it and tried to shift the blame",
+      "explanation": "回應 Why 問句需說明 Leo 尷尬的原因，(D) 解釋他忘記帶又推卸責任，邏輯完全吻合。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Are you still mad at Jason for borrowing your headphones without asking?",
+      "stemZh": "你還在生 Jason 的氣，因為他沒問就借走你的耳機嗎？",
+      "stemAudio": "sail-listening/audio/G1-L03/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I already returned the book to the library.",
+          "zh": "沒有，我已經把書還給圖書館了。",
+          "audio": "sail-listening/audio/G1-L03/r09_a.mp3",
+          "trap": "答非所問：把借耳機的衝突錯接成還書。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, you can borrow my umbrella if it rains.",
+          "zh": "當然，如果下雨你可以借我的雨傘。",
+          "audio": "sail-listening/audio/G1-L03/r09_b.mp3",
+          "trap": "同字陷阱：只抓到 borrow，沒有回答是否還在生氣。"
+        },
+        {
+          "key": "C",
+          "text": "Not anymore. He apologized sincerely and promised to ask next time.",
+          "zh": "不生氣了，他真誠地道歉並承諾下次會先問。",
+          "audio": "sail-listening/audio/G1-L03/r09_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, those headphones were on sale last weekend.",
+          "zh": "對啊，那副耳機上週末有特價。",
+          "audio": "sail-listening/audio/G1-L03/r09_d.mp3",
+          "trap": "答非所問：只抓到 headphones。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "still mad at Jason（還在生氣嗎）↔ Not anymore. He apologized sincerely（不氣了，他已真誠道歉）",
+      "explanation": "問句詢問是否還在生氣，(C) 直接回答「不生氣了」並補充對方已道歉，最自然。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Did you and Chloe manage to clear the air after yesterday's argument?",
+      "stemZh": "你和 Chloe 昨天吵架之後，有成功把誤會說開嗎？",
+      "stemAudio": "sail-listening/audio/G1-L03/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, opening the windows really cleared the stuffy air.",
+          "zh": "有啊，打開窗戶真的讓悶熱的空氣流通多了。",
+          "audio": "sail-listening/audio/G1-L03/r10_a.mp3",
+          "trap": "字面陷阱：把 clear the air（化解誤會）當成通風換氣！"
+        },
+        {
+          "key": "B",
+          "text": "Thankfully, yes. We both admitted our mistakes and hugged it out.",
+          "zh": "幸好有，我們都承認了各自的錯，還抱了一下和好了。",
+          "audio": "sail-listening/audio/G1-L03/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the weather forecast says the sky will be clear.",
+          "zh": "沒有，氣象預報說明天天空會很晴朗。",
+          "audio": "sail-listening/audio/G1-L03/r10_c.mp3",
+          "trap": "同字陷阱：聽到 clear 聯想到晴朗天氣。"
+        },
+        {
+          "key": "D",
+          "text": "I'm glad she won first place in the debate.",
+          "zh": "我很高興她在辯論比賽拿下第一名。",
+          "audio": "sail-listening/audio/G1-L03/r10_d.mp3",
+          "trap": "語意混淆：把 argument（爭吵）當成辯論賽。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "clear the air after yesterday's argument（化解爭吵後的誤會）↔ admitted our mistakes and hugged it out",
+      "explanation": "clear the air 指「化解僵局、消除誤會」，(B) 回應雙方都認錯和好了，正確無誤。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "What should I do while Rachel needs some space to cool down?",
+      "stemZh": "在 Rachel 需要空間冷靜的時候，我該做什麼呢？",
+      "stemAudio": "sail-listening/audio/G1-L03/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "In the meantime, reflect on why your words upset her.",
+          "zh": "在此期間，好好反省為什麼你的話會讓她難過。",
+          "audio": "sail-listening/audio/G1-L03/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "You can clear some space on the top bookshelf.",
+          "zh": "你可以把最上層書架清出一點空間。",
+          "audio": "sail-listening/audio/G1-L03/r11_b.mp3",
+          "trap": "一詞多義陷阱：把 space（個人情緒空間）當成實體空間。"
+        },
+        {
+          "key": "C",
+          "text": "Turn on the air conditioner so the room cools down.",
+          "zh": "把冷氣打開讓房間降溫吧。",
+          "audio": "sail-listening/audio/G1-L03/r11_c.mp3",
+          "trap": "字面陷阱：把 cool down（冷靜情緒）當成房間降溫！"
+        },
+        {
+          "key": "D",
+          "text": "She needs to buy a cooler for the summer picnic.",
+          "zh": "她需要幫夏日野餐買一個保冷箱。",
+          "audio": "sail-listening/audio/G1-L03/r11_d.mp3",
+          "trap": "近音陷阱：聽到 cool 聯想到保冷箱。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "while Rachel needs space（她冷靜期間）↔ In the meantime, reflect on（在此期間好好反省）",
+      "explanation": "對方詢問等待對方冷靜時該做什麼，(A) 用 in the meantime 建議趁此時反省，切合情境。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Wasn't it brave of Andy to own up to breaking the lab beaker?",
+      "stemZh": "Andy 願意坦白承認打破實驗室燒杯，是不是很有勇氣？",
+      "stemAudio": "sail-listening/audio/G1-L03/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the school owns all the science lab equipment.",
+          "zh": "不是，所有自然實驗室的器材都是學校擁有的。",
+          "audio": "sail-listening/audio/G1-L03/r12_a.mp3",
+          "trap": "一詞多義陷阱：把 own up to（坦白承認）誤聽成 own（擁有）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I broke my pencil during the math test.",
+          "zh": "對啊，我數學考試時把鉛筆弄斷了。",
+          "audio": "sail-listening/audio/G1-L03/r12_b.mp3",
+          "trap": "同字陷阱：只抓到 breaking，對象與事件皆錯。"
+        },
+        {
+          "key": "C",
+          "text": "The lab is usually open until five on weekdays.",
+          "zh": "實驗室平日通常開放到五點。",
+          "audio": "sail-listening/audio/G1-L03/r12_c.mp3",
+          "trap": "答非所問：只抓到 lab。"
+        },
+        {
+          "key": "D",
+          "text": "It really was. Most people would have tried to hide it.",
+          "zh": "真的很勇敢，大多數人可能會想辦法藏起來。",
+          "audio": "sail-listening/audio/G1-L03/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "brave of Andy to own up to（勇敢坦白承認）↔ It really was. Most people would have tried to hide it",
+      "explanation": "own up to 是「坦白承認過錯」，(D) 贊同他的勇氣並對比多數人的逃避心態，最自然。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "I'm nervous about apologizing because I don't want to look weak.",
+      "stemZh": "我對去道歉覺得很緊張，因為我不想看起來很軟弱。",
+      "stemAudio": "sail-listening/audio/G1-L03/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Don't worry, the exam isn't until next week.",
+          "zh": "別擔心，考試到下週才開始。",
+          "audio": "sail-listening/audio/G1-L03/r13_a.mp3",
+          "trap": "同音陷阱：把 weak（軟弱的）誤聽成 week（星期）！"
+        },
+        {
+          "key": "B",
+          "text": "Try taking a hot shower to relax your sore muscles.",
+          "zh": "試著洗個熱水澡放鬆痠痛的肌肉吧。",
+          "audio": "sail-listening/audio/G1-L03/r13_b.mp3",
+          "trap": "答非所問：未回應對方對道歉的心理擔憂。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can lend you my notes for the presentation.",
+          "zh": "沒問題，我可以借你報告的筆記。",
+          "audio": "sail-listening/audio/G1-L03/r13_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, admitting a mistake takes real courage and earns respect.",
+          "zh": "其實，承認錯誤才真正需要勇氣，也更能贏得尊重。",
+          "audio": "sail-listening/audio/G1-L03/r13_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "don't want to look weak（不想顯得軟弱）↔ takes real courage and earns respect（需要真正勇氣並贏得尊重）",
+      "explanation": "對方擔心道歉顯得軟弱，(D) 轉念安慰「認錯才需要勇氣且能贏得尊重」，非常合適。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Why do you think Sam keeps avoiding eye contact with me today?",
+      "stemZh": "你覺得 Sam 今天為什麼一直迴避跟我的眼神接觸？",
+      "stemAudio": "sail-listening/audio/G1-L03/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He probably feels guilty about forgetting to save your file.",
+          "zh": "他大概是因為忘了幫你存檔而感到愧疚吧。",
+          "audio": "sail-listening/audio/G1-L03/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Maybe he forgot to put in his contact lenses.",
+          "zh": "也許他忘了戴隱形眼鏡吧。",
+          "audio": "sail-listening/audio/G1-L03/r14_b.mp3",
+          "trap": "字詞陷阱：把 eye contact（眼神接觸）誤解成隱形眼鏡（contact lenses）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I contacted him by email this morning.",
+          "zh": "是的，我今天早上用電子郵件聯絡過他。",
+          "audio": "sail-listening/audio/G1-L03/r14_c.mp3",
+          "trap": "Why 問句不能用 Yes 回答，且把 contact 當動詞「聯絡」。"
+        },
+        {
+          "key": "D",
+          "text": "He avoids spicy food whenever he has a cold.",
+          "zh": "他每次感冒時都會避開辛辣的食物。",
+          "audio": "sail-listening/audio/G1-L03/r14_d.mp3",
+          "trap": "同字陷阱：只抓到 avoid 卻離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "avoiding eye contact（迴避眼神接觸）↔ feels guilty about forgetting（感到愧疚）",
+      "explanation": "對方好奇為何朋友一直閃躲眼神，(A) 合理推測他因忘記存檔心生愧疚，符合語境。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Is it fair to blame the whole loss on our new goalkeeper?",
+      "stemZh": "把整場輸球都怪在我們的新守門員身上，這樣公平嗎？",
+      "stemAudio": "sail-listening/audio/G1-L03/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the school fair will be held next Saturday.",
+          "zh": "是的，學校園遊會下週六舉行。",
+          "audio": "sail-listening/audio/G1-L03/r15_a.mp3",
+          "trap": "一詞多義陷阱：把 fair（公平的）誤當成園遊會／市集（fair）！"
+        },
+        {
+          "key": "B",
+          "text": "I lost my gym keys near the soccer field.",
+          "zh": "我在足球場附近弄丟了體育館鑰匙。",
+          "audio": "sail-listening/audio/G1-L03/r15_b.mp3",
+          "trap": "同源詞陷阱：只抓到 loss 聯想到弄丟鑰匙。"
+        },
+        {
+          "key": "C",
+          "text": "Not at all. Every player on the field shares responsibility.",
+          "zh": "一點也不公平，場上每位球員都要共同分擔責任。",
+          "audio": "sail-listening/audio/G1-L03/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, he bought a brand-new pair of gloves yesterday.",
+          "zh": "當然，他昨天買了一雙全新的手套。",
+          "audio": "sail-listening/audio/G1-L03/r15_d.mp3",
+          "trap": "答非所問：只抓到 new goalkeeper。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Is it fair to blame ... on（全怪在他身上公平嗎）↔ Not at all. Every player shares responsibility",
+      "explanation": "問句質疑將輸球全歸咎於一人是否公平，(C) 明確否定並強調團隊共同負責，最恰當。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "How did you handle that tense moment when both sides started yelling?",
+      "stemZh": "當雙方開始大吼、氣氛很緊繃時，你是怎麼處理的？",
+      "stemAudio": "sail-listening/audio/G1-L03/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Be careful, the door handle is a little loose.",
+          "zh": "小心，門把手有點鬆脫了。",
+          "audio": "sail-listening/audio/G1-L03/r16_a.mp3",
+          "trap": "一詞多義陷阱：把動詞 handle（處理）誤聽成名詞「門把手」！"
+        },
+        {
+          "key": "B",
+          "text": "I calmly asked everyone to pause and take turns speaking.",
+          "zh": "我冷靜地請大家先暫停一下，輪流發言。",
+          "audio": "sail-listening/audio/G1-L03/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "We learned the past tense in English grammar today.",
+          "zh": "我們今天在英文文法課學了過去式。",
+          "audio": "sail-listening/audio/G1-L03/r16_c.mp3",
+          "trap": "一詞多義陷阱：把 tense（緊繃的）誤聽成文法「時態」！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the moment they arrived, we started eating.",
+          "zh": "對啊，他們一到我們就開動了。",
+          "audio": "sail-listening/audio/G1-L03/r16_d.mp3",
+          "trap": "How 問句不能用 Yes 回答，且文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How did you handle that tense moment（如何處理緊繃時刻）↔ calmly asked everyone to pause and take turns",
+      "explanation": "handle 在此為動詞「處理」，tense 為「緊繃的」，(B) 具體說明冷靜化解衝突的方法。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Don't you feel like he's manipulating you whenever he threatens to quit the club?",
+      "stemZh": "他每次都威脅要退社，你不覺得他在操縱你嗎？",
+      "stemAudio": "sail-listening/audio/G1-L03/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Honestly, yes. It feels like emotional blackmail every single time.",
+          "zh": "老實說是的，每次都讓人覺得根本在情緒勒索。",
+          "audio": "sail-listening/audio/G1-L03/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I already paid the club fee last month.",
+          "zh": "沒有，我上個月就繳完社費了。",
+          "audio": "sail-listening/audio/G1-L03/r17_b.mp3",
+          "trap": "答非所問：只抓到 club。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, the science club meets in room 302.",
+          "zh": "當然，自然科學社在 302 教室集合。",
+          "audio": "sail-listening/audio/G1-L03/r17_c.mp3",
+          "trap": "答非所問：回答社團地點。"
+        },
+        {
+          "key": "D",
+          "text": "He treated everyone to iced tea after the meeting.",
+          "zh": "他在開完會後請大家喝冰紅茶。",
+          "audio": "sail-listening/audio/G1-L03/r17_d.mp3",
+          "trap": "近音陷阱：把 threatens（威脅）誤聽成 treated（請客）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "manipulating you whenever he threatens（用威脅操縱你）↔ feels like emotional blackmail（感覺像情緒勒索）",
+      "explanation": "對方指出某人動輒以退社威脅像在操控情緒，(A) 認同並點出這就像情緒勒索，最貼切。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Thanks for being so patient while I struggled to find the right words.",
+      "stemZh": "謝謝你這麼有耐心，陪我掙扎著找出合適的話來說。",
+      "stemAudio": "sail-listening/audio/G1-L03/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You're right, the hospital has many patients today.",
+          "zh": "你說得對，醫院今天有很多病人。",
+          "audio": "sail-listening/audio/G1-L03/r18_a.mp3",
+          "trap": "一詞多義陷阱：把 patient（有耐心的）誤解成病人（patient）！"
+        },
+        {
+          "key": "B",
+          "text": "No, I left my dictionary on the right side of the desk.",
+          "zh": "沒有，我把字典放在書桌右邊了。",
+          "audio": "sail-listening/audio/G1-L03/r18_b.mp3",
+          "trap": "同字陷阱：只抓到 right 與 words。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can help you look up those English words.",
+          "zh": "當然，我可以幫你查那些英文單字。",
+          "audio": "sail-listening/audio/G1-L03/r18_c.mp3",
+          "trap": "字面陷阱：把 find the right words（斟酌措辭）當成查單字。"
+        },
+        {
+          "key": "D",
+          "text": "Of course. I appreciate how honest you're being with me.",
+          "zh": "當然囉，我很感謝你願意這麼坦誠面對我。",
+          "audio": "sail-listening/audio/G1-L03/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Thanks for being so patient（謝謝你的耐心）↔ Of course. I appreciate how honest you're being",
+      "explanation": "對方感謝聽者耐心等自己組織道歉或真心話，(D) 溫暖回應並肯定對方的坦誠，最合乎禮貌與情境。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How can we rebuild trust after breaking our promise to the class?",
+      "stemZh": "在違背對全班的承諾之後，我們要怎麼重建信任呢？",
+      "stemAudio": "sail-listening/audio/G1-L03/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The old library building will be rebuilt next year.",
+          "zh": "舊圖書館大樓明年將會重建。",
+          "audio": "sail-listening/audio/G1-L03/r19_a.mp3",
+          "trap": "字面陷阱：把 rebuild trust（重建信任）聯想到重建建築物！"
+        },
+        {
+          "key": "B",
+          "text": "By admitting our fault openly and following through from now on.",
+          "zh": "公開承認我們的過錯，並且從現在起確實說到做到。",
+          "audio": "sail-listening/audio/G1-L03/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I trust that everyone will pass the final exam.",
+          "zh": "是的，我相信大家期末考都會及格。",
+          "audio": "sail-listening/audio/G1-L03/r19_c.mp3",
+          "trap": "How 問句不能用 Yes 回答，且文意離題。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't promise to bring drinks for the class.",
+          "zh": "沒有，我沒答應要幫全班帶飲料。",
+          "audio": "sail-listening/audio/G1-L03/r19_d.mp3",
+          "trap": "文意不符：題幹問的是「如何重建」，不是推卸承諾。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How can we rebuild trust（如何重建信任）↔ By admitting our fault openly and following through",
+      "explanation": "回答 How 問句常用 By + V-ing 表方式，(B) 指出公開認錯並說到做到，正中核心。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Would you mind putting yourself in Ben's shoes for a second?",
+      "stemZh": "你介意暫時設身處地站在 Ben 的立場想一秒嗎？",
+      "stemAudio": "sail-listening/audio/G1-L03/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No thanks, his sneakers are two sizes too big for me.",
+          "zh": "不用了謝謝，他的球鞋對我來說大兩號。",
+          "audio": "sail-listening/audio/G1-L03/r20_a.mp3",
+          "trap": "字面陷阱：把 put yourself in someone's shoes（換位思考）當成穿別人的鞋！"
+        },
+        {
+          "key": "B",
+          "text": "Wait a second, I need to tie my shoelaces first.",
+          "zh": "等一下，我得先綁鞋帶。",
+          "audio": "sail-listening/audio/G1-L03/r20_b.mp3",
+          "trap": "同字陷阱：只抓到 shoes 和 second。"
+        },
+        {
+          "key": "C",
+          "text": "Fair point. I guess I would have felt stressed out too.",
+          "zh": "說得有道理，我想換成是我大概也會覺得壓力很大。",
+          "audio": "sail-listening/audio/G1-L03/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I put my coat on the chair behind Ben.",
+          "zh": "對啊，我把外套放在 Ben 身後的椅子上了。",
+          "audio": "sail-listening/audio/G1-L03/r20_d.mp3",
+          "trap": "同字陷阱：只抓到 put 和 Ben。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "putting yourself in Ben's shoes（站在 Ben 的立場想）↔ Fair point. I would have felt stressed out too",
+      "explanation": "put yourself in someone's shoes 意思是「換位思考」，(C) 接納建議並同理對方的壓力，最自然。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "A sincere apology takes real courage and rebuilds broken trust.",
+      "zh": "真誠的道歉需要真正的勇氣，並能重建破裂的信任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd01.mp3",
+      "hint": "注意句首的「真誠道歉」，以及由 and 連接的兩個第三人稱單數動詞。",
+      "phraseNote": "rebuild broken trust（重建破裂的信任）",
+      "tip": "apology 重音在第二音節，takes 與 rebuilds 的單數尾音 -s 要仔細聽。"
+    },
+    {
+      "id": "fd02",
+      "text": "Stubborn pride keeps many students from admitting an obvious mistake.",
+      "zh": "固執的自尊心讓許多學生無法承認一個明顯的錯誤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd02.mp3",
+      "hint": "留意「阻止某人做某事」的句型 keep someone from + V-ing。",
+      "phraseNote": "keep sb from + V-ing（阻止某人做某事）",
+      "tip": "admitting 拼字要雙寫 t，obvious 結尾的 -ous 唸作輕音 /əs/。"
+    },
+    {
+      "id": "fd03",
+      "text": "You definitely owe your partner an apology for arriving late.",
+      "zh": "你遲到了，絕對欠你的搭檔一個道歉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd03.mp3",
+      "hint": "聽清楚副詞 definitely，以及「欠某人一個道歉」的固定片語。",
+      "phraseNote": "owe someone an apology（欠某人一個道歉）",
+      "tip": "definitely 是高頻易錯字（de-fi-nite-ly），arriving 結尾去 e 加 ing。"
+    },
+    {
+      "id": "fd04",
+      "text": "Swallowing your pride is hard, but it saves close friendships.",
+      "zh": "放下自尊並不容易，但它能挽救親密的友誼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd04.mp3",
+      "hint": "開頭是動名詞片語當主詞，後半句用 but 帶出正面結果。",
+      "phraseNote": "swallow one's pride（放下自尊）",
+      "tip": "friendships 是複數名詞，注意結尾 /s/ 的輕音以及 saves 的 /z/ 音。"
+    },
+    {
+      "id": "fd05",
+      "text": "Let's sit down after school and talk through this conflict.",
+      "zh": "我們放學後坐下來，把這場衝突好好談清楚吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd05.mp3",
+      "hint": "開頭有縮寫 Let's，句尾留意「把……談清楚」的動詞片語與名詞 conflict。",
+      "phraseNote": "talk through（把……談清楚）",
+      "tip": "sit down 唸快時 t 音會弱化；conflict 當名詞重音在第一音節 CON-flict。"
+    },
+    {
+      "id": "fd06",
+      "text": "Giving friends the silent treatment only deepens the emotional wound.",
+      "zh": "對朋友冷戰只會加深情緒上的創傷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd06.mp3",
+      "hint": "開頭用動名詞片語表示「冷戰」，動詞注意第三人稱單數。",
+      "phraseNote": "give sb the silent treatment（對某人冷戰）",
+      "tip": "deepens 尾音是 /z/，wound（傷口）拼作 w-o-u-n-d，不要拼成 would。"
+    },
+    {
+      "id": "fd07",
+      "text": "Please stop shifting the blame and take responsibility for yourself.",
+      "zh": "請別再推卸責任，為你自己負起責任吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd07.mp3",
+      "hint": "祈使句搭配 stop + V-ing，接著用 and 連接「負起責任」。",
+      "phraseNote": "shift the blame（推卸責任）；take responsibility（負起責任）",
+      "tip": "responsibility 音節較長，拆成 re-spon-si-bil-i-ty 就能準確拼出。"
+    },
+    {
+      "id": "fd08",
+      "text": "Making others feel guilty for saying no is emotional blackmail.",
+      "zh": "讓別人因為說不而感到愧疚，這就是情緒勒索。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd08.mp3",
+      "hint": "主詞是較長的動名詞片語，最後兩個字是本單元核心名詞片語。",
+      "phraseNote": "emotional blackmail（情緒勒索）",
+      "tip": "guilty 記得字首有 u（g-u-i-l-t-y），blackmail 是一個複合字不空格。"
+    },
+    {
+      "id": "fd09",
+      "text": "Try to put yourself in her shoes before getting angry.",
+      "zh": "在生氣之前，試著設身處地站在她的立場想想吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd09.mp3",
+      "hint": "句中藏有一個關於「換位思考」的常見五字慣用語。",
+      "phraseNote": "put oneself in someone's shoes（設身處地著想）",
+      "tip": "before 是介系詞，後面動詞 getting 要雙寫 t 加 ing。"
+    },
+    {
+      "id": "fd10",
+      "text": "We met after lunch to clear the air between us.",
+      "zh": "我們午飯後見面，化解彼此之間的誤會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd10.mp3",
+      "hint": "開頭為過去式，不定詞片語表達「化解僵局、消除誤會」。",
+      "phraseNote": "clear the air（消除誤會、化解僵局）",
+      "tip": "met 是 meet 的過去式，clear the air 連音時 the 唸 /ði/。"
+    },
+    {
+      "id": "fd11",
+      "text": "I truly regret shouting at my brother during dinner yesterday.",
+      "zh": "我真的很後悔昨天晚餐時對我弟弟大吼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd11.mp3",
+      "hint": "注意動詞 regret 後面接「做過的事」要用動名詞 V-ing。",
+      "phraseNote": "regret + V-ing（後悔做過某事）",
+      "tip": "truly 拼字沒有 e（t-r-u-l-y），shouting at 連音時 t 會彈舌化。"
+    },
+    {
+      "id": "fd12",
+      "text": "She felt completely overwhelmed by guilt after breaking her promise.",
+      "zh": "在違背承諾之後，她感到完全被罪惡感淹沒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd12.mp3",
+      "hint": "留意形容詞 overwhelmed 與介系詞 by 的搭配，以及過去式動詞。",
+      "phraseNote": "be overwhelmed by guilt（被罪惡感壓垮）；break one's promise（違背承諾）",
+      "tip": "overwhelmed 拼字裡有 h（w-h-e-l-m-e-d），breaking 接在 after 後面。"
+    },
+    {
+      "id": "fd13",
+      "text": "Nobody spoke for a minute during the awkward hallway silence.",
+      "zh": "在尷尬的走廊沉默之中，整整一分鐘都沒有人開口說話。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd13.mp3",
+      "hint": "主詞是 Nobody，留意過去式動詞 spoke 與名詞片語的形容詞順序。",
+      "phraseNote": "awkward silence（尷尬的沉默）",
+      "tip": "awkward 的拼字是 a-w-k-w-a-r-d，silence 結尾是 -ce。"
+    },
+    {
+      "id": "fd14",
+      "text": "My careless joke accidentally hurt Chloe's feelings at lunch today.",
+      "zh": "我粗心的玩笑今天午餐時不小心傷了 Chloe 的心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd14.mp3",
+      "hint": "留意副詞 accidentally，以及人名所有格搭配「傷害某人感情」的用法。",
+      "phraseNote": "hurt someone's feelings（傷害某人的感情）",
+      "tip": "accidentally 有雙 c 和雙 l，feelings 記得加上複數 -s。"
+    },
+    {
+      "id": "fd15",
+      "text": "Give him space tonight; in the meantime, write your thoughts.",
+      "zh": "今晚先給他一點空間；在此期間，寫下你的想法。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd15.mp3",
+      "hint": "這句由分號隔開，後半句開頭是表示「同時、在此期間」的三字片語。",
+      "phraseNote": "in the meantime（同時；在此期間）",
+      "tip": "meantime 是一個字連寫；thoughts 結尾有 /ts/，拼作 t-h-o-u-g-h-t-s。"
+    },
+    {
+      "id": "fd16",
+      "text": "Let me treat you to dinner to make up for it.",
+      "zh": "讓我請你吃晚餐，好好彌補這件事吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd16.mp3",
+      "hint": "句中包含「請某人吃晚餐」與「彌補」兩個實用日常片語。",
+      "phraseNote": "treat sb to dinner（請吃晚餐）；make up for（彌補）",
+      "tip": "treat you 連音常帶出微弱的 /tʃ/ 音，make up for it 連讀流暢如 make-up-for-it。"
+    },
+    {
+      "id": "fd17",
+      "text": "Honest teammates own up to their mistakes instead of hiding.",
+      "zh": "誠實的隊友會坦白承認自己的錯誤，而不是躲起來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd17.mp3",
+      "hint": "留意「坦白承認」的三字片語，以及句尾的 instead of + V-ing。",
+      "phraseNote": "own up to（坦白承認）",
+      "tip": "own up 連音聽起來像 oh-nup，teammates 與 mistakes 皆為複數。"
+    },
+    {
+      "id": "fd18",
+      "text": "Arguing over the same small mistake every week is exhausting.",
+      "zh": "每週都為了同一個小錯爭吵真的令人筋疲力盡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd18.mp3",
+      "hint": "開頭是動名詞片語當主詞，句尾形容事情「令人精疲力竭」。",
+      "phraseNote": "argue over（為了……爭吵）；exhausting（令人筋疲力盡的）",
+      "tip": "Arguing 去 e 加 ing，exhausting 修飾「爭吵這件事」，別寫成 exhausted。"
+    },
+    {
+      "id": "fd19",
+      "text": "Some friends struggle to say sorry when they feel embarrassed.",
+      "zh": "有些朋友在感到難為情時很難開口說對不起。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G1-L03/fd19.mp3",
+      "hint": "聽清楚動詞 struggle to（努力／掙扎著去……）以及句尾的形容詞。",
+      "phraseNote": "struggle to + V（難以……、掙扎著做……）",
+      "tip": "embarrassed 是經典易錯字，記得雙 r 雙 s（em-bar-rassed）。"
+    },
+    {
+      "id": "fd20",
+      "text": "Keeping your promise next time matters more than empty excuses.",
+      "zh": "下次信守承諾比空洞的藉口重要得多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G1-L03/fd20.mp3",
+      "hint": "主詞是動名詞片語「信守承諾」，注意動詞 matters 用單數形。",
+      "phraseNote": "keep one's promise（信守承諾）",
+      "tip": "matters 在此為動詞「重要」，excuses 複數尾音唸 /ɪz/。"
+    }
+  ]
+}
