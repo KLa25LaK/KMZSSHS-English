@@ -742,6 +742,12 @@
     a: 1, an: 1, the: 1, to: 1, of: 1, in: 1, on: 1, at: 1, for: 1,
     by: 1, as: 1, is: 1, am: 1, are: 1, it: 1, its: 1, or: 1, so: 1, up: 1
   };
+  var LIVE_ADJ_FOLLOWERS = {
+    theater: 1, theatre: 1, entertainment: 1, music: 1, show: 1, shows: 1,
+    concert: 1, concerts: 1, performance: 1, performances: 1, broadcast: 1,
+    stage: 1, audience: 1, event: 1, events: 1, band: 1, bands: 1,
+    stream: 1, video: 1, sports: 1, tv: 1, radio: 1, action: 1, drama: 1, play: 1
+  };
 
   function evaluateAzureAssessment(data, kind, targetText) {
     var sc = (data && data.scores) || {};
@@ -795,7 +801,21 @@
         }
       }
 
-      var ok = !isOmit && acc >= wordPassCutoff && !droppedPh && !lexMiss;
+      // Heteronym check: adjective "live" (e.g. "Live theater", "live entertainment") MUST be pronounced /laɪv/ ("ay"), NOT /lɪv/ ("ih")!
+      var heteronymTip = '';
+      if (!isOmit && wNorm === 'live' && Array.isArray(w.phonemes) && w.phonemes.length) {
+        var nextW = targetWords[idx + 1] ? String(targetWords[idx + 1].word || '').toLowerCase().replace(/[^a-z]/g, '') : '';
+        if (LIVE_ADJ_FOLLOWERS[nextW]) {
+          var heardAy = w.phonemes.some(function (ph) {
+            var p = String(ph.p || '').toLowerCase();
+            var t = String(ph.top || '').toLowerCase();
+            return (p === 'ay' || p === 'aɪ') && t !== 'ih' && t !== 'iy' && t !== 'ɪ' && t !== 'i' && ph.s >= 45;
+          });
+          if (!heardAy) heteronymTip = '唸 /laɪv/';
+        }
+      }
+
+      var ok = !isOmit && acc >= wordPassCutoff && !droppedPh && !lexMiss && !heteronymTip;
       if (ok) hitCount++;
       if (isOmit) omissionCount++;
       if (!isOmit && acc < 45) severeCount++;
@@ -805,6 +825,7 @@
 
       var tip = '';
       if (isOmit) tip = '漏唸';
+      else if (heteronymTip) tip = heteronymTip;
       else if (lexMiss) tip = '字尾/字形不符';
       else if (droppedEnding) tip = '漏尾音';
       else if (droppedInner) tip = '漏音';

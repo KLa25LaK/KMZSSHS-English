@@ -75,10 +75,17 @@ function normalizeAzureResult(raw) {
         score: Math.round(Number(sypa.AccuracyScore) || 0)
       };
     });
-    const phonemeScores = (w.Phonemes || []).map((ph) => {
+    const phonemes = (w.Phonemes || []).map((ph) => {
       const phpa = ph.PronunciationAssessment || ph || {};
-      return Math.round(Number(phpa.AccuracyScore) || 0);
+      const nbest = Array.isArray(phpa.NBestPhonemes) ? phpa.NBestPhonemes : [];
+      const topP = (nbest[0] && nbest[0].Phoneme) ? String(nbest[0].Phoneme) : String(ph.Phoneme || '');
+      return {
+        p: String(ph.Phoneme || ''),
+        s: Math.round(Number(phpa.AccuracyScore) || 0),
+        top: topP
+      };
     });
+    const phonemeScores = phonemes.map((x) => x.s);
     const minPhoneme = phonemeScores.length ? Math.min.apply(null, phonemeScores) : null;
     const lastPhoneme = phonemeScores.length ? phonemeScores[phonemeScores.length - 1] : null;
     return {
@@ -86,6 +93,7 @@ function normalizeAzureResult(raw) {
       accuracy: Math.round(Number(wpa.AccuracyScore) || 0),
       minPhoneme: minPhoneme,
       lastPhoneme: lastPhoneme,
+      phonemes: phonemes,
       errorType: wpa.ErrorType || 'None',
       breakErrors: brkErrors,
       intonationErrors: intErrors,
@@ -167,6 +175,7 @@ export async function onRequestPost(context) {
       GradingSystem: 'HundredMark',
       Granularity: 'Phoneme',
       Dimension: 'Comprehensive',
+      NBestPhonemeCount: 3,
       EnableProsodyAssessment: wordCount >= 3,
       EnableMiscue: true
     };
