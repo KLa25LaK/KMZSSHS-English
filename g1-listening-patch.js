@@ -51,7 +51,7 @@
 
   function emptyUnitProg() {
     return {
-      vocab: { reviewed: false, starred: [] },
+      vocab: { reviewed: false, starred: [], spoken: {} },
       step1: { results: {}, doneCount: 0, hitCount: 0 },
       step2: { answers: {}, doneCount: 0, hitCount: 0, wrongWords: [] },
       step3: { answers: {}, doneCount: 0, hitCount: 0 },
@@ -68,7 +68,10 @@
     var base = emptyUnitProg();
     if (!p || typeof p !== 'object') return base;
     return Object.assign(base, p, {
-      vocab: Object.assign(base.vocab, p.vocab || {}),
+      vocab: Object.assign(base.vocab, p.vocab || {}, {
+        starred: Array.isArray(p.vocab && p.vocab.starred) ? p.vocab.starred.slice() : [],
+        spoken: Object.assign({}, (p.vocab && p.vocab.spoken) || {})
+      }),
       step1: Object.assign(base.step1, p.step1 || {}),
       step2: Object.assign(base.step2, p.step2 || {}),
       step3: Object.assign(base.step3, p.step3 || {}),
@@ -184,7 +187,7 @@
     });
   }
 
-  // === Shared Audio Engine ===
+  // === Shared Audio Engine (Hardened for Android / OPPO / iOS Safari) ===
   var audioEl = null;
   var seqToken = 0;
   var seqTimers = [];
@@ -193,8 +196,17 @@
     if (!audioEl) {
       audioEl = new Audio();
       audioEl.preload = 'auto';
+      try { audioEl.setAttribute('playsinline', ''); } catch (e) {}
     }
     return audioEl;
+  }
+
+  function applyPlaybackRate(a, r) {
+    var safeRate = Number(r) || 1.0;
+    try {
+      a.defaultPlaybackRate = safeRate;
+      a.playbackRate = safeRate;
+    } catch (e) {}
   }
 
   function clearSeqTimers() {
@@ -209,6 +221,8 @@
       try {
         audioEl.onended = null;
         audioEl.onerror = null;
+        audioEl.onloadedmetadata = null;
+        audioEl.onplay = null;
         audioEl.pause();
         audioEl.currentTime = 0;
       } catch (e) {}
@@ -225,7 +239,7 @@
         return;
       }
       window.speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(text);
+      var u = new SpeechSynthesisUtterance(String(text).replace(/\.\.\.|…/g, ' '));
       u.lang = 'en-US';
       u.rate = rate || 0.95;
       u.onend = function () { if (onEnd) onEnd(); };
@@ -238,29 +252,39 @@
 
   function playClip(relPath, opts) {
     opts = opts || {};
+    stopSpeechCheck();
     stopAudio();
     var myToken = seqToken;
-    var a = ensureAudio();
-    var src = baseUrl() + relPath + '?v=' + encodeURIComponent(dataVer());
+    var targetRate = opts.rate || 1.0;
     var finished = false;
     function done() {
       if (finished || myToken !== seqToken) return;
       finished = true;
       if (opts.onEnd) opts.onEnd();
     }
+    if (!relPath) {
+      if (opts.fallbackText) speakTTS(opts.fallbackText, targetRate, done);
+      else done();
+      return;
+    }
+    var a = ensureAudio();
+    var src = baseUrl() + relPath + '?v=' + encodeURIComponent(dataVer());
     a.src = src;
-    a.playbackRate = opts.rate || 1.0;
+    applyPlaybackRate(a, targetRate);
+    a.onloadedmetadata = function () { applyPlaybackRate(a, targetRate); };
+    a.onplay = function () { applyPlaybackRate(a, targetRate); };
     a.onended = done;
     a.onerror = function () {
       if (myToken !== seqToken) return;
-      if (opts.fallbackText) speakTTS(opts.fallbackText, opts.rate || 1.0, done);
+      if (opts.fallbackText) speakTTS(opts.fallbackText, targetRate, done);
       else done();
     };
+    try { a.load(); } catch (e) {}
     var p = a.play();
     if (p && typeof p.catch === 'function') {
       p.catch(function () {
         if (myToken !== seqToken) return;
-        if (opts.fallbackText) speakTTS(opts.fallbackText, opts.rate || 1.0, done);
+        if (opts.fallbackText) speakTTS(opts.fallbackText, targetRate, done);
         else done();
       });
     }
@@ -268,6 +292,7 @@
 
   function playSequence(items, opts) {
     opts = opts || {};
+    stopSpeechCheck();
     stopAudio();
     var myToken = seqToken;
     var idx = 0;
@@ -281,8 +306,7 @@
       var curIdx = idx;
       idx++;
       if (opts.onItemStart) opts.onItemStart(curIdx, item);
-      var a = ensureAudio();
-      var src = baseUrl() + item.audio + '?v=' + encodeURIComponent(dataVer());
+      var targetRate = (typeof opts.getRate === 'function' ? opts.getRate() : opts.rate) || 1.0;
       var advanced = false;
       function afterItem() {
         if (advanced || myToken !== seqToken) return;
@@ -294,24 +318,276 @@
           next();
         }
       }
+      if (!item.audio) {
+        if (item.fallbackText) speakTTS(item.fallbackText, targetRate, afterItem);
+        else afterItem();
+        return;
+      }
+      var a = ensureAudio();
+      var src = baseUrl() + item.audio + '?v=' + encodeURIComponent(dataVer());
       a.src = src;
-      a.playbackRate = opts.rate || 1.0;
+      applyPlaybackRate(a, targetRate);
+      a.onloadedmetadata = function () { applyPlaybackRate(a, targetRate); };
+      a.onplay = function () { applyPlaybackRate(a, targetRate); };
       a.onended = afterItem;
       a.onerror = function () {
         if (myToken !== seqToken) return;
-        if (item.fallbackText) speakTTS(item.fallbackText, opts.rate || 1.0, afterItem);
+        if (item.fallbackText) speakTTS(item.fallbackText, targetRate, afterItem);
         else afterItem();
       };
+      try { a.load(); } catch (e) {}
       var p = a.play();
       if (p && typeof p.catch === 'function') {
         p.catch(function () {
           if (myToken !== seqToken) return;
-          if (item.fallbackText) speakTTS(item.fallbackText, opts.rate || 1.0, afterItem);
+          if (item.fallbackText) speakTTS(item.fallbackText, targetRate, afterItem);
           else afterItem();
         });
       }
     }
     next();
+  }
+
+  // === Free Instant Pronunciation Checker (Web Speech API, $0) ===
+  var activeRec = null;
+  var activeRecKey = '';
+  var activeRecTimer = null;
+  var activeRecCancelCb = null;
+  var POSSESSIVES = ['my', 'your', 'his', 'her', 'its', 'our', 'their', 'ones', 'one'];
+
+  function stopSpeechCheck() {
+    if (activeRecTimer) {
+      window.clearTimeout(activeRecTimer);
+      activeRecTimer = null;
+    }
+    var rec = activeRec;
+    var cb = activeRecCancelCb;
+    activeRec = null;
+    activeRecKey = '';
+    activeRecCancelCb = null;
+    if (rec) {
+      try {
+        rec.onresult = null;
+        rec.onerror = null;
+        rec.onend = null;
+        rec.abort();
+      } catch (e) {}
+    }
+    if (cb) {
+      try { cb(); } catch (e) {}
+    }
+  }
+
+  function normalizeForSpeech(str) {
+    return String(str || '').replace(/\.\.\.|…/g, ' ').replace(/one['’]s/gi, 'ones');
+  }
+
+  function speechWordEqual(expW, usrW) {
+    if (expW === usrW) return true;
+    if (expW === 'ones' && POSSESSIVES.indexOf(usrW) !== -1) return true;
+    return false;
+  }
+
+  function evaluateSpokenCandidate(expectedText, spokenText, kind) {
+    var expWords = expandTextToWords(normalizeForSpeech(expectedText));
+    var usrWords = expandTextToWords(normalizeForSpeech(spokenText));
+    var n = expWords.length;
+    var m = usrWords.length;
+    if (!n) return { pass: false, accuracy: 0, hitCount: 0, totalWords: 0, tokens: [] };
+
+    var dp = new Array(n + 1);
+    for (var i = 0; i <= n; i++) dp[i] = new Uint16Array(m + 1);
+    for (var r = 1; r <= n; r++) {
+      for (var c = 1; c <= m; c++) {
+        if (speechWordEqual(expWords[r - 1], usrWords[c - 1])) {
+          dp[r][c] = dp[r - 1][c - 1] + 1;
+        } else {
+          dp[r][c] = dp[r - 1][c] >= dp[r][c - 1] ? dp[r - 1][c] : dp[r][c - 1];
+        }
+      }
+    }
+    var matched = new Array(n).fill(false);
+    var ri = n;
+    var ci = m;
+    while (ri > 0 && ci > 0) {
+      if (speechWordEqual(expWords[ri - 1], usrWords[ci - 1]) && dp[ri][ci] === dp[ri - 1][ci - 1] + 1) {
+        matched[ri - 1] = true;
+        ri--;
+        ci--;
+      } else if (dp[ri - 1][ci] >= dp[ri][ci - 1]) {
+        ri--;
+      } else {
+        ci--;
+      }
+    }
+    var hitCount = 0;
+    var tokens = [];
+    for (var k = 0; k < n; k++) {
+      if (matched[k]) hitCount++;
+      tokens.push({ word: expWords[k] === 'ones' ? "one's" : expWords[k], hit: matched[k] });
+    }
+    var accuracy = Math.round((hitCount / n) * 100);
+    var pass = (kind === 'word')
+      ? (n === 1 ? hitCount === 1 : (hitCount === n || (n >= 4 && accuracy >= 75)))
+      : (accuracy >= 80);
+    return {
+      pass: pass,
+      accuracy: accuracy,
+      hitCount: hitCount,
+      totalWords: n,
+      tokens: tokens,
+      heard: String(spokenText || '').trim()
+    };
+  }
+
+  function evaluateSpokenBest(expectedText, alternatives, kind) {
+    var list = (alternatives || []).filter(function (s) { return s && String(s).trim(); });
+    if (!list.length) return { pass: false, accuracy: 0, hitCount: 0, totalWords: expandTextToWords(normalizeForSpeech(expectedText)).length, tokens: [], heard: '' };
+    var best = null;
+    list.forEach(function (cand) {
+      var res = evaluateSpokenCandidate(expectedText, cand, kind);
+      if (!best || (res.pass && !best.pass) || (res.pass === best.pass && res.hitCount > best.hitCount)) {
+        best = res;
+      }
+    });
+    return best;
+  }
+
+  function startSpeechCheck(checkKey, targetText, kind, onUpdate) {
+    if (activeRecKey === checkKey && activeRec) {
+      stopSpeechCheck();
+      return;
+    }
+    stopAudio();
+    stopSpeechCheck();
+
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) {
+      onUpdate({
+        state: 'unsupported',
+        message: '⚠️ 此瀏覽器不支援語音檢測，請改用 Google Chrome（Android）或 Safari（iPhone）開啟。'
+      });
+      return;
+    }
+
+    var rec = new SR();
+    rec.lang = 'en-US';
+    rec.interimResults = true;
+    rec.maxAlternatives = 3;
+    rec.continuous = false;
+
+    activeRec = rec;
+    activeRecKey = checkKey;
+    var settled = false;
+    var lastInterim = [];
+
+    function finish(payload) {
+      if (settled) return;
+      settled = true;
+      if (activeRecTimer) {
+        window.clearTimeout(activeRecTimer);
+        activeRecTimer = null;
+      }
+      if (activeRec === rec) {
+        activeRec = null;
+        activeRecKey = '';
+        activeRecCancelCb = null;
+      }
+      onUpdate(payload);
+    }
+
+    activeRecCancelCb = function () {
+      if (!settled) {
+        settled = true;
+        onUpdate({ state: 'cancelled' });
+      }
+    };
+
+    onUpdate({
+      state: 'listening',
+      heard: '',
+      message: kind === 'word' ? '🎤 請唸出這個字詞…（再點一次可停止）' : '🎤 請唸出整句例句…（再點一次可停止）'
+    });
+
+    rec.onresult = function (ev) {
+      if (settled) return;
+      var finals = [];
+      var interims = [];
+      for (var i = 0; i < ev.results.length; i++) {
+        var r = ev.results[i];
+        if (r.isFinal) {
+          for (var j = 0; j < r.length; j++) {
+            finals[j] = ((finals[j] || '') + ' ' + r[j].transcript).trim();
+          }
+        } else {
+          for (var j2 = 0; j2 < r.length; j2++) {
+            interims[j2] = ((interims[j2] || '') + ' ' + r[j2].transcript).trim();
+          }
+        }
+      }
+      if (interims.length) {
+        lastInterim = interims;
+        onUpdate({
+          state: 'listening',
+          heard: interims[0],
+          message: '🎤 正在聆聽：' + interims[0]
+        });
+      }
+      if (finals.length) {
+        var evRes = evaluateSpokenBest(targetText, finals, kind);
+        finish({
+          state: evRes.pass ? 'pass' : 'retry',
+          heard: evRes.heard,
+          accuracy: evRes.accuracy,
+          hitCount: evRes.hitCount,
+          totalWords: evRes.totalWords,
+          tokens: evRes.tokens
+        });
+        try { rec.stop(); } catch (e) {}
+      }
+    };
+
+    rec.onerror = function (ev) {
+      var code = ev && ev.error ? ev.error : '';
+      var msg = '⚠️ 語音辨識未成功，請再試一次。';
+      if (code === 'not-allowed' || code === 'service-not-allowed') {
+        msg = '⚠️ 請先允許瀏覽器使用麥克風權限，再點一次 🎤。';
+      } else if (code === 'no-speech') {
+        msg = '🔇 沒有聽到聲音，請靠近麥克風再唸一次。';
+      } else if (code === 'network') {
+        msg = '⚠️ 語音檢測需要網路連線，請確認連線後再試。';
+      }
+      finish({ state: 'error', message: msg });
+    };
+
+    rec.onend = function () {
+      if (settled) return;
+      if (lastInterim.length) {
+        var evRes = evaluateSpokenBest(targetText, lastInterim, kind);
+        finish({
+          state: evRes.pass ? 'pass' : 'retry',
+          heard: evRes.heard,
+          accuracy: evRes.accuracy,
+          hitCount: evRes.hitCount,
+          totalWords: evRes.totalWords,
+          tokens: evRes.tokens
+        });
+      } else {
+        finish({ state: 'error', message: '🔇 沒有收到聲音，請再點 🎤 靠近麥克風唸一次。' });
+      }
+    };
+
+    activeRecTimer = window.setTimeout(function () {
+      if (!settled) {
+        try { rec.stop(); } catch (e) {}
+      }
+    }, kind === 'word' ? 6500 : 11000);
+
+    try {
+      rec.start();
+    } catch (e) {
+      finish({ state: 'error', message: '⚠️ 無法啟動麥克風，請確認瀏覽器權限或重新整理後再試。' });
+    }
   }
 
   // === Step 4 Full-Sentence Dictation Smart Diff Engine ===
@@ -464,6 +740,7 @@
   }
 
   function cleanupAll() {
+    stopSpeechCheck();
     stopAudio();
   }
 
@@ -544,6 +821,45 @@
         var vHideZh = false;
         var vAutoPlaying = false;
         var vActiveId = '';
+        var vSpeechResults = {};
+        var RATES = [1.0, 0.85, 0.75];
+
+        function rateShortLabel(r) {
+          return r === 1.0 ? '1.0x' : (r + 'x');
+        }
+
+        function syncRateUI() {
+          if (audioEl) applyPlaybackRate(audioEl, rate);
+          view.body.querySelectorAll('.kmzLRatePill').forEach(function (btn) {
+            btn.textContent = rateShortLabel(rate);
+            btn.classList.toggle('isSlow', rate < 1.0);
+          });
+          view.body.querySelectorAll('.kmzLInlineSpeedBtn').forEach(function (btn) {
+            btn.classList.toggle('isActive', Number(btn.dataset.rate) === rate);
+          });
+        }
+
+        function cycleRate() {
+          var idxR = RATES.indexOf(rate);
+          rate = RATES[(idxR + 1) % RATES.length];
+          syncRateUI();
+        }
+
+        function buildInlineSpeedControl() {
+          var grp = el('div', 'kmzLInlineSpeed');
+          grp.appendChild(el('span', 'kmzLSpeedLabel', '語速'));
+          [0.75, 0.85, 1.0].forEach(function (r) {
+            var spBtn = el('button', 'kmzLSpeedBtn kmzLInlineSpeedBtn' + (rate === r ? ' isActive' : ''), r === 1.0 ? '1.0x' : (r + 'x'));
+            spBtn.type = 'button';
+            spBtn.dataset.rate = String(r);
+            spBtn.addEventListener('click', function () {
+              rate = r;
+              syncRateUI();
+            });
+            grp.appendChild(spBtn);
+          });
+          return grp;
+        }
 
         // Batch-5 state helper per step (1..4)
         function makeStepNav(initialIdx) {
@@ -691,6 +1007,7 @@
             var sb = el('button', 'kmzLStepBtn' + (activeStep === sm.n ? ' isActive' : '') + (sm.done ? ' isDone' : ''), (sm.done ? '✓ ' : '') + sm.title);
             sb.type = 'button';
             sb.addEventListener('click', function () {
+              stopSpeechCheck();
               stopAudio();
               vAutoPlaying = false;
               activeStep = sm.n;
@@ -699,20 +1016,6 @@
             stepBar.appendChild(sb);
           });
           topRow.appendChild(stepBar);
-
-          var speedGroup = el('div', 'kmzLSpeedGroup');
-          speedGroup.appendChild(el('span', 'kmzLSpeedLabel', '語速'));
-          [0.75, 0.85, 1.0].forEach(function (r) {
-            var spBtn = el('button', 'kmzLSpeedBtn' + (rate === r ? ' isActive' : ''), r === 1.0 ? '1.0x 原速' : (r + 'x'));
-            spBtn.type = 'button';
-            spBtn.addEventListener('click', function () {
-              rate = r;
-              if (audioEl) audioEl.playbackRate = rate;
-              renderAll();
-            });
-            speedGroup.appendChild(spBtn);
-          });
-          topRow.appendChild(speedGroup);
           shell.appendChild(topRow);
 
           var content = el('div', 'kmzLCard');
@@ -787,29 +1090,32 @@
               return;
             }
             if (!filtered.length) return;
+            stopSpeechCheck();
             stopAudio();
             vAutoPlaying = true;
-            var myTok = seqToken;
-            var i = 0;
-            function nextV() {
-              if (!vAutoPlaying || myTok !== seqToken || i >= filtered.length) {
+            var seq = [];
+            filtered.forEach(function (curV) {
+              seq.push({ vid: curV.id, audio: curV.audioW || '', fallbackText: curV.w, pauseAfter: 320 });
+              seq.push({ vid: curV.id, audio: curV.audioEx || '', fallbackText: curV.ex, pauseAfter: 580 });
+            });
+            autoBtn.textContent = '⏹ 停止輪播';
+            playSequence(seq, {
+              getRate: function () { return rate; },
+              onItemStart: function (i, item) {
+                vActiveId = item.vid;
+                box.querySelectorAll('.kmzLVCard').forEach(function (n) {
+                  n.classList.toggle('isSpeaking', n.dataset.vid === item.vid);
+                });
+              },
+              onDone: function () {
                 vAutoPlaying = false;
                 vActiveId = '';
-                renderAll();
-                return;
+                box.querySelectorAll('.kmzLVCard').forEach(function (n) {
+                  n.classList.remove('isSpeaking');
+                });
+                autoBtn.textContent = '▶ 輪播聽這 ' + filtered.length + ' 個字音';
               }
-              var curV = filtered[i++];
-              vActiveId = curV.id;
-              box.querySelectorAll('.kmzLVCard').forEach(function (n) {
-                n.classList.toggle('isSpeaking', n.dataset.vid === curV.id);
-              });
-              speakTTS(curV.w + '. ' + curV.ex, rate, function () {
-                if (!vAutoPlaying || myTok !== seqToken) return;
-                seqTimers.push(window.setTimeout(nextV, 550));
-              });
-            }
-            autoBtn.textContent = '⏹ 停止輪播';
-            nextV();
+            });
           });
 
           var hideBtn = el('button', 'kmzLSpeedBtn' + (vHideZh ? ' isActive' : ''), vHideZh ? '👁️ 顯示中文解釋' : '🙈 遮住中文自我測驗');
@@ -818,7 +1124,7 @@
             vHideZh = !vHideZh;
             renderAll();
           });
-          cRow.append(autoBtn, hideBtn);
+          cRow.append(autoBtn, buildInlineSpeedControl(), hideBtn);
           bar.append(fRow, cRow);
           box.appendChild(bar);
 
@@ -827,12 +1133,56 @@
             return;
           }
 
+          function renderSpeechFeedback(holder, kind, res) {
+            holder.replaceChildren();
+            if (!res || res.state === 'cancelled') {
+              holder.className = 'kmzLSpkBox isEmpty';
+              return;
+            }
+            if (res.state === 'listening') {
+              holder.className = 'kmzLSpkBox isListening';
+              holder.appendChild(el('div', 'kmzLSpkMsg', res.message || '🎤 正在聆聽…'));
+              return;
+            }
+            if (res.state === 'unsupported' || res.state === 'error') {
+              holder.className = 'kmzLSpkBox isWarn';
+              holder.appendChild(el('div', 'kmzLSpkMsg', res.message || '⚠️ 無法完成辨識，請再試一次。'));
+              return;
+            }
+            var isPass = res.state === 'pass';
+            holder.className = 'kmzLSpkBox ' + (isPass ? 'isPass' : 'isRetry');
+            if (kind === 'word') {
+              var msgW = isPass
+                ? ('✅ 唸對了！（系統聽到：' + (res.heard || '✓') + '）')
+                : ('🔁 再試一次（系統聽到：' + (res.heard || '未聽清楚') + '）— 點旁邊 🔊 再聽一次');
+              holder.appendChild(el('div', 'kmzLSpkMsg', msgW));
+            } else {
+              var msgE = isPass
+                ? ('✅ 唸得很順！命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%）')
+                : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%）— 紅字部分可點 🔊 重聽再唸');
+              holder.appendChild(el('div', 'kmzLSpkMsg', msgE));
+              if (res.tokens && res.tokens.length) {
+                var wordsWrap = el('div', 'kmzLSpkWords');
+                res.tokens.forEach(function (tk) {
+                  wordsWrap.appendChild(el('span', tk.hit ? 'kmzLSpkHit' : 'kmzLSpkMiss', tk.word));
+                });
+                holder.appendChild(wordsWrap);
+              }
+            }
+          }
+
           var grid = el('div', 'kmzLVGrid');
           filtered.forEach(function (it, idx) {
             var isStar = starred.indexOf(it.w) !== -1;
+            var wKey = it.id + ':w';
+            var exKey = it.id + ':ex';
+            var wPassed = !!(prog.vocab.spoken && prog.vocab.spoken[wKey]);
+            var exPassed = !!(prog.vocab.spoken && prog.vocab.spoken[exKey]);
+
             var card = el('div', 'kmzLVCard' + (it.type === 'phrase' ? ' isPhrase' : '') + (vActiveId === it.id ? ' isSpeaking' : ''));
             card.dataset.vid = it.id;
 
+            // --- Word row: word + pos on left; 🔊 + 🎤 + 1.0x + ☆ right next to it ---
             var top = el('div', 'kmzLVTop');
             var titleWrap = el('div', 'kmzLVWordRow');
             titleWrap.appendChild(el('span', 'kmzLVNum', String(idx + 1)));
@@ -840,8 +1190,34 @@
             titleWrap.appendChild(el('span', 'kmzLVPos', it.pos));
             if (it.type === 'phrase') titleWrap.appendChild(el('span', 'kmzLVPhrTag', '片語'));
 
-            var starBtn = el('button', 'kmzLVStarBtn' + (isStar ? ' isOn' : ''), isStar ? '★ 不熟' : '☆ 標記');
+            var wordActs = el('div', 'kmzLVActs');
+            var spW = el('button', 'kmzLIconBtn', '🔊');
+            spW.type = 'button';
+            spW.title = '播放單字／片語發音';
+            spW.setAttribute('aria-label', '播放 ' + it.w);
+            spW.addEventListener('click', function () {
+              vAutoPlaying = false;
+              spW.classList.add('isPlaying');
+              playClip(it.audioW || '', {
+                rate: rate,
+                fallbackText: it.w,
+                onEnd: function () { spW.classList.remove('isPlaying'); }
+              });
+            });
+
+            var micW = el('button', 'kmzLIconBtn kmzLMicBtn' + (wPassed ? ' isPassed' : '') + (activeRecKey === wKey ? ' isRecording' : ''), activeRecKey === wKey ? '⏹' : (wPassed ? '🎤✓' : '🎤'));
+            micW.type = 'button';
+            micW.title = '唸出這個字詞，即時檢測發音';
+            micW.setAttribute('aria-label', '口說檢測 ' + it.w);
+
+            var rateW = el('button', 'kmzLRatePill' + (rate < 1.0 ? ' isSlow' : ''), rateShortLabel(rate));
+            rateW.type = 'button';
+            rateW.title = '切換播放語速（1.0x / 0.85x / 0.75x）';
+            rateW.addEventListener('click', cycleRate);
+
+            var starBtn = el('button', 'kmzLVStarBtn' + (isStar ? ' isOn' : ''), isStar ? '★' : '☆');
             starBtn.type = 'button';
+            starBtn.title = isStar ? '取消不熟標記' : '標記為不熟字詞';
             starBtn.addEventListener('click', function () {
               var posIdx = prog.vocab.starred.indexOf(it.w);
               if (posIdx === -1) prog.vocab.starred.push(it.w);
@@ -849,8 +1225,30 @@
               saveUnitProg(unit.id, prog, false);
               renderAll();
             });
-            top.append(titleWrap, starBtn);
+            wordActs.append(spW, micW, rateW, starBtn);
+            top.append(titleWrap, wordActs);
             card.appendChild(top);
+
+            var wFbBox = el('div', 'kmzLSpkBox isEmpty');
+            if (vSpeechResults[wKey]) renderSpeechFeedback(wFbBox, 'word', vSpeechResults[wKey]);
+            card.appendChild(wFbBox);
+
+            micW.addEventListener('click', function () {
+              vAutoPlaying = false;
+              startSpeechCheck(wKey, it.w, 'word', function (res) {
+                vSpeechResults[wKey] = res;
+                var isRecNow = res.state === 'listening';
+                if (res.state === 'pass') {
+                  prog.vocab.spoken[wKey] = true;
+                  saveUnitProg(unit.id, prog, false);
+                }
+                var passedNow = !!prog.vocab.spoken[wKey];
+                micW.classList.toggle('isRecording', isRecNow);
+                micW.classList.toggle('isPassed', passedNow && !isRecNow);
+                micW.textContent = isRecNow ? '⏹' : (passedNow ? '🎤✓' : '🎤');
+                renderSpeechFeedback(wFbBox, 'word', res);
+              });
+            });
 
             var zhEl = el('div', 'kmzLVZh' + (vHideZh ? ' isMasked' : ''), vHideZh ? '（點此偷看中文解釋）' : it.zh);
             if (vHideZh) {
@@ -862,28 +1260,65 @@
             card.appendChild(zhEl);
 
             if (it.colloc) card.appendChild(el('div', 'kmzLVColloc', '🔗 搭配：' + it.colloc));
-            var exBox = el('div', 'kmzLVEx');
-            exBox.appendChild(el('div', 'kmzLVExEn', it.ex));
-            if (!vHideZh && it.exZh) exBox.appendChild(el('div', 'kmzLVExZh', it.exZh));
-            card.appendChild(exBox);
 
-            var act = el('div', 'kmzLBtnRow');
-            var spW = el('button', 'kmzLSpeedBtn', '🔊 聽字詞');
-            spW.type = 'button';
-            spW.addEventListener('click', function () {
-              vAutoPlaying = false;
-              stopAudio();
-              speakTTS(it.w, rate);
-            });
-            var spE = el('button', 'kmzLSpeedBtn', '🔊 聽例句');
+            // --- Example sentence box: sentence on left; 🔊 + 🎤 + 1.0x right beside it ---
+            var exBox = el('div', 'kmzLVEx');
+            var exRow = el('div', 'kmzLVExRow');
+            var exText = el('div', 'kmzLVExText');
+            exText.appendChild(el('div', 'kmzLVExEn', it.ex));
+            if (!vHideZh && it.exZh) exText.appendChild(el('div', 'kmzLVExZh', it.exZh));
+
+            var exActs = el('div', 'kmzLVExActs');
+            var spE = el('button', 'kmzLIconBtn', '🔊');
             spE.type = 'button';
+            spE.title = '播放例句音檔';
+            spE.setAttribute('aria-label', '播放例句');
             spE.addEventListener('click', function () {
               vAutoPlaying = false;
-              stopAudio();
-              speakTTS(it.ex, rate);
+              spE.classList.add('isPlaying');
+              playClip(it.audioEx || '', {
+                rate: rate,
+                fallbackText: it.ex,
+                onEnd: function () { spE.classList.remove('isPlaying'); }
+              });
             });
-            act.append(spW, spE);
-            card.appendChild(act);
+
+            var micE = el('button', 'kmzLIconBtn kmzLMicBtn' + (exPassed ? ' isPassed' : '') + (activeRecKey === exKey ? ' isRecording' : ''), activeRecKey === exKey ? '⏹' : (exPassed ? '🎤✓' : '🎤'));
+            micE.type = 'button';
+            micE.title = '跟著唸整句例句，即時逐字檢測';
+            micE.setAttribute('aria-label', '口說檢測例句');
+
+            var rateE = el('button', 'kmzLRatePill' + (rate < 1.0 ? ' isSlow' : ''), rateShortLabel(rate));
+            rateE.type = 'button';
+            rateE.title = '切換播放語速（1.0x / 0.85x / 0.75x）';
+            rateE.addEventListener('click', cycleRate);
+
+            exActs.append(spE, micE, rateE);
+            exRow.append(exText, exActs);
+            exBox.appendChild(exRow);
+
+            var exFbBox = el('div', 'kmzLSpkBox isEmpty');
+            if (vSpeechResults[exKey]) renderSpeechFeedback(exFbBox, 'sentence', vSpeechResults[exKey]);
+            exBox.appendChild(exFbBox);
+
+            micE.addEventListener('click', function () {
+              vAutoPlaying = false;
+              startSpeechCheck(exKey, it.ex, 'sentence', function (res) {
+                vSpeechResults[exKey] = res;
+                var isRecNow = res.state === 'listening';
+                if (res.state === 'pass') {
+                  prog.vocab.spoken[exKey] = true;
+                  saveUnitProg(unit.id, prog, false);
+                }
+                var passedNow = !!prog.vocab.spoken[exKey];
+                micE.classList.toggle('isRecording', isRecNow);
+                micE.classList.toggle('isPassed', passedNow && !isRecNow);
+                micE.textContent = isRecNow ? '⏹' : (passedNow ? '🎤✓' : '🎤');
+                renderSpeechFeedback(exFbBox, 'sentence', res);
+              });
+            });
+
+            card.appendChild(exBox);
             grid.appendChild(card);
           });
           box.appendChild(grid);
@@ -933,12 +1368,7 @@
             playBtn.classList.add('isPlaying');
             playClip(cur.audio, { rate: rate, fallbackText: cur.text, onEnd: function () { playBtn.classList.remove('isPlaying'); } });
           });
-          var slowBtn = el('button', 'kmzG1NavBtn', '🐢 慢速 0.85x');
-          slowBtn.type = 'button';
-          slowBtn.addEventListener('click', function () {
-            playClip(cur.audio, { rate: 0.85, fallbackText: cur.text });
-          });
-          audioBar.append(playBtn, slowBtn);
+          audioBar.append(playBtn, buildInlineSpeedControl());
           box.appendChild(audioBar);
 
           var sentWrap = el('div', 'kmzLDictSent');
@@ -1213,17 +1643,7 @@
             playBtn.classList.add('isPlaying');
             playClip(cur.audio, { rate: rate, fallbackText: cur.sentence, onEnd: function () { playBtn.classList.remove('isPlaying'); } });
           });
-          var slowBtn = el('button', 'kmzG1NavBtn', '🐢 慢速 0.85x');
-          slowBtn.type = 'button';
-          slowBtn.addEventListener('click', function () {
-            s2Played = true;
-            box.querySelectorAll('.kmzLOptBtn').forEach(function (btnEl) {
-              btnEl.disabled = false;
-              btnEl.classList.remove('isLockedOpt');
-            });
-            playClip(cur.audio, { rate: 0.85, fallbackText: cur.sentence });
-          });
-          audioBar.append(playBtn, slowBtn, el('span', 'kmzLHideHint', s2Picked
+          audioBar.append(playBtn, buildInlineSpeedControl(), el('span', 'kmzLHideHint', s2Picked
             ? ('核心字詞：' + cur.targetWord)
             : (locked ? '👆 請先按播放音檔，聽完整句才能作答！' : '🎧 專心聽整句語氣與關鍵字，選出答案')));
           box.appendChild(audioBar);
@@ -1382,7 +1802,7 @@
             }
           }
 
-          hero.append(playAllBtn, stemBtn, liveTag);
+          hero.append(playAllBtn, stemBtn, buildInlineSpeedControl(), liveTag);
           box.appendChild(hero);
 
           if (s3Picked) {
@@ -1515,24 +1935,8 @@
             playBtn.classList.add('isPlaying');
             playClip(cur.audio, { rate: rate, fallbackText: cur.text, onEnd: function () { playBtn.classList.remove('isPlaying'); } });
           });
-          var slow85 = el('button', 'kmzG1NavBtn', '🐢 0.85x');
-          slow85.type = 'button';
-          slow85.addEventListener('click', function () {
-            s4Replays++;
-            var rc = box.querySelector('.kmzLReplayCnt');
-            if (rc) rc.textContent = '已聽 ' + s4Replays + ' 次｜可依自己節奏反覆重聽！';
-            playClip(cur.audio, { rate: 0.85, fallbackText: cur.text });
-          });
-          var slow75 = el('button', 'kmzG1NavBtn', '🐌 0.75x 超慢');
-          slow75.type = 'button';
-          slow75.addEventListener('click', function () {
-            s4Replays++;
-            var rc = box.querySelector('.kmzLReplayCnt');
-            if (rc) rc.textContent = '已聽 ' + s4Replays + ' 次｜可依自己節奏反覆重聽！';
-            playClip(cur.audio, { rate: 0.75, fallbackText: cur.text });
-          });
           var repSpan = el('span', 'kmzLLiveTag kmzLReplayCnt', '已聽 ' + s4Replays + ' 次｜可依自己節奏反覆重聽！');
-          audioBar.append(playBtn, slow85, slow75, repSpan);
+          audioBar.append(playBtn, buildInlineSpeedControl(), repSpan);
           box.appendChild(audioBar);
 
           // Input area
@@ -1765,20 +2169,45 @@
     '.kmzLVCard{padding:12px 14px;border-radius:12px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);display:grid;gap:6px}',
     '.kmzLVCard.isPhrase{border-color:rgba(167,139,250,.5);background:linear-gradient(135deg,rgba(30,27,75,.72),rgba(26,39,64,.9))}',
     '.kmzLVCard.isSpeaking{border-color:#fbbf24!important;box-shadow:0 0 0 2px rgba(251,191,36,.35)}',
-    '.kmzLVTop{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}',
-    '.kmzLVWordRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}',
+    '.kmzLVTop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}',
+    '.kmzLVWordRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;flex:1 1 auto}',
+    '.kmzLVActs{display:flex;align-items:center;gap:5px;flex:0 0 auto}',
+    '.kmzLInlineSpeed{display:inline-flex;align-items:center;gap:5px;padding:3px 7px;border-radius:9px;background:rgba(15,23,42,.55);border:1px solid rgba(148,163,184,.28)}',
+    '.kmzLIconBtn{min-width:34px;min-height:32px;padding:3px 8px;border-radius:8px;border:1px solid rgba(125,211,252,.42);background:rgba(15,23,42,.78);color:#e0f2fe;font:inherit;font-size:14px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:all .14s}',
+    '.kmzLIconBtn:hover{border-color:#7dd3fc;background:rgba(56,189,248,.22)}',
+    '.kmzLIconBtn.isPlaying{border-color:#fbbf24;box-shadow:0 0 0 2px rgba(251,191,36,.35)}',
+    '.kmzLMicBtn{border-color:rgba(196,181,253,.45);color:#ede9fe}',
+    '.kmzLMicBtn:hover{border-color:#c4b5fd;background:rgba(139,92,246,.22)}',
+    '.kmzLMicBtn.isRecording{border-color:#fb7185!important;background:rgba(244,63,94,.28)!important;color:#ffe4e6!important;box-shadow:0 0 0 2px rgba(244,63,94,.4)}',
+    '.kmzLMicBtn.isPassed{border-color:#4ade80!important;background:rgba(34,197,94,.22)!important;color:#bbf7d0!important}',
+    '.kmzLRatePill{min-height:32px;padding:3px 8px;border-radius:8px;border:1px solid rgba(148,163,184,.38);background:rgba(15,23,42,.72);color:#cbd5e1;font:inherit;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap}',
+    '.kmzLRatePill:hover{border-color:#7dd3fc;color:#f0f9ff}',
+    '.kmzLRatePill.isSlow{border-color:#fbbf24;background:rgba(245,158,11,.2);color:#fde68a}',
     '.kmzLVNum{font-size:11.5px;font-weight:900;color:#94a3b8;padding:1px 6px;border-radius:6px;background:rgba(15,23,42,.6)}',
     '.kmzLVWord{font-size:18px;font-weight:900;color:#7dd3fc}',
     '.kmzLVPos{font-size:12px;font-weight:800;color:#94a3b8}',
     '.kmzLVPhrTag{font-size:11.5px;font-weight:900;padding:2px 7px;border-radius:999px;background:rgba(139,92,246,.28);border:1px solid rgba(196,181,253,.5);color:#ede9fe}',
-    '.kmzLVStarBtn{flex:0 0 auto;min-height:30px;padding:3px 9px;border-radius:999px;border:1px solid rgba(148,163,184,.4);background:rgba(15,23,42,.65);color:#cbd5e1;font:inherit;font-size:12px;font-weight:800;cursor:pointer}',
+    '.kmzLVStarBtn{flex:0 0 auto;min-width:32px;min-height:32px;padding:3px 8px;border-radius:8px;border:1px solid rgba(148,163,184,.4);background:rgba(15,23,42,.65);color:#cbd5e1;font:inherit;font-size:14px;font-weight:800;cursor:pointer}',
     '.kmzLVStarBtn.isOn{border-color:#fbbf24;background:rgba(245,158,11,.22);color:#fde68a}',
     '.kmzLVZh{font-size:15.5px;font-weight:800;color:#f8fafc}',
     '.kmzLVZh.isMasked{color:#fde68a;font-size:13.5px;cursor:pointer;text-decoration:underline dotted}',
     '.kmzLVColloc{font-size:13px;font-weight:700;color:#c4b5fd}',
-    '.kmzLVEx{padding:8px 10px;border-radius:8px;background:rgba(15,23,42,.6);display:grid;gap:2px}',
-    '.kmzLVExEn{font-size:14px;font-weight:700;color:#e2e8f0;line-height:1.45}',
+    '.kmzLVEx{padding:9px 10px;border-radius:8px;background:rgba(15,23,42,.62);display:grid;gap:6px}',
+    '.kmzLVExRow{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}',
+    '.kmzLVExText{display:grid;gap:2px;min-width:0;flex:1 1 auto}',
+    '.kmzLVExActs{display:flex;align-items:center;gap:5px;flex:0 0 auto;flex-wrap:wrap;justify-content:flex-end}',
+    '.kmzLVExEn{font-size:14px;font-weight:700;color:#e2e8f0;line-height:1.48}',
     '.kmzLVExZh{font-size:13px;color:#94a3b8;line-height:1.45}',
+    '.kmzLSpkBox{padding:7px 10px;border-radius:8px;font-size:13px;font-weight:700;line-height:1.45;display:grid;gap:5px}',
+    '.kmzLSpkBox.isEmpty{display:none}',
+    '.kmzLSpkBox.isListening{background:rgba(244,63,94,.16);border:1px solid rgba(251,113,133,.5);color:#ffe4e6}',
+    '.kmzLSpkBox.isPass{background:rgba(20,83,45,.36);border:1px solid rgba(74,222,128,.55);color:#bbf7d0}',
+    '.kmzLSpkBox.isRetry{background:rgba(136,19,55,.28);border:1px solid rgba(251,113,133,.55);color:#fecdd3}',
+    '.kmzLSpkBox.isWarn{background:rgba(120,53,15,.32);border:1px solid rgba(251,191,36,.5);color:#fde68a}',
+    '.kmzLSpkMsg{margin:0}',
+    '.kmzLSpkWords{display:flex;flex-wrap:wrap;gap:4px}',
+    '.kmzLSpkHit{padding:1px 6px;border-radius:5px;background:rgba(34,197,94,.22);color:#bbf7d0;font-weight:800}',
+    '.kmzLSpkMiss{padding:1px 6px;border-radius:5px;background:rgba(244,63,94,.26);color:#fecdd3;text-decoration:underline wavy rgba(251,113,133,.9);font-weight:800}',
     '.kmzLFullInput{width:100%;padding:14px;border-radius:12px;border:2px solid #7dd3fc;background:#0b1220;color:#f8fafc;font:inherit;font-size:17.5px;font-weight:700;line-height:1.6;resize:vertical}',
     '.kmzLFullInput:disabled{opacity:.65}',
     '.kmzLClueFlow{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,.75);border:1px solid rgba(148,163,184,.25)}',

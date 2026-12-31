@@ -36,8 +36,20 @@ async def synth_one(text: str, voice_key: str, out_path: Path, rate: str = RATE_
     await comm.save(str(out_path))
 
 
+def clean_tts_text(text: str) -> str:
+    return " ".join(str(text or "").replace("...", " ").replace("…", " ").split())
+
+
 def collect_jobs(unit_data: dict):
     jobs = []
+
+    # Step 0: 50 vocab words/phrases + 50 example sentences (100)
+    for idx, item in enumerate(unit_data.get("vocabBank", [])):
+        v_word = "female" if idx % 2 == 0 else "male"
+        if item.get("audioW"):
+            jobs.append((clean_tts_text(item["w"]), v_word, ROOT / item["audioW"], RATE_DEFAULT))
+        if item.get("audioEx"):
+            jobs.append((clean_tts_text(item["ex"]), v_word, ROOT / item["audioEx"], RATE_DEFAULT))
 
     # Step 1: Drag-and-drop cloze (20)
     for item in unit_data.get("step1_cloze", []):

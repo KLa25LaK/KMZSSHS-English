@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-learning-system-v71-g1-roster";
+const CACHE_NAME = "english-learning-system-v72-inline-mic-oppo";
 const BASE = self.location.pathname.replace(/\/sw\.js$/, "").replace(/\/$/, "") || "";
 const STATIC_ASSETS = [`${BASE}/manifest.webmanifest`, `${BASE}/icon.svg`];
 
@@ -25,8 +25,13 @@ self.addEventListener("fetch", (event) => {
   }
 
   const url = new URL(event.request.url);
-  // Never intercept cross-origin API calls (e.g. Google Apps Script) or Cloudflare Pages Functions (/api/)
-  if (url.origin !== self.location.origin || url.pathname.startsWith("/api/")) {
+  // Never intercept cross-origin API calls, Cloudflare Pages Functions (/api/), or audio files (avoids Android/OPPO Range 206 stalls)
+  if (
+    url.origin !== self.location.origin ||
+    url.pathname.startsWith("/api/") ||
+    url.pathname.endsWith(".mp3") ||
+    url.pathname.endsWith(".wav")
+  ) {
     return;
   }
 
