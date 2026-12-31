@@ -348,23 +348,105 @@
     next();
   }
 
-  // === Free Instant Pronunciation Checker (Web Speech API, $0) ===
+  // === Free Instant Pronunciation Checker (Web Speech API, $0, with Homophone/Phonetic Tolerance & Pause Wait) ===
   var activeRec = null;
   var activeRecKey = '';
   var activeRecTimer = null;
+  var activeRecSilenceTimer = null;
   var activeRecCancelCb = null;
+  var activeRecFinishNowCb = null;
   var POSSESSIVES = ['my', 'your', 'his', 'her', 'its', 'our', 'their', 'ones', 'one'];
 
-  function stopSpeechCheck() {
+  var HOMOPHONE_GROUPS = [
+    ['plays', 'place', 'blaze'],
+    ['phrase', 'frays', 'praise', 'phase', 'fraise'],
+    ['phrases', 'places', 'praises', 'phases'],
+    ['flour', 'flower'],
+    ['author', 'arthur'],
+    ['authors', 'arthurs'],
+    ['scene', 'seen'],
+    ['plain', 'plane'],
+    ['fare', 'fair'],
+    ['pour', 'poor', 'pore'],
+    ['peace', 'piece'],
+    ['pair', 'pear'],
+    ['bare', 'bear'],
+    ['barely', 'barley'],
+    ['wear', 'where', 'ware'],
+    ['wears', 'wheres', 'wares'],
+    ['hear', 'here'],
+    ['right', 'write', 'rite'],
+    ['know', 'no'],
+    ['knew', 'new'],
+    ['to', 'too', 'two'],
+    ['for', 'four', 'fore'],
+    ['their', 'there'],
+    ['by', 'buy', 'bye'],
+    ['one', 'won'],
+    ['whole', 'hole'],
+    ['meat', 'meet'],
+    ['sweet', 'suite', 'suit'],
+    ['wood', 'would'],
+    ['wait', 'weight'],
+    ['week', 'weak'],
+    ['see', 'sea'],
+    ['read', 'red'],
+    ['led', 'lead'],
+    ['rode', 'road'],
+    ['role', 'roll'],
+    ['soul', 'sole'],
+    ['tale', 'tail'],
+    ['break', 'brake'],
+    ['stake', 'steak'],
+    ['grate', 'great'],
+    ['oyster', 'hoister'],
+    ['oysters', 'hoisters'],
+    ['sword', 'soared', 'sort'],
+    ['swords', 'soards', 'sorts'],
+    ['pearl', 'purl', 'earl'],
+    ['peck', 'pack', 'pick'],
+    ['tongue', 'ton'],
+    ['tongues', 'tons'],
+    ['griddle', 'riddle', 'girdle'],
+    ['soybean', 'soya'],
+    ['sauce', 'saws', 'source'],
+    ['bacon', 'bakin'],
+    ['fuel', 'few'],
+    ['echo', 'eco'],
+    ['echoes', 'ecos'],
+    ['adapt', 'adopt'],
+    ['pace', 'paste', 'pays'],
+    ['idle', 'idol'],
+    ['savor', 'saver'],
+    ['sleeve', 'sleeves'],
+    ['sausage', 'sausages']
+  ];
+  var HOMOPHONE_MAP = {};
+  HOMOPHONE_GROUPS.forEach(function (grp, gi) {
+    grp.forEach(function (w) { HOMOPHONE_MAP[w] = gi; });
+  });
+
+  function stopSpeechCheck(gradeIfSpoken) {
     if (activeRecTimer) {
       window.clearTimeout(activeRecTimer);
       activeRecTimer = null;
+    }
+    if (activeRecSilenceTimer) {
+      window.clearTimeout(activeRecSilenceTimer);
+      activeRecSilenceTimer = null;
+    }
+    if (gradeIfSpoken && activeRecFinishNowCb) {
+      var fin = activeRecFinishNowCb;
+      activeRecFinishNowCb = null;
+      try { fin(); } catch (e) {}
+      return;
     }
     var rec = activeRec;
     var cb = activeRecCancelCb;
     activeRec = null;
     activeRecKey = '';
     activeRecCancelCb = null;
+    activeRecFinishNowCb = null;
     if (rec) {
       try {
         rec.onresult = null;
@@ -382,15 +464,102 @@
     return String(str || '').replace(/\.\.\.|…/g, ' ').replace(/one['’]s/gi, 'ones');
   }
 
+  function phoneticKey(word) {
+    var w = String(word || '').toLowerCase().replace(/[^a-z]/g, '');
+    if (w.length < 3) return w;
+    w = w
+      .replace(/^kn/, 'n')
+      .replace(/^wr/, 'r')
+      .replace(/ph/g, 'f')
+      .replace(/ck/g, 'k')
+      .replace(/qu/g, 'kw')
+      .replace(/c(?=[eiy])/g, 's')
+      .replace(/c/g, 'k')
+      .replace(/z/g, 's')
+      .replace(/gh/g, '')
+      .replace(/(ee|ea|ie)/g, 'i')
+      .replace(/(ai|ay)/g, 'e')
+      .replace(/(oa|ow)/g, 'o')
+      .replace(/(oo|ou)/g, 'u')
+      .replace(/(.)\1+/g, '$1');
+    if (w.length > 3 && /e$/.test(w)) w = w.slice(0, -1);
+    return w;
+  }
+
+  function editDistance(a, b) {
+    var al = a.length;
+    var bl = b.length;
+    if (Math.abs(al - bl) > 2) return 99;
+    var prev = new Uint16Array(bl + 1);
+    var curr = new Uint16Array(bl + 1);
+    for (var j = 0; j <= bl; j++) prev[j] = j;
+    for (var i = 1; i <= al; i++) {
+      curr[0] = i;
+      for (var k = 1; k <= bl; k++) {
+        var cost = a.charAt(i - 1) === b.charAt(k - 1) ? 0 : 1;
+        var del = prev[k] + 1;
+        var ins = curr[k - 1] + 1;
+        var sub = prev[k - 1] + cost;
+        curr[k] = del < ins ? (del < sub ? del : sub) : (ins < sub ? ins : sub);
+      }
+      var tmp = prev; prev = curr; curr = tmp;
+    }
+    return prev[bl];
+  }
+
+  function stemBasic(w) {
+    if (w.length >= 5 && /es$/.test(w)) return w.slice(0, -2);
+    if (w.length >= 5 && /ed$/.test(w)) return w.slice(0, -2);
+    if (w.length >= 4 && /s$/.test(w)) return w.slice(0, -1);
+    if (w.length >= 4 && /d$/.test(w)) return w.slice(0, -1);
+    return w;
+  }
+
   function speechWordEqual(expW, usrW) {
+    if (!expW || !usrW) return false;
     if (expW === usrW) return true;
     if (expW === 'ones' && POSSESSIVES.indexOf(usrW) !== -1) return true;
+    if (HOMOPHONE_MAP[expW] !== undefined && HOMOPHONE_MAP[expW] === HOMOPHONE_MAP[usrW]) return true;
+    if (expW.length >= 4 && usrW.length >= 4 && stemBasic(expW) === stemBasic(usrW)) return true;
+    if (expW.length >= 3 && usrW.length >= 3 && phoneticKey(expW) === phoneticKey(usrW)) return true;
+    var minLen = expW.length < usrW.length ? expW.length : usrW.length;
+    if (minLen >= 5 && editDistance(expW, usrW) <= 1) return true;
+    if (minLen >= 9 && editDistance(expW, usrW) <= 2) return true;
     return false;
+  }
+
+  function mergeSplitCompounds(expWords, usrWords) {
+    var expSet = {};
+    var expPairs = {};
+    for (var e = 0; e < expWords.length; e++) {
+      expSet[expWords[e]] = true;
+      if (e + 1 < expWords.length) {
+        expPairs[expWords[e] + expWords[e + 1]] = [expWords[e], expWords[e + 1]];
+      }
+    }
+    var out = [];
+    for (var i = 0; i < usrWords.length; i++) {
+      if (expPairs[usrWords[i]]) {
+        out.push(expPairs[usrWords[i]][0], expPairs[usrWords[i]][1]);
+        continue;
+      }
+      if (i + 1 < usrWords.length) {
+        var joined = usrWords[i] + usrWords[i + 1];
+        if (expSet[joined] || (joined.length >= 5 && expWords.some(function (ew) { return speechWordEqual(ew, joined); }))) {
+          out.push(joined);
+          i++;
+          continue;
+        }
+      }
+      out.push(usrWords[i]);
+    }
+    return out;
   }
 
   function evaluateSpokenCandidate(expectedText, spokenText, kind) {
     var expWords = expandTextToWords(normalizeForSpeech(expectedText));
-    var usrWords = expandTextToWords(normalizeForSpeech(spokenText));
+    var rawUsr = expandTextToWords(normalizeForSpeech(spokenText));
+    var usrWords = mergeSplitCompounds(expWords, rawUsr);
     var n = expWords.length;
     var m = usrWords.length;
     if (!n) return { pass: false, accuracy: 0, hitCount: 0, totalWords: 0, tokens: [] };
@@ -428,8 +597,8 @@
     }
     var accuracy = Math.round((hitCount / n) * 100);
     var pass = (kind === 'word')
-      ? (n === 1 ? hitCount === 1 : (hitCount === n || (n >= 4 && accuracy >= 75)))
-      : (accuracy >= 80);
+      ? (n === 1 ? hitCount === 1 : (hitCount === n || (n >= 3 && accuracy >= 70)))
+      : (accuracy >= 75);
     return {
       pass: pass,
       accuracy: accuracy,
@@ -455,11 +624,11 @@
 
   function startSpeechCheck(checkKey, targetText, kind, onUpdate) {
     if (activeRecKey === checkKey && activeRec) {
-      stopSpeechCheck();
+      stopSpeechCheck(true);
       return;
     }
     stopAudio();
-    stopSpeechCheck();
+    stopSpeechCheck(false);
 
     var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!SR) {
@@ -473,13 +642,13 @@
     var rec = new SR();
     rec.lang = 'en-US';
     rec.interimResults = true;
-    rec.maxAlternatives = 3;
-    rec.continuous = false;
+    rec.maxAlternatives = 5;
+    rec.continuous = (kind === 'sentence');
 
     activeRec = rec;
     activeRecKey = checkKey;
     var settled = false;
-    var lastInterim = [];
+    var latestCandidates = [];
 
     function finish(payload) {
       if (settled) return;
@@ -488,53 +657,23 @@
         window.clearTimeout(activeRecTimer);
         activeRecTimer = null;
       }
+      if (activeRecSilenceTimer) {
+        window.clearTimeout(activeRecSilenceTimer);
+        activeRecSilenceTimer = null;
+      }
       if (activeRec === rec) {
         activeRec = null;
         activeRecKey = '';
         activeRecCancelCb = null;
+        activeRecFinishNowCb = null;
       }
       onUpdate(payload);
     }
 
-    activeRecCancelCb = function () {
-      if (!settled) {
-        settled = true;
-        onUpdate({ state: 'cancelled' });
-      }
-    };
-
-    onUpdate({
-      state: 'listening',
-      heard: '',
-      message: kind === 'word' ? '🎤 請唸出這個字詞…（再點一次可停止）' : '🎤 請唸出整句例句…（再點一次可停止）'
-    });
-
-    rec.onresult = function (ev) {
+    function gradeAndStop() {
       if (settled) return;
-      var finals = [];
-      var interims = [];
-      for (var i = 0; i < ev.results.length; i++) {
-        var r = ev.results[i];
-        if (r.isFinal) {
-          for (var j = 0; j < r.length; j++) {
-            finals[j] = ((finals[j] || '') + ' ' + r[j].transcript).trim();
-          }
-        } else {
-          for (var j2 = 0; j2 < r.length; j2++) {
-            interims[j2] = ((interims[j2] || '') + ' ' + r[j2].transcript).trim();
-          }
-        }
-      }
-      if (interims.length) {
-        lastInterim = interims;
-        onUpdate({
-          state: 'listening',
-          heard: interims[0],
-          message: '🎤 正在聆聽：' + interims[0]
-        });
-      }
-      if (finals.length) {
-        var evRes = evaluateSpokenBest(targetText, finals, kind);
+      if (latestCandidates.length) {
+        var evRes = evaluateSpokenBest(targetText, latestCandidates, kind);
         finish({
           state: evRes.pass ? 'pass' : 'retry',
           heard: evRes.heard,
@@ -543,12 +682,86 @@
           totalWords: evRes.totalWords,
           tokens: evRes.tokens
         });
-        try { rec.stop(); } catch (e) {}
+      } else {
+        finish({ state: 'cancelled' });
+      }
+      try { rec.stop(); } catch (e) {}
+    }
+
+    activeRecCancelCb = function () {
+      if (!settled) {
+        settled = true;
+        onUpdate({ state: 'cancelled' });
+      }
+    };
+    activeRecFinishNowCb = gradeAndStop;
+
+    onUpdate({
+      state: 'listening',
+      heard: '',
+      message: kind === 'word'
+        ? '🎤 請唸出這個字詞…（唸完停一下自動評分，或點 ⏹）'
+        : '🎤 請唸完整句…（停頓約 1.6 秒自動評分，或點 ⏹ 立刻評分）'
+    });
+
+    rec.onresult = function (ev) {
+      if (settled) return;
+      var combined = [];
+      var hasFinal = false;
+      for (var i = 0; i < ev.results.length; i++) {
+        var r = ev.results[i];
+        if (r.isFinal) hasFinal = true;
+        var maxAlt = Math.min(r.length, 5);
+        for (var j = 0; j < maxAlt; j++) {
+          var t = (r[j] && r[j].transcript) ? String(r[j].transcript).trim() : '';
+          if (t) combined[j] = ((combined[j] || '') + ' ' + t).trim();
+        }
+        // Keep alt 0 carried forward into higher slots if a chunk had fewer alternatives
+        var primary = (r[0] && r[0].transcript) ? String(r[0].transcript).trim() : '';
+        if (primary) {
+          for (var j2 = maxAlt; j2 < combined.length; j2++) {
+            if (combined[j2]) combined[j2] = (combined[j2] + ' ' + primary).trim();
+          }
+        }
+      }
+      var cands = combined.filter(Boolean);
+      if (cands.length) {
+        latestCandidates = cands;
+        onUpdate({
+          state: 'listening',
+          heard: cands[0],
+          message: '🎤 正在聆聽：' + cands[0]
+        });
+
+        // If already passes on a final result (for words, or full sentence reached >= 75%), finish immediately!
+        if (hasFinal) {
+          var quickCheck = evaluateSpokenBest(targetText, cands, kind);
+          if (quickCheck.pass) {
+            finish({
+              state: 'pass',
+              heard: quickCheck.heard,
+              accuracy: quickCheck.accuracy,
+              hitCount: quickCheck.hitCount,
+              totalWords: quickCheck.totalWords,
+              tokens: quickCheck.tokens
+            });
+            try { rec.stop(); } catch (e) {}
+            return;
+          }
+        }
+
+        // Wait for natural pause before grading so mid-sentence breaths never cut off the student
+        if (activeRecSilenceTimer) window.clearTimeout(activeRecSilenceTimer);
+        activeRecSilenceTimer = window.setTimeout(gradeAndStop, kind === 'word' ? 1100 : 1700);
       }
     };
 
     rec.onerror = function (ev) {
       var code = ev && ev.error ? ev.error : '';
+      if (latestCandidates.length && (code === 'no-speech' || code === 'aborted')) {
+        gradeAndStop();
+        return;
+      }
       var msg = '⚠️ 語音辨識未成功，請再試一次。';
       if (code === 'not-allowed' || code === 'service-not-allowed') {
         msg = '⚠️ 請先允許瀏覽器使用麥克風權限，再點一次 🎤。';
@@ -562,8 +775,8 @@
 
     rec.onend = function () {
       if (settled) return;
-      if (lastInterim.length) {
-        var evRes = evaluateSpokenBest(targetText, lastInterim, kind);
+      if (latestCandidates.length) {
+        var evRes = evaluateSpokenBest(targetText, latestCandidates, kind);
         finish({
           state: evRes.pass ? 'pass' : 'retry',
           heard: evRes.heard,
@@ -578,10 +791,8 @@
     };
 
     activeRecTimer = window.setTimeout(function () {
-      if (!settled) {
-        try { rec.stop(); } catch (e) {}
-      }
-    }, kind === 'word' ? 6500 : 11000);
+      if (!settled) gradeAndStop();
+    }, kind === 'word' ? 7500 : 15000);
 
     try {
       rec.start();
@@ -1167,6 +1378,9 @@
                   wordsWrap.appendChild(el('span', tk.hit ? 'kmzLSpkHit' : 'kmzLSpkMiss', tk.word));
                 });
                 holder.appendChild(wordsWrap);
+              }
+              if (!isPass && res.heard) {
+                holder.appendChild(el('div', 'kmzLVExZh', '系統聽到：' + res.heard));
               }
             }
           }
