@@ -153,12 +153,13 @@ export async function onRequestPost(context) {
       return jsonRes({ ok: false, code: 'AUDIO_TOO_LONG', message: '單次錄音超過 60 秒上限，請分段送出精評。' }, 400);
     }
 
+    const wordCount = referenceText.split(/\s+/).filter(Boolean).length;
     const paConfig = {
       ReferenceText: referenceText,
       GradingSystem: 'HundredMark',
       Granularity: 'Phoneme',
       Dimension: 'Comprehensive',
-      EnableProsodyAssessment: true,
+      EnableProsodyAssessment: wordCount >= 3,
       EnableMiscue: true
     };
     const paHeader = toBase64Utf8(JSON.stringify(paConfig));

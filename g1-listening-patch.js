@@ -388,11 +388,16 @@
     next();
   }
 
-  // === Free Instant Pronunciation Checker ===
-  // - Non-iOS browsers with Web Speech API (Mac Safari, Desktop/Android Chrome): $0 instant local SpeechRecognition
-  // - iPhone/iPad (Safari, Chrome, LINE) & browsers without SpeechRecognition: 16kHz PCM WAV -> Cloudflare Workers AI Whisper ($0, 10,000 free Neurons/day)
+  // === 2-Tier Hybrid Pronunciation Checker ("認真的學生有糖吃，慢來的就是免費版") ===
+  // - Tier 1 (Azure F0 Phoneme/Syllable/Prosody Assessment, 5 hrs/month): ALL devices record 16kHz PCM WAV -> /api/pron-assess
+  // - Tier 2 (Auto-fallback once monthly F0 quota is full, or if not configured):
+  //   * iPhone/iPad & browsers without SpeechRecognition: 16kHz PCM WAV -> /api/stt (Cloudflare Workers AI Whisper, 10,000 free Neurons/day)
+  //   * Mac/Windows/Android with SpeechRecognition: $0 instant local Web Speech API
   var activeRec = null;
   var activeWavSession = null;
+  var azureStatus = 'unknown'; // 'unknown' | 'ready' | 'fallback'
+  var azureFallbackReason = ''; // 'quota' | 'unconfigured' | ''
+  var azureProbePromise = null;
   var isIOSDevice = /iPad|iPhone|iPod/.test(navigator.userAgent || '') || (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1);
   var activeRecKey = '';
   var activeRecTimer = null;
@@ -402,13 +407,42 @@
   var activeRecFinishNowCb = null;
   var POSSESSIVES = ['my', 'your', 'his', 'her', 'its', 'our', 'their', 'ones', 'one'];
 
+  function probeAzureStatus() {
+    if (azureStatus !== 'unknown') return Promise.resolve(azureStatus);
+    if (azureProbePromise) return azureProbePromise;
+    azureProbePromise = fetch('/api/pron-assess', { method: 'GET', cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.ok && d.classConfigured) {
+          azureStatus = 'ready';
+        } else {
+          azureStatus = 'fallback';
+          azureFallbackReason = 'unconfigured';
+        }
+        return azureStatus;
+      })
+      .catch(function () {
+        azureStatus = 'fallback';
+        return azureStatus;
+      });
+    return azureProbePromise;
+  }
+
+  function utf8ToBase64(str) {
+    try {
+      var bytes = new TextEncoder().encode(String(str || ''));
+      var bin = '';
+      for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    } catch (e) {
+      return btoa(unescape(encodeURIComponent(String(str || ''))));
+    }
+  }
+
+  // Strictly true English homophones only (for Tier-2 free fallback)
   var HOMOPHONE_GROUPS = [
-    ['plays', 'place', 'blaze'],
-    ['phrase', 'frays', 'praise', 'phase', 'fraise'],
-    ['phrases', 'places', 'praises', 'phases'],
+    ['plays', 'place'],
     ['flour', 'flower'],
-    ['author', 'arthur'],
-    ['authors', 'arthurs'],
     ['scene', 'seen'],
     ['plain', 'plane'],
     ['fare', 'fair'],
@@ -416,9 +450,7 @@
     ['peace', 'piece'],
     ['pair', 'pear'],
     ['bare', 'bear'],
-    ['barely', 'barley'],
     ['wear', 'where', 'ware'],
-    ['wears', 'wheres', 'wares'],
     ['hear', 'here'],
     ['right', 'write', 'rite'],
     ['know', 'no'],
@@ -430,7 +462,7 @@
     ['one', 'won'],
     ['whole', 'hole'],
     ['meat', 'meet'],
-    ['sweet', 'suite', 'suit'],
+    ['sweet', 'suite'],
     ['wood', 'would'],
     ['wait', 'weight'],
     ['week', 'weak'],
@@ -444,27 +476,8 @@
     ['break', 'brake'],
     ['stake', 'steak'],
     ['grate', 'great'],
-    ['oyster', 'hoister'],
-    ['oysters', 'hoisters'],
-    ['sword', 'soared', 'sort'],
-    ['swords', 'soards', 'sorts'],
-    ['pearl', 'purl', 'earl'],
-    ['peck', 'pack', 'pick'],
-    ['tongue', 'ton'],
-    ['tongues', 'tons'],
-    ['griddle', 'riddle', 'girdle'],
-    ['soybean', 'soya'],
-    ['sauce', 'saws', 'source'],
-    ['bacon', 'bakin'],
-    ['fuel', 'few'],
-    ['echo', 'eco'],
-    ['echoes', 'ecos'],
-    ['adapt', 'adopt'],
-    ['pace', 'paste', 'pays'],
     ['idle', 'idol'],
-    ['savor', 'saver'],
-    ['sleeve', 'sleeves'],
-    ['sausage', 'sausages']
+    ['sauce', 'source']
   ];
   var HOMOPHONE_MAP = {};
   HOMOPHONE_GROUPS.forEach(function (grp, gi) {
@@ -575,11 +588,6 @@
     if (expW === usrW) return true;
     if (expW === 'ones' && POSSESSIVES.indexOf(usrW) !== -1) return true;
     if (HOMOPHONE_MAP[expW] !== undefined && HOMOPHONE_MAP[expW] === HOMOPHONE_MAP[usrW]) return true;
-    if (expW.length >= 4 && usrW.length >= 4 && stemBasic(expW) === stemBasic(usrW)) return true;
-    if (expW.length >= 3 && usrW.length >= 3 && phoneticKey(expW) === phoneticKey(usrW)) return true;
-    var minLen = expW.length < usrW.length ? expW.length : usrW.length;
-    if (minLen >= 5 && editDistance(expW, usrW) <= 1) return true;
-    if (minLen >= 9 && editDistance(expW, usrW) <= 2) return true;
     return false;
   }
 
@@ -651,9 +659,9 @@
       tokens.push({ word: expWords[k] === 'ones' ? "one's" : expWords[k], hit: matched[k] });
     }
     var accuracy = Math.round((hitCount / n) * 100);
-    var pass = (kind === 'word')
-      ? (n === 1 ? hitCount === 1 : (hitCount === n || (n >= 3 && accuracy >= 70)))
-      : (accuracy >= 75);
+    var extraLimit = (kind === 'word') ? (n + 2) : (n + 4);
+    var tooManyExtra = m > extraLimit;
+    var pass = !tooManyExtra && ((kind === 'word') ? (hitCount === n) : (accuracy >= 90));
     return {
       pass: pass,
       accuracy: accuracy,
@@ -662,6 +670,75 @@
       tokens: tokens,
       heard: String(spokenText || '').trim()
     };
+  }
+
+  function evaluateAzureAssessment(data, kind) {
+    var sc = (data && data.scores) || {};
+    var rawWords = Array.isArray(data && data.words) ? data.words : [];
+    var targetWords = rawWords.filter(function (w) { return w && w.errorType !== 'Insertion'; });
+    var n = targetWords.length;
+    var wordPassCutoff = 75;
+    var hitCount = 0;
+    var omissionCount = 0;
+    var weakCount = 0;
+    var tokens = targetWords.map(function (w) {
+      var isOmit = w.errorType === 'Omission';
+      var acc = typeof w.accuracy === 'number' ? w.accuracy : 0;
+      var ok = !isOmit && acc >= wordPassCutoff;
+      if (ok) hitCount++;
+      if (isOmit) omissionCount++;
+      if (!isOmit && acc < 60) weakCount++;
+      var tip = '';
+      if (isOmit) tip = '漏唸';
+      else if (acc < wordPassCutoff) tip = acc + '分';
+      else if (w.intonationErrors && w.intonationErrors.length) tip = '語調';
+      return {
+        word: w.word || '',
+        hit: ok,
+        score: acc,
+        omitted: isOmit,
+        tip: tip
+      };
+    });
+
+    var accScore = typeof sc.accuracy === 'number' ? sc.accuracy : (n ? Math.round(targetWords.reduce(function (s, w) { return s + (w.accuracy || 0); }, 0) / n) : 0);
+    var compScore = typeof sc.completeness === 'number' ? sc.completeness : (n ? Math.round(((n - omissionCount) / n) * 100) : 0);
+    var fluScore = typeof sc.fluency === 'number' ? sc.fluency : null;
+    var prosScore = typeof sc.prosody === 'number' ? sc.prosody : null;
+    var pronScore = typeof sc.pronScore === 'number' ? sc.pronScore : accScore;
+
+    var pass = false;
+    if (kind === 'word') {
+      if (n <= 1) {
+        pass = omissionCount === 0 && accScore >= 75;
+      } else {
+        pass = omissionCount === 0 && accScore >= 75 && weakCount === 0;
+      }
+    } else {
+      pass = accScore >= 75 && compScore >= 85 && pronScore >= 72 && weakCount <= 1;
+    }
+
+    return {
+      state: pass ? 'pass' : 'retry',
+      engine: 'azure',
+      heard: (data && data.display) || '',
+      accuracy: accScore,
+      pronScore: pronScore,
+      fluency: fluScore,
+      completeness: compScore,
+      prosody: prosScore,
+      hitCount: hitCount,
+      totalWords: n,
+      tokens: tokens
+    };
+  }
+
+  function cleanReferenceForAzure(str) {
+    return String(str || '')
+      .replace(/\.{2,}|…/g, ' ')
+      .replace(/[’‘]/g, "'")
+      .replace(/\s+/g, ' ')
+      .trim();
   }
 
   function evaluateSpokenBest(expectedText, alternatives, kind) {
@@ -862,43 +939,86 @@
       onUpdate({
         state: 'listening',
         heard: '',
-        message: '⏳ 辨識中…'
+        message: azureStatus === 'ready' ? '⏳ AI 發音精評中…' : '⏳ 辨識中…'
       });
 
-      fetch('/api/stt', {
-        method: 'POST',
-        headers: { 'Content-Type': 'audio/wav' },
-        body: wavBlob
-      })
-        .then(function (r) { return r.json(); })
-        .then(function (data) {
-          if (settled) return;
-          if (!data || !data.ok) {
-            finish({
-              state: 'error',
-              message: (data && data.message) || '⚠️ 語音辨識失敗，請再點一次 🎤。'
-            });
-            return;
-          }
-          var text = String(data.text || '').trim();
-          if (!text) {
-            finish({ state: 'error', message: '🔇 沒有聽清楚英文，請再點 🎤 靠近麥克風唸一次。' });
-            return;
-          }
-          var evRes = evaluateSpokenBest(targetText, [text], kind);
-          finish({
-            state: evRes.pass ? 'pass' : 'retry',
-            heard: evRes.heard,
-            accuracy: evRes.accuracy,
-            hitCount: evRes.hitCount,
-            totalWords: evRes.totalWords,
-            tokens: evRes.tokens
-          });
+      function runWhisperFallback(quotaJustHit) {
+        fetch('/api/stt', {
+          method: 'POST',
+          headers: { 'Content-Type': 'audio/wav' },
+          body: wavBlob
         })
-        .catch(function () {
-          if (settled) return;
-          finish({ state: 'error', message: '⚠️ 語音連線異常，請確認網路後再點 🎤。' });
-        });
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            if (settled) return;
+            if (!data || !data.ok) {
+              finish({
+                state: 'error',
+                message: (data && data.message) || '⚠️ 語音辨識失敗，請再點一次 🎤。'
+              });
+              return;
+            }
+            var text = String(data.text || '').trim();
+            if (!text) {
+              finish({ state: 'error', message: '🔇 沒有聽清楚英文，請再點 🎤 靠近麥克風唸一次。' });
+              return;
+            }
+            var evRes = evaluateSpokenBest(targetText, [text], kind);
+            finish({
+              state: evRes.pass ? 'pass' : 'retry',
+              engine: 'free',
+              quotaFallback: !!quotaJustHit || azureFallbackReason === 'quota',
+              heard: evRes.heard,
+              accuracy: evRes.accuracy,
+              hitCount: evRes.hitCount,
+              totalWords: evRes.totalWords,
+              tokens: evRes.tokens
+            });
+          })
+          .catch(function () {
+            if (settled) return;
+            finish({ state: 'error', message: '⚠️ 語音連線異常，請確認網路後再點 🎤。' });
+          });
+      }
+
+      if (azureStatus !== 'fallback') {
+        var cleanRef = cleanReferenceForAzure(targetText);
+        fetch('/api/pron-assess?profile=class', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'audio/wav',
+            'X-Reference-Text-B64': utf8ToBase64(cleanRef)
+          },
+          body: wavBlob
+        })
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            if (settled) return;
+            if (data && data.ok) {
+              azureStatus = 'ready';
+              finish(evaluateAzureAssessment(data, kind));
+              return;
+            }
+            var code = data && data.code ? String(data.code) : '';
+            if (code === 'NO_SPEECH' || code === 'AUDIO_TOO_SHORT') {
+              finish({ state: 'error', message: (data && data.message) || '🔇 沒有清楚收到英文語音，請靠近麥克風再唸一次。' });
+              return;
+            }
+            // Quota full / not configured / invalid key / temporary Azure error -> seamlessly grade same WAV with free Whisper!
+            var quotaHit = code === 'QUOTA_EXCEEDED';
+            if (quotaHit || code === 'NOT_CONFIGURED' || code === 'INVALID_KEY') {
+              azureStatus = 'fallback';
+              azureFallbackReason = quotaHit ? 'quota' : 'unconfigured';
+            }
+            runWhisperFallback(quotaHit);
+          })
+          .catch(function () {
+            if (settled) return;
+            runWhisperFallback(false);
+          });
+      } else {
+        runWhisperFallback(false);
+      }
     }
 
     var sess = { cleanup: releaseHardware };
@@ -1026,9 +1146,10 @@
     stopSpeechCheck(false);
 
     var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    // On iPhone/iPad (both Safari & Chrome use iOS WebKit where webkitSpeechRecognition hangs after the 1st call)
-    // or any browser without SpeechRecognition, use reliable 16kHz PCM WAV -> Cloudflare Workers AI Whisper ($0).
-    if (isIOSDevice || !SR) {
+    // Tier 1: While Azure F0 has quota (azureStatus !== 'fallback'), ALL devices use 16kHz PCM WAV -> /api/pron-assess
+    // (auto-falls back seamlessly to free Whisper on the same WAV if quota runs out!).
+    // Tier 2 (once monthly F0 quota is full): iOS & non-SR browsers use free Whisper; Mac/Windows/Android use $0 local SR.
+    if (azureStatus !== 'fallback' || isIOSDevice || !SR) {
       startWavSpeechCheck(checkKey, targetText, kind, onUpdate);
       return;
     }
@@ -1878,6 +1999,7 @@
         // STEP 0: 50 Words + Phrases Ear Warm-up
         // ==========================================
         function renderStep0Vocab(box) {
+          probeAzureStatus();
           var bank = unit.vocabBank || [];
           var starred = prog.vocab.starred || [];
           var wordsCnt = bank.filter(function (x) { return x.type === 'word'; }).length;
@@ -1997,16 +2119,45 @@
             }
             var isPass = res.state === 'pass';
             holder.className = 'kmzLSpkBox ' + (isPass ? 'isPass' : 'isRetry');
-            if (kind === 'word') {
+            var isAzure = res.engine === 'azure';
+            var modeTag = isAzure
+              ? '🎯 AI 精評'
+              : (res.quotaFallback ? '🎙️ 免費辨識（本月精評額度已滿）' : '🎙️ 免費辨識');
+
+            if (isAzure) {
+              var scoreParts = ['準確 ' + res.accuracy + ' 分'];
+              if (kind !== 'word') {
+                if (typeof res.fluency === 'number') scoreParts.push('流暢 ' + res.fluency);
+                if (typeof res.prosody === 'number') scoreParts.push('語調 ' + res.prosody);
+              }
+              var headTxt = isPass
+                ? ('✅ 發音標準！（' + scoreParts.join(' · ') + '）')
+                : ('🔁 發音再練一次（' + scoreParts.join(' · ') + '）— 紅字請點 🔊 重聽');
+              var msgRow = el('div', 'kmzLSpkMsg');
+              msgRow.append(el('span', 'kmzLSpkBadge isAzure', modeTag), ' ', headTxt);
+              holder.appendChild(msgRow);
+              if (res.tokens && res.tokens.length) {
+                var wordsWrapAz = el('div', 'kmzLSpkWords');
+                res.tokens.forEach(function (tk) {
+                  var label = tk.tip ? (tk.word + ' (' + tk.tip + ')') : tk.word;
+                  wordsWrapAz.appendChild(el('span', tk.hit ? 'kmzLSpkHit' : 'kmzLSpkMiss', label));
+                });
+                holder.appendChild(wordsWrapAz);
+              }
+            } else if (kind === 'word') {
               var msgW = isPass
-                ? ('✅ 唸對了！（系統聽到：' + (res.heard || '✓') + '）')
-                : ('🔁 再試一次（系統聽到：' + (res.heard || '未聽清楚') + '）— 點旁邊 🔊 再聽一次');
-              holder.appendChild(el('div', 'kmzLSpkMsg', msgW));
+                ? ('✅ 唸對了！（聽到：' + (res.heard || '✓') + '）')
+                : ('🔁 再試一次（聽到：' + (res.heard || '未聽清楚') + '）— 點 🔊 重聽');
+              var rowW = el('div', 'kmzLSpkMsg');
+              rowW.append(el('span', 'kmzLSpkBadge', modeTag), ' ', msgW);
+              holder.appendChild(rowW);
             } else {
               var msgE = isPass
-                ? ('✅ 唸得很順！命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%）')
-                : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%）— 紅字部分可點 🔊 重聽再唸');
-              holder.appendChild(el('div', 'kmzLSpkMsg', msgE));
+                ? ('✅ 通過！命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%）')
+                : ('🔁 命中 ' + res.hitCount + '/' + res.totalWords + ' 字（' + res.accuracy + '%，需 ≥90%）— 紅字請點 🔊 重聽');
+              var rowE = el('div', 'kmzLSpkMsg');
+              rowE.append(el('span', 'kmzLSpkBadge', modeTag), ' ', msgE);
+              holder.appendChild(rowE);
               if (res.tokens && res.tokens.length) {
                 var wordsWrap = el('div', 'kmzLSpkWords');
                 res.tokens.forEach(function (tk) {
@@ -2014,7 +2165,7 @@
                 });
                 holder.appendChild(wordsWrap);
               }
-              if (!isPass && res.heard) {
+              if (res.heard) {
                 holder.appendChild(el('div', 'kmzLVExZh', '系統聽到：' + res.heard));
               }
             }
@@ -3307,7 +3458,9 @@
     '.kmzLSpkBox.isPass{background:rgba(20,83,45,.36);border:1px solid rgba(74,222,128,.55);color:#bbf7d0}',
     '.kmzLSpkBox.isRetry{background:rgba(136,19,55,.28);border:1px solid rgba(251,113,133,.55);color:#fecdd3}',
     '.kmzLSpkBox.isWarn{background:rgba(120,53,15,.32);border:1px solid rgba(251,191,36,.5);color:#fde68a}',
-    '.kmzLSpkMsg{margin:0}',
+    '.kmzLSpkMsg{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}',
+    '.kmzLSpkBadge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:800;background:rgba(148,163,184,.2);border:1px solid rgba(148,163,184,.4);color:#e2e8f0}',
+    '.kmzLSpkBadge.isAzure{background:rgba(56,189,248,.2);border-color:rgba(56,189,248,.55);color:#bae6fd}',
     '.kmzLSpkWords{display:flex;flex-wrap:wrap;gap:4px}',
     '.kmzLSpkHit{padding:1px 6px;border-radius:5px;background:rgba(34,197,94,.22);color:#bbf7d0;font-weight:800}',
     '.kmzLSpkMiss{padding:1px 6px;border-radius:5px;background:rgba(244,63,94,.26);color:#fecdd3;text-decoration:underline wavy rgba(251,113,133,.9);font-weight:800}',

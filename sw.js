@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-learning-system-v87-ios-whisper-stt";
+const CACHE_NAME = "english-learning-system-v88-azure-f0-hybrid";
 const BASE = self.location.pathname.replace(/\/sw\.js$/, "").replace(/\/$/, "") || "";
 const STATIC_ASSETS = [`${BASE}/manifest.webmanifest`, `${BASE}/icon.svg`];
 
