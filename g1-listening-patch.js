@@ -2251,7 +2251,6 @@
         function renderStep0Vocab(box) {
           probeAzureStatus();
           var bank = unit.vocabBank || [];
-          var starred = prog.vocab.starred || [];
           var wordsCnt = bank.filter(function (x) { return x.type === 'word'; }).length;
           var phrCnt = bank.filter(function (x) { return x.type === 'phrase'; }).length;
 
@@ -2271,85 +2270,7 @@
           header.appendChild(startBtn);
           box.appendChild(header);
 
-          // Filter & controls bar
-          var bar = el('div', 'kmzLVocabBar');
-          var fRow = el('div', 'kmzLBtnRow');
-          [
-            { id: 'all', label: '全部 (' + bank.length + ')' },
-            { id: 'word', label: '單字 (' + wordsCnt + ')' },
-            { id: 'phrase', label: '片語 (' + phrCnt + ')' },
-            { id: 'star', label: '⭐ 不熟標記 (' + starred.length + ')' }
-          ].forEach(function (f) {
-            var fb = el('button', 'kmzLSpeedBtn' + (vFilter === f.id ? ' isActive' : ''), f.label);
-            fb.type = 'button';
-            fb.addEventListener('click', function () {
-              vFilter = f.id;
-              renderAll();
-            });
-            fRow.appendChild(fb);
-          });
-
-          var cRow = el('div', 'kmzLBtnRow');
-          var filtered = bank.filter(function (it) {
-            if (vFilter === 'word') return it.type === 'word';
-            if (vFilter === 'phrase') return it.type === 'phrase';
-            if (vFilter === 'star') return starred.indexOf(it.w) !== -1;
-            return true;
-          });
-
-          var autoBtn = el('button', 'kmzLPlayBigBtn', vAutoPlaying ? '⏹ 停止輪播' : ('▶ 輪播聽這 ' + filtered.length + ' 個字音'));
-          autoBtn.type = 'button';
-          autoBtn.addEventListener('click', function () {
-            if (vAutoPlaying) {
-              stopAudio();
-              vAutoPlaying = false;
-              vActiveId = '';
-              renderAll();
-              return;
-            }
-            if (!filtered.length) return;
-            stopSpeechCheck();
-            stopAudio();
-            vAutoPlaying = true;
-            var seq = [];
-            filtered.forEach(function (curV) {
-              seq.push({ vid: curV.id, audio: curV.audioW || '', fallbackText: curV.w, pauseAfter: 320 });
-              seq.push({ vid: curV.id, audio: curV.audioEx || '', fallbackText: curV.ex, pauseAfter: 580 });
-            });
-            autoBtn.textContent = '⏹ 停止輪播';
-            playSequence(seq, {
-              getRate: function () { return rate; },
-              onItemStart: function (i, item) {
-                vActiveId = item.vid;
-                box.querySelectorAll('.kmzLVCard').forEach(function (n) {
-                  n.classList.toggle('isSpeaking', n.dataset.vid === item.vid);
-                });
-              },
-              onDone: function () {
-                vAutoPlaying = false;
-                vActiveId = '';
-                box.querySelectorAll('.kmzLVCard').forEach(function (n) {
-                  n.classList.remove('isSpeaking');
-                });
-                autoBtn.textContent = '▶ 輪播聽這 ' + filtered.length + ' 個字音';
-              }
-            });
-          });
-
-          var hideBtn = el('button', 'kmzLSpeedBtn' + (vHideZh ? ' isActive' : ''), vHideZh ? '👁️ 顯示中文解釋' : '🙈 遮住中文自我測驗');
-          hideBtn.type = 'button';
-          hideBtn.addEventListener('click', function () {
-            vHideZh = !vHideZh;
-            renderAll();
-          });
-          cRow.append(autoBtn, buildInlineSpeedControl(), hideBtn);
-          bar.append(fRow, cRow);
-          box.appendChild(bar);
-
-          if (!filtered.length) {
-            box.appendChild(el('p', 'kmzSGNotice', '目前還沒有標記不熟的字詞，點卡片右上角 ☆ 就能收藏進來複習喔！'));
-            return;
-          }
+          var filtered = bank;
 
           var vocabAudioMap = {};
           bank.forEach(function (vb) {
@@ -2479,7 +2400,6 @@
 
           var grid = el('div', 'kmzLVGrid');
           filtered.forEach(function (it, idx) {
-            var isStar = starred.indexOf(it.w) !== -1;
             var wKey = it.id + ':w';
             var exKey = it.id + ':ex';
             var wPassed = !!(prog.vocab.spoken && prog.vocab.spoken[wKey]);
@@ -2488,7 +2408,7 @@
             var card = el('div', 'kmzLVCard' + (it.type === 'phrase' ? ' isPhrase' : '') + (vActiveId === it.id ? ' isSpeaking' : ''));
             card.dataset.vid = it.id;
 
-            // --- Word row: word + pos on left; 🔊 + 🎤 + 1.0x + ☆ right next to it ---
+            // --- Word row: word + pos on left; 🔊 + 🎤 + 1.0x right next to it ---
             var top = el('div', 'kmzLVTop');
             var titleWrap = el('div', 'kmzLVWordRow');
             titleWrap.appendChild(el('span', 'kmzLVNum', String(idx + 1)));
@@ -2525,17 +2445,7 @@
             rateW.title = '切換播放語速（1.0x / 0.85x / 0.75x）';
             rateW.addEventListener('click', cycleRate);
 
-            var starBtn = el('button', 'kmzLVStarBtn' + (isStar ? ' isOn' : ''), isStar ? '★' : '☆');
-            starBtn.type = 'button';
-            starBtn.title = isStar ? '取消不熟標記' : '標記為不熟字詞';
-            starBtn.addEventListener('click', function () {
-              var posIdx = prog.vocab.starred.indexOf(it.w);
-              if (posIdx === -1) prog.vocab.starred.push(it.w);
-              else prog.vocab.starred.splice(posIdx, 1);
-              saveUnitProg(unit.id, prog, true);
-              renderAll();
-            });
-            wordActs.append(spW, micW, rateW, starBtn);
+            wordActs.append(spW, micW, rateW);
             top.append(titleWrap, wordActs);
             card.appendChild(top);
 
