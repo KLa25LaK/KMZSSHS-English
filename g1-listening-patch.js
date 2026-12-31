@@ -1227,36 +1227,36 @@
             {
               n: 0, num: 1, icon: '📚', shortTitle: '50字詞預習',
               title: '第 1 部分｜50 字詞預習',
-              desc: '先熟悉本回 35 個單字與 15 個片語（聽音＋口說檢測）',
-              statusText: s0Done ? '已完成預習' : '尚未預習',
+              desc: '35 單字 ＋ 15 片語',
+              statusText: s0Done ? '已完成' : '未開始',
               done: s0Done
             },
             {
               n: 1, num: 2, icon: '✋', shortTitle: '拖曳挖空',
-              title: '第 2 部分｜拖曳挖空精聽',
-              desc: '聽句子把 5 個關鍵字拖進空格（每組 5 題，題庫 20 題）',
-              statusText: (prog.step1.doneCount || 0) > 0 ? ('已練 ' + prog.step1.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              title: '第 2 部分｜拖曳挖空',
+              desc: '20 題・每 5 題一組',
+              statusText: (prog.step1.doneCount || 0) + ' / 20 題',
               done: s1Done
             },
             {
               n: 2, num: 3, icon: '🧠', shortTitle: '聽句判意',
-              title: '第 3 部分｜聽句判立場與意思',
-              desc: '聽完整句抓出語氣、轉折與真正含義（每組 5 題，題庫 20 題）',
-              statusText: (prog.step2.doneCount || 0) > 0 ? ('已練 ' + prog.step2.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              title: '第 3 部分｜聽句判意',
+              desc: '20 題・每 5 題一組',
+              statusText: (prog.step2.doneCount || 0) + ' / 20 題',
               done: s2Done
             },
             {
               n: 3, num: 4, icon: '💬', shortTitle: '聽句找回答',
-              title: '第 4 部分｜聽一句找適當回答',
-              desc: '可選「無字純聽」或「看 A～D 選項」（每組 5 題，題庫 20 題）',
-              statusText: (prog.step3.doneCount || 0) > 0 ? ('已練 ' + prog.step3.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              title: '第 4 部分｜聽句找回答',
+              desc: '20 題・每 5 題一組',
+              statusText: (prog.step3.doneCount || 0) + ' / 20 題',
               done: s3Done
             },
             {
               n: 4, num: 5, icon: '⌨️', shortTitle: '整句聽寫',
-              title: '第 5 部分｜整句聽寫抓漏',
-              desc: '自己打完整句，打對鎖定、漏字原地填空（每組 5 題，題庫 20 題）',
-              statusText: (prog.step4.doneCount || 0) > 0 ? ('已練 ' + prog.step4.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              title: '第 5 部分｜整句聽寫',
+              desc: '20 題・每 5 題一組',
+              statusText: (prog.step4.doneCount || 0) + ' / 20 題',
               done: s4Done
             }
           ];
@@ -1274,16 +1274,11 @@
 
           // Top progress summary + primary "continue" button
           var head = el('div', 'kmzLFlowHead');
-          var headText = el('div', 'kmzLFlowHeadText');
-          headText.appendChild(el('h3', 'kmzLCardTitle', '🗺️ 聽力闖關流程（共 5 個部分）'));
-          headText.appendChild(el('p', 'kmzLFlowSub', doneCount === 5
-            ? '🏆 太棒了！本回 5 個部分皆已達標，隨時可以點任一部分再刷題複習。'
-            : ('目前完成進度：' + doneCount + ' / 5 個部分 — 照著下方 1 → 5 順序一步一步完成最有效！')));
-          head.appendChild(headText);
+          head.appendChild(el('h3', 'kmzLCardTitle', '🗺️ 學習流程（' + doneCount + ' / 5）'));
 
           var ctaBtn = el('button', 'kmzLPlayBigBtn', nextMeta
-            ? ('▶ 開始第 ' + nextMeta.num + ' 部分：' + nextMeta.shortTitle)
-            : '🎉 全部達標！再刷一次第 2 部分');
+            ? ('▶ 第 ' + nextMeta.num + ' 部分：' + nextMeta.shortTitle)
+            : '🎉 全部完成');
           ctaBtn.type = 'button';
           ctaBtn.addEventListener('click', function () {
             stopSpeechCheck();
@@ -1325,11 +1320,11 @@
             if (sm.done) {
               right.appendChild(el('span', 'kmzLFlowPill isDone', '✓ ' + sm.statusText));
             } else if (isCurrent) {
-              right.appendChild(el('span', 'kmzLFlowPill isCurrent', '👉 接下來做這關'));
+              right.appendChild(el('span', 'kmzLFlowPill isCurrent', '進行中'));
             } else {
               right.appendChild(el('span', 'kmzLFlowPill', sm.statusText));
             }
-            right.appendChild(el('span', 'kmzLFlowGo', isCurrent ? '進入 →' : '開啟 →'));
+            right.appendChild(el('span', 'kmzLFlowGo', '→'));
 
             nodeBtn.append(badge, info, right);
             flow.appendChild(nodeBtn);
@@ -1731,16 +1726,15 @@
         function renderStep1Cloze(box) {
           var items = unit.step1_cloze || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '✋ 第 2 部分｜拖曳挖空精聽（題庫 20 題・每 5 題一組）'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '✋ 第 2 部分｜拖曳挖空'));
           var headRight = el('div', 'kmzLHeadRight');
-          var modeToggle = el('button', 'kmzLSpeedBtn' + (s1Typing ? ' isActive' : ''), s1Typing ? '⌨️ 打字模式（切回拖曳）' : '✋ 拖曳字塊（切換打字）');
+          var modeToggle = el('button', 'kmzLSpeedBtn' + (s1Typing ? ' isActive' : ''), s1Typing ? '切回拖曳' : '改用打字');
           modeToggle.type = 'button';
           modeToggle.addEventListener('click', function () {
             s1Typing = !s1Typing;
             renderAll();
           });
-          var inBatch = (nav1.idx % BATCH_SIZE) + 1;
-          headRight.append(modeToggle, el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav1.idx + 1, items.length) + '/' + items.length + ' 題'));
+          headRight.append(modeToggle, el('span', 'kmzLBadge', Math.min(nav1.idx + 1, items.length) + ' / ' + items.length));
           header.appendChild(headRight);
           box.appendChild(header);
 
@@ -1763,7 +1757,7 @@
           var isDone = s1Status === 'solved' || s1Status === 'revealed';
 
           var audioBar = el('div', 'kmzLAudioHero');
-          var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放本句');
+          var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放');
           playBtn.type = 'button';
           playBtn.addEventListener('click', function () {
             playBtn.classList.add('isPlaying');
@@ -1927,7 +1921,6 @@
 
           if (!s1Typing && !isDone) {
             var bankWrap = el('div', 'kmzLChoiceBank');
-            bankWrap.appendChild(el('span', 'kmzLBankLabel', '✋ 把字塊「拖曳」進上方空格（可從其中一格拖到另一格對調／移動，拖新字可直接蓋掉；輕點字塊也可快填）：'));
             var bankRow = el('div', 'kmzLChipRow');
             (cur.choices || []).forEach(function (ch) {
               var used = s1Sel.indexOf(ch) !== -1;
@@ -1958,8 +1951,7 @@
           if (!isDone) {
             if (s1Status === 'retry') {
               var retryHint = el('div', 'kmzLFeedback isMiss');
-              retryHint.appendChild(el('div', 'kmzLFeedbackTitle', '🔄 還有紅框空格不對喔！先不公布答案，再重聽一次並拖新字蓋掉試試！'));
-              retryHint.appendChild(el('p', 'kmzLTip', '💡 引導：點上方「🐢 慢速 0.85x」仔細辨別紅框那格的發音與尾音。'));
+              retryHint.appendChild(el('div', 'kmzLFeedbackTitle', '紅框尚未正確，可重聽後再拖曳修改。'));
               box.appendChild(retryHint);
             }
             var checkRow = el('div', 'kmzLBtnRow');
@@ -2039,9 +2031,8 @@
         function renderStep2Stance(box) {
           var items = unit.step2_stance || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '🧠 第 3 部分｜聽句判立場與意思（題庫 20 題・每 5 題一組）'));
-          var inBatch = (nav2.idx % BATCH_SIZE) + 1;
-          header.appendChild(el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav2.idx + 1, items.length) + '/' + items.length + ' 題'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '🧠 第 3 部分｜聽句判意'));
+          header.appendChild(el('span', 'kmzLBadge', Math.min(nav2.idx + 1, items.length) + ' / ' + items.length));
           box.appendChild(header);
 
           if (nav2.checkpoint || nav2.idx >= items.length) {
@@ -2060,7 +2051,7 @@
           var cur = items[nav2.idx];
           var locked = !isTeacher && !s2Played && !s2Picked;
           var audioBar = el('div', 'kmzLAudioHero');
-          var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放整句音檔');
+          var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放');
           playBtn.type = 'button';
           playBtn.addEventListener('click', function () {
             var wasLocked = !s2Played;
@@ -2071,14 +2062,12 @@
                 btnEl.classList.remove('isLockedOpt');
               });
               var h = box.querySelector('.kmzLHideHint');
-              if (h && !s2Picked) h.textContent = '🎧 專心聽整句語氣與關鍵字，選出最符合的立場或意思（可重播）';
+              if (h && !s2Picked) h.textContent = '';
             }
             playBtn.classList.add('isPlaying');
             playClip(cur.audio, { rate: rate, fallbackText: cur.sentence, onEnd: function () { playBtn.classList.remove('isPlaying'); } });
           });
-          audioBar.append(playBtn, buildInlineSpeedControl(), el('span', 'kmzLHideHint', s2Picked
-            ? ('核心字詞：' + cur.targetWord)
-            : (locked ? '👆 請先按播放音檔，聽完整句才能作答！' : '🎧 專心聽整句語氣與關鍵字，選出答案')));
+          audioBar.append(playBtn, buildInlineSpeedControl(), el('span', 'kmzLHideHint', s2Picked ? '' : (locked ? '請先播放' : '')));
           box.appendChild(audioBar);
 
           box.appendChild(el('p', 'kmzLPrompt', cur.prompt));
@@ -2156,58 +2145,32 @@
         }
 
         // ==========================================
-        // STEP 3: Listen & Respond (20 Qs, 5-Q batches, Blind/Visible Mode Switcher)
+        // STEP 3 (Part 4): Listen & Respond (20 Qs, 5-Q batches, Single Toggle Button)
         // ==========================================
         function renderStep3Response(box) {
           var items = unit.step3_response || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '💬 第 4 部分｜聽一句找適當回答（題庫 20 題・每 5 題一組）'));
-          var inBatch = (nav3.idx % BATCH_SIZE) + 1;
-          header.appendChild(el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav3.idx + 1, items.length) + '/' + items.length + ' 題'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '💬 第 4 部分｜聽句找回答'));
+          header.appendChild(el('span', 'kmzLBadge', Math.min(nav3.idx + 1, items.length) + ' / ' + items.length));
           box.appendChild(header);
 
           if (nav3.checkpoint || nav3.idx >= items.length) {
             renderCheckpointCard(box, {
-              stepName: '第 4 部分（聽句找適當回答）',
+              stepName: '第 4 部分（聽句找回答）',
               completedInStep: Math.min(nav3.idx, items.length),
               total: items.length,
               hitCount: prog.step3.hitCount || 0,
               onMore: function (nextIdx) { resetS3For(nextIdx); renderAll(); },
               nextStepNum: 4,
-              nextStepLabel: '前往第 5 部分：整句聽寫抓漏 →'
+              nextStepLabel: '前往第 5 部分：整句聽寫 →'
             });
             return;
           }
 
-          // Prominent two-mode switcher right above play bar (default: blind A-D hidden)
-          var modeBar = el('div', 'kmzS3ModeBar');
-          var blindModeBtn = el('button', 'kmzS3ModeBtn' + (s3BlindOpts ? ' isActive' : ''), '🎧 無字純聽（隱藏 A～D）');
-          blindModeBtn.type = 'button';
-          blindModeBtn.addEventListener('click', function () {
-            if (!s3BlindOpts) {
-              s3BlindOpts = true;
-              renderAll();
-            }
-          });
-          var showOptsBtn = el('button', 'kmzS3ModeBtn' + (!s3BlindOpts ? ' isActive' : ''), '👁️ 顯示 A～D 選項（聽題目、看選項）');
-          showOptsBtn.type = 'button';
-          showOptsBtn.addEventListener('click', function () {
-            if (s3BlindOpts) {
-              s3BlindOpts = false;
-              renderAll();
-            }
-          });
-          modeBar.append(blindModeBtn, showOptsBtn);
-          box.appendChild(modeBar);
-
           var cur = items[nav3.idx];
           var locked = !isTeacher && !s3Played && !s3Picked;
           var optNodes = {};
-          var liveTag = el('span', 'kmzLLiveTag', s3Picked
-            ? '可點題幹或各選項旁的 🔊 重聽對照！'
-            : (locked
-              ? (s3BlindOpts ? '👆 先按播放本題，聽完題幹與 A～D 再作答！' : '👆 先按播放題幹，聽完題目直接看下方 A～D 作答！')
-              : (s3BlindOpts ? '🎧 可點各選項右側 🔊 單獨重聽' : '👀 聽完題目可直接閱讀 A～D 選出最適當回答')));
+          var liveTag = el('span', 'kmzLLiveTag', locked ? '請先播放' : '');
 
           var hero = el('div', 'kmzLAudioHero');
           function runPlayAll() {
@@ -2220,31 +2183,38 @@
               getRate: function () { return rate; },
               onItemStart: function (i, it) {
                 Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
-                if (it.key === 'STEM') liveTag.textContent = '🔊 正在播放題幹…';
+                if (it.key === 'STEM') liveTag.textContent = '🔊 題幹…';
                 else {
-                  liveTag.textContent = '🔊 正在播放選項 (' + it.key + ')…';
+                  liveTag.textContent = '🔊 (' + it.key + ')…';
                   if (optNodes[it.key]) optNodes[it.key].classList.add('isSpeaking');
                 }
               },
               onDone: function () {
                 Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
-                liveTag.textContent = '✓ 播放完畢，請選出最適合的回答！';
+                liveTag.textContent = '';
               }
             });
           }
           function runPlayStem() {
             unlockS3();
-            liveTag.textContent = '🔊 正在播放題幹…';
-            playClip(cur.stemAudio, { rate: rate, fallbackText: cur.stem, onEnd: function () { liveTag.textContent = '✓ 題幹播放完畢，請選出最適合的回答！'; } });
+            liveTag.textContent = '🔊 題幹…';
+            playClip(cur.stemAudio, { rate: rate, fallbackText: cur.stem, onEnd: function () { liveTag.textContent = ''; } });
           }
 
-          var playAllBtn = el('button', s3BlindOpts ? 'kmzLPlayBigBtn' : 'kmzG1NavBtn', '▶ 播放本題（題幹＋A～D）');
+          var playAllBtn = el('button', s3BlindOpts ? 'kmzLPlayBigBtn' : 'kmzG1NavBtn', '▶ 播放全部');
           playAllBtn.type = 'button';
           playAllBtn.addEventListener('click', runPlayAll);
 
-          var stemBtn = el('button', s3BlindOpts ? 'kmzG1NavBtn' : 'kmzLPlayBigBtn', s3BlindOpts ? '🔊 只重聽題幹' : '🔊 播放題幹');
+          var stemBtn = el('button', s3BlindOpts ? 'kmzG1NavBtn' : 'kmzLPlayBigBtn', '🔊 題幹');
           stemBtn.type = 'button';
           stemBtn.addEventListener('click', runPlayStem);
+
+          var toggleOptBtn = el('button', 'kmzG1NavBtn kmzS3ToggleBtn' + (!s3BlindOpts ? ' isShown' : ''), s3BlindOpts ? '👁️ 顯示選項' : '🙈 隱藏選項');
+          toggleOptBtn.type = 'button';
+          toggleOptBtn.addEventListener('click', function () {
+            s3BlindOpts = !s3BlindOpts;
+            renderAll();
+          });
 
           function unlockS3() {
             if (!s3Played) {
@@ -2256,8 +2226,8 @@
             }
           }
 
-          if (s3BlindOpts) hero.append(playAllBtn, stemBtn, buildInlineSpeedControl(), liveTag);
-          else hero.append(stemBtn, playAllBtn, buildInlineSpeedControl(), liveTag);
+          if (s3BlindOpts) hero.append(playAllBtn, stemBtn, buildInlineSpeedControl(), toggleOptBtn, liveTag);
+          else hero.append(stemBtn, playAllBtn, buildInlineSpeedControl(), toggleOptBtn, liveTag);
           box.appendChild(hero);
 
           if (s3Picked) {
@@ -2287,7 +2257,7 @@
                 if (opt.trap) bWrap.appendChild(el('div', 'kmzLTrapTag', '⚠️ ' + opt.trap));
               }
             } else {
-              bWrap.appendChild(el('div', 'kmzLOptTxt', '🎧 選項 (' + opt.key + ') — 專心聽音作答'));
+              bWrap.appendChild(el('div', 'kmzLOptTxt', '選項 ' + opt.key));
             }
             ob.appendChild(bWrap);
             ob.addEventListener('click', function () {
@@ -2317,8 +2287,8 @@
             earBtn.addEventListener('click', function (ev) {
               ev.stopPropagation();
               unlockS3();
-              liveTag.textContent = '🔊 播放選項 (' + opt.key + ')…';
-              playClip(opt.audio, { rate: rate, fallbackText: opt.key + '. ' + opt.text, onEnd: function () { liveTag.textContent = '✓ 選項 (' + opt.key + ') 播放完畢'; } });
+              liveTag.textContent = '🔊 (' + opt.key + ')…';
+              playClip(opt.audio, { rate: rate, fallbackText: opt.key + '. ' + opt.text, onEnd: function () { liveTag.textContent = ''; } });
             });
             row.append(ob, earBtn);
             optGrid.appendChild(row);
@@ -2360,9 +2330,8 @@
         function renderStep4FullDict(box) {
           var items = unit.step4_fullDict || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '⌨️ 第 5 部分｜整句聽寫抓漏（題庫 20 題・每 5 題一組）'));
-          var inBatch = (nav4.idx % BATCH_SIZE) + 1;
-          header.appendChild(el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav4.idx + 1, items.length) + '/' + items.length + ' 題'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '⌨️ 第 5 部分｜整句聽寫'));
+          header.appendChild(el('span', 'kmzLBadge', Math.min(nav4.idx + 1, items.length) + ' / ' + items.length));
           box.appendChild(header);
 
           if (nav4.checkpoint || nav4.idx >= items.length) {
@@ -2381,16 +2350,16 @@
           var isDone = s4Status === 'solved' || s4Status === 'revealed';
 
           var audioBar = el('div', 'kmzLAudioHero');
-          var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放整句（不限次重聽）');
+          var playBtn = el('button', 'kmzLPlayBigBtn', '🔊 播放');
           playBtn.type = 'button';
           playBtn.addEventListener('click', function () {
             s4Replays++;
             var rc = box.querySelector('.kmzLReplayCnt');
-            if (rc) rc.textContent = '已聽 ' + s4Replays + ' 次｜可依自己節奏反覆重聽！';
+            if (rc) rc.textContent = '已聽 ' + s4Replays + ' 次';
             playBtn.classList.add('isPlaying');
             playClip(cur.audio, { rate: rate, fallbackText: cur.text, onEnd: function () { playBtn.classList.remove('isPlaying'); } });
           });
-          var repSpan = el('span', 'kmzLLiveTag kmzLReplayCnt', '已聽 ' + s4Replays + ' 次｜可依自己節奏反覆重聽！');
+          var repSpan = el('span', 'kmzLLiveTag kmzLReplayCnt', '已聽 ' + s4Replays + ' 次');
           audioBar.append(playBtn, buildInlineSpeedControl(), repSpan);
           box.appendChild(audioBar);
 
@@ -2520,10 +2489,7 @@
           // Input area: free textarea on first try; inline lock-and-fill sentence blanks after first check!
           if (!isDone && s4Status === 'retry' && s4UseSlots && s4Slots.length) {
             var clueBox = el('div', 'kmzLFeedback isInfo');
-            var summaryParts = [];
-            if (s4Eval && s4Eval.missCount > 0) summaryParts.push('還有 ' + s4Eval.missCount + ' 格空白');
-            if (s4Eval && s4Eval.wrongCount > 0) summaryParts.push(s4Eval.wrongCount + ' 格拼錯待修正');
-            clueBox.appendChild(el('div', 'kmzLFeedbackTitle', '✍️ 已鎖定 ' + (s4Eval ? s4Eval.hitCount : 0) + ' / ' + s4Slots.length + ' 字（' + (summaryParts.join('、') || '繼續補齊') + '）— 直接在下方空格填入漏掉的字即可！'));
+            clueBox.appendChild(el('div', 'kmzLFeedbackTitle', '已對 ' + (s4Eval ? s4Eval.hitCount : 0) + ' / ' + s4Slots.length + ' 字'));
 
             var flow = el('div', 'kmzLClueFlow kmzLSlotFillFlow');
             var blankInputs = [];
@@ -2578,7 +2544,7 @@
             var ta = el('textarea', 'kmzLFullInput');
             ta.rows = 3;
             ta.value = s4Typed;
-            ta.placeholder = '把你聽到的整句英文打在這裡（不用在意大小寫與標點符號，檢查後會自動把打對的字擺到正確位置、漏字變成填空格）…';
+            ta.placeholder = '輸入聽到的英文句子…';
             ta.autocomplete = 'off';
             ta.spellcheck = false;
             ta.addEventListener('input', function () {
@@ -2734,10 +2700,7 @@
     '.kmzLCardTitle{margin:0;font-size:18px;font-weight:900;color:#f8fafc}',
     '.kmzLHeadRight{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
     '.kmzLBadge{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(56,189,248,.16);border:1px solid rgba(125,211,252,.45);color:#bae6fd}',
-    '.kmzS3ModeBar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:5px;border-radius:11px;background:rgba(15,23,42,.72);border:1px solid rgba(148,163,184,.32)}',
-    '.kmzS3ModeBtn{min-height:42px;padding:8px 12px;border-radius:8px;border:1px solid transparent;background:transparent;color:#cbd5e1;font:inherit;font-size:14.5px;font-weight:800;cursor:pointer;transition:all .14s;text-align:center}',
-    '.kmzS3ModeBtn:hover{background:rgba(125,211,252,.1);color:#f8fafc}',
-    '.kmzS3ModeBtn.isActive{background:rgba(56,189,248,.22);border-color:#7dd3fc;color:#ffffff;box-shadow:0 2px 8px rgba(56,189,248,.18)}',
+    '.kmzS3ToggleBtn.isShown{border-color:#7dd3fc!important;background:rgba(56,189,248,.22)!important;color:#f0f9ff!important}',
     '.kmzLAudioHero{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(30,41,59,.8);border:1px solid rgba(125,211,252,.35)}',
     '.kmzLPlayBigBtn{min-height:46px;padding:10px 18px;border-radius:10px;border:1px solid #38bdf8;background:linear-gradient(135deg,#0284c7,#0ea5e9);color:#ffffff;font:inherit;font-size:16px;font-weight:900;cursor:pointer;transition:transform .12s,filter .15s}',
     '.kmzLPlayBigBtn:hover{filter:brightness(1.08)}',
