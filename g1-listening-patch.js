@@ -1969,22 +1969,14 @@
         }
 
         // ==========================================
-        // STEP 3: Listen & Respond (20 Qs, 5-Q batches, Blind/Visible Toggle)
+        // STEP 3: Listen & Respond (20 Qs, 5-Q batches, Blind/Visible Mode Switcher)
         // ==========================================
         function renderStep3Response(box) {
           var items = unit.step3_response || [];
           var header = el('div', 'kmzLCardHead');
           header.appendChild(el('h3', 'kmzLCardTitle', '💬 第 3 關｜聽一句找適當回答（題庫 20 題・每 5 題一組）'));
-          var headRight = el('div', 'kmzLHeadRight');
-          var blindBtn = el('button', 'kmzLSpeedBtn' + (s3BlindOpts ? ' isActive' : ''), s3BlindOpts ? '🙈 無字選項（點此切換看選項）' : '👁️ 顯示選項文字（切回無字考場）');
-          blindBtn.type = 'button';
-          blindBtn.addEventListener('click', function () {
-            s3BlindOpts = !s3BlindOpts;
-            renderAll();
-          });
           var inBatch = (nav3.idx % BATCH_SIZE) + 1;
-          headRight.append(blindBtn, el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav3.idx + 1, items.length) + '/' + items.length + ' 題'));
-          header.appendChild(headRight);
+          header.appendChild(el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav3.idx + 1, items.length) + '/' + items.length + ' 題'));
           box.appendChild(header);
 
           if (nav3.checkpoint || nav3.idx >= items.length) {
@@ -2000,22 +1992,45 @@
             return;
           }
 
+          // Prominent two-mode switcher right above play bar (default: blind A-D hidden)
+          var modeBar = el('div', 'kmzS3ModeBar');
+          var blindModeBtn = el('button', 'kmzS3ModeBtn' + (s3BlindOpts ? ' isActive' : ''), '🎧 無字純聽（隱藏 A～D）');
+          blindModeBtn.type = 'button';
+          blindModeBtn.addEventListener('click', function () {
+            if (!s3BlindOpts) {
+              s3BlindOpts = true;
+              renderAll();
+            }
+          });
+          var showOptsBtn = el('button', 'kmzS3ModeBtn' + (!s3BlindOpts ? ' isActive' : ''), '👁️ 顯示 A～D 選項（聽題目、看選項）');
+          showOptsBtn.type = 'button';
+          showOptsBtn.addEventListener('click', function () {
+            if (s3BlindOpts) {
+              s3BlindOpts = false;
+              renderAll();
+            }
+          });
+          modeBar.append(blindModeBtn, showOptsBtn);
+          box.appendChild(modeBar);
+
           var cur = items[nav3.idx];
           var locked = !isTeacher && !s3Played && !s3Picked;
           var optNodes = {};
-          var liveTag = el('span', 'kmzLLiveTag', s3Picked ? '可點題幹或各選項旁的 🔊 重聽對照！' : (locked ? '👆 先按左側播放本題，聽完再選出最自然的回答！' : '🎧 可點各選項右側 🔊 單獨重聽'));
+          var liveTag = el('span', 'kmzLLiveTag', s3Picked
+            ? '可點題幹或各選項旁的 🔊 重聽對照！'
+            : (locked
+              ? (s3BlindOpts ? '👆 先按播放本題，聽完題幹與 A～D 再作答！' : '👆 先按播放題幹，聽完題目直接看下方 A～D 作答！')
+              : (s3BlindOpts ? '🎧 可點各選項右側 🔊 單獨重聽' : '👀 聽完題目可直接閱讀 A～D 選出最適當回答')));
 
           var hero = el('div', 'kmzLAudioHero');
-          var playAllBtn = el('button', 'kmzLPlayBigBtn', '▶ 播放本題（題幹＋A～D）');
-          playAllBtn.type = 'button';
-          playAllBtn.addEventListener('click', function () {
+          function runPlayAll() {
             unlockS3();
             var seq = [{ key: 'STEM', audio: cur.stemAudio, fallbackText: cur.stem, pauseAfter: 500 }];
             cur.options.forEach(function (o) {
               seq.push({ key: o.key, audio: o.audio, fallbackText: o.key + '. ' + o.text, pauseAfter: 420 });
             });
             playSequence(seq, {
-              rate: rate,
+              getRate: function () { return rate; },
               onItemStart: function (i, it) {
                 Object.keys(optNodes).forEach(function (k) { optNodes[k].classList.remove('isSpeaking'); });
                 if (it.key === 'STEM') liveTag.textContent = '🔊 正在播放題幹…';
@@ -2029,14 +2044,20 @@
                 liveTag.textContent = '✓ 播放完畢，請選出最適合的回答！';
               }
             });
-          });
-          var stemBtn = el('button', 'kmzG1NavBtn', '🔊 只重聽題幹');
-          stemBtn.type = 'button';
-          stemBtn.addEventListener('click', function () {
+          }
+          function runPlayStem() {
             unlockS3();
-            liveTag.textContent = '🔊 重播題幹…';
-            playClip(cur.stemAudio, { rate: rate, fallbackText: cur.stem, onEnd: function () { liveTag.textContent = '✓ 題幹播放完畢'; } });
-          });
+            liveTag.textContent = '🔊 正在播放題幹…';
+            playClip(cur.stemAudio, { rate: rate, fallbackText: cur.stem, onEnd: function () { liveTag.textContent = '✓ 題幹播放完畢，請選出最適合的回答！'; } });
+          }
+
+          var playAllBtn = el('button', s3BlindOpts ? 'kmzLPlayBigBtn' : 'kmzG1NavBtn', '▶ 播放本題（題幹＋A～D）');
+          playAllBtn.type = 'button';
+          playAllBtn.addEventListener('click', runPlayAll);
+
+          var stemBtn = el('button', s3BlindOpts ? 'kmzG1NavBtn' : 'kmzLPlayBigBtn', s3BlindOpts ? '🔊 只重聽題幹' : '🔊 播放題幹');
+          stemBtn.type = 'button';
+          stemBtn.addEventListener('click', runPlayStem);
 
           function unlockS3() {
             if (!s3Played) {
@@ -2048,7 +2069,8 @@
             }
           }
 
-          hero.append(playAllBtn, stemBtn, buildInlineSpeedControl(), liveTag);
+          if (s3BlindOpts) hero.append(playAllBtn, stemBtn, buildInlineSpeedControl(), liveTag);
+          else hero.append(stemBtn, playAllBtn, buildInlineSpeedControl(), liveTag);
           box.appendChild(hero);
 
           if (s3Picked) {
@@ -2356,6 +2378,10 @@
     '.kmzLCardTitle{margin:0;font-size:18px;font-weight:900;color:#f8fafc}',
     '.kmzLHeadRight{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
     '.kmzLBadge{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(56,189,248,.16);border:1px solid rgba(125,211,252,.45);color:#bae6fd}',
+    '.kmzS3ModeBar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:5px;border-radius:11px;background:rgba(15,23,42,.72);border:1px solid rgba(148,163,184,.32)}',
+    '.kmzS3ModeBtn{min-height:42px;padding:8px 12px;border-radius:8px;border:1px solid transparent;background:transparent;color:#cbd5e1;font:inherit;font-size:14.5px;font-weight:800;cursor:pointer;transition:all .14s;text-align:center}',
+    '.kmzS3ModeBtn:hover{background:rgba(125,211,252,.1);color:#f8fafc}',
+    '.kmzS3ModeBtn.isActive{background:rgba(56,189,248,.22);border-color:#7dd3fc;color:#ffffff;box-shadow:0 2px 8px rgba(56,189,248,.18)}',
     '.kmzLAudioHero{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(30,41,59,.8);border:1px solid rgba(125,211,252,.35)}',
     '.kmzLPlayBigBtn{min-height:46px;padding:10px 18px;border-radius:10px;border:1px solid #38bdf8;background:linear-gradient(135deg,#0284c7,#0ea5e9);color:#ffffff;font:inherit;font-size:16px;font-weight:900;cursor:pointer;transition:transform .12s,filter .15s}',
     '.kmzLPlayBigBtn:hover{filter:brightness(1.08)}',
