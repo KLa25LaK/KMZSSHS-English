@@ -615,7 +615,11 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c01.mp3",
       "tokens": [
-        "This famous author is ",
+        "This famous ",
+        {
+          "blank": "author"
+        },
+        " is ",
         {
           "blank": "credited"
         },
@@ -623,15 +627,26 @@
         {
           "blank": "bringing"
         },
-        " lively phrases into daily English."
+        " lively ",
+        {
+          "blank": "phrases"
+        },
+        " into ",
+        {
+          "blank": "daily"
+        },
+        " English."
       ],
       "choices": [
-        "credited",
-        "credit",
-        "bringing",
+        "created",
         "breaking",
-        "buying",
-        "created"
+        "places",
+        "phrases",
+        "credit",
+        "daily",
+        "author",
+        "bringing",
+        "credited"
       ],
       "phraseNote": "be credited with + V-ing（被歸功於……）：別把 credited 和 credit card 混淆。",
       "tip": "注意 credited 尾音 -ed 與後面的 with 連音時較輕，要靠語境與文法一起抓。"
@@ -643,7 +658,15 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c02.mp3",
       "tokens": [
-        "I really want to join, but I have to ",
+        "I ",
+        {
+          "blank": "really"
+        },
+        " want to ",
+        {
+          "blank": "join"
+        },
+        ", but I have to ",
         {
           "blank": "turn"
         },
@@ -651,15 +674,22 @@
         {
           "blank": "down"
         },
-        " tonight."
+        " ",
+        {
+          "blank": "tonight"
+        },
+        "."
       ],
       "choices": [
-        "turn",
-        "return",
-        "down",
-        "on",
+        "town",
         "up",
-        "town"
+        "return",
+        "tonight",
+        "today",
+        "down",
+        "join",
+        "really",
+        "turn"
       ],
       "phraseNote": "turn sb down（拒絕某人）：代名詞 him 必須放在 turn 和 down 中間。",
       "tip": "連音重點：turn him down 唸快時 h 會弱化，聽起來像 turn-im down。"
@@ -671,23 +701,38 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c03.mp3",
       "tokens": [
-        "She wears her heart on her ",
+        "She ",
+        {
+          "blank": "wears"
+        },
+        " her ",
+        {
+          "blank": "heart"
+        },
+        " on her ",
         {
           "blank": "sleeve"
         },
-        ", so everyone knows how she ",
+        ", so ",
+        {
+          "blank": "everyone"
+        },
+        " knows how she ",
         {
           "blank": "feels"
         },
         "."
       ],
       "choices": [
+        "everyone",
+        "wears",
         "sleeve",
-        "sleep",
-        "leaves",
         "feels",
         "falls",
-        "fills"
+        "sleep",
+        "fills",
+        "heart",
+        "leaves"
       ],
       "phraseNote": "wear one's heart on one's sleeve（把情感表露無遺）：比喻喜怒哀樂全寫在臉上。",
       "tip": "注意長母音 sleeve /sliːv/ 與 sleep 尾音不同；feels 也別聽成 fills。"
@@ -699,23 +744,38 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c04.mp3",
       "tokens": [
-        "That quiet room is ",
+        "That ",
+        {
+          "blank": "quiet"
+        },
+        " room is ",
         {
           "blank": "not"
         },
-        " strictly for teachers; students can ",
+        " ",
+        {
+          "blank": "strictly"
+        },
+        " for ",
+        {
+          "blank": "teachers"
+        },
+        "; students can ",
         {
           "blank": "use"
         },
         " it too."
       ],
       "choices": [
-        "not",
         "now",
-        "no",
+        "teachers",
+        "strictly",
+        "not",
+        "quite",
+        "lose",
+        "quiet",
         "use",
-        "choose",
-        "lose"
+        "choose"
       ],
       "phraseNote": "not strictly for ...（並非完全只限於……）：注意句首否定轉折。",
       "tip": "否定詞 not 緊接 strictly 時唸得很快，漏聽就會把意思完全反過來。"
@@ -727,23 +787,38 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c05.mp3",
       "tokens": [
-        "The theater opens at nine ",
+        "The ",
+        {
+          "blank": "theater"
+        },
+        " ",
+        {
+          "blank": "opens"
+        },
+        " at nine ",
         {
           "blank": "fifteen"
         },
-        " and closes ",
+        " and ",
+        {
+          "blank": "closes"
+        },
+        " ",
         {
           "blank": "before"
         },
         " six o'clock."
       ],
       "choices": [
-        "fifteen",
-        "fifty",
         "five",
-        "before",
+        "theater",
+        "fifty",
+        "closes",
         "after",
-        "at"
+        "before",
+        "often",
+        "opens",
+        "fifteen"
       ],
       "phraseNote": "",
       "tip": "時間數字經典陷阱：fifteen（重音在後 -teen）vs fifty（重音在前 fif-）。"
@@ -755,23 +830,37 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c06.mp3",
       "tokens": [
-        "Catchy sayings ",
+        {
+          "blank": "Catchy"
+        },
+        " sayings ",
         {
           "blank": "spread"
         },
-        " quickly from wooden theaters to ",
+        " ",
+        {
+          "blank": "quickly"
+        },
+        " from ",
+        {
+          "blank": "wooden"
+        },
+        " theaters to ",
         {
           "blank": "busy"
         },
         " streets."
       ],
       "choices": [
-        "spread",
         "spend",
-        "speak",
-        "busy",
+        "spread",
+        "wooden",
         "easy",
-        "noisy"
+        "noisy",
+        "Catchy",
+        "speak",
+        "quickly",
+        "busy"
       ],
       "phraseNote": "",
       "tip": "子音群辨識：spread（傳播）常被誤聽成 spend（花費），看 quickly 就更確定。"
@@ -783,7 +872,18 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c07.mp3",
       "tokens": [
-        "Telling a light joke is a great way to ",
+        {
+          "blank": "Telling"
+        },
+        " a ",
+        {
+          "blank": "light"
+        },
+        " joke is a ",
+        {
+          "blank": "great"
+        },
+        " way to ",
         {
           "blank": "break"
         },
@@ -794,12 +894,15 @@
         "."
       ],
       "choices": [
-        "break",
-        "bring",
-        "bake",
-        "ice",
         "eyes",
-        "rice"
+        "rice",
+        "great",
+        "light",
+        "bring",
+        "ice",
+        "bake",
+        "Telling",
+        "break"
       ],
       "phraseNote": "break the ice（打破僵局）：緩和初次見面或尷尬的氣氛。",
       "tip": "ice /aɪs/ 是無聲子音 s 結尾，eyes /aɪz/ 是有聲 z 結尾，注意聽字尾！"
@@ -811,7 +914,19 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c08.mp3",
       "tokens": [
-        "My cousin hopes to study history and become a ",
+        "My ",
+        {
+          "blank": "cousin"
+        },
+        " ",
+        {
+          "blank": "hopes"
+        },
+        " to study ",
+        {
+          "blank": "history"
+        },
+        " and become a ",
         {
           "blank": "historian"
         },
@@ -822,12 +937,15 @@
         "."
       ],
       "choices": [
-        "historian",
-        "history",
         "story",
+        "date",
         "day",
+        "helps",
+        "history",
+        "historian",
+        "cousin",
         "way",
-        "date"
+        "hopes"
       ],
       "phraseNote": "",
       "tip": "重音提醒：his-TO-ri-an 重音在第二音節，跟 HIS-to-ry 重音位置不同！"
@@ -839,23 +957,38 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c09.mp3",
       "tokens": [
-        "The bright yellow title really ",
+        "The ",
+        {
+          "blank": "bright"
+        },
+        " ",
+        {
+          "blank": "yellow"
+        },
+        " title really ",
         {
           "blank": "stands"
         },
-        " out on the dark ",
+        " ",
+        {
+          "blank": "out"
+        },
+        " on the dark ",
         {
           "blank": "poster"
         },
         "."
       ],
       "choices": [
-        "stands",
         "starts",
-        "stays",
+        "pasta",
+        "out",
         "poster",
         "post",
-        "pasta"
+        "stays",
+        "stands",
+        "bright",
+        "yellow"
       ],
       "phraseNote": "stand out（顯眼；出眾）：形容在畫面或人群中特別突出。",
       "tip": "stands out 連唸起來像 stan-zout，不要聽成 starts out。"
@@ -867,23 +1000,38 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c10.mp3",
       "tokens": [
-        "The weather turned ",
+        "The ",
+        {
+          "blank": "weather"
+        },
+        " ",
+        {
+          "blank": "turned"
+        },
+        " ",
         {
           "blank": "bitter"
         },
-        ", so we decided to ",
+        ", so we ",
+        {
+          "blank": "decided"
+        },
+        " to ",
         {
           "blank": "cancel"
         },
         " our camping trip."
       ],
       "choices": [
-        "bitter",
+        "decided",
+        "castle",
         "better",
-        "butter",
-        "cancel",
+        "turned",
+        "bitter",
         "council",
-        "castle"
+        "cancel",
+        "butter",
+        "weather"
       ],
       "phraseNote": "turn bitter（天氣轉為刺骨寒冷）：bitter 除了苦味，也常形容刺骨寒風。",
       "tip": "超強近音陷阱：bitter（刺骨的）vs better（更好的），一定要聽後面是 cancel！"
@@ -895,7 +1043,19 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c11.mp3",
       "tokens": [
-        "She lent me her English notes, so I bought her tea ",
+        "She ",
+        {
+          "blank": "lent"
+        },
+        " me her English ",
+        {
+          "blank": "notes"
+        },
+        ", so I ",
+        {
+          "blank": "bought"
+        },
+        " her tea ",
         {
           "blank": "in"
         },
@@ -906,11 +1066,14 @@
         "."
       ],
       "choices": [
-        "in",
+        "bought",
+        "notes",
+        "lent",
+        "turn",
+        "return",
         "on",
         "at",
-        "return",
-        "turn",
+        "in",
         "retire"
       ],
       "phraseNote": "in return（作為回報；回禮）：常見於朋友互助對話。",
@@ -923,11 +1086,23 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c12.mp3",
       "tokens": [
-        "This bookstore is ",
+        "This ",
+        {
+          "blank": "bookstore"
+        },
+        " is ",
         {
           "blank": "no"
         },
-        " longer open after ",
+        " ",
+        {
+          "blank": "longer"
+        },
+        " ",
+        {
+          "blank": "open"
+        },
+        " after ",
         {
           "blank": "December"
         },
@@ -935,11 +1110,14 @@
       ],
       "choices": [
         "no",
-        "not",
+        "open",
         "now",
-        "December",
+        "bookstore",
+        "longer",
+        "September",
         "November",
-        "September"
+        "December",
+        "not"
       ],
       "phraseNote": "no longer（不再……）：等同 not ... anymore。",
       "tip": "no longer 是否定關鍵片語，漏聽 no 就會誤以為「之後還會繼續開」。"
@@ -951,7 +1129,19 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c13.mp3",
       "tokens": [
-        "In modern speech, addiction usually ",
+        "In ",
+        {
+          "blank": "modern"
+        },
+        " ",
+        {
+          "blank": "speech"
+        },
+        ", ",
+        {
+          "blank": "addiction"
+        },
+        " usually ",
         {
           "blank": "refers"
         },
@@ -962,12 +1152,15 @@
         " habit."
       ],
       "choices": [
-        "refers",
-        "prefers",
         "offers",
+        "speech",
+        "heavy",
+        "addiction",
+        "prefers",
+        "refers",
+        "modern",
         "unhealthy",
-        "healthy",
-        "heavy"
+        "healthy"
       ],
       "phraseNote": "refer to（意指……；指的是……）：別和 prefer（較喜歡）聽混。",
       "tip": "unhealthy 字首 un- 很短，仔細聽否定前綴才不會把「不健康」聽成「健康」。"
@@ -979,23 +1172,37 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c14.mp3",
       "tokens": [
-        "Few students are ",
+        {
+          "blank": "Few"
+        },
+        " ",
+        {
+          "blank": "students"
+        },
+        " are ",
         {
           "blank": "familiar"
         },
-        " with the new school ",
+        " with the ",
+        {
+          "blank": "new"
+        },
+        " school ",
         {
           "blank": "policy"
         },
         " yet."
       ],
       "choices": [
-        "familiar",
+        "new",
+        "police",
         "family",
+        "polite",
         "similar",
         "policy",
-        "police",
-        "polite"
+        "familiar",
+        "students",
+        "Few"
       ],
       "phraseNote": "be familiar with（熟悉……）；句首 Few 代表「幾乎沒有（否定）」。",
       "tip": "近音雙殺：familiar vs family；policy（政策，重音在前）vs police（警察，重音在後）！"
@@ -1011,19 +1218,34 @@
         {
           "blank": "play"
         },
-        " it safe and leave ",
+        " it ",
+        {
+          "blank": "safe"
+        },
+        " and ",
+        {
+          "blank": "leave"
+        },
+        " ",
         {
           "blank": "twenty"
         },
-        " minutes before the show."
+        " minutes ",
+        {
+          "blank": "before"
+        },
+        " the show."
       ],
       "choices": [
-        "play",
-        "pay",
-        "pray",
-        "twenty",
+        "before",
+        "plenty",
         "twelve",
-        "plenty"
+        "pay",
+        "twenty",
+        "play",
+        "leave",
+        "pray",
+        "safe"
       ],
       "phraseNote": "play it safe（安全起見；保守起見）：口語對話非常常出現。",
       "tip": "play it safe 連唸像 play-it-safe，且 twenty 別和 twelve 或 plenty 混淆。"
@@ -1039,19 +1261,34 @@
         {
           "blank": "hardly"
         },
-        " helped with the project, so he felt ",
+        " ",
+        {
+          "blank": "helped"
+        },
+        " with the ",
+        {
+          "blank": "project"
+        },
+        ", so he ",
+        {
+          "blank": "felt"
+        },
+        " ",
         {
           "blank": "guilty"
         },
         " later."
       ],
       "choices": [
-        "hardly",
         "hard",
-        "heart",
         "guilty",
+        "felt",
         "busy",
-        "lucky"
+        "hardly",
+        "project",
+        "heart",
+        "lucky",
+        "helped"
       ],
       "phraseNote": "hardly（幾乎不）：本身是否定副詞，不是「很努力地（hard）」！",
       "tip": "考場頭號陷阱：work hard（努力）vs hardly work（幾乎不工作），意思完全相反！"
@@ -1063,7 +1300,15 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c17.mp3",
       "tokens": [
-        "That hopeful quote first ",
+        "That ",
+        {
+          "blank": "hopeful"
+        },
+        " ",
+        {
+          "blank": "quote"
+        },
+        " first ",
         {
           "blank": "came"
         },
@@ -1071,15 +1316,22 @@
         {
           "blank": "comedy"
         },
-        " on stage."
+        " on ",
+        {
+          "blank": "stage"
+        },
+        "."
       ],
       "choices": [
-        "came",
-        "comes",
+        "stage",
         "became",
         "comedy",
+        "community",
+        "comes",
         "company",
-        "community"
+        "hopeful",
+        "quote",
+        "came"
       ],
       "phraseNote": "come from（出自……；來自……）。",
       "tip": "comedy（喜劇）重音在第一音節 COM-e-dy，別誤聽成 company（公司）。"
@@ -1091,11 +1343,23 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L01/c18.mp3",
       "tokens": [
-        "The whole ",
+        "The ",
+        {
+          "blank": "whole"
+        },
+        " ",
         {
           "blank": "audience"
         },
-        " stood up and clapped after the ",
+        " ",
+        {
+          "blank": "stood"
+        },
+        " up and ",
+        {
+          "blank": "clapped"
+        },
+        " after the ",
         {
           "blank": "final"
         },
@@ -1103,11 +1367,14 @@
       ],
       "choices": [
         "audience",
-        "author",
+        "clapped",
         "office",
+        "first",
         "final",
+        "whole",
         "fine",
-        "first"
+        "author",
+        "stood"
       ],
       "phraseNote": "",
       "tip": "audience（觀眾）與 author（作者）字首 au- 很像，聽後面的 stood up and clapped 即可區分。"
@@ -1119,23 +1386,37 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L01/c19.mp3",
       "tokens": [
-        "Graduates feel excited about the ",
+        {
+          "blank": "Graduates"
+        },
+        " feel ",
+        {
+          "blank": "excited"
+        },
+        " about the ",
         {
           "blank": "endless"
         },
-        " opportunities waiting ",
+        " ",
+        {
+          "blank": "opportunities"
+        },
+        " waiting ",
         {
           "blank": "ahead"
         },
         "."
       ],
       "choices": [
-        "endless",
-        "less",
-        "unless",
+        "Graduates",
+        "excited",
+        "opportunities",
         "ahead",
-        "a head",
-        "behind"
+        "endless",
+        "unless",
+        "behind",
+        "expected",
+        "less"
       ],
       "phraseNote": "",
       "tip": "endless（無盡的）和 unless（除非）發音近似，注意聽開頭的 en-。"
@@ -1151,19 +1432,34 @@
         {
           "blank": "keep"
         },
-        " in mind that spoken phrases ",
+        " in ",
+        {
+          "blank": "mind"
+        },
+        " that ",
+        {
+          "blank": "spoken"
+        },
+        " ",
+        {
+          "blank": "phrases"
+        },
+        " ",
         {
           "blank": "adapt"
         },
         " over time."
       ],
       "choices": [
-        "keep",
         "sleep",
-        "cheap",
+        "spoken",
+        "keep",
+        "mind",
         "adapt",
+        "accept",
+        "cheap",
         "adopt",
-        "accept"
+        "phrases"
       ],
       "phraseNote": "keep in mind that ...（牢記……）。",
       "tip": "adapt（適應，母音 /æ/）與 adopt（領養／採用，母音 /ɑː/）是高中必考近音字！"

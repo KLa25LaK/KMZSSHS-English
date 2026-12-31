@@ -1585,6 +1585,107 @@
           audioBar.append(playBtn, buildInlineSpeedControl());
           box.appendChild(audioBar);
 
+          function setSlotWord(targetIdx, word) {
+            if (targetIdx < 0 || targetIdx >= blanks.length || isDone) return;
+            s1Sel[targetIdx] = word;
+            s1SlotSt[targetIdx] = '';
+            renderAll();
+          }
+
+          function moveOrSwapSlot(fromIdx, toIdx) {
+            if (isDone || fromIdx < 0 || fromIdx >= blanks.length) return;
+            if (toIdx === null || toIdx === undefined) {
+              // Dropped outside any slot: clear source slot back to word bank
+              if (s1Sel[fromIdx]) {
+                s1Sel[fromIdx] = '';
+                s1SlotSt[fromIdx] = '';
+                renderAll();
+              }
+              return;
+            }
+            if (toIdx === fromIdx || toIdx < 0 || toIdx >= blanks.length) return;
+            var movedWord = s1Sel[fromIdx];
+            var targetWord = s1Sel[toIdx];
+            s1Sel[toIdx] = movedWord;
+            s1Sel[fromIdx] = targetWord || '';
+            s1SlotSt[fromIdx] = '';
+            s1SlotSt[toIdx] = '';
+            renderAll();
+          }
+
+          function bindDragPointer(srcEl, word, fromSlotIdx, onSimpleTap) {
+            srcEl.addEventListener('pointerdown', function (ev) {
+              if (isDone) return;
+              if (ev.button !== undefined && ev.button !== 0) return;
+              var startX = ev.clientX;
+              var startY = ev.clientY;
+              var moved = false;
+              var ghost = null;
+              var hoveredSlot = null;
+
+              function findDropSlot(cx, cy) {
+                var pad = 12;
+                for (var si = 0; si < slotNodes.length; si++) {
+                  var rect = slotNodes[si].el.getBoundingClientRect();
+                  if (cx >= rect.left - pad && cx <= rect.right + pad && cy >= rect.top - pad && cy <= rect.bottom + pad) {
+                    return slotNodes[si];
+                  }
+                }
+                return null;
+              }
+              function clearHover() {
+                slotNodes.forEach(function (sn) { sn.el.classList.remove('isDropTarget'); });
+                hoveredSlot = null;
+              }
+              function onMove(mv) {
+                var dx = mv.clientX - startX;
+                var dy = mv.clientY - startY;
+                if (!moved && (dx * dx + dy * dy) > 36) {
+                  moved = true;
+                  ghost = el('div', 'kmzLDragGhost', word);
+                  document.body.appendChild(ghost);
+                  srcEl.classList.add('isDraggingSrc');
+                }
+                if (!moved) return;
+                mv.preventDefault();
+                ghost.style.left = mv.clientX + 'px';
+                ghost.style.top = mv.clientY + 'px';
+                var hitSlot = findDropSlot(mv.clientX, mv.clientY);
+                if (hitSlot !== hoveredSlot) {
+                  clearHover();
+                  if (hitSlot && hitSlot.idx !== fromSlotIdx) {
+                    hoveredSlot = hitSlot;
+                    hitSlot.el.classList.add('isDropTarget');
+                  }
+                }
+              }
+              function finish(upEv, cancelled) {
+                window.removeEventListener('pointermove', onMove, { passive: false });
+                window.removeEventListener('pointerup', onUp);
+                window.removeEventListener('pointercancel', onCancel);
+                srcEl.classList.remove('isDraggingSrc');
+                if (ghost && ghost.parentNode) ghost.parentNode.removeChild(ghost);
+                var droppedOn = !cancelled && moved ? (findDropSlot(upEv.clientX, upEv.clientY) || hoveredSlot) : null;
+                clearHover();
+                if (cancelled) return;
+                if (moved) {
+                  if (fromSlotIdx >= 0) {
+                    moveOrSwapSlot(fromSlotIdx, droppedOn ? droppedOn.idx : null);
+                  } else if (droppedOn) {
+                    setSlotWord(droppedOn.idx, word);
+                  }
+                } else if (onSimpleTap) {
+                  onSimpleTap();
+                }
+              }
+              function onUp(upEv) { finish(upEv, false); }
+              function onCancel(upEv) { finish(upEv, true); }
+              window.addEventListener('pointermove', onMove, { passive: false });
+              window.addEventListener('pointerup', onUp);
+              window.addEventListener('pointercancel', onCancel);
+            });
+          }
+
           var sentWrap = el('div', 'kmzLDictSent');
           var slotNodes = [];
           var bIdx = 0;
@@ -1615,21 +1716,21 @@
               });
               sentWrap.appendChild(inp);
             } else {
-              var slotBtn = el('button', 'kmzLDictSlot' + (val ? ' isFilled' : ''), val || ('拖到空格 ' + (slotIndex + 1)));
+              var slotBtn = el('button', 'kmzLDictSlot' + (val ? ' isFilled' : ''), val || ('空格 ' + (slotIndex + 1)));
               slotBtn.type = 'button';
               if (stFlag === 'hit') slotBtn.classList.add('isHit');
               else if (stFlag === 'miss') slotBtn.classList.add('isMiss');
               if (isDone) {
                 slotBtn.disabled = true;
               } else {
-                slotBtn.title = val ? '點一下可清空，或直接拖新字蓋掉' : '將下方字塊拖曳到此格';
-                slotBtn.addEventListener('click', function () {
-                  if (s1Sel[slotIndex]) {
+                slotBtn.title = val ? '可拖到其他空格對調／移動，拖出空格或輕點可清空' : '將下方字塊拖曳到此格';
+                if (val) {
+                  bindDragPointer(slotBtn, val, slotIndex, function () {
                     s1Sel[slotIndex] = '';
                     s1SlotSt[slotIndex] = '';
                     renderAll();
-                  }
-                });
+                  });
+                }
               }
               slotNodes.push({ idx: slotIndex, el: slotBtn });
               sentWrap.appendChild(slotBtn);
@@ -1637,88 +1738,19 @@
           });
           box.appendChild(sentWrap);
 
-          function setSlotWord(targetIdx, word) {
-            if (targetIdx < 0 || targetIdx >= blanks.length || isDone) return;
-            s1Sel[targetIdx] = word;
-            s1SlotSt[targetIdx] = '';
-            renderAll();
-          }
-
           if (!s1Typing && !isDone) {
             var bankWrap = el('div', 'kmzLChoiceBank');
-            bankWrap.appendChild(el('span', 'kmzLBankLabel', '✋ 把字塊「拖曳」進上方空格（重複拖新字可直接蓋掉；輕點字塊也可快填）：'));
+            bankWrap.appendChild(el('span', 'kmzLBankLabel', '✋ 把字塊「拖曳」進上方空格（可從其中一格拖到另一格對調／移動，拖新字可直接蓋掉；輕點字塊也可快填）：'));
             var bankRow = el('div', 'kmzLChipRow');
             (cur.choices || []).forEach(function (ch) {
               var used = s1Sel.indexOf(ch) !== -1;
               var cb = el('button', 'kmzLWordChip' + (used ? ' isUsed' : ''), ch);
               cb.type = 'button';
-              cb.addEventListener('pointerdown', function (ev) {
-                if (ev.button !== undefined && ev.button !== 0) return;
-                var startX = ev.clientX;
-                var startY = ev.clientY;
-                var moved = false;
-                var ghost = null;
-                var hoveredSlot = null;
-
-                function findDropSlot(cx, cy) {
-                  var pad = 12;
-                  for (var si = 0; si < slotNodes.length; si++) {
-                    var rect = slotNodes[si].el.getBoundingClientRect();
-                    if (cx >= rect.left - pad && cx <= rect.right + pad && cy >= rect.top - pad && cy <= rect.bottom + pad) {
-                      return slotNodes[si];
-                    }
-                  }
-                  return null;
-                }
-                function clearHover() {
-                  slotNodes.forEach(function (sn) { sn.el.classList.remove('isDropTarget'); });
-                  hoveredSlot = null;
-                }
-                function onMove(mv) {
-                  var dx = mv.clientX - startX;
-                  var dy = mv.clientY - startY;
-                  if (!moved && (dx * dx + dy * dy) > 36) {
-                    moved = true;
-                    ghost = el('div', 'kmzLDragGhost', ch);
-                    document.body.appendChild(ghost);
-                    cb.classList.add('isDraggingSrc');
-                  }
-                  if (!moved) return;
-                  mv.preventDefault();
-                  ghost.style.left = mv.clientX + 'px';
-                  ghost.style.top = mv.clientY + 'px';
-                  var hitSlot = findDropSlot(mv.clientX, mv.clientY);
-                  if (hitSlot !== hoveredSlot) {
-                    clearHover();
-                    if (hitSlot) {
-                      hoveredSlot = hitSlot;
-                      hitSlot.el.classList.add('isDropTarget');
-                    }
-                  }
-                }
-                function finish(upEv, cancelled) {
-                  window.removeEventListener('pointermove', onMove, { passive: false });
-                  window.removeEventListener('pointerup', onUp);
-                  window.removeEventListener('pointercancel', onCancel);
-                  cb.classList.remove('isDraggingSrc');
-                  if (ghost && ghost.parentNode) ghost.parentNode.removeChild(ghost);
-                  var droppedOn = !cancelled && moved ? (findDropSlot(upEv.clientX, upEv.clientY) || hoveredSlot) : null;
-                  clearHover();
-                  if (cancelled) return;
-                  if (moved) {
-                    if (droppedOn) setSlotWord(droppedOn.idx, ch);
-                  } else {
-                    var missPos = s1SlotSt.indexOf('miss');
-                    var emptyPos = s1Sel.indexOf('');
-                    var target = missPos !== -1 ? missPos : (emptyPos !== -1 ? emptyPos : (blanks.length - 1));
-                    setSlotWord(target, ch);
-                  }
-                }
-                function onUp(upEv) { finish(upEv, false); }
-                function onCancel(upEv) { finish(upEv, true); }
-                window.addEventListener('pointermove', onMove, { passive: false });
-                window.addEventListener('pointerup', onUp);
-                window.addEventListener('pointercancel', onCancel);
+              bindDragPointer(cb, ch, -1, function () {
+                var missPos = s1SlotSt.indexOf('miss');
+                var emptyPos = s1Sel.indexOf('');
+                var target = missPos !== -1 ? missPos : (emptyPos !== -1 ? emptyPos : (blanks.length - 1));
+                setSlotWord(target, ch);
               });
               bankRow.appendChild(cb);
             });
@@ -2363,8 +2395,10 @@
     '.kmzLGoodLine{margin:0;color:#86efac;font-weight:700;line-height:1.55}',
     '.kmzLScriptBox{padding:12px 14px;border-radius:10px;background:rgba(30,41,59,.78);border:1px solid rgba(148,163,184,.3);display:grid;gap:6px}',
     '.kmzLDictSent{padding:16px;border-radius:12px;background:rgba(30,41,59,.85);border:1px solid var(--line,#4a6085);font-size:18px;font-weight:700;line-height:2.15;color:#f8fafc}',
-    '.kmzLDictSlot{display:inline-flex;align-items:center;justify-content:center;min-width:110px;padding:3px 12px;margin:0 4px;border-radius:8px;border:2px dashed #7dd3fc;background:rgba(15,23,42,.85);color:#94a3b8;font:inherit;font-size:17px;font-weight:900;cursor:pointer;vertical-align:baseline;transition:transform .12s,border-color .12s,background .12s,box-shadow .12s}',
-    '.kmzLDictSlot.isFilled{border-style:solid;color:#7dd3fc;background:rgba(56,189,248,.16)}',
+    '.kmzLDictSlot{display:inline-flex;align-items:center;justify-content:center;min-width:86px;padding:3px 11px;margin:2px 4px;border-radius:8px;border:2px dashed #7dd3fc;background:rgba(15,23,42,.85);color:#94a3b8;font:inherit;font-size:17px;font-weight:900;cursor:pointer;vertical-align:baseline;transition:transform .12s,border-color .12s,background .12s,box-shadow .12s}',
+    '.kmzLDictSlot.isFilled{border-style:solid;color:#7dd3fc;background:rgba(56,189,248,.16);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}',
+    '.kmzLDictSlot.isFilled:active{cursor:grabbing}',
+    '.kmzLDictSlot.isDraggingSrc{opacity:.38}',
     '.kmzLDictSlot.isDropTarget{border-style:solid!important;border-color:#fbbf24!important;background:rgba(251,191,36,.24)!important;color:#fef3c7!important;transform:scale(1.06);box-shadow:0 0 0 3px rgba(251,191,36,.32)}',
     '.kmzLDictSlot.isHit,.kmzLDictInput.isHit{border-color:#22c55e!important;background:rgba(34,197,94,.22)!important;color:#bbf7d0!important}',
     '.kmzLDictSlot.isMiss,.kmzLDictInput.isMiss{border-color:#f43f5e!important;background:rgba(244,63,94,.22)!important;color:#fecdd3!important}',

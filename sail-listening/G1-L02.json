@@ -615,7 +615,15 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c01.mp3",
       "tokens": [
-        "This corner shop offers a huge ",
+        "This ",
+        {
+          "blank": "corner"
+        },
+        " shop ",
+        {
+          "blank": "offers"
+        },
+        " a huge ",
         {
           "blank": "selection"
         },
@@ -623,15 +631,22 @@
         {
           "blank": "drinks"
         },
-        " and snacks."
+        " and ",
+        {
+          "blank": "snacks"
+        },
+        "."
       ],
       "choices": [
-        "selection",
         "section",
-        "station",
         "drinks",
-        "dishes",
-        "brings"
+        "station",
+        "corner",
+        "snacks",
+        "offers",
+        "selection",
+        "brings",
+        "dishes"
       ],
       "phraseNote": "a huge selection of ...（種類繁多的……）",
       "tip": "注意音節數：selection（三音節，選擇）vs section（兩音節，區塊）。"
@@ -643,23 +658,37 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c02.mp3",
       "tokens": [
-        "Excuse me, could I ",
+        {
+          "blank": "Excuse"
+        },
+        " me, could I ",
         {
           "blank": "ask"
         },
-        " for less ",
+        " for ",
+        {
+          "blank": "less"
+        },
+        " ",
         {
           "blank": "sugar"
         },
-        " in my soybean milk?"
+        " in my ",
+        {
+          "blank": "soybean"
+        },
+        " milk?"
       ],
       "choices": [
-        "ask",
-        "act",
-        "answer",
         "sugar",
+        "Excuse",
         "salt",
-        "sauce"
+        "soybean",
+        "answer",
+        "ask",
+        "sauce",
+        "act",
+        "less"
       ],
       "phraseNote": "ask for + 名詞（點餐指定／要求……）：如 ask for less sugar / less ice。",
       "tip": "ask for 連音時 k 音輕化，聽起來很像 as-for。"
@@ -671,23 +700,37 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c03.mp3",
       "tokens": [
-        "Relax! We still have ",
+        {
+          "blank": "Relax"
+        },
+        "! We still have ",
         {
           "blank": "plenty"
         },
-        " of time before the ",
+        " of ",
+        {
+          "blank": "time"
+        },
+        " before the ",
         {
           "blank": "eight"
         },
-        " fifteen bus."
+        " ",
+        {
+          "blank": "fifteen"
+        },
+        " bus."
       ],
       "choices": [
-        "plenty",
         "twenty",
-        "empty",
-        "eight",
+        "Relax",
+        "fifty",
+        "time",
         "eighteen",
-        "late"
+        "eight",
+        "fifteen",
+        "empty",
+        "plenty"
       ],
       "phraseNote": "plenty of + 名詞（大量／充足的……）",
       "tip": "經典近音陷阱：plenty（很多）vs twenty（二十）；eight fifteen 別聽成 eighteen。"
@@ -699,7 +742,19 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c04.mp3",
       "tokens": [
-        "Farm workers needed heavy meals for long hours of ",
+        "Farm ",
+        {
+          "blank": "workers"
+        },
+        " ",
+        {
+          "blank": "needed"
+        },
+        " ",
+        {
+          "blank": "heavy"
+        },
+        " meals for long hours of ",
         {
           "blank": "physical"
         },
@@ -710,12 +765,15 @@
         "."
       ],
       "choices": [
+        "heavy",
+        "work",
+        "local",
+        "walk",
+        "needed",
+        "week",
         "physical",
         "typical",
-        "local",
-        "work",
-        "walk",
-        "week"
+        "workers"
       ],
       "phraseNote": "",
       "tip": "work /wɜːrk/ 有捲舌音，walk /wɔːk/ 沒有，搭配 Farm workers 語境很清楚。"
@@ -727,23 +785,38 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c05.mp3",
       "tokens": [
-        "The cafe ",
+        "The ",
+        {
+          "blank": "cafe"
+        },
+        " ",
         {
           "blank": "features"
         },
-        " grilled ",
+        " ",
+        {
+          "blank": "grilled"
+        },
+        " ",
         {
           "blank": "mushrooms"
         },
-        " beside warm buttered toast."
+        " beside warm buttered ",
+        {
+          "blank": "toast"
+        },
+        "."
       ],
       "choices": [
-        "features",
-        "pictures",
-        "teachers",
+        "sausages",
+        "cafe",
         "mushrooms",
+        "features",
+        "grilled",
+        "teachers",
         "noodles",
-        "sausages"
+        "pictures",
+        "toast"
       ],
       "phraseNote": "feature + 菜色（主打／以……為特色）",
       "tip": "features 長母音 fee-，別和 pictures 或 teachers 聽混了。"
@@ -758,18 +831,33 @@
         {
           "blank": "Few"
         },
-        " Britons eat a full fried breakfast on ",
+        " Britons eat a ",
+        {
+          "blank": "full"
+        },
+        " ",
+        {
+          "blank": "fried"
+        },
+        " breakfast on ",
         {
           "blank": "busy"
         },
-        " weekdays anymore."
+        " ",
+        {
+          "blank": "weekdays"
+        },
+        " anymore."
       ],
       "choices": [
-        "Few",
         "Two",
-        "True",
-        "busy",
         "rainy",
+        "full",
+        "Few",
+        "fried",
+        "busy",
+        "True",
+        "weekdays",
         "lazy"
       ],
       "phraseNote": "Few + 複數名詞 ... anymore（如今幾乎很少人再……）：Few 帶有否定含義！",
@@ -782,7 +870,15 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c07.mp3",
       "tokens": [
-        "A calm morning meal can ",
+        "A ",
+        {
+          "blank": "calm"
+        },
+        " ",
+        {
+          "blank": "morning"
+        },
+        " meal can ",
         {
           "blank": "set"
         },
@@ -790,15 +886,22 @@
         {
           "blank": "tone"
         },
-        " for your whole day."
+        " for your ",
+        {
+          "blank": "whole"
+        },
+        " day."
       ],
       "choices": [
-        "set",
         "sit",
-        "send",
         "tone",
+        "town",
+        "set",
+        "whole",
+        "send",
+        "calm",
         "time",
-        "town"
+        "morning"
       ],
       "phraseNote": "set the tone for ...（為……定下基調）",
       "tip": "tone /toʊn/ 注意長母音 o，別誤聽成 town 或 time。"
@@ -810,23 +913,37 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c08.mp3",
       "tokens": [
-        "Customers can ",
+        {
+          "blank": "Customers"
+        },
+        " can ",
         {
           "blank": "customize"
         },
-        " their egg pancake with ",
+        " their egg ",
+        {
+          "blank": "pancake"
+        },
+        " with ",
         {
           "blank": "extra"
         },
-        " cheese."
+        " ",
+        {
+          "blank": "cheese"
+        },
+        "."
       ],
       "choices": [
-        "customize",
-        "customer",
-        "custom",
-        "extra",
+        "pancake",
+        "cheese",
+        "empty",
         "enter",
-        "empty"
+        "custom",
+        "Customers",
+        "customize",
+        "extra",
+        "customer"
       ],
       "phraseNote": "",
       "tip": "聽清字尾 -ize（動詞「客製化」），別和名詞 customer（顧客）混淆！"
@@ -838,23 +955,37 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c09.mp3",
       "tokens": [
-        "Garlic soy ",
+        {
+          "blank": "Garlic"
+        },
+        " soy ",
         {
           "blank": "sauce"
         },
-        " goes really ",
+        " ",
+        {
+          "blank": "goes"
+        },
+        " really ",
         {
           "blank": "well"
         },
-        " with a warm egg pancake."
+        " with a ",
+        {
+          "blank": "warm"
+        },
+        " egg pancake."
       ],
       "choices": [
-        "sauce",
+        "wall",
+        "goes",
+        "Garlic",
+        "warm",
         "salt",
         "sour",
         "well",
         "will",
-        "wall"
+        "sauce"
       ],
       "phraseNote": "go well with ...（與……非常搭）",
       "tip": "sauce /sɔːs/ 與 salt /sɔːlt/ 只差結尾的 t 音，仔細聽！"
@@ -866,23 +997,38 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c10.mp3",
       "tokens": [
-        "This new kitchen machine ",
+        "This new ",
+        {
+          "blank": "kitchen"
+        },
+        " ",
+        {
+          "blank": "machine"
+        },
+        " ",
         {
           "blank": "runs"
         },
-        " on a huge amount of ",
+        " on a ",
+        {
+          "blank": "huge"
+        },
+        " amount of ",
         {
           "blank": "electricity"
         },
         "."
       ],
       "choices": [
+        "machine",
+        "energy",
         "runs",
         "rings",
+        "kitchen",
+        "activity",
         "turns",
         "electricity",
-        "energy",
-        "activity"
+        "huge"
       ],
       "phraseNote": "run on ...（以……為動力運轉）",
       "tip": "runs on 連唸像 run-zon，是機器／交通工具考題高頻片語。"
@@ -894,23 +1040,37 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c11.mp3",
       "tokens": [
-        "Fresh meat was in ",
+        {
+          "blank": "Fresh"
+        },
+        " ",
+        {
+          "blank": "meat"
+        },
+        " was in ",
         {
           "blank": "short"
         },
-        " supply during the ",
+        " ",
+        {
+          "blank": "supply"
+        },
+        " during the ",
         {
           "blank": "second"
         },
         " world war."
       ],
       "choices": [
-        "short",
-        "shirt",
-        "shop",
         "second",
         "seven",
-        "several"
+        "Fresh",
+        "short",
+        "several",
+        "meat",
+        "shirt",
+        "shop",
+        "supply"
       ],
       "phraseNote": "in short supply（供應短缺；缺貨）",
       "tip": "short /ʃɔːrt/ 與 shirt /ʃɜːrt/ 母音不同，搭配 supply 一聽就懂。"
@@ -922,7 +1082,19 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c12.mp3",
       "tokens": [
-        "Let's order our sandwiches ten minutes ",
+        "Let's ",
+        {
+          "blank": "order"
+        },
+        " our ",
+        {
+          "blank": "sandwiches"
+        },
+        " ten ",
+        {
+          "blank": "minutes"
+        },
+        " ",
         {
           "blank": "in"
         },
@@ -933,12 +1105,15 @@
         " online."
       ],
       "choices": [
-        "in",
-        "on",
+        "event",
         "at",
+        "minutes",
+        "sandwiches",
         "advance",
+        "order",
+        "in",
         "advice",
-        "event"
+        "on"
       ],
       "phraseNote": "in advance（事先；提前）",
       "tip": "advance（提前）與 advice（建議）拼字發音都超像，注意聽子音 n！"
@@ -950,7 +1125,14 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c13.mp3",
       "tokens": [
-        "Students grab warm buns ",
+        {
+          "blank": "Students"
+        },
+        " ",
+        {
+          "blank": "grab"
+        },
+        " warm buns ",
         {
           "blank": "on"
         },
@@ -958,15 +1140,22 @@
         {
           "blank": "way"
         },
-        " to the school cafeteria."
+        " to the school ",
+        {
+          "blank": "cafeteria"
+        },
+        "."
       ],
       "choices": [
-        "on",
         "in",
-        "by",
+        "grab",
+        "on",
+        "Students",
+        "wait",
+        "cafeteria",
         "way",
-        "day",
-        "wait"
+        "by",
+        "day"
       ],
       "phraseNote": "on one's way to ...（在前往……的路上）",
       "tip": "on their way 連音很快，常在通勤與校園對話中出現。"
@@ -978,23 +1167,38 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c14.mp3",
       "tokens": [
-        "The classic English meal ",
+        "The ",
+        {
+          "blank": "classic"
+        },
+        " English meal ",
         {
           "blank": "grew"
         },
-        " out of a ",
+        " ",
+        {
+          "blank": "out"
+        },
+        " of a ",
         {
           "blank": "farm"
         },
-        " working tradition."
+        " working ",
+        {
+          "blank": "tradition"
+        },
+        "."
       ],
       "choices": [
-        "grew",
-        "group",
-        "green",
-        "farm",
         "form",
-        "firm"
+        "group",
+        "farm",
+        "green",
+        "classic",
+        "tradition",
+        "firm",
+        "grew",
+        "out"
       ],
       "phraseNote": "grow out of ...（發展自……；源自……）",
       "tip": "grew out 連唸像 grew-wout；farm（農場）別聽成 form（表格）。"
@@ -1006,23 +1210,38 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c15.mp3",
       "tokens": [
-        "Today I picked a ",
+        "Today I ",
+        {
+          "blank": "picked"
+        },
+        " a ",
         {
           "blank": "salty"
         },
-        " tuna pancake ",
+        " ",
+        {
+          "blank": "tuna"
+        },
+        " pancake ",
         {
           "blank": "instead"
         },
-        " of sweet toast."
+        " of ",
+        {
+          "blank": "sweet"
+        },
+        " toast."
       ],
       "choices": [
-        "salty",
-        "soft",
-        "sorry",
         "instead",
+        "tuna",
+        "soft",
+        "salty",
+        "picked",
         "inside",
-        "indeed"
+        "indeed",
+        "sweet",
+        "sorry"
       ],
       "phraseNote": "instead of ...（而不是……；代替……）",
       "tip": "instead of 連音快且關鍵，後面講的東西是「沒選的」那一項！"
@@ -1034,22 +1253,37 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c16.mp3",
       "tokens": [
-        "Brian is feeling much better and will be ",
+        "Brian is ",
+        {
+          "blank": "feeling"
+        },
+        " much ",
+        {
+          "blank": "better"
+        },
+        " and will be ",
         {
           "blank": "released"
         },
-        " from the hospital ",
+        " from the ",
+        {
+          "blank": "hospital"
+        },
+        " ",
         {
           "blank": "soon"
         },
         "."
       ],
       "choices": [
-        "released",
-        "relaxed",
-        "realized",
-        "soon",
+        "hospital",
         "noon",
+        "released",
+        "soon",
+        "realized",
+        "better",
+        "relaxed",
+        "feeling",
         "spoon"
       ],
       "phraseNote": "be released from the hospital（出院）",
@@ -1062,22 +1296,37 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c17.mp3",
       "tokens": [
-        "I'm really looking ",
+        "I'm really ",
+        {
+          "blank": "looking"
+        },
+        " ",
         {
           "blank": "forward"
         },
-        " to trying that ",
+        " to ",
+        {
+          "blank": "trying"
+        },
+        " that ",
         {
           "blank": "new"
         },
-        " brunch cafe."
+        " ",
+        {
+          "blank": "brunch"
+        },
+        " cafe."
       ],
       "choices": [
         "forward",
-        "toward",
-        "for",
+        "looking",
         "new",
         "near",
+        "toward",
+        "brunch",
+        "for",
+        "trying",
         "noon"
       ],
       "phraseNote": "look forward to + V-ing（期待做某事）",
@@ -1090,7 +1339,19 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c18.mp3",
       "tokens": [
-        "A relaxed Sunday brunch can happily ",
+        "A ",
+        {
+          "blank": "relaxed"
+        },
+        " ",
+        {
+          "blank": "Sunday"
+        },
+        " brunch can ",
+        {
+          "blank": "happily"
+        },
+        " ",
         {
           "blank": "occupy"
         },
@@ -1101,11 +1362,14 @@
         " hour."
       ],
       "choices": [
+        "open",
+        "relaxed",
+        "happily",
+        "Sunday",
         "occupy",
         "copy",
-        "open",
-        "entire",
         "early",
+        "entire",
         "empty"
       ],
       "phraseNote": "",
@@ -1118,7 +1382,15 @@
       "voice": "female",
       "audio": "sail-listening/audio/G1-L02/c19.mp3",
       "tokens": [
-        "The two cooking styles are ",
+        "The two ",
+        {
+          "blank": "cooking"
+        },
+        " ",
+        {
+          "blank": "styles"
+        },
+        " are ",
         {
           "blank": "blending"
         },
@@ -1126,15 +1398,22 @@
         {
           "blank": "modern"
         },
-        " city cafes."
+        " city ",
+        {
+          "blank": "cafes"
+        },
+        "."
       ],
       "choices": [
-        "blending",
-        "bending",
+        "model",
         "building",
         "modern",
+        "blending",
         "morning",
-        "model"
+        "cooking",
+        "styles",
+        "cafes",
+        "bending"
       ],
       "phraseNote": "",
       "tip": "blending（融合）有 l 音，別誤聽成 bending（彎曲）。"
@@ -1146,23 +1425,38 @@
       "voice": "male",
       "audio": "sail-listening/audio/G1-L02/c20.mp3",
       "tokens": [
-        "The cafe does ",
+        "The ",
+        {
+          "blank": "cafe"
+        },
+        " does ",
         {
           "blank": "not"
         },
-        " open until ",
+        " ",
+        {
+          "blank": "open"
+        },
+        " until ",
         {
           "blank": "nine"
         },
-        " thirty on Saturdays."
+        " ",
+        {
+          "blank": "thirty"
+        },
+        " on Saturdays."
       ],
       "choices": [
-        "not",
         "no",
-        "now",
-        "nine",
+        "cafe",
+        "thirty",
+        "not",
+        "thirteen",
         "five",
-        "night"
+        "now",
+        "open",
+        "nine"
       ],
       "phraseNote": "not ... until ...（直到……才……）",
       "tip": "時間陷阱：not open until nine thirty 代表九點還沒開門！"
