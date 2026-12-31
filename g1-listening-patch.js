@@ -1024,7 +1024,7 @@
         if (view.heading) view.heading.textContent = unit.label;
         var prog = getUnitProg(unit.id);
         var isTeacher = !!(b.isTeacherPreview && b.isTeacherPreview());
-        var activeStep = 0; // Start at Step 0: 50 Vocab & Phrases warm-up!
+        var activeStep = -1; // Start on the clean 5-part flowchart roadmap!
         var rate = 1.0;
 
         // Warm-up vocab UI state
@@ -1184,54 +1184,210 @@
             var goNext = el('button', 'kmzG1EnterReadBtn', cfg.nextStepLabel);
             goNext.type = 'button';
             goNext.addEventListener('click', function () {
+              stopSpeechCheck();
               stopAudio();
               activeStep = cfg.nextStepNum;
               renderAll();
             });
             row.appendChild(goNext);
           } else {
-            var finishBtn = el('button', 'kmzG1EnterReadBtn', '🎉 完成存檔並回聽力清單');
+            var finishBtn = el('button', 'kmzG1EnterReadBtn', '🎉 完成本回並存檔');
             finishBtn.type = 'button';
             finishBtn.addEventListener('click', function () {
+              stopSpeechCheck();
               stopAudio();
               prog.completed = true;
               saveUnitProg(unit.id, prog, true);
-              b.openG1CleanFolders('push', 'g1', 'listening');
+              activeStep = -1;
+              renderAll();
             });
             row.appendChild(finishBtn);
           }
+
+          var backMapBtn = el('button', 'kmzG1NavBtn', '🗺️ 回 5 關流程圖');
+          backMapBtn.type = 'button';
+          backMapBtn.addEventListener('click', function () {
+            stopSpeechCheck();
+            stopAudio();
+            activeStep = -1;
+            renderAll();
+          });
+          row.appendChild(backMapBtn);
           doneBox.appendChild(row);
           box.appendChild(doneBox);
         }
 
-        function renderAll() {
-          view.body.replaceChildren();
-          var shell = el('div', 'kmzLShell');
-
-          // Top 5-stage bar + speed selector
-          var topRow = el('div', 'kmzLTopRow');
-          var stepBar = el('div', 'kmzLStepBar');
-          var stepsMeta = [
-            { n: 0, title: '📚 50字詞預習', done: !!prog.vocab.reviewed },
-            { n: 1, title: '1. 拖曳挖空 (' + (prog.step1.doneCount || 0) + '/20)', done: (prog.step1.doneCount || 0) >= 5 },
-            { n: 2, title: '2. 聽句判意 (' + (prog.step2.doneCount || 0) + '/20)', done: (prog.step2.doneCount || 0) >= 5 },
-            { n: 3, title: '3. 聽句找回答 (' + (prog.step3.doneCount || 0) + '/20)', done: (prog.step3.doneCount || 0) >= 5 },
-            { n: 4, title: '4. 整句聽寫 (' + (prog.step4.doneCount || 0) + '/20)', done: (prog.step4.doneCount || 0) >= 5 }
+        function getStepsMeta() {
+          var s0Done = !!prog.vocab.reviewed;
+          var s1Done = (prog.step1.doneCount || 0) >= 5;
+          var s2Done = (prog.step2.doneCount || 0) >= 5;
+          var s3Done = (prog.step3.doneCount || 0) >= 5;
+          var s4Done = (prog.step4.doneCount || 0) >= 5;
+          return [
+            {
+              n: 0, num: 1, icon: '📚', shortTitle: '50字詞預習',
+              title: '第 1 部分｜50 字詞預習',
+              desc: '先熟悉本回 35 個單字與 15 個片語（聽音＋口說檢測）',
+              statusText: s0Done ? '已完成預習' : '尚未預習',
+              done: s0Done
+            },
+            {
+              n: 1, num: 2, icon: '✋', shortTitle: '拖曳挖空',
+              title: '第 2 部分｜拖曳挖空精聽',
+              desc: '聽句子把 5 個關鍵字拖進空格（每組 5 題，題庫 20 題）',
+              statusText: (prog.step1.doneCount || 0) > 0 ? ('已練 ' + prog.step1.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              done: s1Done
+            },
+            {
+              n: 2, num: 3, icon: '🧠', shortTitle: '聽句判意',
+              title: '第 3 部分｜聽句判立場與意思',
+              desc: '聽完整句抓出語氣、轉折與真正含義（每組 5 題，題庫 20 題）',
+              statusText: (prog.step2.doneCount || 0) > 0 ? ('已練 ' + prog.step2.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              done: s2Done
+            },
+            {
+              n: 3, num: 4, icon: '💬', shortTitle: '聽句找回答',
+              title: '第 4 部分｜聽一句找適當回答',
+              desc: '可選「無字純聽」或「看 A～D 選項」（每組 5 題，題庫 20 題）',
+              statusText: (prog.step3.doneCount || 0) > 0 ? ('已練 ' + prog.step3.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              done: s3Done
+            },
+            {
+              n: 4, num: 5, icon: '⌨️', shortTitle: '整句聽寫',
+              title: '第 5 部分｜整句聽寫抓漏',
+              desc: '自己打完整句，打對鎖定、漏字原地填空（每組 5 題，題庫 20 題）',
+              statusText: (prog.step4.doneCount || 0) > 0 ? ('已練 ' + prog.step4.doneCount + ' / 20 題') : '尚未開始（0/20 題）',
+              done: s4Done
+            }
           ];
-          stepsMeta.forEach(function (sm) {
-            var sb = el('button', 'kmzLStepBtn' + (activeStep === sm.n ? ' isActive' : '') + (sm.done ? ' isDone' : ''), (sm.done ? '✓ ' : '') + sm.title);
-            sb.type = 'button';
-            sb.addEventListener('click', function () {
+        }
+
+        function renderUnitFlowMap(shell) {
+          var stepsMeta = getStepsMeta();
+          var doneCount = stepsMeta.filter(function (s) { return s.done; }).length;
+          var nextMeta = null;
+          for (var i = 0; i < stepsMeta.length; i++) {
+            if (!stepsMeta[i].done) { nextMeta = stepsMeta[i]; break; }
+          }
+
+          var card = el('div', 'kmzLCard kmzLFlowCard');
+
+          // Top progress summary + primary "continue" button
+          var head = el('div', 'kmzLFlowHead');
+          var headText = el('div', 'kmzLFlowHeadText');
+          headText.appendChild(el('h3', 'kmzLCardTitle', '🗺️ 聽力闖關流程（共 5 個部分）'));
+          headText.appendChild(el('p', 'kmzLFlowSub', doneCount === 5
+            ? '🏆 太棒了！本回 5 個部分皆已達標，隨時可以點任一部分再刷題複習。'
+            : ('目前完成進度：' + doneCount + ' / 5 個部分 — 照著下方 1 → 5 順序一步一步完成最有效！')));
+          head.appendChild(headText);
+
+          var ctaBtn = el('button', 'kmzLPlayBigBtn', nextMeta
+            ? ('▶ 開始第 ' + nextMeta.num + ' 部分：' + nextMeta.shortTitle)
+            : '🎉 全部達標！再刷一次第 2 部分');
+          ctaBtn.type = 'button';
+          ctaBtn.addEventListener('click', function () {
+            stopSpeechCheck();
+            stopAudio();
+            activeStep = nextMeta ? nextMeta.n : 1;
+            renderAll();
+          });
+          head.appendChild(ctaBtn);
+          card.appendChild(head);
+
+          // Slim progress bar
+          var barWrap = el('div', 'kmzLFlowBarWrap');
+          var barFill = el('div', 'kmzLFlowBarFill');
+          barFill.style.width = Math.round((doneCount / 5) * 100) + '%';
+          barWrap.appendChild(barFill);
+          card.appendChild(barWrap);
+
+          // Connected 5-step vertical flowchart
+          var flow = el('div', 'kmzLFlowList');
+          stepsMeta.forEach(function (sm, idx) {
+            var isCurrent = !!(nextMeta && nextMeta.n === sm.n);
+            var cls = 'kmzLFlowNode' + (sm.done ? ' isDone' : '') + (isCurrent ? ' isCurrent' : '');
+            var nodeBtn = el('button', cls);
+            nodeBtn.type = 'button';
+            nodeBtn.addEventListener('click', function () {
               stopSpeechCheck();
               stopAudio();
               vAutoPlaying = false;
               activeStep = sm.n;
               renderAll();
             });
-            stepBar.appendChild(sb);
+
+            var badge = el('div', 'kmzLFlowCircle', sm.done ? '✓' : String(sm.num));
+            var info = el('div', 'kmzLFlowInfo');
+            info.appendChild(el('div', 'kmzLFlowTitle', sm.icon + ' ' + sm.title));
+            info.appendChild(el('div', 'kmzLFlowDesc', sm.desc));
+
+            var right = el('div', 'kmzLFlowRight');
+            if (sm.done) {
+              right.appendChild(el('span', 'kmzLFlowPill isDone', '✓ ' + sm.statusText));
+            } else if (isCurrent) {
+              right.appendChild(el('span', 'kmzLFlowPill isCurrent', '👉 接下來做這關'));
+            } else {
+              right.appendChild(el('span', 'kmzLFlowPill', sm.statusText));
+            }
+            right.appendChild(el('span', 'kmzLFlowGo', isCurrent ? '進入 →' : '開啟 →'));
+
+            nodeBtn.append(badge, info, right);
+            flow.appendChild(nodeBtn);
+
+            if (idx < stepsMeta.length - 1) {
+              var conn = el('div', 'kmzLFlowArrow' + (sm.done ? ' isDone' : ''), '↓');
+              flow.appendChild(conn);
+            }
           });
-          topRow.appendChild(stepBar);
-          shell.appendChild(topRow);
+          card.appendChild(flow);
+          shell.appendChild(card);
+        }
+
+        function renderAll() {
+          view.body.replaceChildren();
+          var shell = el('div', 'kmzLShell');
+
+          if (activeStep === -1) {
+            renderUnitFlowMap(shell);
+            view.body.appendChild(shell);
+            return;
+          }
+
+          // Clean focused header inside a single part: Back to Flowchart + compact 1-5 dot stepper
+          var stepsMeta = getStepsMeta();
+          var focusBar = el('div', 'kmzLFocusBar');
+          var toMapBtn = el('button', 'kmzG1NavBtn kmzLBackFlowBtn', '← 回 5 關流程圖');
+          toMapBtn.type = 'button';
+          toMapBtn.addEventListener('click', function () {
+            stopSpeechCheck();
+            stopAudio();
+            vAutoPlaying = false;
+            activeStep = -1;
+            renderAll();
+          });
+          focusBar.appendChild(toMapBtn);
+
+          var stepper = el('div', 'kmzLMiniStepper');
+          stepsMeta.forEach(function (sm, idx) {
+            var isAct = activeStep === sm.n;
+            var dot = el('button', 'kmzLMiniDot' + (isAct ? ' isActive' : '') + (sm.done ? ' isDone' : ''));
+            dot.type = 'button';
+            dot.title = sm.title;
+            dot.textContent = isAct ? (sm.num + '. ' + sm.shortTitle) : (sm.done ? '✓' : String(sm.num));
+            dot.addEventListener('click', function () {
+              stopSpeechCheck();
+              stopAudio();
+              vAutoPlaying = false;
+              activeStep = sm.n;
+              renderAll();
+            });
+            stepper.appendChild(dot);
+            if (idx < stepsMeta.length - 1) {
+              stepper.appendChild(el('span', 'kmzLMiniLine' + (sm.done ? ' isDone' : ''), ''));
+            }
+          });
+          focusBar.appendChild(stepper);
+          shell.appendChild(focusBar);
 
           var content = el('div', 'kmzLCard');
           if (activeStep === 0) renderStep0Vocab(content);
@@ -1254,10 +1410,11 @@
           var phrCnt = bank.filter(function (x) { return x.type === 'phrase'; }).length;
 
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '📚 暖身背單字＋片語（共 ' + bank.length + ' 個：' + wordsCnt + ' 單字 ＋ ' + phrCnt + ' 片語）'));
-          var startBtn = el('button', 'kmzG1EnterReadBtn', '背好了 → 進入第 1 關：拖曳挖空 →');
+          header.appendChild(el('h3', 'kmzLCardTitle', '📚 第 1 部分｜50 字詞預習（' + wordsCnt + ' 單字 ＋ ' + phrCnt + ' 片語）'));
+          var startBtn = el('button', 'kmzG1EnterReadBtn', '背好了 → 前往第 2 部分：拖曳挖空 →');
           startBtn.type = 'button';
           startBtn.addEventListener('click', function () {
+            stopSpeechCheck();
             stopAudio();
             vAutoPlaying = false;
             prog.vocab.reviewed = true;
@@ -1540,15 +1697,41 @@
             grid.appendChild(card);
           });
           box.appendChild(grid);
+
+          var footRow = el('div', 'kmzLBtnRow kmzLVFootRow');
+          var doneStep0Btn = el('button', 'kmzG1EnterReadBtn', '✅ 完成第 1 部分 → 前往第 2 部分：拖曳挖空 →');
+          doneStep0Btn.type = 'button';
+          doneStep0Btn.addEventListener('click', function () {
+            stopSpeechCheck();
+            stopAudio();
+            vAutoPlaying = false;
+            prog.vocab.reviewed = true;
+            saveUnitProg(unit.id, prog, false);
+            activeStep = 1;
+            renderAll();
+          });
+          var footBackMap = el('button', 'kmzG1NavBtn', '🗺️ 標記完成並回流程圖');
+          footBackMap.type = 'button';
+          footBackMap.addEventListener('click', function () {
+            stopSpeechCheck();
+            stopAudio();
+            vAutoPlaying = false;
+            prog.vocab.reviewed = true;
+            saveUnitProg(unit.id, prog, false);
+            activeStep = -1;
+            renderAll();
+          });
+          footRow.append(doneStep0Btn, footBackMap);
+          box.appendChild(footRow);
         }
 
         // ==========================================
-        // STEP 1: Drag-and-Drop Cloze (20 Qs, 5-Q batches)
+        // STEP 1 (Part 2): Drag-and-Drop Cloze (20 Qs, 5-Q batches)
         // ==========================================
         function renderStep1Cloze(box) {
           var items = unit.step1_cloze || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '🔍 第 1 關｜拖曳挖空精聽（題庫 20 題・每 5 題一組）'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '✋ 第 2 部分｜拖曳挖空精聽（題庫 20 題・每 5 題一組）'));
           var headRight = el('div', 'kmzLHeadRight');
           var modeToggle = el('button', 'kmzLSpeedBtn' + (s1Typing ? ' isActive' : ''), s1Typing ? '⌨️ 打字模式（切回拖曳）' : '✋ 拖曳字塊（切換打字）');
           modeToggle.type = 'button';
@@ -1563,13 +1746,13 @@
 
           if (nav1.checkpoint || nav1.idx >= items.length) {
             renderCheckpointCard(box, {
-              stepName: '第 1 關（拖曳挖空）',
+              stepName: '第 2 部分（拖曳挖空）',
               completedInStep: Math.min(nav1.idx, items.length),
               total: items.length,
               hitCount: prog.step1.hitCount || 0,
               onMore: function (nextIdx) { resetS1For(nextIdx); renderAll(); },
               nextStepNum: 2,
-              nextStepLabel: '進入第 2 關：聽句判立場與意思 →'
+              nextStepLabel: '前往第 3 部分：聽句判立場與意思 →'
             });
             return;
           }
@@ -1856,20 +2039,20 @@
         function renderStep2Stance(box) {
           var items = unit.step2_stance || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '🧠 第 2 關｜聽整句判立場與意思（題庫 20 題・每 5 題一組）'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '🧠 第 3 部分｜聽句判立場與意思（題庫 20 題・每 5 題一組）'));
           var inBatch = (nav2.idx % BATCH_SIZE) + 1;
           header.appendChild(el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav2.idx + 1, items.length) + '/' + items.length + ' 題'));
           box.appendChild(header);
 
           if (nav2.checkpoint || nav2.idx >= items.length) {
             renderCheckpointCard(box, {
-              stepName: '第 2 關（聽句判立場與意思）',
+              stepName: '第 3 部分（聽句判立場與意思）',
               completedInStep: Math.min(nav2.idx, items.length),
               total: items.length,
               hitCount: prog.step2.hitCount || 0,
               onMore: function (nextIdx) { resetS2For(nextIdx); renderAll(); },
               nextStepNum: 3,
-              nextStepLabel: '進入第 3 關：聽一句找適當回答 →'
+              nextStepLabel: '前往第 4 部分：聽一句找適當回答 →'
             });
             return;
           }
@@ -1978,20 +2161,20 @@
         function renderStep3Response(box) {
           var items = unit.step3_response || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '💬 第 3 關｜聽一句找適當回答（題庫 20 題・每 5 題一組）'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '💬 第 4 部分｜聽一句找適當回答（題庫 20 題・每 5 題一組）'));
           var inBatch = (nav3.idx % BATCH_SIZE) + 1;
           header.appendChild(el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav3.idx + 1, items.length) + '/' + items.length + ' 題'));
           box.appendChild(header);
 
           if (nav3.checkpoint || nav3.idx >= items.length) {
             renderCheckpointCard(box, {
-              stepName: '第 3 關（聽句找適當回答）',
+              stepName: '第 4 部分（聽句找適當回答）',
               completedInStep: Math.min(nav3.idx, items.length),
               total: items.length,
               hitCount: prog.step3.hitCount || 0,
               onMore: function (nextIdx) { resetS3For(nextIdx); renderAll(); },
               nextStepNum: 4,
-              nextStepLabel: '進入第 4 關：整句聽寫抓漏 →'
+              nextStepLabel: '前往第 5 部分：整句聽寫抓漏 →'
             });
             return;
           }
@@ -2177,14 +2360,14 @@
         function renderStep4FullDict(box) {
           var items = unit.step4_fullDict || [];
           var header = el('div', 'kmzLCardHead');
-          header.appendChild(el('h3', 'kmzLCardTitle', '⌨️ 第 4 關｜整句聽寫抓漏（題庫 20 題・每 5 題一組）'));
+          header.appendChild(el('h3', 'kmzLCardTitle', '⌨️ 第 5 部分｜整句聽寫抓漏（題庫 20 題・每 5 題一組）'));
           var inBatch = (nav4.idx % BATCH_SIZE) + 1;
           header.appendChild(el('span', 'kmzLBadge', '本組第 ' + inBatch + '/5 題｜總第 ' + Math.min(nav4.idx + 1, items.length) + '/' + items.length + ' 題'));
           box.appendChild(header);
 
           if (nav4.checkpoint || nav4.idx >= items.length) {
             renderCheckpointCard(box, {
-              stepName: '第 4 關（整句聽寫抓漏）',
+              stepName: '第 5 部分（整句聽寫抓漏）',
               completedInStep: Math.min(nav4.idx, items.length),
               total: items.length,
               hitCount: prog.step4.hitCount || 0,
@@ -2502,6 +2685,41 @@
     '.kmzLStartChip{font-size:13px;font-weight:800;color:#7dd3fc;padding:4px 10px;border-radius:999px;border:1px solid rgba(125,211,252,.45);background:rgba(56,189,248,.12);white-space:nowrap}',
     '.kmzLBottomNote{margin:2px 0 0;font-size:13px;color:#94a3b8;line-height:1.5}',
     '.kmzLShell{display:grid;gap:12px}',
+    '.kmzLFlowCard{gap:14px}',
+    '.kmzLFlowHead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}',
+    '.kmzLFlowHeadText{display:grid;gap:4px}',
+    '.kmzLFlowSub{margin:0;font-size:14px;color:#cbd5e1;line-height:1.5}',
+    '.kmzLFlowBarWrap{height:8px;border-radius:999px;background:rgba(15,23,42,.85);border:1px solid rgba(148,163,184,.25);overflow:hidden}',
+    '.kmzLFlowBarFill{height:100%;border-radius:999px;background:linear-gradient(90deg,#38bdf8,#22c55e);transition:width .25s ease}',
+    '.kmzLFlowList{display:grid;gap:4px;margin-top:4px}',
+    '.kmzLFlowNode{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;text-align:left;padding:15px 16px;border-radius:14px;border:1px solid rgba(148,163,184,.3);background:rgba(26,39,64,.82);color:#f4f7ff;font:inherit;cursor:pointer;transition:transform .14s,border-color .14s,background .14s,box-shadow .14s}',
+    '.kmzLFlowNode:hover{border-color:#7dd3fc;background:rgba(30,58,95,.85);transform:translateY(-1px)}',
+    '.kmzLFlowNode.isCurrent{border:2px solid #38bdf8;background:linear-gradient(135deg,rgba(14,165,233,.2),rgba(30,41,59,.92));box-shadow:0 4px 18px rgba(56,189,248,.18)}',
+    '.kmzLFlowNode.isDone{border-color:rgba(74,222,128,.55);background:linear-gradient(135deg,rgba(20,83,45,.28),rgba(26,39,64,.88))}',
+    '.kmzLFlowCircle{width:40px;height:40px;border-radius:999px;display:grid;place-items:center;font-size:17px;font-weight:900;background:rgba(15,23,42,.85);border:2px solid rgba(148,163,184,.5);color:#cbd5e1;flex:0 0 auto}',
+    '.kmzLFlowNode.isCurrent .kmzLFlowCircle{background:#0284c7;border-color:#7dd3fc;color:#ffffff}',
+    '.kmzLFlowNode.isDone .kmzLFlowCircle{background:rgba(34,197,94,.25);border-color:#4ade80;color:#bbf7d0}',
+    '.kmzLFlowInfo{display:grid;gap:3px;min-width:0}',
+    '.kmzLFlowTitle{font-size:17px;font-weight:900;color:#f8fafc}',
+    '.kmzLFlowDesc{font-size:13.5px;color:#cbd5e1;line-height:1.45}',
+    '.kmzLFlowRight{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}',
+    '.kmzLFlowPill{font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,.7);border:1px solid rgba(148,163,184,.35);color:#94a3b8;white-space:nowrap}',
+    '.kmzLFlowPill.isCurrent{background:rgba(56,189,248,.22);border-color:#7dd3fc;color:#e0f2fe}',
+    '.kmzLFlowPill.isDone{background:rgba(34,197,94,.2);border-color:#4ade80;color:#bbf7d0}',
+    '.kmzLFlowGo{font-size:14px;font-weight:900;color:#7dd3fc;white-space:nowrap}',
+    '.kmzLFlowArrow{text-align:center;font-size:18px;font-weight:900;line-height:1.1;color:rgba(148,163,184,.55);user-select:none}',
+    '.kmzLFlowArrow.isDone{color:#4ade80}',
+    '.kmzLFocusBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}',
+    '.kmzLBackFlowBtn{min-height:38px!important;padding:6px 13px!important;font-size:14px!important}',
+    '.kmzLMiniStepper{display:flex;align-items:center;gap:4px;flex-wrap:wrap}',
+    '.kmzLMiniDot{min-width:30px;height:30px;padding:0 8px;border-radius:999px;border:1px solid rgba(148,163,184,.45);background:rgba(15,23,42,.78);color:#94a3b8;font:inherit;font-size:12.5px;font-weight:900;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:all .14s}',
+    '.kmzLMiniDot:hover{border-color:#7dd3fc;color:#f0f9ff}',
+    '.kmzLMiniDot.isDone{border-color:#4ade80;background:rgba(34,197,94,.2);color:#bbf7d0}',
+    '.kmzLMiniDot.isActive{background:#f8fafc;border-color:#ffffff;color:#0f172a;padding:0 12px}',
+    '.kmzLMiniLine{width:14px;height:2px;border-radius:2px;background:rgba(148,163,184,.35)}',
+    '.kmzLMiniLine.isDone{background:#4ade80}',
+    '.kmzLVFootRow{justify-content:flex-end;padding-top:8px;border-top:1px solid rgba(148,163,184,.2)}',
+    '@media(max-width:680px){.kmzLFlowNode{grid-template-columns:auto minmax(0,1fr);gap:10px}.kmzLFlowRight{grid-column:1/-1;justify-content:space-between;padding-left:50px}}',
     '.kmzLTopRow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}',
     '.kmzLStepBar{display:flex;flex-wrap:wrap;gap:6px}',
     '.kmzLStepBtn{min-height:38px;padding:6px 12px;border-radius:9px;border:1px solid var(--line,#4a6085);background:var(--panel-2,#1a2740);color:#cbd5e1;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;transition:all .15s}',
