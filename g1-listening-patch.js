@@ -718,8 +718,8 @@
       if (kind === 'word') {
         pass = (n <= 3) ? (hitCount === n) : (hitCount >= n - 1);
       } else {
-        // Word-count-aware: short sentences (<=9 words) allow 1 missed word; longer sentences require >=80%
-        pass = (n <= 9) ? (hitCount >= Math.max(1, n - 1)) : (accuracy >= 80);
+        // Sentence free mode: allow at most 1 missed/misheard word regardless of length
+        pass = (hitCount >= Math.max(1, n - 1));
       }
     }
     return {
@@ -738,39 +738,87 @@
     return Math.round(Math.max(4.5, Math.min(9.5, Math.ceil((c / 10.5 + 0.8) * 2) / 2)) * 10) / 10;
   }
 
+  var TINY_FUNC_WORDS = {
+    a: 1, an: 1, the: 1, to: 1, of: 1, in: 1, on: 1, at: 1, for: 1,
+    by: 1, as: 1, is: 1, am: 1, are: 1, it: 1, its: 1, or: 1, so: 1, up: 1
+  };
+
   function evaluateAzureAssessment(data, kind, targetText) {
     var sc = (data && data.scores) || {};
     var rawWords = Array.isArray(data && data.words) ? data.words : [];
     var targetWords = rawWords.filter(function (w) { return w && w.errorType !== 'Insertion'; });
     var insertionCount = rawWords.length - targetWords.length;
     var n = targetWords.length;
-    // Calibrated for Taiwanese EFL accents: clear intelligible pronunciation >=60, plus single-word dropped-phoneme check (<35)
+    var heardRaw = String((data && data.display) || '').trim();
+
+    // Cross-check Azure's raw recognized transcript (best.Display) against expected words for BOTH words AND sentences
+    // so "work" -> "works", "camp" -> "came", "gives" -> "give/gi" are caught!
+    var lexMatchByWordIdx = null;
+    if (heardRaw && targetText) {
+      var lexEvAll = evaluateSpokenCandidate(targetText, heardRaw, kind);
+      if (lexEvAll && Array.isArray(lexEvAll.tokens) && lexEvAll.tokens.length) {
+        lexMatchByWordIdx = lexEvAll.tokens;
+      }
+    }
+
+    // Calibrated for Taiwanese EFL accents: clear intelligible pronunciation >=60,
+    // PLUS strict final-consonant (lastPhoneme < 40) & word-form cross-check on content words!
     var wordPassCutoff = kind === 'word' ? 68 : 60;
     var hitCount = 0;
     var omissionCount = 0;
     var severeCount = 0;
     var droppedPhonemeCount = 0;
-    var tokens = targetWords.map(function (w) {
+    var contentFailCount = 0;
+    var formMismatchCount = 0;
+
+    var tokens = targetWords.map(function (w, idx) {
+      var wordStr = String(w.word || '');
+      var wNorm = wordStr.toLowerCase().replace(/[^a-z']/g, '');
+      var isTinyFunc = (kind === 'sentence' && (wNorm.length <= 2 || !!TINY_FUNC_WORDS[wNorm]));
       var isOmit = w.errorType === 'Omission';
       var acc = typeof w.accuracy === 'number' ? w.accuracy : 0;
       var minPh = typeof w.minPhoneme === 'number' ? w.minPhoneme : null;
-      var droppedPh = (kind === 'word' && !isOmit && minPh !== null && minPh < 35);
-      var ok = !isOmit && acc >= wordPassCutoff && !droppedPh;
+      var lastPh = typeof w.lastPhoneme === 'number' ? w.lastPhoneme : null;
+
+      // Catch dropped endings (camp->came, gives->gi, love->樂): last phoneme collapsed (<40) or severe phoneme drop (<25)
+      var droppedEnding = !isOmit && !isTinyFunc && lastPh !== null && lastPh < 40;
+      var droppedInner = !isOmit && !isTinyFunc && minPh !== null && minPh < (kind === 'word' ? 35 : 25);
+      var droppedPh = droppedEnding || droppedInner;
+
+      // Cross-check word form from Azure's recognized transcript (catches work->works, camp->came, gives->gi)
+      var lexMiss = false;
+      if (!isOmit && !isTinyFunc && lexMatchByWordIdx && lexMatchByWordIdx[idx] && !lexMatchByWordIdx[idx].hit) {
+        // Verify normalized word aligns with token idx (handles punctuation differences safely)
+        var lexW = String(lexMatchByWordIdx[idx].word || '').toLowerCase().replace(/[^a-z']/g, '');
+        if (lexW === wNorm || speechWordEqual(lexW, wNorm)) {
+          lexMiss = true;
+        }
+      }
+
+      var ok = !isOmit && acc >= wordPassCutoff && !droppedPh && !lexMiss;
       if (ok) hitCount++;
       if (isOmit) omissionCount++;
       if (!isOmit && acc < 45) severeCount++;
       if (droppedPh) droppedPhonemeCount++;
+      if (lexMiss) formMismatchCount++;
+      if (!ok && !isTinyFunc) contentFailCount++;
+
       var tip = '';
       if (isOmit) tip = '漏唸';
-      else if (droppedPh && acc >= wordPassCutoff) tip = '漏尾音';
+      else if (lexMiss) tip = '字尾/字形不符';
+      else if (droppedEnding) tip = '漏尾音';
+      else if (droppedInner) tip = '漏音';
       else if (acc < wordPassCutoff) tip = acc + '分';
+
       return {
-        word: w.word || '',
+        word: wordStr,
         hit: ok,
         score: acc,
         minPhoneme: minPh,
+        lastPhoneme: lastPh,
         omitted: isOmit,
         droppedPh: droppedPh,
+        lexMiss: lexMiss,
         tip: tip
       };
     });
@@ -781,9 +829,8 @@
     var prosScore = typeof sc.prosody === 'number' ? sc.prosody : null;
     var pronScore = typeof sc.pronScore === 'number' ? sc.pronScore : accScore;
 
-    // Cross-check Azure's raw transcript (best.Display) on words/phrases so "work" -> "works" or extra "-s/-ed" is caught!
-    var heardRaw = String((data && data.display) || '').trim();
-    var formMismatch = false;
+    // Extra strict word/phrase check (insertions or single-word mismatch)
+    var formMismatch = formMismatchCount > 0;
     if (kind === 'word') {
       if (insertionCount > 0) {
         formMismatch = true;
@@ -821,7 +868,8 @@
       pass = pronOk;
     } else {
       var compMin = n <= 6 ? 75 : 80;
-      pronOk = accScore >= 65 && compScore >= compMin && omissionCount <= 1;
+      // Content words must not drop endings or mismatch word forms (like camp->came, gives->gi, work->works, love->樂)!
+      pronOk = accScore >= 65 && compScore >= compMin && omissionCount <= 1 && contentFailCount === 0 && !formMismatch;
       pass = pronOk && !choppyBreaks;
     }
 
@@ -2366,18 +2414,21 @@
               }
               var headTxt = isPass
                 ? ('✅ 通過！（' + scoreParts.join(' · ') + '）')
-                : (res.formMismatch && kind === 'word'
-                  ? ('🔁 字尾或多唸了音（系統聽到：' + (res.heard || '不符') + '）點紅字可發音')
+                : (res.formMismatch
+                  ? ('🔁 字尾或單字不符（' + scoreParts.join(' · ') + '）點紅字可發音')
                   : (res.tooSlow && res.pronOk
                     ? ('🐢 句中停頓太久了（' + scoreParts.join(' · ') + '）— 請把整句連起來再唸一次！')
-                    : (res.droppedPhoneme && kind === 'word'
-                      ? ('🔁 有漏音／吃掉尾音（' + scoreParts.join(' · ') + '）點紅字可發音')
+                    : (res.droppedPhoneme
+                      ? ('🔁 有漏尾音／吃音（' + scoreParts.join(' · ') + '）點紅字可發音')
                       : ('🔁 再練一次（' + scoreParts.join(' · ') + '）點紅字可發音'))));
               var msgRow = el('div', 'kmzLSpkMsg');
               msgRow.append(el('span', 'kmzLSpkBadge isAzure', modeTag), ' ', headTxt);
               holder.appendChild(msgRow);
               if (res.tokens && res.tokens.length) {
                 holder.appendChild(buildClickableWordChips(res.tokens, true));
+              }
+              if (!isPass && res.heard) {
+                holder.appendChild(el('div', 'kmzLVExZh', '系統聽到：' + res.heard));
               }
             } else if (kind === 'word') {
               var msgW = isPass

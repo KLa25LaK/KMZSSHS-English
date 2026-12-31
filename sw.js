@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-learning-system-v93-full-cloud-sync";
+const CACHE_NAME = "english-learning-system-v94-sentence-endings";
 const BASE = self.location.pathname.replace(/\/sw\.js$/, "").replace(/\/$/, "") || "";
 const STATIC_ASSETS = [`${BASE}/manifest.webmanifest`, `${BASE}/icon.svg`];
 

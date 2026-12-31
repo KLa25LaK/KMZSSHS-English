@@ -80,10 +80,12 @@ function normalizeAzureResult(raw) {
       return Math.round(Number(phpa.AccuracyScore) || 0);
     });
     const minPhoneme = phonemeScores.length ? Math.min.apply(null, phonemeScores) : null;
+    const lastPhoneme = phonemeScores.length ? phonemeScores[phonemeScores.length - 1] : null;
     return {
       word: w.Word || '',
       accuracy: Math.round(Number(wpa.AccuracyScore) || 0),
       minPhoneme: minPhoneme,
+      lastPhoneme: lastPhoneme,
       errorType: wpa.ErrorType || 'None',
       breakErrors: brkErrors,
       intonationErrors: intErrors,
