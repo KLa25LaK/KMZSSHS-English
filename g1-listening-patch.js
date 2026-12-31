@@ -144,7 +144,7 @@
     addU(prog.vocab && prog.vocab.starred);
     addU(s2.wrongWords);
 
-    var passedAll = ((s1.hitCount || 0) >= 5 && (s2.hitCount || 0) >= 5 && (s3.hitCount || 0) >= 5 && (s4.hitCount || 0) >= 5);
+    var passedAll = (vSpoken >= 50 && (s1.hitCount || 0) >= 20 && (s2.hitCount || 0) >= 20 && (s3.hitCount || 0) >= 20 && (s4.hitCount || 0) >= 20);
     if (passedAll) prog.completed = true;
 
     var spokenKeys = Object.keys((prog.vocab && prog.vocab.spoken) || {}).filter(function (k) {
@@ -1763,10 +1763,10 @@
     var vCells = vDone ? 4 : (vPassed > 0 ? Math.max(1, Math.min(4, Math.ceil((vPassed / 50) * 4))) : 0);
     var parts = [
       { label: '例句', filled: vCells, total: 4, done: vDone },
-      { label: '挖空', filled: Math.min(4, Math.ceil(((prog.step1 && prog.step1.hitCount) || 0) / 5)), total: 4, done: ((prog.step1 && prog.step1.hitCount) || 0) >= 5 },
-      { label: '判意', filled: Math.min(4, Math.ceil(((prog.step2 && prog.step2.hitCount) || 0) / 5)), total: 4, done: ((prog.step2 && prog.step2.hitCount) || 0) >= 5 },
-      { label: '回答', filled: Math.min(4, Math.ceil(((prog.step3 && prog.step3.hitCount) || 0) / 5)), total: 4, done: ((prog.step3 && prog.step3.hitCount) || 0) >= 5 },
-      { label: '聽寫', filled: Math.min(4, Math.ceil(((prog.step4 && prog.step4.hitCount) || 0) / 5)), total: 4, done: ((prog.step4 && prog.step4.hitCount) || 0) >= 5 }
+      { label: '挖空', filled: Math.min(4, Math.floor(((prog.step1 && prog.step1.hitCount) || 0) / 5)), total: 4, done: ((prog.step1 && prog.step1.hitCount) || 0) >= 20 },
+      { label: '判意', filled: Math.min(4, Math.floor(((prog.step2 && prog.step2.hitCount) || 0) / 5)), total: 4, done: ((prog.step2 && prog.step2.hitCount) || 0) >= 20 },
+      { label: '回答', filled: Math.min(4, Math.floor(((prog.step3 && prog.step3.hitCount) || 0) / 5)), total: 4, done: ((prog.step3 && prog.step3.hitCount) || 0) >= 20 },
+      { label: '聽寫', filled: Math.min(4, Math.floor(((prog.step4 && prog.step4.hitCount) || 0) / 5)), total: 4, done: ((prog.step4 && prog.step4.hitCount) || 0) >= 20 }
     ];
     var wrap = el('div', 'kmzLUnitEnergyRow');
     parts.forEach(function (pt) {
@@ -1923,14 +1923,50 @@
           return grp;
         }
 
-        // Batch-5 state helper per step (1..4)
+        // Continuous 1..20 navigation helper per step (resumes at first unpassed question)
+        function findFirstUnpassed(items, isPassedFn) {
+          for (var i = 0; i < (items || []).length; i++) {
+            if (!isPassedFn(items[i])) return i;
+          }
+          return 0;
+        }
         function makeStepNav(initialIdx) {
           return { idx: initialIdx || 0, checkpoint: false };
         }
-        var nav1 = makeStepNav(Math.min(prog.step1.doneCount || 0, 19));
-        var nav2 = makeStepNav(Math.min(prog.step2.doneCount || 0, 19));
-        var nav3 = makeStepNav(Math.min(prog.step3.doneCount || 0, 19));
-        var nav4 = makeStepNav(Math.min(prog.step4.doneCount || 0, 19));
+        var nav1 = makeStepNav(findFirstUnpassed(unit.step1_cloze, function (it) { return !!(prog.step1.results && prog.step1.results[it.id]); }));
+        var nav2 = makeStepNav(findFirstUnpassed(unit.step2_stance, function (it) { return !!(prog.step2.answers && prog.step2.answers[it.id] === it.answer); }));
+        var nav3 = makeStepNav(findFirstUnpassed(unit.step3_response, function (it) { return !!(prog.step3.answers && prog.step3.answers[it.id] === it.answer); }));
+        var nav4 = makeStepNav(findFirstUnpassed(unit.step4_fullDict, function (it) { return !!(prog.step4.results && prog.step4.results[it.id]); }));
+
+        function buildQuestionStrip(items, currentIdx, getStatusFn, onJump) {
+          var strip = el('div', 'kmzLQStrip');
+          var gSize = 5;
+          var groups = Math.ceil(items.length / gSize);
+          for (var g = 0; g < groups; g++) {
+            var grp = el('div', 'kmzLQGroup');
+            var start = g * gSize;
+            var end = Math.min(items.length, start + gSize);
+            for (var idx = start; idx < end; idx++) {
+              (function (qIdx, item) {
+                var st = getStatusFn(item); // 'hit' | 'miss' | 'todo'
+                var cls = 'kmzLQDot';
+                if (qIdx === currentIdx) cls += ' isCur';
+                if (st === 'hit') cls += ' isHit';
+                else if (st === 'miss') cls += ' isMiss';
+                var btn = el('button', cls, String(qIdx + 1));
+                btn.type = 'button';
+                btn.title = '第 ' + (qIdx + 1) + ' 題' + (st === 'hit' ? '（已通過）' : (st === 'miss' ? '（待重練）' : ''));
+                btn.addEventListener('click', function () {
+                  stopAudio();
+                  onJump(qIdx);
+                });
+                grp.appendChild(btn);
+              })(idx, items[idx]);
+            }
+            strip.appendChild(grp);
+          }
+          return strip;
+        }
 
         // Step 1 (Drag-and-drop cloze) local state
         var s1Typing = false;
@@ -2079,10 +2115,10 @@
           var s2Hit = Math.min(20, prog.step2.hitCount || 0);
           var s3Hit = Math.min(20, prog.step3.hitCount || 0);
           var s4Hit = Math.min(20, prog.step4.hitCount || 0);
-          var s1Done = s1Hit >= 5;
-          var s2Done = s2Hit >= 5;
-          var s3Done = s3Hit >= 5;
-          var s4Done = s4Hit >= 5;
+          var s1Done = s1Hit >= 20;
+          var s2Done = s2Hit >= 20;
+          var s3Done = s3Hit >= 20;
+          var s4Done = s4Hit >= 20;
           return [
             {
               n: 0, num: 1, icon: '📚', shortTitle: '50字詞預習',
@@ -2219,11 +2255,12 @@
             return;
           }
 
-          // Clean focused header inside a single part: Back to Flowchart + compact 1-5 dot stepper
+          // Clean focused header inside a single part: Back to Flowchart (auto-saved!) + clickable 1-5 stepper
           var stepsMeta = getStepsMeta();
           var focusBar = el('div', 'kmzLFocusBar');
-          var toMapBtn = el('button', 'kmzG1NavBtn kmzLBackFlowBtn', '← 回 5 關流程圖');
+          var toMapBtn = el('button', 'kmzG1NavBtn kmzLBackFlowBtn', '← 回流程圖（進度自動存）');
           toMapBtn.type = 'button';
+          toMapBtn.title = '離開此大題，已做進度會自動保留';
           toMapBtn.addEventListener('click', function () {
             stopSpeechCheck();
             stopAudio();
@@ -2233,12 +2270,14 @@
           });
           focusBar.appendChild(toMapBtn);
 
+          var stepperWrap = el('div', 'kmzLStepperWrap');
+          stepperWrap.appendChild(el('span', 'kmzLSwitchHint', '隨時換大題（進度自動存）：'));
           var stepper = el('div', 'kmzLMiniStepper');
           stepsMeta.forEach(function (sm, idx) {
             var isAct = activeStep === sm.n;
             var dot = el('button', 'kmzLMiniDot' + (isAct ? ' isActive' : '') + (sm.done ? ' isDone' : ''));
             dot.type = 'button';
-            dot.title = sm.title;
+            dot.title = '切換到 ' + sm.title + '（目前進度自動保留）';
             dot.textContent = isAct ? (sm.num + '. ' + sm.shortTitle) : (sm.done ? '✓' : String(sm.num));
             dot.addEventListener('click', function () {
               stopSpeechCheck();
@@ -2252,7 +2291,8 @@
               stepper.appendChild(el('span', 'kmzLMiniLine' + (sm.done ? ' isDone' : ''), ''));
             }
           });
-          focusBar.appendChild(stepper);
+          stepperWrap.appendChild(stepper);
+          focusBar.appendChild(stepperWrap);
           shell.appendChild(focusBar);
 
           var content = el('div', 'kmzLCard');
@@ -2607,9 +2647,14 @@
             s1Typing = !s1Typing;
             renderAll();
           });
-          headRight.append(modeToggle, el('span', 'kmzLBadge', Math.min(nav1.idx + 1, items.length) + ' / ' + items.length));
+          headRight.append(modeToggle, el('span', 'kmzLBadge', '第 ' + Math.min(nav1.idx + 1, items.length) + ' / ' + items.length + ' 題'));
           header.appendChild(headRight);
           box.appendChild(header);
+
+          box.appendChild(buildQuestionStrip(items, nav1.checkpoint ? -1 : nav1.idx, function (it) {
+            var v = prog.step1.results && prog.step1.results[it.id];
+            return v === true ? 'hit' : (v === false ? 'miss' : 'todo');
+          }, function (qIdx) { resetS1For(qIdx); renderAll(); }));
 
           if (nav1.checkpoint || nav1.idx >= items.length) {
             renderCheckpointCard(box, {
@@ -2878,12 +2923,12 @@
             reBtn.type = 'button';
             reBtn.addEventListener('click', function () { playClip(cur.audio, { rate: rate, fallbackText: cur.text }); });
             var nextNum = nav1.idx + 1;
-            var hitBatchEnd = (nextNum % BATCH_SIZE === 0) || (nextNum >= items.length);
-            var nxtBtn = el('button', 'kmzG1EnterReadBtn', hitBatchEnd ? '看本組 5 題結果 →' : '下一題 →');
+            var isLastQ = nextNum >= items.length;
+            var nxtBtn = el('button', 'kmzG1EnterReadBtn', isLastQ ? '完成本關 20 題 →' : ('下一題（' + (nextNum + 1) + ' / ' + items.length + '）→'));
             nxtBtn.type = 'button';
             nxtBtn.addEventListener('click', function () {
               stopAudio();
-              if (hitBatchEnd) {
+              if (isLastQ) {
                 nav1.idx = nextNum;
                 nav1.checkpoint = true;
                 renderAll();
@@ -2905,8 +2950,14 @@
           var items = unit.step2_stance || [];
           var header = el('div', 'kmzLCardHead');
           header.appendChild(el('h3', 'kmzLCardTitle', '🧠 第 3 部分｜聽句判意'));
-          header.appendChild(el('span', 'kmzLBadge', Math.min(nav2.idx + 1, items.length) + ' / ' + items.length));
+          header.appendChild(el('span', 'kmzLBadge', '第 ' + Math.min(nav2.idx + 1, items.length) + ' / ' + items.length + ' 題'));
           box.appendChild(header);
+
+          box.appendChild(buildQuestionStrip(items, nav2.checkpoint ? -1 : nav2.idx, function (it) {
+            var a = prog.step2.answers && prog.step2.answers[it.id];
+            if (!a) return 'todo';
+            return a === it.answer ? 'hit' : 'miss';
+          }, function (qIdx) { resetS2For(qIdx); renderAll(); }));
 
           if (nav2.checkpoint || nav2.idx >= items.length) {
             renderCheckpointCard(box, {
@@ -2997,12 +3048,12 @@
             reBtn.type = 'button';
             reBtn.addEventListener('click', function () { playClip(cur.audio, { rate: rate, fallbackText: cur.sentence }); });
             var nextNum = nav2.idx + 1;
-            var hitBatchEnd = (nextNum % BATCH_SIZE === 0) || (nextNum >= items.length);
-            var nxtBtn = el('button', 'kmzG1EnterReadBtn', hitBatchEnd ? '看本組 5 題結果 →' : '下一題 →');
+            var isLastQ = nextNum >= items.length;
+            var nxtBtn = el('button', 'kmzG1EnterReadBtn', isLastQ ? '完成本關 20 題 →' : ('下一題（' + (nextNum + 1) + ' / ' + items.length + '）→'));
             nxtBtn.type = 'button';
             nxtBtn.addEventListener('click', function () {
               stopAudio();
-              if (hitBatchEnd) {
+              if (isLastQ) {
                 nav2.idx = nextNum;
                 nav2.checkpoint = true;
                 renderAll();
@@ -3024,8 +3075,14 @@
           var items = unit.step3_response || [];
           var header = el('div', 'kmzLCardHead');
           header.appendChild(el('h3', 'kmzLCardTitle', '💬 第 4 部分｜聽句找回答'));
-          header.appendChild(el('span', 'kmzLBadge', Math.min(nav3.idx + 1, items.length) + ' / ' + items.length));
+          header.appendChild(el('span', 'kmzLBadge', '第 ' + Math.min(nav3.idx + 1, items.length) + ' / ' + items.length + ' 題'));
           box.appendChild(header);
+
+          box.appendChild(buildQuestionStrip(items, nav3.checkpoint ? -1 : nav3.idx, function (it) {
+            var a = prog.step3.answers && prog.step3.answers[it.id];
+            if (!a) return 'todo';
+            return a === it.answer ? 'hit' : 'miss';
+          }, function (qIdx) { resetS3For(qIdx); renderAll(); }));
 
           if (nav3.checkpoint || nav3.idx >= items.length) {
             renderCheckpointCard(box, {
@@ -3211,12 +3268,12 @@
 
             var nRow = el('div', 'kmzLBtnRow');
             var nextNum = nav3.idx + 1;
-            var hitBatchEnd = (nextNum % BATCH_SIZE === 0) || (nextNum >= items.length);
-            var nxtBtn = el('button', 'kmzG1EnterReadBtn', hitBatchEnd ? '看本組 5 題結果 →' : '下一題 →');
+            var isLastQ = nextNum >= items.length;
+            var nxtBtn = el('button', 'kmzG1EnterReadBtn', isLastQ ? '完成本關 20 題 →' : ('下一題（' + (nextNum + 1) + ' / ' + items.length + '）→'));
             nxtBtn.type = 'button';
             nxtBtn.addEventListener('click', function () {
               stopAudio();
-              if (hitBatchEnd) {
+              if (isLastQ) {
                 nav3.idx = nextNum;
                 nav3.checkpoint = true;
                 renderAll();
@@ -3238,8 +3295,13 @@
           var items = unit.step4_fullDict || [];
           var header = el('div', 'kmzLCardHead');
           header.appendChild(el('h3', 'kmzLCardTitle', '⌨️ 第 5 部分｜整句聽寫'));
-          header.appendChild(el('span', 'kmzLBadge', Math.min(nav4.idx + 1, items.length) + ' / ' + items.length));
+          header.appendChild(el('span', 'kmzLBadge', '第 ' + Math.min(nav4.idx + 1, items.length) + ' / ' + items.length + ' 題'));
           box.appendChild(header);
+
+          box.appendChild(buildQuestionStrip(items, nav4.checkpoint ? -1 : nav4.idx, function (it) {
+            var v = prog.step4.results && prog.step4.results[it.id];
+            return v === true ? 'hit' : (v === false ? 'miss' : 'todo');
+          }, function (qIdx) { resetS4For(qIdx); renderAll(); }));
 
           if (nav4.checkpoint || nav4.idx >= items.length) {
             renderCheckpointCard(box, {
@@ -3509,12 +3571,12 @@
             reBtn.type = 'button';
             reBtn.addEventListener('click', function () { playClip(cur.audio, { rate: rate, fallbackText: cur.text }); });
             var nextNum = nav4.idx + 1;
-            var hitBatchEnd = (nextNum % BATCH_SIZE === 0) || (nextNum >= items.length);
-            var nxtBtn = el('button', 'kmzG1EnterReadBtn', hitBatchEnd ? '看本組 5 題結果 →' : '下一題 →');
+            var isLastQ = nextNum >= items.length;
+            var nxtBtn = el('button', 'kmzG1EnterReadBtn', isLastQ ? '完成本關 20 題 →' : ('下一題（' + (nextNum + 1) + ' / ' + items.length + '）→'));
             nxtBtn.type = 'button';
             nxtBtn.addEventListener('click', function () {
               stopAudio();
-              if (hitBatchEnd) {
+              if (isLastQ) {
                 nav4.idx = nextNum;
                 nav4.checkpoint = true;
                 renderAll();
@@ -3606,6 +3668,15 @@
     '.kmzLFlowArrow{text-align:center;font-size:18px;font-weight:900;line-height:1.1;color:rgba(148,163,184,.55);user-select:none}',
     '.kmzLFlowArrow.isDone{color:#4ade80}',
     '.kmzLFocusBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}',
+    '.kmzLStepperWrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap}',
+    '.kmzLSwitchHint{font-size:12px;font-weight:700;color:#94a3b8;white-space:nowrap}',
+    '.kmzLQStrip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;background:rgba(2,6,23,.45);border:1px solid rgba(148,163,184,.18)}',
+    '.kmzLQGroup{display:inline-flex;gap:4px}',
+    '.kmzLQDot{min-width:28px;height:28px;padding:0 5px;border-radius:7px;border:1px solid rgba(148,163,184,.3);background:rgba(15,23,42,.72);color:#94a3b8;font:inherit;font-size:12px;font-weight:800;cursor:pointer;transition:transform .1s,border-color .12s,background .12s}',
+    '.kmzLQDot:hover{border-color:#7dd3fc;color:#e0f2fe}',
+    '.kmzLQDot.isHit{border-color:rgba(74,222,128,.65);background:rgba(22,163,74,.28);color:#bbf7d0}',
+    '.kmzLQDot.isMiss{border-color:rgba(251,113,133,.6);background:rgba(225,29,72,.22);color:#fecdd3}',
+    '.kmzLQDot.isCur{border-color:#38bdf8;box-shadow:0 0 0 2px rgba(56,189,248,.45);color:#ffffff;background:rgba(14,165,233,.35)}',
     '.kmzLBackFlowBtn{min-height:38px!important;padding:6px 13px!important;font-size:14px!important}',
     '.kmzLMiniStepper{display:flex;align-items:center;gap:4px;flex-wrap:wrap}',
     '.kmzLMiniDot{min-width:30px;height:30px;padding:0 8px;border-radius:999px;border:1px solid rgba(148,163,184,.45);background:rgba(15,23,42,.78);color:#94a3b8;font:inherit;font-size:12.5px;font-weight:900;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:all .14s}',

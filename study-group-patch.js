@@ -6790,10 +6790,10 @@
       var totalHit = s1Hit + s2Hit + s3Hit + s4Hit;
       var totalDone = s1Done + s2Done + s3Done + s4Done;
       var partsPassed = (vSpoken >= 50 ? 1 : 0)
-        + (s1Hit >= 5 ? 1 : 0)
-        + (s2Hit >= 5 ? 1 : 0)
-        + (s3Hit >= 5 ? 1 : 0)
-        + (s4Hit >= 5 ? 1 : 0);
+        + (s1Hit >= 20 ? 1 : 0)
+        + (s2Hit >= 20 ? 1 : 0)
+        + (s3Hit >= 20 ? 1 : 0)
+        + (s4Hit >= 20 ? 1 : 0);
       return {
         vReviewed: vReviewed, vSpoken: vSpoken,
         s1Hit: s1Hit, s1Done: s1Done,
@@ -6827,10 +6827,10 @@
 
       var rows = [
         { name: '第 1 部分｜50 字詞預習', val: '例句通過 ' + st.vSpoken + ' / 50 句', filled: Math.min(10, Math.round((st.vSpoken / 50) * 10)), total: 10, done: st.vSpoken >= 50 },
-        { name: '第 2 部分｜拖曳挖空', val: '通過 ' + st.s1Hit + ' / 20 題（已做 ' + st.s1Done + ' 題）', filled: Math.min(20, st.s1Hit), total: 20, done: st.s1Hit >= 5 },
-        { name: '第 3 部分｜聽句判意', val: '通過 ' + st.s2Hit + ' / 20 題（已做 ' + st.s2Done + ' 題）', filled: Math.min(20, st.s2Hit), total: 20, done: st.s2Hit >= 5 },
-        { name: '第 4 部分｜聽句找回答', val: '通過 ' + st.s3Hit + ' / 20 題（已做 ' + st.s3Done + ' 題）', filled: Math.min(20, st.s3Hit), total: 20, done: st.s3Hit >= 5 },
-        { name: '第 5 部分｜整句聽寫', val: '通過 ' + st.s4Hit + ' / 20 題（已做 ' + st.s4Done + ' 題）', filled: Math.min(20, st.s4Hit), total: 20, done: st.s4Hit >= 5 }
+        { name: '第 2 部分｜拖曳挖空', val: '通過 ' + st.s1Hit + ' / 20 題（已做 ' + st.s1Done + ' 題）', filled: Math.min(20, st.s1Hit), total: 20, done: st.s1Hit >= 20 },
+        { name: '第 3 部分｜聽句判意', val: '通過 ' + st.s2Hit + ' / 20 題（已做 ' + st.s2Done + ' 題）', filled: Math.min(20, st.s2Hit), total: 20, done: st.s2Hit >= 20 },
+        { name: '第 4 部分｜聽句找回答', val: '通過 ' + st.s3Hit + ' / 20 題（已做 ' + st.s3Done + ' 題）', filled: Math.min(20, st.s3Hit), total: 20, done: st.s3Hit >= 20 },
+        { name: '第 5 部分｜整句聽寫', val: '通過 ' + st.s4Hit + ' / 20 題（已做 ' + st.s4Done + ' 題）', filled: Math.min(20, st.s4Hit), total: 20, done: st.s4Hit >= 20 }
       ];
       rows.forEach(function (rw) {
         var line = el('div', 'kmzLEnergyRow');
