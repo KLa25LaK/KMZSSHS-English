@@ -1099,6 +1099,8 @@
 
         // Step 4 (Full-sentence dictation) local state
         var s4Typed = '';
+        var s4Slots = [];
+        var s4UseSlots = false;
         var s4Replays = 0;
         var s4Attempts = 0;
         var s4Eval = null;
@@ -1134,6 +1136,8 @@
           nav4.idx = idx;
           nav4.checkpoint = false;
           s4Typed = '';
+          s4Slots = [];
+          s4UseSlots = false;
           s4Replays = 0;
           s4Attempts = 0;
           s4Eval = null;
@@ -2207,50 +2211,6 @@
           audioBar.append(playBtn, buildInlineSpeedControl(), repSpan);
           box.appendChild(audioBar);
 
-          // Input area
-          var ta = el('textarea', 'kmzLFullInput');
-          ta.rows = 3;
-          ta.value = s4Typed;
-          ta.placeholder = '把你聽到的整句英文打在這裡（不用在意大小寫與標點符號，漏掉的字檢查時系統會幫你標出位置）…';
-          ta.autocomplete = 'off';
-          ta.spellcheck = false;
-          ta.disabled = isDone;
-          ta.addEventListener('input', function () {
-            s4Typed = ta.value;
-          });
-          box.appendChild(ta);
-
-          // Non-spoiling visual clue strip when retrying!
-          if (s4Status === 'retry' && s4Eval) {
-            var clueBox = el('div', 'kmzLFeedback isMiss');
-            var summaryParts = [];
-            if (s4Eval.missCount > 0) summaryParts.push('漏聽 ' + s4Eval.missCount + ' 個字');
-            if (s4Eval.wrongCount > 0) summaryParts.push('聽錯／拼錯 ' + s4Eval.wrongCount + ' 處');
-            clueBox.appendChild(el('div', 'kmzLFeedbackTitle', '🔄 目前聽對 ' + s4Eval.hitCount + ' / ' + s4Eval.totalWords + ' 字（' + (summaryParts.join('、') || '還差一點') + '）— 先不公布答案，再重聽補齊！'));
-
-            var flow = el('div', 'kmzLClueFlow');
-            s4Eval.clues.forEach(function (cl) {
-              if (cl.kind === 'hit') {
-                flow.appendChild(el('span', 'kmzLClueHit', cl.word));
-              } else if (cl.kind === 'missing') {
-                var mask = s4ShowInitials
-                  ? (cl.firstLetter + '_'.repeat(Math.max(1, cl.expectedLen - 1)))
-                  : '漏了 1 字';
-                flow.appendChild(el('span', 'kmzLClueMiss', mask));
-              } else if (cl.kind === 'wrong') {
-                var hintTail = s4ShowInitials
-                  ? (' → ' + cl.firstLetter + '_'.repeat(Math.max(1, cl.expectedLen - 1)))
-                  : '（再聽一次）';
-                flow.appendChild(el('span', 'kmzLClueWrong', '❌ ' + cl.typed + hintTail));
-              } else if (cl.kind === 'extra') {
-                flow.appendChild(el('span', 'kmzLClueWrong', '多打了：' + cl.typed));
-              }
-            });
-            clueBox.appendChild(flow);
-            if (cur.hint) clueBox.appendChild(el('p', 'kmzLTip', '💡 不破梗引導：' + cur.hint));
-            box.appendChild(clueBox);
-          }
-
           function recordS4(didPass) {
             prog.step4.results[cur.id] = didPass;
             var dc = Object.keys(prog.step4.results).length;
@@ -2261,11 +2221,36 @@
             saveUnitProg(unit.id, prog, ((nav4.idx + 1) % BATCH_SIZE === 0));
           }
 
-          if (!isDone) {
-            var actRow = el('div', 'kmzLBtnRow');
-            var chkBtn = el('button', 'kmzG1EnterReadBtn', s4Status === 'retry' ? '✓ 再檢查一次' : '✓ 檢查整句');
-            chkBtn.type = 'button';
-            chkBtn.addEventListener('click', function () {
+          function buildSlotsFromEval(evalRes) {
+            var expWords = expandTextToWords(cur.text);
+            var rawDisplay = String(cur.text || '').replace(/[,.?!;:"()]/g, ' ').trim().split(/\s+/).filter(Boolean);
+            var slots = [];
+            var slotIdx = 0;
+            (evalRes.clues || []).forEach(function (cl) {
+              if (cl.kind === 'extra') return;
+              var exp = expWords[slotIdx] || cl.expectedWord || cl.word || '';
+              var disp = (rawDisplay.length === expWords.length ? rawDisplay[slotIdx] : '') || exp;
+              if (cl.kind === 'hit') {
+                slots.push({ expected: exp, display: disp, locked: true, value: disp, isWrong: false });
+              } else if (cl.kind === 'wrong') {
+                slots.push({ expected: exp, display: disp, locked: false, value: cl.typed || '', isWrong: true });
+              } else {
+                slots.push({ expected: exp, display: disp, locked: false, value: '', isWrong: false });
+              }
+              slotIdx++;
+            });
+            while (slotIdx < expWords.length) {
+              var exp2 = expWords[slotIdx];
+              var disp2 = (rawDisplay.length === expWords.length ? rawDisplay[slotIdx] : '') || exp2;
+              slots.push({ expected: exp2, display: disp2, locked: false, value: '', isWrong: false });
+              slotIdx++;
+            }
+            return slots;
+          }
+
+          function runCheckS4() {
+            if (isDone) return;
+            if (!s4UseSlots) {
               if (!s4Typed.trim()) return;
               s4Attempts++;
               s4Eval = evaluateDictation(cur.text, s4Typed);
@@ -2273,10 +2258,163 @@
                 s4Status = 'solved';
                 recordS4(true);
               } else {
+                s4Slots = buildSlotsFromEval(s4Eval);
+                s4UseSlots = true;
                 s4Status = 'retry';
               }
               renderAll();
+              if (s4Status === 'retry') {
+                var firstInp = view.body.querySelector('.kmzLSlotBlank');
+                if (firstInp) firstInp.focus();
+              }
+              return;
+            }
+
+            // Inline-blank check: lock exact slot matches + also run full-sentence LCS in case student typed 2 words in 1 blank
+            s4Attempts++;
+            s4Slots.forEach(function (sl) {
+              if (sl.locked) return;
+              var norm = expandTextToWords(sl.value);
+              if (norm.length === 1 && norm[0] === sl.expected) {
+                sl.locked = true;
+                sl.value = sl.display;
+                sl.isWrong = false;
+              }
             });
+            var combinedSentence = s4Slots.map(function (sl) {
+              return sl.locked ? sl.expected : String(sl.value || '').trim();
+            }).filter(Boolean).join(' ');
+            var fullEval = evaluateDictation(cur.text, combinedSentence);
+            var cluePos = 0;
+            (fullEval.clues || []).forEach(function (cl) {
+              if (cl.kind === 'extra') return;
+              var sl = s4Slots[cluePos];
+              if (sl && !sl.locked && cl.kind === 'hit') {
+                sl.locked = true;
+                sl.value = sl.display;
+                sl.isWrong = false;
+              }
+              cluePos++;
+            });
+
+            var hitC = 0;
+            var missC = 0;
+            var wrongC = 0;
+            s4Slots.forEach(function (sl) {
+              if (sl.locked) {
+                hitC++;
+              } else if (String(sl.value || '').trim()) {
+                sl.isWrong = true;
+                wrongC++;
+              } else {
+                sl.isWrong = false;
+                missC++;
+              }
+            });
+            s4Eval = {
+              allPerfect: hitC === s4Slots.length,
+              hitCount: hitC,
+              totalWords: s4Slots.length,
+              missCount: missC,
+              wrongCount: wrongC,
+              clues: fullEval.clues
+            };
+            s4Typed = s4Slots.map(function (sl) { return sl.locked ? sl.display : String(sl.value || '').trim(); }).filter(Boolean).join(' ');
+
+            if (s4Eval.allPerfect) {
+              s4Status = 'solved';
+              recordS4(true);
+            } else {
+              s4Status = 'retry';
+            }
+            renderAll();
+            if (s4Status === 'retry') {
+              var nextInp = view.body.querySelector('.kmzLSlotBlank');
+              if (nextInp) nextInp.focus();
+            }
+          }
+
+          // Input area: free textarea on first try; inline lock-and-fill sentence blanks after first check!
+          if (!isDone && s4Status === 'retry' && s4UseSlots && s4Slots.length) {
+            var clueBox = el('div', 'kmzLFeedback isInfo');
+            var summaryParts = [];
+            if (s4Eval && s4Eval.missCount > 0) summaryParts.push('還有 ' + s4Eval.missCount + ' 格空白');
+            if (s4Eval && s4Eval.wrongCount > 0) summaryParts.push(s4Eval.wrongCount + ' 格拼錯待修正');
+            clueBox.appendChild(el('div', 'kmzLFeedbackTitle', '✍️ 已鎖定 ' + (s4Eval ? s4Eval.hitCount : 0) + ' / ' + s4Slots.length + ' 字（' + (summaryParts.join('、') || '繼續補齊') + '）— 直接在下方空格填入漏掉的字即可！'));
+
+            var flow = el('div', 'kmzLClueFlow kmzLSlotFillFlow');
+            var blankInputs = [];
+            s4Slots.forEach(function (sl, idxS) {
+              if (sl.locked) {
+                flow.appendChild(el('span', 'kmzLClueHit', sl.display));
+              } else {
+                var inp = el('input', 'kmzLSlotBlank' + (sl.isWrong ? ' isMiss' : ''));
+                inp.type = 'text';
+                inp.value = sl.value || '';
+                inp.placeholder = s4ShowInitials
+                  ? (sl.expected.charAt(0) + '_'.repeat(Math.max(1, sl.expected.length - 1)))
+                  : '____';
+                inp.autocomplete = 'off';
+                inp.autocapitalize = 'none';
+                inp.spellcheck = false;
+                inp.setAttribute('aria-label', '第 ' + (idxS + 1) + ' 個字');
+                var myPos = blankInputs.length;
+                blankInputs.push(inp);
+                inp.addEventListener('input', function () {
+                  sl.value = inp.value;
+                  if (sl.isWrong) {
+                    sl.isWrong = false;
+                    inp.classList.remove('isMiss');
+                  }
+                });
+                inp.addEventListener('keydown', function (ev) {
+                  if (ev.key === ' ' && inp.value.trim() && inp.selectionStart === inp.value.length) {
+                    if (myPos + 1 < blankInputs.length) {
+                      ev.preventDefault();
+                      blankInputs[myPos + 1].focus();
+                    }
+                  } else if (ev.key === 'Enter') {
+                    ev.preventDefault();
+                    if (myPos + 1 < blankInputs.length) {
+                      blankInputs[myPos + 1].focus();
+                    } else {
+                      runCheckS4();
+                    }
+                  } else if (ev.key === 'Backspace' && !inp.value && myPos > 0) {
+                    ev.preventDefault();
+                    blankInputs[myPos - 1].focus();
+                  }
+                });
+                flow.appendChild(inp);
+              }
+            });
+            clueBox.appendChild(flow);
+            if (cur.hint) clueBox.appendChild(el('p', 'kmzLTip', '💡 不破梗引導：' + cur.hint));
+            box.appendChild(clueBox);
+          } else if (!isDone) {
+            var ta = el('textarea', 'kmzLFullInput');
+            ta.rows = 3;
+            ta.value = s4Typed;
+            ta.placeholder = '把你聽到的整句英文打在這裡（不用在意大小寫與標點符號，檢查後會自動把打對的字擺到正確位置、漏字變成填空格）…';
+            ta.autocomplete = 'off';
+            ta.spellcheck = false;
+            ta.addEventListener('input', function () {
+              s4Typed = ta.value;
+            });
+            ta.addEventListener('keydown', function (ev) {
+              if (ev.key === 'Enter' && !ev.shiftKey) {
+                ev.preventDefault();
+                runCheckS4();
+              }
+            });
+            box.appendChild(ta);
+          }
+
+          if (!isDone) {
+            var actRow = el('div', 'kmzLBtnRow');
+            var chkBtn = el('button', 'kmzG1EnterReadBtn', s4Status === 'retry' ? '✓ 再檢查一次' : '✓ 檢查整句');
+            chkBtn.type = 'button';
+            chkBtn.addEventListener('click', runCheckS4);
             actRow.appendChild(chkBtn);
 
             if (s4Status === 'retry' && !s4ShowInitials) {
@@ -2484,8 +2622,12 @@
     '.kmzLSpkMiss{padding:1px 6px;border-radius:5px;background:rgba(244,63,94,.26);color:#fecdd3;text-decoration:underline wavy rgba(251,113,133,.9);font-weight:800}',
     '.kmzLFullInput{width:100%;padding:14px;border-radius:12px;border:2px solid #7dd3fc;background:#0b1220;color:#f8fafc;font:inherit;font-size:17.5px;font-weight:700;line-height:1.6;resize:vertical}',
     '.kmzLFullInput:disabled{opacity:.65}',
-    '.kmzLClueFlow{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,.75);border:1px solid rgba(148,163,184,.25)}',
-    '.kmzLClueHit{padding:3px 9px;border-radius:7px;background:rgba(34,197,94,.2);border:1px solid rgba(74,222,128,.45);color:#bbf7d0;font-size:15px;font-weight:800}',
+    '.kmzLClueFlow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 7px;padding:14px 14px;border-radius:10px;background:rgba(15,23,42,.82);border:1px solid rgba(148,163,184,.3)}',
+    '.kmzLClueHit{padding:5px 11px;border-radius:8px;background:rgba(34,197,94,.22);border:1px solid rgba(74,222,128,.5);color:#bbf7d0;font-size:16.5px;font-weight:900;line-height:1.35}',
+    '.kmzLSlotBlank{width:96px;min-height:36px;padding:4px 9px;border-radius:8px;border:2px dashed #fbbf24;background:#0b1220;color:#f8fafc;font:inherit;font-size:16px;font-weight:800;text-align:center;outline:none;transition:border-color .14s,box-shadow .14s}',
+    '.kmzLSlotBlank:focus{border-style:solid;border-color:#7dd3fc;box-shadow:0 0 0 3px rgba(56,189,248,.28)}',
+    '.kmzLSlotBlank::placeholder{color:#fbbf24;opacity:.75;font-weight:800}',
+    '.kmzLSlotBlank.isMiss{border-style:solid;border-color:#f43f5e;background:rgba(136,19,55,.28);color:#ffe4e6}',
     '.kmzLClueMiss{padding:3px 9px;border-radius:7px;background:rgba(245,158,11,.2);border:1px dashed #fbbf24;color:#fef3c7;font-size:15px;font-weight:900}',
     '.kmzLClueWrong{padding:3px 9px;border-radius:7px;background:rgba(244,63,94,.24);border:1px solid rgba(251,113,133,.6);color:#ffe4e6;font-size:15px;font-weight:800}',
     '@media(max-width:780px){.kmzLVGrid{grid-template-columns:1fr}.kmzLCard{padding:12px}.kmzLDictSent{font-size:16px}}'
