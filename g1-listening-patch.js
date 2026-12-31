@@ -643,12 +643,13 @@
     rec.lang = 'en-US';
     rec.interimResults = true;
     rec.maxAlternatives = 5;
-    rec.continuous = (kind === 'sentence');
+    rec.continuous = false;
 
     activeRec = rec;
     activeRecKey = checkKey;
     var settled = false;
     var latestCandidates = [];
+    var lastHeardText = '';
 
     function finish(payload) {
       if (settled) return;
@@ -670,7 +671,7 @@
       onUpdate(payload);
     }
 
-    function gradeAndStop() {
+    function gradeAndStop(fromUserStop) {
       if (settled) return;
       if (latestCandidates.length) {
         var evRes = evaluateSpokenBest(targetText, latestCandidates, kind);
@@ -682,8 +683,10 @@
           totalWords: evRes.totalWords,
           tokens: evRes.tokens
         });
+      } else if (fromUserStop) {
+        finish({ state: 'error', message: '🔇 還沒收到聲音，請再點 🎤 靠近麥克風唸一次。' });
       } else {
-        finish({ state: 'cancelled' });
+        finish({ state: 'error', message: '🔇 沒有收到聲音，請再點 🎤 靠近麥克風唸一次。' });
       }
       try { rec.stop(); } catch (e) {}
     }
@@ -694,29 +697,26 @@
         onUpdate({ state: 'cancelled' });
       }
     };
-    activeRecFinishNowCb = gradeAndStop;
+    activeRecFinishNowCb = function () { gradeAndStop(true); };
 
     onUpdate({
       state: 'listening',
       heard: '',
-      message: kind === 'word'
-        ? '🎤 請唸出這個字詞…（唸完停一下自動評分，或點 ⏹）'
-        : '🎤 請唸完整句…（停頓約 1.6 秒自動評分，或點 ⏹ 立刻評分）'
+      message: kind === 'word' ? '🎤 請唸出字詞…' : '🎤 請唸出例句…（唸完會自動評分，或點 ⏹）'
     });
 
     rec.onresult = function (ev) {
       if (settled) return;
       var combined = [];
-      var hasFinal = false;
+      var allFinal = ev.results.length > 0;
       for (var i = 0; i < ev.results.length; i++) {
         var r = ev.results[i];
-        if (r.isFinal) hasFinal = true;
+        if (!r.isFinal) allFinal = false;
         var maxAlt = Math.min(r.length, 5);
         for (var j = 0; j < maxAlt; j++) {
           var t = (r[j] && r[j].transcript) ? String(r[j].transcript).trim() : '';
           if (t) combined[j] = ((combined[j] || '') + ' ' + t).trim();
         }
-        // Keep alt 0 carried forward into higher slots if a chunk had fewer alternatives
         var primary = (r[0] && r[0].transcript) ? String(r[0].transcript).trim() : '';
         if (primary) {
           for (var j2 = maxAlt; j2 < combined.length; j2++) {
@@ -727,39 +727,41 @@
       var cands = combined.filter(Boolean);
       if (cands.length) {
         latestCandidates = cands;
+        var changed = cands[0] !== lastHeardText;
+        lastHeardText = cands[0];
         onUpdate({
           state: 'listening',
           heard: cands[0],
-          message: '🎤 正在聆聽：' + cands[0]
+          message: '🎤 ' + cands[0]
         });
 
-        // If already passes on a final result (for words, or full sentence reached >= 75%), finish immediately!
-        if (hasFinal) {
-          var quickCheck = evaluateSpokenBest(targetText, cands, kind);
-          if (quickCheck.pass) {
-            finish({
-              state: 'pass',
-              heard: quickCheck.heard,
-              accuracy: quickCheck.accuracy,
-              hitCount: quickCheck.hitCount,
-              totalWords: quickCheck.totalWords,
-              tokens: quickCheck.tokens
-            });
-            try { rec.stop(); } catch (e) {}
-            return;
-          }
+        if (allFinal) {
+          var evRes = evaluateSpokenBest(targetText, cands, kind);
+          finish({
+            state: evRes.pass ? 'pass' : 'retry',
+            heard: evRes.heard,
+            accuracy: evRes.accuracy,
+            hitCount: evRes.hitCount,
+            totalWords: evRes.totalWords,
+            tokens: evRes.tokens
+          });
+          try { rec.stop(); } catch (e) {}
+          return;
         }
 
-        // Wait for natural pause before grading so mid-sentence breaths never cut off the student
-        if (activeRecSilenceTimer) window.clearTimeout(activeRecSilenceTimer);
-        activeRecSilenceTimer = window.setTimeout(gradeAndStop, kind === 'word' ? 1100 : 1700);
+        if (changed) {
+          if (activeRecSilenceTimer) window.clearTimeout(activeRecSilenceTimer);
+          activeRecSilenceTimer = window.setTimeout(function () {
+            gradeAndStop(false);
+          }, kind === 'word' ? 1400 : 2000);
+        }
       }
     };
 
     rec.onerror = function (ev) {
       var code = ev && ev.error ? ev.error : '';
       if (latestCandidates.length && (code === 'no-speech' || code === 'aborted')) {
-        gradeAndStop();
+        gradeAndStop(false);
         return;
       }
       var msg = '⚠️ 語音辨識未成功，請再試一次。';
@@ -775,24 +777,12 @@
 
     rec.onend = function () {
       if (settled) return;
-      if (latestCandidates.length) {
-        var evRes = evaluateSpokenBest(targetText, latestCandidates, kind);
-        finish({
-          state: evRes.pass ? 'pass' : 'retry',
-          heard: evRes.heard,
-          accuracy: evRes.accuracy,
-          hitCount: evRes.hitCount,
-          totalWords: evRes.totalWords,
-          tokens: evRes.tokens
-        });
-      } else {
-        finish({ state: 'error', message: '🔇 沒有收到聲音，請再點 🎤 靠近麥克風唸一次。' });
-      }
+      gradeAndStop(false);
     };
 
     activeRecTimer = window.setTimeout(function () {
-      if (!settled) gradeAndStop();
-    }, kind === 'word' ? 7500 : 15000);
+      if (!settled) gradeAndStop(false);
+    }, kind === 'word' ? 7500 : 12000);
 
     try {
       rec.start();
