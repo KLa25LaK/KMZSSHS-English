@@ -80,12 +80,37 @@
     });
   }
 
+  var cloudSyncTimers = {};
+
+  function countVocabPassed(prog) {
+    var spokenMap = (prog && prog.vocab && prog.vocab.spoken) || {};
+    var seen = {};
+    Object.keys(spokenMap).forEach(function (k) {
+      if (spokenMap[k]) seen[k.split(':')[0]] = true;
+    });
+    var fromMap = Object.keys(seen).length;
+    var fromCloud = Number(prog && prog.vocab && prog.vocab.spokenCount) || 0;
+    return Math.min(50, Math.max(fromMap, fromCloud));
+  }
+
   function saveUnitProg(unitId, prog, syncCloud) {
     var map = loadProgMap();
     prog.updatedAt = Date.now();
     map[unitId] = prog;
     saveProgMap(map);
-    if (syncCloud) syncUnitToCloud(unitId, prog);
+    if (syncCloud === 'now') {
+      if (cloudSyncTimers[unitId]) {
+        window.clearTimeout(cloudSyncTimers[unitId]);
+        delete cloudSyncTimers[unitId];
+      }
+      syncUnitToCloud(unitId, prog);
+    } else if (syncCloud) {
+      if (cloudSyncTimers[unitId]) window.clearTimeout(cloudSyncTimers[unitId]);
+      cloudSyncTimers[unitId] = window.setTimeout(function () {
+        delete cloudSyncTimers[unitId];
+        syncUnitToCloud(unitId, getUnitProg(unitId));
+      }, 1200);
+    }
   }
 
   function syncUnitToCloud(unitId, prog) {
@@ -99,6 +124,8 @@
     var s2 = prog.step2 || {};
     var s3 = prog.step3 || {};
     var s4 = prog.step4 || {};
+    var vSpoken = countVocabPassed(prog);
+    var vReviewed = !!(prog.vocab && prog.vocab.reviewed);
     var totalDone = (s1.doneCount || 0) + (s2.doneCount || 0) + (s3.doneCount || 0) + (s4.doneCount || 0);
     var totalHit = (s1.hitCount || 0) + (s2.hitCount || 0) + (s3.hitCount || 0) + (s4.hitCount || 0);
     var overallAcc = totalDone > 0 ? Math.round((totalHit / totalDone) * 100) : 0;
@@ -114,35 +141,38 @@
     addU(prog.vocab && prog.vocab.starred);
     addU(s2.wrongWords);
 
-    var passedAll = (s1.doneCount >= 5 && s2.doneCount >= 5 && s3.doneCount >= 5 && s4.doneCount >= 5);
+    var passedAll = ((s1.hitCount || 0) >= 5 && (s2.hitCount || 0) >= 5 && (s3.hitCount || 0) >= 5 && (s4.hitCount || 0) >= 5);
     if (passedAll) prog.completed = true;
 
     b.saveProgress(stu, unitId, {
-      reviewDone: !!(prog.vocab && prog.vocab.reviewed) || (s1.doneCount >= 5),
+      reviewDone: vReviewed || vSpoken > 0 || (s1.hitCount || 0) >= 5,
       reviewMin: elapsedMin,
       reviewAccuracy: overallAcc,
-      examDone: totalDone >= 5,
+      examDone: totalDone > 0,
       examScore: totalDone > 0 ? overallAcc : null,
       correctCount: totalHit,
       totalCount: totalDone,
       clearDone: !!prog.completed,
       answers: {
-        s1: s1.doneCount || 0,
-        s2: s2.doneCount || 0,
-        s3: s3.doneCount || 0,
-        s4: s4.doneCount || 0
+        v: vSpoken,
+        s1: s1.hitCount || 0,
+        s2: s2.hitCount || 0,
+        s3: s3.hitCount || 0,
+        s4: s4.hitCount || 0
       },
       wrongIds: [],
       unknownVocab: mergedUnknown,
       errorReasons: {
         listeningV2: {
+          vReviewed: vReviewed,
+          vSpoken: vSpoken,
           s1Done: s1.doneCount || 0, s1Hit: s1.hitCount || 0,
           s2Done: s2.doneCount || 0, s2Hit: s2.hitCount || 0,
           s3Done: s3.doneCount || 0, s3Hit: s3.hitCount || 0,
           s4Done: s4.doneCount || 0, s4Hit: s4.hitCount || 0
         }
       },
-      takeaway: '挖空 ' + (s1.doneCount || 0) + '/20｜判意 ' + (s2.doneCount || 0) + '/20｜回答 ' + (s3.doneCount || 0) + '/20｜聽寫 ' + (s4.doneCount || 0) + '/20'
+      takeaway: '字詞 ' + (vReviewed ? '完成' : (vSpoken + '/50')) + '｜挖空 ' + (s1.hitCount || 0) + '/20｜判意 ' + (s2.hitCount || 0) + '/20｜回答 ' + (s3.hitCount || 0) + '/20｜聽寫 ' + (s4.hitCount || 0) + '/20'
     }).catch(function () {});
   }
 
@@ -151,6 +181,8 @@
     var prog = getUnitProg(missionId);
     var v2 = rec.errorReasons && rec.errorReasons.listeningV2;
     if (v2) {
+      if (v2.vReviewed) prog.vocab.reviewed = true;
+      prog.vocab.spokenCount = Math.max(Number(prog.vocab.spokenCount) || 0, Number(v2.vSpoken) || 0);
       prog.step1.doneCount = Math.max(prog.step1.doneCount || 0, Number(v2.s1Done) || 0);
       prog.step1.hitCount = Math.max(prog.step1.hitCount || 0, Number(v2.s1Hit) || 0);
       prog.step2.doneCount = Math.max(prog.step2.doneCount || 0, Number(v2.s2Done) || 0);
@@ -1017,10 +1049,36 @@
     stopAudio();
   }
 
+  function buildMiniUnitEnergyStrip(prog) {
+    var vPassed = countVocabPassed(prog);
+    var vDone = !!(prog.vocab && prog.vocab.reviewed) || vPassed >= 50;
+    var vCells = vDone ? 4 : (vPassed > 0 ? Math.max(1, Math.min(4, Math.ceil((vPassed / 50) * 4))) : 0);
+    var parts = [
+      { label: '字詞', filled: vCells, total: 4, done: vDone },
+      { label: '挖空', filled: Math.min(4, Math.ceil(((prog.step1 && prog.step1.hitCount) || 0) / 5)), total: 4, done: ((prog.step1 && prog.step1.hitCount) || 0) >= 5 },
+      { label: '判意', filled: Math.min(4, Math.ceil(((prog.step2 && prog.step2.hitCount) || 0) / 5)), total: 4, done: ((prog.step2 && prog.step2.hitCount) || 0) >= 5 },
+      { label: '回答', filled: Math.min(4, Math.ceil(((prog.step3 && prog.step3.hitCount) || 0) / 5)), total: 4, done: ((prog.step3 && prog.step3.hitCount) || 0) >= 5 },
+      { label: '聽寫', filled: Math.min(4, Math.ceil(((prog.step4 && prog.step4.hitCount) || 0) / 5)), total: 4, done: ((prog.step4 && prog.step4.hitCount) || 0) >= 5 }
+    ];
+    var wrap = el('div', 'kmzLUnitEnergyRow');
+    parts.forEach(function (pt) {
+      var seg = el('div', 'kmzLUnitSeg');
+      seg.appendChild(el('span', 'kmzLUnitSegLbl' + (pt.done ? ' isDone' : ''), pt.label));
+      var cells = el('div', 'kmzLUnitSegCells');
+      for (var i = 0; i < pt.total; i++) {
+        var lit = i < pt.filled;
+        cells.appendChild(el('span', 'kmzLUnitSegCell' + (lit ? (pt.done ? ' isLitDone' : ' isLit') : ''), ''));
+      }
+      seg.appendChild(cells);
+      wrap.appendChild(seg);
+    });
+    return wrap;
+  }
+
   // === Render Listening Folder List (Inside 高一起航 -> 聽力練習) ===
   function renderUnitList(container) {
     container.replaceChildren();
-    container.appendChild(el('p', 'kmzSGNotice', '正在載入高一聽力練習清單…'));
+    container.appendChild(el('p', 'kmzSGNotice', '正在載入聽力清單…'));
 
     loadIndex().then(function (idx) {
       container.replaceChildren();
@@ -1028,22 +1086,27 @@
       var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
       (idx.units || []).forEach(function (unit) {
         var prog = getUnitProg(unit.id);
-        var doneTotal = (prog.step1.doneCount || 0) + (prog.step2.doneCount || 0) + (prog.step3.doneCount || 0) + (prog.step4.doneCount || 0);
+        var hitTotal = (prog.step1.hitCount || 0) + (prog.step2.hitCount || 0) + (prog.step3.hitCount || 0) + (prog.step4.hitCount || 0);
+        var vPassed = countVocabPassed(prog);
         var btn = el('button', 'kmzG1FolderItem kmzLUnitItem' + (unit.ready ? ' isReady' : ' isPending'));
         btn.type = 'button';
 
         var left = el('div', 'kmzLUnitMain');
         left.appendChild(el('span', 'kmzG1FolderLabel', unit.label));
-        left.appendChild(el('span', 'kmzLUnitMeta', unit.relatedReading + ' · 50 字詞＋80 題聽力題庫'));
+        left.appendChild(buildMiniUnitEnergyStrip(prog));
         btn.appendChild(left);
 
         var right = el('div', 'kmzLUnitRight');
         if (prog.completed) {
-          right.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 四關皆達標（' + doneTotal + '/80 題）'));
-        } else if (doneTotal > 0) {
-          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '已練 ' + doneTotal + ' / 80 題'));
+          right.appendChild(el('span', 'kmzG1FolderPassTag', '✓ 通過 ' + hitTotal + '/80 題'));
+        } else if (hitTotal > 0) {
+          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '通過 ' + hitTotal + '/80 題'));
+        } else if (prog.vocab && prog.vocab.reviewed) {
+          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '字詞已完成'));
+        } else if (vPassed > 0) {
+          right.appendChild(el('span', 'kmzG1FolderPassTag isVocabOnly', '字詞 ' + vPassed + '/50'));
         } else {
-          right.appendChild(el('span', 'kmzLStartChip', '開始練習 →'));
+          right.appendChild(el('span', 'kmzLStartChip', '開始 →'));
         }
         btn.appendChild(right);
 
@@ -1281,57 +1344,53 @@
 
         function getStepsMeta() {
           var vocabTotal = (unit.vocabBank || []).length || 50;
-          var touchedMap = (prog.vocab && prog.vocab.touched) || {};
-          var spokenMap = (prog.vocab && prog.vocab.spoken) || {};
-          var vocabSeenIds = {};
-          Object.keys(touchedMap).forEach(function (k) { if (touchedMap[k]) vocabSeenIds[k] = true; });
-          Object.keys(spokenMap).forEach(function (k) { if (spokenMap[k]) vocabSeenIds[k.split(':')[0]] = true; });
-          var vCount = prog.vocab.reviewed ? vocabTotal : Math.min(vocabTotal, Object.keys(vocabSeenIds).length);
+          var vPassed = countVocabPassed(prog);
+          var vCount = prog.vocab.reviewed ? vocabTotal : Math.min(vocabTotal, vPassed);
           var vCellsFilled = prog.vocab.reviewed ? 10 : (vCount > 0 ? Math.max(1, Math.min(10, Math.round((vCount / vocabTotal) * 10))) : 0);
 
-          var s0Done = !!prog.vocab.reviewed;
-          var s1Cnt = Math.min(20, prog.step1.doneCount || 0);
-          var s2Cnt = Math.min(20, prog.step2.doneCount || 0);
-          var s3Cnt = Math.min(20, prog.step3.doneCount || 0);
-          var s4Cnt = Math.min(20, prog.step4.doneCount || 0);
-          var s1Done = s1Cnt >= 5;
-          var s2Done = s2Cnt >= 5;
-          var s3Done = s3Cnt >= 5;
-          var s4Done = s4Cnt >= 5;
+          var s0Done = !!prog.vocab.reviewed || vPassed >= vocabTotal;
+          var s1Hit = Math.min(20, prog.step1.hitCount || 0);
+          var s2Hit = Math.min(20, prog.step2.hitCount || 0);
+          var s3Hit = Math.min(20, prog.step3.hitCount || 0);
+          var s4Hit = Math.min(20, prog.step4.hitCount || 0);
+          var s1Done = s1Hit >= 5;
+          var s2Done = s2Hit >= 5;
+          var s3Done = s3Hit >= 5;
+          var s4Done = s4Hit >= 5;
           return [
             {
               n: 0, num: 1, icon: '📚', shortTitle: '50字詞預習',
               title: '第 1 部分｜50 字詞預習',
               cellsTotal: 10, cellsFilled: vCellsFilled, groupSize: 5,
-              countText: vCount + ' / ' + vocabTotal + ' 字',
+              countText: '通過 ' + vCount + ' / ' + vocabTotal + ' 字',
               done: s0Done
             },
             {
               n: 1, num: 2, icon: '✋', shortTitle: '拖曳挖空',
               title: '第 2 部分｜拖曳挖空',
-              cellsTotal: 20, cellsFilled: s1Cnt, groupSize: 5,
-              countText: s1Cnt + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s1Hit, groupSize: 5,
+              countText: '通過 ' + s1Hit + ' / 20 題',
               done: s1Done
             },
             {
               n: 2, num: 3, icon: '🧠', shortTitle: '聽句判意',
               title: '第 3 部分｜聽句判意',
-              cellsTotal: 20, cellsFilled: s2Cnt, groupSize: 5,
-              countText: s2Cnt + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s2Hit, groupSize: 5,
+              countText: '通過 ' + s2Hit + ' / 20 題',
               done: s2Done
             },
             {
               n: 3, num: 4, icon: '💬', shortTitle: '聽句找回答',
               title: '第 4 部分｜聽句找回答',
-              cellsTotal: 20, cellsFilled: s3Cnt, groupSize: 5,
-              countText: s3Cnt + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s3Hit, groupSize: 5,
+              countText: '通過 ' + s3Hit + ' / 20 題',
               done: s3Done
             },
             {
               n: 4, num: 5, icon: '⌨️', shortTitle: '整句聽寫',
               title: '第 5 部分｜整句聽寫',
-              cellsTotal: 20, cellsFilled: s4Cnt, groupSize: 5,
-              countText: s4Cnt + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s4Hit, groupSize: 5,
+              countText: '通過 ' + s4Hit + ' / 20 題',
               done: s4Done
             }
           ];
@@ -1499,7 +1558,7 @@
             stopAudio();
             vAutoPlaying = false;
             prog.vocab.reviewed = true;
-            saveUnitProg(unit.id, prog, false);
+            saveUnitProg(unit.id, prog, true);
             activeStep = 1;
             renderAll();
           });
@@ -1700,7 +1759,7 @@
                 var isRecNow = res.state === 'listening';
                 if (res.state === 'pass') {
                   prog.vocab.spoken[wKey] = true;
-                  saveUnitProg(unit.id, prog, false);
+                  saveUnitProg(unit.id, prog, true);
                 }
                 var passedNow = !!prog.vocab.spoken[wKey];
                 micW.classList.toggle('isRecording', isRecNow);
@@ -1772,7 +1831,7 @@
                 var isRecNow = res.state === 'listening';
                 if (res.state === 'pass') {
                   prog.vocab.spoken[exKey] = true;
-                  saveUnitProg(unit.id, prog, false);
+                  saveUnitProg(unit.id, prog, true);
                 }
                 var passedNow = !!prog.vocab.spoken[exKey];
                 micE.classList.toggle('isRecording', isRecNow);
@@ -1795,7 +1854,7 @@
             stopAudio();
             vAutoPlaying = false;
             prog.vocab.reviewed = true;
-            saveUnitProg(unit.id, prog, false);
+            saveUnitProg(unit.id, prog, true);
             activeStep = 1;
             renderAll();
           });
@@ -1806,7 +1865,7 @@
             stopAudio();
             vAutoPlaying = false;
             prog.vocab.reviewed = true;
-            saveUnitProg(unit.id, prog, false);
+            saveUnitProg(unit.id, prog, true);
             activeStep = -1;
             renderAll();
           });
@@ -2039,7 +2098,7 @@
             Object.keys(prog.step1.results).forEach(function (k) { if (prog.step1.results[k]) hc++; });
             prog.step1.doneCount = dc;
             prog.step1.hitCount = hc;
-            saveUnitProg(unit.id, prog, ((nav1.idx + 1) % BATCH_SIZE === 0));
+            saveUnitProg(unit.id, prog, ((nav1.idx + 1) % BATCH_SIZE === 0) ? 'now' : true);
           }
 
           if (!isDone) {
@@ -2195,7 +2254,7 @@
               prog.step2.doneCount = dc;
               prog.step2.hitCount = hc;
               prog.step2.wrongWords = wrongs;
-              saveUnitProg(unit.id, prog, ((nav2.idx + 1) % BATCH_SIZE === 0));
+              saveUnitProg(unit.id, prog, ((nav2.idx + 1) % BATCH_SIZE === 0) ? 'now' : true);
               renderAll();
             });
             optGrid.appendChild(ob);
@@ -2370,7 +2429,7 @@
               });
               prog.step3.doneCount = dc;
               prog.step3.hitCount = hc;
-              saveUnitProg(unit.id, prog, ((nav3.idx + 1) % BATCH_SIZE === 0));
+              saveUnitProg(unit.id, prog, ((nav3.idx + 1) % BATCH_SIZE === 0) ? 'now' : true);
               renderAll();
             });
             optNodes[opt.key] = ob;
@@ -2464,7 +2523,7 @@
             Object.keys(prog.step4.results).forEach(function (k) { if (prog.step4.results[k]) hc++; });
             prog.step4.doneCount = dc;
             prog.step4.hitCount = hc;
-            saveUnitProg(unit.id, prog, ((nav4.idx + 1) % BATCH_SIZE === 0));
+            saveUnitProg(unit.id, prog, ((nav4.idx + 1) % BATCH_SIZE === 0) ? 'now' : true);
           }
 
           function buildSlotsFromEval(evalRes) {
@@ -2746,8 +2805,16 @@
     '.kmzLIntroTitle{font-size:17px;font-weight:900;color:#e0f2fe}',
     '.kmzLIntroSub{margin:0;font-size:14px;line-height:1.55;color:#cbd5e1}',
     '.kmzLUnitItem{padding:14px 18px!important}',
-    '.kmzLUnitMain{display:grid;gap:4px;min-width:0}',
+    '.kmzLUnitMain{display:grid;gap:8px;min-width:0;flex:1 1 auto}',
     '.kmzLUnitMeta{font-size:13px;font-weight:600;color:#94a3b8}',
+    '.kmzLUnitEnergyRow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
+    '.kmzLUnitSeg{display:inline-flex;align-items:center;gap:5px;padding:3px 7px;border-radius:7px;background:rgba(11,18,32,.78);border:1px solid rgba(148,163,184,.25)}',
+    '.kmzLUnitSegLbl{font-size:11.5px;font-weight:800;color:#94a3b8}',
+    '.kmzLUnitSegLbl.isDone{color:#86efac}',
+    '.kmzLUnitSegCells{display:inline-flex;gap:2.5px;align-items:center}',
+    '.kmzLUnitSegCell{width:9px;height:10px;border-radius:2.5px;background:rgba(148,163,184,.2)}',
+    '.kmzLUnitSegCell.isLit{background:linear-gradient(180deg,#7dd3fc,#0ea5e9);box-shadow:0 0 5px rgba(56,189,248,.6)}',
+    '.kmzLUnitSegCell.isLitDone{background:linear-gradient(180deg,#86efac,#22c55e);box-shadow:0 0 5px rgba(34,197,94,.6)}',
     '.kmzLUnitRight{flex:0 0 auto;display:flex;align-items:center;gap:8px}',
     '.kmzLStartChip{font-size:13px;font-weight:800;color:#7dd3fc;padding:4px 10px;border-radius:999px;border:1px solid rgba(125,211,252,.45);background:rgba(56,189,248,.12);white-space:nowrap}',
     '.kmzLBottomNote{margin:2px 0 0;font-size:13px;color:#94a3b8;line-height:1.5}',

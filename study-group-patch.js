@@ -6629,13 +6629,19 @@
       view.bar.append(g1Btn, g2Btn, g3Btn, previewBtn, refBtn, outBtn);
 
       var tabs = el('div', 'kmzSGAdminTabs');
-      [
-        { id: 'matrix', label: '📊 全組進度總表' },
+      var tabDefs = [
+        { id: 'matrix', label: grade === 'g1' ? '📖 閱讀進度總表' : '📊 全組進度總表' }
+      ];
+      if (grade === 'g1') {
+        tabDefs.push({ id: 'listening', label: '🎧 聽力進度總表' });
+      }
+      tabDefs.push(
         { id: 'roster', label: '👤 名單與密碼' },
         { id: 'analytics', label: '🔥 錯題・不熟字・講評' },
         { id: 'release', label: '🔓 任務開放控制' },
         { id: 'sheets', label: '☁️ Google 試算表連線' }
-      ].forEach(function (t) {
+      );
+      tabDefs.forEach(function (t) {
         var b = el('button', 'kmzSGTabBtn' + (activeTab === t.id ? ' isOn' : ''), t.label);
         b.type = 'button';
         b.addEventListener('click', function () {
@@ -6648,13 +6654,15 @@
       var content = el('div', '');
       view.body.appendChild(content);
 
-      if (activeTab === 'matrix') {
+      var effectiveTab = (activeTab === 'listening' && grade !== 'g1') ? 'matrix' : activeTab;
+      if (effectiveTab === 'matrix') {
         if (grade === 'g1' || grade === 'g2') renderAdminCleanMatrix(content, grade, stateData);
         else renderAdminMatrix(content, grade, stateData);
       }
-      else if (activeTab === 'roster') renderAdminRoster(content, pin, grade, stateData, function () { reload(grade, 'roster', true); });
-      else if (activeTab === 'analytics') renderAdminAnalytics(content, grade, stateData);
-      else if (activeTab === 'release') renderAdminRelease(content, pin, grade, stateData, function () { reload(grade, 'release', true); });
+      else if (effectiveTab === 'listening' && grade === 'g1') renderAdminListeningMatrix(content, stateData);
+      else if (effectiveTab === 'roster') renderAdminRoster(content, pin, grade, stateData, function () { reload(grade, 'roster', true); });
+      else if (effectiveTab === 'analytics') renderAdminAnalytics(content, grade, stateData);
+      else if (effectiveTab === 'release') renderAdminRelease(content, pin, grade, stateData, function () { reload(grade, 'release', true); });
       else renderAdminSheets(content, pin, function () { reload(grade, 'sheets', true); });
     }
 
@@ -6750,6 +6758,177 @@
     table.appendChild(tbody);
     tableWrap.appendChild(table);
     container.appendChild(tableWrap);
+  }
+
+  function renderAdminListeningMatrix(container, stateData) {
+    var roster = sailRosterForGrade('g1', stateData.roster || []);
+    var records = stateData.records || [];
+    var recMap = {};
+    records.forEach(function (r) {
+      if (!r || !r.missionId || String(r.missionId).indexOf('G1-L') !== 0) return;
+      var key = r.studentId + '::' + r.missionId;
+      var prev = recMap[key];
+      if (!prev || String(r.updatedAt || '') >= String(prev.updatedAt || '')) {
+        recMap[key] = r;
+      }
+    });
+
+    container.appendChild(el('p', 'kmzSGMuted', '顯示高一起航學生在各回「115-1第三次段考範圍聽力」的通過題數（點任一格可查看 5 個部分詳細進度與不熟單字）。'));
+    var detailBox = el('div', '');
+    var host = el('div', '');
+    host.appendChild(el('p', 'kmzSGMuted', '正在載入聽力單元清單…'));
+    container.append(detailBox, host);
+
+    function parseListeningStats(r) {
+      var v2 = (r && r.errorReasons && r.errorReasons.listeningV2) || {};
+      var vReviewed = !!(v2.vReviewed || (r && r.reviewDone && !(v2.s1Done || v2.s2Done || v2.s3Done || v2.s4Done)));
+      var vSpoken = Number(v2.vSpoken) || 0;
+      var s1Hit = Number(v2.s1Hit) || 0, s1Done = Number(v2.s1Done) || 0;
+      var s2Hit = Number(v2.s2Hit) || 0, s2Done = Number(v2.s2Done) || 0;
+      var s3Hit = Number(v2.s3Hit) || 0, s3Done = Number(v2.s3Done) || 0;
+      var s4Hit = Number(v2.s4Hit) || 0, s4Done = Number(v2.s4Done) || 0;
+      var totalHit = s1Hit + s2Hit + s3Hit + s4Hit;
+      var totalDone = s1Done + s2Done + s3Done + s4Done;
+      var partsPassed = (vReviewed || vSpoken >= 50 ? 1 : 0)
+        + (s1Hit >= 5 ? 1 : 0)
+        + (s2Hit >= 5 ? 1 : 0)
+        + (s3Hit >= 5 ? 1 : 0)
+        + (s4Hit >= 5 ? 1 : 0);
+      return {
+        vReviewed: vReviewed, vSpoken: vSpoken,
+        s1Hit: s1Hit, s1Done: s1Done,
+        s2Hit: s2Hit, s2Done: s2Done,
+        s3Hit: s3Hit, s3Done: s3Done,
+        s4Hit: s4Hit, s4Done: s4Done,
+        totalHit: totalHit, totalDone: totalDone,
+        partsPassed: partsPassed,
+        started: vReviewed || vSpoken > 0 || totalDone > 0 || totalHit > 0
+      };
+    }
+
+    function makeAdminEnergyCells(filled, total, done) {
+      var cells = el('span', 'kmzLUnitSegCells');
+      for (var i = 0; i < total; i++) {
+        var lit = i < filled;
+        cells.appendChild(el('span', 'kmzLUnitSegCell' + (lit ? (done ? ' isLitDone' : ' isLit') : ''), ''));
+      }
+      return cells;
+    }
+
+    function paintDetail(stu, unit, rec) {
+      detailBox.replaceChildren();
+      var st = parseListeningStats(rec);
+      var card = el('div', 'kmzSGCard kmzSGDetailCard');
+      var closeBtn = el('button', 'kmzSGMiniBtn', '關閉詳細');
+      closeBtn.type = 'button';
+      closeBtn.addEventListener('click', function () { detailBox.replaceChildren(); });
+      card.appendChild(closeBtn);
+      card.appendChild(el('h3', '', sailStudentLabel(stu) + '｜' + unit.label));
+
+      var rows = [
+        { name: '第 1 部分｜50 字詞預習', val: st.vReviewed ? ('已完成（口說通過 ' + st.vSpoken + ' / 50 字）') : ('口說通過 ' + st.vSpoken + ' / 50 字'), filled: st.vReviewed ? 10 : Math.min(10, Math.round((st.vSpoken / 50) * 10)), total: 10, done: st.vReviewed || st.vSpoken >= 50 },
+        { name: '第 2 部分｜拖曳挖空', val: '通過 ' + st.s1Hit + ' / 20 題（已做 ' + st.s1Done + ' 題）', filled: Math.min(20, st.s1Hit), total: 20, done: st.s1Hit >= 5 },
+        { name: '第 3 部分｜聽句判意', val: '通過 ' + st.s2Hit + ' / 20 題（已做 ' + st.s2Done + ' 題）', filled: Math.min(20, st.s2Hit), total: 20, done: st.s2Hit >= 5 },
+        { name: '第 4 部分｜聽句找回答', val: '通過 ' + st.s3Hit + ' / 20 題（已做 ' + st.s3Done + ' 題）', filled: Math.min(20, st.s3Hit), total: 20, done: st.s3Hit >= 5 },
+        { name: '第 5 部分｜整句聽寫', val: '通過 ' + st.s4Hit + ' / 20 題（已做 ' + st.s4Done + ' 題）', filled: Math.min(20, st.s4Hit), total: 20, done: st.s4Hit >= 5 }
+      ];
+      rows.forEach(function (rw) {
+        var line = el('div', 'kmzLEnergyRow');
+        line.style.margin = '6px 0';
+        line.append(
+          el('strong', '', rw.name + '：'),
+          makeAdminEnergyCells(rw.filled, rw.total, rw.done),
+          el('span', 'kmzLEnergyNum' + (rw.done ? ' isDone' : ''), rw.val)
+        );
+        card.appendChild(line);
+      });
+      var unknowns = (rec && Array.isArray(rec.unknownVocab) ? rec.unknownVocab : []).filter(Boolean);
+      if (unknowns.length) {
+        card.appendChild(el('p', '', '⭐ 標記不熟／易錯字詞：' + unknowns.join('、')));
+      }
+      if (rec && rec.updatedAt) {
+        card.appendChild(el('p', 'kmzSGMuted', '最後更新：' + String(rec.updatedAt).replace('T', ' ').slice(0, 19)));
+      }
+      detailBox.appendChild(card);
+    }
+
+    var idxLoader = (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.loadIndex)
+      ? window.__KMZ_G1_LISTENING.loadIndex()
+      : fetch(scriptBaseUrl() + 'sail-listening/g1-listening-index.json?v=' + DATA_VER).then(function (r) { return r.json(); });
+
+    idxLoader.then(function (idx) {
+      host.replaceChildren();
+      var units = (idx && idx.units) || [];
+      var startedSessions = 0;
+      var allPassedSessions = 0;
+      roster.forEach(function (stu) {
+        units.forEach(function (u) {
+          var st = parseListeningStats(recMap[stu.id + '::' + u.id]);
+          if (st.started) startedSessions++;
+          if (st.partsPassed >= 5 || (st.s1Hit >= 5 && st.s2Hit >= 5 && st.s3Hit >= 5 && st.s4Hit >= 5)) allPassedSessions++;
+        });
+      });
+
+      var kpis = el('div', 'kmzSGKpiGrid');
+      [
+        { label: '已開放聽力回數', val: units.length + ' 回' },
+        { label: '已開始練習人次', val: startedSessions + ' 人次' },
+        { label: '四關達標人次', val: allPassedSessions + ' 人次' },
+        { label: '全組人數', val: roster.length + ' 人' }
+      ].forEach(function (k) {
+        var box = el('div', 'kmzSGKpi');
+        box.append(el('span', '', k.label), el('strong', '', k.val));
+        kpis.appendChild(box);
+      });
+      host.appendChild(kpis);
+
+      var tableWrap = el('div', 'kmzSGTableWrap');
+      var table = el('table', 'kmzSGMatrix');
+      var thead = document.createElement('thead');
+      var hr = document.createElement('tr');
+      hr.appendChild(el('th', 'isSticky', '學生（共 ' + roster.length + ' 人）'));
+      units.forEach(function (u, ui) {
+        hr.appendChild(el('th', '', '聽力第 ' + (ui + 1 < 10 ? '0' : '') + (ui + 1) + ' 回'));
+      });
+      thead.appendChild(hr);
+      table.appendChild(thead);
+
+      var tbody = document.createElement('tbody');
+      roster.forEach(function (stu) {
+        var tr = document.createElement('tr');
+        tr.appendChild(el('th', 'isSticky', sailStudentLabel(stu)));
+        units.forEach(function (u) {
+          var td = document.createElement('td');
+          var r = recMap[stu.id + '::' + u.id];
+          var st = parseListeningStats(r);
+          if (!st.started) {
+            td.appendChild(el('span', 'kmzSGMuted', '⬜ 未開始'));
+          } else {
+            var allDone = st.s1Hit >= 5 && st.s2Hit >= 5 && st.s3Hit >= 5 && st.s4Hit >= 5;
+            var btn = el('button', 'kmzSGCellBtn' + (allDone ? ' isAllDone' : ''));
+            btn.type = 'button';
+            btn.style.display = 'grid';
+            btn.style.gap = '4px';
+            btn.style.justifyItems = 'start';
+            var summary = (allDone ? '✅ ' : '🎧 ') + '通過 ' + st.totalHit + '/80 題（' + st.partsPassed + '/5 關）';
+            btn.appendChild(el('span', '', summary));
+            btn.appendChild(makeAdminEnergyCells(st.partsPassed, 5, allDone));
+            btn.addEventListener('click', function () {
+              paintDetail(stu, u, r);
+            });
+            td.appendChild(btn);
+          }
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      tableWrap.appendChild(table);
+      host.appendChild(tableWrap);
+    }).catch(function () {
+      host.replaceChildren();
+      host.appendChild(el('p', 'kmzSGMuted', '聽力清單載入失敗，請重新整理。'));
+    });
   }
 
   function renderAdminCleanMatrix(container, grade, stateData) {
