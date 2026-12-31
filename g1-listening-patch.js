@@ -51,7 +51,7 @@
 
   function emptyUnitProg() {
     return {
-      vocab: { reviewed: false, starred: [], spoken: {} },
+      vocab: { reviewed: false, starred: [], spoken: {}, touched: {} },
       step1: { results: {}, doneCount: 0, hitCount: 0 },
       step2: { answers: {}, doneCount: 0, hitCount: 0, wrongWords: [] },
       step3: { answers: {}, doneCount: 0, hitCount: 0 },
@@ -70,7 +70,8 @@
     return Object.assign(base, p, {
       vocab: Object.assign(base.vocab, p.vocab || {}, {
         starred: Array.isArray(p.vocab && p.vocab.starred) ? p.vocab.starred.slice() : [],
-        spoken: Object.assign({}, (p.vocab && p.vocab.spoken) || {})
+        spoken: Object.assign({}, (p.vocab && p.vocab.spoken) || {}),
+        touched: Object.assign({}, (p.vocab && p.vocab.touched) || {})
       }),
       step1: Object.assign(base.step1, p.step1 || {}),
       step2: Object.assign(base.step2, p.step2 || {}),
@@ -1208,48 +1209,81 @@
         }
 
         function getStepsMeta() {
+          var vocabTotal = (unit.vocabBank || []).length || 50;
+          var touchedMap = (prog.vocab && prog.vocab.touched) || {};
+          var spokenMap = (prog.vocab && prog.vocab.spoken) || {};
+          var vocabSeenIds = {};
+          Object.keys(touchedMap).forEach(function (k) { if (touchedMap[k]) vocabSeenIds[k] = true; });
+          Object.keys(spokenMap).forEach(function (k) { if (spokenMap[k]) vocabSeenIds[k.split(':')[0]] = true; });
+          var vCount = prog.vocab.reviewed ? vocabTotal : Math.min(vocabTotal, Object.keys(vocabSeenIds).length);
+          var vCellsFilled = prog.vocab.reviewed ? 10 : (vCount > 0 ? Math.max(1, Math.min(10, Math.round((vCount / vocabTotal) * 10))) : 0);
+
           var s0Done = !!prog.vocab.reviewed;
-          var s1Done = (prog.step1.doneCount || 0) >= 5;
-          var s2Done = (prog.step2.doneCount || 0) >= 5;
-          var s3Done = (prog.step3.doneCount || 0) >= 5;
-          var s4Done = (prog.step4.doneCount || 0) >= 5;
+          var s1Cnt = Math.min(20, prog.step1.doneCount || 0);
+          var s2Cnt = Math.min(20, prog.step2.doneCount || 0);
+          var s3Cnt = Math.min(20, prog.step3.doneCount || 0);
+          var s4Cnt = Math.min(20, prog.step4.doneCount || 0);
+          var s1Done = s1Cnt >= 5;
+          var s2Done = s2Cnt >= 5;
+          var s3Done = s3Cnt >= 5;
+          var s4Done = s4Cnt >= 5;
           return [
             {
               n: 0, num: 1, icon: '📚', shortTitle: '50字詞預習',
               title: '第 1 部分｜50 字詞預習',
-              desc: '35 單字 ＋ 15 片語',
-              statusText: s0Done ? '已完成' : '未開始',
+              cellsTotal: 10, cellsFilled: vCellsFilled, groupSize: 5,
+              countText: vCount + ' / ' + vocabTotal + ' 字',
               done: s0Done
             },
             {
               n: 1, num: 2, icon: '✋', shortTitle: '拖曳挖空',
               title: '第 2 部分｜拖曳挖空',
-              desc: '20 題・每 5 題一組',
-              statusText: (prog.step1.doneCount || 0) + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s1Cnt, groupSize: 5,
+              countText: s1Cnt + ' / 20 題',
               done: s1Done
             },
             {
               n: 2, num: 3, icon: '🧠', shortTitle: '聽句判意',
               title: '第 3 部分｜聽句判意',
-              desc: '20 題・每 5 題一組',
-              statusText: (prog.step2.doneCount || 0) + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s2Cnt, groupSize: 5,
+              countText: s2Cnt + ' / 20 題',
               done: s2Done
             },
             {
               n: 3, num: 4, icon: '💬', shortTitle: '聽句找回答',
               title: '第 4 部分｜聽句找回答',
-              desc: '20 題・每 5 題一組',
-              statusText: (prog.step3.doneCount || 0) + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s3Cnt, groupSize: 5,
+              countText: s3Cnt + ' / 20 題',
               done: s3Done
             },
             {
               n: 4, num: 5, icon: '⌨️', shortTitle: '整句聽寫',
               title: '第 5 部分｜整句聽寫',
-              desc: '20 題・每 5 題一組',
-              statusText: (prog.step4.doneCount || 0) + ' / 20 題',
+              cellsTotal: 20, cellsFilled: s4Cnt, groupSize: 5,
+              countText: s4Cnt + ' / 20 題',
               done: s4Done
             }
           ];
+        }
+
+        function buildEnergyBar(cellsTotal, cellsFilled, groupSize, isDone) {
+          var bar = el('div', 'kmzLEnergyBar');
+          var gSize = groupSize || 5;
+          var groups = Math.ceil(cellsTotal / gSize);
+          for (var g = 0; g < groups; g++) {
+            var grp = el('div', 'kmzLEnergyGroup');
+            var startIdx = g * gSize;
+            var endIdx = Math.min(cellsTotal, startIdx + gSize);
+            var groupFull = cellsFilled >= endIdx;
+            for (var i = startIdx; i < endIdx; i++) {
+              var lit = i < cellsFilled;
+              var cls = 'kmzLEnergyCell';
+              if (lit) cls += (groupFull || isDone ? ' isLitDone' : ' isLit');
+              grp.appendChild(el('span', cls, ''));
+            }
+            bar.appendChild(grp);
+          }
+          return bar;
         }
 
         function renderUnitFlowMap(shell) {
@@ -1279,14 +1313,7 @@
           head.appendChild(ctaBtn);
           card.appendChild(head);
 
-          // Slim progress bar
-          var barWrap = el('div', 'kmzLFlowBarWrap');
-          var barFill = el('div', 'kmzLFlowBarFill');
-          barFill.style.width = Math.round((doneCount / 5) * 100) + '%';
-          barWrap.appendChild(barFill);
-          card.appendChild(barWrap);
-
-          // Connected 5-step vertical flowchart
+          // Connected 5-step vertical flowchart with segmented energy bars
           var flow = el('div', 'kmzLFlowList');
           stepsMeta.forEach(function (sm, idx) {
             var isCurrent = !!(nextMeta && nextMeta.n === sm.n);
@@ -1304,16 +1331,14 @@
             var badge = el('div', 'kmzLFlowCircle', sm.done ? '✓' : String(sm.num));
             var info = el('div', 'kmzLFlowInfo');
             info.appendChild(el('div', 'kmzLFlowTitle', sm.icon + ' ' + sm.title));
-            info.appendChild(el('div', 'kmzLFlowDesc', sm.desc));
+            var energyRow = el('div', 'kmzLEnergyRow');
+            energyRow.append(
+              buildEnergyBar(sm.cellsTotal, sm.cellsFilled, sm.groupSize, sm.done),
+              el('span', 'kmzLEnergyNum' + (sm.done ? ' isDone' : ''), sm.countText)
+            );
+            info.appendChild(energyRow);
 
             var right = el('div', 'kmzLFlowRight');
-            if (sm.done) {
-              right.appendChild(el('span', 'kmzLFlowPill isDone', '✓ ' + sm.statusText));
-            } else if (isCurrent) {
-              right.appendChild(el('span', 'kmzLFlowPill isCurrent', '進行中'));
-            } else {
-              right.appendChild(el('span', 'kmzLFlowPill', sm.statusText));
-            }
             right.appendChild(el('span', 'kmzLFlowGo', '→'));
 
             nodeBtn.append(badge, info, right);
@@ -1557,6 +1582,10 @@
             spW.setAttribute('aria-label', '播放 ' + it.w);
             spW.addEventListener('click', function () {
               vAutoPlaying = false;
+              if (!prog.vocab.touched[it.id]) {
+                prog.vocab.touched[it.id] = true;
+                saveUnitProg(unit.id, prog, false);
+              }
               spW.classList.add('isPlaying');
               playClip(it.audioW || '', {
                 rate: rate,
@@ -1635,6 +1664,10 @@
             spE.setAttribute('aria-label', '播放例句');
             spE.addEventListener('click', function () {
               vAutoPlaying = false;
+              if (!prog.vocab.touched[it.id]) {
+                prog.vocab.touched[it.id] = true;
+                saveUnitProg(unit.id, prog, false);
+              }
               spE.classList.add('isPlaying');
               playClip(it.audioEx || '', {
                 rate: rate,
@@ -2662,8 +2695,16 @@
     '.kmzLFlowCircle{width:40px;height:40px;border-radius:999px;display:grid;place-items:center;font-size:17px;font-weight:900;background:rgba(15,23,42,.85);border:2px solid rgba(148,163,184,.5);color:#cbd5e1;flex:0 0 auto}',
     '.kmzLFlowNode.isCurrent .kmzLFlowCircle{background:#0284c7;border-color:#7dd3fc;color:#ffffff}',
     '.kmzLFlowNode.isDone .kmzLFlowCircle{background:rgba(34,197,94,.25);border-color:#4ade80;color:#bbf7d0}',
-    '.kmzLFlowInfo{display:grid;gap:3px;min-width:0}',
+    '.kmzLFlowInfo{display:grid;gap:7px;min-width:0}',
     '.kmzLFlowTitle{font-size:17px;font-weight:900;color:#f8fafc}',
+    '.kmzLEnergyRow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}',
+    '.kmzLEnergyBar{display:flex;align-items:center;gap:6px;flex:1 1 220px;min-width:160px;max-width:440px}',
+    '.kmzLEnergyGroup{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;flex:1 1 0;padding:3px;border-radius:6px;background:rgba(11,18,32,.82);border:1px solid rgba(148,163,184,.25)}',
+    '.kmzLEnergyCell{height:11px;border-radius:3px;background:rgba(148,163,184,.18);transition:background .2s,box-shadow .2s}',
+    '.kmzLEnergyCell.isLit{background:linear-gradient(180deg,#7dd3fc,#0ea5e9);box-shadow:0 0 6px rgba(56,189,248,.65)}',
+    '.kmzLEnergyCell.isLitDone{background:linear-gradient(180deg,#86efac,#22c55e);box-shadow:0 0 6px rgba(34,197,94,.65)}',
+    '.kmzLEnergyNum{font-size:13px;font-weight:900;color:#94a3b8;white-space:nowrap}',
+    '.kmzLEnergyNum.isDone{color:#86efac}',
     '.kmzLFlowDesc{font-size:13.5px;color:#cbd5e1;line-height:1.45}',
     '.kmzLFlowRight{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}',
     '.kmzLFlowPill{font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,.7);border:1px solid rgba(148,163,184,.35);color:#94a3b8;white-space:nowrap}',
