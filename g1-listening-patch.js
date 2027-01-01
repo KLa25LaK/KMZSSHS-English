@@ -779,9 +779,11 @@
       }
     }
 
-    // Calibrated for Taiwanese EFL accents: clear intelligible pronunciation >=60,
-    // PLUS strict final-consonant (lastPhoneme < 40) & word-form cross-check on content words!
-    var wordPassCutoff = kind === 'word' ? 68 : 60;
+    // Calibrated for Taiwanese EFL accents:
+    // - Single words/phrases: strict >=68 + phoneme ending/inner checks + exact transcript match
+    // - Sentences: exact transcript match (lexMiss catches dropped -ed/-s, work->works, camp->came, gives->gi) +
+    //   clear intelligibility (>=45 when Azure heard the exact word cleanly, preventing false rejects on natural connected speech like "noticed clear")
+    var wordPassCutoff = kind === 'word' ? 68 : 45;
     var hitCount = 0;
     var omissionCount = 0;
     var severeCount = 0;
@@ -798,7 +800,7 @@
       var minPh = typeof w.minPhoneme === 'number' ? w.minPhoneme : null;
       var lastPh = typeof w.lastPhoneme === 'number' ? w.lastPhoneme : null;
 
-      // Cross-check word form from Azure's recognized transcript (catches work->works, camp->came, gives->gi)
+      // Cross-check word form from Azure's recognized transcript (catches work->works, camp->came, gives->gi, noticed->notice)
       var lexMiss = false;
       if (!isOmit && !isTinyFunc && lexMatchByWordIdx && lexMatchByWordIdx[idx] && !lexMatchByWordIdx[idx].hit) {
         // Verify normalized word aligns with token idx (handles punctuation differences safely)
@@ -819,18 +821,28 @@
         !!nextW && !/^[aeiou]/i.test(nextW)
       );
       var effectiveAcc = acc;
+      var effectiveMinPh = minPh;
       if (isUnreleasedStopLink && Array.isArray(w.phonemes) && w.phonemes.length >= 2) {
         var preSum = 0;
-        for (var pi = 0; pi < w.phonemes.length - 1; pi++) preSum += (Number(w.phonemes[pi].s) || 0);
+        var preMin = 100;
+        for (var pi = 0; pi < w.phonemes.length - 1; pi++) {
+          var ps = Number(w.phonemes[pi].s) || 0;
+          preSum += ps;
+          if (ps < preMin) preMin = ps;
+        }
         effectiveAcc = Math.max(acc, Math.round(preSum / (w.phonemes.length - 1)));
+        effectiveMinPh = preMin;
       }
 
-      // Catch dropped endings (camp->came, gives->gi, love->樂) while respecting natural connected speech in sentences
+      // Catch dropped endings / phonemes:
+      // - On single words/phrases: strict lastPhoneme < 40 or minPhoneme < 35
+      // - On sentences: if Azure already recognized the exact word (!lexMiss) and effectiveAcc >= 45,
+      //   do NOT falsely reject natural connected speech or non-native unstressed vowels (like "noticed clear" at 90 overall accuracy)!
       var droppedEnding = !isOmit && !isTinyFunc && !isUnreleasedStopLink && lastPh !== null && (
-        kind === 'word' ? lastPh < 40 : (lastPh < 30 && (effectiveAcc < 65 || lexMiss))
+        kind === 'word' ? lastPh < 40 : (lastPh < 30 && (effectiveAcc < 45 || lexMiss))
       );
-      var droppedInner = !isOmit && !isTinyFunc && minPh !== null && (
-        kind === 'word' ? minPh < 35 : (minPh < 20 && (effectiveAcc < 60 || lexMiss))
+      var droppedInner = !isOmit && !isTinyFunc && effectiveMinPh !== null && (
+        kind === 'word' ? effectiveMinPh < 35 : (effectiveMinPh < 20 && (effectiveAcc < 45 || lexMiss))
       );
       var droppedPh = droppedEnding || droppedInner;
 
