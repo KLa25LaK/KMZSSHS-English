@@ -798,11 +798,6 @@
       var minPh = typeof w.minPhoneme === 'number' ? w.minPhoneme : null;
       var lastPh = typeof w.lastPhoneme === 'number' ? w.lastPhoneme : null;
 
-      // Catch dropped endings (camp->came, gives->gi, love->樂): last phoneme collapsed (<40) or severe phoneme drop (<25)
-      var droppedEnding = !isOmit && !isTinyFunc && lastPh !== null && lastPh < 40;
-      var droppedInner = !isOmit && !isTinyFunc && minPh !== null && minPh < (kind === 'word' ? 35 : 25);
-      var droppedPh = droppedEnding || droppedInner;
-
       // Cross-check word form from Azure's recognized transcript (catches work->works, camp->came, gives->gi)
       var lexMiss = false;
       if (!isOmit && !isTinyFunc && lexMatchByWordIdx && lexMatchByWordIdx[idx] && !lexMatchByWordIdx[idx].hit) {
@@ -812,6 +807,16 @@
           lexMiss = true;
         }
       }
+
+      // Catch dropped endings (camp->came, gives->gi, love->樂) while avoiding false positives on natural connected speech
+      // (e.g. reduced unstressed vowels or unreleased stops like "noticed clear" / "past plagues" where Azure still heard the exact word cleanly).
+      var droppedEnding = !isOmit && !isTinyFunc && lastPh !== null && (
+        kind === 'word' ? lastPh < 40 : (lastPh < 40 && (acc < 75 || lexMiss))
+      );
+      var droppedInner = !isOmit && !isTinyFunc && minPh !== null && (
+        kind === 'word' ? minPh < 35 : (minPh < 25 && (acc < 65 || lexMiss))
+      );
+      var droppedPh = droppedEnding || droppedInner;
 
       // Heteronym check: adjective "live" (e.g. "Live theater", "live entertainment") MUST be pronounced /laɪv/ ("ay"), NOT /lɪv/ ("ih")!
       var heteronymTip = '';
