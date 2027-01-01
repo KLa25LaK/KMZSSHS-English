@@ -808,20 +808,35 @@
         }
       }
 
-      // Catch dropped endings (camp->came, gives->gi, love->樂) while avoiding false positives on natural connected speech
-      // (e.g. reduced unstressed vowels or unreleased stops like "noticed clear" / "past plagues" where Azure still heard the exact word cleanly).
-      var droppedEnding = !isOmit && !isTinyFunc && lastPh !== null && (
-        kind === 'word' ? lastPh < 40 : (lastPh < 40 && (acc < 75 || lexMiss))
+      var nextW = targetWords[idx + 1] ? String(targetWords[idx + 1].word || '').toLowerCase().replace(/[^a-z]/g, '') : '';
+      var lastPhObj = (Array.isArray(w.phonemes) && w.phonemes.length) ? w.phonemes[w.phonemes.length - 1] : null;
+      var lastPhSym = lastPhObj ? String(lastPhObj.p || '').toLowerCase() : '';
+      // Natural English connected speech: final stop /t, d, p, b, k, g/ before a consonant
+      // (e.g., "noticed clear", "widespread confusion", "past plagues") is normally unreleased!
+      var isUnreleasedStopLink = (
+        kind === 'sentence' && !isOmit && !lexMiss &&
+        (lastPhSym === 't' || lastPhSym === 'd' || lastPhSym === 'p' || lastPhSym === 'b' || lastPhSym === 'k' || lastPhSym === 'g') &&
+        !!nextW && !/^[aeiou]/i.test(nextW)
+      );
+      var effectiveAcc = acc;
+      if (isUnreleasedStopLink && Array.isArray(w.phonemes) && w.phonemes.length >= 2) {
+        var preSum = 0;
+        for (var pi = 0; pi < w.phonemes.length - 1; pi++) preSum += (Number(w.phonemes[pi].s) || 0);
+        effectiveAcc = Math.max(acc, Math.round(preSum / (w.phonemes.length - 1)));
+      }
+
+      // Catch dropped endings (camp->came, gives->gi, love->樂) while respecting natural connected speech in sentences
+      var droppedEnding = !isOmit && !isTinyFunc && !isUnreleasedStopLink && lastPh !== null && (
+        kind === 'word' ? lastPh < 40 : (lastPh < 30 && (effectiveAcc < 65 || lexMiss))
       );
       var droppedInner = !isOmit && !isTinyFunc && minPh !== null && (
-        kind === 'word' ? minPh < 35 : (minPh < 25 && (acc < 65 || lexMiss))
+        kind === 'word' ? minPh < 35 : (minPh < 20 && (effectiveAcc < 60 || lexMiss))
       );
       var droppedPh = droppedEnding || droppedInner;
 
       // Heteronym check: adjective "live" (e.g. "Live theater", "live entertainment") MUST be pronounced /laɪv/ ("ay"), NOT /lɪv/ ("ih")!
       var heteronymTip = '';
       if (!isOmit && wNorm === 'live' && Array.isArray(w.phonemes) && w.phonemes.length) {
-        var nextW = targetWords[idx + 1] ? String(targetWords[idx + 1].word || '').toLowerCase().replace(/[^a-z]/g, '') : '';
         if (LIVE_ADJ_FOLLOWERS[nextW]) {
           var heardAy = w.phonemes.some(function (ph) {
             var p = String(ph.p || '').toLowerCase();
@@ -832,10 +847,10 @@
         }
       }
 
-      var ok = !isOmit && acc >= wordPassCutoff && !droppedPh && !lexMiss && !heteronymTip;
+      var ok = !isOmit && effectiveAcc >= wordPassCutoff && !droppedPh && !lexMiss && !heteronymTip;
       if (ok) hitCount++;
       if (isOmit) omissionCount++;
-      if (!isOmit && acc < 45) severeCount++;
+      if (!isOmit && effectiveAcc < 45) severeCount++;
       if (droppedPh) droppedPhonemeCount++;
       if (lexMiss) formMismatchCount++;
       if (!ok && !isTinyFunc) contentFailCount++;
@@ -846,7 +861,7 @@
       else if (lexMiss) tip = '字尾/字形不符';
       else if (droppedEnding) tip = '漏尾音';
       else if (droppedInner) tip = '漏音';
-      else if (acc < wordPassCutoff) tip = acc + '分';
+      else if (effectiveAcc < wordPassCutoff) tip = effectiveAcc + '分';
 
       return {
         word: wordStr,
