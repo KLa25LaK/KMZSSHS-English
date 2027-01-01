@@ -761,6 +761,20 @@
     stream: 1, video: 1, sports: 1, tv: 1, radio: 1, action: 1, drama: 1, play: 1
   };
 
+  var FULL_VOWELS = {
+    aa: 1, ae: 1, ao: 1, aw: 1, ay: 1, eh: 1, er: 1, ey: 1, iy: 1, ow: 1, oy: 1, uw: 1
+  };
+  var SCHWA_VOWELS = {
+    ax: 1, ah: 1, ih: 1, ix: 1, uh: 1
+  };
+
+  function isEquivalentPhoneme(p, top) {
+    if (!p || !top || p === top) return true;
+    // Cot-caught merger in American English (e.g., wash /wɑʃ/ vs /wɔʃ/)
+    if ((p === 'aa' && top === 'ao') || (p === 'ao' && top === 'aa')) return true;
+    return false;
+  }
+
   function evaluateAzureAssessment(data, kind, targetText) {
     var sc = (data && data.scores) || {};
     var rawWords = Array.isArray(data && data.words) ? data.words : [];
@@ -781,9 +795,9 @@
 
     // Calibrated for Taiwanese EFL accents:
     // - Single words/phrases: strict >=68 + phoneme ending/inner checks + exact transcript match
-    // - Sentences: exact transcript match (lexMiss catches dropped -ed/-s, work->works, camp->came, gives->gi) +
-    //   clear intelligibility (>=45 when Azure heard the exact word cleanly, preventing false rejects on natural connected speech like "noticed clear")
-    var wordPassCutoff = kind === 'word' ? 68 : 45;
+    // - Sentences: exact transcript match (lexMiss) + full-vowel substitution check (catches washing->wishing even when LM auto-corrects "washing your hands")
+    //   + unreleased-stop tolerance before consonants (so "noticed clear" & "widespread confusion" pass cleanly!)
+    var wordPassCutoff = kind === 'word' ? 68 : 55;
     var hitCount = 0;
     var omissionCount = 0;
     var severeCount = 0;
@@ -811,7 +825,8 @@
       }
 
       var nextW = targetWords[idx + 1] ? String(targetWords[idx + 1].word || '').toLowerCase().replace(/[^a-z]/g, '') : '';
-      var lastPhObj = (Array.isArray(w.phonemes) && w.phonemes.length) ? w.phonemes[w.phonemes.length - 1] : null;
+      var phList = Array.isArray(w.phonemes) ? w.phonemes : [];
+      var lastPhObj = phList.length ? phList[phList.length - 1] : null;
       var lastPhSym = lastPhObj ? String(lastPhObj.p || '').toLowerCase() : '';
       // Natural English connected speech: final stop /t, d, p, b, k, g/ before a consonant
       // (e.g., "noticed clear", "widespread confusion", "past plagues") is normally unreleased!
@@ -822,27 +837,53 @@
       );
       var effectiveAcc = acc;
       var effectiveMinPh = minPh;
-      if (isUnreleasedStopLink && Array.isArray(w.phonemes) && w.phonemes.length >= 2) {
+      if (isUnreleasedStopLink && phList.length >= 2) {
         var preSum = 0;
         var preMin = 100;
-        for (var pi = 0; pi < w.phonemes.length - 1; pi++) {
-          var ps = Number(w.phonemes[pi].s) || 0;
+        for (var pi = 0; pi < phList.length - 1; pi++) {
+          var ps = Number(phList[pi].s) || 0;
           preSum += ps;
           if (ps < preMin) preMin = ps;
         }
-        effectiveAcc = Math.max(acc, Math.round(preSum / (w.phonemes.length - 1)));
+        effectiveAcc = Math.max(acc, Math.round(preSum / (phList.length - 1)));
         effectiveMinPh = preMin;
+      }
+
+      // Catch real full-vowel substitutions (e.g. "washing" -> "wishing": p='aa', top='ih', s<45)
+      // even when Azure's language model auto-corrects the transcript from context ("___ your hands")!
+      var wrongVowel = false;
+      var severeNonSchwaDrop = false;
+      if (!isOmit && !isTinyFunc && phList.length) {
+        var checkLen = isUnreleasedStopLink ? (phList.length - 1) : phList.length;
+        for (var pj = 0; pj < checkLen; pj++) {
+          var phItem = phList[pj];
+          var pSym = String(phItem.p || '').toLowerCase();
+          var topSym = String(phItem.top || '').toLowerCase();
+          var pScore = Number(phItem.s) || 0;
+          // Ignore American medial /t/ <-> /d/ flap (e.g., noticed, water, better)
+          var isMedialFlap = (pj > 0 && pj < phList.length - 1 && ((pSym === 't' && topSym === 'd') || (pSym === 'd' && topSym === 't')));
+          if (isMedialFlap) continue;
+          if (FULL_VOWELS[pSym] && !isEquivalentPhoneme(pSym, topSym) && pScore < 45) {
+            wrongVowel = true;
+            break;
+          }
+          if (!SCHWA_VOWELS[pSym] && pScore < 20 && !isEquivalentPhoneme(pSym, topSym)) {
+            severeNonSchwaDrop = true;
+          }
+        }
       }
 
       // Catch dropped endings / phonemes:
       // - On single words/phrases: strict lastPhoneme < 40 or minPhoneme < 35
-      // - On sentences: if Azure already recognized the exact word (!lexMiss) and effectiveAcc >= 45,
-      //   do NOT falsely reject natural connected speech or non-native unstressed vowels (like "noticed clear" at 90 overall accuracy)!
+      // - On sentences: respect unreleased stop links & schwa reductions (like "noticed clear"),
+      //   but ALWAYS catch wrong full vowels (washing->wishing), severe non-schwa drops, and low-scoring endings!
       var droppedEnding = !isOmit && !isTinyFunc && !isUnreleasedStopLink && lastPh !== null && (
-        kind === 'word' ? lastPh < 40 : (lastPh < 30 && (effectiveAcc < 45 || lexMiss))
+        kind === 'word' ? lastPh < 40 : (lastPh < 30 && (effectiveAcc < 65 || lexMiss))
       );
-      var droppedInner = !isOmit && !isTinyFunc && effectiveMinPh !== null && (
-        kind === 'word' ? effectiveMinPh < 35 : (effectiveMinPh < 20 && (effectiveAcc < 45 || lexMiss))
+      var droppedInner = !isOmit && !isTinyFunc && (
+        kind === 'word'
+          ? (effectiveMinPh !== null && effectiveMinPh < 35)
+          : (wrongVowel || severeNonSchwaDrop || (effectiveMinPh !== null && effectiveMinPh < 20 && (effectiveAcc < 55 || lexMiss)))
       );
       var droppedPh = droppedEnding || droppedInner;
 
@@ -871,6 +912,7 @@
       if (isOmit) tip = '漏唸';
       else if (heteronymTip) tip = heteronymTip;
       else if (lexMiss) tip = '字尾/字形不符';
+      else if (wrongVowel) tip = '母音不準';
       else if (droppedEnding) tip = '漏尾音';
       else if (droppedInner) tip = '漏音';
       else if (effectiveAcc < wordPassCutoff) tip = effectiveAcc + '分';
