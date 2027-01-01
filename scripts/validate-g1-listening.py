@@ -26,7 +26,7 @@ def validate_unit(unit_id: str, check_audio: bool = False) -> list:
 
     if d.get("id") != unit_id:
         errs.append(f"id mismatch: {d.get('id')} != {unit_id}")
-    expected_num = int(unit_id.replace("G1-L", ""))
+    expected_num = int(re.sub(r"^G[12]-L", "", unit_id))
     if d.get("num") != expected_num:
         errs.append(f"num mismatch: {d.get('num')} != {expected_num}")
 

@@ -16,7 +16,7 @@
   var SAIL_EXTRA_GLOSS_KEY = 'kmz-sail-extra-gloss-v1';
   var SAIL_RESUME_KEY = 'kmz-sail-resume-v1';
   var PORTAL_CACHE_KEY = 'kmz-sail-portal-cache-v1';
-  var DATA_VER = '20270101-g1-listen-u30';
+  var DATA_VER = '20270101-g2-listen-u02';
   var TEACHER_PREVIEW_KEY = 'kmz-sail-teacher-preview-v1';
   var TEACHER_PREVIEW = false;
   var G1_ROUTE_KEY = 'kmz-g1-route-v1';
@@ -2000,7 +2000,7 @@
     Object.keys(records || {}).forEach(function (missionId) {
       var rec = records[missionId];
       if (!rec || !missionId) return;
-      if (missionId.indexOf('G1-L') === 0) {
+      if (missionId.indexOf('G1-L') === 0 || missionId.indexOf('G2-L') === 0) {
         if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.hydrateRecord) {
           window.__KMZ_G1_LISTENING.hydrateRecord(missionId, rec);
         }
@@ -2928,9 +2928,10 @@
       return;
     }
     var gTitle = sailGradeTitle(g);
+    var hasListenHub = (g === 'g1' || g === 'g2');
 
-    // G1 entry hub: only two clean entry buttons (Reading / Listening); click into one to see its list
-    if (g === 'g1' && subTab !== 'reading' && subTab !== 'listening') {
+    // G1 / G2 entry hub: only two clean entry buttons (Reading / Listening); click into one to see its list
+    if (hasListenHub && subTab !== 'reading' && subTab !== 'listening') {
       saveG1Route({ grade: g, view: 'folders', id: '' }, routeMode || 'push');
       openG1CleanWindow(gTitle, function (view) {
         view.body.replaceChildren();
@@ -2944,22 +2945,22 @@
           el('span', 'kmzG1HubCount', '30 篇')
         );
         readCard.addEventListener('click', function () {
-          openG1CleanFolders('push', 'g1', 'reading');
+          openG1CleanFolders('push', g, 'reading');
         });
 
         var listenCard = el('button', 'kmzG1HubBtn isListening');
         listenCard.type = 'button';
-        var listenCountEl = el('span', 'kmzG1HubCount', '2 篇');
+        var listenCountEl = el('span', 'kmzG1HubCount', g === 'g2' ? '2 篇' : '30 篇');
         listenCard.append(
           el('span', 'kmzG1HubIcon', '🎧'),
           el('span', 'kmzG1HubTitle', '115-1第三次段考範圍聽力'),
           listenCountEl
         );
         listenCard.addEventListener('click', function () {
-          openG1CleanFolders('push', 'g1', 'listening');
+          openG1CleanFolders('push', g, 'listening');
         });
         if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.loadIndex) {
-          window.__KMZ_G1_LISTENING.loadIndex().then(function (idx) {
+          window.__KMZ_G1_LISTENING.loadIndex(g).then(function (idx) {
             if (idx && Array.isArray(idx.units) && idx.units.length) {
               listenCountEl.textContent = idx.units.length + ' 篇';
             }
@@ -2972,21 +2973,21 @@
       return;
     }
 
-    var activeSub = (g === 'g1' && subTab === 'listening') ? 'listening' : 'reading';
-    var routeView = (g === 'g1')
+    var activeSub = (hasListenHub && subTab === 'listening') ? 'listening' : 'reading';
+    var routeView = hasListenHub
       ? (activeSub === 'listening' ? 'listening' : 'reading-list')
       : 'folders';
-    var winTitle = (g === 'g1')
+    var winTitle = hasListenHub
       ? (activeSub === 'listening' ? '115-1第三次段考範圍聽力' : '115-1第三次段考範圍閱讀')
       : gTitle;
     saveG1Route({ grade: g, view: routeView, id: '' }, routeMode || 'push');
     openG1CleanWindow(winTitle, function (view) {
       view.body.replaceChildren();
-      if (g === 'g1') {
+      if (hasListenHub) {
         var backHubBtn = el('button', 'kmzG1NavBtn', '← 回' + gTitle);
         backHubBtn.type = 'button';
         backHubBtn.addEventListener('click', function () {
-          openG1CleanFolders('push', 'g1', 'hub');
+          openG1CleanFolders('push', g, 'hub');
         });
         view.bar.insertBefore(backHubBtn, view.bar.firstChild);
       }
@@ -2998,7 +2999,7 @@
         var listenWrap = el('div', 'kmzG1Body');
         contentHost.appendChild(listenWrap);
         if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.renderUnitList) {
-          window.__KMZ_G1_LISTENING.renderUnitList(listenWrap);
+          window.__KMZ_G1_LISTENING.renderUnitList(listenWrap, g);
         } else {
           listenWrap.appendChild(el('p', 'emptyFolderNote', '聽力模組尚未載入，請重新整理頁面。'));
         }
@@ -3007,7 +3008,7 @@
       function renderReadingPane() {
         contentHost.replaceChildren();
         loadG1CleanData(g).then(function (gData) {
-          if (g === 'g1' && activeSub !== 'reading') return;
+          if (hasListenHub && activeSub !== 'reading') return;
           contentHost.replaceChildren();
           var pendingList = findPendingReviewFolders(gData);
           var pendingMap = {};
@@ -3083,9 +3084,9 @@
     var gTitle = sailGradeTitle(g);
     saveG1Route({ grade: g, view: 'article', id: folder.id }, routeMode || 'push');
     openG1CleanWindow(folder.label, function (view) {
-      var backBtn = el('button', 'kmzG1NavBtn', g === 'g1' ? '← 回閱讀清單' : ('回' + gTitle));
+      var backBtn = el('button', 'kmzG1NavBtn', (g === 'g1' || g === 'g2') ? '← 回閱讀清單' : ('回' + gTitle));
       backBtn.type = 'button';
-      backBtn.addEventListener('click', function () { openG1CleanFolders('push', g, g === 'g1' ? 'reading' : ''); });
+      backBtn.addEventListener('click', function () { openG1CleanFolders('push', g, (g === 'g1' || g === 'g2') ? 'reading' : ''); });
       view.bar.insertBefore(backBtn, view.bar.firstChild);
 
       function renderVocabList() {
@@ -3180,11 +3181,11 @@
         if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
         openG1CleanArticleVocab(folder, 'push', g);
       });
-      var listBackBtn = el('button', 'kmzG1NavBtn', g === 'g1' ? '← 回閱讀清單' : ('回' + gTitle));
+      var listBackBtn = el('button', 'kmzG1NavBtn', (g === 'g1' || g === 'g2') ? '← 回閱讀清單' : ('回' + gTitle));
       listBackBtn.type = 'button';
       listBackBtn.addEventListener('click', function () {
         if (G1_QUIZ_ADV_TIMER) { window.clearTimeout(G1_QUIZ_ADV_TIMER); G1_QUIZ_ADV_TIMER = null; }
-        openG1CleanFolders('push', g, g === 'g1' ? 'reading' : '');
+        openG1CleanFolders('push', g, (g === 'g1' || g === 'g2') ? 'reading' : '');
       });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
@@ -3455,9 +3456,9 @@
       var vocabBackBtn = el('button', 'kmzG1NavBtn', '← 單字表');
       vocabBackBtn.type = 'button';
       vocabBackBtn.addEventListener('click', function () { openG1CleanArticleVocab(folder, 'push', g); });
-      var listBackBtn = el('button', 'kmzG1NavBtn', g === 'g1' ? '閱讀清單' : gTitle);
+      var listBackBtn = el('button', 'kmzG1NavBtn', (g === 'g1' || g === 'g2') ? '閱讀清單' : gTitle);
       listBackBtn.type = 'button';
-      listBackBtn.addEventListener('click', function () { openG1CleanFolders('push', g, g === 'g1' ? 'reading' : ''); });
+      listBackBtn.addEventListener('click', function () { openG1CleanFolders('push', g, (g === 'g1' || g === 'g2') ? 'reading' : ''); });
       view.bar.insertBefore(listBackBtn, view.bar.firstChild);
       view.bar.insertBefore(vocabBackBtn, view.bar.firstChild);
 
@@ -6629,10 +6630,11 @@
       view.bar.append(g1Btn, g2Btn, g3Btn, previewBtn, refBtn, outBtn);
 
       var tabs = el('div', 'kmzSGAdminTabs');
+      var hasListenTab = (grade === 'g1' || grade === 'g2');
       var tabDefs = [
-        { id: 'matrix', label: grade === 'g1' ? '📖 閱讀進度總表' : '📊 全組進度總表' }
+        { id: 'matrix', label: hasListenTab ? '📖 閱讀進度總表' : '📊 全組進度總表' }
       ];
-      if (grade === 'g1') {
+      if (hasListenTab) {
         tabDefs.push({ id: 'listening', label: '🎧 聽力進度總表' });
       }
       tabDefs.push(
@@ -6654,12 +6656,12 @@
       var content = el('div', '');
       view.body.appendChild(content);
 
-      var effectiveTab = (activeTab === 'listening' && grade !== 'g1') ? 'matrix' : activeTab;
+      var effectiveTab = (activeTab === 'listening' && !hasListenTab) ? 'matrix' : activeTab;
       if (effectiveTab === 'matrix') {
         if (grade === 'g1' || grade === 'g2') renderAdminCleanMatrix(content, grade, stateData);
         else renderAdminMatrix(content, grade, stateData);
       }
-      else if (effectiveTab === 'listening' && grade === 'g1') renderAdminListeningMatrix(content, stateData);
+      else if (effectiveTab === 'listening' && hasListenTab) renderAdminListeningMatrix(content, grade, stateData);
       else if (effectiveTab === 'roster') renderAdminRoster(content, pin, grade, stateData, function () { reload(grade, 'roster', true); });
       else if (effectiveTab === 'analytics') renderAdminAnalytics(content, grade, stateData);
       else if (effectiveTab === 'release') renderAdminRelease(content, pin, grade, stateData, function () { reload(grade, 'release', true); });
@@ -6760,12 +6762,15 @@
     container.appendChild(tableWrap);
   }
 
-  function renderAdminListeningMatrix(container, stateData) {
-    var roster = sailRosterForGrade('g1', stateData.roster || []);
+  function renderAdminListeningMatrix(container, grade, stateData) {
+    var g = grade === 'g2' ? 'g2' : 'g1';
+    var prefix = g === 'g2' ? 'G2-L' : 'G1-L';
+    var gLabel = g === 'g2' ? '高二破浪' : '高一起航';
+    var roster = sailRosterForGrade(g, stateData.roster || []);
     var records = stateData.records || [];
     var recMap = {};
     records.forEach(function (r) {
-      if (!r || !r.missionId || String(r.missionId).indexOf('G1-L') !== 0) return;
+      if (!r || !r.missionId || String(r.missionId).indexOf(prefix) !== 0) return;
       var key = r.studentId + '::' + r.missionId;
       var prev = recMap[key];
       if (!prev || String(r.updatedAt || '') >= String(prev.updatedAt || '')) {
@@ -6773,7 +6778,7 @@
       }
     });
 
-    container.appendChild(el('p', 'kmzSGMuted', '顯示高一起航學生在各回「115-1第三次段考範圍聽力」的通過題數（點任一格可查看 5 個部分詳細進度與不熟單字）。'));
+    container.appendChild(el('p', 'kmzSGMuted', '顯示' + gLabel + '學生在各回「115-1第三次段考範圍聽力」的通過題數（點任一格可查看 5 個部分詳細進度與不熟單字）。'));
     var detailBox = el('div', '');
     var host = el('div', '');
     host.appendChild(el('p', 'kmzSGMuted', '正在載入聽力單元清單…'));
@@ -6853,8 +6858,8 @@
     }
 
     var idxLoader = (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.loadIndex)
-      ? window.__KMZ_G1_LISTENING.loadIndex()
-      : fetch(scriptBaseUrl() + 'sail-listening/g1-listening-index.json?v=' + DATA_VER).then(function (r) { return r.json(); });
+      ? window.__KMZ_G1_LISTENING.loadIndex(g)
+      : fetch(scriptBaseUrl() + 'sail-listening/' + g + '-listening-index.json?v=' + DATA_VER).then(function (r) { return r.json(); });
 
     idxLoader.then(function (idx) {
       host.replaceChildren();
@@ -8194,23 +8199,23 @@
       G1_RESTORING = false;
       return;
     }
-    if (g === 'g1' && saved.view === 'listening-unit' && saved.id) {
+    if ((g === 'g1' || g === 'g2') && saved.view === 'listening-unit' && saved.id) {
       G1_RESTORING = false;
       if (window.__KMZ_G1_LISTENING && window.__KMZ_G1_LISTENING.openUnit) {
-        window.__KMZ_G1_LISTENING.openUnit(saved.id, 'replace');
+        window.__KMZ_G1_LISTENING.openUnit(saved.id, 'replace', g);
       } else {
-        openG1CleanFolders('replace', 'g1', 'listening');
+        openG1CleanFolders('replace', g, 'listening');
       }
       return;
     }
-    if (g === 'g1' && saved.view === 'listening') {
+    if ((g === 'g1' || g === 'g2') && saved.view === 'listening') {
       G1_RESTORING = false;
-      openG1CleanFolders('replace', 'g1', 'listening');
+      openG1CleanFolders('replace', g, 'listening');
       return;
     }
-    if (g === 'g1' && saved.view === 'reading-list') {
+    if ((g === 'g1' || g === 'g2') && saved.view === 'reading-list') {
       G1_RESTORING = false;
-      openG1CleanFolders('replace', 'g1', 'reading');
+      openG1CleanFolders('replace', g, 'reading');
       return;
     }
     if ((saved.view === 'article' || saved.view === 'quiz' || saved.view === 'reading') && saved.id) {

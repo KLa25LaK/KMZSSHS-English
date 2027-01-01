@@ -1,0 +1,52 @@
+{
+  "version": "20270101-g2-listen-u02",
+  "grade": "g2",
+  "title": "115-1第三次段考範圍聽力",
+  "subtitle": "全程戴耳機練聽力｜每回 50 個單字＋片語跟讀 → 4 大聽力關卡各 20 題（進度自動存檔，隨時切換）",
+  "units": [
+    {
+      "id": "G2-L01",
+      "num": 1,
+      "label": "第 01 回：歷史瘟疫與現代公衛防線",
+      "enTitle": "Echoes of the Plague: How Past Pandemics Empower Modern Medicine",
+      "relatedReading": "對應高二閱讀第 1 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "peculiar / sinister",
+        "draw parallels between",
+        "stem from",
+        "take drastic measures",
+        "terrify / confuse",
+        "turn to / spiritual",
+        "retain",
+        "combat / empower",
+        "catch up on",
+        "collapse"
+      ],
+      "dataUrl": "sail-listening/G2-L01.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L02",
+      "num": 2,
+      "label": "第 02 回：運動痠痛背後：筋膜、血液循環與科學復健",
+      "enTitle": "Sore No More: Understanding Muscle Pain and Smart Recovery",
+      "relatedReading": "對應高二閱讀第 2 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "delayed onset muscle soreness",
+        "sharp pain",
+        "push through the pain",
+        "doubtful",
+        "strike a balance between",
+        "seek medical attention",
+        "stem from",
+        "shorten",
+        "skilled",
+        "compression"
+      ],
+      "dataUrl": "sail-listening/G2-L02.json",
+      "ready": true
+    }
+  ]
+}

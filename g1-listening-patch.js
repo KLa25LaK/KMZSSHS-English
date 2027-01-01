@@ -1,8 +1,16 @@
 (function () {
   var LISTEN_PROG_KEY = 'kmz-g1-listen-prog-v2';
-  var INDEX_CACHE = null;
+  var INDEX_CACHE = {};
   var UNIT_CACHE = {};
   var BATCH_SIZE = 5;
+
+  function normGrade(g) {
+    return g === 'g2' ? 'g2' : 'g1';
+  }
+
+  function unitGrade(unitId) {
+    return String(unitId || '').indexOf('G2-L') === 0 ? 'g2' : 'g1';
+  }
 
   function bridge() {
     return window.__KMZ_SAIL_BRIDGE || null;
@@ -187,7 +195,7 @@
   }
 
   function hydrateRecord(missionId, rec) {
-    if (!missionId || missionId.indexOf('G1-L') !== 0 || !rec) return;
+    if (!missionId || (missionId.indexOf('G1-L') !== 0 && missionId.indexOf('G2-L') !== 0) || !rec) return;
     var prog = getUnitProg(missionId);
     var v2 = rec.errorReasons && rec.errorReasons.listeningV2;
     if (v2) {
@@ -242,14 +250,15 @@
     saveUnitProg(missionId, prog, false);
   }
 
-  function loadIndex() {
-    if (INDEX_CACHE) return Promise.resolve(INDEX_CACHE);
-    var url = baseUrl() + 'sail-listening/g1-listening-index.json?v=' + encodeURIComponent(dataVer());
+  function loadIndex(grade) {
+    var g = normGrade(grade);
+    if (INDEX_CACHE[g]) return Promise.resolve(INDEX_CACHE[g]);
+    var url = baseUrl() + 'sail-listening/' + g + '-listening-index.json?v=' + encodeURIComponent(dataVer());
     return fetch(url).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (json) {
-      INDEX_CACHE = json;
+      INDEX_CACHE[g] = json;
       return json;
     });
   }
@@ -1783,12 +1792,13 @@
     return wrap;
   }
 
-  // === Render Listening Folder List (Inside 高一起航 -> 聽力練習) ===
-  function renderUnitList(container) {
+  // === Render Listening Folder List (Inside 高一起航 / 高二破浪 -> 聽力練習) ===
+  function renderUnitList(container, grade) {
+    var g = normGrade(grade);
     container.replaceChildren();
     container.appendChild(el('p', 'kmzSGNotice', '正在載入聽力清單…'));
 
-    loadIndex().then(function (idx) {
+    loadIndex(g).then(function (idx) {
       container.replaceChildren();
 
       var grid = el('div', 'unitTabs unitIndex kmzG1FolderGrid');
@@ -1818,7 +1828,7 @@
 
         if (unit.ready) {
           btn.addEventListener('click', function () {
-            openListeningUnit(unit.id, 'push');
+            openListeningUnit(unit.id, 'push', g);
           });
         } else {
           btn.disabled = true;
@@ -1833,18 +1843,20 @@
   }
 
   // === Main 5-Stage Listening Window (0: 50 Vocab/Phrases, 1: Cloze, 2: Stance, 3: Response, 4: Full Dictation) ===
-  function openListeningUnit(unitId, routeMode) {
+  function openListeningUnit(unitId, routeMode, grade) {
     var b = bridge();
     if (!b || !b.openG1CleanWindow) return;
     cleanupAll();
 
-    b.saveG1Route({ grade: 'g1', view: 'listening-unit', id: unitId }, routeMode || 'push');
-    b.openG1CleanWindow('高一起航｜聽力練習', function (view) {
+    var g = grade ? normGrade(grade) : unitGrade(unitId);
+    var gTitle = g === 'g2' ? '高二破浪｜聽力練習' : '高一起航｜聽力練習';
+    b.saveG1Route({ grade: g, view: 'listening-unit', id: unitId }, routeMode || 'push');
+    b.openG1CleanWindow(gTitle, function (view) {
       var backBtn = el('button', 'kmzG1NavBtn', '← 回聽力清單');
       backBtn.type = 'button';
       backBtn.addEventListener('click', function () {
         cleanupAll();
-        b.openG1CleanFolders('push', 'g1', 'listening');
+        b.openG1CleanFolders('push', g, 'listening');
       });
       view.bar.insertBefore(backBtn, view.bar.firstChild);
 

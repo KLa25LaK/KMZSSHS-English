@@ -1,0 +1,3092 @@
+{
+  "id": "G2-L02",
+  "num": 2,
+  "label": "第 02 回：運動痠痛背後：筋膜、血液循環與科學復健",
+  "enTitle": "Sore No More: Understanding Muscle Pain and Smart Recovery",
+  "relatedReading": "對應高二閱讀第 2 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "workout",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鍛鍊；健身訓練",
+      "colloc": "a demanding workout（高強度鍛鍊）",
+      "ex": "After a demanding workout, your leg muscles naturally need adequate rest.",
+      "exZh": "經過高強度鍛鍊後，你的腿部肌肉自然需要充足的休息。",
+      "audioW": "sail-listening/audio/G2-L02/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "routine",
+      "type": "word",
+      "pos": "n.",
+      "zh": "日常慣例；例行訓練",
+      "colloc": "a stretching routine（例行伸展流程）",
+      "ex": "Adding a ten-minute stretching routine helped prevent my morning tightness.",
+      "exZh": "加入十分鐘的例行伸展流程有助於預防我早晨的緊繃感。",
+      "audioW": "sail-listening/audio/G2-L02/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "stiff",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "僵硬的；痠緊的",
+      "colloc": "feel stiff（感到僵硬）",
+      "ex": "My shoulders felt remarkably stiff after carrying heavy gear all afternoon.",
+      "exZh": "搬了一整個下午的重裝備後，我的肩膀感覺非常僵硬。",
+      "audioW": "sail-listening/audio/G2-L02/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "muscle",
+      "type": "word",
+      "pos": "n.",
+      "zh": "肌肉",
+      "colloc": "sore muscles（痠痛的肌肉）",
+      "ex": "Gentle movement brings fresh oxygen to tired muscles after intense training.",
+      "exZh": "緩和活動能在高強度訓練後為疲勞的肌肉帶來新鮮氧氣。",
+      "audioW": "sail-listening/audio/G2-L02/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "peak",
+      "type": "word",
+      "pos": "v.",
+      "zh": "達到高峰；(n.) 頂點",
+      "colloc": "peak within two days（在兩天內達到高峰）",
+      "ex": "Normal post-exercise soreness usually peaks about forty-eight hours after training.",
+      "exZh": "正常的運動後痠痛通常會在訓練約四十八小時後達到高峰。",
+      "audioW": "sail-listening/audio/G2-L02/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "discomfort",
+      "type": "word",
+      "pos": "n.",
+      "zh": "不適；不舒服",
+      "colloc": "mild discomfort（輕微不適）",
+      "ex": "Mild discomfort is expected, yet sharp pain signals a serious problem.",
+      "exZh": "輕微不適在預期之中，但劇烈刺痛代表出現嚴重問題。",
+      "audioW": "sail-listening/audio/G2-L02/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "stress",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；負荷",
+      "colloc": "physical stress（身體負荷）",
+      "ex": "Sudden physical stress challenges your joints when you increase mileage too fast.",
+      "exZh": "當你過快增加跑量時，突如其來的身體負荷會考驗你的關節。",
+      "audioW": "sail-listening/audio/G2-L02/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "tissue",
+      "type": "word",
+      "pos": "n.",
+      "zh": "（生物）組織",
+      "colloc": "muscle tissue（肌肉組織）",
+      "ex": "Deep sleep gives damaged muscle tissue enough time to rebuild stronger.",
+      "exZh": "深層睡眠能讓受損的肌肉組織有足夠時間修復得更強壯。",
+      "audioW": "sail-listening/audio/G2-L02/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "adapt",
+      "type": "word",
+      "pos": "v.",
+      "zh": "適應；調整",
+      "colloc": "adapt to new challenges（適應新挑戰）",
+      "ex": "With steady practice, your body gradually adapts to heavier strength sessions.",
+      "exZh": "只要穩定練習，你的身體會逐漸適應較重負荷的肌力訓練。",
+      "audioW": "sail-listening/audio/G2-L02/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "tear",
+      "type": "word",
+      "pos": "n.",
+      "zh": "撕裂傷；微小裂口",
+      "colloc": "microscopic tears（微小的撕裂）",
+      "ex": "Tiny tears in muscle fibers heal naturally during proper rest days.",
+      "exZh": "肌肉纖維中的微小撕裂會在適當的休息日裡自然癒合。",
+      "audioW": "sail-listening/audio/G2-L02/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "injury",
+      "type": "word",
+      "pos": "n.",
+      "zh": "受傷；損傷",
+      "colloc": "prevent an injury（預防受傷）",
+      "ex": "Ignoring early warning signs often turns minor tightness into a serious injury.",
+      "exZh": "忽略早期警訊往往會把輕微緊繃演變成嚴重的運動傷害。",
+      "audioW": "sail-listening/audio/G2-L02/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "vital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "至關重要的；不可或缺的",
+      "colloc": "play a vital role（扮演關鍵角色）",
+      "ex": "Staying hydrated plays a vital role in helping sore legs recover.",
+      "exZh": "保持充足水分在幫助痠痛雙腿復原方面扮演關鍵角色。",
+      "audioW": "sail-listening/audio/G2-L02/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden twist（突然的扭傷）",
+      "ex": "A sudden twist during the basketball match forced him off the court.",
+      "exZh": "籃球賽中一次突然的扭傷迫使他不得不下場休息。",
+      "audioW": "sail-listening/audio/G2-L02/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "strike",
+      "type": "word",
+      "pos": "v.",
+      "zh": "突然襲擊；發作",
+      "colloc": "pain strikes（疼痛突然發作）",
+      "ex": "Stop immediately if stabbing pain strikes your knee while running downhill.",
+      "exZh": "如果下坡跑步時膝蓋突然發作刺痛，請立刻停下來。",
+      "audioW": "sail-listening/audio/G2-L02/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "swell",
+      "type": "word",
+      "pos": "v.",
+      "zh": "腫脹；腫起",
+      "colloc": "swell up quickly（迅速腫起來）",
+      "ex": "Her twisted ankle began to swell within minutes of the fall.",
+      "exZh": "她扭傷的腳踝在摔倒後短短幾分鐘內就開始腫脹。",
+      "audioW": "sail-listening/audio/G2-L02/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "medical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "醫療的；醫學的",
+      "colloc": "medical advice（醫療建議）",
+      "ex": "You should follow medical advice rather than guessing how to treat sprains.",
+      "exZh": "你應該聽從醫療建議，而不是自己猜測該怎麼處理扭傷。",
+      "audioW": "sail-listening/audio/G2-L02/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "bandage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "繃帶；(v.) 包紮",
+      "colloc": "an elastic bandage（彈性繃帶）",
+      "ex": "The coach wrapped an elastic bandage snugly around the player's wrist.",
+      "exZh": "教練把一條彈性繃帶服貼地纏繞在球員的手腕上。",
+      "audioW": "sail-listening/audio/G2-L02/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "proper",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "適當的；正確的",
+      "colloc": "proper form（正確姿勢）",
+      "ex": "Learning proper lifting form protects your lower back from unnecessary strain.",
+      "exZh": "學習正確的舉重姿勢能保護你的下背部免於不必要的拉傷。",
+      "audioW": "sail-listening/audio/G2-L02/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "athlete",
+      "type": "word",
+      "pos": "n.",
+      "zh": "運動員；選手",
+      "colloc": "competitive athletes（競技運動員）",
+      "ex": "Experienced athletes treat sleep and nutrition as part of their training.",
+      "exZh": "經驗豐富的運動員把睡眠和營養都視為訓練的一部分。",
+      "audioW": "sail-listening/audio/G2-L02/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "competition",
+      "type": "word",
+      "pos": "n.",
+      "zh": "比賽；競賽",
+      "colloc": "an upcoming competition（即將到來的比賽）",
+      "ex": "She eased her training load three days before the regional competition.",
+      "exZh": "她在區域比賽前三天減輕了自己的訓練負荷。",
+      "audioW": "sail-listening/audio/G2-L02/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "shorten",
+      "type": "word",
+      "pos": "v.",
+      "zh": "縮短；減短",
+      "colloc": "shorten recovery time（縮短復原時間）",
+      "ex": "Light cycling and hydration can noticeably shorten your recovery time after races.",
+      "exZh": "輕鬆騎車與補充水分能明顯縮短賽後的復原時間。",
+      "audioW": "sail-listening/audio/G2-L02/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "recovery",
+      "type": "word",
+      "pos": "n.",
+      "zh": "恢復；復健",
+      "colloc": "active recovery（動態恢復）",
+      "ex": "Active recovery like easy swimming keeps blood flowing without stressing joints.",
+      "exZh": "像是輕鬆游泳這類動態恢復能維持血流又不增加關節負擔。",
+      "audioW": "sail-listening/audio/G2-L02/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "relieve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "緩解；減輕",
+      "colloc": "relieve tension（緩解緊繃）",
+      "ex": "Using a foam roller gently helps relieve tightness along your calves.",
+      "exZh": "溫和使用滾筒有助於緩解小腿沿線的緊繃感。",
+      "audioW": "sail-listening/audio/G2-L02/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "stretch",
+      "type": "word",
+      "pos": "v.",
+      "zh": "伸展；拉筋",
+      "colloc": "stretch tight muscles（伸展緊繃肌肉）",
+      "ex": "Remember to stretch your hips slowly while your muscles are still warm.",
+      "exZh": "記得趁肌肉還溫熱時慢慢伸展你的髖部。",
+      "audioW": "sail-listening/audio/G2-L02/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "skilled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟練的；專業的",
+      "colloc": "a skilled therapist（專業治療師）",
+      "ex": "A skilled physical therapist can spot posture habits that trigger knee pain.",
+      "exZh": "專業的物理治療師能找出引發膝蓋疼痛的姿勢習慣。",
+      "audioW": "sail-listening/audio/G2-L02/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "insert",
+      "type": "word",
+      "pos": "v.",
+      "zh": "插入；置入",
+      "colloc": "insert thin needles（刺入細針）",
+      "ex": "During treatment, the specialist carefully inserts ultra-thin needles into tense points.",
+      "exZh": "治療期間，專家會小心地把極細的針刺入緊繃穴位。",
+      "audioW": "sail-listening/audio/G2-L02/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "stimulate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "刺激；促進",
+      "colloc": "stimulate blood flow（促進血液流動）",
+      "ex": "Warm baths can stimulate blood flow and calm overworked back muscles.",
+      "exZh": "泡溫水澡能促進血液流動並舒緩過度操勞的背部肌肉。",
+      "audioW": "sail-listening/audio/G2-L02/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "nerve",
+      "type": "word",
+      "pos": "n.",
+      "zh": "神經",
+      "colloc": "nerve signals（神經訊號）",
+      "ex": "Acupuncture may calm overactive nerve signals that make sore areas ache.",
+      "exZh": "針灸或許能安撫過度活躍、讓痠痛部位作痛的神經訊號。",
+      "audioW": "sail-listening/audio/G2-L02/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "circulation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "血液循環；流通",
+      "colloc": "improve circulation（改善循環）",
+      "ex": "Walking after a long flight helps improve circulation in your lower legs.",
+      "exZh": "長途飛行後走一走有助於改善你小腿的血液循環。",
+      "audioW": "sail-listening/audio/G2-L02/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "recognizable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "容易辨認的；顯著的",
+      "colloc": "recognizable marks（明顯易辨的印記）",
+      "ex": "Olympic swimmers appeared on television with recognizable round marks on their backs.",
+      "exZh": "奧運泳將上電視時背上帶著明顯易辨的圓形印記。",
+      "audioW": "sail-listening/audio/G2-L02/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "circular",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "圓形的；環狀的",
+      "colloc": "circular bruises（圓形瘀痕）",
+      "ex": "Those circular marks usually fade completely within a week of cupping.",
+      "exZh": "那些圓形印記通常會在拔罐後一週內完全消退。",
+      "audioW": "sail-listening/audio/G2-L02/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "doubtful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "懷疑的；不太確定的",
+      "colloc": "remain doubtful about（對……仍抱持懷疑）",
+      "ex": "Some researchers remain doubtful about how much cupping speeds up healing.",
+      "exZh": "部分研究人員仍懷疑拔罐究竟能加速癒合多少。",
+      "audioW": "sail-listening/audio/G2-L02/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "relief",
+      "type": "word",
+      "pos": "n.",
+      "zh": "緩解；寬慰",
+      "colloc": "temporary relief（暫時緩解）",
+      "ex": "Ice packs offered immediate relief when his shoulder flared up after practice.",
+      "exZh": "當他的肩膀在練習後突然作痛時，冰敷袋帶來了立即緩解。",
+      "audioW": "sail-listening/audio/G2-L02/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "compression",
+      "type": "word",
+      "pos": "n.",
+      "zh": "加壓包紮；壓迫",
+      "colloc": "gentle compression（適度加壓）",
+      "ex": "Gentle compression keeps extra fluid from building up around a sprained ankle.",
+      "exZh": "適度加壓能防止多餘組織液在扭傷的腳踝周圍堆積。",
+      "audioW": "sail-listening/audio/G2-L02/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "elevation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "抬高；墊高",
+      "colloc": "rest and elevation（休息與抬高）",
+      "ex": "Combining ice with elevation above heart level helps calm swollen knees.",
+      "exZh": "結合冰敷並將膝蓋抬高至心臟以上有助於舒緩腫脹。",
+      "audioW": "sail-listening/audio/G2-L02/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "stem from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "源自於；由……引起",
+      "colloc": "stem from tiny tears（源自微小撕裂）",
+      "ex": "Delayed soreness often stems from microscopic tears caused by unfamiliar movements.",
+      "exZh": "延遲性痠痛常源自於不熟悉動作所引起的微小撕裂。",
+      "audioW": "sail-listening/audio/G2-L02/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "result in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "導致；造成……結果",
+      "colloc": "result in an injury（導致受傷）",
+      "ex": "Skipping warm-ups before sprinting can easily result in a painful hamstring pull.",
+      "exZh": "衝刺前跳過熱身很容易導致痛苦的大腿後側拉傷。",
+      "audioW": "sail-listening/audio/G2-L02/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "speed up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "加速；加快",
+      "colloc": "speed up recovery（加速復原）",
+      "ex": "Eating enough protein after weight training helps speed up muscle repair.",
+      "exZh": "重量訓練後攝取足夠蛋白質有助於加速肌肉修復。",
+      "audioW": "sail-listening/audio/G2-L02/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "strike a balance between",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在……之間取得平衡",
+      "colloc": "strike a balance between effort and rest（在努力與休息間取得平衡）",
+      "ex": "Smart runners strike a balance between pushing hard and resting wisely.",
+      "exZh": "聰明的跑者會在努力訓練與明智休息之間取得平衡。",
+      "audioW": "sail-listening/audio/G2-L02/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "delayed onset muscle soreness",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "延遲性肌肉痠痛",
+      "colloc": "experience delayed onset muscle soreness（經歷延遲性肌肉痠痛）",
+      "ex": "Many beginners feel delayed onset muscle soreness two days after leg workouts.",
+      "exZh": "許多新手會在練腿兩天後感受到延遲性肌肉痠痛。",
+      "audioW": "sail-listening/audio/G2-L02/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "seek medical attention",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "就醫；尋求醫療協助",
+      "colloc": "seek medical attention promptly（儘速就醫）",
+      "ex": "You should seek medical attention if swelling worsens after forty-eight hours.",
+      "exZh": "如果腫脹在四十八小時後惡化，你就應該尋求醫療協助。",
+      "audioW": "sail-listening/audio/G2-L02/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "reduce swelling",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "消腫；減輕腫脹",
+      "colloc": "reduce swelling effectively（有效消腫）",
+      "ex": "Resting with your injured foot raised on pillows helps reduce swelling overnight.",
+      "exZh": "把受傷的腳墊高在枕頭上休息有助於在一夜之間消腫。",
+      "audioW": "sail-listening/audio/G2-L02/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "athletic performance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "運動表現",
+      "colloc": "boost athletic performance（提升運動表現）",
+      "ex": "Consistent recovery habits improve athletic performance more than endless extra drills.",
+      "exZh": "持之以恆的恢復習慣比無止境加練更能提升運動表現。",
+      "audioW": "sail-listening/audio/G2-L02/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "boost circulation",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "促進血液循環",
+      "colloc": "boost circulation naturally（自然促進循環）",
+      "ex": "A brisk ten-minute walk after sitting all day helps boost circulation.",
+      "exZh": "久坐一整天後快走十分鐘有助於促進血液循環。",
+      "audioW": "sail-listening/audio/G2-L02/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "acupuncture treatment",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "針灸療程",
+      "colloc": "try acupuncture treatment（嘗試針灸療程）",
+      "ex": "He booked an acupuncture treatment to ease stubborn tightness in his shoulder.",
+      "exZh": "他預約了針灸療程，想舒緩肩膀上頑固的緊繃感。",
+      "audioW": "sail-listening/audio/G2-L02/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "cupping therapy",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "拔罐療法",
+      "colloc": "use cupping therapy（使用拔罐療法）",
+      "ex": "Several track athletes use cupping therapy alongside stretching before major meets.",
+      "exZh": "幾位田徑選手在大賽前除了伸展之外也會使用拔罐療法。",
+      "audioW": "sail-listening/audio/G2-L02/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "sharp pain",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "劇烈疼痛；尖銳刺痛",
+      "colloc": "feel a sharp pain（感到尖銳劇痛）",
+      "ex": "Unlike dull soreness, a sharp pain usually tells you to stop immediately.",
+      "exZh": "和悶悶的痠痛不同，尖銳劇痛通常提醒你應該立刻停下。",
+      "audioW": "sail-listening/audio/G2-L02/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "warm up properly",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "確實熱身",
+      "colloc": "warm up properly before drills（訓練前確實熱身）",
+      "ex": "Always warm up properly on cold mornings before attempting fast sprints.",
+      "exZh": "在寒冷的早晨嘗試快速衝刺前，務必確實做好熱身。",
+      "audioW": "sail-listening/audio/G2-L02/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "bounce back",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "迅速恢復；重新振作",
+      "colloc": "bounce back from fatigue（從疲勞中迅速恢復）",
+      "ex": "Good hydration and early nights helped the team bounce back before finals.",
+      "exZh": "充足水分和早睡幫助球隊在決賽前迅速恢復體力。",
+      "audioW": "sail-listening/audio/G2-L02/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "push through the pain",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "忍痛硬撐繼續",
+      "colloc": "never push through the pain（切勿忍痛硬撐）",
+      "ex": "Coaches now warn young players never to push through the pain carelessly.",
+      "exZh": "教練現在會警告年輕選手千萬不要輕率地忍痛硬撐。",
+      "audioW": "sail-listening/audio/G2-L02/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L02/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "After starting a harder workout routine, your muscles may feel surprisingly stiff tomorrow.",
+      "zh": "開始較高強度的日常鍛鍊後，你的肌肉明天可能會意外地感到僵硬。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c01.mp3",
+      "tokens": [
+        "After starting a harder ",
+        {
+          "blank": "workout"
+        },
+        " ",
+        {
+          "blank": "routine"
+        },
+        ", your ",
+        {
+          "blank": "muscles"
+        },
+        " may feel ",
+        {
+          "blank": "surprisingly"
+        },
+        " ",
+        {
+          "blank": "stiff"
+        },
+        " tomorrow."
+      ],
+      "choices": [
+        "route",
+        "working",
+        "routine",
+        "stuff",
+        "muscle",
+        "stiff",
+        "surprisingly",
+        "muscles",
+        "workout"
+      ],
+      "phraseNote": "workout routine（日常鍛鍊流程）：指固定安排的訓練計畫，routine 重音在第二音節。",
+      "tip": "留意 stiff 與 stuff 母音差別，以及 muscles 結尾的複數 /z/ 音。"
+    },
+    {
+      "id": "c02",
+      "text": "Delayed soreness usually peaks within two days and stems from tiny tissue tears.",
+      "zh": "延遲性痠痛通常在兩天內達到高峰，並源自微小的組織撕裂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Delayed"
+        },
+        " soreness usually ",
+        {
+          "blank": "peaks"
+        },
+        " within two days and ",
+        {
+          "blank": "stems"
+        },
+        " from tiny ",
+        {
+          "blank": "tissue"
+        },
+        " ",
+        {
+          "blank": "tears"
+        },
+        "."
+      ],
+      "choices": [
+        "tissue",
+        "picks",
+        "peaks",
+        "tissues",
+        "stems",
+        "Delayed",
+        "steps",
+        "Decided",
+        "tears"
+      ],
+      "phraseNote": "stem from（源自於……）：與 peaks 並列作第三人稱單數動詞，皆加 -s。",
+      "tip": "區分 peaks /piːks/ 與 picks /pɪks/，以及名詞 tears /tɛrz/（撕裂）的發音。"
+    },
+    {
+      "id": "c03",
+      "text": "Although mild discomfort feels frustrating, it actually shows your body is adapting steadily.",
+      "zh": "雖然輕微不適令人沮喪，但它其實顯示你的身體正在穩定適應。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c03.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " mild ",
+        {
+          "blank": "discomfort"
+        },
+        " feels frustrating, it ",
+        {
+          "blank": "actually"
+        },
+        " shows your body is ",
+        {
+          "blank": "adapting"
+        },
+        " ",
+        {
+          "blank": "steadily"
+        },
+        "."
+      ],
+      "choices": [
+        "adopting",
+        "comfort",
+        "discomfort",
+        "steady",
+        "Although",
+        "actually",
+        "adapting",
+        "Though",
+        "steadily"
+      ],
+      "phraseNote": "adapt to / adapting（適應）：高二最常考 adapt（適應）與 adopt（採用、收養）的辨音！",
+      "tip": "注意 adapting /əˈdæptɪŋ/ 的短母音 /æ/，別聽成 adopting /əˈdɑːptɪŋ/。"
+    },
+    {
+      "id": "c04",
+      "text": "If sudden sharp pain strikes during practice, stop immediately to prevent severe injury.",
+      "zh": "如果練習時突然發作尖銳劇痛，請立刻停下以免造成嚴重傷害。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c04.mp3",
+      "tokens": [
+        "If ",
+        {
+          "blank": "sudden"
+        },
+        " sharp pain ",
+        {
+          "blank": "strikes"
+        },
+        " during practice, stop ",
+        {
+          "blank": "immediately"
+        },
+        " to ",
+        {
+          "blank": "prevent"
+        },
+        " severe ",
+        {
+          "blank": "injury"
+        },
+        "."
+      ],
+      "choices": [
+        "prevent",
+        "present",
+        "immediately",
+        "sudden",
+        "strikes",
+        "suddenly",
+        "injured",
+        "strokes",
+        "injury"
+      ],
+      "phraseNote": "sharp pain strikes（尖銳劇痛突然襲來）：strike 在此指疼痛突發，不是「罷工」。",
+      "tip": "注意 strikes 與 strokes 母音差異，以及 prevent 和 present 的子音辨別。"
+    },
+    {
+      "id": "c05",
+      "text": "Because her ankle began to swell quickly, the trainer suggested seeking medical attention.",
+      "zh": "因為她的腳踝開始迅速腫起來，防護員建議她去尋求醫療協助。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c05.mp3",
+      "tokens": [
+        "Because her ",
+        {
+          "blank": "ankle"
+        },
+        " began to ",
+        {
+          "blank": "swell"
+        },
+        " ",
+        {
+          "blank": "quickly"
+        },
+        ", the trainer ",
+        {
+          "blank": "suggested"
+        },
+        " seeking ",
+        {
+          "blank": "medical"
+        },
+        " attention."
+      ],
+      "choices": [
+        "medical",
+        "ankle",
+        "swell",
+        "quickly",
+        "suggested",
+        "suggesting",
+        "smell",
+        "medicine",
+        "angle"
+      ],
+      "phraseNote": "seek medical attention（就醫；尋求醫療協助）：口語與聽力常見的高頻醫療搭配。",
+      "tip": "注意 ankle（腳踝）與 angle（角度），以及 swell 與 smell 的開頭子音。"
+    },
+    {
+      "id": "c06",
+      "text": "Gentle compression with an elastic bandage and leg elevation can effectively reduce swelling.",
+      "zh": "用彈性繃帶適度加壓並把腿抬高，能夠有效減輕腫脹。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c06.mp3",
+      "tokens": [
+        "Gentle ",
+        {
+          "blank": "compression"
+        },
+        " with an ",
+        {
+          "blank": "elastic"
+        },
+        " ",
+        {
+          "blank": "bandage"
+        },
+        " and leg ",
+        {
+          "blank": "elevation"
+        },
+        " can effectively reduce ",
+        {
+          "blank": "swelling"
+        },
+        "."
+      ],
+      "choices": [
+        "elevation",
+        "bandage",
+        "elevator",
+        "swollen",
+        "expression",
+        "compression",
+        "bandages",
+        "elastic",
+        "swelling"
+      ],
+      "phraseNote": "compression 與 elevation 是急性運動傷害處理（RICE 原則）的兩大核心名詞。",
+      "tip": "小心別把 elevation（抬高）聽成 elevator（電梯），重音位置相似但字尾不同。"
+    },
+    {
+      "id": "c07",
+      "text": "Learning proper movement form plays a vital role in protecting every young athlete.",
+      "zh": "學習正確的動作姿勢在保護每一位年輕運動員方面扮演至關重要的角色。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c07.mp3",
+      "tokens": [
+        "Learning ",
+        {
+          "blank": "proper"
+        },
+        " ",
+        {
+          "blank": "movement"
+        },
+        " form plays a ",
+        {
+          "blank": "vital"
+        },
+        " role in ",
+        {
+          "blank": "protecting"
+        },
+        " every young ",
+        {
+          "blank": "athlete"
+        },
+        "."
+      ],
+      "choices": [
+        "popular",
+        "athlete",
+        "proper",
+        "athletic",
+        "moment",
+        "protecting",
+        "vital",
+        "final",
+        "movement"
+      ],
+      "phraseNote": "play a vital role in + V-ing（在……扮演關鍵角色）：高二聽讀必備高分句型。",
+      "tip": "區分 proper（適當的）與 popular（受歡迎的），以及 movement 與 moment。"
+    },
+    {
+      "id": "c08",
+      "text": "Skipping warm-ups before sprinting may easily result in a painful muscle pull today.",
+      "zh": "衝刺前跳過熱身今天可能很容易導致痛苦的肌肉拉傷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c08.mp3",
+      "tokens": [
+        {
+          "blank": "Skipping"
+        },
+        " warm-ups before ",
+        {
+          "blank": "sprinting"
+        },
+        " may ",
+        {
+          "blank": "easily"
+        },
+        " ",
+        {
+          "blank": "result"
+        },
+        " in a ",
+        {
+          "blank": "painful"
+        },
+        " muscle pull today."
+      ],
+      "choices": [
+        "Skipping",
+        "spreading",
+        "pain",
+        "easily",
+        "results",
+        "Slipping",
+        "painful",
+        "result",
+        "sprinting"
+      ],
+      "phraseNote": "result in（導致……結果）：助動詞 may 後面接原形動詞 result。",
+      "tip": "分辨 Skipping 與 Slipping 的子音群，並注意 result in 連音聽起來像 re-zul-tin。"
+    },
+    {
+      "id": "c09",
+      "text": "Smart recovery methods can shorten downtime and boost athletic performance before major competitions.",
+      "zh": "聰明的恢復方法能縮短休養期，並在大型比賽前提升運動表現。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c09.mp3",
+      "tokens": [
+        "Smart ",
+        {
+          "blank": "recovery"
+        },
+        " ",
+        {
+          "blank": "methods"
+        },
+        " can ",
+        {
+          "blank": "shorten"
+        },
+        " downtime and boost athletic ",
+        {
+          "blank": "performance"
+        },
+        " before major ",
+        {
+          "blank": "competitions"
+        },
+        "."
+      ],
+      "choices": [
+        "performance",
+        "discover",
+        "shorten",
+        "perform",
+        "recovery",
+        "methods",
+        "competitions",
+        "competitive",
+        "shortly"
+      ],
+      "phraseNote": "shorten downtime / recovery time（縮短復原時間）：動詞字尾 -en 表示「使……變短」。",
+      "tip": "留意 recovery 與 discover 的字首差別，以及 competitions 結尾複數音。"
+    },
+    {
+      "id": "c10",
+      "text": "Light stretching after jogging helps relieve tightness while gradually boosting your blood circulation.",
+      "zh": "慢跑後輕度伸展有助於緩解緊繃，同時逐步促進你的血液循環。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c10.mp3",
+      "tokens": [
+        "Light ",
+        {
+          "blank": "stretching"
+        },
+        " after jogging helps ",
+        {
+          "blank": "relieve"
+        },
+        " ",
+        {
+          "blank": "tightness"
+        },
+        " while ",
+        {
+          "blank": "gradually"
+        },
+        " boosting your blood ",
+        {
+          "blank": "circulation"
+        },
+        "."
+      ],
+      "choices": [
+        "relieve",
+        "circulation",
+        "relief",
+        "scratching",
+        "tiredness",
+        "circular",
+        "tightness",
+        "stretching",
+        "gradually"
+      ],
+      "phraseNote": "relieve（v. 緩解）後接名詞 tightness，別與名詞 relief 混淆。",
+      "tip": "注意 relieve 結尾濁音 /v/ 與 relief 結尾清音 /f/ 的細微差別。"
+    },
+    {
+      "id": "c11",
+      "text": "A skilled specialist inserts ultra-thin needles to stimulate nerves and ease stubborn tension.",
+      "zh": "專業的治療師會刺入極細的針，以刺激神經並舒緩頑固的緊繃。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c11.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "skilled"
+        },
+        " specialist ",
+        {
+          "blank": "inserts"
+        },
+        " ultra-thin ",
+        {
+          "blank": "needles"
+        },
+        " to ",
+        {
+          "blank": "stimulate"
+        },
+        " ",
+        {
+          "blank": "nerves"
+        },
+        " and ease stubborn tension."
+      ],
+      "choices": [
+        "nerves",
+        "inserts",
+        "simulate",
+        "needles",
+        "stimulate",
+        "skilled",
+        "insists",
+        "skill",
+        "noodles"
+      ],
+      "phraseNote": "insert needles to stimulate nerves（刺入細針以刺激神經）：描述針灸作用機制的典型用法。",
+      "tip": "小心辨音：inserts（插入）vs. insists（堅持）；stimulate（刺激）vs. simulate（模擬）。"
+    },
+    {
+      "id": "c12",
+      "text": "Cupping therapy leaves recognizable circular marks on the skin that fade within days.",
+      "zh": "拔罐療法會在皮膚上留下明顯易辨的圓形印記，並在幾天內消退。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Cupping"
+        },
+        " therapy leaves ",
+        {
+          "blank": "recognizable"
+        },
+        " ",
+        {
+          "blank": "circular"
+        },
+        " ",
+        {
+          "blank": "marks"
+        },
+        " on the skin that ",
+        {
+          "blank": "fade"
+        },
+        " within days."
+      ],
+      "choices": [
+        "marks",
+        "recognize",
+        "fade",
+        "circular",
+        "Cupping",
+        "Copying",
+        "circulation",
+        "masks",
+        "recognizable"
+      ],
+      "phraseNote": "recognizable circular marks（顯眼易辨的圓形印記）：兩個形容詞連用修飾 marks。",
+      "tip": "區分 Cupping 與 Copying，以及 marks（印記）與 masks（口罩）。"
+    },
+    {
+      "id": "c13",
+      "text": "Even though some experts remain doubtful, many runners report noticeable relief after cupping.",
+      "zh": "儘管部分專家仍抱持懷疑，許多跑者表示拔罐後感受到明顯緩解。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c13.mp3",
+      "tokens": [
+        "Even though some ",
+        {
+          "blank": "experts"
+        },
+        " ",
+        {
+          "blank": "remain"
+        },
+        " ",
+        {
+          "blank": "doubtful"
+        },
+        ", many runners report ",
+        {
+          "blank": "noticeable"
+        },
+        " ",
+        {
+          "blank": "relief"
+        },
+        " after cupping."
+      ],
+      "choices": [
+        "doubt",
+        "doubtful",
+        "remind",
+        "remain",
+        "relief",
+        "experts",
+        "noticeable",
+        "relieve",
+        "expects"
+      ],
+      "phraseNote": "even though + 子句表讓步，remain doubtful（仍持懷疑態度）常考說話者立場。",
+      "tip": "注意 doubtful 中的 b 不發音，讀作 /ˈdaʊtfəl/；別把 experts 聽成 expects。"
+    },
+    {
+      "id": "c14",
+      "text": "To speed up tissue repair, competitive swimmers prioritize deep sleep and balanced meals.",
+      "zh": "為了加速組織修復，競技泳將把深層睡眠與均衡飲食列為優先事項。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c14.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "speed"
+        },
+        " up tissue ",
+        {
+          "blank": "repair"
+        },
+        ", ",
+        {
+          "blank": "competitive"
+        },
+        " swimmers ",
+        {
+          "blank": "prioritize"
+        },
+        " deep sleep and ",
+        {
+          "blank": "balanced"
+        },
+        " meals."
+      ],
+      "choices": [
+        "repair",
+        "balanced",
+        "speed",
+        "prioritize",
+        "prepare",
+        "balance",
+        "competitive",
+        "spend",
+        "competition"
+      ],
+      "phraseNote": "speed up（加速）：比 accelerate 更常出現在日常英文聽力與對話中。",
+      "tip": "注意 speed /spiːd/ 與 spend /spɛnd/，以及 repair 與 prepare 的音節數差異。"
+    },
+    {
+      "id": "c15",
+      "text": "Successful coaches help teenagers strike a healthy balance between intense drills and rest.",
+      "zh": "成功的教練會幫助青少年在高強度練習與休息之間取得健康平衡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c15.mp3",
+      "tokens": [
+        "Successful ",
+        {
+          "blank": "coaches"
+        },
+        " help teenagers ",
+        {
+          "blank": "strike"
+        },
+        " a healthy ",
+        {
+          "blank": "balance"
+        },
+        " between ",
+        {
+          "blank": "intense"
+        },
+        " drills and ",
+        {
+          "blank": "rest"
+        },
+        "."
+      ],
+      "choices": [
+        "intend",
+        "balanced",
+        "balance",
+        "strike",
+        "couches",
+        "rest",
+        "strict",
+        "intense",
+        "coaches"
+      ],
+      "phraseNote": "strike a balance between A and B（在 A 與 B 之間取得平衡）：高二核心片語。",
+      "tip": "區分 coaches（教練）與 couches（沙發），以及 intense（高強度的）與 intend（打算）。"
+    },
+    {
+      "id": "c16",
+      "text": "Rather than pushing through sharp pain, wise players listen carefully to physical signals.",
+      "zh": "明智的球員不會硬撐著忍過劇痛，而是會仔細聆聽身體發出的訊號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c16.mp3",
+      "tokens": [
+        {
+          "blank": "Rather"
+        },
+        " than ",
+        {
+          "blank": "pushing"
+        },
+        " through ",
+        {
+          "blank": "sharp"
+        },
+        " pain, wise players listen ",
+        {
+          "blank": "carefully"
+        },
+        " to physical ",
+        {
+          "blank": "signals"
+        },
+        "."
+      ],
+      "choices": [
+        "carefully",
+        "shape",
+        "pushing",
+        "sharp",
+        "single",
+        "pulling",
+        "Rather",
+        "signals",
+        "Whether"
+      ],
+      "phraseNote": "rather than + V-ing（而非……）：聽力中常用來引導對比與正確建議。",
+      "tip": "區分 sharp（尖銳的）與 shape（形狀），以及 signals（訊號）與 single（單一的）。"
+    },
+    {
+      "id": "c17",
+      "text": "Physical therapists often combine western rehabilitation methods with gentle stretching for injured patients.",
+      "zh": "物理治療師常為受傷病患結合西方復健方法與溫和伸展。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c17.mp3",
+      "tokens": [
+        "Physical ",
+        {
+          "blank": "therapists"
+        },
+        " often ",
+        {
+          "blank": "combine"
+        },
+        " ",
+        {
+          "blank": "western"
+        },
+        " rehabilitation methods with ",
+        {
+          "blank": "gentle"
+        },
+        " stretching for injured ",
+        {
+          "blank": "patients"
+        },
+        "."
+      ],
+      "choices": [
+        "gentle",
+        "eastern",
+        "therapists",
+        "western",
+        "combine",
+        "patients",
+        "compare",
+        "therapy",
+        "patience"
+      ],
+      "phraseNote": "patients（n. 病患，複數）與 patience（n. 耐心）幾乎同音，需靠介系詞 for 與語境判斷。",
+      "tip": "聽到 for injured patients 時，injured 修飾人，因此必定是 patients 而非 patience。"
+    },
+    {
+      "id": "c18",
+      "text": "When you adapt your weekly schedule gradually, your joints handle extra stress safely.",
+      "zh": "當你逐步調整每週課表時，你的關節就能安全承受額外的負荷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c18.mp3",
+      "tokens": [
+        "When you ",
+        {
+          "blank": "adapt"
+        },
+        " your ",
+        {
+          "blank": "weekly"
+        },
+        " schedule ",
+        {
+          "blank": "gradually"
+        },
+        ", your joints ",
+        {
+          "blank": "handle"
+        },
+        " extra ",
+        {
+          "blank": "stress"
+        },
+        " safely."
+      ],
+      "choices": [
+        "weekly",
+        "stress",
+        "gradually",
+        "gracefully",
+        "stretch",
+        "handle",
+        "weakly",
+        "adopt",
+        "adapt"
+      ],
+      "phraseNote": "weekly（每週的）與 weakly（虛弱地）完全同音，必須依後面名詞 schedule 判斷拼字。",
+      "tip": "注意同音字 weekly / weakly，以及 stress（負荷）與 stretch（伸展）的字尾音。"
+    },
+    {
+      "id": "c19",
+      "text": "Before stepping onto the global stage, athletes carefully monitor soreness to avoid burnout.",
+      "zh": "在踏上全球舞台之前，運動員會仔細監控痠痛以避免過度疲勞。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/c19.mp3",
+      "tokens": [
+        "Before stepping onto the ",
+        {
+          "blank": "global"
+        },
+        " ",
+        {
+          "blank": "stage"
+        },
+        ", athletes carefully ",
+        {
+          "blank": "monitor"
+        },
+        " ",
+        {
+          "blank": "soreness"
+        },
+        " to avoid ",
+        {
+          "blank": "burnout"
+        },
+        "."
+      ],
+      "choices": [
+        "soreness",
+        "state",
+        "local",
+        "mentor",
+        "monitor",
+        "burnout",
+        "stage",
+        "sadness",
+        "global"
+      ],
+      "phraseNote": "global stage（全球舞台）：比喻國際級賽事，monitor（監控）是高二常用動詞。",
+      "tip": "留意 stage 與 state 的尾音差異，以及 monitor 與 mentor 的第一音節母音。"
+    },
+    {
+      "id": "c20",
+      "text": "Consistent hydration and easy walking help tired runners bounce back before weekend races.",
+      "zh": "持續補充水分與輕鬆散步能幫助疲勞的跑者在週末比賽前迅速恢復。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Consistent"
+        },
+        " ",
+        {
+          "blank": "hydration"
+        },
+        " and easy ",
+        {
+          "blank": "walking"
+        },
+        " help tired runners ",
+        {
+          "blank": "bounce"
+        },
+        " back before ",
+        {
+          "blank": "weekend"
+        },
+        " races."
+      ],
+      "choices": [
+        "Constant",
+        "weakened",
+        "bouncing",
+        "weekend",
+        "walking",
+        "bounce",
+        "hydration",
+        "Consistent",
+        "working"
+      ],
+      "phraseNote": "bounce back（迅速恢復體力）：口語極常用的片語，等於 recover quickly。",
+      "tip": "區分 walking 與 working，以及 weekend（週末）與 weakened（虛弱的）。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "delayed onset muscle soreness",
+      "sentence": "Don't panic if your thighs ache two days after hiking; delayed onset muscle soreness simply means your muscles are adapting.",
+      "sentenceZh": "如果健行兩天後大腿痠痛別驚慌，延遲性肌肉痠痛只代表你的肌肉正在適應。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m01.mp3",
+      "prompt": "說話者對健行兩天後的大腿痠痛抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這代表肌肉已嚴重拉傷，必須立刻停練數週"
+        },
+        {
+          "key": "B",
+          "text": "認為這是身體正在適應運動負荷的正常現象，不必驚慌"
+        },
+        {
+          "key": "C",
+          "text": "認為只有平常完全不運動的人才會出現這種反應"
+        },
+        {
+          "key": "D",
+          "text": "認為痠痛兩天後還沒消失就應該馬上接受手術評估"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Don't panic 與 simply means your muscles are adapting 明確傳達安撫與正向解讀。",
+      "phraseNote": "delayed onset muscle soreness（延遲性肌肉痠痛）",
+      "tip": "聽到 Don't panic 和 simply means 時，就知道後面在說明這是正常、無須恐慌的情況。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "sharp pain",
+      "sentence": "Unlike dull stiffness that fades as you warm up, a sudden sharp pain in your knee is a clear warning to stop right away.",
+      "sentenceZh": "和熱身後會逐漸緩解的悶脹僵硬不同，膝蓋突然傳來的尖銳刺痛是要你立刻停下的明確警訊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m02.mp3",
+      "prompt": "說話者主要想提醒聽者注意什麼差別？",
+      "options": [
+        {
+          "key": "A",
+          "text": "突發的尖銳刺痛屬於警訊，與一般熱身可緩解的僵硬不同"
+        },
+        {
+          "key": "B",
+          "text": "只要延長熱身時間，膝蓋的尖銳刺痛也能自然消失"
+        },
+        {
+          "key": "C",
+          "text": "悶脹僵硬其實比膝蓋突然刺痛更容易造成長期傷害"
+        },
+        {
+          "key": "D",
+          "text": "無論哪一種膝蓋不適，都應該硬撐著把訓練做完"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Unlike... 帶出對比，強調 sharp pain 必須立刻停止運動，不能當成普通痠痛。",
+      "phraseNote": "sharp pain（尖銳劇痛）vs. dull stiffness（悶脹僵硬）",
+      "tip": "留意句首的 Unlike（與……不同），這是高二聽力最常見的對比訊號字。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "push through the pain",
+      "sentence": "Years ago, coaches praised players who pushed through the pain, yet sports medicine now proves that habit often extends recovery.",
+      "sentenceZh": "多年前教練會稱讚忍痛硬撐的球員，但運動醫學如今證明那種習慣往往會拉長復原時間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m03.mp3",
+      "prompt": "關於「忍痛硬撐」，說話者傳達了什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認同過去教練的做法，認為忍痛最能展現運動家精神"
+        },
+        {
+          "key": "B",
+          "text": "認為運動醫學尚未對忍痛訓練的後果達成任何共識"
+        },
+        {
+          "key": "C",
+          "text": "建議球員只要吃止痛藥就能放心繼續高強度比賽"
+        },
+        {
+          "key": "D",
+          "text": "否定這種舊觀念，指出硬撐反而會拖慢身體復原"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "yet 轉折引出說話者真正支持的觀點：現代運動醫學已證明硬撐會拉長復原期。",
+      "phraseNote": "push through the pain（忍痛硬撐）",
+      "tip": "注意 Years ago... yet now... 的今昔對比，正確答案通常落在轉折詞 yet 之後。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "doubtful",
+      "sentence": "Even though I was doubtful about cupping at first, my tight shoulders actually felt much looser after one session.",
+      "sentenceZh": "儘管我一開始對拔罐抱持懷疑，但做完一次療程後，我緊繃的肩膀確實覺得放鬆許多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m04.mp3",
+      "prompt": "說話者對拔罐的態度產生了什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "原本非常期待拔罐，體驗後卻對效果感到徹底失望"
+        },
+        {
+          "key": "B",
+          "text": "從頭到尾都深信拔罐能完全取代所有物理治療"
+        },
+        {
+          "key": "C",
+          "text": "起初半信半疑，但實際體驗後肯定了它的放鬆效果"
+        },
+        {
+          "key": "D",
+          "text": "認為拔罐雖然有效，但留下的印記讓他不敢再去"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even though I was doubtful at first 鋪陳先前的懷疑，actually felt much looser 表達改觀。",
+      "phraseNote": "remain / be doubtful about（對……抱持懷疑）",
+      "tip": "聽到 Even though... at first（雖然一開始……），要預期後半句會出現態度反轉。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "strike a balance between",
+      "sentence": "Training harder every single day won't guarantee faster times unless you strike a balance between intense sessions and real rest.",
+      "sentenceZh": "除非你在高強度訓練與真正的休息之間取得平衡，否則每天練得更狠並不能保證跑出更快成績。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m05.mp3",
+      "prompt": "說話者認為想提升跑步成績的關鍵是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在刻苦訓練與充分休息之間做好平衡，不能一味加量"
+        },
+        {
+          "key": "B",
+          "text": "每天不斷提高訓練強度，完全不需要安排休息日"
+        },
+        {
+          "key": "C",
+          "text": "減少所有高強度訓練，只靠多休息就能自動進步"
+        },
+        {
+          "key": "D",
+          "text": "在比賽前一週才開始調整作息，平時愈累愈好"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "won't guarantee... unless... 強調「除非做到平衡，否則光靠苦練沒用」。",
+      "phraseNote": "strike a balance between A and B（在 A 與 B 之間取得平衡）",
+      "tip": "注意否定句搭配 unless（除非），條件子句裡往往藏著說話者真正的建議。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "seek medical attention",
+      "sentence": "Ice and rest usually handle minor sprains well, but if your ankle still swells heavily after two days, you'd better seek medical attention.",
+      "sentenceZh": "冰敷和休息通常足以處理輕微扭傷，但如果兩天後腳踝依然嚴重腫脹，你最好還是就醫檢查。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m06.mp3",
+      "prompt": "說話者在什麼情況下建議對方去看醫生？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要跑步時覺得有一點點痠，當天就應該立刻掛急診"
+        },
+        {
+          "key": "B",
+          "text": "認為冰敷和休息對扭傷毫無幫助，一開始就要開藥"
+        },
+        {
+          "key": "C",
+          "text": "經過兩天仍持續嚴重腫脹、無法靠基礎處理解決時"
+        },
+        {
+          "key": "D",
+          "text": "等到腫脹完全消退後再去醫院做例行健康檢查就好"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "but if... you'd better seek medical attention 明確界定需要就醫的條件。",
+      "phraseNote": "seek medical attention（就醫；尋求醫療協助）",
+      "tip": "聽到 you'd better（你最好……）時，後面幾乎必考建議行動或條件判斷。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "stem from",
+      "sentence": "Many runners blame sore knees on old shoes, when the discomfort actually stems from skipping hip stretches after workouts.",
+      "sentenceZh": "許多跑者把膝蓋痠痛怪罪於舊鞋，但其實這份不適源自於運動後跳過髖部伸展。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m07.mp3",
+      "prompt": "根據說話者的說法，跑者膝蓋不適的真正原因為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "主要是因為跑鞋太舊、避震功能已經完全失效"
+        },
+        {
+          "key": "B",
+          "text": "其實是因為訓練後沒有做髖部伸展，而非單純鞋子問題"
+        },
+        {
+          "key": "C",
+          "text": "是因為每天做太多髖部伸展導致膝蓋過度疲勞"
+        },
+        {
+          "key": "D",
+          "text": "是因為跑步距離過短，腿部肌力還不夠發達"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "blame A on B, when it actually stems from C 是高二聽力典型的「破除迷思、指出真正主因」句型。",
+      "phraseNote": "stem from（源自於……）",
+      "tip": "留意 when ... actually（而實際上……），這裡用來修正前面跑者的錯誤歸因。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "shorten",
+      "sentence": "Nobody can erase muscle soreness overnight, yet light walking and plenty of water can noticeably shorten how long it lasts.",
+      "sentenceZh": "沒人能在一夜之間消除肌肉痠痛，但輕鬆散步加上充足飲水能明顯縮短痠痛持續的時間。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m08.mp3",
+      "prompt": "說話者對緩解肌肉痠痛的方法抱持什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為喝大量的水就能讓肌肉痠痛在隔天早上徹底消失"
+        },
+        {
+          "key": "B",
+          "text": "認為痠痛時應該完全臥床不動，連散步都要避免"
+        },
+        {
+          "key": "C",
+          "text": "認為沒有任何方法能影響肌肉痠痛的恢復速度"
+        },
+        {
+          "key": "D",
+          "text": "認為雖無法瞬間消除痠痛，但散步與補水能有效縮短時間"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Nobody can... yet... 展現務實態度：不誇大奇效，但肯定實用方法的幫助。",
+      "phraseNote": "shorten how long it lasts（縮短持續時間）",
+      "tip": "注意 Nobody can... yet... 的讓步結構，選項中太極端（徹底消失、毫無幫助）的通常都是陷阱。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "skilled",
+      "sentence": "Acupuncture looks intimidating with all those needles, yet most patients barely feel a pinch when a skilled specialist performs it.",
+      "sentenceZh": "針灸滿是針看起來很嚇人，但由專業熟練的專家操作時，多數病患幾乎連刺痛都感覺不到。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m09.mp3",
+      "prompt": "說話者想消除聽者對針灸的哪一種顧慮？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心針灸療程費用過高、一般學生負擔不起"
+        },
+        {
+          "key": "B",
+          "text": "擔心針灸需要連續做幾個月才看得到一點效果"
+        },
+        {
+          "key": "C",
+          "text": "擔心扎針過程會非常疼痛，其實找對專家幾乎無痛"
+        },
+        {
+          "key": "D",
+          "text": "擔心針灸只能在大型醫院進行，預約非常困難"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "looks intimidating... yet barely feel a pinch 用來安撫「怕痛」的心理恐懼。",
+      "phraseNote": "a skilled specialist（專業熟練的專家）",
+      "tip": "聽到 barely feel a pinch（幾乎感覺不到一丁點刺痛）時，就能對應「消除怕痛疑慮」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "compression",
+      "sentence": "Wrapping the sprained wrist loosely won't control swelling, while wrapping it too tightly will cut off healthy blood circulation.",
+      "sentenceZh": "把扭傷的手腕包紮得太鬆無法控制腫脹，但纏得太緊又會阻斷正常的血液循環。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m10.mp3",
+      "prompt": "說話者針對手腕加壓包紮給了什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "包紮鬆緊要適中，太鬆沒效果、太緊又會影響血流"
+        },
+        {
+          "key": "B",
+          "text": "手腕扭傷時應該盡量纏到最緊，才能徹底防止腫脹"
+        },
+        {
+          "key": "C",
+          "text": "只要保持手腕通風即可，完全不需要使用任何繃帶"
+        },
+        {
+          "key": "D",
+          "text": "包紮鬆緊度不會影響血液循環，隨手纏上就好"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "won't control... while too tightly will cut off... 指出過猶不及，強調適度加壓的重要。",
+      "phraseNote": "control swelling（控制腫脹）vs. cut off circulation（阻斷循環）",
+      "tip": "注意 while 連接兩種極端錯誤做法，推論出的正確原則就是「鬆緊適中」。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "athletic performance",
+      "sentence": "Instead of buying expensive recovery gadgets, teenagers should focus on sleep first because rest impacts athletic performance far more.",
+      "sentenceZh": "與其購買昂貴的恢復器材，青少年應該先把重心放在睡眠上，因為休息對運動表現的影響大得多。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m11.mp3",
+      "prompt": "說話者認為青少年運動員最應該優先做好哪件事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "添購最新款的專業按摩器材來加快體力恢復"
+        },
+        {
+          "key": "B",
+          "text": "把睡眠時間挪去增加夜間的額外體能訓練"
+        },
+        {
+          "key": "C",
+          "text": "完全停止使用任何伸展滾筒與冰敷工具"
+        },
+        {
+          "key": "D",
+          "text": "優先確保充足睡眠，這比買昂貴器材更能提升表現"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Instead of... should focus on sleep first 直接點出優先順序與理由。",
+      "phraseNote": "impact athletic performance（影響運動表現）",
+      "tip": "留意 Instead of A, focus on B first（與其 A，不如優先注重 B）的明確主張。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "recognizable",
+      "sentence": "Those recognizable dark circles on swimmers' backs aren't bruising from an accident; they simply show the athletes recently tried cupping.",
+      "sentenceZh": "泳將背上那些顯眼的深色圓圈並不是意外撞出的瘀傷，而是表示選手最近嘗試了拔罐。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m12.mp3",
+      "prompt": "說話者說這句話的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "警告觀眾游泳比賽經常造成嚴重的背部撞擊意外"
+        },
+        {
+          "key": "B",
+          "text": "向聽者澄清那些圓形印記來自拔罐，而非意外受傷"
+        },
+        {
+          "key": "C",
+          "text": "批評職業選手不該在比賽前接受任何傳統療法"
+        },
+        {
+          "key": "D",
+          "text": "說明那些深色圓圈是永久性的，無法隨時間淡去"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "aren't bruising from an accident; they simply show... 屬於典型的「澄清誤解」語氣。",
+      "phraseNote": "recognizable dark circles（顯眼易辨的深色圓印）",
+      "tip": "抓到否定詞 aren't 和修正句 they simply show，即可鎖定「澄清說明」功能。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "result in",
+      "sentence": "Jumping straight into heavy squats after sitting at a desk all day can easily result in an avoidable lower-back strain.",
+      "sentenceZh": "在書桌前坐了一整天後直接開始做大重量深蹲，很容易導致原本可以避免的下背部拉傷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m13.mp3",
+      "prompt": "說話者認為久坐後直接做大重量深蹲會帶來什麼後果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "可能引發原本只要做好準備就能避免的下背拉傷"
+        },
+        {
+          "key": "B",
+          "text": "能快速消除久坐帶來的僵硬，是最有效率的做法"
+        },
+        {
+          "key": "C",
+          "text": "只會讓大腿稍微痠痛，對下背部完全沒有風險"
+        },
+        {
+          "key": "D",
+          "text": "雖然有點累，但能讓核心肌群在一天內大幅增強"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "can easily result in an avoidable strain 明確警告不熱身就負重的傷害風險。",
+      "phraseNote": "result in（導致）+ avoidable（可避免的）",
+      "tip": "注意 avoidable（可避免的）這個字，暗示只要先暖身就能預防傷害。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "adapt",
+      "sentence": "If your workout feels effortless month after month, your muscles have already adapted and probably need a fresh challenge.",
+      "sentenceZh": "如果你的鍛鍊日復一日都感覺毫不費力，代表你的肌肉已經適應了，或許需要一點新的挑戰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m14.mp3",
+      "prompt": "說話者對聽者目前的訓練課表有什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻減少每週訓練次數，避免肌肉過度疲勞"
+        },
+        {
+          "key": "B",
+          "text": "完全維持原本的強度，因為輕鬆才代表姿勢標準"
+        },
+        {
+          "key": "C",
+          "text": "暫停所有肌力訓練一個月，讓身體重新歸零"
+        },
+        {
+          "key": "D",
+          "text": "適度調整或增加訓練挑戰，因為身體已完全適應現狀"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "effortless month after month 顯示停滯期，probably need a fresh challenge 建議循序漸進加難度。",
+      "phraseNote": "adapt to（適應）；effortless（毫不費力的）",
+      "tip": "聽到 effortless（毫不費力）不要誤以為是誇獎，要接著聽後面的 probably need 建議。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "elevation",
+      "sentence": "Keeping your swollen ankle propped up on two pillows while watching television is a simple habit that speeds up healing.",
+      "sentenceZh": "看電視時把腫脹的腳踝墊在兩個枕頭上，是個能加速癒合的簡單好習慣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m15.mp3",
+      "prompt": "說話者想強調這個復健做法的什麼特點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "需要購買特製醫療支架，在家裡很難獨自完成"
+        },
+        {
+          "key": "B",
+          "text": "做法簡單且能融入日常生活，卻有助於加快消腫癒合"
+        },
+        {
+          "key": "C",
+          "text": "只有在睡覺時才有效，坐著看電視時完全沒幫助"
+        },
+        {
+          "key": "D",
+          "text": "雖然能暫時止痛，但其實會拖慢整體的復原進度"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "propped up... while watching television + a simple habit that speeds up healing 強調輕鬆易行又有效。",
+      "phraseNote": "prop up（墊高；支撐）↔ elevation（抬高）",
+      "tip": "注意 while watching television 營造的日常感，呼應 simple habit（簡單好習慣）。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "western",
+      "sentence": "Rather than choosing strictly between western physical therapy and traditional care, many modern athletes combine both under professional guidance.",
+      "sentenceZh": "許多現代運動員並不在西方物理治療與傳統療法之間二選一，而是在專業指導下將兩者結合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m16.mp3",
+      "prompt": "關於現代運動員面對不同復健方式的做法，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "完全放棄西方物理治療，只仰賴傳統方式保養身體"
+        },
+        {
+          "key": "B",
+          "text": "認為傳統療法缺乏根據，嚴格禁止隊員私下嘗試"
+        },
+        {
+          "key": "C",
+          "text": "在專業人員指導下整合兩種方法，而非排斥其中一方"
+        },
+        {
+          "key": "D",
+          "text": "自行上網查資料混用各種偏方，不需詢問專業意見"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Rather than choosing strictly between... combine both under professional guidance 點出整合與安全並重。",
+      "phraseNote": "under professional guidance（在專業指導下）",
+      "tip": "留意 Rather than... combine both 的結構，並注意句尾條件 under professional guidance。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "vital",
+      "sentence": "Young players often obsess over fancy drills, yet forgetting to drink enough water ignores a vital foundation of muscle recovery.",
+      "sentenceZh": "年輕球員常著迷於花俏的訓練招式，但忘了喝足夠的水卻忽略了肌肉恢復最關鍵的基礎。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m17.mp3",
+      "prompt": "說話者對年輕球員的訓練習慣有什麼批評？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為他們每天練習的招式太少，應該增加更多花俏動作"
+        },
+        {
+          "key": "B",
+          "text": "認為喝太多水會讓身體變重，反而不利於場上速度"
+        },
+        {
+          "key": "C",
+          "text": "認為他們太過重視休息與喝水，導致練球不夠認真"
+        },
+        {
+          "key": "D",
+          "text": "認為他們過度追逐花俏訓練，卻忽略補水這項基本關鍵"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "obsess over fancy drills... yet ignores a vital foundation 語氣帶有提醒與批評本末倒置。",
+      "phraseNote": "a vital foundation（至關重要的基礎）",
+      "tip": "注意 obsess over（過度著迷於）帶負面色調，對比後面真正重要的 vital foundation。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "bounce back",
+      "sentence": "Because the team cooled down properly after Friday's match, they bounced back quickly enough to dominate Sunday's final.",
+      "sentenceZh": "因為球隊在週五賽後確實做好了收操，他們迅速恢復體力，足以在週日決賽中佔盡優勢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m18.mp3",
+      "prompt": "根據說話者所言，球隊能在週日決賽表現出色的重要原因為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "週五賽後確實做了收操，讓體力來得及迅速恢復"
+        },
+        {
+          "key": "B",
+          "text": "週五的比賽臨時取消，讓全隊多放了兩天長假"
+        },
+        {
+          "key": "C",
+          "text": "對手在週日決賽前主力受傷，沒能派上完整陣容"
+        },
+        {
+          "key": "D",
+          "text": "教練在週六安排了整天的魔鬼體能特訓來逼出潛力"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Because... cooled down properly 直接點出原因，bounced back quickly enough 串起因果關係。",
+      "phraseNote": "bounce back（迅速恢復）；cool down（收操）",
+      "tip": "句首 Because 是最直接的因果線索，把前因（收操）與後果（週日決賽稱霸）連起來即可。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "stimulate",
+      "sentence": "A warm shower doesn't cure a torn ligament, of course, but it helps stimulate circulation and calm stiff muscles after training.",
+      "sentenceZh": "洗溫水澡當然治不好撕裂的韌帶，但它確實有助於在訓練後促進血液循環並舒緩僵硬肌肉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/m19.mp3",
+      "prompt": "說話者對訓練後洗溫水澡抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為洗溫水澡能直接治癒嚴重的韌帶撕裂傷"
+        },
+        {
+          "key": "B",
+          "text": "認為訓練後洗溫水澡會加重肌肉僵硬，應一律改洗冷水"
+        },
+        {
+          "key": "C",
+          "text": "客觀肯定其促進循環與放鬆的作用，但也界定它無法治重傷"
+        },
+        {
+          "key": "D",
+          "text": "認為溫水澡只在冬天有效，夏天訓練後完全不需要"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "doesn't cure..., of course, but it helps... 展現平衡且客觀的科普立場。",
+      "phraseNote": "stimulate circulation（促進血液循環）",
+      "tip": "聽到 doesn't cure..., of course, but... 時，答案往往會同時包含「限度」與「正面幫助」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "routine",
+      "sentence": "Stretching once a month won't transform tight hamstrings; real flexibility only develops when you turn it into a daily routine.",
+      "sentenceZh": "一個月只拉筋一次不會改變緊繃的大腿後側肌群，唯有養成每天的例行習慣，真正的柔軟度才會慢慢建立。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/m20.mp3",
+      "prompt": "說話者想向聽者強調哪個觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要拉筋力道夠強，一個月做一次就能大幅提升柔軟度"
+        },
+        {
+          "key": "B",
+          "text": "提升柔軟度靠的是天天持續養成習慣，而非偶爾想到才做"
+        },
+        {
+          "key": "C",
+          "text": "大腿後側肌群天生緊繃，再怎麼伸展也很難有所改善"
+        },
+        {
+          "key": "D",
+          "text": "每天伸展會讓肌肉過度疲勞，建議隔週拉筋一次即可"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "once a month won't... only develops when you turn it into a daily routine 強調持之以恆。",
+      "phraseNote": "turn it into a daily routine（把它養成日常習慣）",
+      "tip": "抓到 only develops when（唯有當……才會發展出來），就能精準鎖定核心主旨。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "My legs feel ridiculously stiff today—should I skip practice completely?",
+      "stemZh": "我今天雙腿僵硬到不行——我該乾脆翹掉整場練習嗎？",
+      "stemAudio": "sail-listening/audio/G2-L02/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I skipped breakfast before morning classes too.",
+          "zh": "沒有，我早八課前也沒吃早餐。",
+          "audio": "sail-listening/audio/G2-L02/r01_a.mp3",
+          "trap": "同字陷阱：只抓到 skip 就跳題談沒吃早餐。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, the final exam schedule is posted downstairs.",
+          "zh": "當然，期末考時間表貼在樓下。",
+          "audio": "sail-listening/audio/G2-L02/r01_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "You don't have to stop completely; try light stretching and walking instead.",
+          "zh": "你不必完全停下來，改做輕鬆伸展和散步試試看。",
+          "audio": "sail-listening/audio/G2-L02/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, your running shoes look brand new to me.",
+          "zh": "對啊，你的跑鞋我看起來像全新的一樣。",
+          "audio": "sail-listening/audio/G2-L02/r01_d.mp3",
+          "trap": "答非所問：聽到 legs 就離題聊鞋子。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "skip practice completely ↔ don't have to stop completely; try light stretching",
+      "explanation": "對方因腿僵硬詢問是否該完全停止練習，(C) 建議改做動態恢復（伸展與散步）最自然且符合運動常識。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did my shoulder start aching two days after our badminton tournament?",
+      "stemZh": "為什麼我們羽球賽過了兩天，我的肩膀才開始痠痛？",
+      "stemAudio": "sail-listening/audio/G2-L02/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "That sounds like delayed muscle soreness—it usually peaks around forty-eight hours later.",
+          "zh": "那聽起來像是延遲性肌肉痠痛——它通常會在約四十八小時後達到高峰。",
+          "audio": "sail-listening/audio/G2-L02/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the gym closes at six o'clock on Sundays.",
+          "zh": "因為體育館星期天晚上六點就關門了。",
+          "audio": "sail-listening/audio/G2-L02/r02_b.mp3",
+          "trap": "答非所問：沒解釋兩天後才痠的原因。"
+        },
+        {
+          "key": "C",
+          "text": "You can borrow my spare racket whenever you want.",
+          "zh": "你隨時都可以借我的備用球拍。",
+          "audio": "sail-listening/audio/G2-L02/r02_c.mp3",
+          "trap": "聯想陷阱：聽到 badminton 就跳去借球拍。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't signed up for next month's tournament yet.",
+          "zh": "還沒，我還沒報名下個月的錦標賽。",
+          "audio": "sail-listening/audio/G2-L02/r02_d.mp3",
+          "trap": "同字陷阱：重複 tournament 卻未回答問題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "start aching two days after ↔ delayed muscle soreness peaks around forty-eight hours later",
+      "explanation": "對方問為何賽後兩天才開始痠，(A) 正確點出延遲性肌肉痠痛會在 48 小時左右達高峰。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Wait—did you just hear a pop when you twisted your ankle?",
+      "stemZh": "等等——你剛剛扭到腳踝時有聽到「啪」一聲嗎？",
+      "stemAudio": "sail-listening/audio/G2-L02/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yeah, pop music helps me stay energized during workouts.",
+          "zh": "對啊，流行音樂能讓我在鍛鍊時保持精力充沛。",
+          "audio": "sail-listening/audio/G2-L02/r03_a.mp3",
+          "trap": "同字陷阱：把關節聲響 pop 誤聽成 pop music！"
+        },
+        {
+          "key": "B",
+          "text": "I usually buy ankle socks in packs of five.",
+          "zh": "我通常一次買五雙踝襪。",
+          "audio": "sail-listening/audio/G2-L02/r03_b.mp3",
+          "trap": "同字陷阱：抓到 ankle 就離題聊踝襪。"
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't bring my umbrella to track practice.",
+          "zh": "沒有，我沒帶傘去田徑練習。",
+          "audio": "sail-listening/audio/G2-L02/r03_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, and a sharp pain shot right through it—I'd better sit out and get it checked.",
+          "zh": "有，而且一陣劇痛瞬間穿過去——我最好下場休息並去檢查。",
+          "audio": "sail-listening/audio/G2-L02/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "hear a pop when you twisted your ankle ↔ sharp pain shot through it; sit out and get it checked",
+      "explanation": "扭傷伴隨聲響是嚴重受傷警訊，(D) 回應有聽到聲音並決定下場就醫檢查，最合乎情境。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Should I put ice on my swollen knee right now, or soak it in a hot bath?",
+      "stemZh": "我現在應該冰敷我腫起來的膝蓋，還是去泡熱水澡？",
+      "stemAudio": "sail-listening/audio/G2-L02/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The water bottle is sitting right beside your backpack.",
+          "zh": "水壺就放在你的背包旁邊。",
+          "audio": "sail-listening/audio/G2-L02/r04_a.mp3",
+          "trap": "聯想陷阱：聽到 ice / bath 誤跳到水壺。"
+        },
+        {
+          "key": "B",
+          "text": "Go with ice and elevate your leg first—heat can actually make fresh swelling worse.",
+          "zh": "先冰敷並把腿抬高——熱敷反而會讓剛腫起來的部位更嚴重。",
+          "audio": "sail-listening/audio/G2-L02/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I prefer taking a shower right after evening study.",
+          "zh": "我比較喜歡晚自習後馬上洗澡。",
+          "audio": "sail-listening/audio/G2-L02/r04_c.mp3",
+          "trap": "同字陷阱：抓到 bath 就聊個人洗澡習慣。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, my knee feels much stronger since last winter.",
+          "zh": "對啊，我的膝蓋從去年冬天以來強壯多了。",
+          "audio": "sail-listening/audio/G2-L02/r04_d.mp3",
+          "trap": "答非所問：原句是選擇問句，不能只用 Yes 回答。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "ice or hot bath for swollen knee ↔ go with ice and elevate; heat makes swelling worse",
+      "explanation": "面對剛腫脹的膝蓋應採冰敷與抬高，(B) 清楚回答選擇問句並說明原因。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "How tightly should I wrap this elastic bandage around my sprained wrist?",
+      "stemZh": "我該把這條彈性繃帶纏在扭傷的手腕上多緊才好？",
+      "stemAudio": "sail-listening/audio/G2-L02/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Snug enough to support it, but loose enough so your fingers don't feel numb.",
+          "zh": "服貼到能支撐就好，但要留點鬆度，別讓手指覺得發麻。",
+          "audio": "sail-listening/audio/G2-L02/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Wrap the birthday gift in blue paper if you can.",
+          "zh": "如果可以的話，用藍色包裝紙包那個生日禮物。",
+          "audio": "sail-listening/audio/G2-L02/r05_b.mp3",
+          "trap": "同字陷阱：把 wrap a bandage 誤聯想到包禮物。"
+        },
+        {
+          "key": "C",
+          "text": "I broke my wristwatch during gym class yesterday.",
+          "zh": "我昨天上體育課時把手錶弄壞了。",
+          "audio": "sail-listening/audio/G2-L02/r05_c.mp3",
+          "trap": "同字陷阱：聽到 wrist 就聊手錶。"
+        },
+        {
+          "key": "D",
+          "text": "No, the nurse's office is on the first floor.",
+          "zh": "不，保健室在一樓。",
+          "audio": "sail-listening/audio/G2-L02/r05_d.mp3",
+          "trap": "答非所問：對方問的是包紮鬆緊度，不是地點。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "how tightly should I wrap ↔ snug enough to support, loose enough so fingers don't feel numb",
+      "explanation": "對方詢問加壓包紮的適當鬆緊度，(A) 給出既能支撐又不阻礙循環的實用標準。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Are you really going to try acupuncture for that stubborn back tightness?",
+      "stemZh": "你真的要去試針灸來處理那塊頑固的背部緊繃嗎？",
+      "stemAudio": "sail-listening/audio/G2-L02/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a box of sewing needles at the stationery store.",
+          "zh": "是的，我在文具店買了一盒縫衣針。",
+          "audio": "sail-listening/audio/G2-L02/r06_a.mp3",
+          "trap": "聯想陷阱：聽到針灸就跳到文具店買縫衣針。"
+        },
+        {
+          "key": "B",
+          "text": "No, my backpack isn't too heavy today.",
+          "zh": "不會，我的後背包今天沒有太重。",
+          "audio": "sail-listening/audio/G2-L02/r06_b.mp3",
+          "trap": "同字陷阱：聽到 back 就跳題談背包。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can back up those files onto your flash drive.",
+          "zh": "沒問題，我可以把那些檔案備份到你的隨身碟。",
+          "audio": "sail-listening/audio/G2-L02/r06_c.mp3",
+          "trap": "同字陷阱：把 back 誤聯想到電腦備份 back up。"
+        },
+        {
+          "key": "D",
+          "text": "I am—our physical therapist recommended a skilled specialist who works with athletes.",
+          "zh": "對啊——我們物理治療師推薦了一位常幫運動員治療的專業醫師。",
+          "audio": "sail-listening/audio/G2-L02/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "really going to try acupuncture ↔ I am; recommended a skilled specialist",
+      "explanation": "對方確認是否真的要嘗試針灸，(D) 以 I am 肯定回覆並補充是物理治療師推薦的專家，最自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Whoa, what happened to your shoulders? Why do you have those round purple marks?",
+      "stemZh": "哇，你的肩膀怎麼了？怎麼會有那些圓圓的紫色印記？",
+      "stemAudio": "sail-listening/audio/G2-L02/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I got high marks on the English listening quiz this morning.",
+          "zh": "我今天早上的英文聽力小考拿了高分。",
+          "audio": "sail-listening/audio/G2-L02/r07_a.mp3",
+          "trap": "同字陷阱：把 marks（印記）當成考試分數 marks！"
+        },
+        {
+          "key": "B",
+          "text": "Oh, don't worry—they're just from cupping therapy, and they'll fade in a few days.",
+          "zh": "喔別擔心——那只是拔罐留下的，幾天就會淡掉了。",
+          "audio": "sail-listening/audio/G2-L02/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Purple has always been my favorite color for jerseys.",
+          "zh": "紫色一直是我最喜歡的球衣顏色。",
+          "audio": "sail-listening/audio/G2-L02/r07_c.mp3",
+          "trap": "同字陷阱：只抓到 purple 就離題聊球衣顏色。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the circular track is four hundred meters long.",
+          "zh": "沒錯，那條環形跑道有四百公尺長。",
+          "audio": "sail-listening/audio/G2-L02/r07_d.mp3",
+          "trap": "聯想陷阱：抓到 round 聯想到跑道長度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "round purple marks ↔ from cupping therapy, fade in a few days",
+      "explanation": "對方好奇肩膀上的紫色圓印，(B) 輕鬆澄清是拔罐印記且幾天就會消退，完全切題。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Do you think cupping actually speeds up recovery, or is it mostly a placebo?",
+      "stemZh": "你覺得拔罐真的能加速恢復，還是大多只是心理作用？",
+      "stemAudio": "sail-listening/audio/G2-L02/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually drink two cups of green tea every afternoon.",
+          "zh": "我平常每天下午會喝兩杯綠茶。",
+          "audio": "sail-listening/audio/G2-L02/r08_a.mp3",
+          "trap": "諧音陷阱：把 cupping 聽成 cup of tea。"
+        },
+        {
+          "key": "B",
+          "text": "No, I don't think the library is open during lunch break.",
+          "zh": "不，我不覺得圖書館午休時間有開。",
+          "audio": "sail-listening/audio/G2-L02/r08_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Even if scientists are still doubtful, it genuinely relieves my tightness before meets.",
+          "zh": "就算科學家還持保留態度，它在賽前確實能舒緩我的緊繃。",
+          "audio": "sail-listening/audio/G2-L02/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can speed up the video to twice the normal pace.",
+          "zh": "當然，你可以把影片調成兩倍速播放。",
+          "audio": "sail-listening/audio/G2-L02/r08_d.mp3",
+          "trap": "同字陷阱：把 speed up recovery 誤轉成影片加速。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "actually speeds up recovery or placebo ↔ even if scientists are doubtful, genuinely relieves tightness",
+      "explanation": "對方詢問對拔罐效用的看法，(C) 以讓步語氣客觀回應自身感受，最貼近高二自然口語。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Coach wants us to add an extra sprint session, even though half the team is exhausted.",
+      "stemZh": "就算半數隊員都累壞了，教練還是想讓我們加練一堂衝刺課。",
+      "stemAudio": "sail-listening/audio/G2-L02/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Great, I'll bring extra snacks for the bus ride home.",
+          "zh": "太好了，我會多帶點零食在回程公車上吃。",
+          "audio": "sail-listening/audio/G2-L02/r09_a.mp3",
+          "trap": "同字陷阱：只抓到 extra 就聊零食。"
+        },
+        {
+          "key": "B",
+          "text": "Maybe our captain should talk to him—overtraining now could easily result in injuries.",
+          "zh": "或許隊長該跟他溝通一下——現在過度訓練很容易導致受傷。",
+          "audio": "sail-listening/audio/G2-L02/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the spring festival starts next Saturday afternoon.",
+          "zh": "對啊，春季慶典下週六下午開始。",
+          "audio": "sail-listening/audio/G2-L02/r09_c.mp3",
+          "trap": "諧音陷阱：把 sprint（衝刺）聽成 spring（春季）。"
+        },
+        {
+          "key": "D",
+          "text": "I finished writing my report half an hour ago.",
+          "zh": "我半小時前就寫完報告了。",
+          "audio": "sail-listening/audio/G2-L02/r09_d.mp3",
+          "trap": "同字陷阱：抓到 half 就跳題講報告。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "add an extra sprint session though exhausted ↔ talk to him; overtraining could result in injuries",
+      "explanation": "面對全隊已精疲力竭卻還要加練，(B) 提出溝通建議並點出過度訓練的受傷風險，邏輯最合理。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "What's the quickest way to bounce back after a brutal weekend tournament?",
+      "stemZh": "打完一場超硬的週末錦標賽後，最快恢復體力的方法是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L02/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Honestly, getting a full night's sleep, hydrating well, and doing light movement work best.",
+          "zh": "老實說，睡足一整晚、好好補水再做點緩和活動最有效。",
+          "audio": "sail-listening/audio/G2-L02/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Wait until the basketball bounces twice before catching it.",
+          "zh": "等籃球彈兩下再接住它。",
+          "audio": "sail-listening/audio/G2-L02/r10_b.mp3",
+          "trap": "同字陷阱：把 bounce back（恢復）誤當成球彈跳 bounce。"
+        },
+        {
+          "key": "C",
+          "text": "The tournament trophy is displayed outside the principal's office.",
+          "zh": "錦標賽獎盃展示在校長室外面。",
+          "audio": "sail-listening/audio/G2-L02/r10_c.mp3",
+          "trap": "同字陷阱：重複 tournament 卻答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "I'm heading back to my hometown next weekend.",
+          "zh": "我下週末要回老家一趟。",
+          "audio": "sail-listening/audio/G2-L02/r10_d.mp3",
+          "trap": "同字陷阱：抓到 back 和 weekend 卻離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "quickest way to bounce back ↔ full night's sleep, hydrating well, light movement",
+      "explanation": "對方請教賽後最快的恢復方式，(A) 直接列出睡眠、補水與動態恢復三項實用方法。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "I've been skipping warm-ups lately because we're always rushed before PE class.",
+      "stemZh": "我最近都跳過熱身，因為上體育課前我們總是趕得要命。",
+      "stemAudio": "sail-listening/audio/G2-L02/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Me too, the weather has been surprisingly warm this week.",
+          "zh": "我也是，這星期天氣意外地很溫暖。",
+          "audio": "sail-listening/audio/G2-L02/r11_a.mp3",
+          "trap": "同字陷阱：把 warm-ups（熱身）誤接成天氣 warm。"
+        },
+        {
+          "key": "B",
+          "text": "You should buy a new watch if you're often late for class.",
+          "zh": "如果你常遲到的話應該買支新手錶。",
+          "audio": "sail-listening/audio/G2-L02/r11_b.mp3",
+          "trap": "偏題：只回應 rushed，未觸及跳過熱身的重點。"
+        },
+        {
+          "key": "C",
+          "text": "Try not to—even five minutes of dynamic stretching can save you from a nasty pull.",
+          "zh": "盡量別這樣——就算只做五分鐘動態伸展也能避免嚴重拉傷。",
+          "audio": "sail-listening/audio/G2-L02/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, we don't have PE class on Thursday mornings.",
+          "zh": "不，我們星期四早上沒有體育課。",
+          "audio": "sail-listening/audio/G2-L02/r11_d.mp3",
+          "trap": "同字陷阱：重複 PE class 卻未回應對方的習慣。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "skipping warm-ups because rushed ↔ try not to; five minutes of stretching saves you from a pull",
+      "explanation": "對方坦言最近常省略熱身，(C) 善意勸阻並建議至少做五分鐘伸展以防拉傷，最自然。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "How long did it take for your calf strain to heal completely?",
+      "stemZh": "你的小腿拉傷花了多久才完全痊癒？",
+      "stemAudio": "sail-listening/audio/G2-L02/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The school track is about two kilometers from my house.",
+          "zh": "學校操場離我家大概兩公里。",
+          "audio": "sail-listening/audio/G2-L02/r12_a.mp3",
+          "trap": "答非所問：把 How long（時間多久）誤當成距離。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought a fresh carton of milk on my way home.",
+          "zh": "對啊，我回家路上買了一盒鮮奶。",
+          "audio": "sail-listening/audio/G2-L02/r12_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "My heels hurt whenever I wear brand-new dress shoes.",
+          "zh": "只要穿全新的皮鞋，我的腳跟就會痛。",
+          "audio": "sail-listening/audio/G2-L02/r12_c.mp3",
+          "trap": "諧音陷阱：把 heal（癒合）聽成 heel（腳跟）！"
+        },
+        {
+          "key": "D",
+          "text": "About three weeks, mostly because I followed my physical therapist's routine faithfully.",
+          "zh": "大概三個星期，主要是因為我乖乖照著物理治療師的復健課表做。",
+          "audio": "sail-listening/audio/G2-L02/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "how long to heal completely ↔ about three weeks, followed therapist's routine",
+      "explanation": "How long 問的是痊癒所需時間，(D) 回答約三週並補充確實復健的關鍵，完全對應。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "My ankle's still swollen forty-eight hours after I rolled it—should I keep waiting it out?",
+      "stemZh": "我翻船扭到腳踝已經四十八小時了還在腫——我該繼續等它自己好嗎？",
+      "stemAudio": "sail-listening/audio/G2-L02/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I wouldn't wait any longer; it's definitely time to seek medical attention.",
+          "zh": "我不會再等了；這絕對該去看醫生了。",
+          "audio": "sail-listening/audio/G2-L02/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Sure, I can wait for you outside the train station at eight.",
+          "zh": "當然，我八點可以在火車站外面等你。",
+          "audio": "sail-listening/audio/G2-L02/r13_b.mp3",
+          "trap": "同字陷阱：把 wait it out（等它消退）誤解成等人。"
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't order the cinnamon roll at the bakery.",
+          "zh": "沒有，我沒在麵包店點肉桂捲。",
+          "audio": "sail-listening/audio/G2-L02/r13_c.mp3",
+          "trap": "同字陷阱：把 rolled an ankle（腳踝翻船）誤聽成肉桂捲。"
+        },
+        {
+          "key": "D",
+          "text": "Forty-eight students signed up for the charity run.",
+          "zh": "有四十八位學生報名了公益路跑。",
+          "audio": "sail-listening/audio/G2-L02/r13_d.mp3",
+          "trap": "數字陷阱：只重複 forty-eight 卻完全離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "still swollen forty-eight hours later; keep waiting? ↔ wouldn't wait; seek medical attention",
+      "explanation": "扭傷兩天後仍持續腫脹時不宜再拖延，(A) 建議立即就醫最負責任且自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Do you mind showing me the proper form for lunges? My knees keep feeling weird.",
+      "stemZh": "你介意教我弓箭步的正確姿勢嗎？我的膝蓋一直覺得怪怪的。",
+      "stemAudio": "sail-listening/audio/G2-L02/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, just fill out this registration form before Friday.",
+          "zh": "沒問題，星期五前把這張報名表填好就行。",
+          "audio": "sail-listening/audio/G2-L02/r14_a.mp3",
+          "trap": "同字陷阱：把 proper form（正確動作姿勢）誤聽成報名表 form！"
+        },
+        {
+          "key": "B",
+          "text": "No, I already ate lunch in the cafeteria at noon.",
+          "zh": "不用了，我中午已經在餐廳吃過午餐了。",
+          "audio": "sail-listening/audio/G2-L02/r14_b.mp3",
+          "trap": "諧音陷阱：把 lunges（弓箭步）聽成 lunches（午餐）！"
+        },
+        {
+          "key": "C",
+          "text": "Not at all—let's check your stance first so your knees stay aligned safely.",
+          "zh": "完全不介意——我們先看你的站姿，好讓膝蓋保持在安全的對齊位置。",
+          "audio": "sail-listening/audio/G2-L02/r14_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I mind waiting in long lines for concert tickets.",
+          "zh": "對，我討厭排長隊買演唱會門票。",
+          "audio": "sail-listening/audio/G2-L02/r14_d.mp3",
+          "trap": "離題：對 Do you mind 回應錯主題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Do you mind showing proper form? ↔ Not at all; let's check your stance",
+      "explanation": "面對 Do you mind...? 請求教學，答應時應用 Not at all / Of course not，(C) 語氣與內容都最精準。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why does our coach insist on ten minutes of cooling down when we're already done running?",
+      "stemZh": "我們明明都跑完了，為什麼教練還堅持要花十分鐘收操？",
+      "stemAudio": "sail-listening/audio/G2-L02/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn up the air conditioner if the room still feels hot.",
+          "zh": "如果房間還是很熱就把冷氣調強一點。",
+          "audio": "sail-listening/audio/G2-L02/r15_a.mp3",
+          "trap": "同字陷阱：把 cooling down（運動收操）誤聽成降溫吹冷氣。"
+        },
+        {
+          "key": "B",
+          "text": "Because our next class starts ten minutes early today.",
+          "zh": "因為我們下一堂課今天提早十分鐘開始。",
+          "audio": "sail-listening/audio/G2-L02/r15_b.mp3",
+          "trap": "數字陷阱：抓到 ten minutes 卻答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't finished running the software update yet.",
+          "zh": "還沒，我還沒跑完軟體更新。",
+          "audio": "sail-listening/audio/G2-L02/r15_c.mp3",
+          "trap": "同字陷阱：把 running 誤接成電腦執行程式。"
+        },
+        {
+          "key": "D",
+          "text": "It helps your heart rate drop smoothly and boosts circulation so you're less stiff tomorrow.",
+          "zh": "那能讓你的心率平穩下降並促進循環，明天才不會那麼僵硬。",
+          "audio": "sail-listening/audio/G2-L02/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "why insist on cooling down ↔ heart rate drops smoothly and boosts circulation",
+      "explanation": "對方不解賽後收操的用意，(D) 清楚說明收操有助平緩心率、促進循環並減少隔日僵硬。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Honestly, I'm frustrated that my muscle soreness keeps slowing down my swimming times.",
+      "stemZh": "老實說，肌肉痠痛一直拖慢我的游泳成績，讓我覺得好挫折。",
+      "stemAudio": "sail-listening/audio/G2-L02/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Don't worry, the swimming pool will reopen next Monday.",
+          "zh": "別擔心，游泳池下週一就會重新開放。",
+          "audio": "sail-listening/audio/G2-L02/r16_a.mp3",
+          "trap": "聯想陷阱：只抓到 swimming 就聊泳池開放時間。"
+        },
+        {
+          "key": "B",
+          "text": "Have you tried adding a recovery day? Giving muscle tissue time to rebuild often makes you faster.",
+          "zh": "你有試過多排一天恢復日嗎？給肌肉組織時間重建往往反而會讓你游更快。",
+          "audio": "sail-listening/audio/G2-L02/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I lost track of time while studying at the cafe.",
+          "zh": "對啊，我在咖啡廳讀書讀到忘了時間。",
+          "audio": "sail-listening/audio/G2-L02/r16_c.mp3",
+          "trap": "同字陷阱：抓到 time 就離題聊讀書忘記時間。"
+        },
+        {
+          "key": "D",
+          "text": "No, my math score wasn't frustrating at all this semester.",
+          "zh": "不會，我這學期的數學成績一點都不令人挫折。",
+          "audio": "sail-listening/audio/G2-L02/r16_d.mp3",
+          "trap": "同字陷阱：重複 frustrating 卻聊不同話題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "soreness slowing down swimming times ↔ try adding a recovery day; tissue rebuilds faster",
+      "explanation": "面對對方對痠痛影響成績的挫折感，(B) 給予同理與科學復原建議（安排恢復日），最貼切。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Would using a foam roller actually relieve this tightness in my calves?",
+      "stemZh": "用按摩滾筒真的能緩解我小腿這股緊繃感嗎？",
+      "stemAudio": "sail-listening/audio/G2-L02/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It really helps—just roll slowly over the sore spots instead of pressing too aggressively.",
+          "zh": "真的很有幫助——只要在痠痛部位慢慢滾動就好，別壓得太用力。",
+          "audio": "sail-listening/audio/G2-L02/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I prefer roller coasters over Ferris wheels any day.",
+          "zh": "對啊，我任何時候都比較喜歡雲霄飛車勝過摩天輪。",
+          "audio": "sail-listening/audio/G2-L02/r17_b.mp3",
+          "trap": "同字陷阱：把 foam roller（按摩滾筒）聯想到雲霄飛車！"
+        },
+        {
+          "key": "C",
+          "text": "No, the baby calf stayed close to its mother on the farm.",
+          "zh": "沒有，小牛在農場裡緊緊跟在媽媽身邊。",
+          "audio": "sail-listening/audio/G2-L02/r17_c.mp3",
+          "trap": "同字陷阱：把 calves（小腿肚）誤解成農場的小牛 calf！"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can leave your jacket on the back chair.",
+          "zh": "當然，你可以把外套放在後面椅子上。",
+          "audio": "sail-listening/audio/G2-L02/r17_d.mp3",
+          "trap": "諧音陷阱：把 relieve（緩解）聽成 leave（留置）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "foam roller relieve tightness in calves ↔ it really helps; roll slowly over sore spots",
+      "explanation": "對方詢問按摩滾筒是否有助緩解小腿緊繃，(A) 肯定效果並提醒正確操作力道，最實用。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Did the doctor say you'll still be able to compete in next month's track meet?",
+      "stemZh": "醫生有說你下個月的田徑賽還能上場比賽嗎？",
+      "stemAudio": "sail-listening/audio/G2-L02/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we can meet outside the cafeteria right after lunch.",
+          "zh": "好啊，我們午餐後可以在餐廳外面碰面。",
+          "audio": "sail-listening/audio/G2-L02/r18_a.mp3",
+          "trap": "同字陷阱：把 track meet（田徑賽）誤聽成見面 meet！"
+        },
+        {
+          "key": "B",
+          "text": "No, I haven't listened to that new soundtrack yet.",
+          "zh": "還沒，我還沒聽過那張新的電影原聲帶。",
+          "audio": "sail-listening/audio/G2-L02/r18_b.mp3",
+          "trap": "同字陷阱：把 track 誤聯想到原聲帶 soundtrack。"
+        },
+        {
+          "key": "C",
+          "text": "The doctor's clinic moved across the street last month.",
+          "zh": "那間診所上個月搬到對街去了。",
+          "audio": "sail-listening/audio/G2-L02/r18_c.mp3",
+          "trap": "答非所問：沒回答能否參賽。"
+        },
+        {
+          "key": "D",
+          "text": "Only if I stick to my rehab exercises and avoid rushing back too soon.",
+          "zh": "前提是我必須乖乖做復健運動，而且不能太急著回到場上。",
+          "audio": "sail-listening/audio/G2-L02/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "able to compete in next month's track meet? ↔ only if I stick to rehab and avoid rushing back",
+      "explanation": "對方關心能否參加下月賽事，(D) 以 Only if... 回答醫生的附帶條件，既自然又符合高二難度。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "I thought western medicine and traditional therapies like acupuncture never worked together.",
+      "stemZh": "我還以為西醫和像針灸這類傳統療法永遠不會合作呢。",
+      "stemAudio": "sail-listening/audio/G2-L02/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, western movies were really popular decades ago.",
+          "zh": "沒錯，西部片幾十年前真的很受歡迎。",
+          "audio": "sail-listening/audio/G2-L02/r19_a.mp3",
+          "trap": "同字陷阱：把 western medicine 誤跳到西部電影。"
+        },
+        {
+          "key": "B",
+          "text": "Actually, plenty of sports clinics now combine both methods to help athletes recover faster.",
+          "zh": "其實現在很多運動醫學診所都會結合這兩種方法，幫助運動員更快復原。",
+          "audio": "sail-listening/audio/G2-L02/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, my desk faces east rather than west.",
+          "zh": "不，我的書桌是朝東而不是朝西。",
+          "audio": "sail-listening/audio/G2-L02/r19_c.mp3",
+          "trap": "聯想陷阱：抓到 western 就聊方位。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, we can work together on the biology poster tonight.",
+          "zh": "當然，我們今晚可以一起做生物海報。",
+          "audio": "sail-listening/audio/G2-L02/r19_d.mp3",
+          "trap": "同字陷阱：把 worked together 誤當成邀約做報告。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "thought they never worked together ↔ actually, plenty of sports clinics combine both",
+      "explanation": "對方提出既有刻板印象，(B) 用 Actually 溫和更正並舉運動診所結合兩者的實例，最道地。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "How do you manage to train six days a week without burning out?",
+      "stemZh": "你到底怎麼做到一週練六天卻不會過度疲勞累垮的？",
+      "stemAudio": "sail-listening/audio/G2-L02/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Be careful not to burn the toast while making breakfast.",
+          "zh": "做早餐時小心別把吐司烤焦了。",
+          "audio": "sail-listening/audio/G2-L02/r20_a.mp3",
+          "trap": "同字陷阱：把 burn out（過勞累垮）誤聽成烤焦 burn。"
+        },
+        {
+          "key": "B",
+          "text": "The train to Kaohsiung leaves from platform six.",
+          "zh": "開往高雄的火車從第六月台發車。",
+          "audio": "sail-listening/audio/G2-L02/r20_b.mp3",
+          "trap": "同字陷阱：把動詞 train（訓練）誤聽成火車 train！"
+        },
+        {
+          "key": "C",
+          "text": "I strike a balance by rotating hard days with easy recovery sessions and sleeping early.",
+          "zh": "我靠著把高強度日和輕鬆恢復日輪流安排、再加上早睡來取得平衡。",
+          "audio": "sail-listening/audio/G2-L02/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I managed to finish all six chapters before midnight.",
+          "zh": "對啊，我午夜前順利讀完了全部六章。",
+          "audio": "sail-listening/audio/G2-L02/r20_d.mp3",
+          "trap": "數字陷阱：重複 managed 和 six 卻答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "train six days without burning out ↔ strike a balance by rotating hard days with recovery sessions",
+      "explanation": "對方詢問避免過勞的秘訣，(C) 以高強度與恢復日交替及早睡作答，完全切中核心。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Mild muscle soreness usually peaks two days after a demanding workout.",
+      "zh": "輕微的肌肉痠痛通常在高強度鍛鍊兩天後達到高峰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd01.mp3",
+      "hint": "注意主詞片語中的 soreness，以及動詞 peaks 的第三人稱單數尾音。",
+      "phraseNote": "peak two days after（在兩天後達到高峰）",
+      "tip": "soreness 與 usually 連讀流暢，留意 peaks 結尾清音 /ks/。"
+    },
+    {
+      "id": "fd02",
+      "text": "Delayed discomfort often stems from tiny tears inside hardworking muscle tissue.",
+      "zh": "延遲性不適往往源自辛勤運作的肌肉組織裡微小的撕裂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd02.mp3",
+      "hint": "抓出動詞片語「源自於」，以及複數名詞「微小的撕裂」。",
+      "phraseNote": "stem from（源自於）",
+      "tip": "stems from 連音很緊密，注意 tears 在這裡唸 /tɛrz/，意思是撕裂。"
+    },
+    {
+      "id": "fd03",
+      "text": "Although stretching feels slow, it plays a vital role in recovery.",
+      "zh": "雖然伸展感覺節奏很慢，但它在復原過程中扮演至關重要的角色。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd03.mp3",
+      "hint": "開頭是讓步子句，後半句使用「扮演關鍵角色」的固定搭配。",
+      "phraseNote": "play a vital role in（在……扮演關鍵角色）",
+      "tip": "vital role 兩個 /l/ 音相連，注意 recovery 的重音在第二音節。"
+    },
+    {
+      "id": "fd04",
+      "text": "Stop training immediately if sudden sharp pain strikes your left knee.",
+      "zh": "如果突然的尖銳劇痛襲擊你的左膝，請立刻停止訓練。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd04.mp3",
+      "hint": "祈使句開頭搭配 if 條件子句，注意表示「突發襲擊」的動詞。",
+      "phraseNote": "sharp pain strikes（劇痛突然發作）",
+      "tip": "Stop training 中 p 音較輕，留意 strikes 結尾的第三人稱 -s。"
+    },
+    {
+      "id": "fd05",
+      "text": "You should seek medical attention when swelling worsens after two days.",
+      "zh": "當腫脹在兩天後惡化時，你應該去尋求醫療協助。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd05.mp3",
+      "hint": "留意「尋求醫療協助」的三字搭配，以及表「惡化」的動詞。",
+      "phraseNote": "seek medical attention（就醫；尋求醫療協助）",
+      "tip": "worsens 字尾 -s 容易被弱讀，配合單數主詞 swelling 就能確認拼法。"
+    },
+    {
+      "id": "fd06",
+      "text": "Gentle compression and leg elevation help reduce swelling around sprained ankles.",
+      "zh": "適度加壓與抬高腿部有助於減輕扭傷腳踝周圍的腫脹。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd06.mp3",
+      "hint": "主詞包含兩個復健核心名詞，動詞 help 後直接接原形動詞。",
+      "phraseNote": "reduce swelling（消腫）",
+      "tip": "compression 與 elevation 字尾都是 -tion，注意 ankles 為複數。"
+    },
+    {
+      "id": "fd07",
+      "text": "Skipping warm-ups before fast sprints can easily result in serious injuries.",
+      "zh": "在快速衝刺前跳過熱身很容易導致嚴重的運動傷害。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd07.mp3",
+      "hint": "動名詞當主詞，搭配表「導致」的兩字片語動詞。",
+      "phraseNote": "result in（導致）",
+      "tip": "Skipping warm-ups 連讀自然，留意 result in 連成 re-zul-tin。"
+    },
+    {
+      "id": "fd08",
+      "text": "Smart athletes strike a healthy balance between intense training and rest.",
+      "zh": "聰明的運動員會在高強度訓練與休息之間取得健康的平衡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd08.mp3",
+      "hint": "抓準本單元核心片語「在……之間取得平衡」。",
+      "phraseNote": "strike a balance between A and B（在 A 與 B 之間取得平衡）",
+      "tip": "strike a 連音像 stri-kə，注意 intense 結尾的 /s/ 音。"
+    },
+    {
+      "id": "fd09",
+      "text": "Light walking after tough workouts helps boost circulation and relieve stiffness.",
+      "zh": "艱苦鍛鍊後的輕鬆散步有助於促進循環並緩解僵硬。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd09.mp3",
+      "hint": "後半句有兩個由 and 連接的原形動詞片語。",
+      "phraseNote": "boost circulation（促進血液循環）；relieve stiffness（緩解僵硬）",
+      "tip": "tough workouts 中的 gh 發 /f/ 音，區分 relieve 動詞與 relief 名詞。"
+    },
+    {
+      "id": "fd10",
+      "text": "A skilled specialist carefully inserts thin needles to stimulate tight nerves.",
+      "zh": "專業的專家會小心地刺入細針，以刺激緊繃的神經。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd10.mp3",
+      "hint": "留意形容詞 skilled，以及兩個動作動詞「刺入」與「刺激」。",
+      "phraseNote": "insert needles（刺入細針）；stimulate nerves（刺激神經）",
+      "tip": "注意 inserts 別聽成 insists，stimulate 別漏掉中間的 t 音。"
+    },
+    {
+      "id": "fd11",
+      "text": "Cupping therapy leaves recognizable circular marks that fade within a week.",
+      "zh": "拔罐療法會留下明顯易辨的圓形印記，並在一週內消退。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd11.mp3",
+      "hint": "句中有兩個修飾 marks 的長形容詞，以及關代子句說明消退時間。",
+      "phraseNote": "recognizable circular marks（顯眼易辨的圓形印記）",
+      "tip": "recognizable 有五個音節，聽音拆解 re-cog-ni-za-ble 就不容易拼錯。"
+    },
+    {
+      "id": "fd12",
+      "text": "Some scientists remain doubtful, yet many runners feel real relief afterward.",
+      "zh": "有些科學家仍抱持懷疑，但許多跑者事後確實感到明顯緩解。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd12.mp3",
+      "hint": "由 yet 連接的對比句，注意 doubtful 與名詞 relief 的拼寫。",
+      "phraseNote": "remain doubtful（仍持懷疑態度）",
+      "tip": "doubtful 的 b 不發音，句尾 afterward 注意不要少聽尾音 d。"
+    },
+    {
+      "id": "fd13",
+      "text": "Proper hydration and deep sleep noticeably speed up your muscle recovery.",
+      "zh": "適當補水與深層睡眠能明顯加速你的肌肉恢復。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd13.mp3",
+      "hint": "留意副詞 noticeably 與片語動詞「加速」。",
+      "phraseNote": "speed up recovery（加速恢復）",
+      "tip": "Proper hydration 的 r 與 h 銜接清晰，注意 speed up 連音像 spee-dup。"
+    },
+    {
+      "id": "fd14",
+      "text": "Learning proper movement form protects young athletes from avoidable back strain.",
+      "zh": "學習正確的動作姿勢能保護年輕運動員免於可避免的背部拉傷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd14.mp3",
+      "hint": "動名詞片語當主詞，搭配 protect... from... 的結構。",
+      "phraseNote": "protect A from B（保護 A 免於 B）",
+      "tip": "protects 結尾 -ts 較輕，配合單數動名詞主詞 Learning 記得加 s。"
+    },
+    {
+      "id": "fd15",
+      "text": "With steady practice, your body gradually adapts to heavier strength routines.",
+      "zh": "只要穩定練習，你的身體會逐漸適應較高負荷的肌力訓練流程。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd15.mp3",
+      "hint": "開頭為介系詞片語，主句動詞為「適應」加上介系詞 to。",
+      "phraseNote": "adapt to（適應）",
+      "tip": "辨別 adapts /əˈdæpts/ 與 adopts，並留意 routines 結尾複數音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Many competitive swimmers combine western physical therapy with gentle daily stretching.",
+      "zh": "許多競技泳將把西方物理治療與每天的溫和伸展結合在一起。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd16.mp3",
+      "hint": "主詞為競技泳將，句型使用 combine A with B。",
+      "phraseNote": "combine A with B（結合 A 與 B）",
+      "tip": "competitive 重音在第二音節，combine 與 western 連讀自然。"
+    },
+    {
+      "id": "fd17",
+      "text": "Coaches now warn teenagers never to push through sudden sharp pain.",
+      "zh": "教練現在警告青少年千萬不要在突發劇痛時硬撐下去。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd17.mp3",
+      "hint": "使用 warn someone never to... 的勸誡結構與本課片語。",
+      "phraseNote": "push through the pain（忍痛硬撐）",
+      "tip": "warn teenagers 的 n 與 t 銜接清楚，留意 sudden sharp 的雙形容詞。"
+    },
+    {
+      "id": "fd18",
+      "text": "Because they cooled down properly, the players bounced back before finals.",
+      "zh": "因為他們確實做好了收操，球員們在決賽前迅速恢復了體力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd18.mp3",
+      "hint": "Because 引導過去式原因子句，主句使用「迅速恢復」的過去式。",
+      "phraseNote": "cool down properly（確實收操）；bounce back（迅速恢復）",
+      "tip": "cooled down 與 bounced back 的過去式 -ed 在後接子音時較輕，要依時態判斷。"
+    },
+    {
+      "id": "fd19",
+      "text": "Wrap an elastic bandage snugly without cutting off healthy blood circulation.",
+      "zh": "服貼地纏繞彈性繃帶，同時不要阻斷健康的血液循環。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L02/fd19.mp3",
+      "hint": "祈使句搭配副詞 snugly，以及 without + V-ing 的注意事項。",
+      "phraseNote": "cut off circulation（阻斷血液循環）",
+      "tip": "Wrap 的 w 不發音，cutting off 連音流暢，注意 circulation 拼法。"
+    },
+    {
+      "id": "fd20",
+      "text": "Smart recovery habits improve athletic performance before every major global competition.",
+      "zh": "聰明的恢復習慣能在每場大型國際賽事之前提升運動表現。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L02/fd20.mp3",
+      "hint": "注意「運動表現」與「大型全球賽事」兩組高二核心名詞搭配。",
+      "phraseNote": "athletic performance（運動表現）",
+      "tip": "athletic 與 performance 連讀時注意音節重音，結尾 competition 為單數。"
+    }
+  ]
+}

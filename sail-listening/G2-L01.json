@@ -1,0 +1,3092 @@
+{
+  "id": "G2-L01",
+  "num": 1,
+  "label": "第 01 回：歷史瘟疫與現代公衛防線",
+  "enTitle": "Echoes of the Plague: How Past Pandemics Empower Modern Medicine",
+  "relatedReading": "對應高二閱讀第 1 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "severe",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴重的；嚴峻的",
+      "colloc": "a severe outbreak（嚴重的疫情爆發）",
+      "ex": "A severe winter flu forced several local schools to close early.",
+      "exZh": "一場嚴重的冬季流感迫使當地好幾所學校提早停課。",
+      "audioW": "sail-listening/audio/G2-L01/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "pandemic",
+      "type": "word",
+      "pos": "n.",
+      "zh": "全球大流行病",
+      "colloc": "a global pandemic（全球大流行病）",
+      "ex": "Modern hospitals keep emergency supplies ready before another pandemic arrives.",
+      "exZh": "現代醫院會在另一場全球大流行病來臨前備妥緊急物資。",
+      "audioW": "sail-listening/audio/G2-L01/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "sweep",
+      "type": "word",
+      "pos": "v.",
+      "zh": "席捲；橫掃",
+      "colloc": "sweep through a city（席捲一座城市）",
+      "ex": "The mysterious fever swept through the crowded port within two weeks.",
+      "exZh": "這場神祕的高燒在兩週內席捲了擁擠的港口。",
+      "audioW": "sail-listening/audio/G2-L01/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "crisis",
+      "type": "word",
+      "pos": "n.",
+      "zh": "危機；緊急關頭",
+      "colloc": "a public health crisis（公共衛生危機）",
+      "ex": "Clear communication helps communities stay calm during a health crisis.",
+      "exZh": "清楚的溝通有助於社區在衛生危機期間保持冷靜。",
+      "audioW": "sail-listening/audio/G2-L01/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "historian",
+      "type": "word",
+      "pos": "n.",
+      "zh": "歷史學家",
+      "colloc": "a medical historian（醫學史學家）",
+      "ex": "The historian compared medieval letters with modern hospital reports.",
+      "exZh": "這位歷史學家將中世紀的書信與現代醫院報告做了對比。",
+      "audioW": "sail-listening/audio/G2-L01/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "medieval",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "中世紀的；中古的",
+      "colloc": "medieval Europe（中世紀的歐洲）",
+      "ex": "Medieval towns lacked clean water systems and basic waste disposal.",
+      "exZh": "中世紀的城鎮缺乏乾淨的供水系統與基本的廢棄物處理。",
+      "audioW": "sail-listening/audio/G2-L01/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "parallel",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "相似之處；平行的",
+      "colloc": "striking parallels（驚人的相似處）",
+      "ex": "Students noticed clear parallels between past plagues and recent lockdowns.",
+      "exZh": "學生注意到過往瘟疫與近期封鎖措施之間明顯的相似處。",
+      "audioW": "sail-listening/audio/G2-L01/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "confusion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "混亂；困惑",
+      "colloc": "widespread confusion（普遍的困惑）",
+      "ex": "Conflicting rumors online caused widespread confusion among worried parents.",
+      "exZh": "網路上互相矛盾的謠言在憂心的家長之間造成普遍困惑。",
+      "audioW": "sail-listening/audio/G2-L01/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "infectious",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有傳染性的",
+      "colloc": "an infectious disease（傳染病）",
+      "ex": "Washing your hands regularly slows the spread of infectious diseases.",
+      "exZh": "定期洗手能減緩傳染病的擴散速度。",
+      "audioW": "sail-listening/audio/G2-L01/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "outbreak",
+      "type": "word",
+      "pos": "n.",
+      "zh": "（疾病等）爆發",
+      "colloc": "contain an outbreak（控制疫情爆發）",
+      "ex": "Health officers traced the food poisoning outbreak back to one kitchen.",
+      "exZh": "衛生官員將這起食物中毒爆發的源頭追溯到同一間廚房。",
+      "audioW": "sail-listening/audio/G2-L01/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "flea",
+      "type": "word",
+      "pos": "n.",
+      "zh": "跳蚤",
+      "colloc": "a flea bite（跳蚤叮咬）",
+      "ex": "Scientists later proved that tiny fleas carried the plague bacteria.",
+      "exZh": "科學家後來證實微小的跳蚤攜帶了鼠疫桿菌。",
+      "audioW": "sail-listening/audio/G2-L01/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "transmit",
+      "type": "word",
+      "pos": "v.",
+      "zh": "傳播；傳染",
+      "colloc": "transmit a virus（傳播病毒）",
+      "ex": "Mosquitoes can transmit dangerous tropical illnesses from person to person.",
+      "exZh": "蚊子會把危險的熱帶疾病從一個人傳染給另一個人。",
+      "audioW": "sail-listening/audio/G2-L01/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "fatal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "致命的；災難性的",
+      "colloc": "a fatal illness（致命疾病）",
+      "ex": "Without modern antibiotics, even a minor wound could turn fatal.",
+      "exZh": "在沒有現代抗生素的年代，連小傷口都可能變得致命。",
+      "audioW": "sail-listening/audio/G2-L01/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "infect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "感染；傳染",
+      "colloc": "infect thousands of people（感染數千人）",
+      "ex": "The new strain could infect healthy adults much faster than expected.",
+      "exZh": "新病毒株感染健康成人的速度比預期快上許多。",
+      "audioW": "sail-listening/audio/G2-L01/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "organ",
+      "type": "word",
+      "pos": "n.",
+      "zh": "器官",
+      "colloc": "vital organs（重要器官）",
+      "ex": "High fevers can damage vital organs if patients delay treatment.",
+      "exZh": "如果病患延誤治療，高燒可能會損害重要器官。",
+      "audioW": "sail-listening/audio/G2-L01/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "peculiar",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "奇特的；特有的",
+      "colloc": "a peculiar mask（奇特的面具）",
+      "ex": "Plague doctors wore a peculiar coat covered in scented wax.",
+      "exZh": "瘟疫醫生穿著一件塗滿香蠟的奇特大衣。",
+      "audioW": "sail-listening/audio/G2-L01/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "beak",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鳥喙；喙狀物",
+      "colloc": "a long beak（長長的鳥喙）",
+      "ex": "They stuffed dried herbs inside the mask's curved beak.",
+      "exZh": "他們把乾燥草藥塞進面具彎曲的鳥喙狀尖端裡。",
+      "audioW": "sail-listening/audio/G2-L01/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "combat",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "對抗；防治",
+      "colloc": "combat a disease（對抗疾病）",
+      "ex": "Nations must share lab data quickly to combat emerging viruses.",
+      "exZh": "各國必須迅速共享實驗室數據以對抗新興病毒。",
+      "audioW": "sail-listening/audio/G2-L01/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "terrify",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使恐懼；使極度驚嚇",
+      "colloc": "terrify the public（使大眾恐懼）",
+      "ex": "Dramatic headlines sometimes terrify readers instead of informing them.",
+      "exZh": "誇張的標題有時只會嚇壞讀者，而不是傳遞正確資訊。",
+      "audioW": "sail-listening/audio/G2-L01/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "drastic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "激烈的；嚴厲的",
+      "colloc": "drastic changes（劇烈的改變）",
+      "ex": "The city took drastic steps to keep infected ships outside the harbor.",
+      "exZh": "這座城市採取嚴厲手段，不讓染疫船隻進入港口。",
+      "audioW": "sail-listening/audio/G2-L01/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "collapse",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "崩潰；瓦解；倒塌",
+      "colloc": "economic collapse（經濟崩潰）",
+      "ex": "Trade routes nearly collapsed when borders stayed shut for months.",
+      "exZh": "邊境連續數月封閉時，貿易路線幾乎陷入崩潰。",
+      "audioW": "sail-listening/audio/G2-L01/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "historic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "歷史性的；深具歷史意義的",
+      "colloc": "a historic breakthrough（歷史性的突破）",
+      "ex": "Developing that vaccine in under a year was a historic achievement.",
+      "exZh": "在不到一年內研發出那款疫苗是一項歷史性的成就。",
+      "audioW": "sail-listening/audio/G2-L01/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "phenomenon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "現象",
+      "colloc": "a social phenomenon（社會現象）",
+      "ex": "Panic buying became a familiar phenomenon during early quarantine days.",
+      "exZh": "搶購潮在隔離初期成了大家司空見慣的社會現象。",
+      "audioW": "sail-listening/audio/G2-L01/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "spiritual",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "精神的；心靈的；宗教的",
+      "colloc": "spiritual comfort（心靈慰藉）",
+      "ex": "When medicine failed, many villagers turned to spiritual guidance for hope.",
+      "exZh": "當醫藥束手無策時，許多村民轉向心靈指引尋求希望。",
+      "audioW": "sail-listening/audio/G2-L01/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "faith",
+      "type": "word",
+      "pos": "n.",
+      "zh": "信仰；信心；信任",
+      "colloc": "have faith in science（對科學抱持信心）",
+      "ex": "Transparent research helps citizens build stronger faith in public health.",
+      "exZh": "公開透明的研究有助於民眾對公共衛生建立更強的信心。",
+      "audioW": "sail-listening/audio/G2-L01/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "infection",
+      "type": "word",
+      "pos": "n.",
+      "zh": "感染；傳染病",
+      "colloc": "prevent infection（預防感染）",
+      "ex": "Good indoor airflow lowers the risk of respiratory infection at school.",
+      "exZh": "良好的室內通風能降低在校園感染呼吸道疾病的風險。",
+      "audioW": "sail-listening/audio/G2-L01/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "retain",
+      "type": "word",
+      "pos": "v.",
+      "zh": "保留；維持；記住",
+      "colloc": "retain public trust（維持大眾信任）",
+      "ex": "Medical archives retain detailed notes from doctors centuries ago.",
+      "exZh": "醫學檔案室完整保留了數百年前醫生的詳細紀錄。",
+      "audioW": "sail-listening/audio/G2-L01/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "humanity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "人類；人性",
+      "colloc": "protect all of humanity（保護全人類）",
+      "ex": "Every major health crisis tests how well humanity can cooperate.",
+      "exZh": "每一次重大的衛生危機都在考驗全人類的合作能力。",
+      "audioW": "sail-listening/audio/G2-L01/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "zh": "模式；規律",
+      "colloc": "spot a pattern（發現規律）",
+      "ex": "Data analysts spotted a seasonal pattern in hospital emergency visits.",
+      "exZh": "資料分析師在醫院急診就醫人數中發現了季節性規律。",
+      "audioW": "sail-listening/audio/G2-L01/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "transmission",
+      "type": "word",
+      "pos": "n.",
+      "zh": "傳播；傳染途徑",
+      "colloc": "slow down transmission（減緩傳播）",
+      "ex": "Wearing masks in crowded clinics significantly reduces airborne transmission.",
+      "exZh": "在擁擠診所配戴口罩能顯著降低空氣傳播的風險。",
+      "audioW": "sail-listening/audio/G2-L01/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "respond",
+      "type": "word",
+      "pos": "v.",
+      "zh": "回應；應對",
+      "colloc": "respond rapidly（迅速應對）",
+      "ex": "Emergency teams train every spring to respond rapidly to new threats.",
+      "exZh": "緊急應變小組每年春天都會演練，以迅速應對新威脅。",
+      "audioW": "sail-listening/audio/G2-L01/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "feverish",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "發燒的；焦躁不安的",
+      "colloc": "feel feverish（覺得發燒）",
+      "ex": "The nurse told the feverish student to rest and drink water.",
+      "exZh": "護理師請發燒的學生多休息並補充水分。",
+      "audioW": "sail-listening/audio/G2-L01/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "terrified",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極度恐懼的；驚恐的",
+      "colloc": "feel terrified（感到非常害怕）",
+      "ex": "Travelers felt terrified when rumors spread about a sealed train.",
+      "exZh": "當列車遭到封鎖的謠言傳開時，旅客都感到驚恐萬分。",
+      "audioW": "sail-listening/audio/G2-L01/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "sinister",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不祥的；陰森的；險惡的",
+      "colloc": "a sinister appearance（陰森的外觀）",
+      "ex": "The long dark mask looked sinister to frightened villagers at night.",
+      "exZh": "那副長長的黑色面具在夜裡看來令驚恐的村民覺得很不祥。",
+      "audioW": "sail-listening/audio/G2-L01/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "empower",
+      "type": "word",
+      "pos": "v.",
+      "zh": "賦予力量；使能夠",
+      "colloc": "empower modern medicine（強化現代醫學的能力）",
+      "ex": "Accurate health education empowers teenagers to make smarter daily choices.",
+      "exZh": "正確的健康教育能讓青少年有能力做出更明智的日常選擇。",
+      "audioW": "sail-listening/audio/G2-L01/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "fight off",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "擊退；抵抗（疾病、病菌）",
+      "colloc": "fight off an infection（擊退感染）",
+      "ex": "Getting enough sleep helps your immune system fight off winter colds.",
+      "exZh": "充足的睡眠有助於你的免疫系統擊退冬季感冒。",
+      "audioW": "sail-listening/audio/G2-L01/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "catch up on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "補上進度；了解最新情況",
+      "colloc": "catch up on the news（了解最新新聞）",
+      "ex": "After missing class, Mia stayed late to catch up on biology.",
+      "exZh": "缺課後，米亞留下來補上生物課的進度。",
+      "audioW": "sail-listening/audio/G2-L01/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "sweep across",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "席捲；橫掃（整個地區）",
+      "colloc": "sweep across the continent（席捲整個大陸）",
+      "ex": "The fourteenth-century plague swept across Europe along busy shipping lanes.",
+      "exZh": "十四世紀的瘟疫沿著繁忙的航運路線席捲了整個歐洲。",
+      "audioW": "sail-listening/audio/G2-L01/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "break out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "（疫情、火災等）突然爆發",
+      "colloc": "an illness breaks out（疾病突然爆發）",
+      "ex": "When measles broke out locally, clinics offered free booster shots immediately.",
+      "exZh": "當地麻疹突然爆發時，診所立刻提供免費加強針接種。",
+      "audioW": "sail-listening/audio/G2-L01/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "draw parallels between",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "指出……之間的相似處",
+      "colloc": "draw parallels between two eras（比較兩個時代的相似處）",
+      "ex": "Our history teacher drew parallels between ancient quarantines and modern rules.",
+      "exZh": "我們的歷史老師指出了古代檢疫與現代規定之間的相似處。",
+      "audioW": "sail-listening/audio/G2-L01/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "take drastic measures",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "採取嚴厲／激烈的措施",
+      "colloc": "take drastic measures early（及早採取嚴厲措施）",
+      "ex": "Officials had to take drastic measures before hospital beds ran out.",
+      "exZh": "在病床用盡之前，官員不得不採取嚴厲的防疫措施。",
+      "audioW": "sail-listening/audio/G2-L01/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "pass on to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "將（病菌或知識）傳給……",
+      "colloc": "pass a virus on to others（把病毒傳給他人）",
+      "ex": "Staying home while sick prevents you from passing germs on to classmates.",
+      "exZh": "生病時待在家能避免你把病菌傳染給同學。",
+      "audioW": "sail-listening/audio/G2-L01/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "in the face of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "面對（危機、困難）",
+      "colloc": "stay united in the face of crisis（面對危機保持團結）",
+      "ex": "Medical volunteers showed remarkable courage in the face of unknown dangers.",
+      "exZh": "醫療志工面對未知的危險展現出非凡的勇氣。",
+      "audioW": "sail-listening/audio/G2-L01/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "stem from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "源自於；起因於",
+      "colloc": "stem from poor sanitation（源自不良的衛生條件）",
+      "ex": "Many medieval outbreaks actually stemmed from overcrowded streets and dirty water.",
+      "exZh": "許多中世紀的疫情其實源自擁擠的街道與受污染的水源。",
+      "audioW": "sail-listening/audio/G2-L01/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "rather than",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；與其……不如……",
+      "colloc": "rely on facts rather than rumors（仰賴事實而非謠言）",
+      "ex": "Scientists checked lab results rather than guessing the cause of fever.",
+      "exZh": "科學家檢視了實驗室結果，而不是憑空猜測發燒原因。",
+      "audioW": "sail-listening/audio/G2-L01/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "turn to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "轉而求助於；依賴",
+      "colloc": "turn to experts for advice（向專家尋求建議）",
+      "ex": "When symptoms worsened overnight, the family turned to the neighborhood clinic.",
+      "exZh": "症狀在一夜之間惡化後，這家人轉而向社區診所求助。",
+      "audioW": "sail-listening/audio/G2-L01/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "keep track of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "追蹤；掌握……的動態",
+      "colloc": "keep track of daily cases（追蹤每日病例數）",
+      "ex": "Public health agencies keep track of flu trends across every county.",
+      "exZh": "公衛機構會持續追蹤各縣市的流感變化趨勢。",
+      "audioW": "sail-listening/audio/G2-L01/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "wipe out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "徹底消滅；摧毀",
+      "colloc": "wipe out a deadly disease（徹底消滅致命疾病）",
+      "ex": "Global vaccination campaigns successfully wiped out smallpox decades ago.",
+      "exZh": "全球疫苗接種行動在數十年前成功徹底消滅了天花。",
+      "audioW": "sail-listening/audio/G2-L01/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "bring under control",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "將……控制住",
+      "colloc": "bring an outbreak under control（將疫情控制住）",
+      "ex": "Rapid testing helped health workers bring the local outbreak under control.",
+      "exZh": "快速篩檢協助醫護人員將這波地方疫情控制住了。",
+      "audioW": "sail-listening/audio/G2-L01/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "learn from the past",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "以史為鑑；從過去汲取教訓",
+      "colloc": "learn from the past to prepare（以史為鑑做好準備）",
+      "ex": "Studying old records allows modern doctors to learn from the past.",
+      "exZh": "研究古老紀錄讓現代醫師能夠以史為鑑。",
+      "audioW": "sail-listening/audio/G2-L01/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L01/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although medieval historians lacked modern laboratories, they left remarkably detailed records of severe plagues.",
+      "zh": "雖然中世紀歷史學家缺乏現代實驗室，他們仍留下了極為詳盡的嚴重瘟疫紀錄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c01.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " ",
+        {
+          "blank": "medieval"
+        },
+        " ",
+        {
+          "blank": "historians"
+        },
+        " lacked modern laboratories, they left remarkably ",
+        {
+          "blank": "detailed"
+        },
+        " records of ",
+        {
+          "blank": "severe"
+        },
+        " plagues."
+      ],
+      "choices": [
+        "history",
+        "medical",
+        "several",
+        "severe",
+        "detailed",
+        "historians",
+        "Though",
+        "medieval",
+        "Although"
+      ],
+      "phraseNote": "這句用 Although（雖然）引導讓步子句，點出中古史學家條件有限卻留下珍貴紀錄。",
+      "tip": "留意 historians 的字尾 -s 與 detailed 過去分詞的 -d 尾音，別和 several 混淆 severe。"
+    },
+    {
+      "id": "c02",
+      "text": "Scientists later discovered that tiny fleas transmitted fatal bacteria across crowded European port cities.",
+      "zh": "科學家後來發現，微小的跳蚤在擁擠的歐洲港口城市之間傳播了致命細菌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c02.mp3",
+      "tokens": [
+        "Scientists later ",
+        {
+          "blank": "discovered"
+        },
+        " that tiny ",
+        {
+          "blank": "fleas"
+        },
+        " ",
+        {
+          "blank": "transmitted"
+        },
+        " ",
+        {
+          "blank": "fatal"
+        },
+        " bacteria across ",
+        {
+          "blank": "crowded"
+        },
+        " European port cities."
+      ],
+      "choices": [
+        "flees",
+        "fleas",
+        "fatal",
+        "discovered",
+        "covered",
+        "transmitted",
+        "crowded",
+        "final",
+        "translated"
+      ],
+      "phraseNote": "transmit + 病原體（傳播病菌）是公衛高頻搭配，區分 fatal（致命的）與 final（最終的）。",
+      "tip": "fleas（跳蚤）和 flees（逃跑）同音，靠前方的 tiny 與後方的細菌語境判斷。"
+    },
+    {
+      "id": "c03",
+      "text": "Rather than panicking during an outbreak, citizens should rely on verified medical guidance.",
+      "zh": "在疫情爆發期間，民眾與其陷入恐慌，不如仰賴經過驗證的醫療指引。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c03.mp3",
+      "tokens": [
+        {
+          "blank": "Rather"
+        },
+        " than ",
+        {
+          "blank": "panicking"
+        },
+        " during an ",
+        {
+          "blank": "outbreak"
+        },
+        ", citizens should ",
+        {
+          "blank": "rely"
+        },
+        " on ",
+        {
+          "blank": "verified"
+        },
+        " medical guidance."
+      ],
+      "choices": [
+        "outlook",
+        "verified",
+        "outbreak",
+        "rely",
+        "packing",
+        "panicking",
+        "reply",
+        "Rather",
+        "Further"
+      ],
+      "phraseNote": "rather than + V-ing（而不是……）是高二常考對比結構；rely on 表「仰賴」。",
+      "tip": "outbreak（爆發）與 outlook（展望）前半部相同，要抓緊重音後的 break 音節。"
+    },
+    {
+      "id": "c04",
+      "text": "Many residents felt terrified when rumors of a contagious fever swept across the harbor.",
+      "zh": "當傳染性高燒的謠言席捲港口時，許多居民都感到極度恐懼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c04.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "residents"
+        },
+        " felt ",
+        {
+          "blank": "terrified"
+        },
+        " when ",
+        {
+          "blank": "rumors"
+        },
+        " of a ",
+        {
+          "blank": "contagious"
+        },
+        " fever ",
+        {
+          "blank": "swept"
+        },
+        " across the harbor."
+      ],
+      "choices": [
+        "contagious",
+        "terrifying",
+        "terrified",
+        "residents",
+        "presidents",
+        "sweat",
+        "rumors",
+        "tumors",
+        "swept"
+      ],
+      "phraseNote": "sweep across（席捲整個地區），過去式為 swept；felt terrified 描述人的恐懼感受。",
+      "tip": "terrified 結尾的 -ed 容易弱化，要注意是過去分詞而非主動意味的 terrifying。"
+    },
+    {
+      "id": "c05",
+      "text": "Health officials had to take drastic measures before the local hospital system completely collapsed.",
+      "zh": "衛生官員不得不在當地醫院體系徹底崩潰前採取嚴厲措施。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c05.mp3",
+      "tokens": [
+        "Health ",
+        {
+          "blank": "officials"
+        },
+        " had to take ",
+        {
+          "blank": "drastic"
+        },
+        " ",
+        {
+          "blank": "measures"
+        },
+        " before the ",
+        {
+          "blank": "local"
+        },
+        " hospital system completely ",
+        {
+          "blank": "collapsed"
+        },
+        "."
+      ],
+      "choices": [
+        "officials",
+        "measures",
+        "collected",
+        "offices",
+        "drastic",
+        "plastic",
+        "local",
+        "collapsed",
+        "treasures"
+      ],
+      "phraseNote": "take drastic measures（採取嚴厲措施）是談論危機處理的核心搭配片語。",
+      "tip": "drastic（激烈的）與 plastic 韻母相同，注意句首 dr- 的捲舌子音。"
+    },
+    {
+      "id": "c06",
+      "text": "Those peculiar masks with curved beaks actually looked sinister to frightened patients at night.",
+      "zh": "那些有著彎曲鳥喙的奇特面具，在夜晚看來其實令驚恐的病患覺得陰森不祥。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c06.mp3",
+      "tokens": [
+        "Those ",
+        {
+          "blank": "peculiar"
+        },
+        " masks with ",
+        {
+          "blank": "curved"
+        },
+        " ",
+        {
+          "blank": "beaks"
+        },
+        " actually looked ",
+        {
+          "blank": "sinister"
+        },
+        " to ",
+        {
+          "blank": "frightened"
+        },
+        " patients at night."
+      ],
+      "choices": [
+        "carved",
+        "beaks",
+        "curved",
+        "frightened",
+        "peculiar",
+        "minister",
+        "popular",
+        "sinister",
+        "peaks"
+      ],
+      "phraseNote": "peculiar（奇特的）常與 popular 混淆；sinister 形容「陰森不祥的」。",
+      "tip": "beaks（鳥喙）的無聲子音 /b/ 與 peaks（山峰）/p/ 要靠送氣程度仔細分辨。"
+    },
+    {
+      "id": "c07",
+      "text": "Researchers drew striking parallels between fourteenth-century quarantine rules and modern public health policies.",
+      "zh": "研究人員指出了十四世紀檢疫規定與現代公衛政策之間驚人的相似處。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c07.mp3",
+      "tokens": [
+        {
+          "blank": "Researchers"
+        },
+        " drew ",
+        {
+          "blank": "striking"
+        },
+        " ",
+        {
+          "blank": "parallels"
+        },
+        " between fourteenth-century ",
+        {
+          "blank": "quarantine"
+        },
+        " rules and modern public health ",
+        {
+          "blank": "policies"
+        },
+        "."
+      ],
+      "choices": [
+        "policies",
+        "Teachers",
+        "sticking",
+        "politics",
+        "parents",
+        "parallels",
+        "striking",
+        "quarantine",
+        "Researchers"
+      ],
+      "phraseNote": "draw parallels between A and B（指出 A 與 B 之間的相似處），striking 表「驚人的」。",
+      "tip": "policies（政策）和 politics（政治）開頭極似，聽尾音 /siːz/ 與 /tɪks/ 區分。"
+    },
+    {
+      "id": "c08",
+      "text": "Because medical knowledge was limited, desperate families often turned to spiritual faith for comfort.",
+      "zh": "由於當時醫療知識有限，絕望的家庭常轉向心靈信仰尋求慰藉。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c08.mp3",
+      "tokens": [
+        "Because medical ",
+        {
+          "blank": "knowledge"
+        },
+        " was ",
+        {
+          "blank": "limited"
+        },
+        ", ",
+        {
+          "blank": "desperate"
+        },
+        " families often turned to ",
+        {
+          "blank": "spiritual"
+        },
+        " faith for ",
+        {
+          "blank": "comfort"
+        },
+        "."
+      ],
+      "choices": [
+        "imitated",
+        "college",
+        "comfort",
+        "conflict",
+        "knowledge",
+        "separate",
+        "spiritual",
+        "limited",
+        "desperate"
+      ],
+      "phraseNote": "turn to ... for comfort（轉向……尋求慰藉）；spiritual faith 指「心靈／宗教信仰」。",
+      "tip": "desperate（絕望的）與 separate（分開的）聽起來很像，注意開頭的 d 音。"
+    },
+    {
+      "id": "c09",
+      "text": "Early doctors mistakenly believed that infectious illnesses stemmed from bad air rather than invisible germs.",
+      "zh": "早期的醫生誤以為傳染病源自污濁的空氣，而非肉眼看不見的病菌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c09.mp3",
+      "tokens": [
+        "Early doctors ",
+        {
+          "blank": "mistakenly"
+        },
+        " believed that ",
+        {
+          "blank": "infectious"
+        },
+        " illnesses ",
+        {
+          "blank": "stemmed"
+        },
+        " from bad air rather than ",
+        {
+          "blank": "invisible"
+        },
+        " ",
+        {
+          "blank": "germs"
+        },
+        "."
+      ],
+      "choices": [
+        "stemmed",
+        "terms",
+        "germs",
+        "invisible",
+        "mistakenly",
+        "stepped",
+        "infectious",
+        "mysteriously",
+        "effective"
+      ],
+      "phraseNote": "stem from（源自於……）用來說明病因來源，是閱讀與聽力都極常見的因果片語。",
+      "tip": "stemmed 的尾音 -d 與 from 連讀時會略為輕讀，搭配語意「源自壞空氣」即可鎖定。"
+    },
+    {
+      "id": "c10",
+      "text": "To combat emerging viruses effectively, global organizations must share laboratory findings without unnecessary delay.",
+      "zh": "為了有效對抗新興病毒，全球機構必須毫無不必要延誤地共享實驗室發現。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c10.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "combat"
+        },
+        " ",
+        {
+          "blank": "emerging"
+        },
+        " viruses effectively, global ",
+        {
+          "blank": "organizations"
+        },
+        " must share laboratory ",
+        {
+          "blank": "findings"
+        },
+        " without unnecessary ",
+        {
+          "blank": "delay"
+        },
+        "."
+      ],
+      "choices": [
+        "relay",
+        "findings",
+        "organizations",
+        "delay",
+        "operations",
+        "emerging",
+        "emergency",
+        "compare",
+        "combat"
+      ],
+      "phraseNote": "combat（對抗、防治）作動詞時重音可放第一或第二音節，常搭配 disease 或 virus。",
+      "tip": "emerging（新興的）與 emergency（緊急事件）發音相近，聽字尾是 -ing 還是 -cy。"
+    },
+    {
+      "id": "c11",
+      "text": "Even when trade routes collapsed, surviving communities gradually retained hope and rebuilt their neighborhoods.",
+      "zh": "即使在貿易路線崩潰之際，倖存的社區仍逐漸保有希望並重建家園。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c11.mp3",
+      "tokens": [
+        "Even when ",
+        {
+          "blank": "trade"
+        },
+        " routes ",
+        {
+          "blank": "collapsed"
+        },
+        ", ",
+        {
+          "blank": "surviving"
+        },
+        " communities gradually ",
+        {
+          "blank": "retained"
+        },
+        " hope and ",
+        {
+          "blank": "rebuilt"
+        },
+        " their neighborhoods."
+      ],
+      "choices": [
+        "train",
+        "rebuilt",
+        "retained",
+        "surviving",
+        "remained",
+        "surprising",
+        "collapsed",
+        "clapped",
+        "trade"
+      ],
+      "phraseNote": "retain（保留、維持）常與 remain（保持、仍然是）混淆，retain 後接名詞受詞 hope。",
+      "tip": "retained 和 remained 只差中間子音 /t/ 與 /m/，聽動詞後是否直接接名詞受詞可輔助判斷。"
+    },
+    {
+      "id": "c12",
+      "text": "Good indoor ventilation slows airborne transmission and protects vulnerable students inside crowded lecture halls.",
+      "zh": "良好的室內通風能減緩空氣傳播，並在擁擠的階梯教室中保護脆弱的學生。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c12.mp3",
+      "tokens": [
+        "Good ",
+        {
+          "blank": "indoor"
+        },
+        " ventilation ",
+        {
+          "blank": "slows"
+        },
+        " airborne ",
+        {
+          "blank": "transmission"
+        },
+        " and protects ",
+        {
+          "blank": "vulnerable"
+        },
+        " students inside ",
+        {
+          "blank": "crowded"
+        },
+        " lecture halls."
+      ],
+      "choices": [
+        "transmission",
+        "permission",
+        "outdoor",
+        "valuable",
+        "crowded",
+        "slows",
+        "vulnerable",
+        "indoor",
+        "shows"
+      ],
+      "phraseNote": "airborne transmission（空氣傳播）與 vulnerable（脆弱的、易受影響的）都是高二公衛關鍵字。",
+      "tip": "transmission（傳播）與 permission（許可）尾音相同，注意前半部的 trans-。"
+    },
+    {
+      "id": "c13",
+      "text": "Since she felt feverish after lab class, Emily went home early to avoid infecting classmates.",
+      "zh": "由於實驗課後覺得發燒，艾蜜莉提早回家以避免傳染給同學。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c13.mp3",
+      "tokens": [
+        "Since she felt ",
+        {
+          "blank": "feverish"
+        },
+        " after ",
+        {
+          "blank": "lab"
+        },
+        " class, Emily went home ",
+        {
+          "blank": "early"
+        },
+        " to ",
+        {
+          "blank": "avoid"
+        },
+        " ",
+        {
+          "blank": "infecting"
+        },
+        " classmates."
+      ],
+      "choices": [
+        "early",
+        "infecting",
+        "feverish",
+        "lap",
+        "furious",
+        "affecting",
+        "avoid",
+        "lab",
+        "nearly"
+      ],
+      "phraseNote": "avoid + V-ing（避免做……）；infect（感染）務必與 affect（影響）區分清楚。",
+      "tip": "feverish（發燒的）和 furious（憤怒的）容易聽錯，注意 /v/ 摩擦音與三音節節奏。"
+    },
+    {
+      "id": "c14",
+      "text": "By studying historical patterns of disease, scientists can respond faster before another crisis spreads.",
+      "zh": "透過研究疾病的歷史規律，科學家能在另一場危機擴散前更快應對。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c14.mp3",
+      "tokens": [
+        "By ",
+        {
+          "blank": "studying"
+        },
+        " ",
+        {
+          "blank": "historical"
+        },
+        " ",
+        {
+          "blank": "patterns"
+        },
+        " of disease, scientists can ",
+        {
+          "blank": "respond"
+        },
+        " faster before another crisis ",
+        {
+          "blank": "spreads"
+        },
+        "."
+      ],
+      "choices": [
+        "partners",
+        "spreads",
+        "respond",
+        "historical",
+        "staying",
+        "patterns",
+        "studying",
+        "respect",
+        "hysterical"
+      ],
+      "phraseNote": "historical patterns（歷史規律）；respond（應對）為不及物動詞，常與 to 連用。",
+      "tip": "patterns（模式）和 partners（夥伴）只差一個 r 音，高二聽力很常拿來當干擾項。"
+    },
+    {
+      "id": "c15",
+      "text": "Public health agencies keep track of weekly infection rates to detect sudden seasonal spikes.",
+      "zh": "公衛機構會持續追蹤每週感染率，以偵測突然出現的季節性高峰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c15.mp3",
+      "tokens": [
+        "Public health ",
+        {
+          "blank": "agencies"
+        },
+        " keep ",
+        {
+          "blank": "track"
+        },
+        " of weekly ",
+        {
+          "blank": "infection"
+        },
+        " rates to ",
+        {
+          "blank": "detect"
+        },
+        " sudden seasonal ",
+        {
+          "blank": "spikes"
+        },
+        "."
+      ],
+      "choices": [
+        "infection",
+        "trick",
+        "agencies",
+        "track",
+        "detect",
+        "affection",
+        "emergencies",
+        "spikes",
+        "strikes"
+      ],
+      "phraseNote": "keep track of（追蹤、掌握……動態）；detect（偵測、發現）常搭配異常變化。",
+      "tip": "infection（感染）與 affection（喜愛）僅差首音，搭配 rates（比率）語意最吻合。"
+    },
+    {
+      "id": "c16",
+      "text": "After recovering from the severe flu, Jason stayed after school to catch up on chemistry.",
+      "zh": "從嚴重流感康復後，傑森放學後留下來補上化學課的進度。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c16.mp3",
+      "tokens": [
+        "After ",
+        {
+          "blank": "recovering"
+        },
+        " from the ",
+        {
+          "blank": "severe"
+        },
+        " flu, Jason ",
+        {
+          "blank": "stayed"
+        },
+        " after school to ",
+        {
+          "blank": "catch"
+        },
+        " up on ",
+        {
+          "blank": "chemistry"
+        },
+        "."
+      ],
+      "choices": [
+        "several",
+        "chemistry",
+        "recovering",
+        "stated",
+        "match",
+        "covering",
+        "catch",
+        "stayed",
+        "severe"
+      ],
+      "phraseNote": "catch up on（補上落後的進度或了解最新近況）是口語與校園對話超高頻片語。",
+      "tip": "catch up on 三個字連讀極快，聽起來像 /kæʧʌpɑn/，要把整組片語當成單一語塊記。"
+    },
+    {
+      "id": "c17",
+      "text": "Adequate rest and balanced nutrition help the human body fight off common winter infections.",
+      "zh": "充足的休息與均衡營養能幫助人體擊退常見的冬季感染。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c17.mp3",
+      "tokens": [
+        {
+          "blank": "Adequate"
+        },
+        " rest and ",
+        {
+          "blank": "balanced"
+        },
+        " ",
+        {
+          "blank": "nutrition"
+        },
+        " help the human body ",
+        {
+          "blank": "fight"
+        },
+        " off common winter ",
+        {
+          "blank": "infections"
+        },
+        "."
+      ],
+      "choices": [
+        "infections",
+        "nutrition",
+        "fright",
+        "fight",
+        "balanced",
+        "banned",
+        "tradition",
+        "Accurate",
+        "Adequate"
+      ],
+      "phraseNote": "fight off（擊退、抵抗病菌）為可分片語動詞；adequate（充足的）與 accurate（精確的）常混淆。",
+      "tip": "fight off 連音時 t 會變成閃音，聽起來接近 /faɪɾɔf/，注意不要聽成 fright。"
+    },
+    {
+      "id": "c18",
+      "text": "In the face of widespread confusion, clear scientific evidence gradually restored public confidence.",
+      "zh": "面對普遍的混亂，清楚的科學證據逐漸恢復了大眾的信心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c18.mp3",
+      "tokens": [
+        "In the ",
+        {
+          "blank": "face"
+        },
+        " of ",
+        {
+          "blank": "widespread"
+        },
+        " ",
+        {
+          "blank": "confusion"
+        },
+        ", clear scientific ",
+        {
+          "blank": "evidence"
+        },
+        " gradually restored public ",
+        {
+          "blank": "confidence"
+        },
+        "."
+      ],
+      "choices": [
+        "evidence",
+        "confidence",
+        "confusion",
+        "conference",
+        "whispered",
+        "widespread",
+        "conclusion",
+        "face",
+        "phase"
+      ],
+      "phraseNote": "in the face of（面對危機或困境）；restore confidence（恢復信心）是新聞與演說常用語。",
+      "tip": "confusion（混亂）與 conclusion（結論）只差中間音節，confidence 也常和 conference 混淆。"
+    },
+    {
+      "id": "c19",
+      "text": "Decades of international cooperation finally wiped out smallpox and saved millions of human lives.",
+      "zh": "數十年的國際合作終於徹底消滅了天花，拯救了數百萬條人命。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Decades"
+        },
+        " of ",
+        {
+          "blank": "international"
+        },
+        " cooperation finally ",
+        {
+          "blank": "wiped"
+        },
+        " out ",
+        {
+          "blank": "smallpox"
+        },
+        " and saved ",
+        {
+          "blank": "millions"
+        },
+        " of human lives."
+      ],
+      "choices": [
+        "international",
+        "billions",
+        "wrapped",
+        "wiped",
+        "Decades",
+        "smallpox",
+        "internal",
+        "Declines",
+        "millions"
+      ],
+      "phraseNote": "wipe out（徹底消滅、根除）；international（國際的）與 internal（內部的）字形發音相近。",
+      "tip": "wiped out 連讀時 d 音輕化，會像 /waɪptaʊt/，務必跟 wrapped（包裹）區分。"
+    },
+    {
+      "id": "c20",
+      "text": "Learning from the past empowers modern humanity to bring future outbreaks under control swiftly.",
+      "zh": "以史為鑑能賦予現代人類力量，迅速將未來的疫情爆發控制住。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Learning"
+        },
+        " from the past ",
+        {
+          "blank": "empowers"
+        },
+        " modern ",
+        {
+          "blank": "humanity"
+        },
+        " to bring future ",
+        {
+          "blank": "outbreaks"
+        },
+        " under control ",
+        {
+          "blank": "swiftly"
+        },
+        "."
+      ],
+      "choices": [
+        "humidity",
+        "softly",
+        "employs",
+        "empowers",
+        "swiftly",
+        "humanity",
+        "Learning",
+        "outbreaks",
+        "Leaning"
+      ],
+      "phraseNote": "empower sb. to V（賦予……能力去做某事）；bring ... under control（將……控制住）。",
+      "tip": "humanity（人類）與 humidity（濕度）母音順序相似，靠前後的 modern 與 outbreaks 鎖定語意。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "peculiar / sinister",
+      "sentence": "Although those beak-shaped masks looked sinister to villagers, medieval doctors actually wore them hoping the dried herbs inside would filter out poisonous air.",
+      "sentenceZh": "雖然那些鳥喙形狀的面具在村民眼中顯得陰森不祥，但中世紀醫生實際上戴著它，是希望裡面的乾燥草藥能過濾有毒空氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m01.mp3",
+      "prompt": "說話者想藉這句話釐清什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "中世紀醫生刻意打扮得陰森嚇人，好讓村民待在家中不出門"
+        },
+        {
+          "key": "B",
+          "text": "乾燥草藥確實證實能徹底隔絕鼠疫病菌，保護當時的醫護人員"
+        },
+        {
+          "key": "C",
+          "text": "鳥喙面具雖外表嚇人，但原本的設計用意其實是出於防護考量"
+        },
+        {
+          "key": "D",
+          "text": "中世紀村民對鳥喙面具感到安心，認為那是醫療權威的象徵"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Although 帶出外觀（陰森）與真實目的（過濾毒氣）的強烈對比，因此說話者在幫面具的功能做澄清。",
+      "phraseNote": "filter out（過濾掉）；actually 常引導出與大眾直覺相反的真實情況。",
+      "tip": "聽到 Although 先預期後半句會有轉折，重點通常落在後半句的 actually。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "draw parallels between",
+      "sentence": "It's fascinating how easily historians can draw parallels between medieval rumor mills and the misinformation spreading on social media today.",
+      "sentenceZh": "歷史學家能如此輕易地在中古時期的謠言傳播與今日社群媒體的假訊息之間找到相似處，這點真令人著迷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m02.mp3",
+      "prompt": "說話者對歷史謠言與現代社群假訊息抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為兩者在疫情恐慌時的傳播模式有許多相通之處"
+        },
+        {
+          "key": "B",
+          "text": "認為現代科技已大幅減少危機期間錯誤資訊的流傳"
+        },
+        {
+          "key": "C",
+          "text": "認為歷史學家過度誇大了中世紀民眾對謠言的依賴"
+        },
+        {
+          "key": "D",
+          "text": "認為社群媒體上的假訊息比中世紀更難由專家查證"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "draw parallels between（指出兩者的相似處）加上開頭的 fascinating，表達對古今高度相似的驚嘆。",
+      "phraseNote": "draw parallels between A and B（指出兩者間的相似性）",
+      "tip": "聽到 parallels 不要誤以為是幾何平行線，在議論句中多指「雷同之處」。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "stem from",
+      "sentence": "Rather than stemming from bad air as ancient physicians assumed, the devastating plague was actually transmitted by tiny fleas living on rats.",
+      "sentenceZh": "這場毀滅性的瘟疫並非如古代醫師所假設那樣源自污濁空氣，而其實是由寄生在老鼠身上的微小跳蚤傳播的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m03.mp3",
+      "prompt": "關於這場瘟疫的真正成因，說話者明確否定了哪一項說法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "老鼠身上的微小跳蚤與疾病擴散有直接關聯"
+        },
+        {
+          "key": "B",
+          "text": "現代科學方法足以追查出數百年前的傳染途徑"
+        },
+        {
+          "key": "C",
+          "text": "港口城市的衛生條件惡化加速了疫情蔓延"
+        },
+        {
+          "key": "D",
+          "text": "古代醫師認為疾病起因於污濁空氣的推論"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Rather than stemming from bad air（並非源自壞空氣）直接否定古代的瘴氣假說，後方才點出真正媒介。",
+      "phraseNote": "rather than（而不是）；stem from（源自於……）",
+      "tip": "注意句首的 Rather than，它後面緊接的內容正是說話者要排除或否定的選項。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "take drastic measures",
+      "sentence": "Wait until hospital wards are overflowing, and even the most drastic measures won't stop the outbreak from overwhelming the city.",
+      "sentenceZh": "如果等到醫院病房人滿為患才行動，就算採取再嚴厲的措施也無法阻止疫情壓垮這座城市。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m04.mp3",
+      "prompt": "說話者這番話最想強調的重點是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要措施夠嚴厲，無論何時啟動都能迅速扭轉疫情"
+        },
+        {
+          "key": "B",
+          "text": "防疫行動必須及早展開，拖延過久將難以挽回局面"
+        },
+        {
+          "key": "C",
+          "text": "城市應該優先擴建更多病房，而非限制市民的活動"
+        },
+        {
+          "key": "D",
+          "text": "現代城市的醫療量能已經足以應付任何突發傳染病"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "這句屬於「條件警告」語氣（Wait until..., and...），強調若太晚行動，連最嚴厲的手段都會失效。",
+      "phraseNote": "take drastic measures（採取嚴厲措施）；overwhelm（壓垮、使不堪負荷）",
+      "tip": "英文口語常用「祈使句 + and + 結果」表達「如果……就會……」，不要把它當成建議。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "terrify / confuse",
+      "sentence": "Sensational headlines may attract quick clicks, yet they tend to terrify ordinary families and create unnecessary confusion.",
+      "sentenceZh": "聳動的標題或許能快速吸引點閱，但它們往往會嚇壞一般家庭並製造不必要的混亂。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m05.mp3",
+      "prompt": "說話者對媒體在疫情期間使用聳動標題的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "持批評態度，認為這會引發大眾恐慌與混亂"
+        },
+        {
+          "key": "B",
+          "text": "持肯定態度，認為這能有效提高民眾的警覺心"
+        },
+        {
+          "key": "C",
+          "text": "持中立態度，認為點閱率與公眾利益一樣重要"
+        },
+        {
+          "key": "D",
+          "text": "持懷疑態度，認為一般家庭其實很少看新聞標題"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "yet 之後接負面結果 terrify（嚇壞）與 unnecessary confusion（不必要的混亂），明顯持批判立場。",
+      "phraseNote": "sensational headlines（聳動標題）；unnecessary confusion（不必要的混亂）",
+      "tip": "聽到 may ... yet ... 結構時，說話者的真實立場幾乎都在轉折詞 yet 之後。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "turn to / spiritual",
+      "sentence": "When medieval medicine offered no cure, it's completely understandable that frightened communities turned to spiritual faith and daily prayers.",
+      "sentenceZh": "當中古醫學完全無法提供解藥時，飽受驚嚇的社區轉而寄託於心靈信仰與日常祈禱，這是完全可以理解的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m06.mp3",
+      "prompt": "說話者如何看待中世紀民眾在瘟疫期間訴諸宗教信仰的行為？",
+      "options": [
+        {
+          "key": "A",
+          "text": "批評他們過度迷信，因此延誤了接受正規治療的時機"
+        },
+        {
+          "key": "B",
+          "text": "驚訝他們在缺乏糧食的情況下仍願意投入大量資源建廟"
+        },
+        {
+          "key": "C",
+          "text": "抱持同理與理解，認為在無藥可醫的絕境下這是自然反應"
+        },
+        {
+          "key": "D",
+          "text": "主張宗教儀式在當時確實比隔離措施更能減緩疫情擴散"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "completely understandable（完全可以理解）直接表露說話者的同理態度，並非批判或迷信。",
+      "phraseNote": "turn to（轉而求助於）；spiritual faith（心靈／宗教信仰）",
+      "tip": "抓到關鍵評價形容詞 understandable，就能迅速判斷說話者是同情理解而非責怪。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "retain",
+      "sentence": "Even though those hospital ledgers are six centuries old, they still retain priceless clues about how early outbreaks moved from town to town.",
+      "sentenceZh": "儘管那些醫院帳冊已有六百年歷史，它們仍保留著關於早期疫情如何在城鎮間移動的無價線索。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m07.mp3",
+      "prompt": "說話者認為這些古老醫院紀錄的價值何在？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能證明中世紀醫院的行政效率遠勝於後來的機構"
+        },
+        {
+          "key": "B",
+          "text": "仍保存了有助於了解早期疾病傳播路徑的重要線索"
+        },
+        {
+          "key": "C",
+          "text": "因為年代過於久遠，字跡模糊而難以提供科學參考"
+        },
+        {
+          "key": "D",
+          "text": "主要用來展示古代印刷與裝訂技術的歷史演變過程"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "retain priceless clues（保留無價線索）正面肯定古老史料對現代流行病學研究仍有極大幫助。",
+      "phraseNote": "retain（保留、留存）；priceless（無價的、極珍貴的）",
+      "tip": "注意 priceless 的字尾 -less 不是「沒有價值」，而是「珍貴到無法用金錢衡量」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "combat / empower",
+      "sentence": "Studying past pandemics doesn't just satisfy our curiosity about history; it actively empowers modern scientists to combat future threats.",
+      "sentenceZh": "研究過去的大流行病不只是滿足我們對歷史的好奇心，它更積極地賦予現代科學家對抗未來威脅的力量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m08.mp3",
+      "prompt": "說話者想傳達研究歷史瘟疫的核心意義是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓歷史系學生在課堂上有更生動的題材可以討論"
+        },
+        {
+          "key": "B",
+          "text": "提醒大眾現代醫學仍然無法克服數百年前的舊病菌"
+        },
+        {
+          "key": "C",
+          "text": "證明過去的防疫失敗主要來自各國政府缺乏溝通"
+        },
+        {
+          "key": "D",
+          "text": "提供實際借鏡，強化現代科學應對未來疫情的能力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "not just A; it actively B 的遞進結構，重點在後半句 empowers modern scientists to combat future threats。",
+      "phraseNote": "empower sb. to V（賦予能力去做……）；combat future threats（對抗未來威脅）",
+      "tip": "聽到 doesn't just ... 要立刻等待後半句更重要的核心主張。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "catch up on",
+      "sentence": "Don't stress about missing yesterday's biology review—focus on fighting off that fever first, and I'll help you catch up on the notes next week.",
+      "sentenceZh": "別為昨天沒上到生物複習課而焦慮——先把高燒擊退最要緊，我下週會幫你補上筆記進度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m09.mp3",
+      "prompt": "從說話者的語氣可以推論出什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他埋怨對方缺課導致小組報告進度嚴重落後"
+        },
+        {
+          "key": "B",
+          "text": "他建議對方明天立刻返校，以免錯過期末考重點"
+        },
+        {
+          "key": "C",
+          "text": "他自己也沒有昨天的筆記，打算下週一起向老師借"
+        },
+        {
+          "key": "D",
+          "text": "他優先關心對方的健康，並主動提議之後協助補課"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Don't stress... focus on fighting off that fever first 與 I'll help you catch up on... 展現體貼與實際支持。",
+      "phraseNote": "fight off（擊退病魔）；catch up on（補上進度）",
+      "tip": "破折號後的祈使句 focus on ... first 點出說話者認為最優先的事情是康復。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "collapse",
+      "sentence": "The sudden closure of major ports didn't merely slow trade; it nearly caused entire regional economies to collapse within months.",
+      "sentenceZh": "主要港口的突然關閉不只是讓貿易趨緩，更在短短幾個月內差點讓整個區域經濟崩潰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m10.mp3",
+      "prompt": "說話者如何形容關閉港口對當時經濟的影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "衝擊極為劇烈，幾乎導致區域經濟全面瓦解"
+        },
+        {
+          "key": "B",
+          "text": "影響相當有限，多數商人很快找到替代陸路"
+        },
+        {
+          "key": "C",
+          "text": "只對少數奢侈品交易造成短暫的價格波動"
+        },
+        {
+          "key": "D",
+          "text": "在數年後才慢慢浮現，初期並未引起大眾注意"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "didn't merely slow... it nearly caused ... to collapse 用程度升級強調經濟衝擊遠比「放緩」嚴重得多。",
+      "phraseNote": "didn't merely A; it B（不只是 A，甚至 B）；collapse（崩潰、瓦解）",
+      "tip": "聽到 merely（僅僅）搭配否定詞，表示後半句才是真正嚴重的後果。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "fatal / infectious",
+      "sentence": "While most seasonal colds are mild, failing to isolate a highly infectious patient in a crowded ward can have fatal consequences for elderly residents.",
+      "sentenceZh": "雖然多數季節性感冒症狀輕微，但在擁擠病房中未能隔離高傳染性病患，可能對年長住民造成致命後果。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m11.mp3",
+      "prompt": "說話者藉這句話提出什麼警告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "所有季節性感冒都會對年輕人造成同樣致命的威脅"
+        },
+        {
+          "key": "B",
+          "text": "只要定期開窗通風，病房就不必另外設立隔離空間"
+        },
+        {
+          "key": "C",
+          "text": "在人多的照護環境裡輕忽隔離，可能危及長輩的生命"
+        },
+        {
+          "key": "D",
+          "text": "年長住民應該完全避免進入醫院接受任何常規檢查"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "While 帶出對比：一般感冒雖輕微，但在擁擠病房不隔離高傳染病患對長者極度危險（fatal consequences）。",
+      "phraseNote": "fatal consequences（致命後果）；highly infectious（具高度傳染性）",
+      "tip": "句首的 While 在此表「雖然」，而非「當……時候」，用來凸顯後半句的風險。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "pass on to",
+      "sentence": "Even if your own symptoms feel barely noticeable, going to practice without a mask could still pass the infection on to your teammates.",
+      "sentenceZh": "即使你自己的症狀輕微到幾乎感覺不到，不戴口罩就去練習仍可能把感染傳給隊友。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m12.mp3",
+      "prompt": "說話者最可能希望聽者怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要自己覺得精神還不錯，就可以照常參加團體練習"
+        },
+        {
+          "key": "B",
+          "text": "考量他人風險，即使症狀輕微也該戴口罩或暫停練習"
+        },
+        {
+          "key": "C",
+          "text": "在隊友出現明顯發燒之前，不必過度擔心彼此傳染"
+        },
+        {
+          "key": "D",
+          "text": "先進行劇烈運動流汗，藉此加速排出體內的病毒"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even if（即使）點出輕症仍有傳染力，勸對方別抱僥倖心態而傳染隊友。",
+      "phraseNote": "pass ... on to（將……傳遞／傳染給）；barely noticeable（幾乎察覺不到）",
+      "tip": "聽到 barely noticeable（幾乎沒感覺）時，要留心這正是說話者反駁「輕症無妨」的讓步前提。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "wipe out",
+      "sentence": "Thanks to decades of coordinated vaccination drives, humanity managed to wipe out smallpox—a historic triumph few people once thought possible.",
+      "sentenceZh": "多虧數十年來協調一致的疫苗接種行動，人類成功徹底消滅了天花——這是過去鮮少有人相信能實現的歷史性勝利。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m13.mp3",
+      "prompt": "關於人類消滅天花的歷程，下列哪項最符合說話者的看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這是單一國家獨立研發藥物後在短期內達成的奇蹟"
+        },
+        {
+          "key": "B",
+          "text": "這是經過長期合作才完成的重大成就，起初備受懷疑"
+        },
+        {
+          "key": "C",
+          "text": "儘管投入數十年努力，天花目前仍在全球各地反覆流行"
+        },
+        {
+          "key": "D",
+          "text": "多數民眾一開始就深信天花能在幾年內完全絕跡"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Thanks to decades of coordinated... 強調長期國際合作；few people once thought possible 指出起初多數人並不看好。",
+      "phraseNote": "wipe out（徹底消滅）；a historic triumph（歷史性的勝利）",
+      "tip": "注意 few 帶有否定含意（幾乎沒有人），與 a few（有一些人）意思截然不同。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "keep track of / pattern",
+      "sentence": "Without reliable data to keep track of daily cases, public health experts would be practically blind to emerging outbreak patterns.",
+      "sentenceZh": "若沒有可靠的數據來追蹤每日病例，公衛專家對新出現的疫情擴散規律幾乎會束手無策。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m14.mp3",
+      "prompt": "說話者想強調哪一項要素對防疫至關重要？",
+      "options": [
+        {
+          "key": "A",
+          "text": "專家憑藉過去的直覺就能準確預測下一波疫情"
+        },
+        {
+          "key": "B",
+          "text": "每日病例數字過度公開反而容易干擾專家的判斷"
+        },
+        {
+          "key": "C",
+          "text": "只有在疫情結束後才需要彙整各地的統計資料"
+        },
+        {
+          "key": "D",
+          "text": "即時且可信賴的疫情追蹤數據是判讀趨勢的關鍵"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Without A, B would be blind（沒有 A，B 就會看不清），用假設語氣反襯「可靠數據」不可或缺。",
+      "phraseNote": "keep track of（追蹤掌握）；practically blind to（對……幾乎一無所知）",
+      "tip": "這類 Without ..., ... would ... 的反面假設句，常把說話者最重視的條件藏在句首。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "in the face of / faith",
+      "sentence": "What keeps a society resilient in the face of a prolonged crisis isn't blind optimism, but transparent leadership that earns public faith.",
+      "sentenceZh": "讓社會在長期危機面前保持韌性的，並不是盲目樂觀，而是能贏得公眾信任的透明領導。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m15.mp3",
+      "prompt": "說話者認為面對長期危機時，社會最需要什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "資訊透明、能讓民眾產生信任感的領導作為"
+        },
+        {
+          "key": "B",
+          "text": "一味強調正面消息，好讓民眾保持高度樂觀"
+        },
+        {
+          "key": "C",
+          "text": "刻意隱瞞不利數據，避免引發社會過度焦慮"
+        },
+        {
+          "key": "D",
+          "text": "把危機管理全權交由民間團體自行協調處理"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "isn't A, but B（不是 A，而是 B）明確排除「盲目樂觀」，指出「透明且贏得信任的領導」才是核心。",
+      "phraseNote": "in the face of（面對……）；earn public faith（贏得公眾信任）",
+      "tip": "聽到 isn't ... but ... 結構時，答案幾乎百分之百對應 but 後面的內容。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "transmission",
+      "sentence": "People often blame cold weather itself for winter flu, whereas higher transmission mainly happens because we spend more hours indoors together.",
+      "sentenceZh": "人們常把冬季流感歸咎於寒冷天氣本身，然而更高的傳播率主要是因為我們花更多時間一起待在室內。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m16.mp3",
+      "prompt": "說話者如何解釋冬季流感傳播率上升的主因？",
+      "options": [
+        {
+          "key": "A",
+          "text": "低溫會直接讓空氣中產生全新的致命流感病毒"
+        },
+        {
+          "key": "B",
+          "text": "人們冬天較少運動，導致所有藥物都失去原本療效"
+        },
+        {
+          "key": "C",
+          "text": "人群在冬季更常長時間聚集在室內，增加了傳染機會"
+        },
+        {
+          "key": "D",
+          "text": "冬季空氣過於乾燥，使口罩完全無法阻隔飛沫傳播"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "whereas（然而）對比常見迷思（怪罪天冷）與真正主因（長時間共處室內）。",
+      "phraseNote": "blame A for B（把 B 歸咎於 A）；whereas（然而，表強烈對比）",
+      "tip": "高二聽力很常考 whereas 帶出的迷思澄清，前面是「大家常誤以為」，後面才是「真相」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "phenomenon",
+      "sentence": "Panic buying during an outbreak isn't a uniquely modern phenomenon; archives show medieval townspeople hoarded grain and spices too.",
+      "sentenceZh": "疫情期間的搶購潮並非現代獨有的現象；檔案顯示中世紀的城鎮居民也曾囤積穀物與香料。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m17.mp3",
+      "prompt": "說話者引用中世紀檔案是為了證明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "面對危機時囤積物資是古今人類共通的反應"
+        },
+        {
+          "key": "B",
+          "text": "現代人的搶購行為比中世紀居民更加理性有秩序"
+        },
+        {
+          "key": "C",
+          "text": "中世紀城鎮從未出現過糧食或日常物資短缺問題"
+        },
+        {
+          "key": "D",
+          "text": "香料在中古時期被證實能有效預防各種傳染病"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "isn't a uniquely modern phenomenon（不是現代獨有的現象），接著以中古囤積穀物香料佐證古今皆然。",
+      "phraseNote": "uniquely modern（現代獨有的）；hoard（囤積）",
+      "tip": "注意否定詞 isn't 加上 uniquely（獨特地），意思是「其實過去也發生過」。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "bring under control",
+      "sentence": "Getting the outbreak under control took far more than new vaccines—it also required clear public guidelines and tireless work from community nurses.",
+      "sentenceZh": "要將這波疫情控制住，遠不只是靠新疫苗而已——它還需要清楚的公眾指引與社區護理師不辭辛勞的付出。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m18.mp3",
+      "prompt": "關於成功控制疫情的關鍵，說話者的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要研發出新疫苗，其他防疫配套措施就可以立即取消"
+        },
+        {
+          "key": "B",
+          "text": "社區護理師的人力遠比疫苗研發更能決定疫情走向"
+        },
+        {
+          "key": "C",
+          "text": "除了疫苗之外，明確政策指引與基層醫護的努力缺一不可"
+        },
+        {
+          "key": "D",
+          "text": "公眾指引往往過於繁瑣，反而拖慢了整體防疫的效率"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "took far more than A—it also required B and C 強調多方配合，反對單一因素決定論。",
+      "phraseNote": "bring/get ... under control（將……控制住）；far more than（遠不只是……）",
+      "tip": "聽到 far more than 時，要立刻注意後頭補充的其他必要條件。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "respond",
+      "sentence": "Compared with centuries ago, today's global networks can identify a new pathogen and respond in days instead of remaining helpless for years.",
+      "sentenceZh": "與數百年前相比，今日的全球網絡能在幾天內辨識新病原體並做出應對，而不是束手無策好幾年。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/m19.mp3",
+      "prompt": "說話者在比較古今防疫能力時流露出什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "悲觀，認為全球化只會讓病毒比過去更快毀滅城市"
+        },
+        {
+          "key": "B",
+          "text": "懷舊，認為古代社區在面對未知疾病時更有凝聚力"
+        },
+        {
+          "key": "C",
+          "text": "保留，認為現代科技雖進步但辨識速度仍需數年時間"
+        },
+        {
+          "key": "D",
+          "text": "肯定，認為現代全球合作大幅縮短了識別與應變時間"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Compared with centuries ago... in days instead of ... for years 以懸殊時間差正面肯定現代公衛進展。",
+      "phraseNote": "respond in days（在幾天內應對）；remain helpless（束手無策）",
+      "tip": "留意時間對比 in days（幾天內）vs. for years（好幾年），這是說話者肯定進步的明確線索。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "learn from the past",
+      "sentence": "If we ignore the painful lessons of earlier pandemics once daily life returns to normal, we'll be caught off guard all over again.",
+      "sentenceZh": "一旦日常生活恢復正常，我們就忘了過往大流行病的慘痛教訓，那麼下一次我們又會措手不及。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/m20.mp3",
+      "prompt": "說話者在這句話中表達了什麼憂慮？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心日常生活永遠無法真正恢復到疫情前的步調"
+        },
+        {
+          "key": "B",
+          "text": "擔心人們在恢復平靜後淡忘歷史教訓而再度失去戒心"
+        },
+        {
+          "key": "C",
+          "text": "擔心過度回憶過去的慘痛經驗會阻礙新醫療技術發展"
+        },
+        {
+          "key": "D",
+          "text": "擔心未來的傳染病與過去完全相同，卻找不到舊紀錄"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "If we ignore ... once daily life returns to normal, we'll be caught off guard 警告「安逸忘危」的風險。",
+      "phraseNote": "caught off guard（措手不及）；all over again（重新再來一次）",
+      "tip": "caught off guard 是高二常考慣用語，意思是「毫無防備、措手不及」。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you finish reading the article on how medieval towns handled severe outbreaks?",
+      "stemZh": "你看完那篇講中世紀城鎮如何應對嚴重疫情的文章了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I broke out my lunch box before noon.",
+          "zh": "對啊，我中午前就拿出便當盒了。",
+          "audio": "sail-listening/audio/G2-L01/r01_a.mp3",
+          "trap": "同字陷阱：把 outbreak（疫情爆發）誤聽或聯想到 break out。"
+        },
+        {
+          "key": "B",
+          "text": "Almost—I was amazed by how early they started quarantining ships.",
+          "zh": "快看完了——我很驚訝他們那麼早就開始檢疫船隻了。",
+          "audio": "sail-listening/audio/G2-L01/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the weather forecast says the storm will sweep south.",
+          "zh": "沒有，氣象預報說暴風會往南席捲。",
+          "audio": "sail-listening/audio/G2-L01/r01_c.mp3",
+          "trap": "文意離題：只抓到主題詞的日常聯想，未回應文章內容。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can return that history textbook next Monday.",
+          "zh": "沒問題，你下週一再還那本歷史課本就好。",
+          "audio": "sail-listening/audio/G2-L01/r01_d.mp3",
+          "trap": "答非所問：對方問有沒有讀完文章，不是問歸還課本時間。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "finish reading the article on medieval outbreaks ↔ Almost—amazed by how early they started quarantining ships",
+      "explanation": "問句詢問是否讀完關於中世紀防疫的文章，(B) 回答「快看完了」並順勢分享閱讀心得，最自然貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "You look a little feverish today—shouldn't you check in with the school nurse?",
+      "stemZh": "你今天看起來有點發燒——要不要去保健室給護理師量一下？",
+      "stemAudio": "sail-listening/audio/G2-L01/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thanks, I'm actually furious about the schedule change.",
+          "zh": "謝了，我其實是對行程更改感到很生氣。",
+          "audio": "sail-listening/audio/G2-L01/r02_a.mp3",
+          "trap": "音近陷阱：把 feverish（發燒的）聽成 furious（憤怒的）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I already handed in my biology report this morning.",
+          "zh": "對啊，我今天早上已經交出生物報告了。",
+          "audio": "sail-listening/audio/G2-L01/r02_b.mp3",
+          "trap": "答非所問：沒回應健康狀況與去保健室的建議。"
+        },
+        {
+          "key": "C",
+          "text": "No, I don't think the library opens until eight thirty.",
+          "zh": "不，我覺得圖書館要八點半才開門。",
+          "audio": "sail-listening/audio/G2-L01/r02_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Maybe you're right; my forehead does feel warmer than usual.",
+          "zh": "你說得對；我額頭摸起來確實比平常燙。",
+          "audio": "sail-listening/audio/G2-L01/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "look a little feverish ↔ my forehead does feel warmer than usual",
+      "explanation": "對方關心你看起來有點發燒（feverish）並建議找護理師，(D) 認同建議並補充「額頭確實比較燙」最合邏輯。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why did plague doctors wear those peculiar masks with long curved beaks?",
+      "stemZh": "瘟疫醫生為什麼要戴那些有著長長彎曲鳥喙的奇特面具？",
+      "stemAudio": "sail-listening/audio/G2-L01/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They stuffed dried herbs inside, believing sweet scents blocked disease.",
+          "zh": "他們在裡面塞滿乾燥草藥，相信香氣能阻擋疾病。",
+          "audio": "sail-listening/audio/G2-L01/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because those masks became super popular at winter festivals.",
+          "zh": "因為那些面具在冬季慶典變得超級受歡迎。",
+          "audio": "sail-listening/audio/G2-L01/r03_b.mp3",
+          "trap": "音近陷阱：把 peculiar（奇特的）誤聽成 popular（受歡迎的）！"
+        },
+        {
+          "key": "C",
+          "text": "They actually preferred sitting near the back of the lecture hall.",
+          "zh": "他們其實比較喜歡坐在階梯教室後排。",
+          "audio": "sail-listening/audio/G2-L01/r03_c.mp3",
+          "trap": "音近陷阱：把 beaks（鳥喙）誤聽成 back（後方）。"
+        },
+        {
+          "key": "D",
+          "text": "Only a few historians visited the museum before it closed.",
+          "zh": "只有少數歷史學家在博物館閉館前來參觀過。",
+          "audio": "sail-listening/audio/G2-L01/r03_d.mp3",
+          "trap": "答非所問：沒解釋戴面具的原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why wear peculiar masks with beaks ↔ stuffed dried herbs inside, believing sweet scents blocked disease",
+      "explanation": "問句詢問鳥喙面具的用途，(A) 直接說明當時醫生在裡面塞草藥以阻隔毒氣的歷史原因，最符合題意。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How are you going to catch up on chemistry after missing three days with the flu?",
+      "stemZh": "你得流感缺課三天，打算怎麼補上化學課的進度？",
+      "stemAudio": "sail-listening/audio/G2-L01/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm glad the school bus managed to catch the green light.",
+          "zh": "我很高興校車順利趕上綠燈。",
+          "audio": "sail-listening/audio/G2-L01/r04_a.mp3",
+          "trap": "同字陷阱：看到 catch 就聯想到趕車或趕綠燈，忽略 catch up on。"
+        },
+        {
+          "key": "B",
+          "text": "Actually, I haven't caught a cold since last winter.",
+          "zh": "其實我從去年冬天就沒感冒過了。",
+          "audio": "sail-listening/audio/G2-L01/r04_b.mp3",
+          "trap": "邏輯矛盾：題幹已說明剛得流感缺課三天。"
+        },
+        {
+          "key": "C",
+          "text": "Ben lent me his lab notes, and I'll review them after class.",
+          "zh": "班借了我實驗筆記，我下課後會複習。",
+          "audio": "sail-listening/audio/G2-L01/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No thanks, I already ordered lunch from the cafeteria.",
+          "zh": "不用了謝謝，我已經在餐廳訂好午餐了。",
+          "audio": "sail-listening/audio/G2-L01/r04_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "catch up on chemistry ↔ lent me his lab notes, and I'll review them",
+      "explanation": "catch up on 指「補上落後進度」，(C) 提出借筆記並課後複習的具體作法，完全切中問題。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "What parallels did the professor draw between fourteenth-century plagues and modern pandemics?",
+      "stemZh": "教授在十四世紀瘟疫與現代大流行病之間指出了哪些相似之處？",
+      "stemAudio": "sail-listening/audio/G2-L01/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She asked us to draw two parallel lines on graph paper.",
+          "zh": "她要我們在方格紙上畫兩條平行線。",
+          "audio": "sail-listening/audio/G2-L01/r05_a.mp3",
+          "trap": "同字陷阱：把 draw parallels（指出相似處）誤解成字面的畫平行線！"
+        },
+        {
+          "key": "B",
+          "text": "No, the history lecture was moved to Thursday afternoon.",
+          "zh": "沒有，歷史課改到星期四下午了。",
+          "audio": "sail-listening/audio/G2-L01/r05_b.mp3",
+          "trap": "答非所問：題幹是 What 疑問句，卻用 No 回答時間改期。"
+        },
+        {
+          "key": "C",
+          "text": "She said modern planes are much faster than medieval ships.",
+          "zh": "她說現代飛機比中世紀船隻快多了。",
+          "audio": "sail-listening/audio/G2-L01/r05_c.mp3",
+          "trap": "邏輯偏差：這是「差異」而非「相似處」。"
+        },
+        {
+          "key": "D",
+          "text": "She pointed out that panic buying and rumors happened in both eras.",
+          "zh": "她指出搶購潮與謠言在兩個時代都曾出現。",
+          "audio": "sail-listening/audio/G2-L01/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "parallels between two eras ↔ happened in both eras",
+      "explanation": "draw parallels between 表「指出兩者的相似點」，(D) 點出搶購與謠言在古今皆發生，精準對應。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Do you think the city's drastic measures helped bring the flu outbreak under control?",
+      "stemZh": "你覺得市府的嚴厲措施有幫助把這波流感疫情控制住嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—daily hospital visits dropped sharply within two weeks.",
+          "zh": "絕對有——每日就醫人數在兩週內大幅下降。",
+          "audio": "sail-listening/audio/G2-L01/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I measured the table before buying a new plastic cover.",
+          "zh": "對，我在買新塑膠桌墊前先量了桌子尺寸。",
+          "audio": "sail-listening/audio/G2-L01/r06_b.mp3",
+          "trap": "音近陷阱：把 drastic measures 誤聽成 plastic 與測量尺寸！"
+        },
+        {
+          "key": "C",
+          "text": "No, the city council hasn't announced the festival date yet.",
+          "zh": "還沒，市議會還沒公布慶典日期。",
+          "audio": "sail-listening/audio/G2-L01/r06_c.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "D",
+          "text": "I hope the flu shot won't be too painful this year.",
+          "zh": "我希望今年的流感疫苗不會太痛。",
+          "audio": "sail-listening/audio/G2-L01/r06_d.mp3",
+          "trap": "答非所問：未回應市府措施是否有效。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "helped bring the outbreak under control ↔ daily hospital visits dropped sharply",
+      "explanation": "問句詢問嚴厲防疫措施是否奏效，(A) 肯定回答並以「就醫人數大幅下降」佐證，最自然合理。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Isn't it amazing how tiny fleas managed to transmit such a fatal disease across Europe?",
+      "stemZh": "微小的跳蚤竟然能在全歐洲傳播如此致命的疾病，這不是很驚人嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the thief quickly fled before security arrived.",
+          "zh": "對啊，小偷在保全到達前就迅速逃跑了。",
+          "audio": "sail-listening/audio/G2-L01/r07_a.mp3",
+          "trap": "音近陷阱：把 fleas（跳蚤）誤聽成 fled（逃跑）。"
+        },
+        {
+          "key": "B",
+          "text": "Right, translating that European novel must have taken years.",
+          "zh": "沒錯，翻譯那本歐洲小說一定花了好幾年。",
+          "audio": "sail-listening/audio/G2-L01/r07_b.mp3",
+          "trap": "音近陷阱：把 transmit（傳播）聽成 translate（翻譯）！"
+        },
+        {
+          "key": "C",
+          "text": "It really is—and people back then had no idea what was causing it.",
+          "zh": "真的很驚人——而且當時的人完全不知道病因是什麼。",
+          "audio": "sail-listening/audio/G2-L01/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, our final exam only covers chapters one through four.",
+          "zh": "其實我們期末考只考第一章到第四章。",
+          "audio": "sail-listening/audio/G2-L01/r07_d.mp3",
+          "trap": "音近陷阱：把 fatal（致命的）誤聽成 final（期末的）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Isn't it amazing... ↔ It really is—and people back then had no idea",
+      "explanation": "說話者對微小跳蚤造成致命大流行感到驚訝，(C) 表示認同並自然延伸歷史背景，最符合對話邏輯。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Should we rely on those social media posts for updates on the local health crisis?",
+      "stemZh": "我們應該仰賴那些社群媒體貼文來追蹤當地衛生危機的最新消息嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, I'll reply to your text message right after dinner.",
+          "zh": "好啊，我晚餐後馬上回你簡訊。",
+          "audio": "sail-listening/audio/G2-L01/r08_a.mp3",
+          "trap": "音近陷阱：把 rely（仰賴）聽成 reply（回覆）。"
+        },
+        {
+          "key": "B",
+          "text": "I wouldn't—they're full of rumors that only cause confusion.",
+          "zh": "我才不會——那上面充滿只會製造混亂的謠言。",
+          "audio": "sail-listening/audio/G2-L01/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the local museum is hosting a free art exhibit.",
+          "zh": "對，當地博物館正在舉辦免費藝術展。",
+          "audio": "sail-listening/audio/G2-L01/r08_c.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I forgot my password and couldn't log in yesterday.",
+          "zh": "其實我昨天忘了密碼沒辦法登入。",
+          "audio": "sail-listening/audio/G2-L01/r08_d.mp3",
+          "trap": "答非所問：沒回答是否該相信貼文資訊。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "rely on social media posts ↔ I wouldn't—full of rumors that only cause confusion",
+      "explanation": "問句詢問是否該仰賴社群貼文，(B) 明確反對並指出謠言會造成混亂，是最具批判思考的正確回應。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "What's the best way to help my immune system fight off this stubborn cold?",
+      "stemZh": "要幫助免疫系統擊退這場頑固感冒，最好的方法是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L01/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Get plenty of sleep, stay hydrated, and don't skip warm meals.",
+          "zh": "多睡覺、補充水分，而且別漏掉溫熱的餐點。",
+          "audio": "sail-listening/audio/G2-L01/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "You shouldn't fight with your teammates over a practice game.",
+          "zh": "你不應該為了一場練習賽跟隊友吵架。",
+          "audio": "sail-listening/audio/G2-L01/r09_b.mp3",
+          "trap": "同字陷阱：把 fight off（擊退疾病）誤聽成 fight with（吵架）！"
+        },
+        {
+          "key": "C",
+          "text": "I heard the weather will stay cold until next Wednesday.",
+          "zh": "我聽說天氣會一路冷到下週三。",
+          "audio": "sail-listening/audio/G2-L01/r09_c.mp3",
+          "trap": "同字陷阱：把名詞 cold（感冒）誤解成天氣寒冷。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can help you carry those boxes up the stairs.",
+          "zh": "沒問題，我可以幫你把那些箱子搬上樓。",
+          "audio": "sail-listening/audio/G2-L01/r09_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "help immune system fight off cold ↔ Get plenty of sleep, stay hydrated",
+      "explanation": "fight off a cold 指「擊退感冒」，(A) 給出充足睡眠、補水與吃熱食的健康建議，完全切題。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why did so many medieval villages turn to spiritual faith during the plague?",
+      "stemZh": "為什麼這麼多中世紀村莊在瘟疫期間轉向心靈信仰？",
+      "stemAudio": "sail-listening/audio/G2-L01/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because they turned left at the crossroads near the church.",
+          "zh": "因為他們在教堂附近的十字路口左轉了。",
+          "audio": "sail-listening/audio/G2-L01/r10_a.mp3",
+          "trap": "同字陷阱：把 turn to（轉而求助於）誤解成字面的轉彎。"
+        },
+        {
+          "key": "B",
+          "text": "No, the villagers built a stronger stone bridge across the river.",
+          "zh": "不，村民在河上蓋了一座更堅固的石橋。",
+          "audio": "sail-listening/audio/G2-L01/r10_b.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "When doctors couldn't explain or cure the illness, faith offered comfort.",
+          "zh": "當醫生既無法解釋也無法治癒疾病時，信仰提供了慰藉。",
+          "audio": "sail-listening/audio/G2-L01/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Only a few farmers stayed faithful to the old harvest schedule.",
+          "zh": "只有少數農夫仍忠於舊的收成時程。",
+          "audio": "sail-listening/audio/G2-L01/r10_d.mp3",
+          "trap": "語意偏差：未回答為何在瘟疫時求助信仰。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why turn to spiritual faith ↔ When doctors couldn't cure the illness, faith offered comfort",
+      "explanation": "turn to 表「轉而求助於」，(C) 說明當時醫藥無解，因此信仰成為人們的心靈慰藉，回應最精準。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Do you know how public health agencies keep track of sudden flu spikes every winter?",
+      "stemZh": "你知道公衛機構每年冬天是怎麼追蹤突發流感高峰的嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, our school track team practices every morning at six.",
+          "zh": "知道啊，我們學校田徑隊每天早上六點練習。",
+          "audio": "sail-listening/audio/G2-L01/r11_a.mp3",
+          "trap": "同字陷阱：把 keep track of（追蹤）誤聽成學校田徑隊 track team！"
+        },
+        {
+          "key": "B",
+          "text": "They collect weekly clinic reports and watch for unusual patterns.",
+          "zh": "他們會蒐集每週診所回報，並留意異常的趨勢規律。",
+          "audio": "sail-listening/audio/G2-L01/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I don't think winter break starts until late January.",
+          "zh": "不，我覺得寒假要到一月下旬才開始。",
+          "audio": "sail-listening/audio/G2-L01/r11_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, my doctor told me to avoid spicy food for a week.",
+          "zh": "其實我醫生叫我一週內不要吃辣。",
+          "audio": "sail-listening/audio/G2-L01/r11_d.mp3",
+          "trap": "音近陷阱：把 spikes（高峰）誤聽成 spicy（辣的）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "keep track of flu spikes ↔ collect weekly clinic reports and watch for unusual patterns",
+      "explanation": "keep track of 指「持續追蹤」，(B) 具體說明透過診所週報觀察異常規律，最符合公衛常識與題意。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Wouldn't wearing a mask in a crowded clinic lower the risk of airborne transmission?",
+      "stemZh": "在擁擠的診所裡戴口罩，不是能降低空氣傳播的風險嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I forgot to ask for permission before leaving the room.",
+          "zh": "沒有，我離開教室前忘了先徵求同意。",
+          "audio": "sail-listening/audio/G2-L01/r12_a.mp3",
+          "trap": "音近陷阱：把 transmission（傳播）誤聽成 permission（許可）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the clinic is right across from the subway entrance.",
+          "zh": "對啊，那間診所就在捷運站入口正對面。",
+          "audio": "sail-listening/audio/G2-L01/r12_b.mp3",
+          "trap": "答非所問：回應的是診所地點，而非戴口罩的效果。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, the ticket prices were much lower last semester.",
+          "zh": "其實上學期的票價便宜多了。",
+          "audio": "sail-listening/audio/G2-L01/r12_c.mp3",
+          "trap": "同字陷阱：只抓到 lower 就聯想到價格較低。"
+        },
+        {
+          "key": "D",
+          "text": "Absolutely—especially when several patients are coughing nearby.",
+          "zh": "完全正確——尤其是附近有好幾位病患在咳嗽的時候。",
+          "audio": "sail-listening/audio/G2-L01/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "lower the risk of airborne transmission ↔ Absolutely—especially when patients are coughing",
+      "explanation": "否定疑問句 Wouldn't ... 徵求同意，(D) 用 Absolutely 贊同並補充咳嗽情境，自然又有說服力。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "How could studying historical outbreaks possibly help modern doctors respond to new viruses?",
+      "stemZh": "研究歷史上的疫情爆發，怎麼可能幫得上現代醫生應對新病毒？",
+      "stemAudio": "sail-listening/audio/G2-L01/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I don't think the history exam will include any biology questions.",
+          "zh": "我覺得歷史考試不會出任何生物題。",
+          "audio": "sail-listening/audio/G2-L01/r13_a.mp3",
+          "trap": "文意偏差：把討論主題縮限成段考範圍。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the nurse responded to my email within ten minutes.",
+          "zh": "對啊，護理師十分鐘內就回我電子郵件了。",
+          "audio": "sail-listening/audio/G2-L01/r13_b.mp3",
+          "trap": "同字陷阱：把 respond to viruses 誤連結到回信。"
+        },
+        {
+          "key": "C",
+          "text": "Past records reveal how diseases spread and which policies actually worked.",
+          "zh": "過去的紀錄揭示了疾病如何擴散，以及哪些政策真的有效。",
+          "audio": "sail-listening/audio/G2-L01/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Because modern laboratories no longer need any written records.",
+          "zh": "因為現代實驗室再也不需要任何書面紀錄了。",
+          "audio": "sail-listening/audio/G2-L01/r13_d.mp3",
+          "trap": "邏輯相反：這反而否定了歷史紀錄的價值。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How studying historical outbreaks helps ↔ Past records reveal how diseases spread and what worked",
+      "explanation": "問句帶有懷疑語氣「研究過去怎麼能幫現代？」，(C) 清楚點出歷史檔案能呈現擴散路徑與政策成效，有力解答。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Why did trade nearly collapse across the region during that historic plague?",
+      "stemZh": "在那場歷史性瘟疫期間，這整個區域的貿易為什麼幾乎崩潰？",
+      "stemAudio": "sail-listening/audio/G2-L01/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cities shut their gates and halted shipping to keep infections out.",
+          "zh": "各城市關閉城門並暫停航運，以防傳染病進入。",
+          "audio": "sail-listening/audio/G2-L01/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the audience clapped loudly at the end of the play.",
+          "zh": "因為觀眾在戲劇結束時熱烈鼓掌。",
+          "audio": "sail-listening/audio/G2-L01/r14_b.mp3",
+          "trap": "音近陷阱：把 collapse（崩潰）誤聽成 clapped（鼓掌），plague 誤聽成 play！"
+        },
+        {
+          "key": "C",
+          "text": "I'd love to trade seats with you if you prefer the window.",
+          "zh": "如果你比較想坐靠窗，我很樂意跟你換座位。",
+          "audio": "sail-listening/audio/G2-L01/r14_c.mp3",
+          "trap": "同字陷阱：把 trade（貿易）誤解成交換座位。"
+        },
+        {
+          "key": "D",
+          "text": "No, the historic temple was rebuilt after the earthquake.",
+          "zh": "不是，那座歷史古廟是在地震後重建的。",
+          "audio": "sail-listening/audio/G2-L01/r14_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why trade nearly collapse ↔ shut gates and halted shipping to keep infections out",
+      "explanation": "問句詢問貿易崩潰的原因，(A) 指出封城與停航直接切斷商業往來，因果關係明確。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Did you hear that global vaccination efforts wiped out smallpox decades ago?",
+      "stemZh": "你聽說過全球疫苗接種行動在數十年前就徹底消滅天花了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I wiped down the kitchen counter right after cooking.",
+          "zh": "對啊，我煮完飯馬上就把流理台擦乾淨了。",
+          "audio": "sail-listening/audio/G2-L01/r15_a.mp3",
+          "trap": "同字陷阱：把 wipe out（徹底消滅）誤解成擦拭桌子 wipe down！"
+        },
+        {
+          "key": "B",
+          "text": "No, I haven't wrapped up my science project yet.",
+          "zh": "還沒，我還沒把科展專題收尾。",
+          "audio": "sail-listening/audio/G2-L01/r15_b.mp3",
+          "trap": "音近陷阱：把 wiped out 聽成 wrapped up。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, small boxes are much easier to store under the desk.",
+          "zh": "其實小箱子比較容易收在書桌底下。",
+          "audio": "sail-listening/audio/G2-L01/r15_c.mp3",
+          "trap": "音近陷阱：把 smallpox（天花）聽成 small boxes（小箱子）！"
+        },
+        {
+          "key": "D",
+          "text": "Yeah, our teacher called it one of humanity's greatest medical wins.",
+          "zh": "聽過啊，我們老師說那是人類最偉大的醫學勝利之一。",
+          "audio": "sail-listening/audio/G2-L01/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "wiped out smallpox ↔ one of humanity's greatest medical wins",
+      "explanation": "對方分享消滅天花的歷史事實，(D) 回應聽過並補充老師稱之為「人類最偉大的醫學勝利之一」，最自然。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Should we cancel the field trip just because one classmate has a mild cold?",
+      "stemZh": "我們應該只因為一位同學輕微感冒就取消校外教學嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the trip takes about two hours by highway bus.",
+          "zh": "對，搭客運走高速公路大概要兩小時。",
+          "audio": "sail-listening/audio/G2-L01/r16_a.mp3",
+          "trap": "答非所問：回應的是車程，不是該不該取消。"
+        },
+        {
+          "key": "B",
+          "text": "That sounds a bit drastic—asking him to rest at home makes more sense.",
+          "zh": "那聽起來有點太激烈了——請他在家休息比較合理。",
+          "audio": "sail-listening/audio/G2-L01/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the weather looks warm enough for hiking tomorrow.",
+          "zh": "不，明天氣溫看起來夠暖和，適合去健行。",
+          "audio": "sail-listening/audio/G2-L01/r16_c.mp3",
+          "trap": "文意離題：把焦點誤轉成天氣。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll bring extra snacks to share on the bus.",
+          "zh": "沒問題，我會多帶點零食在車上分大家。",
+          "audio": "sail-listening/audio/G2-L01/r16_d.mp3",
+          "trap": "忽略問題核心：對方正在討論是否取消行程。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "cancel for one mild cold ↔ sounds a bit drastic—rest at home makes more sense",
+      "explanation": "對方詢問是否該因單一輕症取消全班行程，(B) 認為這樣過於激烈（drastic）並提出較合理替代方案，最符合語境。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Don't those old medical archives retain valuable records from centuries ago?",
+      "stemZh": "那些古老的醫學檔案室不是還保留著數百年前的珍貴紀錄嗎？",
+      "stemAudio": "sail-listening/audio/G2-L01/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't think the train arrives until seven fifteen.",
+          "zh": "不，我覺得火車要七點十五分才到。",
+          "audio": "sail-listening/audio/G2-L01/r17_a.mp3",
+          "trap": "音近陷阱：把 retain（保留）誤聽成 train（火車）！"
+        },
+        {
+          "key": "B",
+          "text": "They do—researchers still study them to trace disease patterns.",
+          "zh": "的確有——研究人員至今仍會查閱它們來追蹤疾病規律。",
+          "audio": "sail-listening/audio/G2-L01/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, my brother broke the school swimming record last month.",
+          "zh": "對啊，我哥上個月打破了學校游泳紀錄。",
+          "audio": "sail-listening/audio/G2-L01/r17_c.mp3",
+          "trap": "同字陷阱：把醫療檔案 record 誤連結到運動破紀錄。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I forgot to bring my student card to the archive.",
+          "zh": "其實我忘了帶學生證去檔案室。",
+          "audio": "sail-listening/audio/G2-L01/r17_d.mp3",
+          "trap": "答非所問：未回答檔案室是否保有珍貴紀錄。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "retain valuable records ↔ researchers still study them to trace disease patterns",
+      "explanation": "問句確認醫學檔案室是否留存古老紀錄，(B) 以 They do 肯定並說明研究人員至今仍在使用，最恰當。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "What helped restore public confidence after all that confusion early in the outbreak?",
+      "stemZh": "在疫情初期那陣混亂之後，是什麼幫助恢復了大眾的信心？",
+      "stemAudio": "sail-listening/audio/G2-L01/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The annual science conference was held online instead.",
+          "zh": "年度科學研討會改在線上舉辦了。",
+          "audio": "sail-listening/audio/G2-L01/r18_a.mp3",
+          "trap": "音近陷阱：把 confidence（信心）誤聽成 conference（研討會）！"
+        },
+        {
+          "key": "B",
+          "text": "I'm still confused about how to solve this math problem.",
+          "zh": "我還是搞不懂這題數學該怎麼解。",
+          "audio": "sail-listening/audio/G2-L01/r18_b.mp3",
+          "trap": "同字陷阱：只抓到 confusion 就聊起解數學題。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the store finally reopened after a week of repairs.",
+          "zh": "對，那家店修繕一週後終於重新開張了。",
+          "audio": "sail-listening/audio/G2-L01/r18_c.mp3",
+          "trap": "音近陷阱：把 restore（恢復）聯想到 store（商店）。"
+        },
+        {
+          "key": "D",
+          "text": "Clear daily briefings backed by honest data made a huge difference.",
+          "zh": "由誠實數據支撐的清楚每日簡報帶來了極大改變。",
+          "audio": "sail-listening/audio/G2-L01/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "restore public confidence ↔ Clear daily briefings backed by honest data",
+      "explanation": "問句詢問恢復公眾信心的關鍵，(D) 回答「誠實數據加上清楚簡報」，精準呼應公衛溝通主題。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Why did the nurse advise you to stay home rather than attend club practice?",
+      "stemZh": "護理師為什麼建議你待在家，而不是去參加社團練習？",
+      "stemAudio": "sail-listening/audio/G2-L01/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because I'd rather join the debate club than the choir.",
+          "zh": "因為我寧可加入辯論社也不要去合唱團。",
+          "audio": "sail-listening/audio/G2-L01/r19_a.mp3",
+          "trap": "同字陷阱：把語境裡的 rather than 套用到選社團偏好上。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, our club practice ends right before six o'clock.",
+          "zh": "對，我們社團練習剛好在六點前結束。",
+          "audio": "sail-listening/audio/G2-L01/r19_b.mp3",
+          "trap": "答非所問：題幹是 Why 問句。"
+        },
+        {
+          "key": "C",
+          "text": "She didn't want me passing my infection on to other members.",
+          "zh": "她不希望我把身上的感染傳染給其他社員。",
+          "audio": "sail-listening/audio/G2-L01/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, the nurse gave a short talk during morning assembly.",
+          "zh": "其實護理師在朝會上做了一場簡短演講。",
+          "audio": "sail-listening/audio/G2-L01/r19_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "advise to stay home rather than attend ↔ didn't want me passing infection on to others",
+      "explanation": "問句問護理師為何勸留在家，(C) 以 pass ... on to（傳染給他人）清楚交代防疫考量，最合邏輯。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "In what way does learning from past crises empower modern humanity?",
+      "stemZh": "從過往危機中學習，在哪些方面能賦予現代人類力量？",
+      "stemAudio": "sail-listening/audio/G2-L01/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It helps us build faster warning systems and respond more calmly.",
+          "zh": "它幫助我們建立更快的預警系統，並更冷靜地應對。",
+          "audio": "sail-listening/audio/G2-L01/r20_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "High humidity definitely makes summer afternoons feel much hotter.",
+          "zh": "高濕度確實會讓夏天的午後感覺更悶熱。",
+          "audio": "sail-listening/audio/G2-L01/r20_b.mp3",
+          "trap": "音近陷阱：把 humanity（人類）誤聽成 humidity（濕度）！"
+        },
+        {
+          "key": "C",
+          "text": "The factory plans to employ twenty new engineers this fall.",
+          "zh": "那家工廠計畫今年秋天雇用二十位新工程師。",
+          "audio": "sail-listening/audio/G2-L01/r20_c.mp3",
+          "trap": "音近陷阱：把 empower（賦予力量）誤聽成 employ（雇用）！"
+        },
+        {
+          "key": "D",
+          "text": "I haven't finished my essay on ancient Greek philosophy yet.",
+          "zh": "我還沒寫完關於古希臘哲學的報告。",
+          "audio": "sail-listening/audio/G2-L01/r20_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "learning from past crises empowers humanity ↔ build faster warning systems and respond calmly",
+      "explanation": "問句詢問以史為鑑如何強化現代人類的能力，(A) 具體指出「更快預警與冷靜應對」，與單元核心主題完全契合。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Severe pandemics once swept across medieval Europe with terrifying speed.",
+      "zh": "嚴重的全球大流行病曾以驚人的速度席捲中世紀歐洲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd01.mp3",
+      "hint": "注意句首的形容詞與過去式動詞片語，以及句尾形容速度的現在分詞。",
+      "phraseNote": "sweep across（席捲整個地區）",
+      "tip": "swept across 連音流暢，留意 swept 結尾的 t 與 across 開頭的母音相連。"
+    },
+    {
+      "id": "fd02",
+      "text": "Historians still find striking parallels between past crises and modern life.",
+      "zh": "歷史學家至今仍能在過往危機與現代生活之間發現驚人的相似處。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd02.mp3",
+      "hint": "留意兩個複數名詞（歷史學家、相似處）以及危機的複數拼法。",
+      "phraseNote": "find parallels between A and B（在兩者間發現相似處）",
+      "tip": "crises 是 crisis 的複數，重音在第一音節但字尾發 /siːz/，別拼成 crisis。"
+    },
+    {
+      "id": "fd03",
+      "text": "Tiny fleas transmitted the fatal bacteria through busy trading ports.",
+      "zh": "微小的跳蚤透過繁忙的貿易港口傳播了致命細菌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd03.mp3",
+      "hint": "注意表示跳蚤與致命的關鍵字，以及傳播的過去式拼寫。",
+      "phraseNote": "transmit bacteria（傳播細菌）",
+      "tip": "transmitted 雙寫 t 再加 ed，尾音 /ɪd/ 要聽清楚，確認是過去式。"
+    },
+    {
+      "id": "fd04",
+      "text": "Plague doctors wore peculiar masks with long beaks stuffed with herbs.",
+      "zh": "瘟疫醫生戴著奇特的面具，長長的鳥喙裡塞滿了草藥。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd04.mp3",
+      "hint": "先抓主詞與動詞，再留意描述面具外觀與內容物的修飾片語。",
+      "phraseNote": "stuffed with herbs（塞滿草藥）",
+      "tip": "stuffed with 連讀時 d 音輕化，注意 herbs 在美式發音中字首 h 不發音。"
+    },
+    {
+      "id": "fd05",
+      "text": "Many frightened families turned to spiritual faith during those dark months.",
+      "zh": "在那些黑暗的月份裡，許多驚恐的家庭轉向了心靈信仰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd05.mp3",
+      "hint": "注意表達「感到害怕」的過去分詞形容詞，以及「轉而求助於」的片語。",
+      "phraseNote": "turn to spiritual faith（轉向心靈信仰）",
+      "tip": "turned to 兩個 t/d 音相接形成同化，聽起來像只發一次 /t/，靠時態語境補回 -ed。"
+    },
+    {
+      "id": "fd06",
+      "text": "Early rumors caused widespread confusion before health officials shared clear facts.",
+      "zh": "在衛生官員分享明確事實之前，早期的謠言引發了普遍的混亂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd06.mp3",
+      "hint": "注意時間連接詞前後的兩個過去式子句，以及「普遍的混亂」這個搭配。",
+      "phraseNote": "widespread confusion（普遍的混亂）",
+      "tip": "health officials 連音時 th 音較輕，officials 字尾的 -s 複數音別漏掉。"
+    },
+    {
+      "id": "fd07",
+      "text": "Cities took drastic measures to bring the sudden outbreak under control.",
+      "zh": "各城市採取了嚴厲措施，以將這場突如其來的疫情控制住。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd07.mp3",
+      "hint": "句中包含兩個高頻公衛片語：採取嚴厲措施，以及將某事控制住。",
+      "phraseNote": "take drastic measures / bring ... under control",
+      "tip": "outbreak under 連音順暢，注意 drastic 與 plastic 的字首差異。"
+    },
+    {
+      "id": "fd08",
+      "text": "When borders closed for months, several regional trade routes nearly collapsed.",
+      "zh": "當邊境封閉數個月時，好幾條區域貿易路線幾乎崩潰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd08.mp3",
+      "hint": "留意時間子句與主要子句都使用過去式，句尾動詞描述瓦解。",
+      "phraseNote": "trade routes collapse（貿易路線崩潰）",
+      "tip": "collapsed 結尾發無聲的 /t/ 音，聽起來像 collapst，書寫時別忘記 -ed。"
+    },
+    {
+      "id": "fd09",
+      "text": "Good indoor airflow helps lower the risk of respiratory infection.",
+      "zh": "良好的室內氣流有助於降低呼吸道感染的風險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd09.mp3",
+      "hint": "注意句首複合名詞「室內氣流」，以及句尾「感染」的名詞形式。",
+      "phraseNote": "lower the risk of（降低……的風險）",
+      "tip": "risk of 連讀自然，respiratory（呼吸道的）音節較多，可用音節拆解記憶。"
+    },
+    {
+      "id": "fd10",
+      "text": "Getting enough sleep empowers your body to fight off winter colds.",
+      "zh": "獲得充足睡眠能賦予你的身體力量，以擊退冬季感冒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd10.mp3",
+      "hint": "注意動名詞主詞配第三人稱單數動詞，以及表示「擊退」的片語動詞。",
+      "phraseNote": "empower ... to V / fight off（擊退）",
+      "tip": "empowers 結尾的 -s 不可漏，fight off 連讀時聽起來像 /faɪɾɔf/。"
+    },
+    {
+      "id": "fd11",
+      "text": "Public health teams keep track of weekly cases across every county.",
+      "zh": "公衛團隊會持續追蹤每個縣市的每週病例數。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd11.mp3",
+      "hint": "先聽出表示「追蹤」的三字片語，再留意句尾的地點介系詞片語。",
+      "phraseNote": "keep track of（追蹤掌握）",
+      "tip": "track of 連音緊密，every county 注意別把 county（縣）聽成 country（國家）。"
+    },
+    {
+      "id": "fd12",
+      "text": "Please stay home while feverish rather than passing germs to classmates.",
+      "zh": "發燒時請待在家裡，而不是把病菌傳染給同學。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd12.mp3",
+      "hint": "注意表達「而不是」的對比片語，後方接動名詞形式。",
+      "phraseNote": "rather than（而不是）",
+      "tip": "while feverish 省略了 you are，口語非常自然；passing 尾音輕柔但清晰。"
+    },
+    {
+      "id": "fd13",
+      "text": "Medical archives still retain detailed notes written by doctors centuries ago.",
+      "zh": "醫學檔案室至今仍保留著數百年前由醫生寫下的詳盡筆記。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd13.mp3",
+      "hint": "注意動詞「保留」的拼法，以及修飾筆記的過去分詞片語。",
+      "phraseNote": "retain detailed notes（保留詳盡筆記）",
+      "tip": "retain 與 remain 發音相近，archives 中的 ch 發 /k/ 音，拼寫要特別記住。"
+    },
+    {
+      "id": "fd14",
+      "text": "Global cooperation finally wiped out smallpox in a truly historic triumph.",
+      "zh": "全球合作終於在一場真正具歷史意義的勝利中徹底消滅了天花。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd14.mp3",
+      "hint": "注意「徹底消滅」的過去式片語，以及「歷史性的」形容詞拼法。",
+      "phraseNote": "wipe out（徹底消滅）；historic triumph（歷史性勝利）",
+      "tip": "wiped out 連讀會弱化 d 音，historic 重音在第二音節，前面配冠詞 a。"
+    },
+    {
+      "id": "fd15",
+      "text": "Scientists check verified evidence rather than relying on frightening online rumors.",
+      "zh": "科學家查核經過驗證的證據，而不是仰賴駭人的網路謠言。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd15.mp3",
+      "hint": "句中以對比片語連接兩種截然不同的查證習慣，注意動詞形態變化。",
+      "phraseNote": "verified evidence（經查證的證據）",
+      "tip": "evidence 為不可數名詞不加 s，rumors 為複數要聽出字尾的 /z/ 音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Old outbreaks often stemmed from dirty water and overcrowded city streets.",
+      "zh": "過去的疫情爆發常源自受污染的水源與過度擁擠的城市街道。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd16.mp3",
+      "hint": "注意表示「源自於」的過去式片語動詞，以及「過度擁擠的」複合形容詞。",
+      "phraseNote": "stem from（源自於……）",
+      "tip": "stemmed from 連讀時 d 音輕化，stemmed 記得雙寫 m 再加 ed。"
+    },
+    {
+      "id": "fd17",
+      "text": "Rapid testing allowed clinics to respond swiftly before infections spread widely.",
+      "zh": "快速篩檢讓診所能在感染廣泛擴散前迅速做出應對。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd17.mp3",
+      "hint": "留意 allow sb. to V 句型，以及兩個修飾動作的副詞（迅速地、廣泛地）。",
+      "phraseNote": "respond swiftly（迅速應對）",
+      "tip": "spread 的三態同形，這裡是過去式，聽的時候別誤加 -ed。"
+    },
+    {
+      "id": "fd18",
+      "text": "In the face of crisis, transparent leadership helps restore public faith.",
+      "zh": "面對危機時，透明的領導作為有助於恢復大眾的信心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd18.mp3",
+      "hint": "句首是表示「面對……」的四字介系詞片語，句尾是「恢復信心」。",
+      "phraseNote": "in the face of（面對……）；restore faith（恢復信心）",
+      "tip": "face of 連讀自然，transparent（透明的）重音在第二音節 -par-。"
+    },
+    {
+      "id": "fd19",
+      "text": "After missing biology lab, Kevin stayed late to catch up on notes.",
+      "zh": "缺席生物實驗課後，凱文留到很晚以補上筆記進度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L01/fd19.mp3",
+      "hint": "句首用時間介系詞加動名詞，句尾包含表示「補上進度」的慣用語。",
+      "phraseNote": "catch up on（補上進度）",
+      "tip": "stayed late 兩個子音相連，catch up on 三字連讀極快要整組辨識。"
+    },
+    {
+      "id": "fd20",
+      "text": "Learning from past mistakes empowers humanity to combat future health threats.",
+      "zh": "從過去的錯誤中學習能賦予人類力量，以對抗未來的健康威脅。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L01/fd20.mp3",
+      "hint": "注意動名詞片語當主詞配單數動詞，以及「人類」與「對抗」兩個核心字。",
+      "phraseNote": "learn from the past / combat threats（對抗威脅）",
+      "tip": "past mistakes 連讀時 t 音幾乎省略，threats 結尾的 ts 複數音要聽仔細。"
+    }
+  ]
+}
