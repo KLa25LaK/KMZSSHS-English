@@ -1,0 +1,3093 @@
+{
+  "id": "G2-L21",
+  "num": 21,
+  "label": "第 21 回：從喜劇獨白到紀錄片提名：一場頒獎晚宴背後的創作告白",
+  "enTitle": "Behind the Spotlight: Documentaries, Comedy, and the Art of Storytelling",
+  "relatedReading": "對應高二閱讀第 21 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "banquet",
+      "type": "word",
+      "pos": "n.",
+      "zh": "宴會；盛宴",
+      "colloc": "an awards banquet（頒獎晚宴）",
+      "ex": "Over three hundred filmmakers attended the annual awards banquet downtown.",
+      "exZh": "超過三百位電影人出席了市中心的年度頒獎晚宴。",
+      "audioW": "sail-listening/audio/G2-L21/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "timid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "膽小的；羞怯的",
+      "colloc": "a timid beginner（羞怯的新手）",
+      "ex": "She was once too timid to speak in front of classmates.",
+      "exZh": "她曾經膽小到不敢在同學面前開口說話。",
+      "audioW": "sail-listening/audio/G2-L21/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "comedian",
+      "type": "word",
+      "pos": "n.",
+      "zh": "喜劇演員；諧星",
+      "colloc": "a stand-up comedian（單口喜劇演員）",
+      "ex": "The comedian turned awkward teenage memories into sharp evening jokes.",
+      "exZh": "這位喜劇演員把尷尬的青少年回憶化作犀利的晚間笑話。",
+      "audioW": "sail-listening/audio/G2-L21/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "nominate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "提名；推薦",
+      "colloc": "nominate a film（提名一部影片）",
+      "ex": "The jury decided to nominate his short documentary for best editing.",
+      "exZh": "評審團決定提名他的短篇紀錄片角逐最佳剪輯獎。",
+      "audioW": "sail-listening/audio/G2-L21/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "director",
+      "type": "word",
+      "pos": "n.",
+      "zh": "導演；主任",
+      "colloc": "a documentary director（紀錄片導演）",
+      "ex": "The director spent two winters interviewing retired fishermen along the coast.",
+      "exZh": "這位導演花了兩個冬天在海岸沿線訪問退休漁民。",
+      "audioW": "sail-listening/audio/G2-L21/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "documentary",
+      "type": "word",
+      "pos": "n.",
+      "zh": "紀錄片",
+      "colloc": "a feature documentary（紀錄長片）",
+      "ex": "Their moving documentary follows young musicians rehearsing in small rural towns.",
+      "exZh": "他們動人的紀錄片跟拍在偏鄉小鎮排練的年輕音樂人。",
+      "audioW": "sail-listening/audio/G2-L21/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "contrary",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "相反的；對立的",
+      "colloc": "contrary opinions（相反的意見）",
+      "ex": "Contrary to early rumors, the two writers remained close creative partners.",
+      "exZh": "與早先的傳言相反，這兩位作家始終是密切的創作夥伴。",
+      "audioW": "sail-listening/audio/G2-L21/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "modest",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "謙虛的；適度的",
+      "colloc": "a modest response（謙虛的回應）",
+      "ex": "Despite winning the top prize, the director gave a modest speech.",
+      "exZh": "儘管贏得最高獎項，這位導演仍發表了謙虛的致詞。",
+      "audioW": "sail-listening/audio/G2-L21/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "confession",
+      "type": "word",
+      "pos": "n.",
+      "zh": "告白；坦白",
+      "colloc": "an honest confession（誠實的告白）",
+      "ex": "Her candid confession about stage fright touched everyone in the hall.",
+      "exZh": "她關於怯場的坦率告白觸動了會場裡的每一個人。",
+      "audioW": "sail-listening/audio/G2-L21/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "hasten",
+      "type": "word",
+      "pos": "v.",
+      "zh": "趕快；加速；連忙",
+      "colloc": "hasten to clarify（連忙澄清）",
+      "ex": "He hastened to thank the camera crew before the music started.",
+      "exZh": "在催場音樂響起前，他連忙向攝影團隊致謝。",
+      "audioW": "sail-listening/audio/G2-L21/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "silence",
+      "type": "word",
+      "pos": "n.",
+      "zh": "沉默；寂靜",
+      "colloc": "complete silence（一片寂靜）",
+      "ex": "A sudden silence fell over the room when the envelope opened.",
+      "exZh": "當得獎信封打開時，全場突然陷入一片寂靜。",
+      "audioW": "sail-listening/audio/G2-L21/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "confess",
+      "type": "word",
+      "pos": "v.",
+      "zh": "坦白；承認",
+      "colloc": "confess a mistake（承認錯誤）",
+      "ex": "I must confess that I almost quit filmmaking during my first year.",
+      "exZh": "我必須坦白，我第一年拍片時差點就放棄了。",
+      "audioW": "sail-listening/audio/G2-L21/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "offensive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "冒犯的；令人不快的",
+      "colloc": "an offensive joke（冒犯人的笑話）",
+      "ex": "The host apologized immediately after realizing his comment sounded offensive.",
+      "exZh": "主持人在意識到自己的評論聽起來很冒犯後立刻道歉。",
+      "audioW": "sail-listening/audio/G2-L21/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "remark",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "言論；評論；談起",
+      "colloc": "a careless remark（草率的言論）",
+      "ex": "One careless remark during the interview sparked heated debate online.",
+      "exZh": "訪談中一句草率的言論在網路上引發了激烈討論。",
+      "audioW": "sail-listening/audio/G2-L21/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "withdraw",
+      "type": "word",
+      "pos": "v.",
+      "zh": "退出；撤回",
+      "colloc": "withdraw an entry（撤回參賽作品）",
+      "ex": "The producer chose to withdraw the clip until the facts checked out.",
+      "exZh": "製作人決定在事實查核完成前先撤回那段影片。",
+      "audioW": "sail-listening/audio/G2-L21/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "painful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "痛苦的；令人難受的",
+      "colloc": "a painful lesson（痛苦的教訓）",
+      "ex": "Watching his earliest failed audition was a painful but useful memory.",
+      "exZh": "重看自己最早失敗的試鏡是一段痛苦卻有用的回憶。",
+      "audioW": "sail-listening/audio/G2-L21/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "halt",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "停止；中斷；暫停",
+      "colloc": "halt production（暫停製作）",
+      "ex": "Heavy rain forced the crew to halt outdoor filming until Friday.",
+      "exZh": "大雨迫使劇組將戶外拍攝暫停至週五。",
+      "audioW": "sail-listening/audio/G2-L21/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "defensive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "防衛的；防禦的",
+      "colloc": "get defensive（變得充滿戒心）",
+      "ex": "Instead of getting defensive, she listened carefully to the editor's feedback.",
+      "exZh": "她沒有立刻防衛反駁，而是仔細聆聽剪輯師的回饋。",
+      "audioW": "sail-listening/audio/G2-L21/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "offense",
+      "type": "word",
+      "pos": "n.",
+      "zh": "冒犯；觸怒",
+      "colloc": "cause offense（造成冒犯）",
+      "ex": "He explained that his joke was never meant to cause offense.",
+      "exZh": "他解釋自己的笑話從來沒有要冒犯別人的意思。",
+      "audioW": "sail-listening/audio/G2-L21/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "review",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "評論；檢討；回顧",
+      "colloc": "a critical review（嚴厲的影評）",
+      "ex": "Even a harsh review can help a young writer spot weak scenes.",
+      "exZh": "即使是嚴厲的評論，也能幫年輕編劇找出薄弱的橋段。",
+      "audioW": "sail-listening/audio/G2-L21/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "transfer",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "轉移；轉化；調動",
+      "colloc": "transfer skills（轉移技能）",
+      "ex": "She learned to transfer her comedy timing into compelling documentary storytelling.",
+      "exZh": "她學會把喜劇節奏感轉化為扣人心弦的紀錄片敘事。",
+      "audioW": "sail-listening/audio/G2-L21/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "wit",
+      "type": "word",
+      "pos": "n.",
+      "zh": "機智；才智；諧趣",
+      "colloc": "sharp wit（敏銳的機智）",
+      "ex": "Audiences admired his sharp wit and ability to laugh at himself.",
+      "exZh": "觀眾欣賞他敏銳的機智與拿自己開玩笑的幽默感。",
+      "audioW": "sail-listening/audio/G2-L21/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "gifted",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有天賦的；才華洋溢的",
+      "colloc": "a gifted storyteller（有天賦的說書人）",
+      "ex": "Even a gifted speaker still rehearses every line before going onstage.",
+      "exZh": "即使是有天賦的演說家，上台前仍會反覆排練每句台詞。",
+      "audioW": "sail-listening/audio/G2-L21/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "oversee",
+      "type": "word",
+      "pos": "v.",
+      "zh": "監督；統籌",
+      "colloc": "oversee the editing（監督剪輯工作）",
+      "ex": "A senior producer was hired to oversee the entire postproduction schedule.",
+      "exZh": "團隊聘請了一位資深製作人來統籌整個後製時程。",
+      "audioW": "sail-listening/audio/G2-L21/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "draft",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "草稿；起草",
+      "colloc": "a rough draft（初稿）",
+      "ex": "She rewrote the rough draft six times before recording the narration.",
+      "exZh": "在錄製旁白之前，她把初稿改寫了六次。",
+      "audioW": "sail-listening/audio/G2-L21/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "plot",
+      "type": "word",
+      "pos": "n.",
+      "zh": "情節；劇情",
+      "colloc": "a gripping plot（扣人心弦的情節）",
+      "ex": "Good documentaries still need a clear plot that guides viewers forward.",
+      "exZh": "好的紀錄片依然需要清晰的情節脈絡來引導觀眾。",
+      "audioW": "sail-listening/audio/G2-L21/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "diligent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "勤奮的；用功的",
+      "colloc": "a diligent researcher（勤奮的研究員）",
+      "ex": "Our diligent sound engineer checked every microphone twice before the show.",
+      "exZh": "我們勤奮的收音師在演出前把每支麥克風檢查了兩遍。",
+      "audioW": "sail-listening/audio/G2-L21/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "neglect",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "忽視；疏忽",
+      "colloc": "neglect small details（忽視小細節）",
+      "ex": "Busy creators should never neglect quiet voices in the community.",
+      "exZh": "忙碌的創作者絕不該忽視社區裡微小的聲音。",
+      "audioW": "sail-listening/audio/G2-L21/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "applause",
+      "type": "word",
+      "pos": "n.",
+      "zh": "掌聲；喝采",
+      "colloc": "warm applause（熱烈的掌聲）",
+      "ex": "Warm applause filled the theater as the final credits rolled onscreen.",
+      "exZh": "當片尾演職員表在銀幕上捲動時，戲院裡響起熱烈掌聲。",
+      "audioW": "sail-listening/audio/G2-L21/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "consistent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "一致的；始終如一的",
+      "colloc": "consistent effort（持之以恆的努力）",
+      "ex": "Consistent daily writing matters far more than waiting for sudden inspiration.",
+      "exZh": "每天持之以恆的寫作遠比等待突如其來的靈感重要。",
+      "audioW": "sail-listening/audio/G2-L21/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "diligence",
+      "type": "word",
+      "pos": "n.",
+      "zh": "勤奮；刻苦努力",
+      "colloc": "quiet diligence（默默的勤奮）",
+      "ex": "Her nomination was the result of years of quiet diligence backstage.",
+      "exZh": "她的入圍是多年來在幕後默默耕耘的成果。",
+      "audioW": "sail-listening/audio/G2-L21/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "expose",
+      "type": "word",
+      "pos": "v.",
+      "zh": "揭露；暴露；使接觸",
+      "colloc": "expose hidden struggles（揭露隱藏的掙扎）",
+      "ex": "The film aims to expose the hidden pressures facing teenage athletes.",
+      "exZh": "這部影片旨在揭露青少年運動員面臨的隱藏壓力。",
+      "audioW": "sail-listening/audio/G2-L21/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "tension",
+      "type": "word",
+      "pos": "n.",
+      "zh": "緊張氣氛；張力",
+      "colloc": "creative tension（創作張力）",
+      "ex": "A lighthearted opening line helped reduce the tension in the studio.",
+      "exZh": "一句輕鬆的開場白有助於緩和攝影棚裡的緊張氣氛。",
+      "audioW": "sail-listening/audio/G2-L21/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "guarantee",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "保證；擔保",
+      "colloc": "guarantee success（保證成功）",
+      "ex": "A big budget does not guarantee that audiences will remember your story.",
+      "exZh": "高預算並不能保證觀眾會記住你的故事。",
+      "audioW": "sail-listening/audio/G2-L21/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "nomination",
+      "type": "word",
+      "pos": "n.",
+      "zh": "提名；入圍",
+      "colloc": "an Oscar nomination（奧斯卡提名）",
+      "ex": "Receiving his first film nomination surprised both his family and friends.",
+      "exZh": "獲得人生首次電影提名讓他的家人和朋友都十分驚喜。",
+      "audioW": "sail-listening/audio/G2-L21/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "nominate someone as",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "提名某人為……",
+      "colloc": "nominate her as chairperson（提名她為主席）",
+      "ex": "Club members voted to nominate Maya as the student film festival host.",
+      "exZh": "社團成員投票提名瑪雅擔任學生影展的主持人。",
+      "audioW": "sail-listening/audio/G2-L21/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "be out of favor with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "不受……青睞；失寵於……",
+      "colloc": "be out of favor with critics（不受影評青睞）",
+      "ex": "Loud slapstick comedy was briefly out of favor with festival judges.",
+      "exZh": "浮誇的鬧劇一度不受影展評審青睞。",
+      "audioW": "sail-listening/audio/G2-L21/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "be in favor with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "受到……青睞；受……歡迎",
+      "colloc": "be in favor with audiences（深受觀眾歡迎）",
+      "ex": "Honest personal documentaries are currently in favor with younger viewers.",
+      "exZh": "真誠的個人紀錄片目前深受年輕觀眾喜愛。",
+      "audioW": "sail-listening/audio/G2-L21/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "withdraw from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "退出……；從……撤出",
+      "colloc": "withdraw from the contest（退出比賽）",
+      "ex": "After the controversy, two sponsors decided to withdraw from the event.",
+      "exZh": "爭議發生後，兩家贊助商決定退出這場活動。",
+      "audioW": "sail-listening/audio/G2-L21/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "be gifted with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "天生具有……才能",
+      "colloc": "be gifted with humor（天生具有幽默感）",
+      "ex": "She is gifted with an ear for natural everyday dialogue.",
+      "exZh": "她天生對自然日常的對話有敏銳的耳力。",
+      "audioW": "sail-listening/audio/G2-L21/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "on contact with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一接觸到……",
+      "colloc": "on contact with reality（一接觸現實）",
+      "ex": "Many polished scripts change rapidly on contact with real interviewees.",
+      "exZh": "許多精雕細琢的劇本一接觸到真實受訪者就會迅速改變。",
+      "audioW": "sail-listening/audio/G2-L21/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "contrary to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……相反",
+      "colloc": "contrary to expectations（與預期相反）",
+      "ex": "Contrary to popular belief, comedy writers take editing very seriously.",
+      "exZh": "與大眾印象相反，喜劇編劇非常認真看待剪輯與修稿。",
+      "audioW": "sail-listening/audio/G2-L21/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take offense at",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……感到被冒犯",
+      "colloc": "take offense at a joke（對笑話感到冒犯）",
+      "ex": "Several guests took offense at the presenter's sarcastic opening remark.",
+      "exZh": "好幾位來賓對頒獎人帶刺的開場白感到被冒犯。",
+      "audioW": "sail-listening/audio/G2-L21/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "bring to a halt",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "使……停頓；使……中斷",
+      "colloc": "bring filming to a halt（使拍攝中斷）",
+      "ex": "A broken generator brought the evening rehearsal to a sudden halt.",
+      "exZh": "故障的發電機讓晚間排練突然中斷。",
+      "audioW": "sail-listening/audio/G2-L21/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "burst into applause",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "爆出熱烈掌聲",
+      "colloc": "burst into loud applause（爆出熱烈掌聲）",
+      "ex": "The crowd burst into applause the moment the modest winner smiled.",
+      "exZh": "當謙虛的得獎者露出微笑的那一刻，全場爆出熱烈掌聲。",
+      "audioW": "sail-listening/audio/G2-L21/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "step onto the stage",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "踏上舞台",
+      "colloc": "step onto the bright stage（踏上明亮的舞台）",
+      "ex": "He took a deep breath before stepping onto the stage alone.",
+      "exZh": "他在獨自踏上舞台前深吸了一口氣。",
+      "audioW": "sail-listening/audio/G2-L21/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "hasten to add",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "連忙補充說",
+      "colloc": "hasten to add a detail（連忙補充一個細節）",
+      "ex": "She hastened to add that the documentary belonged to the whole crew.",
+      "exZh": "她連忙補充說，這部紀錄片屬於整個團隊。",
+      "audioW": "sail-listening/audio/G2-L21/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "behind the scenes",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在幕後；不為人知地",
+      "colloc": "work behind the scenes（在幕後工作）",
+      "ex": "Dozens of editors worked behind the scenes to shape the final cut.",
+      "exZh": "數十位剪輯師在幕後努力，才完成最終版本。",
+      "audioW": "sail-listening/audio/G2-L21/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "ease the tension",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "緩和緊張氣氛",
+      "colloc": "ease the awkward tension（緩和尷尬氣氛）",
+      "ex": "A self-deprecating joke quickly eased the tension in the banquet hall.",
+      "exZh": "一個自嘲笑話很快緩和了宴會廳裡的緊張氣氛。",
+      "audioW": "sail-listening/audio/G2-L21/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "stand by",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "支持；堅持立場",
+      "colloc": "stand by a decision（堅持決定）",
+      "ex": "Even after harsh reviews, the director stood by her honest ending.",
+      "exZh": "即使收到嚴厲影評，這位導演仍堅持她誠實的結局。",
+      "audioW": "sail-listening/audio/G2-L21/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L21/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "When the timid comedian stepped onto the banquet stage, silence fell over the crowd.",
+      "zh": "當那位羞怯的喜劇演員踏上晚宴舞台時，全場陷入一片寂靜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c01.mp3",
+      "tokens": [
+        "When the ",
+        {
+          "blank": "timid"
+        },
+        " ",
+        {
+          "blank": "comedian"
+        },
+        " stepped onto the ",
+        {
+          "blank": "banquet"
+        },
+        " ",
+        {
+          "blank": "stage"
+        },
+        ", ",
+        {
+          "blank": "silence"
+        },
+        " fell over the crowd."
+      ],
+      "choices": [
+        "stage",
+        "comedy",
+        "silent",
+        "comedian",
+        "silence",
+        "blanket",
+        "timid",
+        "banquet",
+        "timed"
+      ],
+      "phraseNote": "step onto the stage（踏上舞台）搭配 silence fell over the crowd（全場陷入寂靜），營造頒獎典禮的臨場感。",
+      "tip": "留意 stepped onto 的連音，並分辨 timid（羞怯的）與 timed、banquet（宴會）與 blanket 的發音差異。"
+    },
+    {
+      "id": "c02",
+      "text": "Contrary to rumors, the modest director was nominated for her moving teen documentary.",
+      "zh": "與傳言相反，這位謙虛的導演憑藉她動人的青少年紀錄片獲得提名。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Contrary"
+        },
+        " to rumors, the ",
+        {
+          "blank": "modest"
+        },
+        " ",
+        {
+          "blank": "director"
+        },
+        " was ",
+        {
+          "blank": "nominated"
+        },
+        " for her moving teen ",
+        {
+          "blank": "documentary"
+        },
+        "."
+      ],
+      "choices": [
+        "nominated",
+        "modern",
+        "nomination",
+        "direct",
+        "modest",
+        "Country",
+        "documentary",
+        "Contrary",
+        "director"
+      ],
+      "phraseNote": "Contrary to（與……相反）放在句首常引出澄清事實的轉折語氣。",
+      "tip": "注意 Contrary 的重音在第一音節，別和 Country 混淆；nominated 尾音 -ed 要聽清楚過去分詞。"
+    },
+    {
+      "id": "c03",
+      "text": "He hastened to confess that one offensive remark nearly ruined his comedy career.",
+      "zh": "他連忙坦白，一句冒犯人的言論差點毀了他的喜劇生涯。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c03.mp3",
+      "tokens": [
+        "He ",
+        {
+          "blank": "hastened"
+        },
+        " to ",
+        {
+          "blank": "confess"
+        },
+        " that one ",
+        {
+          "blank": "offensive"
+        },
+        " ",
+        {
+          "blank": "remark"
+        },
+        " ",
+        {
+          "blank": "nearly"
+        },
+        " ruined his comedy career."
+      ],
+      "choices": [
+        "confession",
+        "hasten",
+        "defensive",
+        "confess",
+        "nearly",
+        "remark",
+        "hastened",
+        "marked",
+        "offensive"
+      ],
+      "phraseNote": "hasten to + V（連忙……）常用於表達說話者急著澄清或補充。",
+      "tip": "區分 offensive（冒犯的）與 defensive（防衛的）的字首音，以及 hastened 的過去式尾音 -d。"
+    },
+    {
+      "id": "c04",
+      "text": "Although her early confession sounded painful, it earned warm applause from every table.",
+      "zh": "雖然她早期的告白聽起來令人心痛，卻贏得現場每一桌熱烈的掌聲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c04.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " her early ",
+        {
+          "blank": "confession"
+        },
+        " sounded ",
+        {
+          "blank": "painful"
+        },
+        ", it ",
+        {
+          "blank": "earned"
+        },
+        " warm ",
+        {
+          "blank": "applause"
+        },
+        " from every table."
+      ],
+      "choices": [
+        "Although",
+        "playful",
+        "confession",
+        "earned",
+        "confess",
+        "pause",
+        "Though",
+        "painful",
+        "applause"
+      ],
+      "phraseNote": "Although 引導讓步子句，對比「痛苦的告白」與「熱烈的掌聲」。",
+      "tip": "留意 painful 與 playful 的子音差異，以及 applause（掌聲）與 pause（暫停）的開頭音。"
+    },
+    {
+      "id": "c05",
+      "text": "She almost chose to withdraw from the contest after falling out of favor with judges.",
+      "zh": "在失去評審青睞後，她差點決定退出這場比賽。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c05.mp3",
+      "tokens": [
+        "She ",
+        {
+          "blank": "almost"
+        },
+        " chose to ",
+        {
+          "blank": "withdraw"
+        },
+        " from the ",
+        {
+          "blank": "contest"
+        },
+        " after falling out of ",
+        {
+          "blank": "favor"
+        },
+        " with ",
+        {
+          "blank": "judges"
+        },
+        "."
+      ],
+      "choices": [
+        "within",
+        "almost",
+        "mostly",
+        "flavor",
+        "context",
+        "favor",
+        "withdraw",
+        "contest",
+        "judges"
+      ],
+      "phraseNote": "withdraw from（退出）與 be out of favor with（不受……青睞）是本課核心片語組合。",
+      "tip": "注意 contest（比賽）與 context（語境）、favor（青睞）與 flavor（風味）的母音與子音差別。"
+    },
+    {
+      "id": "c06",
+      "text": "A sudden power failure brought the rehearsal to a halt and raised backstage tension.",
+      "zh": "一場突如其來的停電讓排練中斷，也升高了後台的緊張氣氛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c06.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "sudden"
+        },
+        " power ",
+        {
+          "blank": "failure"
+        },
+        " brought the ",
+        {
+          "blank": "rehearsal"
+        },
+        " to a ",
+        {
+          "blank": "halt"
+        },
+        " and raised backstage ",
+        {
+          "blank": "tension"
+        },
+        "."
+      ],
+      "choices": [
+        "sudden",
+        "failed",
+        "reverse",
+        "failure",
+        "attention",
+        "halt",
+        "rehearsal",
+        "suddenly",
+        "tension"
+      ],
+      "phraseNote": "bring ... to a halt（使……停頓）是正式新聞與演講常見的搭配詞。",
+      "tip": "留意 halt（暫停）結尾的 -lt，以及 tension（緊張）與 attention（注意力）的字首區別。"
+    },
+    {
+      "id": "c07",
+      "text": "Instead of growing defensive, the gifted writer welcomed every honest review of her draft.",
+      "zh": "這位有天賦的作家沒有變得防衛，反而欣然接受對她草稿的每一則誠實評論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c07.mp3",
+      "tokens": [
+        {
+          "blank": "Instead"
+        },
+        " of growing ",
+        {
+          "blank": "defensive"
+        },
+        ", the ",
+        {
+          "blank": "gifted"
+        },
+        " writer welcomed every honest ",
+        {
+          "blank": "review"
+        },
+        " of her ",
+        {
+          "blank": "draft"
+        },
+        "."
+      ],
+      "choices": [
+        "lifted",
+        "draft",
+        "drift",
+        "review",
+        "defensive",
+        "gifted",
+        "offensive",
+        "Inside",
+        "Instead"
+      ],
+      "phraseNote": "Instead of + V-ing（沒有……反而）用來對比成熟與不成熟的回應態度。",
+      "tip": "分辨 draft（草稿）與 drift（漂流）的母音，並聽出 gifted 的重音與尾音 -ed。"
+    },
+    {
+      "id": "c08",
+      "text": "Many viewers realized that sharp wit can transfer smoothly from comedy into documentary storytelling.",
+      "zh": "許多觀眾體認到，敏銳的機智可以從喜劇流暢地轉化到紀錄片敘事中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c08.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "viewers"
+        },
+        " realized that ",
+        {
+          "blank": "sharp"
+        },
+        " wit can ",
+        {
+          "blank": "transfer"
+        },
+        " ",
+        {
+          "blank": "smoothly"
+        },
+        " from comedy into documentary ",
+        {
+          "blank": "storytelling"
+        },
+        "."
+      ],
+      "choices": [
+        "transfer",
+        "smooth",
+        "reviews",
+        "shape",
+        "translate",
+        "smoothly",
+        "storytelling",
+        "sharp",
+        "viewers"
+      ],
+      "phraseNote": "transfer A from B into C（把 A 從 B 轉化到 C）清楚表達跨領域能力遷移。",
+      "tip": "留意 smoothly 的副詞尾音 -ly，並分辨 transfer（轉移）與 translate（翻譯）。"
+    },
+    {
+      "id": "c09",
+      "text": "The senior producer oversaw three diligent editors working quietly behind the scenes every night.",
+      "zh": "這位資深製作人監督著三位勤奮的剪輯師，每晚在幕後默默工作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c09.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "senior"
+        },
+        " producer ",
+        {
+          "blank": "oversaw"
+        },
+        " three ",
+        {
+          "blank": "diligent"
+        },
+        " ",
+        {
+          "blank": "editors"
+        },
+        " working quietly behind the ",
+        {
+          "blank": "scenes"
+        },
+        " every night."
+      ],
+      "choices": [
+        "diligence",
+        "screens",
+        "senior",
+        "diligent",
+        "oversaw",
+        "scenes",
+        "editors",
+        "serious",
+        "oversee"
+      ],
+      "phraseNote": "oversee 的過去式是 oversaw；behind the scenes（在幕後）指不為人知的準備工作。",
+      "tip": "注意 oversaw 的不規則過去式發音，以及 scenes（場景）與 screens（銀幕）的差異。"
+    },
+    {
+      "id": "c10",
+      "text": "Even a gripping plot cannot guarantee praise if the filmmaker neglects real human emotion.",
+      "zh": "如果電影人忽視真實的人類情感，即使扣人心弦的情節也無法保證贏得讚美。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c10.mp3",
+      "tokens": [
+        "Even a ",
+        {
+          "blank": "gripping"
+        },
+        " ",
+        {
+          "blank": "plot"
+        },
+        " cannot ",
+        {
+          "blank": "guarantee"
+        },
+        " ",
+        {
+          "blank": "praise"
+        },
+        " if the filmmaker ",
+        {
+          "blank": "neglects"
+        },
+        " real human emotion."
+      ],
+      "choices": [
+        "guard",
+        "guarantee",
+        "gripping",
+        "praise",
+        "dripping",
+        "neglects",
+        "plot",
+        "neglect",
+        "pilot"
+      ],
+      "phraseNote": "guarantee + N（保證……）常搭配否定句，提醒單一條件並不足以確保成功。",
+      "tip": "留意 neglects 的第三人稱單數 -s 尾音，以及 plot（情節）與 pilot（飛行員）的差別。"
+    },
+    {
+      "id": "c11",
+      "text": "His quiet diligence proved far more consistent than any burst of sudden stage inspiration.",
+      "zh": "他默默的勤奮被證明比任何突如其來的舞台靈感都更加穩定一致。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c11.mp3",
+      "tokens": [
+        "His ",
+        {
+          "blank": "quiet"
+        },
+        " ",
+        {
+          "blank": "diligence"
+        },
+        " ",
+        {
+          "blank": "proved"
+        },
+        " far more ",
+        {
+          "blank": "consistent"
+        },
+        " than any burst of sudden stage ",
+        {
+          "blank": "inspiration"
+        },
+        "."
+      ],
+      "choices": [
+        "improved",
+        "consistent",
+        "diligent",
+        "quiet",
+        "inspiration",
+        "proved",
+        "diligence",
+        "constant",
+        "quite"
+      ],
+      "phraseNote": "名詞 diligence（勤奮）搭配形容詞 consistent（始終如一的），強調長期累積。",
+      "tip": "分辨 quiet（安靜的）與 quite（相當）的音節數，以及 consistent 與 constant 的讀音。"
+    },
+    {
+      "id": "c12",
+      "text": "Several guests took offense at the careless joke until the host hastened to apologize.",
+      "zh": "好幾位來賓對那個草率的笑話感到被冒犯，直到主持人連忙道歉。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Several"
+        },
+        " guests took ",
+        {
+          "blank": "offense"
+        },
+        " at the ",
+        {
+          "blank": "careless"
+        },
+        " joke until the ",
+        {
+          "blank": "host"
+        },
+        " hastened to ",
+        {
+          "blank": "apologize"
+        },
+        "."
+      ],
+      "choices": [
+        "host",
+        "careful",
+        "apologize",
+        "offensive",
+        "apology",
+        "careless",
+        "offense",
+        "Severe",
+        "Several"
+      ],
+      "phraseNote": "take offense at（對……感到被冒犯）是測驗常見的固定片語。",
+      "tip": "留意 Several（幾個）與 Severe（嚴重的）的尾音差異，以及 offense 名詞的重音位置。"
+    },
+    {
+      "id": "c13",
+      "text": "The award nomination exposed her small hometown project to audiences across the entire country.",
+      "zh": "這項獎項提名讓她的小鎮企劃呈現在全國觀眾眼前。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c13.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "award"
+        },
+        " ",
+        {
+          "blank": "nomination"
+        },
+        " ",
+        {
+          "blank": "exposed"
+        },
+        " her small hometown project to ",
+        {
+          "blank": "audiences"
+        },
+        " across the ",
+        {
+          "blank": "entire"
+        },
+        " country."
+      ],
+      "choices": [
+        "expected",
+        "entries",
+        "nominate",
+        "entire",
+        "audiences",
+        "nomination",
+        "award",
+        "exposed",
+        "reward"
+      ],
+      "phraseNote": "expose A to B（使 A 接觸／呈現給 B）在媒體與藝術語境中十分常見。",
+      "tip": "分辨 award（獎項）與 reward（回報），以及 exposed 與 expected 的子音差異。"
+    },
+    {
+      "id": "c14",
+      "text": "Contrary to expectations, her modest speech eased the tension inside the crowded banquet hall.",
+      "zh": "與預期相反，她謙虛的演講緩和了擁擠宴會廳裡的緊張氣氛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c14.mp3",
+      "tokens": [
+        "Contrary to ",
+        {
+          "blank": "expectations"
+        },
+        ", her ",
+        {
+          "blank": "modest"
+        },
+        " ",
+        {
+          "blank": "speech"
+        },
+        " eased the ",
+        {
+          "blank": "tension"
+        },
+        " inside the ",
+        {
+          "blank": "crowded"
+        },
+        " banquet hall."
+      ],
+      "choices": [
+        "modest",
+        "speak",
+        "clouded",
+        "tension",
+        "expectations",
+        "exceptions",
+        "modesty",
+        "speech",
+        "crowded"
+      ],
+      "phraseNote": "ease the tension（緩和緊張氣氛）常搭配演講、笑話或溫和舉動使用。",
+      "tip": "注意 expectations（預期）與 exceptions（例外）的字中音節，別聽混了。"
+    },
+    {
+      "id": "c15",
+      "text": "A good documentary director refuses to hide painful truths just to win easy favor.",
+      "zh": "好的紀錄片導演拒絕為了輕易討好別人而隱瞞痛苦的真相。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c15.mp3",
+      "tokens": [
+        "A good documentary ",
+        {
+          "blank": "director"
+        },
+        " ",
+        {
+          "blank": "refuses"
+        },
+        " to hide ",
+        {
+          "blank": "painful"
+        },
+        " ",
+        {
+          "blank": "truths"
+        },
+        " just to win easy ",
+        {
+          "blank": "favor"
+        },
+        "."
+      ],
+      "choices": [
+        "favor",
+        "painful",
+        "refuses",
+        "direct",
+        "director",
+        "refused",
+        "patient",
+        "truths",
+        "fever"
+      ],
+      "phraseNote": "win favor（贏得青睞）搭配 refuse to + V（拒絕做……），凸顯創作者的堅持。",
+      "tip": "聽清楚 refuses 的第三人稱單數尾音 -es，以及 favor 與 fever 的母音區別。"
+    },
+    {
+      "id": "c16",
+      "text": "On contact with real teenagers, the screenwriter rewrote her rough draft from the start.",
+      "zh": "一接觸到真實的青少年，這位編劇就從頭改寫了她的初稿。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c16.mp3",
+      "tokens": [
+        "On ",
+        {
+          "blank": "contact"
+        },
+        " with real ",
+        {
+          "blank": "teenagers"
+        },
+        ", the screenwriter ",
+        {
+          "blank": "rewrote"
+        },
+        " her ",
+        {
+          "blank": "rough"
+        },
+        " ",
+        {
+          "blank": "draft"
+        },
+        " from the start."
+      ],
+      "choices": [
+        "teenagers",
+        "wrote",
+        "tough",
+        "teenage",
+        "contract",
+        "contact",
+        "rewrote",
+        "rough",
+        "draft"
+      ],
+      "phraseNote": "on contact with（一接觸到……）表達一遇到真實情況便立刻產生變化。",
+      "tip": "分辨 contact（接觸）與 contract（合約）有沒有 r 音，以及 rough（粗糙的）與 tough。"
+    },
+    {
+      "id": "c17",
+      "text": "Club members nominated Daniel as chair because his speeches always blend humor with respect.",
+      "zh": "社團成員提名丹尼爾擔任主席，因為他的演講總是融合幽默與尊重。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c17.mp3",
+      "tokens": [
+        "Club ",
+        {
+          "blank": "members"
+        },
+        " ",
+        {
+          "blank": "nominated"
+        },
+        " Daniel as ",
+        {
+          "blank": "chair"
+        },
+        " because his speeches always ",
+        {
+          "blank": "blend"
+        },
+        " humor with ",
+        {
+          "blank": "respect"
+        },
+        "."
+      ],
+      "choices": [
+        "cheer",
+        "nominated",
+        "blend",
+        "respect",
+        "numbers",
+        "nomination",
+        "chair",
+        "inspect",
+        "members"
+      ],
+      "phraseNote": "nominate sb as + 職稱（提名某人擔任……）是正式場合的高頻句型。",
+      "tip": "留意 members 與 numbers 的字首音，以及 respect（尊重）與 inspect（檢查）的字首差別。"
+    },
+    {
+      "id": "c18",
+      "text": "The audience burst into applause when the former comedian praised his diligent camera operator.",
+      "zh": "當這位前喜劇演員稱讚他勤奮的攝影師時，全場觀眾爆出熱烈掌聲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c18.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "audience"
+        },
+        " ",
+        {
+          "blank": "burst"
+        },
+        " into ",
+        {
+          "blank": "applause"
+        },
+        " when the former comedian ",
+        {
+          "blank": "praised"
+        },
+        " his diligent camera ",
+        {
+          "blank": "operator"
+        },
+        "."
+      ],
+      "choices": [
+        "applause",
+        "audition",
+        "operation",
+        "paused",
+        "burnt",
+        "burst",
+        "audience",
+        "praised",
+        "operator"
+      ],
+      "phraseNote": "burst into applause（爆出熱烈掌聲）生動描繪典禮現場的熱烈反應。",
+      "tip": "分辨 audience（觀眾）與 audition（試鏡），以及 operator（操作員）與 operation（操作）。"
+    },
+    {
+      "id": "c19",
+      "text": "She stood by her personal confession even though a few critics found it rather bold.",
+      "zh": "儘管少數影評覺得相當大膽，她仍堅持自己的個人告白。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/c19.mp3",
+      "tokens": [
+        "She ",
+        {
+          "blank": "stood"
+        },
+        " by her ",
+        {
+          "blank": "personal"
+        },
+        " ",
+        {
+          "blank": "confession"
+        },
+        " even though a few ",
+        {
+          "blank": "critics"
+        },
+        " found it ",
+        {
+          "blank": "rather"
+        },
+        " bold."
+      ],
+      "choices": [
+        "confusion",
+        "personal",
+        "personnel",
+        "confession",
+        "rather",
+        "stood",
+        "critical",
+        "critics",
+        "stand"
+      ],
+      "phraseNote": "stand by（堅持立場；支持）在面對外界批評時特別常用。",
+      "tip": "注意 personal（個人的）與 personnel（人事部門）的重音不同，以及 confession 與 confusion。"
+    },
+    {
+      "id": "c20",
+      "text": "Consistent practice turned a shy teen speaker into a confident storyteller in favor with viewers.",
+      "zh": "持之以恆的練習把一位害羞的青少年講者，變成了深受觀眾喜愛的自信說書人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Consistent"
+        },
+        " ",
+        {
+          "blank": "practice"
+        },
+        " turned a shy teen speaker into a ",
+        {
+          "blank": "confident"
+        },
+        " ",
+        {
+          "blank": "storyteller"
+        },
+        " in favor with ",
+        {
+          "blank": "viewers"
+        },
+        "."
+      ],
+      "choices": [
+        "reviewers",
+        "Consistent",
+        "storyteller",
+        "confident",
+        "confidential",
+        "practice",
+        "Constant",
+        "viewers",
+        "practical"
+      ],
+      "phraseNote": "turn A into B（把 A 變成 B）搭配 in favor with（受到……青睞），總結全課成長主題。",
+      "tip": "分辨 confident（有自信的）與 confidential（機密的），以及 viewers 與 reviewers。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "contrary / timid",
+      "sentence": "Contrary to what people assumed after seeing her confident awards speech, she used to be so timid that she practiced every joke in front of a bathroom mirror.",
+      "sentenceZh": "與大家看完她自信的得獎感言後所設想的相反，她以前膽小到每個笑話都要對著浴室鏡子反覆練習。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m01.mp3",
+      "prompt": "說話者想透過這句話傳達什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她在頒獎典禮上的表現其實不如私下練習時自然"
+        },
+        {
+          "key": "B",
+          "text": "天生膽小的人比較適合從事喜劇創作而非紀錄片"
+        },
+        {
+          "key": "C",
+          "text": "她如今在舞台上的從容自信，其實是克服害羞後苦練的結果"
+        },
+        {
+          "key": "D",
+          "text": "觀眾大多知道她過去在浴室練習笑話的趣事"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Contrary to 點出「外界以為她天生自信」與「過去其實非常害羞並反覆苦練」的對比。",
+      "phraseNote": "Contrary to what people assumed（與人們所設想的相反）。",
+      "tip": "聽到 Contrary to 先抓對比兩端：現在的 confident 與過去的 timid。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "hasten / offensive",
+      "sentence": "As soon as the laughter died down, the comedian hastened to clarify that his remark was aimed at his own youthful mistakes rather than any guest in the hall.",
+      "sentenceZh": "笑聲一停，這位喜劇演員連忙澄清，他的言論是針對自己年輕時的錯誤，而不是會場裡的任何來賓。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m02.mp3",
+      "prompt": "這句話顯示這位喜劇演員當時的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他意識到言論可能引起誤會，因此趕緊出面澄清以免冒犯來賓"
+        },
+        {
+          "key": "B",
+          "text": "他對現場觀眾沒有繼續大笑感到相當失望與不滿"
+        },
+        {
+          "key": "C",
+          "text": "他故意用尖銳的玩笑諷刺現場資深評審的過錯"
+        },
+        {
+          "key": "D",
+          "text": "他決定立刻中止演出並離開頒獎晚宴現場"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "hastened to clarify（連忙澄清）搭配 rather than any guest，展現他謹慎且尊重來賓的態度。",
+      "phraseNote": "hasten to clarify（連忙澄清）；rather than（而不是）。",
+      "tip": "注意 die down（漸漸平息）與 hastened to 之間的因果節奏。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "withdraw / favor",
+      "sentence": "Even when his documentary fell out of favor with early sponsors, the director refused to withdraw from the festival or soften the film's honest ending.",
+      "sentenceZh": "即使他的紀錄片一度不受早期贊助商青睞，這位導演仍拒絕退出影展，也不願軟化影片誠實的結局。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m03.mp3",
+      "prompt": "關於這位導演的決定，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他為了留住贊助商而大幅修改了紀錄片的結局"
+        },
+        {
+          "key": "B",
+          "text": "他因資金不足而被迫撤回影展的參賽資格"
+        },
+        {
+          "key": "C",
+          "text": "他認為早期贊助商的意見比影展評審更值得參考"
+        },
+        {
+          "key": "D",
+          "text": "儘管失去部分贊助支持，他仍堅持原有創作並繼續參展"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even when 帶出逆境（失寵於贊助商），後句 refused to withdraw or soften 顯示其創作原則堅定。",
+      "phraseNote": "fall out of favor with（不再受……青睞）；withdraw from（退出）。",
+      "tip": "留意 refused to 後面連接兩個並列的動作 withdraw 和 soften，都是他拒絕妥協的項目。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "defensive / review",
+      "sentence": "Instead of growing defensive after reading the harsh review, Maya highlighted three valid points and immediately revised the second half of her draft.",
+      "sentenceZh": "瑪雅讀完那篇嚴厲的評論後，不但沒有變得充滿戒心，反而標出三個有道理的建議，並立刻修改草稿的後半段。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m04.mp3",
+      "prompt": "說話者對瑪雅處理批評的方式持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為她太容易受影評動搖，缺乏自己的創作主見"
+        },
+        {
+          "key": "B",
+          "text": "肯定她能冷靜接納建設性批評並迅速改進作品"
+        },
+        {
+          "key": "C",
+          "text": "覺得那篇嚴厲的評論對她的草稿完全沒有幫助"
+        },
+        {
+          "key": "D",
+          "text": "遺憾她只修改了後半段而忽略了開頭的問題"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Instead of growing defensive 對比出她的成熟度，highlighted valid points 與 revised 顯示積極改進。",
+      "phraseNote": "grow defensive（變得防衛）；valid points（有道理的觀點）。",
+      "tip": "聽到 Instead of 要特別注意後面真正發生的正向行為。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "diligence / gifted",
+      "sentence": "People love calling him a gifted storyteller, yet anyone who worked behind the scenes knows his nomination came from sheer diligence and endless rewrites.",
+      "sentenceZh": "人們總愛稱他是有天賦的說書人，但任何在幕後共事過的人都知道，他的提名來自純粹的勤奮與無數次改稿。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m05.mp3",
+      "prompt": "說話者最主要想強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他的成功主要歸功於長期苦功與改寫，而非僅靠天賦"
+        },
+        {
+          "key": "B",
+          "text": "幕後工作人員其實並不認同他獲得獎項提名"
+        },
+        {
+          "key": "C",
+          "text": "沒有天賦的創作者即使不斷改稿也無法拍出好片"
+        },
+        {
+          "key": "D",
+          "text": "觀眾只重視故事的娛樂性，不在乎劇本是否經過修改"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "yet 形成關鍵轉折，否定「純靠天賦」的表面印象，強調 sheer diligence（純粹的勤奮）。",
+      "phraseNote": "behind the scenes（在幕後）；sheer diligence（純粹的勤奮）。",
+      "tip": "轉折詞 yet 之後的句子就是說話者的核心立場。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "confession / silence",
+      "sentence": "A heavy silence hung over the banquet room during his confession, not because guests disapproved, but because his honesty struck a deep chord with everyone.",
+      "sentenceZh": "在他告白期間，宴會廳籠罩著一片深沉的寂靜，不是因為來賓不認同，而是因為他的坦誠深深觸動了每個人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m06.mp3",
+      "prompt": "現場之所以陷入寂靜，真正的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "來賓覺得他的發言過於冗長而失去耐心"
+        },
+        {
+          "key": "B",
+          "text": "多數人反對他在正式晚宴上談論私事"
+        },
+        {
+          "key": "C",
+          "text": "他真誠的告白引發了全場聽眾強烈的共鳴"
+        },
+        {
+          "key": "D",
+          "text": "音響設備突然故障導致大家聽不清楚內容"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "not because A, but because B 明確排除「不認同」，點出真正原因是「深受觸動」。",
+      "phraseNote": "strike a deep chord with（深深觸動……的心弦）。",
+      "tip": "聽到 not because... but because... 時，答案幾乎都落在 but because 之後。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "transfer / wit",
+      "sentence": "What surprised critics most was how naturally she transferred her stand-up wit into documentary interviews, helping nervous teens open up on camera.",
+      "sentenceZh": "最讓影評驚訝的是，她能如此自然地把單口喜劇的機智轉化到紀錄片訪談中，幫助緊張的青少年在鏡頭前敞開心扉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m07.mp3",
+      "prompt": "她的喜劇背景對拍攝紀錄片帶來了什麼幫助？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓影片充滿爆笑橋段，取代了原本嚴肅的議題"
+        },
+        {
+          "key": "B",
+          "text": "使影評人對她的訪談專業度產生不少質疑"
+        },
+        {
+          "key": "C",
+          "text": "縮短了整個團隊在戶外勘景與剪輯的時間"
+        },
+        {
+          "key": "D",
+          "text": "幫助她在訪談時化解緊張氣氛，讓受訪青少年願意真心分享"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "helping nervous teens open up on camera 直接說明她的機智在紀錄片訪談中的實際效用。",
+      "phraseNote": "transfer A into B（將 A 轉化為 B）；open up（敞開心扉）。",
+      "tip": "留意分詞構句 helping... 補充說明前面行為所帶來的正面結果。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "halt / oversee",
+      "sentence": "The producer chose to halt filming for a week so she could personally oversee the research and make sure no single perspective was neglected.",
+      "sentenceZh": "製作人決定暫停拍攝一週，好讓自己能親自監督資料查核，確保沒有任何一方的觀點遭到忽視。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m08.mp3",
+      "prompt": "製作人暫停拍攝一週的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "等待天氣放晴以便重新拍攝戶外場景"
+        },
+        {
+          "key": "B",
+          "text": "親自把關研究內容，確保影片呈現多元且完整的視角"
+        },
+        {
+          "key": "C",
+          "text": "給疲憊的攝影師與剪輯團隊一週的帶薪休假"
+        },
+        {
+          "key": "D",
+          "text": "重新招募新的受訪者以取代原本的主角"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "so she could personally oversee... and make sure... 明確交代停拍是為了確保資料嚴謹與觀點均衡。",
+      "phraseNote": "halt filming（暫停拍攝）；neglect a perspective（忽視某種觀點）。",
+      "tip": "注意 so she could 後面引導的目的子句，以及 no single perspective was neglected 的雙重肯定意涵。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "guarantee / plot",
+      "sentence": "A clever plot twist may grab viewers for ten minutes, yet it can never guarantee lasting respect if the documentary feels dishonest.",
+      "sentenceZh": "巧妙的情節反轉或許能抓住觀眾十分鐘，但如果紀錄片顯得不夠真誠，它永遠無法保證贏得長久的尊重。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m09.mp3",
+      "prompt": "說話者對紀錄片創作的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "真誠比花俏的情節轉折更能贏得觀眾長久的敬重"
+        },
+        {
+          "key": "B",
+          "text": "紀錄片應該盡量安排越多反轉情節越好"
+        },
+        {
+          "key": "C",
+          "text": "觀眾通常只在前十分鐘內決定是否喜歡一部片"
+        },
+        {
+          "key": "D",
+          "text": "只要題材感人，即使內容不實也能獲得好評"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "may... yet it can never guarantee 凸顯「短期吸睛」與「長期尊重」的落差，強調誠實才是根本。",
+      "phraseNote": "plot twist（情節反轉）；lasting respect（長久的尊重）。",
+      "tip": "辨識 may... yet... 的讓步轉折架構，重點在後半句的條件 if the documentary feels dishonest。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "modest / applause",
+      "sentence": "While the crowd burst into applause for his nomination, the modest director pointed straight toward his sound operator and asked everyone to cheer for her instead.",
+      "sentenceZh": "當全場為他的提名爆出熱烈掌聲時，這位謙虛的導演直接指向他的收音師，請大家改為她喝采。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m10.mp3",
+      "prompt": "導演的這個舉動展現了什麼特質？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他對自己獲得提名感到意外，甚至想放棄領獎"
+        },
+        {
+          "key": "B",
+          "text": "他認為現場掌聲不夠熱烈，希望氣氛更嗨一點"
+        },
+        {
+          "key": "C",
+          "text": "他不居功，願意把榮耀歸給在幕後付出的團隊夥伴"
+        },
+        {
+          "key": "D",
+          "text": "他暗示收音師在拍攝期間犯了錯需要彌補"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "pointed straight toward his sound operator 與 cheer for her instead 具體呈現他的謙遜與團隊精神。",
+      "phraseNote": "burst into applause（爆出掌聲）；cheer for（為……喝采）。",
+      "tip": "留意 instead 放在句尾，表示「把掌聲轉給她而不是自己」。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "offense / tension",
+      "sentence": "He did not mean any offense with his teasing opener, though he admitted later that misreading the room only added unnecessary tension.",
+      "sentenceZh": "他用調侃的方式開場並無冒犯之意，不過他事後承認，誤判現場氣氛只徒增了不必要的緊張感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m11.mp3",
+      "prompt": "關於這位講者事後的反省，下列何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他堅持自己的開場白非常成功，觀眾太過敏感"
+        },
+        {
+          "key": "B",
+          "text": "他承認自己原本就是故意挑起現場的對立情緒"
+        },
+        {
+          "key": "C",
+          "text": "他決定以後不再擔任任何公開活動的主持人"
+        },
+        {
+          "key": "D",
+          "text": "他雖無意冒犯，但承認自己沒看懂場合導致氣氛緊繃"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "did not mean any offense 說明主觀無惡意，though he admitted 帶出他對「誤判場合」的反省。",
+      "phraseNote": "mean no offense（無意冒犯）；misread the room（誤判現場氣氛）。",
+      "tip": "注意 though 引導的轉折，同時掌握「無意冒犯」與「承認失策」兩層意思。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "on contact with / draft",
+      "sentence": "Her neatly outlined draft fell apart on contact with the real neighborhood, yet that messy surprise led her to a far richer human story.",
+      "sentenceZh": "她原本架構整齊的初稿一接觸到真實社區就瓦解了，但那場混亂的意外卻引領她走向一個更豐富動人的故事。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m12.mp3",
+      "prompt": "這句話想表達創作過程中常見的哪種現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "事先撰寫草稿完全是多餘且浪費時間的做法"
+        },
+        {
+          "key": "B",
+          "text": "現實往往打破原先設想，卻可能激發出更深刻的作品"
+        },
+        {
+          "key": "C",
+          "text": "社區居民拒絕配合拍攝，迫使她徹底放棄企劃"
+        },
+        {
+          "key": "D",
+          "text": "混亂的拍攝現場通常會導致紀錄片失去焦點"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "fell apart on contact with 看似挫折，但 yet 轉折指出它帶來了 a far richer human story。",
+      "phraseNote": "fall apart（瓦解；行不通）；on contact with（一接觸到……）。",
+      "tip": "留意 yet 後面形容詞比較級 far richer，透露說話者對這場意外抱持正向評價。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "consistent / sudden",
+      "sentence": "What separates professionals from beginners is not a single sudden hit, but consistent effort during quiet months when nobody is watching.",
+      "sentenceZh": "區分專業人士與新手的不是一次突然的爆紅，而是在沒人注視的平靜月份裡依然持之以恆的努力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m13.mp3",
+      "prompt": "說話者認為專業創作者最重要的特質是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在無人喝采的低潮或日常中，仍能維持穩定的努力"
+        },
+        {
+          "key": "B",
+          "text": "必須在出道初期就推出一部爆紅的代表作"
+        },
+        {
+          "key": "C",
+          "text": "善於在社群媒體上吸引大眾持續關注自己"
+        },
+        {
+          "key": "D",
+          "text": "比新手更懂得把握突如其來的運氣與機會"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "not A, but B 明確對比「一次突然爆紅」與「無人關注時的持續努力」。",
+      "phraseNote": "separate A from B（區分 A 與 B）；consistent effort（持之以恆的努力）。",
+      "tip": "聽到 not a single... but... 句型時，重點永遠放在 but 後面。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "expose / painful",
+      "sentence": "She hesitated before exposing such a painful family chapter onscreen, yet her mother encouraged her to keep the scene so other teens would feel less alone.",
+      "sentenceZh": "在把如此痛苦的家庭篇章搬上銀幕前她曾猶豫過，但她的母親鼓勵她保留那一幕，好讓其他青少年覺得不再孤單。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m14.mp3",
+      "prompt": "她最後決定保留那一幕的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "影展評審要求紀錄片必須包含家庭衝突畫面"
+        },
+        {
+          "key": "B",
+          "text": "剪輯師認為刪掉那一幕會讓整部片時間太短"
+        },
+        {
+          "key": "C",
+          "text": "母親支持她分享真實經歷，希望能帶給其他青少年安慰"
+        },
+        {
+          "key": "D",
+          "text": "她想藉此公開指責家人過去對她的不理解"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "yet her mother encouraged her... so other teens would feel less alone 直接點出保留該場景的動機。",
+      "phraseNote": "expose a chapter onscreen（將某段經歷搬上銀幕）；feel less alone（覺得不那麼孤單）。",
+      "tip": "注意 so 引導的目的子句，說明留下這場戲是為了幫助其他有類似處境的青少年。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "in favor with / stand by",
+      "sentence": "Trends in entertainment shift every season, so you cannot chase whatever is in favor with online crowds if you want to stand by your own voice.",
+      "sentenceZh": "娛樂圈的潮流每季都在變，所以如果你想堅持自己的聲音，就不能一味追逐網路大眾當下偏好的東西。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m15.mp3",
+      "prompt": "說話者給創作者的建議是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應該密切追蹤每季的網路流行趨勢並立刻跟風"
+        },
+        {
+          "key": "B",
+          "text": "在作品不受歡迎時就該立刻轉換創作領域"
+        },
+        {
+          "key": "C",
+          "text": "網路觀眾的喜好比影評人的意見更具參考價值"
+        },
+        {
+          "key": "D",
+          "text": "別盲目迎合短暫潮流，才能守住自己獨特的創作立場"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "cannot chase whatever is in favor with... if you want to stand by your own voice 明確勸誡別盲目跟風。",
+      "phraseNote": "be in favor with（受到……青睞）；stand by one's voice（堅持自己的聲音）。",
+      "tip": "留意因果詞 so 與否定建議 cannot chase，語氣是在提醒創作者守住初心。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "banquet / tension",
+      "sentence": "Before the winners were announced, the host shared a funny story about dropping his own trophy, instantly easing the tension across the banquet tables.",
+      "sentenceZh": "在得獎名單揭曉前，主持人分享了自己弄掉獎盃的糗事，瞬間緩和了整個晚宴餐桌間的緊張氣氛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m16.mp3",
+      "prompt": "主持人分享自己弄掉獎盃的故事達到了什麼效果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓來賓擔心今晚的頒獎流程會再次出錯"
+        },
+        {
+          "key": "B",
+          "text": "用自嘲幽默成功化解了揭曉獎項前的緊繃氣氛"
+        },
+        {
+          "key": "C",
+          "text": "暗示今年的獎盃設計比往年更加脆弱易碎"
+        },
+        {
+          "key": "D",
+          "text": "引起主辦單位對他不夠莊重的不滿"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "shared a funny story... instantly easing the tension 直接說明自嘲故事帶來放鬆全場的效果。",
+      "phraseNote": "ease the tension（緩和緊張氣氛）。",
+      "tip": "注意 instantly easing 這個結果分詞片語，點出幽默的即時作用。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "nominate as / modest",
+      "sentence": "When classmates nominated him as the documentary club leader, he accepted with a modest smile and promised to listen to every quiet member.",
+      "sentenceZh": "當同學提名他擔任紀錄片社團社長時，他帶著謙虛的微笑接受了，並承諾會傾聽每一位安靜成員的意見。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m17.mp3",
+      "prompt": "這句話顯示他對擔任社長的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "謙遜接任並重視包容社團裡每個人的聲音"
+        },
+        {
+          "key": "B",
+          "text": "因為害怕承擔責任而婉拒了同學的提名"
+        },
+        {
+          "key": "C",
+          "text": "認為安靜的成員應該多發言否則難以融入"
+        },
+        {
+          "key": "D",
+          "text": "覺得自己比其他同學更有資格領導社團"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "accepted with a modest smile 與 promised to listen to every quiet member 表現出謙虛與包容。",
+      "phraseNote": "nominate sb as（提名某人擔任……）；accept with a modest smile（謙虛微笑接受）。",
+      "tip": "留意 accepted 與 promised 兩個正向動詞，排除婉拒或傲慢的選項。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "neglect / diligent",
+      "sentence": "Even the most diligent director can neglect an obvious detail after staring at the same editing screen for twelve straight hours.",
+      "sentenceZh": "即使是最勤奮的導演，在連續盯著同一個剪輯畫面十二小時後，也可能會忽略一個顯而易見的細節。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m18.mp3",
+      "prompt": "說話者想藉這句話提醒什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "勤奮的導演通常不需要其他剪輯師的協助"
+        },
+        {
+          "key": "B",
+          "text": "剪輯工作每天至少要投入十二小時才能完成"
+        },
+        {
+          "key": "C",
+          "text": "過度疲勞會讓人產生盲點，適度休息或他人檢視很重要"
+        },
+        {
+          "key": "D",
+          "text": "明顯的細節錯誤只會發生在新手導演的作品中"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even the most diligent... can neglect after twelve straight hours 指出長時間疲勞會導致失誤。",
+      "phraseNote": "twelve straight hours（連續十二小時）；neglect an obvious detail（忽略明顯細節）。",
+      "tip": "聽到 Even the most... can... 通常是提醒「再優秀的人也有極限」。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "confess / painful",
+      "sentence": "Looking back, she confessed that losing her first student competition hurt at the time, though it pushed her to study camera work much more seriously.",
+      "sentenceZh": "回首過去，她坦承第一次學生比賽落敗在當時確實很難受，不過那次挫敗促使她更認真地鑽研攝影技術。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/m19.mp3",
+      "prompt": "她現在如何看待當年那次比賽落敗？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她至今仍認為當時評審的評分標準不夠公平"
+        },
+        {
+          "key": "B",
+          "text": "那次經驗讓她決定放棄攝影改行寫劇本"
+        },
+        {
+          "key": "C",
+          "text": "她覺得當時的痛苦毫無意義，只浪費了寶貴時間"
+        },
+        {
+          "key": "D",
+          "text": "雖然當時很挫折，但如今回看卻成了精進實力的契機"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "hurt at the time 對比 though it pushed her to study much more seriously，展現正向反思。",
+      "phraseNote": "Looking back（回首過去）；push sb to + V（促使某人去做……）。",
+      "tip": "留意 Looking back 與 though 引導的轉折，重點在她後來的成長收穫。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "applause / step onto the stage",
+      "sentence": "Standing backstage, he realized that loud applause fades within minutes, whereas an honest story stays with people long after they leave the theater.",
+      "sentenceZh": "站在後台時，他體悟到熱烈的掌聲幾分鐘內就會消散，而一個真誠的故事在人們離開戲院很久之後仍會留在心中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/m20.mp3",
+      "prompt": "他站在後台時領悟到了什麼道理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "現場觀眾的掌聲大小決定了一部影片的價值"
+        },
+        {
+          "key": "B",
+          "text": "短暫的喝采終會過去，真誠動人的故事才能長久留存"
+        },
+        {
+          "key": "C",
+          "text": "觀眾離開戲院後很快就會忘記紀錄片的細節"
+        },
+        {
+          "key": "D",
+          "text": "站在後台比站在舞台上更能聽清楚觀眾的反應"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "whereas 鮮明對比 fades within minutes（幾分鐘消散）與 stays with people long after（長久留存）。",
+      "phraseNote": "fade within minutes（幾分鐘內消散）；stay with people（留在人們心中）。",
+      "tip": "聽到對比連接詞 whereas，前後兩句正好呈現「短暫掌聲」與「長久故事」的價值高下。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you hear that our former school comedian was nominated for a documentary award?",
+      "stemZh": "你聽說我們學校以前的喜劇社學長獲得紀錄片獎項提名了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L21/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I booked a round-trip ticket to the banquet yesterday.",
+          "zh": "有啊，我昨天訂了去晚宴的來回機票。",
+          "audio": "sail-listening/audio/G2-L21/r01_a.mp3",
+          "trap": "答非所問：對方分享提名消息，而非詢問機票預訂。"
+        },
+        {
+          "key": "B",
+          "text": "Really? That's awesome—his storytelling always had a thoughtful side.",
+          "zh": "真的嗎？太棒了——他說故事向來都有很有深度的一面。",
+          "audio": "sail-listening/audio/G2-L21/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I forgot to bring my comic book to class.",
+          "zh": "沒有，我忘了把漫畫書帶去上課。",
+          "audio": "sail-listening/audio/G2-L21/r01_c.mp3",
+          "trap": "同音干擾：把 comedian（喜劇演員）誤聯想到 comic book（漫畫書）。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the awards ceremony starts at seven in the gym.",
+          "zh": "其實頒獎典禮七點在體育館開始。",
+          "audio": "sail-listening/audio/G2-L21/r01_d.mp3",
+          "trap": "文意偏離：未回應對方提到的驚喜消息。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "former school comedian nominated for a documentary award ↔ Really? That's awesome—his storytelling always had a thoughtful side",
+      "explanation": "對方分享昔日喜劇社同學入圍紀錄片獎的好消息，(B) 表達驚喜祝賀並呼應他的說故事實力，最自然貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did you hasten to change the subject during the Q&A session?",
+      "stemZh": "你在問答時間為什麼連忙轉移話題？",
+      "stemAudio": "sail-listening/audio/G2-L21/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I noticed my joke sounded a bit offensive to one of the guests.",
+          "zh": "我注意到我的笑話對其中一位來賓聽起來有點冒犯。",
+          "audio": "sail-listening/audio/G2-L21/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the train station is only five minutes from the theater.",
+          "zh": "因為火車站離戲院只要五分鐘。",
+          "audio": "sail-listening/audio/G2-L21/r02_b.mp3",
+          "trap": "答非所問：與問答時間轉移話題的原因無關。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I love studying English and history as my favorite subjects.",
+          "zh": "對啊，我最喜歡的科目是英文和歷史。",
+          "audio": "sail-listening/audio/G2-L21/r02_c.mp3",
+          "trap": "一字多義陷阱：把 subject（話題）誤解為學校科目。"
+        },
+        {
+          "key": "D",
+          "text": "No, the microphone volume was turned up too loud for everyone.",
+          "zh": "沒有，麥克風音量對大家來說開得太大聲了。",
+          "audio": "sail-listening/audio/G2-L21/r02_d.mp3",
+          "trap": "邏輯不符：Why 問句不適合用 No 回應且未說明轉移話題的原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "hasten to change the subject ↔ noticed my joke sounded a bit offensive",
+      "explanation": "問句詢問為何急忙轉移話題，(A) 坦白是因為察覺自己的玩笑可能冒犯來賓，理由完全合理。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Are you planning to withdraw from the student film contest after that harsh review?",
+      "stemZh": "收到那篇嚴厲的評論後，你打算退出學生影展比賽嗎？",
+      "stemAudio": "sail-listening/audio/G2-L21/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, I can withdraw five hundred dollars at the corner bank.",
+          "zh": "沒問題，我可以去轉角銀行領五百元。",
+          "audio": "sail-listening/audio/G2-L21/r03_a.mp3",
+          "trap": "一字多義陷阱：把 withdraw from（退出）誤解成銀行提款。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we need to review Chapter Four before Friday's quiz.",
+          "zh": "對啊，我們週五小考前要複習第四章。",
+          "audio": "sail-listening/audio/G2-L21/r03_b.mp3",
+          "trap": "一字多義陷阱：把 review（影評）誤解成課業複習。"
+        },
+        {
+          "key": "C",
+          "text": "I watched a really funny documentary with my cousin last night.",
+          "zh": "我昨晚和表哥看了一部很好笑的紀錄片。",
+          "audio": "sail-listening/audio/G2-L21/r03_c.mp3",
+          "trap": "文意離題：完全沒回答是否退出比賽。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all—I'm going to use their feedback to fix my rough draft.",
+          "zh": "完全不會——我打算參考他們的建議來修改初稿。",
+          "audio": "sail-listening/audio/G2-L21/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "withdraw from the contest after that harsh review ↔ Not at all—use their feedback to fix my rough draft",
+      "explanation": "對方關心是否因嚴厲評論而退賽，(D) 明確回答不會退賽並打算藉回饋修稿，最符合語境。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How did the modest director react when the hall burst into applause?",
+      "stemZh": "當全場爆出熱烈掌聲時，那位謙虛的導演有什麼反應？",
+      "stemAudio": "sail-listening/audio/G2-L21/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The banquet menu included roasted chicken and vegetable soup.",
+          "zh": "晚宴菜單有烤雞和蔬菜湯。",
+          "audio": "sail-listening/audio/G2-L21/r04_a.mp3",
+          "trap": "文意離題：回答晚宴菜色而非導演的反應。"
+        },
+        {
+          "key": "B",
+          "text": "He paused the video player because the sound stopped working.",
+          "zh": "他暫停了影片播放器，因為聲音壞掉了。",
+          "audio": "sail-listening/audio/G2-L21/r04_b.mp3",
+          "trap": "同音干擾：把 applause（掌聲）誤聽為 pause（暫停）。"
+        },
+        {
+          "key": "C",
+          "text": "She smiled shyly and invited the whole camera crew onstage with her.",
+          "zh": "她害羞地笑了笑，並邀請整個攝影團隊和她一起上台。",
+          "audio": "sail-listening/audio/G2-L21/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't read the director's latest biography yet.",
+          "zh": "沒有，我還沒看過那位導演最新的傳記。",
+          "audio": "sail-listening/audio/G2-L21/r04_d.mp3",
+          "trap": "答非所問：How 問句不適合用 No 回答。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did the modest director react ↔ smiled shyly and invited the whole camera crew onstage",
+      "explanation": "問句問謙虛的導演如何回應掌聲，(C) 描述她害羞微笑並邀團隊同台，完美呼應 modest 的特質。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Do you think a clever plot alone can guarantee a successful documentary?",
+      "stemZh": "你覺得光靠巧妙的情節就能保證紀錄片成功嗎？",
+      "stemAudio": "sail-listening/audio/G2-L21/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not really—without honest interviews, viewers quickly lose interest.",
+          "zh": "不盡然——沒有真誠的訪談，觀眾很快就會失去興趣。",
+          "audio": "sail-listening/audio/G2-L21/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the empty lot behind our school is huge.",
+          "zh": "對啊，我們學校後面那塊空地很大。",
+          "audio": "sail-listening/audio/G2-L21/r05_b.mp3",
+          "trap": "同音干擾：把 plot（情節）誤聽為 lot（空地）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, this camera comes with a two-year warranty.",
+          "zh": "當然，這台相機附有兩年保固。",
+          "audio": "sail-listening/audio/G2-L21/r05_c.mp3",
+          "trap": "詞彙聯想陷阱：由 guarantee 聯想到相機保固，偏離討論主題。"
+        },
+        {
+          "key": "D",
+          "text": "I bought two tickets for the evening screening already.",
+          "zh": "我已經買了兩張晚場放映的票了。",
+          "audio": "sail-listening/audio/G2-L21/r05_d.mp3",
+          "trap": "文意離題：未回應對紀錄片成功條件的看法。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "clever plot alone guarantee success ↔ Not really—without honest interviews, viewers lose interest",
+      "explanation": "對方詢問單靠情節能否保證成功，(A) 委婉否定並點出真誠訪談的重要性，邏輯連貫。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Who will oversee the final editing while Ms. Lin is away at the conference?",
+      "stemZh": "林老師去參加研討會期間，誰會來監督最後的剪輯工作？",
+      "stemAudio": "sail-listening/audio/G2-L21/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She flew overseas to visit her sister in Canada.",
+          "zh": "她飛去海外探望在加拿大的姊姊了。",
+          "audio": "sail-listening/audio/G2-L21/r06_a.mp3",
+          "trap": "同音干擾：把 oversee（監督）誤聽為 overseas（海外）。"
+        },
+        {
+          "key": "B",
+          "text": "Daniel will—he's been diligent about checking every single scene.",
+          "zh": "丹尼爾會負責——他一直很勤奮地檢查每一個場景。",
+          "audio": "sail-listening/audio/G2-L21/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the conference room is on the third floor.",
+          "zh": "對啊，會議室在三樓。",
+          "audio": "sail-listening/audio/G2-L21/r06_c.mp3",
+          "trap": "答非所問：Who 問人，不能用 Yes 與地點回答。"
+        },
+        {
+          "key": "D",
+          "text": "We finished buying new headphones for the studio yesterday.",
+          "zh": "我們昨天剛幫攝影棚買完新耳機。",
+          "audio": "sail-listening/audio/G2-L21/r06_d.mp3",
+          "trap": "文意離題：未說明由誰負責監督剪輯。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Who will oversee the final editing ↔ Daniel will—diligent about checking every single scene",
+      "explanation": "Who 問句詢問接手監督剪輯的人選，(B) 直接指明 Daniel 並補充他細心勤奮的理由，最恰當。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Why did filming come to a sudden halt this afternoon?",
+      "stemZh": "今天下午的拍攝怎麼突然中斷了？",
+      "stemAudio": "sail-listening/audio/G2-L21/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let's walk down the hall to the student lounge.",
+          "zh": "我們沿著走廊去學生交誼廳吧。",
+          "audio": "sail-listening/audio/G2-L21/r07_a.mp3",
+          "trap": "同音干擾：把 halt（中斷）誤聽為 hall（走廊）。"
+        },
+        {
+          "key": "B",
+          "text": "I prefer comedies to serious historical dramas.",
+          "zh": "相較於嚴肅的歷史劇，我更喜歡喜劇。",
+          "audio": "sail-listening/audio/G2-L21/r07_b.mp3",
+          "trap": "文意離題：未解釋拍攝中斷的原因。"
+        },
+        {
+          "key": "C",
+          "text": "No, the afternoon sun wasn't too bright at all.",
+          "zh": "沒有，下午的太陽一點也不刺眼。",
+          "audio": "sail-listening/audio/G2-L21/r07_c.mp3",
+          "trap": "答非所問：Why 問句不適合用 No 回應。"
+        },
+        {
+          "key": "D",
+          "text": "Our main microphone failed, so the sound operator needed time to replace it.",
+          "zh": "我們的主麥克風故障了，所以收音師需要時間更換。",
+          "audio": "sail-listening/audio/G2-L21/r07_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "come to a sudden halt ↔ main microphone failed, needed time to replace it",
+      "explanation": "問句詢問下午停拍原因，(D) 清楚說明收音設備故障需要更換，直接切題。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "I'm nervous about stepping onto the banquet stage for my acceptance speech.",
+      "stemZh": "我一想到要踏上晚宴舞台發表得獎感言就覺得好緊張。",
+      "stemAudio": "sail-listening/audio/G2-L21/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You should definitely order the vegetarian pasta instead.",
+          "zh": "你絕對應該改點素食義大利麵。",
+          "audio": "sail-listening/audio/G2-L21/r08_a.mp3",
+          "trap": "文意離題：未回應對方的緊張情緒。"
+        },
+        {
+          "key": "B",
+          "text": "That's strange, I thought the train left from platform two.",
+          "zh": "真奇怪，我以為火車從第二月台發車。",
+          "audio": "sail-listening/audio/G2-L21/r08_b.mp3",
+          "trap": "答非所問：與上台致詞毫無關聯。"
+        },
+        {
+          "key": "C",
+          "text": "Take a slow breath and start with a light remark—it'll ease the tension.",
+          "zh": "慢慢深呼吸，用一句輕鬆的話開場——那能緩和緊張氣氛。",
+          "audio": "sail-listening/audio/G2-L21/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No thanks, I already finished writing my own speech.",
+          "zh": "不用謝了，我自己已經寫完演講稿了。",
+          "audio": "sail-listening/audio/G2-L21/r08_d.mp3",
+          "trap": "語意錯置：對方只是表達緊張，並未請求幫忙或邀約。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "nervous about stepping onto the stage ↔ Take a slow breath and start with a light remark—ease the tension",
+      "explanation": "對方表達上台前的緊張，(C) 給予深呼吸與輕鬆開場的實用安撫建議，最貼心自然。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Didn't you get defensive when the editor cut your favorite joke from the script?",
+      "stemZh": "剪輯師把你最喜歡的笑話從劇本剪掉時，你難道沒有很防衛生氣嗎？",
+      "stemAudio": "sail-listening/audio/G2-L21/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Honestly, I was annoyed at first, but she proved the pacing worked better without it.",
+          "zh": "老實說我一開始有點煩，但她證明拿掉後節奏更順暢。",
+          "audio": "sail-listening/audio/G2-L21/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the fence around the film studio was freshly painted.",
+          "zh": "對啊，片場周圍的圍欄剛粉刷過。",
+          "audio": "sail-listening/audio/G2-L21/r09_b.mp3",
+          "trap": "同音干擾：把 defensive（防衛的）誤聯想到 fence（圍欄）。"
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't cut my finger while cooking dinner.",
+          "zh": "沒有，我煮晚餐時沒有切到手指。",
+          "audio": "sail-listening/audio/G2-L21/r09_c.mp3",
+          "trap": "一字多義陷阱：把 cut（刪剪劇本）誤解為切傷手指。"
+        },
+        {
+          "key": "D",
+          "text": "The editor usually takes the bus home after six.",
+          "zh": "剪輯師通常六點後搭公車回家。",
+          "audio": "sail-listening/audio/G2-L21/r09_d.mp3",
+          "trap": "文意離題：未回應當時的心理反應。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "get defensive when the editor cut your favorite joke ↔ annoyed at first, but she proved the pacing worked better",
+      "explanation": "問句探詢笑話被刪時的反應，(A) 誠實承認起初不悅但最後被節奏改善說服，回答自然有層次。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "What makes you think Ella is gifted with documentary storytelling?",
+      "stemZh": "是什麼讓你覺得艾拉天生具有拍紀錄片說故事的才華？",
+      "stemAudio": "sail-listening/audio/G2-L21/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She wrapped a lovely birthday gift for our homeroom teacher.",
+          "zh": "她幫我們班導包了一份可愛的生日禮物。",
+          "audio": "sail-listening/audio/G2-L21/r10_a.mp3",
+          "trap": "同根詞陷阱：把 gifted with（天生具有）誤解成送禮 gift。"
+        },
+        {
+          "key": "B",
+          "text": "She listens closely and catches tiny emotions that most people neglect.",
+          "zh": "她會仔細傾聽，並捕捉到大多數人忽略的細微情感。",
+          "audio": "sail-listening/audio/G2-L21/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I told her a funny story during lunch break.",
+          "zh": "對啊，我午休時跟她講了一個好笑的故事。",
+          "audio": "sail-listening/audio/G2-L21/r10_c.mp3",
+          "trap": "答非所問：What 問句不適合用 Yes 回應。"
+        },
+        {
+          "key": "D",
+          "text": "The documentary club meets every Wednesday after school.",
+          "zh": "紀錄片社每週三放學後開會。",
+          "audio": "sail-listening/audio/G2-L21/r10_d.mp3",
+          "trap": "文意離題：回答社團時間而非她的才華所在。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "gifted with documentary storytelling ↔ listens closely and catches tiny emotions most people neglect",
+      "explanation": "問句詢問認為 Ella 有紀錄片天賦的原因，(B) 具體指出她善於傾聽與捕捉細膩情感，切中要點。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Did any of the guests take offense at the host's opening joke?",
+      "stemZh": "有來賓對主持人的開場笑話感到被冒犯嗎？",
+      "stemAudio": "sail-listening/audio/G2-L21/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the guest room upstairs has two comfortable beds.",
+          "zh": "有啊，樓上客房有兩張很舒服的床。",
+          "audio": "sail-listening/audio/G2-L21/r11_a.mp3",
+          "trap": "同詞誤用：只抓到 guest 卻聊起客房設備。"
+        },
+        {
+          "key": "B",
+          "text": "No, the stadium gate opens thirty minutes before kickoff.",
+          "zh": "沒有，球場大門在開球前三十分鐘開放。",
+          "audio": "sail-listening/audio/G2-L21/r11_b.mp3",
+          "trap": "文意離題：把 opening joke 聯想到球場開放時間。"
+        },
+        {
+          "key": "C",
+          "text": "The host wore a dark blue suit with a silver tie.",
+          "zh": "主持人穿了一套深藍西裝配銀色領帶。",
+          "audio": "sail-listening/audio/G2-L21/r11_c.mp3",
+          "trap": "答非所問：未回應來賓是否感到冒犯。"
+        },
+        {
+          "key": "D",
+          "text": "A few looked uncomfortable, so he hastened to apologize right away.",
+          "zh": "有幾位看起來不太自在，所以他立刻連忙道歉了。",
+          "audio": "sail-listening/audio/G2-L21/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "take offense at the opening joke ↔ A few looked uncomfortable, hastened to apologize",
+      "explanation": "對方關心開場笑話是否冒犯來賓，(D) 回答確實有人不自在且主持人已火速致歉，最符合情境。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "How did you manage to stay consistent while filming for an entire year?",
+      "stemZh": "你在長達一年的拍攝期間，是怎麼做到始終如一、持之以恆的？",
+      "stemAudio": "sail-listening/audio/G2-L21/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The weather forecast predicts consistent rain all weekend.",
+          "zh": "氣象預報預測整個週末都會持續下雨。",
+          "audio": "sail-listening/audio/G2-L21/r12_a.mp3",
+          "trap": "同字干擾：重複 consistent 但轉移到天氣。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I stayed at my aunt's apartment near the harbor.",
+          "zh": "對啊，我住在阿姨靠近港口的公寓裡。",
+          "audio": "sail-listening/audio/G2-L21/r12_b.mp3",
+          "trap": "一字多義陷阱：把 stay consistent（保持一致）誤解成借住某處。"
+        },
+        {
+          "key": "C",
+          "text": "I set small weekly goals and reviewed my rough notes every Sunday.",
+          "zh": "我設定每週小目標，而且每個星期天都會檢視我的筆記草稿。",
+          "audio": "sail-listening/audio/G2-L21/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "That film won best sound design at last year's awards.",
+          "zh": "那部片去年在頒獎典禮上贏了最佳音效設計。",
+          "audio": "sail-listening/audio/G2-L21/r12_d.mp3",
+          "trap": "文意離題：未說明維持恆心的方法。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "manage to stay consistent ↔ set small weekly goals and reviewed rough notes every Sunday",
+      "explanation": "How 問句請教維持長期拍攝紀律的方法，(C) 分享設定每週小目標與固定檢視的具體做法，最恰當。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why are personal documentaries suddenly so in favor with teenage audiences?",
+      "stemZh": "個人紀錄片怎麼突然這麼受青少年觀眾青睞？",
+      "stemAudio": "sail-listening/audio/G2-L21/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because they expose real struggles instead of pretending life is always smooth.",
+          "zh": "因為它們揭露真實的掙扎，而不是假裝人生總是一帆風順。",
+          "audio": "sail-listening/audio/G2-L21/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Could you do me a favor and turn off the projector?",
+          "zh": "可以幫我一個忙把投影機關掉嗎？",
+          "audio": "sail-listening/audio/G2-L21/r13_b.mp3",
+          "trap": "詞彙干擾：把 in favor with（受青睞）誤換成 do a favor（幫忙）。"
+        },
+        {
+          "key": "C",
+          "text": "My favorite snack at the movie theater is caramel popcorn.",
+          "zh": "我在電影院最喜歡的零食是焦糖爆米花。",
+          "audio": "sail-listening/audio/G2-L21/r13_c.mp3",
+          "trap": "同根詞干擾：由 favor 聯想到 favorite snack。"
+        },
+        {
+          "key": "D",
+          "text": "No, the theater tickets sold out before noon today.",
+          "zh": "沒有，戲院門票今天中午前就賣光了。",
+          "audio": "sail-listening/audio/G2-L21/r13_d.mp3",
+          "trap": "答非所問：Why 問句不適合用 No 回答。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why so in favor with teenage audiences ↔ Because they expose real struggles instead of pretending life is smooth",
+      "explanation": "對方問個人紀錄片受青少年歡迎的原因，(A) 點出「真實揭露掙扎而非粉飾太平」，分析深刻自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Should we nominate Leo as our class representative for the film festival?",
+      "stemZh": "我們要不要提名里歐當我們班的影展代表？",
+      "stemAudio": "sail-listening/audio/G2-L21/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't know his phone number by heart.",
+          "zh": "不用，我沒有把他的電話號碼背起來。",
+          "audio": "sail-listening/audio/G2-L21/r14_a.mp3",
+          "trap": "文意離題：與是否提名他當代表無關。"
+        },
+        {
+          "key": "B",
+          "text": "Definitely—he's diligent, modest, and great at speaking in public.",
+          "zh": "當然好——他勤奮、謙虛，又很擅長公開演講。",
+          "audio": "sail-listening/audio/G2-L21/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The festival poster looks really colorful on the bulletin board.",
+          "zh": "影展海報貼在布告欄上看起來色彩好繽紛。",
+          "audio": "sail-listening/audio/G2-L21/r14_c.mp3",
+          "trap": "文意離題：談論海報而非人選。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I already watched that movie twice last month.",
+          "zh": "對啊，我上個月已經看過那部電影兩次了。",
+          "audio": "sail-listening/audio/G2-L21/r14_d.mp3",
+          "trap": "答非所問：未回應提名的提議。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "nominate Leo as class representative ↔ Definitely—diligent, modest, and great at speaking in public",
+      "explanation": "對方提議提名 Leo 擔任代表，(B) 爽快贊成並舉出他的三項優點，回應最完整。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Was it painful to watch your very first comedy performance on video?",
+      "stemZh": "重看自己人生第一場喜劇演出的影片，會覺得很痛苦尷尬嗎？",
+      "stemAudio": "sail-listening/audio/G2-L21/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my shoulder still hurts from carrying the tripod.",
+          "zh": "會啊，我扛腳架扛到現在肩膀還在痛。",
+          "audio": "sail-listening/audio/G2-L21/r15_a.mp3",
+          "trap": "語境誤解：把心理上的 painful（尷尬難受）誤解成身體痠痛。"
+        },
+        {
+          "key": "B",
+          "text": "No, I painted the stage background blue yesterday.",
+          "zh": "沒有，我昨天把舞台背景漆成藍色了。",
+          "audio": "sail-listening/audio/G2-L21/r15_b.mp3",
+          "trap": "同音干擾：把 painful 誤聽為 painted。"
+        },
+        {
+          "key": "C",
+          "text": "The video camera battery takes two hours to recharge.",
+          "zh": "攝影機電池需要兩小時才能充飽電。",
+          "audio": "sail-listening/audio/G2-L21/r15_c.mp3",
+          "trap": "文意離題：未回答重看影片的感受。"
+        },
+        {
+          "key": "D",
+          "text": "A little at first, yet it showed me how much my timing has improved.",
+          "zh": "一開始有點難受，不過那也讓我看到自己的節奏感進步了多少。",
+          "audio": "sail-listening/audio/G2-L21/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "painful to watch your very first performance ↔ A little at first, yet showed how much timing has improved",
+      "explanation": "問句問重看初登台影片是否很尷尬，(D) 坦承起初確實有點難受但看見自身進步，回答真誠自然。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Did your interview plan change much on contact with the actual fishermen?",
+      "stemZh": "你的訪談計畫一接觸到真正的漁民後，有改變很多嗎？",
+      "stemAudio": "sail-listening/audio/G2-L21/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, I'll save your contact information in my phone right now.",
+          "zh": "沒問題，我現在就把你的聯絡資訊存進手機。",
+          "audio": "sail-listening/audio/G2-L21/r16_a.mp3",
+          "trap": "一字多義陷阱：把 on contact with（一接觸到）誤解為聯絡資訊。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I prefer grilled fish with a squeeze of lemon.",
+          "zh": "對啊，我比較喜歡烤魚擠一點檸檬汁。",
+          "audio": "sail-listening/audio/G2-L21/r16_b.mp3",
+          "trap": "文意離題：只抓到 fishermen 聯想到吃魚。"
+        },
+        {
+          "key": "C",
+          "text": "Completely—their real stories were far richer than anything I had drafted.",
+          "zh": "完全改變了——他們真實的故事比我草擬的任何內容都豐富得多。",
+          "audio": "sail-listening/audio/G2-L21/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the fishing boat returned to the harbor before dawn.",
+          "zh": "沒有，漁船天亮前就回到港口了。",
+          "audio": "sail-listening/audio/G2-L21/r16_d.mp3",
+          "trap": "答非所問：未回應訪談計畫是否調整。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "interview plan change on contact with actual fishermen ↔ Completely—real stories far richer than drafted",
+      "explanation": "對方問實際接觸受訪者後計畫是否改變，(C) 表示徹底改觀並稱讚真實故事遠勝草稿，最貼切。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why did you stand by that quiet ending when two reviewers asked for more drama?",
+      "stemZh": "當兩位影評要求多一點戲劇張力時，你為什麼仍堅持那個平靜的結局？",
+      "stemAudio": "sail-listening/audio/G2-L21/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because real life rarely wraps up with dramatic speeches, and I wanted honesty.",
+          "zh": "因為真實人生很少用戲劇化的演說收尾，而我想要呈現誠實。",
+          "audio": "sail-listening/audio/G2-L21/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I stood by the entrance waiting for the rain to stop.",
+          "zh": "我站在入口旁邊等雨停。",
+          "audio": "sail-listening/audio/G2-L21/r17_b.mp3",
+          "trap": "一字多義陷阱：把 stand by（堅持立場）誤解成站在某處旁邊。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, our school drama club is performing next Friday.",
+          "zh": "對啊，我們學校戲劇社下週五要演出。",
+          "audio": "sail-listening/audio/G2-L21/r17_c.mp3",
+          "trap": "答非所問：Why 問句不適合用 Yes 回應，且誤解 drama。"
+        },
+        {
+          "key": "D",
+          "text": "The two reviewers sat in the front row during the screening.",
+          "zh": "那兩位影評在放映時坐在第一排。",
+          "audio": "sail-listening/audio/G2-L21/r17_d.mp3",
+          "trap": "文意離題：未解釋堅持結局的原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "stand by that quiet ending ↔ real life rarely wraps up with dramatic speeches, wanted honesty",
+      "explanation": "問句詢問堅持平靜結局的理由，(A) 點出「真實人生少有浮誇收尾、追求誠實」的創作理念，極具說服力。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "I must confess that I almost skipped the documentary screening tonight.",
+      "stemZh": "我必須坦白，我今晚差點就沒來這場紀錄片放映會了。",
+      "stemAudio": "sail-listening/audio/G2-L21/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Don't worry, the screen is clean and easy to see from here.",
+          "zh": "別擔心，銀幕很乾淨，從這裡看得很清楚。",
+          "audio": "sail-listening/audio/G2-L21/r18_a.mp3",
+          "trap": "同詞誤用：把 screening（放映會）誤解為銀幕乾淨與否。"
+        },
+        {
+          "key": "B",
+          "text": "I'm glad you came—the director's honest confession onstage was unforgettable.",
+          "zh": "很高興你來了——導演在台上的誠實告白令人難忘。",
+          "audio": "sail-listening/audio/G2-L21/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't skip breakfast before coming to school.",
+          "zh": "沒有，我來上學前沒有跳過早餐。",
+          "audio": "sail-listening/audio/G2-L21/r18_c.mp3",
+          "trap": "一字多義陷阱：由 skip 聯想到不吃早餐。"
+        },
+        {
+          "key": "D",
+          "text": "You can buy the guidebook at the museum gift shop.",
+          "zh": "你可以在博物館禮品店買到導覽手冊。",
+          "audio": "sail-listening/audio/G2-L21/r18_d.mp3",
+          "trap": "文意離題：與紀錄片放映會無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "almost skipped the screening ↔ glad you came—director's confession onstage was unforgettable",
+      "explanation": "對方坦白差點缺席放映會，(B) 回應「還好你來了」並稱讚現場亮點，是最自然的日常對話。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Who deserves the most credit behind the scenes of your nominated film?",
+      "stemZh": "在你入圍的這部影片幕後，誰最值得獲得肯定？",
+      "stemAudio": "sail-listening/audio/G2-L21/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You can pay with cash or a credit card at the counter.",
+          "zh": "你可以在櫃檯用現金或信用卡付款。",
+          "audio": "sail-listening/audio/G2-L21/r19_a.mp3",
+          "trap": "一字多義陷阱：把 credit（功勞）誤解為信用卡。"
+        },
+        {
+          "key": "B",
+          "text": "The opening scene was filmed along the east coast at sunrise.",
+          "zh": "開場戲是在日出時分於東海岸拍攝的。",
+          "audio": "sail-listening/audio/G2-L21/r19_b.mp3",
+          "trap": "同詞干擾：把 behind the scenes（幕後）誤接成談論開場戲。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I always read the closing credits before leaving my seat.",
+          "zh": "對啊，我離開座位前一定會看完片尾名單。",
+          "audio": "sail-listening/audio/G2-L21/r19_c.mp3",
+          "trap": "答非所問：Who 問句不適合用 Yes 回應。"
+        },
+        {
+          "key": "D",
+          "text": "Honestly, our diligent editors—they spent months shaping hundreds of hours of footage.",
+          "zh": "老實說，是我們勤奮的剪輯師——他們花了幾個月整理數百小時的素材。",
+          "audio": "sail-listening/audio/G2-L21/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Who deserves the most credit behind the scenes ↔ diligent editors—spent months shaping footage",
+      "explanation": "Who 問句請教幕後最大功臣，(D) 明確指出勤奮的剪輯團隊並說明其貢獻，回答最精準。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Contrary to my expectations, your speech had the whole banquet laughing and tearing up.",
+      "stemZh": "與我預期相反，你的演講讓整個晚宴又笑又感動落淚。",
+      "stemAudio": "sail-listening/audio/G2-L21/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I expect the bus will arrive in about ten minutes.",
+          "zh": "我預計公車大約十分鐘後會到。",
+          "audio": "sail-listening/audio/G2-L21/r20_a.mp3",
+          "trap": "同詞干擾：由 expectations 跳到等公車。"
+        },
+        {
+          "key": "B",
+          "text": "Be careful not to tear that paper ticket in half.",
+          "zh": "小心別把那張紙本門票撕成兩半。",
+          "audio": "sail-listening/audio/G2-L21/r20_b.mp3",
+          "trap": "同形異義陷阱：把 tear up（感動落淚）誤解成撕破紙張。"
+        },
+        {
+          "key": "C",
+          "text": "Thanks—blending comedy with honest emotion is what I've worked toward for years.",
+          "zh": "謝謝你——把喜劇與真摯情感融合在一起，正是我多年來努力的方向。",
+          "audio": "sail-listening/audio/G2-L21/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I wasn't invited to the banquet last autumn.",
+          "zh": "沒有，我去年秋天沒有受邀參加晚宴。",
+          "audio": "sail-listening/audio/G2-L21/r20_d.mp3",
+          "trap": "答非所問：未回應對方對今晚演講的讚美。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "speech had the whole banquet laughing and tearing up ↔ Thanks—blending comedy with honest emotion",
+      "explanation": "對方稱讚演講兼具笑點與感動，(C) 道謝並呼應融合喜劇與真摯情感的創作目標，收尾漂亮。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "The timid comedian stepped onto the banquet stage in silence.",
+      "zh": "這位羞怯的喜劇演員在寂靜中踏上晚宴舞台。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd01.mp3",
+      "hint": "注意句首形容詞、過去式動詞片語與句尾介系詞片語。",
+      "phraseNote": "step onto the stage（踏上舞台）；in silence（在寂靜中）",
+      "tip": "stepped onto 連音自然，留意 stepped 結尾的 /t/ 與 onto 銜接。"
+    },
+    {
+      "id": "fd02",
+      "text": "Contrary to rumors, the modest director received a major nomination.",
+      "zh": "與傳言相反，這位謙虛的導演獲得了一項重要提名。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd02.mp3",
+      "hint": "注意句首轉折片語與句尾表示「提名」的名詞。",
+      "phraseNote": "Contrary to（與……相反）",
+      "tip": "received a 連音流暢，注意 received 的過去式尾音 -d。"
+    },
+    {
+      "id": "fd03",
+      "text": "He hastened to clarify his remark before anyone took offense.",
+      "zh": "在任何人感到被冒犯之前，他連忙澄清自己的言論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd03.mp3",
+      "hint": "注意「連忙做某事」的過去式與句尾表示「被冒犯」的片語。",
+      "phraseNote": "hasten to + V（連忙……）；take offense（感到被冒犯）",
+      "tip": "hastened 中的 t 不發音，讀起來像 /ˈheɪsənd/。"
+    },
+    {
+      "id": "fd04",
+      "text": "She refused to withdraw from the contest after one harsh review.",
+      "zh": "在一篇嚴厲評論之後，她拒絕退出這場比賽。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd04.mp3",
+      "hint": "注意「退出」的動詞片語與形容評論的單字。",
+      "phraseNote": "withdraw from（退出……）",
+      "tip": "refused to 的 d 和 t 容易同化，別漏聽過去式。"
+    },
+    {
+      "id": "fd05",
+      "text": "A sudden power failure brought the evening rehearsal to a halt.",
+      "zh": "一場突如其來的停電讓晚間排練突然中斷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd05.mp3",
+      "hint": "注意句尾表示「使……停頓」的固定片語。",
+      "phraseNote": "bring ... to a halt（使……停頓）",
+      "tip": "brought 的母音是長音 /ɔ/，留意 halt 結尾的 -lt 子音群。"
+    },
+    {
+      "id": "fd06",
+      "text": "Instead of getting defensive, she revised her rough draft carefully.",
+      "zh": "她沒有變得防衛，反而仔細修改了她的初稿。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd06.mp3",
+      "hint": "注意句首對比片語與句尾形容草稿的搭配詞。",
+      "phraseNote": "get defensive（變得防衛）；rough draft（初稿）",
+      "tip": "revised her 連音時 h 音會弱化，留意 rough 結尾是 /f/ 音。"
+    },
+    {
+      "id": "fd07",
+      "text": "Her sharp wit transferred smoothly into compelling documentary storytelling.",
+      "zh": "她敏銳的機智流暢地轉化為扣人心弦的紀錄片敘事。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd07.mp3",
+      "hint": "注意動詞過去式與緊接其後的副詞。",
+      "phraseNote": "sharp wit（敏銳機智）；transfer into（轉化為）",
+      "tip": "transferred 雙寫 r 加 -ed，發音尾音為輕快的 /d/。"
+    },
+    {
+      "id": "fd08",
+      "text": "The senior producer oversaw diligent editors working behind the scenes.",
+      "zh": "這位資深製作人監督著在幕後工作的勤奮剪輯師。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd08.mp3",
+      "hint": "注意「監督」的不規則過去式與句尾片語。",
+      "phraseNote": "oversee → oversaw（監督）；behind the scenes（在幕後）",
+      "tip": "留意 editors 的複數 -s 以及 scenes 結尾的 /z/ 音。"
+    },
+    {
+      "id": "fd09",
+      "text": "A gripping plot alone cannot guarantee lasting praise from audiences.",
+      "zh": "單靠扣人心弦的情節無法保證贏得觀眾長久的讚美。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd09.mp3",
+      "hint": "注意情態動詞否定與「保證」的拼法。",
+      "phraseNote": "guarantee praise（保證讚美）",
+      "tip": "guarantee 重音在最後一音節，注意與 praising 的詞性區別。"
+    },
+    {
+      "id": "fd10",
+      "text": "Her first nomination grew from years of quiet backstage diligence.",
+      "zh": "她的首次提名源自多年來在後台默默的勤奮努力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd10.mp3",
+      "hint": "注意「提名」與句尾「勤奮」兩個抽象名詞。",
+      "phraseNote": "grow from（源自於……）",
+      "tip": "years of 連音順暢，分辨名詞 diligence 與形容詞 diligent。"
+    },
+    {
+      "id": "fd11",
+      "text": "The honest documentary exposed hidden pressures facing local high school teens.",
+      "zh": "這部誠實的紀錄片揭露了當地高中青少年面臨的隱藏壓力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd11.mp3",
+      "hint": "注意過去式動詞「揭露」與複數名詞 pressures。",
+      "phraseNote": "expose hidden pressures（揭露隱藏壓力）",
+      "tip": "exposed 尾音 /d/ 接 hidden 時會微弱停頓，別漏掉複數 -s。"
+    },
+    {
+      "id": "fd12",
+      "text": "A gentle opening joke eased the tension across the crowded hall.",
+      "zh": "一個溫和的開場笑話緩和了擁擠大廳裡的緊張氣氛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd12.mp3",
+      "hint": "注意「緩和緊張」的過去式搭配詞。",
+      "phraseNote": "ease the tension（緩和緊張氣氛）",
+      "tip": "eased 結尾是 /d/ 音，與 the 連讀時要抓出過去式語境。"
+    },
+    {
+      "id": "fd13",
+      "text": "The audience burst into warm applause when the credits rolled.",
+      "zh": "當片尾名單捲動時，觀眾爆出熱烈的掌聲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd13.mp3",
+      "hint": "注意「爆出掌聲」的固定片語與過去式動詞。",
+      "phraseNote": "burst into applause（爆出掌聲）",
+      "tip": "burst 的過去式與原形同形，留意 applause 的重音在第二音節。"
+    },
+    {
+      "id": "fd14",
+      "text": "Even a gifted writer should never neglect small human details.",
+      "zh": "即使是有天賦的作家也絕不該忽視微小的人性細節。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd14.mp3",
+      "hint": "注意「有天賦的」形容詞與動詞「忽視」。",
+      "phraseNote": "neglect small details（忽視小細節）",
+      "tip": "gifted 的尾音 /ɪd/ 要聽清楚，別和 lifted 混淆。"
+    },
+    {
+      "id": "fd15",
+      "text": "Her polished script changed rapidly on contact with real interviewees.",
+      "zh": "她精修過的劇本一接觸到真實受訪者就迅速改變了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd15.mp3",
+      "hint": "注意「一接觸到……」的介系詞片語。",
+      "phraseNote": "on contact with（一接觸到……）",
+      "tip": "分辨 contact（接觸）與 contract（合約），注意 interviewees 複數尾音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Honest personal stories are currently in favor with younger viewers.",
+      "zh": "真誠的個人故事目前深受年輕觀眾青睞。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd16.mp3",
+      "hint": "注意表示「受到……青睞」的片語與複數名詞。",
+      "phraseNote": "be in favor with（受到……青睞）",
+      "tip": "in favor with 連讀很快，留意 younger viewers 的比較級與複數。"
+    },
+    {
+      "id": "fd17",
+      "text": "Club members proudly nominated Maya as their new festival host.",
+      "zh": "社團成員自豪地提名瑪雅擔任他們新的影展主持人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd17.mp3",
+      "hint": "注意「提名某人擔任……」的句型結構。",
+      "phraseNote": "nominate sb as（提名某人擔任……）",
+      "tip": "nominated 重音在第一音節，注意副詞 proudly 的 -ly 尾音。"
+    },
+    {
+      "id": "fd18",
+      "text": "His candid confession about stage fright moved everyone at dinner.",
+      "zh": "他關於怯場的坦率告白感動了晚宴上的每一個人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd18.mp3",
+      "hint": "注意名詞「告白」與「怯場」的常見搭配。",
+      "phraseNote": "stage fright（怯場）",
+      "tip": "confession 的重音在第二音節，moved everyone 有明顯連音。"
+    },
+    {
+      "id": "fd19",
+      "text": "Consistent daily practice matters far more than sudden bursts of luck.",
+      "zh": "每天持之以恆的練習遠比突如其來的好運重要。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L21/fd19.mp3",
+      "hint": "注意句首形容詞與動詞 matters 的第三人稱單數。",
+      "phraseNote": "far more than（遠比……更……）",
+      "tip": "Consistent 與 Constant 容易聽混，注意中間的 -sis- 音節。"
+    },
+    {
+      "id": "fd20",
+      "text": "She stood by her modest ending despite several critical reviews.",
+      "zh": "儘管有好幾篇嚴厲影評，她仍堅持自己內斂的結局。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L21/fd20.mp3",
+      "hint": "注意句首表示「堅持立場」的片語與介系詞 despite。",
+      "phraseNote": "stand by（堅持立場；支持）",
+      "tip": "stood by 的 d 與 b 連讀時會略為融合，留意 reviews 複數尾音。"
+    }
+  ]
+}

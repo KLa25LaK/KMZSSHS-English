@@ -1,5 +1,5 @@
 {
-  "version": "20270102-g2-listen-u18",
+  "version": "20270102-g2-listen-u24",
   "grade": "g2",
   "title": "115-1第三次段考範圍聽力",
   "subtitle": "全程戴耳機練聽力｜每回 50 個單字＋片語跟讀 → 4 大聽力關卡各 20 題（進度自動存檔，隨時切換）",
@@ -398,6 +398,138 @@
         "fine-tune"
       ],
       "dataUrl": "sail-listening/G2-L18.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L19",
+      "num": 19,
+      "label": "第 19 回：法貝熱冬日彩蛋：失落工藝、拍賣傳奇與文化密碼",
+      "enTitle": "Faberge Winter Eggs: Craftsmanship, Auctions, and Cultural Legacy",
+      "relatedReading": "對應高二閱讀第 19 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "exclusively / royal",
+        "stand apart from / pale",
+        "domain / prominent",
+        "sketch / in her spare time",
+        "carve / fragile",
+        "symbolize / blossom",
+        "bitter irony / accelerate",
+        "considerate / scheme",
+        "decline / hand down",
+        "come to light / tomb"
+      ],
+      "dataUrl": "sail-listening/G2-L19.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L20",
+      "num": 20,
+      "label": "第 20 回：股市「暴跌」與「苦藥丸」：聽懂職場必備的英文慣用語",
+      "enTitle": "Bitter Pills and Nosedives: Decoding Idioms in Business and Finance",
+      "relatedReading": "對應高二閱讀第 20 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "take a nosedive",
+        "a bitter pill to swallow",
+        "push your luck",
+        "on a tight budget",
+        "on the surface",
+        "shortcut",
+        "clarity",
+        "look on the bright side",
+        "approve of",
+        "tone"
+      ],
+      "dataUrl": "sail-listening/G2-L20.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L21",
+      "num": 21,
+      "label": "第 21 回：從喜劇獨白到紀錄片提名：一場頒獎晚宴背後的創作告白",
+      "enTitle": "Behind the Spotlight: Documentaries, Comedy, and the Art of Storytelling",
+      "relatedReading": "對應高二閱讀第 21 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "contrary / timid",
+        "hasten / offensive",
+        "withdraw / favor",
+        "defensive / review",
+        "diligence / gifted",
+        "confession / silence",
+        "transfer / wit",
+        "halt / oversee",
+        "guarantee / plot",
+        "modest / applause"
+      ],
+      "dataUrl": "sail-listening/G2-L21.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L22",
+      "num": 22,
+      "label": "第 22 回：荒漠裡的綠洲科技：仙人掌、耐旱作物與糧食安全",
+      "enTitle": "Farming the Barren: Desert Botany and Future Food Security",
+      "relatedReading": "對應高二閱讀第 22 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "barren / abundant",
+        "not... but...",
+        "cactus / survival",
+        "be short on cash / modest",
+        "delegate",
+        "chronic / urgent",
+        "allocate / auxiliary",
+        "vegetarian / soybean",
+        "yield / modest",
+        "contractor / strict"
+      ],
+      "dataUrl": "sail-listening/G2-L22.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L23",
+      "num": 23,
+      "label": "第 23 回：謙遜還是傲慢？團隊合作裡決定信任的關鍵特質",
+      "enTitle": "Humility Over Ego: The Character Traits That Build Lasting Trust",
+      "relatedReading": "對應高二閱讀第 23 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "arrogant / capability",
+        "own up to / pardon",
+        "put ego aside / take credit for",
+        "shame / private",
+        "diligent / praise",
+        "tolerance / boundary",
+        "compassionate / pressure",
+        "betray / private",
+        "contempt / newcomer",
+        "rage / crisis"
+      ],
+      "dataUrl": "sail-listening/G2-L23.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L24",
+      "num": 24,
+      "label": "第 24 回：從選票到法庭：現代民主社會的司法、監察與官僚運作",
+      "enTitle": "Ballots, Attorneys, and Bureaucracy: How Civic Institutions Function",
+      "relatedReading": "對應高二閱讀第 24 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "ballot / civic",
+        "bureaucracy / red tape",
+        "judicial review / constitutional",
+        "beyond a reasonable doubt / convict",
+        "confidential / witness",
+        "torture / reliable",
+        "comply with / oversight",
+        "urgent / relief",
+        "conviction / alter",
+        "public hearing / in vain"
+      ],
+      "dataUrl": "sail-listening/G2-L24.json",
       "ready": true
     }
   ]

@@ -1,0 +1,3092 @@
+{
+  "id": "G2-L22",
+  "num": 22,
+  "label": "第 22 回：荒漠裡的綠洲科技：仙人掌、耐旱作物與糧食安全",
+  "enTitle": "Farming the Barren: Desert Botany and Future Food Security",
+  "relatedReading": "對應高二閱讀第 22 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "vast",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "廣大的；廣闊的",
+      "colloc": "a vast desert（廣闊的沙漠）",
+      "ex": "Satellite maps revealed a vast dry plain stretching across the northern border.",
+      "exZh": "衛星地圖顯示一片廣闊的乾燥平原橫跨北方邊境。",
+      "audioW": "sail-listening/audio/G2-L22/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "stretch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "延伸；伸展；一片（區域）",
+      "colloc": "stretch for miles（綿延數英里）",
+      "ex": "The experimental solar farm stretches for miles along the dusty highway.",
+      "exZh": "這座實驗性太陽能農場沿著塵土飛揚的公路綿延數英里。",
+      "audioW": "sail-listening/audio/G2-L22/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "barren",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "貧瘠的；荒蕪的；不毛的",
+      "colloc": "barren soil（貧瘠的土壤）",
+      "ex": "Farmers doubted that anything could grow in such rocky, barren soil.",
+      "exZh": "農民原本懷疑在如此多石又貧瘠的土壤裡什麼也長不出來。",
+      "audioW": "sail-listening/audio/G2-L22/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "chronic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "長期的；慢性的；持續的",
+      "colloc": "chronic drought（長期乾旱）",
+      "ex": "Chronic water shortages have pushed local engineers to redesign irrigation systems.",
+      "exZh": "長期的缺水問題促使當地工程師重新設計灌溉系統。",
+      "audioW": "sail-listening/audio/G2-L22/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "contemporary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "當代的；現代的",
+      "colloc": "contemporary agriculture（當代農業）",
+      "ex": "Contemporary desert farming blends ancient wisdom with smart moisture sensors.",
+      "exZh": "當代沙漠農業結合了古老智慧與智慧濕度感測器。",
+      "audioW": "sail-listening/audio/G2-L22/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "arena",
+      "type": "word",
+      "pos": "n.",
+      "zh": "領域；舞臺；競技場",
+      "colloc": "the global arena（全球舞臺）",
+      "ex": "Desert botany has entered the global arena as a vital climate solution.",
+      "exZh": "沙漠植物學已登上全球舞臺，成為關鍵的氣候解方。",
+      "audioW": "sail-listening/audio/G2-L22/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "universal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "普遍的；全球的；共同的",
+      "colloc": "a universal challenge（全球共同的挑戰）",
+      "ex": "Rising heat is no longer a local issue but a universal challenge.",
+      "exZh": "氣溫飆升不再只是地方問題，而是全球共同的挑戰。",
+      "audioW": "sail-listening/audio/G2-L22/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "assault",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "襲擊；猛烈衝擊",
+      "colloc": "a constant assault（持續的衝擊）",
+      "ex": "Dry winds launch a constant assault on young crops in open valleys.",
+      "exZh": "乾燥的強風對開闊山谷中的幼苗發動持續不斷的衝擊。",
+      "audioW": "sail-listening/audio/G2-L22/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "compel",
+      "type": "word",
+      "pos": "v.",
+      "zh": "迫使；強迫；驅使",
+      "colloc": "compel farmers to adapt（迫使農民適應）",
+      "ex": "Falling rainfall levels compel rural communities to rethink traditional planting habits.",
+      "exZh": "降雨量減少迫使鄉村社區重新思考傳統的種植習慣。",
+      "audioW": "sail-listening/audio/G2-L22/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "hasten",
+      "type": "word",
+      "pos": "v.",
+      "zh": "加速；促進；加快",
+      "colloc": "hasten the transition（加速轉型）",
+      "ex": "Extreme heatwaves may hasten the shift toward drought-tolerant grain varieties.",
+      "exZh": "極端熱浪可能會加速轉向耐旱穀物品種的進程。",
+      "audioW": "sail-listening/audio/G2-L22/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "population",
+      "type": "word",
+      "pos": "n.",
+      "zh": "人口；族群",
+      "colloc": "a growing population（不斷成長的人口）",
+      "ex": "Feeding a growing global population requires smarter use of arid land.",
+      "exZh": "要養活不斷成長的全球人口，需要更聰明地利用乾旱土地。",
+      "audioW": "sail-listening/audio/G2-L22/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "survival",
+      "type": "word",
+      "pos": "n.",
+      "zh": "生存；存活；倖存",
+      "colloc": "desert survival（沙漠求生）",
+      "ex": "Thick waxy stems are essential for a desert plant's long-term survival.",
+      "exZh": "厚實的蠟質莖部對沙漠植物的長期生存至關重要。",
+      "audioW": "sail-listening/audio/G2-L22/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "cactus",
+      "type": "word",
+      "pos": "n.",
+      "zh": "仙人掌",
+      "colloc": "a prickly pear cactus（刺梨仙人掌）",
+      "ex": "Each cactus stores rainwater inside its fleshy pads for dry months ahead.",
+      "exZh": "每株仙人掌都會把雨水儲存在厚實的肉質莖片裡以備旱季使用。",
+      "audioW": "sail-listening/audio/G2-L22/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "cocoon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "繭；保護層",
+      "colloc": "a protective cocoon（保護繭層）",
+      "ex": "A thin clay coating acts like a cocoon around each planted seed.",
+      "exZh": "一層薄黏土包覆物就像保護繭一樣包住每顆播下的種子。",
+      "audioW": "sail-listening/audio/G2-L22/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "supply",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "供應；供給；物資",
+      "colloc": "a steady supply（穩定的供應）",
+      "ex": "Underground reservoirs help maintain a steady water supply during summer droughts.",
+      "exZh": "地下儲水池有助於在夏季乾旱期間維持穩定的水源供應。",
+      "audioW": "sail-listening/audio/G2-L22/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "abundant",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "豐富的；充裕的",
+      "colloc": "abundant sunlight（充沛的陽光）",
+      "ex": "Desert regions lack rain, yet they offer abundant sunlight throughout the year.",
+      "exZh": "沙漠地區缺乏雨水，卻全年提供充沛的陽光。",
+      "audioW": "sail-listening/audio/G2-L22/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "northern",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "北方的；北部的",
+      "colloc": "northern provinces（北部省份）",
+      "ex": "Researchers tested three new cactus breeds across the dry northern plains.",
+      "exZh": "研究人員在乾燥的北部平原測試了三種新的仙人掌品種。",
+      "audioW": "sail-listening/audio/G2-L22/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "soybean",
+      "type": "word",
+      "pos": "n.",
+      "zh": "黃豆；大豆",
+      "colloc": "a soybean field（大豆田）",
+      "ex": "Scientists are breeding soybean plants that thrive with half the usual water.",
+      "exZh": "科學家正培育只需平常一半水量就能茁壯成長的大豆植株。",
+      "audioW": "sail-listening/audio/G2-L22/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "vegetarian",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "素食者；素食的",
+      "colloc": "a vegetarian diet（素食飲食）",
+      "ex": "More students choose vegetarian meals to lower the water footprint of food.",
+      "exZh": "越來越多學生選擇素食餐點，以降低食物的水足跡。",
+      "audioW": "sail-listening/audio/G2-L22/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "delegate",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "委派；授權；代表",
+      "colloc": "delegate a task（委派任務）",
+      "ex": "The project director decided to delegate soil testing to two junior botanists.",
+      "exZh": "計畫負責人決定把土壤檢測工作委派給兩位資淺植物學家。",
+      "audioW": "sail-listening/audio/G2-L22/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "contractor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "承包商；包商",
+      "colloc": "a local contractor（當地承包商）",
+      "ex": "The agricultural board hired a local contractor to install drip pipes.",
+      "exZh": "農業委員會雇用了一家當地承包商來安裝滴灌管線。",
+      "audioW": "sail-listening/audio/G2-L22/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "allocate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "分配；撥給；分派",
+      "colloc": "allocate resources（分配資源）",
+      "ex": "City planners must allocate limited water carefully between farms and households.",
+      "exZh": "城市規劃者必須在農田與家庭之間謹慎分配有限的水資源。",
+      "audioW": "sail-listening/audio/G2-L22/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "modest",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "適度的；有限的；謙虛的",
+      "colloc": "a modest budget（有限的預算）",
+      "ex": "Even with a modest budget, the greenhouse doubled its winter tomato harvest.",
+      "exZh": "即使預算有限，這座溫室仍讓冬季番茄的收成翻倍。",
+      "audioW": "sail-listening/audio/G2-L22/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "auxiliary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "輔助的；備用的",
+      "colloc": "an auxiliary pump（備用抽水機）",
+      "ex": "An auxiliary solar tank supplies backup water whenever main pipelines fail.",
+      "exZh": "每當主管線故障時，備用太陽能水塔就會提供備援水源。",
+      "audioW": "sail-listening/audio/G2-L22/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "storage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "儲存；貯藏；倉庫",
+      "colloc": "water storage（儲水）",
+      "ex": "Improved cold storage prevents fresh desert produce from spoiling before delivery.",
+      "exZh": "改良後的冷藏設備能防止新鮮沙漠農產在運送前腐壞。",
+      "audioW": "sail-listening/audio/G2-L22/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "yield",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "產量；產出；產生",
+      "colloc": "crop yield（作物產量）",
+      "ex": "Drip irrigation increased the annual barley yield by nearly thirty percent.",
+      "exZh": "滴灌技術讓大麥的年產量提高了將近百分之三十。",
+      "audioW": "sail-listening/audio/G2-L22/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "ample",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "充足的；充裕的",
+      "colloc": "ample evidence（充足的證據）",
+      "ex": "Field trials provided ample proof that cactus flour can enrich bread.",
+      "exZh": "田間試驗提供了充足的證據，證明仙人掌粉能增加麵包的營養。",
+      "audioW": "sail-listening/audio/G2-L22/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "region",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地區；區域；地帶",
+      "colloc": "an arid region（乾旱地區）",
+      "ex": "Farmers in this coastal region now collect morning fog using mesh nets.",
+      "exZh": "這個沿海地區的農民現在使用網格收集清晨的霧氣。",
+      "audioW": "sail-listening/audio/G2-L22/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "struggle",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "掙扎；奮鬥；艱難對抗",
+      "colloc": "struggle against heat（與高溫搏鬥）",
+      "ex": "Small family farms often struggle when summer temperatures stay above forty degrees.",
+      "exZh": "當夏季氣溫持續超過四十度時，小型家庭農場往往陷入苦戰。",
+      "audioW": "sail-listening/audio/G2-L22/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "tragic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "悲劇的；悲慘的",
+      "colloc": "a tragic loss（慘痛的損失）",
+      "ex": "The failed harvest caused a tragic loss of income for rural families.",
+      "exZh": "這次收成失敗對鄉村家庭造成了慘痛的收入損失。",
+      "audioW": "sail-listening/audio/G2-L22/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "landscape",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地貌；景觀；風景",
+      "colloc": "an arid landscape（乾旱地貌）",
+      "ex": "Rows of green agave plants have slowly transformed the dusty brown landscape.",
+      "exZh": "一排排翠綠的龍舌蘭植物已慢慢改變這片塵土飛揚的褐色地貌。",
+      "audioW": "sail-listening/audio/G2-L22/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "strict",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴格的；嚴密的",
+      "colloc": "strict regulations（嚴格的規範）",
+      "ex": "The valley enforces strict rules on how much groundwater each farm may pump.",
+      "exZh": "這座山谷對每座農場可抽取的地下水量實施嚴格規定。",
+      "audioW": "sail-listening/audio/G2-L22/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "conservation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "保育；節約；保護",
+      "colloc": "soil conservation（土壤保育）",
+      "ex": "Water conservation begins with fixing leaky pipes and watering crops at dusk.",
+      "exZh": "節約用水要從修補漏水管線與在黃昏時澆灌作物開始。",
+      "audioW": "sail-listening/audio/G2-L22/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "mixture",
+      "type": "word",
+      "pos": "n.",
+      "zh": "混合物；組合",
+      "colloc": "a sandy mixture（沙質混合物）",
+      "ex": "Gardeners blended compost into the sandy mixture to hold moisture longer.",
+      "exZh": "園藝師將堆肥拌入沙質混合土中，讓水分保留更久。",
+      "audioW": "sail-listening/audio/G2-L22/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "urgent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "緊急的；迫切的",
+      "colloc": "an urgent priority（迫切的優先事項）",
+      "ex": "Protecting future food supplies has become an urgent priority for world leaders.",
+      "exZh": "保護未來的糧食供應已成為世界領袖迫切的優先事項。",
+      "audioW": "sail-listening/audio/G2-L22/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "be short on cash",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "手頭緊；資金短缺",
+      "colloc": "be short on cash（暫時資金短缺）",
+      "ex": "The startup was short on cash until a university grant arrived.",
+      "exZh": "這家新創公司原本資金短缺，直到一筆大學補助款到位。",
+      "audioW": "sail-listening/audio/G2-L22/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "delegate sth to sb",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "把某事委派給某人",
+      "colloc": "delegate fieldwork to interns（把田野工作委派給實習生）",
+      "ex": "Good managers delegate routine sampling to trained technicians during busy harvests.",
+      "exZh": "優秀的管理者會在忙碌的收成期將例行採樣委派給受過訓的技術人員。",
+      "audioW": "sail-listening/audio/G2-L22/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "not... but...",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "不是……而是……",
+      "colloc": "not luck but science（不是運氣而是科學）",
+      "ex": "Desert farming succeeds not by chance, but through careful water management.",
+      "exZh": "沙漠農業成功不是靠運氣，而是靠謹慎的水資源管理。",
+      "audioW": "sail-listening/audio/G2-L22/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "owe sb a favor",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "欠某人人情",
+      "colloc": "owe a neighbor a favor（欠鄰居一個人情）",
+      "ex": "We owe the village mechanic a favor for repairing our irrigation pump.",
+      "exZh": "村裡的技師幫我們修好灌溉抽水機，我們欠他一個人情。",
+      "audioW": "sail-listening/audio/G2-L22/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "one... another... still another...",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一個……另一個……還有一個……",
+      "colloc": "one crop, another crop, still another（一種作物、另一種、還有一種）",
+      "ex": "One team studies cactus roots, another tests fog nets, and still another breeds soybeans.",
+      "exZh": "一個團隊研究仙人掌根部，另一個測試集霧網，還有一個培育大豆。",
+      "audioW": "sail-listening/audio/G2-L22/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "water conservation",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "水資源保育；節約用水",
+      "colloc": "promote water conservation（推廣節約用水）",
+      "ex": "Schools across the dry valley launched a student campaign for water conservation.",
+      "exZh": "乾燥山谷裡的各所學校發起了一場學生節約用水宣導活動。",
+      "audioW": "sail-listening/audio/G2-L22/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "food security",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "糧食安全",
+      "colloc": "ensure global food security（確保全球糧食安全）",
+      "ex": "Drought-tolerant crops play a central role in protecting long-term food security.",
+      "exZh": "耐旱作物在保護長期糧食安全方面扮演核心角色。",
+      "audioW": "sail-listening/audio/G2-L22/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "drought-resistant crop",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "耐旱作物",
+      "colloc": "plant drought-resistant crops（種植耐旱作物）",
+      "ex": "Switching to drought-resistant crops helped local farmers survive two dry summers.",
+      "exZh": "改種耐旱作物幫助當地農民撐過了兩個乾旱的夏天。",
+      "audioW": "sail-listening/audio/G2-L22/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "allocate funds to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "將資金撥給……",
+      "colloc": "allocate funds to research（將資金撥給研究）",
+      "ex": "The ministry agreed to allocate funds to desert greenhouse research next year.",
+      "exZh": "該部門同意明年將資金撥給沙漠溫室研究計畫。",
+      "audioW": "sail-listening/audio/G2-L22/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "sweep across",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "席捲；橫掃",
+      "colloc": "sweep across the plains（席捲平原）",
+      "ex": "Hot dust storms frequently sweep across unprotected farmland in late spring.",
+      "exZh": "熾熱的沙塵暴在晚春時經常席捲毫無防護的農地。",
+      "audioW": "sail-listening/audio/G2-L22/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "struggle to survive",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "掙扎求生",
+      "colloc": "struggle to survive drought（在乾旱中掙扎求生）",
+      "ex": "Ordinary corn plants struggle to survive when rainfall drops below normal levels.",
+      "exZh": "當降雨量低於正常水準時，普通玉米植株就會掙扎求生。",
+      "audioW": "sail-listening/audio/G2-L22/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "compel sb to do",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "迫使某人做某事",
+      "colloc": "compel cities to act（迫使城市採取行動）",
+      "ex": "Shrinking reservoirs compel desert cities to recycle nearly all household wastewater.",
+      "exZh": "不斷縮減的水庫迫使沙漠城市回收幾乎所有的家庭廢水。",
+      "audioW": "sail-listening/audio/G2-L22/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "yield results",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "產生結果；帶來成效",
+      "colloc": "yield promising results（帶來令人鼓舞的成效）",
+      "ex": "Five years of patient crossbreeding finally began to yield encouraging results.",
+      "exZh": "五年耐心的雜交育種終於開始帶來令人鼓舞的成效。",
+      "audioW": "sail-listening/audio/G2-L22/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "in urgent need of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "迫切需要……",
+      "colloc": "in urgent need of water（迫切需要水源）",
+      "ex": "Several inland farming towns are in urgent need of modern storage tanks.",
+      "exZh": "好幾個內陸農業城鎮正迫切需要現代化的儲水槽。",
+      "audioW": "sail-listening/audio/G2-L22/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "a vast stretch of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一片廣闊延綿的……",
+      "colloc": "a vast stretch of sand（一片一望無際的沙地）",
+      "ex": "Engineers turned a vast stretch of barren sand into productive vegetable rows.",
+      "exZh": "工程師將一片廣闊延綿的貧瘠沙地改造成高產的蔬菜田。",
+      "audioW": "sail-listening/audio/G2-L22/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L22/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "A vast stretch of barren sand once discouraged farmers from settling in this northern region.",
+      "zh": "過去一片廣闊的貧瘠沙地，曾讓農民不敢在這處北方地區定居。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c01.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "vast"
+        },
+        " ",
+        {
+          "blank": "stretch"
+        },
+        " of ",
+        {
+          "blank": "barren"
+        },
+        " sand once discouraged farmers from settling in this ",
+        {
+          "blank": "northern"
+        },
+        " ",
+        {
+          "blank": "region"
+        },
+        "."
+      ],
+      "choices": [
+        "barrel",
+        "religion",
+        "barren",
+        "scratch",
+        "region",
+        "northern",
+        "stretch",
+        "fast",
+        "vast"
+      ],
+      "phraseNote": "a vast stretch of（一片廣闊延綿的……）常用來描繪沙漠或平原景觀。",
+      "tip": "留意 vast 與 fast 的唇齒音區別，以及 region 的母音別與 religion 混淆。"
+    },
+    {
+      "id": "c02",
+      "text": "Chronic drought has compelled contemporary botanists to explore desert plants for global food security.",
+      "zh": "長期乾旱已迫使當代植物學家探索沙漠植物，以維護全球糧食安全。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Chronic"
+        },
+        " drought has ",
+        {
+          "blank": "compelled"
+        },
+        " ",
+        {
+          "blank": "contemporary"
+        },
+        " botanists to ",
+        {
+          "blank": "explore"
+        },
+        " desert plants for global food ",
+        {
+          "blank": "security"
+        },
+        "."
+      ],
+      "choices": [
+        "contemporary",
+        "secret",
+        "security",
+        "Chronic",
+        "completed",
+        "temporary",
+        "Comic",
+        "explore",
+        "compelled"
+      ],
+      "phraseNote": "compel sb to V（迫使某人做某事）與 food security（糧食安全）皆為高二核心搭配。",
+      "tip": "聽辨 compelled 過去式字尾 -ed，並區分 contemporary（當代的）與 temporary（暫時的）。"
+    },
+    {
+      "id": "c03",
+      "text": "Every cactus uses its thick waxy skin like a protective cocoon to trap precious moisture.",
+      "zh": "每株仙人掌都像保護繭一樣利用厚實的蠟質表皮來鎖住珍貴的水分。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c03.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "cactus"
+        },
+        " uses its thick ",
+        {
+          "blank": "waxy"
+        },
+        " skin like a ",
+        {
+          "blank": "protective"
+        },
+        " ",
+        {
+          "blank": "cocoon"
+        },
+        " to trap precious ",
+        {
+          "blank": "moisture"
+        },
+        "."
+      ],
+      "choices": [
+        "waxy",
+        "cactus",
+        "cartoon",
+        "protective",
+        "cocoon",
+        "campus",
+        "moisture",
+        "weary",
+        "productive"
+      ],
+      "phraseNote": "protective cocoon（保護繭層）常用作比喻，形容能隔絕嚴酷環境的外層構造。",
+      "tip": "注意 cactus 與 campus 的子音差異，以及 cocoon 重音在第二音節。"
+    },
+    {
+      "id": "c04",
+      "text": "Although desert valleys lack rain, they provide abundant sunlight and ample space for greenhouses.",
+      "zh": "雖然沙漠山谷缺乏雨水，卻提供充沛的陽光與充足的空間來蓋溫室。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c04.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " desert valleys ",
+        {
+          "blank": "lack"
+        },
+        " rain, they provide ",
+        {
+          "blank": "abundant"
+        },
+        " sunlight and ",
+        {
+          "blank": "ample"
+        },
+        " space for ",
+        {
+          "blank": "greenhouses"
+        },
+        "."
+      ],
+      "choices": [
+        "abundant",
+        "greenhouses",
+        "lack",
+        "ample",
+        "lock",
+        "Though",
+        "abandoned",
+        "Although",
+        "apple"
+      ],
+      "phraseNote": "abundant（充裕的）與 ample（充足的）同表豐富，常與 sunlight、space 搭配。",
+      "tip": "小心 abundant 別聽成 abandoned，ample 雙唇音清楚，別誤聽成 apple。"
+    },
+    {
+      "id": "c05",
+      "text": "The ministry decided to allocate modest funds to local contractors building auxiliary storage tanks.",
+      "zh": "該部門決定將適度的資金撥給當地承包商，用來建造備用儲水槽。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c05.mp3",
+      "tokens": [
+        "The ministry decided to ",
+        {
+          "blank": "allocate"
+        },
+        " ",
+        {
+          "blank": "modest"
+        },
+        " funds to local ",
+        {
+          "blank": "contractors"
+        },
+        " building ",
+        {
+          "blank": "auxiliary"
+        },
+        " ",
+        {
+          "blank": "storage"
+        },
+        " tanks."
+      ],
+      "choices": [
+        "contractors",
+        "contacts",
+        "advocate",
+        "modern",
+        "story",
+        "modest",
+        "allocate",
+        "storage",
+        "auxiliary"
+      ],
+      "phraseNote": "allocate funds to（將資金撥給……）；auxiliary storage（備用儲藏設施）。",
+      "tip": "注意 contractors 複數 -s 尾音，以及 modest（適度的）與 modern 的區別。"
+    },
+    {
+      "id": "c06",
+      "text": "Rising temperatures hasten soil evaporation and launch a daily assault on ordinary summer crops.",
+      "zh": "升高的氣溫加速土壤蒸發，並對一般夏季作物發動每日的猛烈衝擊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c06.mp3",
+      "tokens": [
+        {
+          "blank": "Rising"
+        },
+        " temperatures ",
+        {
+          "blank": "hasten"
+        },
+        " soil ",
+        {
+          "blank": "evaporation"
+        },
+        " and launch a daily ",
+        {
+          "blank": "assault"
+        },
+        " on ",
+        {
+          "blank": "ordinary"
+        },
+        " summer crops."
+      ],
+      "choices": [
+        "assault",
+        "Rising",
+        "ordinary",
+        "Raising",
+        "listen",
+        "hasten",
+        "result",
+        "evaluation",
+        "evaporation"
+      ],
+      "phraseNote": "hasten（加速）與 launch an assault on（發動衝擊／攻擊）構成生動的擬人化語氣。",
+      "tip": "hasten 中的 t 不發音，別聽成 listen；assault 重音在第二音節，別和 result 混淆。"
+    },
+    {
+      "id": "c07",
+      "text": "Since the clinic was short on cash, the director delegated routine tasks to volunteers.",
+      "zh": "由於這家機構手頭緊，主任便將例行工作委派給志工處理。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c07.mp3",
+      "tokens": [
+        "Since the clinic was ",
+        {
+          "blank": "short"
+        },
+        " on ",
+        {
+          "blank": "cash"
+        },
+        ", the director ",
+        {
+          "blank": "delegated"
+        },
+        " ",
+        {
+          "blank": "routine"
+        },
+        " tasks to ",
+        {
+          "blank": "volunteers"
+        },
+        "."
+      ],
+      "choices": [
+        "cash",
+        "route",
+        "routine",
+        "short",
+        "crash",
+        "delegated",
+        "volunteers",
+        "deleted",
+        "shirt"
+      ],
+      "phraseNote": "be short on cash（手頭緊）；delegate sth to sb（把某事委派給某人）。",
+      "tip": "留意 delegated 的四音節節奏，別與 deleted 混淆，cash 也要和 crash 區分。"
+    },
+    {
+      "id": "c08",
+      "text": "New soybean varieties promise higher yields while demanding far less water for daily survival.",
+      "zh": "新的大豆品種可望帶來更高產量，同時在日常存活上所需的水量少得多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c08.mp3",
+      "tokens": [
+        "New ",
+        {
+          "blank": "soybean"
+        },
+        " ",
+        {
+          "blank": "varieties"
+        },
+        " promise higher ",
+        {
+          "blank": "yields"
+        },
+        " while ",
+        {
+          "blank": "demanding"
+        },
+        " far less water for daily ",
+        {
+          "blank": "survival"
+        },
+        "."
+      ],
+      "choices": [
+        "soybean",
+        "yields",
+        "demanding",
+        "survival",
+        "soya",
+        "various",
+        "varieties",
+        "arrival",
+        "fields"
+      ],
+      "phraseNote": "higher yields（更高產量）；yield 作名詞時常以複數 yields 表示作物收成。",
+      "tip": "聽辨 yields 開頭的 /j/ 音別誤聽成 fields，並留意 survival 與 arrival 的首音。"
+    },
+    {
+      "id": "c09",
+      "text": "Water conservation is not an optional habit, but a universal duty for every growing population.",
+      "zh": "節約用水不是可有可無的習慣，而是每個成長中人口族群的普遍責任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c09.mp3",
+      "tokens": [
+        "Water ",
+        {
+          "blank": "conservation"
+        },
+        " is not an ",
+        {
+          "blank": "optional"
+        },
+        " habit, but a ",
+        {
+          "blank": "universal"
+        },
+        " ",
+        {
+          "blank": "duty"
+        },
+        " for every growing ",
+        {
+          "blank": "population"
+        },
+        "."
+      ],
+      "choices": [
+        "optical",
+        "optional",
+        "conversation",
+        "popular",
+        "population",
+        "university",
+        "duty",
+        "universal",
+        "conservation"
+      ],
+      "phraseNote": "not... but...（不是……而是……）強調對比；water conservation（水資源保育）。",
+      "tip": "conservation（保育）和 conversation（對話）極易混淆，務必細聽中間音節！"
+    },
+    {
+      "id": "c10",
+      "text": "Severe dust storms often sweep across the arid landscape and bury young seedlings overnight.",
+      "zh": "嚴重的沙塵暴經常席捲這片乾旱地貌，並在一夜之間掩埋幼苗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c10.mp3",
+      "tokens": [
+        {
+          "blank": "Severe"
+        },
+        " dust storms often ",
+        {
+          "blank": "sweep"
+        },
+        " across the ",
+        {
+          "blank": "arid"
+        },
+        " ",
+        {
+          "blank": "landscape"
+        },
+        " and bury young ",
+        {
+          "blank": "seedlings"
+        },
+        " overnight."
+      ],
+      "choices": [
+        "landslide",
+        "landscape",
+        "seedlings",
+        "sweep",
+        "arid",
+        "Several",
+        "sleep",
+        "Severe",
+        "rapid"
+      ],
+      "phraseNote": "sweep across（席捲整個區域）；arid landscape（乾旱地貌）。",
+      "tip": "注意 sweep 的 /sw/ 複合子音，別聽成 sleep；landscape 與 landslide 尾音不同。"
+    },
+    {
+      "id": "c11",
+      "text": "Strict rules on groundwater pumping help protect farming communities from a tragic future collapse.",
+      "zh": "對抽取地下水的嚴格規定有助於保護農村社區，免於未來慘痛的崩潰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c11.mp3",
+      "tokens": [
+        {
+          "blank": "Strict"
+        },
+        " rules on ",
+        {
+          "blank": "groundwater"
+        },
+        " pumping help ",
+        {
+          "blank": "protect"
+        },
+        " farming communities from a ",
+        {
+          "blank": "tragic"
+        },
+        " future ",
+        {
+          "blank": "collapse"
+        },
+        "."
+      ],
+      "choices": [
+        "traffic",
+        "rainwater",
+        "protect",
+        "collapse",
+        "project",
+        "groundwater",
+        "Strip",
+        "Strict",
+        "tragic"
+      ],
+      "phraseNote": "strict rules（嚴格規定）；tragic collapse（悲劇性的崩潰）。",
+      "tip": "留意 protect 與 project 的子音差異，以及 tragic 與 traffic 的中間子音。"
+    },
+    {
+      "id": "c12",
+      "text": "Gardeners prepared a balanced mixture of clay and compost so desert roots would survive.",
+      "zh": "園藝師調配了黏土與堆肥的均衡混合物，好讓沙漠植物的根部得以存活。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c12.mp3",
+      "tokens": [
+        "Gardeners prepared a ",
+        {
+          "blank": "balanced"
+        },
+        " ",
+        {
+          "blank": "mixture"
+        },
+        " of ",
+        {
+          "blank": "clay"
+        },
+        " and ",
+        {
+          "blank": "compost"
+        },
+        " so desert roots would ",
+        {
+          "blank": "survive"
+        },
+        "."
+      ],
+      "choices": [
+        "clay",
+        "compose",
+        "balanced",
+        "survive",
+        "compost",
+        "blanket",
+        "fixture",
+        "mixture",
+        "gray"
+      ],
+      "phraseNote": "a balanced mixture of（均衡的……混合物）；survive（存活）。",
+      "tip": "聽清 mixture 開頭的 /m/ 與 fixture 區分，compost（堆肥）重音在第一音節。"
+    },
+    {
+      "id": "c13",
+      "text": "Desert farming has quickly moved into the contemporary arena of urgent international climate talks.",
+      "zh": "沙漠農業已迅速進入當代迫切的國際氣候會談領域。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c13.mp3",
+      "tokens": [
+        "Desert farming has ",
+        {
+          "blank": "quickly"
+        },
+        " moved into the ",
+        {
+          "blank": "contemporary"
+        },
+        " ",
+        {
+          "blank": "arena"
+        },
+        " of ",
+        {
+          "blank": "urgent"
+        },
+        " international ",
+        {
+          "blank": "climate"
+        },
+        " talks."
+      ],
+      "choices": [
+        "quickly",
+        "arena",
+        "area",
+        "contrary",
+        "contemporary",
+        "agent",
+        "quietly",
+        "urgent",
+        "climate"
+      ],
+      "phraseNote": "the arena of...（……的領域／舞臺）；urgent climate talks（迫切的氣候會談）。",
+      "tip": "arena（領域／競技場）重音在第二音節，別和 area 混淆；urgent 別聽成 agent。"
+    },
+    {
+      "id": "c14",
+      "text": "Many vegetarian dishes now feature tender cactus pads cooked with garlic and roasted soybeans.",
+      "zh": "許多素食料理現在主打鮮嫩的仙人掌莖片，搭配大蒜與烘烤黃豆烹調。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c14.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "vegetarian"
+        },
+        " dishes now ",
+        {
+          "blank": "feature"
+        },
+        " ",
+        {
+          "blank": "tender"
+        },
+        " cactus pads cooked with garlic and ",
+        {
+          "blank": "roasted"
+        },
+        " ",
+        {
+          "blank": "soybeans"
+        },
+        "."
+      ],
+      "choices": [
+        "toasted",
+        "roasted",
+        "tender",
+        "future",
+        "slender",
+        "soybeans",
+        "vegetarian",
+        "veteran",
+        "feature"
+      ],
+      "phraseNote": "vegetarian dishes（素食料理）；feature（以……為特色）。",
+      "tip": "留意 vegetarian 與 veteran 的音節數差異，以及 feature 和 future 的母音。"
+    },
+    {
+      "id": "c15",
+      "text": "Small farms struggle to maintain a steady supply whenever scorching winds strike in July.",
+      "zh": "每當七月酷熱強風來襲時，小型農場就得苦苦掙扎才能維持穩定供應。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c15.mp3",
+      "tokens": [
+        "Small farms ",
+        {
+          "blank": "struggle"
+        },
+        " to ",
+        {
+          "blank": "maintain"
+        },
+        " a ",
+        {
+          "blank": "steady"
+        },
+        " ",
+        {
+          "blank": "supply"
+        },
+        " whenever ",
+        {
+          "blank": "scorching"
+        },
+        " winds strike in July."
+      ],
+      "choices": [
+        "scorching",
+        "study",
+        "support",
+        "steady",
+        "struggle",
+        "stumble",
+        "supply",
+        "maintain",
+        "contain"
+      ],
+      "phraseNote": "struggle to V（掙扎著去做……）；a steady supply（穩定的供應）。",
+      "tip": "注意 steady（穩定的）與 study（研讀）的母音差別，以及 maintain 與 contain。"
+    },
+    {
+      "id": "c16",
+      "text": "We owe our neighbor a favor because he lent us an auxiliary pump last night.",
+      "zh": "我們欠鄰居一個人情，因為他昨晚借給我們一台備用抽水機。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c16.mp3",
+      "tokens": [
+        "We ",
+        {
+          "blank": "owe"
+        },
+        " our neighbor a ",
+        {
+          "blank": "favor"
+        },
+        " because he ",
+        {
+          "blank": "lent"
+        },
+        " us an ",
+        {
+          "blank": "auxiliary"
+        },
+        " ",
+        {
+          "blank": "pump"
+        },
+        " last night."
+      ],
+      "choices": [
+        "bump",
+        "flavor",
+        "sent",
+        "own",
+        "lent",
+        "favor",
+        "owe",
+        "auxiliary",
+        "pump"
+      ],
+      "phraseNote": "owe sb a favor（欠某人人情）；auxiliary pump（備用抽水機）。",
+      "tip": "owe（欠）沒有尾音 n，別和 own 混淆；favor（人情）也別誤聽成 flavor（風味）。"
+    },
+    {
+      "id": "c17",
+      "text": "One lab studies cactus roots, another tests fog nets, and still another breeds drought-resistant crops.",
+      "zh": "一個實驗室研究仙人掌根部，另一個測試集霧網，還有一個培育耐旱作物。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c17.mp3",
+      "tokens": [
+        "One lab ",
+        {
+          "blank": "studies"
+        },
+        " cactus ",
+        {
+          "blank": "roots"
+        },
+        ", ",
+        {
+          "blank": "another"
+        },
+        " tests fog nets, and still another ",
+        {
+          "blank": "breeds"
+        },
+        " drought-resistant ",
+        {
+          "blank": "crops"
+        },
+        "."
+      ],
+      "choices": [
+        "another",
+        "breeds",
+        "bleeds",
+        "crops",
+        "other",
+        "studies",
+        "roots",
+        "routes",
+        "studios"
+      ],
+      "phraseNote": "one... another... still another... 用來列舉三個以上不限定的對象。",
+      "tip": "留意 breeds（培育）的 /br/ 與 bleeds 區別，以及 studies 第三人稱單數尾音。"
+    },
+    {
+      "id": "c18",
+      "text": "After three dry seasons, patient crossbreeding finally began to yield encouraging results for villagers.",
+      "zh": "歷經三個乾旱季節後，耐心的雜交育種終於開始為村民帶來令人鼓舞的成效。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c18.mp3",
+      "tokens": [
+        "After three dry ",
+        {
+          "blank": "seasons"
+        },
+        ", ",
+        {
+          "blank": "patient"
+        },
+        " crossbreeding ",
+        {
+          "blank": "finally"
+        },
+        " began to ",
+        {
+          "blank": "yield"
+        },
+        " ",
+        {
+          "blank": "encouraging"
+        },
+        " results for villagers."
+      ],
+      "choices": [
+        "finely",
+        "finally",
+        "yield",
+        "patient",
+        "reasons",
+        "seasons",
+        "encouraging",
+        "shield",
+        "patent"
+      ],
+      "phraseNote": "yield results（帶來成效／產生結果）；patient 作形容詞意為「有耐心的」。",
+      "tip": "seasons 與 reasons 僅差首音；patient（有耐心的）與 patent（專利）發音不同。"
+    },
+    {
+      "id": "c19",
+      "text": "Inland towns are in urgent need of modern storage facilities before the autumn harvest arrives.",
+      "zh": "內陸城鎮在秋收來臨前，迫切需要現代化的儲藏設施。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Inland"
+        },
+        " towns are in ",
+        {
+          "blank": "urgent"
+        },
+        " need of ",
+        {
+          "blank": "modern"
+        },
+        " ",
+        {
+          "blank": "storage"
+        },
+        " facilities before the autumn ",
+        {
+          "blank": "harvest"
+        },
+        " arrives."
+      ],
+      "choices": [
+        "current",
+        "urgent",
+        "Inland",
+        "harvest",
+        "modest",
+        "harbor",
+        "storage",
+        "Island",
+        "modern"
+      ],
+      "phraseNote": "in urgent need of（迫切需要……）；storage facilities（儲藏設施）。",
+      "tip": "注意 Inland（內陸的）有清楚的 /n/ 音，別與 Island（島嶼）混淆。"
+    },
+    {
+      "id": "c20",
+      "text": "Smart irrigation succeeds not through luck, but by pairing strict conservation with local knowledge.",
+      "zh": "智慧灌溉成功不是靠運氣，而是將嚴格的節約用水與在地知識結合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/c20.mp3",
+      "tokens": [
+        "Smart ",
+        {
+          "blank": "irrigation"
+        },
+        " ",
+        {
+          "blank": "succeeds"
+        },
+        " not through luck, but by ",
+        {
+          "blank": "pairing"
+        },
+        " ",
+        {
+          "blank": "strict"
+        },
+        " conservation with local ",
+        {
+          "blank": "knowledge"
+        },
+        "."
+      ],
+      "choices": [
+        "pairing",
+        "pouring",
+        "irrigation",
+        "succeeds",
+        "knowledge",
+        "strict",
+        "exceeds",
+        "irritation",
+        "stick"
+      ],
+      "phraseNote": "not... but...（不是……而是……）；pair A with B（將 A 與 B 結合）。",
+      "tip": "留意 irrigation（灌溉）與 irritation（惱怒）的字中子音，以及 succeeds 與 exceeds。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "barren / abundant",
+      "sentence": "People often dismiss desert land as completely barren, yet its abundant sunlight makes it ideal for controlled solar greenhouses.",
+      "sentenceZh": "人們常把沙漠土地視為完全貧瘠無用，但它充沛的陽光其實非常適合建造控溫太陽能溫室。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m01.mp3",
+      "prompt": "說話者對沙漠土地抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "沙漠土地因為缺乏雨水，根本不適合投入任何農業建設"
+        },
+        {
+          "key": "B",
+          "text": "太陽能溫室的建造成本過高，無法在乾旱地區普及"
+        },
+        {
+          "key": "C",
+          "text": "沙漠雖常被低估為荒地，其實具備發展溫室農業的獨特優勢"
+        },
+        {
+          "key": "D",
+          "text": "人們應該把所有傳統農田都搬到陽光充足的沙漠裡"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "yet 帶出語氣轉折：先點出大眾的刻板印象（barren），再強調沙漠其實有充沛陽光可發展溫室農業。",
+      "phraseNote": "dismiss A as B（把 A 輕蔑地視為 B）；abundant sunlight（充沛的陽光）。",
+      "tip": "聽到 yet 或 but 時，後面通常才是說話者真正支持的立場。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "not... but...",
+      "sentence": "Our desert farm did not survive because of lucky rainfall, but because we measured every single drop before watering.",
+      "sentenceZh": "我們的沙漠農場能存活下來，靠的不是幸運降雨，而是每次澆水前都精準計量每一滴水。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m02.mp3",
+      "prompt": "說話者想強調農場成功的真正關鍵是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "嚴謹精準的水資源管理，而非碰運氣等老天下雨"
+        },
+        {
+          "key": "B",
+          "text": "當地近年來的降雨量比預期多出許多"
+        },
+        {
+          "key": "C",
+          "text": "改種不需要任何水分就能生長的基因改造作物"
+        },
+        {
+          "key": "D",
+          "text": "雇用更多工人每天輪班替作物人工澆水"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "not A, but B（不是 A，而是 B）明確排除運氣，將重點聚焦於精準控水。",
+      "phraseNote": "not... but...（不是……而是……）是聽力測驗最常考的立場對比句型。",
+      "tip": "聽到 not because of... 時，立刻專注等待 but because 後面的真正原因。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "cactus / survival",
+      "sentence": "Instead of fighting the dry climate with thirsty lawns, city planners are finally studying how a cactus stores water for survival.",
+      "sentenceZh": "城市規劃者不再用耗水的草坪去硬抗乾燥氣候，而是終於開始研究仙人掌如何儲水求生。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m03.mp3",
+      "prompt": "說話者對城市規劃者的新做法態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為種植草坪比研究仙人掌更能美化市容"
+        },
+        {
+          "key": "B",
+          "text": "質疑仙人掌的儲水原理對現代城市毫無幫助"
+        },
+        {
+          "key": "C",
+          "text": "抱怨規劃者動作太快，沒有先徵詢市民意見"
+        },
+        {
+          "key": "D",
+          "text": "肯定規劃者終於轉向更順應自然且節水的思維"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Instead of fighting... 與 finally studying 透露出說話者對過去耗水做法的批評，以及對新方向遲來的肯定。",
+      "phraseNote": "thirsty lawns（極耗水的草坪）；finally 常隱含「早就該這麼做、現在終於做了」的語氣。",
+      "tip": "留意副詞 finally 與片語 instead of，它們直接揭露說話者的評價。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "be short on cash / modest",
+      "sentence": "Even though our research station is short on cash this quarter, this modest drip-pipe network still cut water waste in half.",
+      "sentenceZh": "儘管我們研究站這一季資金短缺，這套規模適度的滴灌管線網仍然把水資源浪費減少了一半。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m04.mp3",
+      "prompt": "說話者對這套滴灌系統的評價最可能是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為經費不足，這套系統根本無法達到預期效果"
+        },
+        {
+          "key": "B",
+          "text": "雖然預算有限，系統依然展現了相當亮眼的節水成效"
+        },
+        {
+          "key": "C",
+          "text": "研究站應該等明年預算翻倍後再安裝滴灌管線"
+        },
+        {
+          "key": "D",
+          "text": "這套管線太昂貴，導致研究站陷入財務危機"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even though 讓步承認資金短缺，後半句用 still cut water waste in half 強調「花小錢辦大事」的滿意態度。",
+      "phraseNote": "be short on cash（資金短缺）；cut... in half（將……減半）。",
+      "tip": "讓步子句 Even though 後面的主句才是說話者最想突顯的重點。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "delegate",
+      "sentence": "If the director keeps trying to inspect every soil sample herself instead of delegating routine checks to her team, the project will fall behind.",
+      "sentenceZh": "如果主任還是堅持每份土壤樣本都要親自檢查，而不把例行檢測委派給團隊，整個計畫就會落後進度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m05.mp3",
+      "prompt": "說話者對主任的工作方式提出什麼隱含建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她應該適度分工授權，把例行工作交給團隊分擔"
+        },
+        {
+          "key": "B",
+          "text": "她必須親自檢查所有樣本，才能確保數據準確"
+        },
+        {
+          "key": "C",
+          "text": "團隊成員缺乏經驗，不適合參與土壤檢測計畫"
+        },
+        {
+          "key": "D",
+          "text": "整個研究計畫應該立刻延期，等她有空再進行"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "If... keeps trying... instead of delegating... will fall behind 是典型的擔憂與勸告語氣，建議主任懂得授權。",
+      "phraseNote": "delegate sth to sb（把某事委派給某人）；fall behind（落後進度）。",
+      "tip": "聽到 If... instead of...，往往隱含說話者希望對方改採 instead of 後面的做法。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "chronic / urgent",
+      "sentence": "Treating chronic drought as a temporary weather glitch only delays the urgent upgrades our regional reservoirs need.",
+      "sentenceZh": "把長期乾旱當成暫時的天氣小異常，只會拖延我們區域水庫迫切需要的升級工程。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m06.mp3",
+      "prompt": "說話者藉這句話想傳達什麼警告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "乾旱只是短暫的自然現象，不需要急著改建水庫"
+        },
+        {
+          "key": "B",
+          "text": "區域水庫目前容量充足，暫時無須編列升級預算"
+        },
+        {
+          "key": "C",
+          "text": "低估長期乾旱的嚴重性，會錯失整修儲水設施的關鍵時機"
+        },
+        {
+          "key": "D",
+          "text": "氣象預報經常出錯，導致工程團隊延誤施工進度"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "說話者反對把 chronic（長期的）誤判為 temporary（暫時的），強調水庫升級迫在眉睫。",
+      "phraseNote": "chronic drought（長期乾旱）；urgent upgrades（迫切的升級工程）。",
+      "tip": "注意動詞 delays 帶有明確的負面評價，說明說話者反對輕忽旱災。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "allocate / auxiliary",
+      "sentence": "Rather than pouring all our funds into one giant dam, shouldn't we allocate part of the budget to auxiliary underground storage?",
+      "sentenceZh": "與其把所有資金都砸進一座巨型水壩，我們難道不該把部分預算撥給輔助性的地下儲水設施嗎？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m07.mp3",
+      "prompt": "說話者用這句反問想表達什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "主張應該集中全部經費興建單一座大型水壩"
+        },
+        {
+          "key": "B",
+          "text": "建議分散預算，投資地下備用儲水來降低風險"
+        },
+        {
+          "key": "C",
+          "text": "認為地下儲水設施的維護費用遠高於水壩"
+        },
+        {
+          "key": "D",
+          "text": "反對政府在水資源建設上投入任何新預算"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Rather than... shouldn't we...? 是客氣卻堅定的建議句型，主張把預算分一部分給輔助儲水設施。",
+      "phraseNote": "allocate funds/budget to（將資金／預算撥給……）；rather than（與其……不如）。",
+      "tip": "英文反問句 shouldn't we...? 實質上是強烈提議「我們應該這麼做」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "vegetarian / soybean",
+      "sentence": "You don't have to become a strict vegetarian overnight, yet swapping beef for soybean dishes twice a week already saves thousands of liters of water.",
+      "sentenceZh": "你不必一夜之間變成嚴格的素食者，但每週把兩餐牛肉換成黃豆料理，就已經能省下數千公升的水。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m08.mp3",
+      "prompt": "說話者想傳達的核心訊息是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只有徹底吃素的人才能真正為水資源保育做出貢獻"
+        },
+        {
+          "key": "B",
+          "text": "種植黃豆所消耗的水量其實與飼養牛隻相差無幾"
+        },
+        {
+          "key": "C",
+          "text": "大眾應該立刻全面禁止肉類消費以解決缺水危機"
+        },
+        {
+          "key": "D",
+          "text": "即使只是適度調整飲食習慣，也能帶來可觀的節水效益"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "You don't have to... overnight 降低門檻，yet... already saves... 鼓勵大家從每週兩餐開始做起。",
+      "phraseNote": "swap A for B（用 B 取代 A）；a strict vegetarian（嚴格素食者）。",
+      "tip": "留意語氣溫和的勸說結構：先說「不必做到極端」，再說「小改變就有大效果」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "yield / modest",
+      "sentence": "The first season's harvest looked modest on paper, yet it proved that drought-resistant grains can yield dependable food without heavy irrigation.",
+      "sentenceZh": "第一季的收成在帳面上看起來很有限，但它證明了耐旱穀物不必靠大量灌溉也能產出穩定的糧食。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m09.mp3",
+      "prompt": "說話者認為第一季收成的真正意義為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "證實耐旱穀物產量太低，不值得繼續推廣種植"
+        },
+        {
+          "key": "B",
+          "text": "顯示該地區仍須增加灌溉水量才能提高糧食收成"
+        },
+        {
+          "key": "C",
+          "text": "雖然數字不算驚人，但已成功驗證低耗水耕作的可行性"
+        },
+        {
+          "key": "D",
+          "text": "帳面數據有誤，必須重新統計整個季節的總產量"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "looked modest on paper（表面上看似有限）對比 yet it proved（卻證明了關鍵價值），顯示說話者看重長期潛力。",
+      "phraseNote": "on paper（在書面／帳面上）；yield dependable food（產出可靠的糧食）。",
+      "tip": "聽到 on paper 常暗示「表面數字看不出背後的真正意義」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "contractor / strict",
+      "sentence": "Before we sign with any contractor, we need strict proof that their pipes can survive intense desert heat without cracking.",
+      "sentenceZh": "在和任何承包商簽約之前，我們需要嚴格的證明，確保他們的管線能承受酷熱沙漠高溫而不龜裂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m10.mp3",
+      "prompt": "說話者在挑選承包商時最重視什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "設備必須經過嚴格驗證，確定能耐受高溫環境"
+        },
+        {
+          "key": "B",
+          "text": "承包商的報價必須是所有投標廠商中最低的"
+        },
+        {
+          "key": "C",
+          "text": "施工團隊應該盡快簽約動工，不必花時間測試材料"
+        },
+        {
+          "key": "D",
+          "text": "管線的外觀設計必須與周圍沙漠景觀相互搭配"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Before we sign... we need strict proof... 展現謹慎把關的態度，將耐用性與實證擺在第一位。",
+      "phraseNote": "sign with a contractor（與承包商簽約）；survive intense heat（承受酷熱）。",
+      "tip": "注意條件子句 Before we sign...，後面緊接的就是不可妥協的先決條件。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "compel / hasten",
+      "sentence": "Severe water bills are already compelling inland towns to rethink old habits, which may actually hasten the adoption of smart sensors.",
+      "sentenceZh": "高額水費已經在迫使內陸城鎮重新思考舊習慣，這反而可能加速智慧感測器的普及。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m11.mp3",
+      "prompt": "說話者如何看待高額水費帶來的影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為水費調漲完全無助於改變居民的用水習慣"
+        },
+        {
+          "key": "B",
+          "text": "擔心智慧感測器會進一步拉高內陸城鎮的日常水費"
+        },
+        {
+          "key": "C",
+          "text": "建議政府全面凍漲水費，以減輕農村家庭的負擔"
+        },
+        {
+          "key": "D",
+          "text": "指出這股經濟壓力反而可能成為推動節水科技的契機"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "which may actually hasten... 顯示說話者從壓力中看見正面轉機：水費上漲促成科技升級。",
+      "phraseNote": "compel sb to V（迫使某人做某事）；hasten the adoption of（加速採用……）。",
+      "tip": "副詞 actually 經常引出「看似壞事、實則帶來意外好處」的觀點。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "cocoon / mixture",
+      "sentence": "Wrapping each seed in a clay-and-compost cocoon sounds simple, yet it protects sprouts from birds and holds moisture for days.",
+      "sentenceZh": "把每顆種子包進黏土與堆肥做成的保護繭聽起來很簡單，卻能保護嫩芽不被鳥吃，還能保濕好幾天。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m12.mp3",
+      "prompt": "說話者對這種種子包覆法的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得步驟過於繁瑣，不適合在大面積農田推行"
+        },
+        {
+          "key": "B",
+          "text": "讚賞這種看似樸實的方法能同時解決多項種植難題"
+        },
+        {
+          "key": "C",
+          "text": "懷疑黏土外殼會阻礙嫩芽破土而出並影響發芽率"
+        },
+        {
+          "key": "D",
+          "text": "認為驅鳥應該使用網子，而不是依靠堆肥混合物"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "sounds simple, yet it protects... and holds... 強調「簡單卻高效」，語氣充滿肯定。",
+      "phraseNote": "sounds simple, yet...（聽起來很簡單，卻……）；hold moisture（保持水分）。",
+      "tip": "聽到 sounds simple 搭配 yet，通常是稱讚某個設計「小巧思大功效」。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "owe sb a favor",
+      "sentence": "We really owe the northern research team a favor—without their drought data, our valley would have planted the wrong soybean breed.",
+      "sentenceZh": "我們真的欠北方研究團隊一個人情——要是沒有他們的乾旱數據，我們山谷早就種錯大豆品種了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m13.mp3",
+      "prompt": "說話者想表達對北方研究團隊的什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "抱怨對方提供數據的時間太晚，耽誤了播種期"
+        },
+        {
+          "key": "B",
+          "text": "由衷感謝對方分享的關鍵資料，避免了一場農損"
+        },
+        {
+          "key": "C",
+          "text": "質疑北方團隊的乾旱數據不適用於南方山谷氣候"
+        },
+        {
+          "key": "D",
+          "text": "希望對方能賠償山谷農民改換大豆品種的費用"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "owe... a favor 加上假設語氣 without their drought data, ... would have planted the wrong breed，充分表達感激之情。",
+      "phraseNote": "owe sb a favor（欠某人人情）；without... would have + p.p.（要是當初沒有……早就……）。",
+      "tip": "留意虛擬過去式 would have + p.p.，表示「幸好沒發生」的慶幸與感謝。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "universal / arena",
+      "sentence": "Desert agriculture is no longer a side topic for arid nations alone; it has become a universal priority in the global food arena.",
+      "sentenceZh": "沙漠農業不再只是乾旱國家自己的次要議題；它已經成為全球糧食領域中共同的優先要務。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m14.mp3",
+      "prompt": "說話者想說明沙漠農業的地位發生了什麼變化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只有降雨極少的沙漠國家才需要關心這項技術"
+        },
+        {
+          "key": "B",
+          "text": "沙漠農業因為收成不穩，正逐漸淡出國際討論"
+        },
+        {
+          "key": "C",
+          "text": "全球糧食組織決定把研究重心完全轉回溫帶平原"
+        },
+        {
+          "key": "D",
+          "text": "它已從區域性的冷門課題，躍升為全球共同重視的核心焦點"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "no longer a side topic... alone; it has become a universal priority 清楚呈現地位從邊緣走向全球核心的轉變。",
+      "phraseNote": "no longer...（不再……）；a universal priority（全球共同的優先事項）。",
+      "tip": "聽到 no longer 時，注意前後對比，重點在「現在已經變成什麼」。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "sweep across / tragic",
+      "sentence": "Unless we plant windbreak trees along the border, spring dust storms will keep sweeping across our fields with tragic results.",
+      "sentenceZh": "除非我們沿著邊界種植防風林，否則春季沙塵暴將繼續席捲我們的農田，帶來慘痛後果。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m15.mp3",
+      "prompt": "說話者最希望採取哪一項行動？",
+      "options": [
+        {
+          "key": "A",
+          "text": "盡快在農田邊界設置防風林，以減輕沙塵暴侵害"
+        },
+        {
+          "key": "B",
+          "text": "在春季沙塵暴來臨前把農作物全部提前收割完畢"
+        },
+        {
+          "key": "C",
+          "text": "將所有農田從多風的邊界地區遷移到室內溫室"
+        },
+        {
+          "key": "D",
+          "text": "等待春季結束後再重新翻土播種受損的農地"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Unless we plant..., storms will keep... with tragic results 透過預告壞結果，強烈呼籲種植防風林。",
+      "phraseNote": "unless（除非）；sweep across（席捲）；with tragic results（帶來慘痛後果）。",
+      "tip": "聽到 Unless we... 開頭的句子，說話者幾乎都是在敦促聽者採取該項預防措施。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "one... another... still another...",
+      "sentence": "Solving future food shortages won't come from one miracle crop; one region needs fog nets, another needs cactus farms, and still another needs smarter storage.",
+      "sentenceZh": "解決未來的糧食短缺不能指望單一奇蹟作物；一個地區需要集霧網，另一個需要仙人掌農場，還有一個則需要更聰明的儲藏設備。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m16.mp3",
+      "prompt": "說話者對解決糧食短缺的主張是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應該集中資源研發一種能適應全球氣候的萬能作物"
+        },
+        {
+          "key": "B",
+          "text": "儲藏設備的改良比集霧網與仙人掌農場更加重要"
+        },
+        {
+          "key": "C",
+          "text": "必須依各地環境因地制宜，採取多元並進的策略"
+        },
+        {
+          "key": "D",
+          "text": "單靠科技手段已經無法改善未來的全球糧食問題"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "won't come from one miracle crop 搭配 one... another... still another...，強調多元且因地制宜的解法。",
+      "phraseNote": "one... another... still another... 用來列舉不同情境下的多種做法。",
+      "tip": "否定「單一解方」加上列舉三種不同地區的需求，即指向「多元彈性策略」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "struggle / landscape",
+      "sentence": "Two decades ago, farmers struggled just to keep weeds alive on this dusty ridge, so seeing rows of green crops across the landscape feels unreal.",
+      "sentenceZh": "二十年前，農民在這片滿是灰塵的山脊上連讓雜草存活都很吃力，所以現在看見整片地貌長滿一排排綠色作物，感覺簡直不可思議。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m17.mp3",
+      "prompt": "說話者此刻最可能懷抱什麼心情？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對山脊上的雜草過度蔓延感到相當頭痛"
+        },
+        {
+          "key": "B",
+          "text": "懷疑這片綠色農作物無法撐過下一個乾旱冬季"
+        },
+        {
+          "key": "C",
+          "text": "對過去二十年農業技術毫無進展感到十分失望"
+        },
+        {
+          "key": "D",
+          "text": "對荒蕪土地成功蛻變為綠意農田感到驚嘆與欣慰"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Two decades ago, struggled... 與現在 seeing rows of green crops... feels unreal 形成今昔對比，語氣充滿驚喜與感動。",
+      "phraseNote": "feel unreal（感覺像作夢一樣不可思議）；keep... alive（讓……存活）。",
+      "tip": "今昔對比句型中，feels unreal 搭配正面景象通常表達由衷的驚嘆。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "conservation / strict",
+      "sentence": "Farmers initially complained about the strict water-conservation quotas, yet most now admit those rules saved the aquifer during last year's heatwave.",
+      "sentenceZh": "農民起初抱怨嚴格的節水配額規定，但多數人現在都承認，正是那些規定在去年熱浪期間救了蓄水層。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m18.mp3",
+      "prompt": "農民對節水配額的態度發生了什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從一開始全力支持，轉為熱浪後強烈要求取消配額"
+        },
+        {
+          "key": "B",
+          "text": "從最初的不滿抱怨，轉為親身見證成效後的認同"
+        },
+        {
+          "key": "C",
+          "text": "始終認為節水配額過於嚴格，嚴重影響農作收入"
+        },
+        {
+          "key": "D",
+          "text": "因為去年熱浪並未造成缺水，決定不再遵守規定"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "initially complained（起初抱怨）對照 now admit those rules saved...（現在承認救了水源），呈現明顯的態度逆轉。",
+      "phraseNote": "initially（起初）；admit（承認）；aquifer（地下蓄水層）。",
+      "tip": "留意時間對比詞 initially 與 now，這是態度轉變題的標準線索。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "ample / assault",
+      "sentence": "Even under the daily assault of desert winds, our sheltered greenhouse still produced ample tomatoes to supply three neighboring towns.",
+      "sentenceZh": "即使在沙漠強風每日的猛烈衝擊下，我們有遮蔽防護的溫室依然產出充足的番茄，足以供應鄰近三個城鎮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/m19.mp3",
+      "prompt": "說話者想強調這座溫室的哪項表現？",
+      "options": [
+        {
+          "key": "A",
+          "text": "溫室的遮蔽結構在強風吹襲下已經出現嚴重損壞"
+        },
+        {
+          "key": "B",
+          "text": "三個鄰近城鎮的番茄需求量比原先預估少得多"
+        },
+        {
+          "key": "C",
+          "text": "在嚴苛的氣候考驗下，仍具備相當穩定且豐沛的產能"
+        },
+        {
+          "key": "D",
+          "text": "溫室只適合種植番茄，無法栽培其他耐旱蔬菜"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even under the daily assault... still produced ample... to supply three towns 突顯溫室抗逆境與高產出的實力。",
+      "phraseNote": "under the assault of（在……的猛烈衝擊下）；ample（充足的）。",
+      "tip": "Even under... still... 結構專門用來突顯「條件再嚴苛依然表現出色」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "in urgent need of / population",
+      "sentence": "With the regional population doubling in twenty years, inland farms are in urgent need of crops that thrive on salty or dry soil.",
+      "sentenceZh": "隨著該區人口在二十年內翻倍，內陸農場正迫切需要能在鹽鹼或乾燥土壤中茁壯生長的作物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/m20.mp3",
+      "prompt": "說話者點出內陸農場目前面臨什麼迫切挑戰？",
+      "options": [
+        {
+          "key": "A",
+          "text": "人口快速成長，亟需能在惡劣土質中生長的新作物來補足糧食"
+        },
+        {
+          "key": "B",
+          "text": "內陸地區人口嚴重外移，導致農場找不到足夠的耕作人力"
+        },
+        {
+          "key": "C",
+          "text": "鹽鹼土壤已經完全改良完成，農民可以恢復種植傳統稻米"
+        },
+        {
+          "key": "D",
+          "text": "未來二十年內該地區的糧食需求預計將會大幅下降"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "With... population doubling（伴隨人口翻倍）引出背景壓力，in urgent need of... 點明迫切需要耐鹽耐旱作物。",
+      "phraseNote": "in urgent need of（迫切需要……）；thrive on（在……條件下茁壯生長）。",
+      "tip": "With + 名詞 + V-ing 常帶出造成壓力的背景原因，緊接著就是必須解決的需求。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you hear that our school greenhouse is testing drought-resistant soybeans this semester?",
+      "stemZh": "你有聽說我們學校溫室這學期正在測試耐旱大豆嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I already bought a bottle of soy sauce at the corner store.",
+          "zh": "有啊，我已經在轉角商店買了一瓶醬油了。",
+          "audio": "sail-listening/audio/G2-L22/r01_a.mp3",
+          "trap": "同字聯想陷阱：聽到 soybean 就離題扯到 soy sauce（醬油）。"
+        },
+        {
+          "key": "B",
+          "text": "Really? I'd love to see how much less water they actually need.",
+          "zh": "真的嗎？我很想看看它們實際上到底能省下多少水。",
+          "audio": "sail-listening/audio/G2-L22/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the biology lab closed for painting last Tuesday afternoon.",
+          "zh": "沒有，生物實驗室上週二下午因為油漆暫時關閉了。",
+          "audio": "sail-listening/audio/G2-L22/r01_c.mp3",
+          "trap": "答非所問：問句問的是溫室大豆試驗，而非生物實驗室油漆。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my gardening gloves after P.E. class.",
+          "zh": "沒問題，體育課後你可以借我的園藝手套。",
+          "audio": "sail-listening/audio/G2-L22/r01_d.mp3",
+          "trap": "語境錯位：對方分享消息而非借用物品。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "testing drought-resistant soybeans ↔ see how much less water they actually need",
+      "explanation": "對方分享學校溫室正在測試耐旱大豆，(B) 表達驚喜並好奇它們能省下多少水，最自然切題。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did the agricultural board allocate extra funds to northern desert towns this year?",
+      "stemZh": "農業委員會今年為什麼要撥額外資金給北方沙漠城鎮？",
+      "stemAudio": "sail-listening/audio/G2-L22/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They found a brand-new hiking trail near the northern lake.",
+          "zh": "他們在北方湖泊附近發現了一條全新的健行步道。",
+          "audio": "sail-listening/audio/G2-L22/r02_a.mp3",
+          "trap": "文意離題：只抓到 northern 一字，與農業資金撥款無關。"
+        },
+        {
+          "key": "B",
+          "text": "Because the town library needed more desks before final exams.",
+          "zh": "因為鎮立圖書館在期末考前需要更多書桌。",
+          "audio": "sail-listening/audio/G2-L22/r02_b.mp3",
+          "trap": "主體錯誤：農業委員會撥款對象應與農業水利相關，而非圖書館書桌。"
+        },
+        {
+          "key": "C",
+          "text": "I usually take the express train when visiting my northern cousins.",
+          "zh": "我去看北方表親時通常都搭自強號快車。",
+          "audio": "sail-listening/audio/G2-L22/r02_c.mp3",
+          "trap": "答非所問：只抓到關鍵字 northern，未回應撥款原因。"
+        },
+        {
+          "key": "D",
+          "text": "Chronic drought hit their harvests hard, so they urgently need modern water storage.",
+          "zh": "長期乾旱重創了他們的收成，所以他們迫切需要現代化的儲水設施。",
+          "audio": "sail-listening/audio/G2-L22/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "allocate extra funds to northern desert towns ↔ Chronic drought hit harvests; urgently need water storage",
+      "explanation": "問句詢問農業委員會撥款的理由，(D) 說明因長期乾旱重創收成而急需儲水設備，完全契合。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Could you delegate the moisture-sensor checks to the junior interns this Friday?",
+      "stemZh": "這週五你可以把濕度感測器的檢查工作委派給資淺實習生嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good idea—they've already practiced with the meters and need field experience.",
+          "zh": "好主意——他們已經練習過儀器，正好需要田野實務經驗。",
+          "audio": "sail-listening/audio/G2-L22/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No thanks, I already checked my flight schedule for Friday morning.",
+          "zh": "不用謝，我已經確認過週五早上的航班時刻表了。",
+          "audio": "sail-listening/audio/G2-L22/r03_b.mp3",
+          "trap": "同字陷阱：把 sensor checks（感測器檢查）誤當成確認班機。"
+        },
+        {
+          "key": "C",
+          "text": "I'm sorry, the moisture on the classroom window made it hard to see.",
+          "zh": "抱歉，教室窗戶上的水氣讓我看不清楚。",
+          "audio": "sail-listening/audio/G2-L22/r03_c.mp3",
+          "trap": "語境錯位：只抓到 moisture 一詞，未回應分工請求。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the interns finished decorating the auditorium an hour ago.",
+          "zh": "其實實習生一小時前就佈置好禮堂了。",
+          "audio": "sail-listening/audio/G2-L22/r03_d.mp3",
+          "trap": "答非所問：談論佈置禮堂，與週五感測器檢查無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "delegate the moisture-sensor checks to interns ↔ Good idea—practiced with meters and need field experience",
+      "explanation": "對方請求把週五的感測器檢查工作交給實習生，(A) 贊同並指出他們已熟悉儀器且需要實作經驗，最合理。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Have you ever tried eating cooked cactus pads in a vegetarian taco?",
+      "stemZh": "你有試過在素食塔可餅裡吃煮熟的仙人掌莖片嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I watered the small cactus on my balcony twice this month.",
+          "zh": "有啊，我這個月幫陽台上的小仙人掌澆了兩次水。",
+          "audio": "sail-listening/audio/G2-L22/r04_a.mp3",
+          "trap": "同字陷阱：把食用仙人掌離題成幫陽台盆栽澆水。"
+        },
+        {
+          "key": "B",
+          "text": "No, the desert museum doesn't allow snacks inside the gallery.",
+          "zh": "沒有，沙漠博物館不准在展廳裡吃點心。",
+          "audio": "sail-listening/audio/G2-L22/r04_b.mp3",
+          "trap": "答非所問：未回應是否吃過仙人掌料理。"
+        },
+        {
+          "key": "C",
+          "text": "Once—they tasted surprisingly tender, almost like mild green beans.",
+          "zh": "吃過一次——口感意外地鮮嫩，吃起來有點像清淡的四季豆。",
+          "audio": "sail-listening/audio/G2-L22/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can drive you to the vegetable market before noon.",
+          "zh": "沒問題，我中午前可以開車載你去菜市場。",
+          "audio": "sail-listening/audio/G2-L22/r04_d.mp3",
+          "trap": "語境錯位：把 vegetarian 聯想到買菜，忽略原問句的用餐經驗詢問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "tried eating cooked cactus pads ↔ Once—tasted surprisingly tender, like green beans",
+      "explanation": "問句詢問是否吃過仙人掌素食塔可，(C) 回答吃過一次並形容其口感與味道，回應最自然。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Our community garden is a bit short on cash—how can we afford a new irrigation pump?",
+      "stemZh": "我們社區菜園手頭有點緊——要怎麼負擔一台新的灌溉抽水機呢？",
+      "stemAudio": "sail-listening/audio/G2-L22/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Don't worry, the cashier gave me the exact change for my groceries.",
+          "zh": "別擔心，收銀員找給我買菜的零錢剛剛好。",
+          "audio": "sail-listening/audio/G2-L22/r05_a.mp3",
+          "trap": "同字陷阱：把 short on cash 聯想到收銀員找零。"
+        },
+        {
+          "key": "B",
+          "text": "I think the garden gate stays locked until seven every morning.",
+          "zh": "我想菜園大門每天早上七點前都是鎖著的。",
+          "audio": "sail-listening/audio/G2-L22/r05_b.mp3",
+          "trap": "文意離題：只提到菜園門禁，未解決經費問題。"
+        },
+        {
+          "key": "C",
+          "text": "The weather app predicts light showers across the southern coast.",
+          "zh": "天氣應用程式預測南部海岸會有零星陣雨。",
+          "audio": "sail-listening/audio/G2-L22/r05_c.mp3",
+          "trap": "答非所問：未回應如何籌措或解決抽水機經費。"
+        },
+        {
+          "key": "D",
+          "text": "Maybe we can apply for the city's water-conservation grant or rent a used one.",
+          "zh": "也許我們可以申請市政府的節水補助，或者租一台二手的。",
+          "audio": "sail-listening/audio/G2-L22/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "short on cash; afford a new pump ↔ apply for water-conservation grant or rent a used one",
+      "explanation": "對方煩惱資金短缺買不起新抽水機，(D) 提出申請補助或租用二手設備的務實解方，最切合語境。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Do you think the contractor will finish installing the auxiliary storage tank before the dry season?",
+      "stemZh": "你覺得承包商能在乾季前把備用儲水槽安裝完畢嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I always keep an extra pen in my backpack during exams.",
+          "zh": "會啊，我考試時書包裡總是會多放一支備用筆。",
+          "audio": "sail-listening/audio/G2-L22/r06_a.mp3",
+          "trap": "文意離題：把 auxiliary（備用的）牽強聯想到備用原子筆。"
+        },
+        {
+          "key": "B",
+          "text": "He promised the pipes will be tested and ready by next Friday.",
+          "zh": "他保證管線下週五前就會測試完成並準備就緒。",
+          "audio": "sail-listening/audio/G2-L22/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the dry cleaner forgot to press my winter coat yesterday.",
+          "zh": "不會，乾洗店昨天忘了燙我的冬季大衣。",
+          "audio": "sail-listening/audio/G2-L22/r06_c.mp3",
+          "trap": "同字陷阱：把 dry season（乾季）誤聽聯想到 dry cleaner（乾洗店）。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer storing my winter blankets under the bed.",
+          "zh": "其實我比較喜歡把冬被收在床底下。",
+          "audio": "sail-listening/audio/G2-L22/r06_d.mp3",
+          "trap": "語境錯位：把 storage tank 扯到收納棉被。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "finish installing the auxiliary tank before dry season ↔ promised pipes will be tested and ready by next Friday",
+      "explanation": "問句關心承包商能否在乾季前完工，(B) 轉述對方的完工承諾與時間表，直接回答問題。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Why do botanists coat desert seeds in a mixture of clay and compost before planting?",
+      "stemZh": "植物學家為什麼要在播種前把沙漠種子裹上一層黏土和堆肥的混合物？",
+      "stemAudio": "sail-listening/audio/G2-L22/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because clay pots look much nicer on a sunny windowsill.",
+          "zh": "因為陶土花盆擺在陽光充足的窗臺上好看多了。",
+          "audio": "sail-listening/audio/G2-L22/r07_a.mp3",
+          "trap": "同字陷阱：抓到 clay 一字就離題到陶土花盆外觀。"
+        },
+        {
+          "key": "B",
+          "text": "I mixed up the two folders when I packed my desk last night.",
+          "zh": "我昨晚整理書桌時把兩個資料夾搞混了。",
+          "audio": "sail-listening/audio/G2-L22/r07_b.mp3",
+          "trap": "音近詞陷阱：把 mixture（混合物）誤聯想到 mix up（搞混）。"
+        },
+        {
+          "key": "C",
+          "text": "It forms a protective cocoon that keeps birds away and locks in moisture.",
+          "zh": "那會形成一層保護繭，既能防鳥啄食又能鎖住水分。",
+          "audio": "sail-listening/audio/G2-L22/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "They usually plant spring flowers right after the school sports day.",
+          "zh": "他們通常在學校運動會結束後就種春天花卉。",
+          "audio": "sail-listening/audio/G2-L22/r07_d.mp3",
+          "trap": "答非所問：講播種時間而非裹土的原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "coat desert seeds in clay and compost ↔ forms a protective cocoon that keeps birds away and locks in moisture",
+      "explanation": "問句詢問種子裹上黏土堆肥混合物的功用，(C) 清楚說明其防鳥與保濕的保護作用，完全正確。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Wait—we owe Sam a favor for fixing our greenhouse fan yesterday, don't we?",
+      "stemZh": "等等——Sam 昨天幫我們修好溫室風扇，我們欠他一個人情，對吧？",
+      "stemAudio": "sail-listening/audio/G2-L22/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely! Let's bring him a basket of fresh tomatoes from our harvest.",
+          "zh": "當然！我們帶一籃剛採收的新鮮番茄送給他吧。",
+          "audio": "sail-listening/audio/G2-L22/r08_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, my favorite flavor of ice cream is still dark chocolate.",
+          "zh": "不是，我最喜歡的冰淇淋口味依然是黑巧克力。",
+          "audio": "sail-listening/audio/G2-L22/r08_b.mp3",
+          "trap": "音近詞陷阱：把 favor（人情）誤聽成 flavor（口味）。"
+        },
+        {
+          "key": "C",
+          "text": "I'm afraid the soccer fans already left the stadium after the match.",
+          "zh": "恐怕足球迷比賽結束後早就離開體育場了。",
+          "audio": "sail-listening/audio/G2-L22/r08_c.mp3",
+          "trap": "同字陷阱：把 greenhouse fan（溫室風扇）誤解為 soccer fans（球迷）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, he borrowed my umbrella when it started pouring on Monday.",
+          "zh": "對啊，週一下大雨時他借走了我的雨傘。",
+          "audio": "sail-listening/audio/G2-L22/r08_d.mp3",
+          "trap": "邏輯相反：別人借傘是別人欠人情，與修風扇無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "owe Sam a favor for fixing the fan ↔ Definitely! Let's bring him fresh tomatoes",
+      "explanation": "對方提醒大家欠 Sam 一個人情，(A) 贊同並提議送上一籃新鮮番茄回報，最自然貼心。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "How did that barren valley manage to produce such abundant vegetable yields?",
+      "stemZh": "那座貧瘠的山谷怎麼有辦法種出這麼豐富的蔬菜產量？",
+      "stemAudio": "sail-listening/audio/G2-L22/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think the grocery store opens at eight on Sunday mornings.",
+          "zh": "我想那家雜貨店週日早上八點開門。",
+          "audio": "sail-listening/audio/G2-L22/r09_a.mp3",
+          "trap": "答非所問：問的是耕作成功方式，不是雜貨店營業時間。"
+        },
+        {
+          "key": "B",
+          "text": "They paired drip irrigation with shade nets so almost no water evaporates.",
+          "zh": "他們把滴灌系統搭配遮陽網，讓水分幾乎不會蒸發。",
+          "audio": "sail-listening/audio/G2-L22/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Because the mountain road was too narrow for tour buses.",
+          "zh": "因為那條山路對遊覽車來說太窄了。",
+          "audio": "sail-listening/audio/G2-L22/r09_c.mp3",
+          "trap": "文意離題：講山路寬度，與蔬菜產量無關。"
+        },
+        {
+          "key": "D",
+          "text": "No, I usually yield to pedestrians whenever I ride my bike.",
+          "zh": "沒有，我騎腳踏車時通常都會禮讓行人。",
+          "audio": "sail-listening/audio/G2-L22/r09_d.mp3",
+          "trap": "一字多義陷阱：把 yields（產量）誤當成動詞 yield（禮讓）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "barren valley produce abundant yields ↔ paired drip irrigation with shade nets so no water evaporates",
+      "explanation": "問句詢問貧瘠山谷如何提高蔬菜產量，(B) 說明結合滴灌與遮陽網減少蒸發的具體方法，最切題。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Shouldn't we enforce stricter water-conservation rules on the campus lawn sprinklers?",
+      "stemZh": "我們難道不該對校園草坪灑水器實施更嚴格的節水規定嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I really enjoyed our long conversation after the lecture.",
+          "zh": "對啊，我很喜歡演講結束後我們那場長談。",
+          "audio": "sail-listening/audio/G2-L22/r10_a.mp3",
+          "trap": "音近詞陷阱：把 conservation（保育）誤聽成 conversation（對話）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the history teacher is much stricter about late homework.",
+          "zh": "不會，歷史老師對遲交作業才更嚴格。",
+          "audio": "sail-listening/audio/G2-L22/r10_b.mp3",
+          "trap": "離題聯想：只抓到 stricter 一詞，扯到老師收作業。"
+        },
+        {
+          "key": "C",
+          "text": "I agree—running them at noon wastes half the water to evaporation.",
+          "zh": "我同意——中午開灑水器有一半的水都白白蒸發掉了。",
+          "audio": "sail-listening/audio/G2-L22/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can park your scooter beside the campus gym.",
+          "zh": "沒問題，你可以把機車停在校園體育館旁邊。",
+          "audio": "sail-listening/audio/G2-L22/r10_d.mp3",
+          "trap": "答非所問：談論停車位置，與節水規定毫無關聯。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "enforce stricter water-conservation rules ↔ I agree—running sprinklers at noon wastes half to evaporation",
+      "explanation": "對方提議嚴格管制校園灑水器節水，(C) 表示贊同並點出中午灑水容易蒸發浪費，呼應精準。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "What's the main point of the documentary on desert botany you watched last night?",
+      "stemZh": "你昨晚看的那部沙漠植物學紀錄片，主旨是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L22/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It shows how desert plants inspire low-water farming for future food security.",
+          "zh": "它呈現沙漠植物如何啟發低耗水農業，以守護未來的糧食安全。",
+          "audio": "sail-listening/audio/G2-L22/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I watched it on my tablet while eating a bowl of hot noodles.",
+          "zh": "我是一邊吃熱湯麵一邊用平板看的。",
+          "audio": "sail-listening/audio/G2-L22/r11_b.mp3",
+          "trap": "答非所問：回答觀看方式而非紀錄片主旨。"
+        },
+        {
+          "key": "C",
+          "text": "The movie theater downtown is offering student discounts this weekend.",
+          "zh": "市中心的電影院這週末有提供學生優惠。",
+          "audio": "sail-listening/audio/G2-L22/r11_c.mp3",
+          "trap": "文意離題：把紀錄片聯想到電影院折扣。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, my favorite dessert is mango shaved ice in summer.",
+          "zh": "其實我最喜歡的甜點是夏天的芒果刨冰。",
+          "audio": "sail-listening/audio/G2-L22/r11_d.mp3",
+          "trap": "音近詞陷阱：把 desert（沙漠）誤聽成 dessert（甜點）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "main point of documentary on desert botany ↔ shows how desert plants inspire low-water farming",
+      "explanation": "問句詢問紀錄片的核心主旨，(A) 精準摘要沙漠植物啟發節水農業與糧食安全，最為恰當。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Did the sudden dust storm sweep across the experimental barley plots last night?",
+      "stemZh": "昨晚突如其來的沙塵暴有席捲實驗大麥田嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I swept the kitchen floor right after we finished dinner.",
+          "zh": "有啊，我們吃完晚餐後我就把廚房地板掃乾淨了。",
+          "audio": "sail-listening/audio/G2-L22/r12_a.mp3",
+          "trap": "一字多義陷阱：把 sweep across（席捲）誤聽成掃地。"
+        },
+        {
+          "key": "B",
+          "text": "No, the novel's plot had a very surprising ending.",
+          "zh": "沒有，那本小說的情節結局非常出人意料。",
+          "audio": "sail-listening/audio/G2-L22/r12_b.mp3",
+          "trap": "一字多義陷阱：把 plots（小塊田地）誤解為小說情節。"
+        },
+        {
+          "key": "C",
+          "text": "I think the weather will be sunny enough for our picnic tomorrow.",
+          "zh": "我想明天的天氣會晴朗到適合我們去野餐。",
+          "audio": "sail-listening/audio/G2-L22/r12_c.mp3",
+          "trap": "答非所問：談論明天野餐天氣，未回應昨晚災情。"
+        },
+        {
+          "key": "D",
+          "text": "Fortunately, the new windbreak trees blocked most of the sand from reaching them.",
+          "zh": "幸好新的防風林擋住了大部分風沙，沒吹進大麥田。",
+          "audio": "sail-listening/audio/G2-L22/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "dust storm sweep across barley plots ↔ Fortunately, windbreak trees blocked most of the sand",
+      "explanation": "問句關心實驗大麥田是否遭沙塵暴侵襲，(D) 說明防風林成功擋下多數風沙，回應直接自然。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why are so many contemporary farmers switching part of their land to drought-tolerant crops?",
+      "stemZh": "為什麼這麼多當代農民正把部分農地改種耐旱作物？",
+      "stemAudio": "sail-listening/audio/G2-L22/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They switched seats so everyone could see the projector clearly.",
+          "zh": "他們換了座位，這樣每個人都能看清楚投影機。",
+          "audio": "sail-listening/audio/G2-L22/r13_a.mp3",
+          "trap": "同字陷阱：把 switching land 離題成換座位。"
+        },
+        {
+          "key": "B",
+          "text": "Because temporary workers usually arrive before the grape harvest.",
+          "zh": "因為臨時工通常會在葡萄採收前抵達。",
+          "audio": "sail-listening/audio/G2-L22/r13_b.mp3",
+          "trap": "音近詞陷阱：把 contemporary（當代的）誤聽成 temporary（臨時的）。"
+        },
+        {
+          "key": "C",
+          "text": "Unpredictable rainfall compels them to choose plants that can survive dry spells.",
+          "zh": "難以預測的降雨迫使他們選擇能熬過乾旱期的植物。",
+          "audio": "sail-listening/audio/G2-L22/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I bought a fresh bunch of carrots from the farmers' market today.",
+          "zh": "我今天在農夫市集買了一大把新鮮紅蘿蔔。",
+          "audio": "sail-listening/audio/G2-L22/r13_d.mp3",
+          "trap": "文意離題：只抓到 farmers 一詞，未回答改種原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "switching to drought-tolerant crops ↔ Unpredictable rainfall compels them to choose plants that survive dry spells",
+      "explanation": "問句詢問當代農民改種耐旱作物的原因，(C) 點出降雨不穩迫使他們選擇抗旱植物，邏輯最完整。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Isn't it amazing how much the landscape around the old reservoir has changed in five years?",
+      "stemZh": "舊水庫周圍的地貌在五年內改變了這麼多，不是很驚人嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It really is—what used to be cracked mud is now lined with green trees.",
+          "zh": "真的很驚人——過去乾裂的泥地現在種滿了一排排綠樹。",
+          "audio": "sail-listening/audio/G2-L22/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I changed my phone wallpaper to a mountain photo yesterday.",
+          "zh": "對啊，我昨天把手機桌布換成一張高山照片了。",
+          "audio": "sail-listening/audio/G2-L22/r14_b.mp3",
+          "trap": "文意離題：把 landscape changed 扯到換手機桌布。"
+        },
+        {
+          "key": "C",
+          "text": "No, we have to reserve a table if we want dinner there tonight.",
+          "zh": "不用，如果我們今晚想在那裡吃晚餐才需要訂位。",
+          "audio": "sail-listening/audio/G2-L22/r14_c.mp3",
+          "trap": "音近詞陷阱：把 reservoir（水庫）誤聯想到 reserve（訂位）。"
+        },
+        {
+          "key": "D",
+          "text": "I'm sure the art teacher will display our landscape paintings next week.",
+          "zh": "我相信美術老師下週會展出我們的風景畫。",
+          "audio": "sail-listening/audio/G2-L22/r14_d.mp3",
+          "trap": "語境錯位：把實地景觀變化離題到風景畫展覽。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "landscape around old reservoir changed ↔ It really is—cracked mud is now lined with green trees",
+      "explanation": "對方感嘆水庫周邊地貌五年來的巨大轉變，(A) 附和並具體描述昔日龜裂泥地如今綠樹成蔭，最契合。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How are the three student teams dividing their desert-farming science project?",
+      "stemZh": "三個學生團隊要怎麼分工進行他們的沙漠農業科學專題？",
+      "stemAudio": "sail-listening/audio/G2-L22/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We divided the pizza into eight slices so nobody went hungry.",
+          "zh": "我們把披薩切成八片，這樣就沒人會餓肚子。",
+          "audio": "sail-listening/audio/G2-L22/r15_a.mp3",
+          "trap": "同字陷阱：把 dividing a project 離題成分披薩。"
+        },
+        {
+          "key": "B",
+          "text": "The science fair will be held in the main gym next Saturday.",
+          "zh": "科展下週六會在主體育館舉行。",
+          "audio": "sail-listening/audio/G2-L22/r15_b.mp3",
+          "trap": "答非所問：回答舉辦地點而非三組的分工方式。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, our math teacher explained long division again this morning.",
+          "zh": "其實我們數學老師今天早上又重新講了一次長除法。",
+          "audio": "sail-listening/audio/G2-L22/r15_c.mp3",
+          "trap": "字詞聯想陷阱：聽到 dividing 就扯到數學除法。"
+        },
+        {
+          "key": "D",
+          "text": "One team is testing cactus soil, another is building a fog net, and still another is tracking water use.",
+          "zh": "一組測試仙人掌土壤，另一組製作集霧網，還有一組負責追蹤用水量。",
+          "audio": "sail-listening/audio/G2-L22/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "three teams dividing their project ↔ One team..., another..., and still another...",
+      "explanation": "問句詢問三個團隊如何分工，(D) 運用 one... another... still another... 清楚列出三組各自的任務，最準確。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Do we have ample evidence that fog-catching nets work in coastal desert towns?",
+      "stemZh": "我們有充足的證據證明集霧網在沿海沙漠城鎮真的有效嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I caught a bad cold after walking in the chilly fog.",
+          "zh": "對啊，我在冰冷的霧氣裡散步後就重感冒了。",
+          "audio": "sail-listening/audio/G2-L22/r16_a.mp3",
+          "trap": "同字陷阱：把 fog-catching（集霧）離題成在霧裡感冒。"
+        },
+        {
+          "key": "B",
+          "text": "Plenty—several villages already collect hundreds of liters of clean drinking water daily.",
+          "zh": "非常充足——好幾個村落每天已經能收集數百公升乾淨飲用水。",
+          "audio": "sail-listening/audio/G2-L22/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the fishermen repaired their nets before sailing out at dawn.",
+          "zh": "沒有，漁民在黎明出海前把漁網修補好了。",
+          "audio": "sail-listening/audio/G2-L22/r16_c.mp3",
+          "trap": "同字陷阱：把集霧網誤當成漁民修漁網。"
+        },
+        {
+          "key": "D",
+          "text": "I'd love to visit a coastal town during summer vacation this year.",
+          "zh": "我今年暑假很想去沿海城鎮玩一趟。",
+          "audio": "sail-listening/audio/G2-L22/r16_d.mp3",
+          "trap": "答非所問：表達旅遊意願，未回應有無證據。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "ample evidence that fog-catching nets work ↔ Plenty—villages collect hundreds of liters daily",
+      "explanation": "問句詢問集霧網是否已有充足實證，(B) 以 Plenty 肯定並舉出村落每日實際集水成果，最具說服力。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "What compelled the city council to hasten the construction of the recycled-water plant?",
+      "stemZh": "是什麼迫使市議會加速再生水廠的興建工程？",
+      "stemAudio": "sail-listening/audio/G2-L22/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "A steep drop in reservoir levels made officials realize they couldn't wait another year.",
+          "zh": "水庫水位急劇下降，讓官員意識到不能再拖延一年了。",
+          "audio": "sail-listening/audio/G2-L22/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The council members voted to repaint the city hall entrance.",
+          "zh": "市議會成員投票決定重新粉刷市政廳入口。",
+          "audio": "sail-listening/audio/G2-L22/r17_b.mp3",
+          "trap": "文意離題：談論粉刷建築，與再生水廠毫無關聯。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I planted three herbs in small pots beside the kitchen sink.",
+          "zh": "對啊，我在廚房水槽旁的小盆子裡種了三株香草。",
+          "audio": "sail-listening/audio/G2-L22/r17_c.mp3",
+          "trap": "一字多義陷阱：把 water plant（水廠）誤解成種植物。"
+        },
+        {
+          "key": "D",
+          "text": "Please hasten to the bus stop, or we'll miss the morning shuttle.",
+          "zh": "請快點趕去公車站，不然我們會錯過早班接駁車。",
+          "audio": "sail-listening/audio/G2-L22/r17_d.mp3",
+          "trap": "同字重複陷阱：只重複 hasten 一字，與市議會決策原因無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "compelled city council to hasten recycled-water plant ↔ steep drop in reservoir levels; couldn't wait",
+      "explanation": "問句詢問市議會加速興建再生水廠的原因，(A) 指出水庫水位驟降迫使官員刻不容緩，完全對應。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Don't you think global food security is becoming a universal concern for our generation?",
+      "stemZh": "你不覺得全球糧食安全正成為我們這一代人共同關心的議題嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the campus security guard helped me find my lost student ID.",
+          "zh": "對啊，校園警衛幫我找到了遺失的學生證。",
+          "audio": "sail-listening/audio/G2-L22/r18_a.mp3",
+          "trap": "一字多義陷阱：把 food security（糧食安全）誤聯想到警衛（security guard）。"
+        },
+        {
+          "key": "B",
+          "text": "I'm still deciding which university major to apply for next year.",
+          "zh": "我還在決定明年要申請哪個大學科系。",
+          "audio": "sail-listening/audio/G2-L22/r18_b.mp3",
+          "trap": "音近詞陷阱：把 universal（普遍的）誤聽成 university（大學）。"
+        },
+        {
+          "key": "C",
+          "text": "Absolutely—climate shifts affect harvests everywhere, not just in dry regions.",
+          "zh": "完全同意——氣候變遷影響世界各地的收成，不只是乾旱地區而已。",
+          "audio": "sail-listening/audio/G2-L22/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I already packed enough snacks for the entire field trip.",
+          "zh": "不會，我已經為整趟校外教學準備了足夠的點心。",
+          "audio": "sail-listening/audio/G2-L22/r18_d.mp3",
+          "trap": "語境錯位：把全球糧食安全縮小成個人郊遊零食。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "global food security is a universal concern ↔ Absolutely—climate shifts affect harvests everywhere",
+      "explanation": "對方詢問是否認同糧食安全是全球共同課題，(C) 表示強烈贊同並指出氣候變遷影響全球收成，最貼切。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Why did the young saplings struggle to survive along the northern slope?",
+      "stemZh": "那些幼苗為什麼在北邊斜坡上掙扎求生？",
+      "stemAudio": "sail-listening/audio/G2-L22/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the ski slope was too icy for beginners last winter.",
+          "zh": "因為去年冬天那條滑雪坡道對初學者來說太滑了。",
+          "audio": "sail-listening/audio/G2-L22/r19_a.mp3",
+          "trap": "同字陷阱：把農地斜坡誤聯想到滑雪坡道。"
+        },
+        {
+          "key": "B",
+          "text": "The sandy soil drained water too fast before their short roots could absorb it.",
+          "zh": "沙質土壤排水太快，它們短短的根根本來不及吸收水分。",
+          "audio": "sail-listening/audio/G2-L22/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I struggled with the final physics question for almost twenty minutes.",
+          "zh": "我在最後一題物理題卡了將近二十分鐘。",
+          "audio": "sail-listening/audio/G2-L22/r19_c.mp3",
+          "trap": "同字離題：把植物求生扯到寫物理題。"
+        },
+        {
+          "key": "D",
+          "text": "They plan to build a wooden bench near the northern park gate.",
+          "zh": "他們計畫在北側公園門口附近蓋一張木頭長椅。",
+          "audio": "sail-listening/audio/G2-L22/r19_d.mp3",
+          "trap": "答非所問：未解釋幼苗難以存活的原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "saplings struggle to survive ↔ sandy soil drained water too fast before roots could absorb it",
+      "explanation": "問句詢問幼苗在北坡難以存活的原因，(B) 指出沙土排水過快、幼根來不及吸水，解釋最合理。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Did the new soybean crossbreeding experiment finally yield any promising results?",
+      "stemZh": "新的大豆雜交育種實驗終於帶來任何令人鼓舞的成果了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L22/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I promised to return the lab key before five o'clock.",
+          "zh": "有啊，我答應五點前會歸還實驗室鑰匙。",
+          "audio": "sail-listening/audio/G2-L22/r20_a.mp3",
+          "trap": "音近詞陷阱：把 promising（有希望的）聯想到 promised（答應）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the bakery ran out of soy milk right before breakfast ended.",
+          "zh": "沒有，麵包店在早餐結束前就把豆漿賣完了。",
+          "audio": "sail-listening/audio/G2-L22/r20_b.mp3",
+          "trap": "文意離題：只抓到 soy 聯想到豆漿，未回答實驗結果。"
+        },
+        {
+          "key": "C",
+          "text": "I think the chemistry midterm results will be posted next Monday.",
+          "zh": "我想化學期中考成績下週一就會公布。",
+          "audio": "sail-listening/audio/G2-L22/r20_c.mp3",
+          "trap": "同字陷阱：把實驗結果（results）扯到期中考成績。"
+        },
+        {
+          "key": "D",
+          "text": "It did—the latest batch stayed green through three weeks of intense heat.",
+          "zh": "有的——最新一批植株在連續三週酷熱下依然保持翠綠。",
+          "audio": "sail-listening/audio/G2-L22/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "experiment yield promising results ↔ It did—latest batch stayed green through three weeks of heat",
+      "explanation": "問句詢問大豆育種實驗是否有了好成果，(D) 肯定回答並舉出植株耐過三週酷熱的具體表現，最精準。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "A vast stretch of barren sand slowly turned green.",
+      "zh": "一片廣闊延綿的貧瘠沙地慢慢變綠了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd01.mp3",
+      "hint": "注意句首冠詞與形容詞片語，以及過去式動詞 turned。",
+      "phraseNote": "a vast stretch of（一片廣闊延綿的……）",
+      "tip": "vast stretch 的 t 音會自然弱化連讀，留意 barren 的雙 r 發音。"
+    },
+    {
+      "id": "fd02",
+      "text": "Chronic drought compels desert farmers to rethink water use.",
+      "zh": "長期乾旱迫使沙漠農民重新思考用水方式。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd02.mp3",
+      "hint": "留意第三人稱單數動詞 compels 與不定詞片語。",
+      "phraseNote": "compel sb to V（迫使某人做某事）",
+      "tip": "Chronic 開頭的 /kr/ 子音群清楚，compels 字尾 -s 不可漏聽。"
+    },
+    {
+      "id": "fd03",
+      "text": "Every cactus stores rainwater inside its thick waxy skin.",
+      "zh": "每株仙人掌都會把雨水儲存在厚實的蠟質表皮裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd03.mp3",
+      "hint": "注意複合名詞 rainwater 與形容詞 thick waxy。",
+      "phraseNote": "waxy skin（蠟質表皮）",
+      "tip": "stores rainwater 連音順暢，留意 stores 結尾的 /z/ 音。"
+    },
+    {
+      "id": "fd04",
+      "text": "Desert valleys offer abundant sunlight for modern solar greenhouses.",
+      "zh": "沙漠山谷為現代太陽能溫室提供充沛的陽光。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd04.mp3",
+      "hint": "注意複數名詞 valleys 與 greenhouses，以及形容詞 abundant。",
+      "phraseNote": "abundant sunlight（充沛的陽光）",
+      "tip": "abundant 重音在第二音節，別誤拼成 abandoned。"
+    },
+    {
+      "id": "fd05",
+      "text": "The ministry will allocate modest funds to northern farms.",
+      "zh": "該部門將把適度的資金撥給北方的農場。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd05.mp3",
+      "hint": "留意未來式助動詞 will 與介系詞 to 的搭配。",
+      "phraseNote": "allocate funds to（將資金撥給……）",
+      "tip": "allocate 的重音在第一音節，modest 字尾 t 輕唸但拼寫不可少。"
+    },
+    {
+      "id": "fd06",
+      "text": "Our local contractor installed an auxiliary water storage tank.",
+      "zh": "我們當地的承包商安裝了一座備用儲水槽。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd06.mp3",
+      "hint": "注意冠詞 an 搭配母音開頭的形容詞 auxiliary。",
+      "phraseNote": "auxiliary storage tank（備用儲水槽）",
+      "tip": "installed an 連音自然，留意 installed 的過去式 -ed 尾音。"
+    },
+    {
+      "id": "fd07",
+      "text": "New soybean varieties can survive with far less water.",
+      "zh": "新的大豆品種只需少得多的水量就能存活。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd07.mp3",
+      "hint": "注意複數名詞 varieties 與比較級修飾語 far less。",
+      "phraseNote": "soybean varieties（大豆品種）",
+      "tip": "varieties 是 variety 去 y 加 ies，聽寫時別寫成 various。"
+    },
+    {
+      "id": "fd08",
+      "text": "Choosing vegetarian meals twice weekly supports global water conservation.",
+      "zh": "每週選擇兩次素食餐點有助於支持全球水資源保育。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd08.mp3",
+      "hint": "動名詞片語當主詞，動詞 supports 須用第三人稱單數。",
+      "phraseNote": "water conservation（水資源保育）",
+      "tip": "conservation 別拼成 conversation，twice weekly 語速較快要仔細聽。"
+    },
+    {
+      "id": "fd09",
+      "text": "Good leaders delegate routine field checks to trained interns.",
+      "zh": "優秀的領導者會把例行田野檢查委派給受訓實習生。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd09.mp3",
+      "hint": "留意動詞 delegate 搭配介系詞 to，以及過去分詞 trained。",
+      "phraseNote": "delegate sth to sb（把某事委派給某人）",
+      "tip": "trained interns 連音時 d 與母音相連，留意 interns 複數尾音。"
+    },
+    {
+      "id": "fd10",
+      "text": "Strict conservation rules helped protect the valley from tragedy.",
+      "zh": "嚴格的保育規定幫助保護這座山谷免於悲劇。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd10.mp3",
+      "hint": "注意名詞 conservation 與句尾名詞 tragedy。",
+      "phraseNote": "protect A from B（保護 A 免於 B）",
+      "tip": "helped protect 兩個爆破音相鄰，helped 的 -ed 聽起來較輕。"
+    },
+    {
+      "id": "fd11",
+      "text": "Hot dust storms often sweep across unprotected northern plains.",
+      "zh": "熾熱的沙塵暴經常席捲毫無防護的北方平原。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd11.mp3",
+      "hint": "留意動詞片語 sweep across 與否定字首 unprotected。",
+      "phraseNote": "sweep across（席捲整個區域）",
+      "tip": "sweep across 連音流暢，留意 plains 結尾的複數 -s。"
+    },
+    {
+      "id": "fd12",
+      "text": "We owe our neighbor a favor for his help.",
+      "zh": "我們因為鄰居的幫忙而欠他一個人情。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd12.mp3",
+      "hint": "注意片語 owe sb a favor 的雙受詞結構。",
+      "phraseNote": "owe sb a favor（欠某人人情）",
+      "tip": "owe 發音同字母 O，favor 結尾是 -or，別誤聽成 flavor。"
+    },
+    {
+      "id": "fd13",
+      "text": "Drought-resistant crops play a vital role in food security.",
+      "zh": "耐旱作物在糧食安全中扮演至關重要的角色。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd13.mp3",
+      "hint": "注意複合形容詞 Drought-resistant 與片語 play a vital role。",
+      "phraseNote": "food security（糧食安全）",
+      "tip": "Drought 中間 gh 不發音，play a 連音時輕快帶過。"
+    },
+    {
+      "id": "fd14",
+      "text": "Even a modest budget can yield impressive harvest results.",
+      "zh": "即使是有限的預算也能帶來令人印象深刻的收成結果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd14.mp3",
+      "hint": "留意情態動詞 can 後接原形動詞 yield。",
+      "phraseNote": "yield results（帶來成效／產生結果）",
+      "tip": "modest budget 兩個字尾 t 音輕唸，yield 開頭 /j/ 音別漏聽。"
+    },
+    {
+      "id": "fd15",
+      "text": "Gardeners blended compost into the sandy soil mixture.",
+      "zh": "園藝師將堆肥拌入沙質土壤混合物中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd15.mp3",
+      "hint": "注意過去式動詞 blended 與名詞 mixture。",
+      "phraseNote": "soil mixture（土壤混合物）",
+      "tip": "blended 與 compost 的重音皆在第一音節，留意 sandy 拼法。"
+    },
+    {
+      "id": "fd16",
+      "text": "Inland towns are in urgent need of modern reservoirs.",
+      "zh": "內陸城鎮正迫切需要現代化的水庫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd16.mp3",
+      "hint": "留意片語 in urgent need of 與複數名詞 reservoirs。",
+      "phraseNote": "in urgent need of（迫切需要……）",
+      "tip": "Inland 別誤聽成 Island，need of 連音順暢。"
+    },
+    {
+      "id": "fd17",
+      "text": "Extreme heatwaves may hasten the shift toward desert farming.",
+      "zh": "極端熱浪可能會加速轉向沙漠農業的進程。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd17.mp3",
+      "hint": "注意動詞 hasten 與介系詞 toward 的搭配。",
+      "phraseNote": "hasten the shift toward（加速轉向……）",
+      "tip": "hasten 中的 t 不發音，heatwaves 是複合字連寫。"
+    },
+    {
+      "id": "fd18",
+      "text": "Farming succeeds not by luck, but through careful planning.",
+      "zh": "耕作成功不是靠運氣，而是靠謹慎的規劃。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd18.mp3",
+      "hint": "注意對比結構 not... but... 以及逗號停頓。",
+      "phraseNote": "not... but...（不是……而是……）",
+      "tip": "succeeds 第三人稱單數尾音 -s 清楚，careful planning 連音自然。"
+    },
+    {
+      "id": "fd19",
+      "text": "A clay cocoon protects young seeds from hungry birds.",
+      "zh": "一層黏土保護繭能保護幼嫩種子免受飢餓鳥類啄食。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L22/fd19.mp3",
+      "hint": "留意單數主詞搭配動詞 protects 及介系詞 from。",
+      "phraseNote": "a clay cocoon（黏土保護繭）",
+      "tip": "cocoon 重音在第二音節，protects 字尾 -ts 音組要聽仔細。"
+    },
+    {
+      "id": "fd20",
+      "text": "Desert botany has entered the global food security arena.",
+      "zh": "沙漠植物學已進入全球糧食安全的競技舞臺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L22/fd20.mp3",
+      "hint": "注意現在完成式 has entered 與句尾名詞 arena。",
+      "phraseNote": "global food security arena（全球糧食安全領域）",
+      "tip": "arena 重音在第二音節，別和 area 混淆。"
+    }
+  ]
+}

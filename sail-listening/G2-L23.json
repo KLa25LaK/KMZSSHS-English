@@ -1,0 +1,3093 @@
+{
+  "id": "G2-L23",
+  "num": 23,
+  "label": "第 23 回：謙遜還是傲慢？團隊合作裡決定信任的關鍵特質",
+  "enTitle": "Humility Over Ego: The Character Traits That Build Lasting Trust",
+  "relatedReading": "對應高二閱讀第 23 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "capability",
+      "type": "word",
+      "pos": "n.",
+      "zh": "能力；才能",
+      "colloc": "leadership capability（領導能力）",
+      "ex": "Every member brings a unique capability that strengthens the whole team.",
+      "exZh": "每位成員都帶來獨特的能力，讓整個團隊更加強大。",
+      "audioW": "sail-listening/audio/G2-L23/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "workplace",
+      "type": "word",
+      "pos": "n.",
+      "zh": "工作場所；職場",
+      "colloc": "a respectful workplace（彼此尊重的職場）",
+      "ex": "Open feedback creates a healthier workplace where newcomers feel safe speaking up.",
+      "exZh": "開放的回饋能營造更健康的職場，讓新人安心表達意見。",
+      "audioW": "sail-listening/audio/G2-L23/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "volunteer",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "自願；志工",
+      "colloc": "volunteer to help（自願幫忙）",
+      "ex": "Several students volunteered to stay late and organize the charity booth.",
+      "exZh": "好幾位學生自願留下來整理慈善義賣攤位。",
+      "audioW": "sail-listening/audio/G2-L23/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "crisis",
+      "type": "word",
+      "pos": "n.",
+      "zh": "危機；緊急關頭",
+      "colloc": "handle a crisis（處理危機）",
+      "ex": "True character shows when a sudden crisis tests a team's patience.",
+      "exZh": "當突如其來的危機考驗團隊耐心時，真正的品格就會顯露出來。",
+      "audioW": "sail-listening/audio/G2-L23/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "arrogant",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "傲慢的；自大的",
+      "colloc": "an arrogant attitude（傲慢的態度）",
+      "ex": "His arrogant tone made teammates hesitate to share their fresh ideas.",
+      "exZh": "他傲慢的語氣讓隊友不敢分享自己的新點子。",
+      "audioW": "sail-listening/audio/G2-L23/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "rude",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "粗魯的；無禮的",
+      "colloc": "a rude remark（無禮的評論）",
+      "ex": "Interrupting a speaker in the middle of a presentation seems quite rude.",
+      "exZh": "在簡報中途打斷演講者顯得相當無禮。",
+      "audioW": "sail-listening/audio/G2-L23/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "contempt",
+      "type": "word",
+      "pos": "n.",
+      "zh": "輕蔑；蔑視",
+      "colloc": "treat someone with contempt（以輕蔑態度待人）",
+      "ex": "Treating junior partners with contempt quickly destroys trust inside any group.",
+      "exZh": "以輕蔑的態度對待資淺夥伴，很快就會摧毀任何團隊內部的信任。",
+      "audioW": "sail-listening/audio/G2-L23/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "rage",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "憤怒；狂怒",
+      "colloc": "fly into a rage（勃然大怒）",
+      "ex": "Shouting in rage during a disagreement rarely solves the real problem.",
+      "exZh": "在意見分歧時暴怒大吼，很少能解決真正的問題。",
+      "audioW": "sail-listening/audio/G2-L23/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "contrast",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "對比；形成對比",
+      "colloc": "a sharp contrast（鮮明的對比）",
+      "ex": "Her calm guidance stood in sharp contrast to the former captain's impatience.",
+      "exZh": "她冷靜的引導與前任隊長的急躁形成了鮮明對比。",
+      "audioW": "sail-listening/audio/G2-L23/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "acquaint",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使熟悉；使瞭解",
+      "colloc": "acquaint newcomers with rules（讓新人熟悉規則）",
+      "ex": "The mentor spent an hour acquainting new volunteers with the schedule.",
+      "exZh": "導師花了一小時讓新進志工熟悉活動流程。",
+      "audioW": "sail-listening/audio/G2-L23/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "diligent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "勤奮的；勤勉的",
+      "colloc": "a diligent worker（勤奮的工作者）",
+      "ex": "Even without constant praise, diligent teammates quietly keep the project moving.",
+      "exZh": "即使沒有持續的稱讚，勤奮的隊友仍會默默推動專案前進。",
+      "audioW": "sail-listening/audio/G2-L23/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "praise",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "稱讚；讚美",
+      "colloc": "generous praise（慷慨的讚美）",
+      "ex": "Sincere praise for small efforts often motivates students more than strict criticism.",
+      "exZh": "對小小努力給予真誠的稱讚，往往比嚴厲批評更能激勵學生。",
+      "audioW": "sail-listening/audio/G2-L23/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "faithful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "忠實的；忠誠的",
+      "colloc": "a faithful ally（忠實的盟友）",
+      "ex": "A faithful partner keeps promises even when no one is watching.",
+      "exZh": "忠實的夥伴即使在沒人監督時也會信守承諾。",
+      "audioW": "sail-listening/audio/G2-L23/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "welfare",
+      "type": "word",
+      "pos": "n.",
+      "zh": "福利；福祉；安康",
+      "colloc": "team welfare（團隊福祉）",
+      "ex": "Good leaders care about the emotional welfare of every person on board.",
+      "exZh": "優秀的領導者在乎團隊裡每個人的心理健康與福祉。",
+      "audioW": "sail-listening/audio/G2-L23/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "agreeable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "令人愉快的；同意的",
+      "colloc": "an agreeable compromise（令人滿意的折衷方案）",
+      "ex": "After a respectful discussion, both sides reached an agreeable timeline.",
+      "exZh": "經過彼此尊重的討論後，雙方達成了都能接受的時程表。",
+      "audioW": "sail-listening/audio/G2-L23/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "partner",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "夥伴；搭檔；合作",
+      "colloc": "a reliable partner（可靠的搭檔）",
+      "ex": "Choosing a reliable partner matters just as much as having talent.",
+      "exZh": "選擇可靠的搭檔和擁有天分一樣重要。",
+      "audioW": "sail-listening/audio/G2-L23/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "sympathetic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有同情心的；體諒的",
+      "colloc": "a sympathetic listener（體諒的傾聽者）",
+      "ex": "Maya offered a sympathetic ear when her lab partner felt overwhelmed.",
+      "exZh": "當實驗搭檔感到壓力過大時，瑪雅以體諒的心傾聽她的煩惱。",
+      "audioW": "sail-listening/audio/G2-L23/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "pardon",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "原諒；寬恕",
+      "colloc": "pardon an honest mistake（原諒無心之過）",
+      "ex": "Most coworkers readily pardon an honest mistake if you apologize sincerely.",
+      "exZh": "只要你真誠道歉，大多數同事都很願意原諒無心之過。",
+      "audioW": "sail-listening/audio/G2-L23/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "shame",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "羞恥；遺憾",
+      "colloc": "publicly shame someone（當眾羞辱某人）",
+      "ex": "Strong managers give private feedback instead of trying to shame people publicly.",
+      "exZh": "優秀的主管會私下給予回饋，而不是當眾羞辱別人。",
+      "audioW": "sail-listening/audio/G2-L23/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；壓迫",
+      "colloc": "heavy deadline pressure（沉重的期限壓力）",
+      "ex": "Staying polite under heavy deadline pressure earns lasting respect from colleagues.",
+      "exZh": "在沉重的期限壓力下仍保持禮貌，能贏得同事長久的尊重。",
+      "audioW": "sail-listening/audio/G2-L23/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "compassionate",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "富有同情心的；仁慈的",
+      "colloc": "compassionate leadership（富有同理心的領導）",
+      "ex": "A compassionate coach checks on injured players before asking about scores.",
+      "exZh": "富有同理心的教練會先關心受傷的球員，才過問比賽分數。",
+      "audioW": "sail-listening/audio/G2-L23/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "commitment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "承諾；投入；奉獻",
+      "colloc": "long-term commitment（長期的投入）",
+      "ex": "Building a reliable club requires steady commitment throughout the entire semester.",
+      "exZh": "經營一個值得信賴的社團需要整個學期持續穩定的投入。",
+      "audioW": "sail-listening/audio/G2-L23/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "cautious",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "謹慎的；小心的",
+      "colloc": "a cautious decision（謹慎的決定）",
+      "ex": "Being cautious before making big promises prevents disappointment later on.",
+      "exZh": "在許下重大承諾前保持謹慎，能避免日後讓人失望。",
+      "audioW": "sail-listening/audio/G2-L23/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "ally",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "盟友；結盟",
+      "colloc": "a trusted ally（值得信賴的盟友）",
+      "ex": "Kindness in everyday work turns distant coworkers into trusted allies.",
+      "exZh": "日常工作中的善意，能把原本疏遠的同事變成值得信賴的盟友。",
+      "audioW": "sail-listening/audio/G2-L23/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "boost",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "提升；促進；激勵",
+      "colloc": "boost team spirit（提振團隊士氣）",
+      "ex": "Sharing credit openly can immediately boost morale across the whole group.",
+      "exZh": "公開分享功勞能立刻提振整個團隊的士氣。",
+      "audioW": "sail-listening/audio/G2-L23/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "virtue",
+      "type": "word",
+      "pos": "n.",
+      "zh": "美德；優點",
+      "colloc": "a rare virtue（罕見的美德）",
+      "ex": "Patience during heated debates is a rare virtue in high-stress projects.",
+      "exZh": "在激烈辯論中保持耐心，是高壓專案裡難能可貴的美德。",
+      "audioW": "sail-listening/audio/G2-L23/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "beware",
+      "type": "word",
+      "pos": "v.",
+      "zh": "小心；當心",
+      "colloc": "beware of empty flattery（小心空洞的奉承）",
+      "ex": "Beware of leaders who blame others for every single setback.",
+      "exZh": "要當心那些每次遇到挫折都怪罪別人的領導者。",
+      "audioW": "sail-listening/audio/G2-L23/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "tolerance",
+      "type": "word",
+      "pos": "n.",
+      "zh": "容忍；包容；寬容",
+      "colloc": "mutual tolerance（彼此包容）",
+      "ex": "Healthy collaboration depends on tolerance for different working styles.",
+      "exZh": "健康的合作取決於對不同工作風格的包容。",
+      "audioW": "sail-listening/audio/G2-L23/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "selfish",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "自私的；只顧自己的",
+      "colloc": "selfish behavior（自私的行為）",
+      "ex": "Refusing to share research notes seemed selfish to the rest of us.",
+      "exZh": "拒絕分享研究筆記在我們其他人眼中顯得很自私。",
+      "audioW": "sail-listening/audio/G2-L23/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "abuse",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "濫用；虐待；辱罵",
+      "colloc": "abuse one's authority（濫用職權）",
+      "ex": "Trust collapses quickly when someone in charge begins to abuse authority.",
+      "exZh": "當掌權者開始濫用職權時，信任很快就會瓦解。",
+      "audioW": "sail-listening/audio/G2-L23/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "betray",
+      "type": "word",
+      "pos": "v.",
+      "zh": "背叛；出賣；洩露",
+      "colloc": "betray someone's trust（背叛某人的信任）",
+      "ex": "Repeating a private conversation can betray a close colleague's trust.",
+      "exZh": "轉述私下對話可能會背叛親近同事的信任。",
+      "audioW": "sail-listening/audio/G2-L23/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "sympathy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "同情心；體諒",
+      "colloc": "express genuine sympathy（表達真誠的同情）",
+      "ex": "She expressed genuine sympathy when the rival team lost their equipment.",
+      "exZh": "當對手隊伍遺失器材時，她表達了真誠的同情。",
+      "audioW": "sail-listening/audio/G2-L23/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "boundary",
+      "type": "word",
+      "pos": "n.",
+      "zh": "界限；分際；邊界",
+      "colloc": "respect personal boundaries（尊重個人界限）",
+      "ex": "Respecting personal boundaries keeps friendly teammates from burning out.",
+      "exZh": "尊重個人界限能避免熱心的隊友過度勞累。",
+      "audioW": "sail-listening/audio/G2-L23/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "conduct",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "行為；舉止；執行",
+      "colloc": "professional conduct（專業的舉止）",
+      "ex": "Fair and consistent conduct matters far more than impressive speeches.",
+      "exZh": "公平且一致的行為舉止，遠比動聽的演說更重要。",
+      "audioW": "sail-listening/audio/G2-L23/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "compassion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "同情；同理心；憐憫",
+      "colloc": "act with compassion（以同理心行事）",
+      "ex": "Leading with compassion does not make a manager weak or indecisive.",
+      "exZh": "帶著同理心領導並不會讓主管顯得軟弱或優柔寡斷。",
+      "audioW": "sail-listening/audio/G2-L23/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "be frustrated with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……感到挫折",
+      "colloc": "be frustrated with delays（對延誤感到挫折）",
+      "ex": "Many members were frustrated with the sudden change in project roles.",
+      "exZh": "許多成員對專案分工的突然變動感到挫折。",
+      "audioW": "sail-listening/audio/G2-L23/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "be diligent in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "勤奮於……；用心於……",
+      "colloc": "be diligent in preparation（用心準備）",
+      "ex": "Daniel is always diligent in checking data before every group presentation.",
+      "exZh": "丹尼爾在每次小組簡報前總是非常用心地核對資料。",
+      "audioW": "sail-listening/audio/G2-L23/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "be faithful to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "忠於……；對……忠誠",
+      "colloc": "be faithful to core values（忠於核心價值）",
+      "ex": "Great mentors remain faithful to their principles even during tough times.",
+      "exZh": "優秀的導師即使在艱困時期依然忠於自己的原則。",
+      "audioW": "sail-listening/audio/G2-L23/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "be agreeable to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "同意……；樂意接受……",
+      "colloc": "be agreeable to a suggestion（樂意接受建議）",
+      "ex": "The committee was agreeable to moving our weekly meeting to Thursday.",
+      "exZh": "委員會樂意接受將每週會議改到星期四的提議。",
+      "audioW": "sail-listening/audio/G2-L23/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "get acquainted with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "熟悉……；結識……",
+      "colloc": "get acquainted with teammates（熟悉隊友）",
+      "ex": "Icebreaker games helped everyone get acquainted with their new lab partners.",
+      "exZh": "破冰遊戲幫助大家熟悉彼此的新實驗搭檔。",
+      "audioW": "sail-listening/audio/G2-L23/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "in contrast to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……形成對比",
+      "colloc": "in contrast to arrogance（與傲慢形成對比）",
+      "ex": "In contrast to his loud rival, Leo earned admiration through quiet service.",
+      "exZh": "與愛炫耀的對手相比，里歐靠默默付出贏得了敬佩。",
+      "audioW": "sail-listening/audio/G2-L23/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "under pressure",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在壓力之下",
+      "colloc": "stay calm under pressure（在壓力下保持冷靜）",
+      "ex": "You learn a lot about a teammate's character when everyone is under pressure.",
+      "exZh": "當大家都在壓力下時，你能看清隊友真正的品格。",
+      "audioW": "sail-listening/audio/G2-L23/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take credit for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "把功勞歸於自己",
+      "colloc": "take credit for team results（把團隊成果歸功於自己）",
+      "ex": "Nothing ruins team spirit faster than a leader who takes credit for everything.",
+      "exZh": "沒有什麼比把所有功勞都攬在身上的領導者更能摧毀士氣了。",
+      "audioW": "sail-listening/audio/G2-L23/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "own up to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "坦承；承擔（錯誤）",
+      "colloc": "own up to a mistake（坦承錯誤）",
+      "ex": "People respected Ethan more after he chose to own up to the error.",
+      "exZh": "伊森選擇坦承錯誤後，大家反而更尊重他了。",
+      "audioW": "sail-listening/audio/G2-L23/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "look down on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "輕視；看不起",
+      "colloc": "look down on beginners（看不起新手）",
+      "ex": "Experienced members should guide beginners rather than look down on them.",
+      "exZh": "有經驗的成員應該引導新手，而不是看不起他們。",
+      "audioW": "sail-listening/audio/G2-L23/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "boost morale",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "提振士氣",
+      "colloc": "boost morale during setbacks（在挫折時提振士氣）",
+      "ex": "A simple thank-you note after a long rehearsal can really boost morale.",
+      "exZh": "在漫長彩排後一張簡單的感謝卡就能真正提振士氣。",
+      "audioW": "sail-listening/audio/G2-L23/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "build lasting trust",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "建立長久的信任",
+      "colloc": "build lasting trust over time（隨時間建立長久信任）",
+      "ex": "Honest communication and small daily promises help build lasting trust.",
+      "exZh": "誠實的溝通與日常的小承諾有助於建立長久的信任。",
+      "audioW": "sail-listening/audio/G2-L23/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "set clear boundaries",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "設下明確的界限",
+      "colloc": "set clear boundaries at work（在職場設下明確界限）",
+      "ex": "Learning to set clear boundaries protects both your energy and your friendships.",
+      "exZh": "學會設下明確的界限能同時保護你的精力與友誼。",
+      "audioW": "sail-listening/audio/G2-L23/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "put ego aside",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "放下自尊心；放下自我",
+      "colloc": "put ego aside for the team（為團隊放下自我）",
+      "ex": "When skilled players put ego aside, the whole team starts winning together.",
+      "exZh": "當有實力的球員放下自我時，整支球隊就開始一起贏球。",
+      "audioW": "sail-listening/audio/G2-L23/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "stand by",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "支持；力挺；信守",
+      "colloc": "stand by a teammate（力挺隊友）",
+      "ex": "True allies stand by each other even when a project hits a rough patch.",
+      "exZh": "真正的盟友即使在專案陷入低潮時也會彼此力挺。",
+      "audioW": "sail-listening/audio/G2-L23/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L23/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although Ethan showed impressive capability, his arrogant attitude slowly drove away his most diligent partners.",
+      "zh": "雖然伊森展現了令人印象深刻的能力，但他傲慢的態度卻慢慢趕走了最勤奮的夥伴。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c01.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " Ethan showed impressive ",
+        {
+          "blank": "capability"
+        },
+        ", his ",
+        {
+          "blank": "arrogant"
+        },
+        " attitude slowly ",
+        {
+          "blank": "drove"
+        },
+        " away his most ",
+        {
+          "blank": "diligent"
+        },
+        " partners."
+      ],
+      "choices": [
+        "Though",
+        "elegant",
+        "capacity",
+        "drove",
+        "Although",
+        "delicate",
+        "arrogant",
+        "capability",
+        "diligent"
+      ],
+      "phraseNote": "Although 引導讓步子句，點出「有能力卻因傲慢失去夥伴」的對比；drive away 表示「趕走、疏遠」。",
+      "tip": "留意 capability（能力）與 capacity（容量）的字尾音差，並聽清 diligent 的重音在第一音節。"
+    },
+    {
+      "id": "c02",
+      "text": "During a sudden workplace crisis, calm and compassionate leaders earn far more trust than loud critics.",
+      "zh": "在突如其來的職場危機中，冷靜且富有同理心的領導者比大聲批評的人贏得更多信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c02.mp3",
+      "tokens": [
+        "During a ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "workplace"
+        },
+        " ",
+        {
+          "blank": "crisis"
+        },
+        ", calm and ",
+        {
+          "blank": "compassionate"
+        },
+        " leaders earn far more trust than loud ",
+        {
+          "blank": "critics"
+        },
+        "."
+      ],
+      "choices": [
+        "crisis",
+        "workplace",
+        "passionate",
+        "critical",
+        "certain",
+        "critics",
+        "compassionate",
+        "workshop",
+        "sudden"
+      ],
+      "phraseNote": "earn trust（贏得信任）；compassionate（富有同理心的）與 loud critics 形成鮮明對比。",
+      "tip": "辨別 workplace 與 workshop 的尾音，並聽清楚 compassionate 開頭的 com- 音節，別誤選 passionate。"
+    },
+    {
+      "id": "c03",
+      "text": "In contrast to her rude predecessor, Nora greets every volunteer with genuine warmth and sincere praise.",
+      "zh": "與她粗魯的前任相反，諾拉總是帶著真誠的溫暖與由衷的讚美迎接每一位志工。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c03.mp3",
+      "tokens": [
+        "In ",
+        {
+          "blank": "contrast"
+        },
+        " to her ",
+        {
+          "blank": "rude"
+        },
+        " predecessor, Nora greets every ",
+        {
+          "blank": "volunteer"
+        },
+        " with ",
+        {
+          "blank": "genuine"
+        },
+        " warmth and sincere ",
+        {
+          "blank": "praise"
+        },
+        "."
+      ],
+      "choices": [
+        "volunteer",
+        "rude",
+        "voluntary",
+        "crude",
+        "praise",
+        "contrast",
+        "contact",
+        "genuine",
+        "prize"
+      ],
+      "phraseNote": "in contrast to（與……形成對比）；sincere praise（由衷的讚美）是高頻搭配。",
+      "tip": "區分 praise（讚美 /eɪ/）與 prize（獎品 /aɪ/）的母音，並留意 contrast 結尾的 -st 音。"
+    },
+    {
+      "id": "c04",
+      "text": "Rather than hiding behind silence, a faithful teammate owns up to mistakes before small cracks widen.",
+      "zh": "忠實的隊友不會躲在沉默背後，而是在小裂縫擴大前就主動坦承錯誤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c04.mp3",
+      "tokens": [
+        {
+          "blank": "Rather"
+        },
+        " than hiding behind ",
+        {
+          "blank": "silence"
+        },
+        ", a ",
+        {
+          "blank": "faithful"
+        },
+        " teammate owns up to ",
+        {
+          "blank": "mistakes"
+        },
+        " before small ",
+        {
+          "blank": "cracks"
+        },
+        " widen."
+      ],
+      "choices": [
+        "Rather",
+        "silence",
+        "cracks",
+        "grateful",
+        "Whether",
+        "tracks",
+        "mistakes",
+        "faithful",
+        "silent"
+      ],
+      "phraseNote": "rather than（而不是）；own up to mistakes（坦承錯誤）是團隊合作核心片語。",
+      "tip": "注意 silence（名詞）與 silent（形容詞）的尾音差異，以及 mistakes 的複數 -s。"
+    },
+    {
+      "id": "c05",
+      "text": "Several newcomers felt frustrated with the unclear schedule until a sympathetic mentor explained every boundary patiently.",
+      "zh": "好幾位新人原本對不清楚的時程感到挫折，直到一位體諒的導師耐心地說明每項界限。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c05.mp3",
+      "tokens": [
+        "Several newcomers felt ",
+        {
+          "blank": "frustrated"
+        },
+        " with the ",
+        {
+          "blank": "unclear"
+        },
+        " schedule until a ",
+        {
+          "blank": "sympathetic"
+        },
+        " mentor ",
+        {
+          "blank": "explained"
+        },
+        " every ",
+        {
+          "blank": "boundary"
+        },
+        " patiently."
+      ],
+      "choices": [
+        "unclear",
+        "boundary",
+        "boundaries",
+        "explained",
+        "unfair",
+        "frustrating",
+        "sympathy",
+        "frustrated",
+        "sympathetic"
+      ],
+      "phraseNote": "be frustrated with（對……感到挫折）；注意這裡用過去分詞 frustrated 描述人的感受。",
+      "tip": "聽清 frustrated 的 -ed 尾音，別和主動意義的 frustrating 搞混，也留意 boundary 為單數。"
+    },
+    {
+      "id": "c06",
+      "text": "When teams face heavy pressure, treating beginners with contempt only deepens division and ruins shared commitment.",
+      "zh": "當團隊面臨沉重壓力時，以輕蔑的態度對待新手只會加深分裂並摧毀共同的投入。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c06.mp3",
+      "tokens": [
+        "When teams face heavy ",
+        {
+          "blank": "pressure"
+        },
+        ", treating ",
+        {
+          "blank": "beginners"
+        },
+        " with ",
+        {
+          "blank": "contempt"
+        },
+        " only deepens ",
+        {
+          "blank": "division"
+        },
+        " and ruins shared ",
+        {
+          "blank": "commitment"
+        },
+        "."
+      ],
+      "choices": [
+        "pressure",
+        "commitment",
+        "pleasure",
+        "contempt",
+        "division",
+        "content",
+        "decision",
+        "committee",
+        "beginners"
+      ],
+      "phraseNote": "treat someone with contempt（輕蔑待人）；shared commitment（共同的承諾與投入）。",
+      "tip": "仔細分辨 pressure（壓力）與 pleasure（樂趣），以及 contempt（輕蔑）與 content（滿足）的尾音。"
+    },
+    {
+      "id": "c07",
+      "text": "Instead of flying into a rage over minor delays, our captain stayed cautious and checked team welfare.",
+      "zh": "面對微小延誤時，我們的隊長沒有勃然大怒，而是保持謹慎並關心團隊成員的身心狀況。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c07.mp3",
+      "tokens": [
+        "Instead of ",
+        {
+          "blank": "flying"
+        },
+        " into a ",
+        {
+          "blank": "rage"
+        },
+        " over ",
+        {
+          "blank": "minor"
+        },
+        " delays, our captain stayed ",
+        {
+          "blank": "cautious"
+        },
+        " and checked team ",
+        {
+          "blank": "welfare"
+        },
+        "."
+      ],
+      "choices": [
+        "farewell",
+        "cautious",
+        "rage",
+        "major",
+        "minor",
+        "crying",
+        "welfare",
+        "flying",
+        "conscious"
+      ],
+      "phraseNote": "fly into a rage（勃然大怒）；check team welfare（關心團隊福祉）。",
+      "tip": "留意 cautious（謹慎的）與 conscious（有意識的）發音接近，務必從語意與母音區分。"
+    },
+    {
+      "id": "c08",
+      "text": "Before the charity fair opened, the coordinator spent twenty minutes acquainting each ally with safety conduct.",
+      "zh": "在慈善園遊會開幕前，協調人花了二十分鐘讓每位盟友熟悉安全行為規範。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c08.mp3",
+      "tokens": [
+        "Before the ",
+        {
+          "blank": "charity"
+        },
+        " fair opened, the ",
+        {
+          "blank": "coordinator"
+        },
+        " spent twenty minutes ",
+        {
+          "blank": "acquainting"
+        },
+        " each ",
+        {
+          "blank": "ally"
+        },
+        " with safety ",
+        {
+          "blank": "conduct"
+        },
+        "."
+      ],
+      "choices": [
+        "clarity",
+        "charity",
+        "ally",
+        "coordinator",
+        "acquiring",
+        "conduct",
+        "acquainting",
+        "alley",
+        "contact"
+      ],
+      "phraseNote": "acquaint someone with something（使某人熟悉某事）；safety conduct（安全行為準則）。",
+      "tip": "分辨 acquainting（使熟悉）與 acquiring（獲得），並留意 ally（盟友）與 alley（小巷）的差異。"
+    },
+    {
+      "id": "c09",
+      "text": "If managers abuse their authority or betray private promises, even loyal staff will eventually walk away.",
+      "zh": "如果主管濫用職權或背叛私下的承諾，連忠誠的員工最終都會選擇離開。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c09.mp3",
+      "tokens": [
+        "If managers ",
+        {
+          "blank": "abuse"
+        },
+        " their ",
+        {
+          "blank": "authority"
+        },
+        " or ",
+        {
+          "blank": "betray"
+        },
+        " ",
+        {
+          "blank": "private"
+        },
+        " promises, even loyal staff will ",
+        {
+          "blank": "eventually"
+        },
+        " walk away."
+      ],
+      "choices": [
+        "actually",
+        "amuse",
+        "eventually",
+        "private",
+        "privacy",
+        "betray",
+        "portray",
+        "authority",
+        "abuse"
+      ],
+      "phraseNote": "abuse authority（濫用職權）；betray private promises（背叛私下承諾）。",
+      "tip": "聽清 abuse（/z/）與 amuse 的子音差，以及 betray（背叛）與 portray（描繪）的前綴。"
+    },
+    {
+      "id": "c10",
+      "text": "Putting ego aside is a rare virtue that turns ordinary classmates into trustworthy partners under pressure.",
+      "zh": "放下自尊是一種難得的美德，能讓平凡的同學在壓力下變成值得信賴的夥伴。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c10.mp3",
+      "tokens": [
+        {
+          "blank": "Putting"
+        },
+        " ego aside is a ",
+        {
+          "blank": "rare"
+        },
+        " ",
+        {
+          "blank": "virtue"
+        },
+        " that turns ",
+        {
+          "blank": "ordinary"
+        },
+        " classmates into ",
+        {
+          "blank": "trustworthy"
+        },
+        " partners under pressure."
+      ],
+      "choices": [
+        "rare",
+        "bare",
+        "orderly",
+        "ordinary",
+        "trustworthy",
+        "Putting",
+        "trusting",
+        "virtual",
+        "virtue"
+      ],
+      "phraseNote": "put ego aside（放下自我）；a rare virtue（罕見的美德）。",
+      "tip": "區分 virtue（美德）與 virtual（虛擬的）的尾音，並留意 rare 與 bare 的首音。"
+    },
+    {
+      "id": "c11",
+      "text": "Because both clubs were agreeable to sharing equipment, their joint rehearsal boosted morale across the campus.",
+      "zh": "因為兩個社團都樂意共用器材，他們的聯合彩排大大提振了全校的士氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c11.mp3",
+      "tokens": [
+        "Because both clubs were ",
+        {
+          "blank": "agreeable"
+        },
+        " to ",
+        {
+          "blank": "sharing"
+        },
+        " equipment, their joint ",
+        {
+          "blank": "rehearsal"
+        },
+        " ",
+        {
+          "blank": "boosted"
+        },
+        " ",
+        {
+          "blank": "morale"
+        },
+        " across the campus."
+      ],
+      "choices": [
+        "sharing",
+        "available",
+        "boosted",
+        "boasted",
+        "morale",
+        "reversal",
+        "rehearsal",
+        "agreeable",
+        "moral"
+      ],
+      "phraseNote": "be agreeable to + V-ing（樂意接受……）；boost morale（提振士氣）。",
+      "tip": "注意 boosted（提升 /uː/）與 boasted（吹噓 /oʊ/），以及 morale（士氣）與 moral（道德）的重音位置。"
+    },
+    {
+      "id": "c12",
+      "text": "Beware of anyone who takes credit for group wins yet tries to shame teammates during setbacks.",
+      "zh": "要當心任何把團隊勝利歸功於自己，卻在遭遇挫折時試圖羞辱隊友的人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Beware"
+        },
+        " of anyone who takes ",
+        {
+          "blank": "credit"
+        },
+        " for ",
+        {
+          "blank": "group"
+        },
+        " wins yet tries to ",
+        {
+          "blank": "shame"
+        },
+        " teammates during ",
+        {
+          "blank": "setbacks"
+        },
+        "."
+      ],
+      "choices": [
+        "Aware",
+        "group",
+        "blame",
+        "create",
+        "shame",
+        "feedback",
+        "setbacks",
+        "credit",
+        "Beware"
+      ],
+      "phraseNote": "beware of（小心、提防）；take credit for（把功勞歸於自己）；shame（羞辱）。",
+      "tip": "聽清句首動詞 Beware（別漏掉開頭的 Be- 誤選 Aware），並區分 shame 與 blame。"
+    },
+    {
+      "id": "c13",
+      "text": "Most colleagues gladly pardon an honest slip when you apologize promptly and take responsibility without excuses.",
+      "zh": "當你迅速道歉且不找藉口承擔責任時，大多數同事都很樂意原諒一次無心之失。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c13.mp3",
+      "tokens": [
+        "Most colleagues ",
+        {
+          "blank": "gladly"
+        },
+        " ",
+        {
+          "blank": "pardon"
+        },
+        " an ",
+        {
+          "blank": "honest"
+        },
+        " slip when you apologize ",
+        {
+          "blank": "promptly"
+        },
+        " and take ",
+        {
+          "blank": "responsibility"
+        },
+        " without excuses."
+      ],
+      "choices": [
+        "garden",
+        "honest",
+        "gladly",
+        "properly",
+        "modest",
+        "responsibility",
+        "pardon",
+        "possibility",
+        "promptly"
+      ],
+      "phraseNote": "pardon an honest slip（原諒無心之過）；take responsibility（承擔責任）。",
+      "tip": "留意 honest 的 h 不發音，以及 promptly（迅速地）與 properly（適當地）的母音和子音差異。"
+    },
+    {
+      "id": "c14",
+      "text": "Healthy tolerance does not mean ignoring selfish habits; it requires setting clear boundaries with calm respect.",
+      "zh": "健康的包容並不代表忽視自私的習慣，而是需要帶著冷靜的尊重設下明確界限。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c14.mp3",
+      "tokens": [
+        "Healthy ",
+        {
+          "blank": "tolerance"
+        },
+        " does not mean ",
+        {
+          "blank": "ignoring"
+        },
+        " ",
+        {
+          "blank": "selfish"
+        },
+        " habits; it ",
+        {
+          "blank": "requires"
+        },
+        " setting clear ",
+        {
+          "blank": "boundaries"
+        },
+        " with calm respect."
+      ],
+      "choices": [
+        "acquires",
+        "selfish",
+        "requires",
+        "boundaries",
+        "tolerant",
+        "tolerance",
+        "selfless",
+        "ignoring",
+        "boundary"
+      ],
+      "phraseNote": "tolerance（包容，名詞）與 selfish（自私的）形成張力；set clear boundaries（設下明確界限）。",
+      "tip": "分辨 selfish（自私的）與 selfless（無私的），以及名詞 tolerance 與形容詞 tolerant 的尾音。"
+    },
+    {
+      "id": "c15",
+      "text": "Throughout the semester, Liam remained diligent in preparing notes and faithful to every club commitment.",
+      "zh": "整個學期下來，連恩始終用心準備筆記，並且忠於每一項社團承諾。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c15.mp3",
+      "tokens": [
+        {
+          "blank": "Throughout"
+        },
+        " the semester, Liam ",
+        {
+          "blank": "remained"
+        },
+        " ",
+        {
+          "blank": "diligent"
+        },
+        " in preparing notes and ",
+        {
+          "blank": "faithful"
+        },
+        " to every club ",
+        {
+          "blank": "commitment"
+        },
+        "."
+      ],
+      "choices": [
+        "faithful",
+        "Although",
+        "commitment",
+        "Throughout",
+        "remained",
+        "diligent",
+        "reminded",
+        "comment",
+        "different"
+      ],
+      "phraseNote": "be diligent in（用心於……）與 be faithful to（忠於……）並列，呈現可靠隊友的特質。",
+      "tip": "聽清 remained（保持）與 reminded（提醒）的母音，並確認 Throughout 的 th 咬舌音。"
+    },
+    {
+      "id": "c16",
+      "text": "Even when the sudden blizzard canceled travel plans, our hosts showed remarkable compassion and practical sympathy.",
+      "zh": "即使突如其來的暴風雪取消了行程，我們的主人仍展現了非凡的同理心與務實的體諒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c16.mp3",
+      "tokens": [
+        "Even when the sudden ",
+        {
+          "blank": "blizzard"
+        },
+        " ",
+        {
+          "blank": "canceled"
+        },
+        " travel plans, our hosts showed ",
+        {
+          "blank": "remarkable"
+        },
+        " ",
+        {
+          "blank": "compassion"
+        },
+        " and practical ",
+        {
+          "blank": "sympathy"
+        },
+        "."
+      ],
+      "choices": [
+        "reasonable",
+        "remarkable",
+        "canceled",
+        "sympathetic",
+        "companion",
+        "compassion",
+        "blizzard",
+        "concealed",
+        "sympathy"
+      ],
+      "phraseNote": "show compassion and sympathy（展現同理心與同情）；blizzard（暴風雪）。",
+      "tip": "分辨 compassion（同理心）與 companion（同伴）的尾音，以及 canceled 與 concealed。"
+    },
+    {
+      "id": "c17",
+      "text": "Great speakers never look down on quiet listeners; instead, they invite questions and build lasting trust.",
+      "zh": "優秀的演講者絕不會看不起安靜的聽眾，相反地，他們會邀請提問並建立長久的信任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c17.mp3",
+      "tokens": [
+        "Great ",
+        {
+          "blank": "speakers"
+        },
+        " never look down on ",
+        {
+          "blank": "quiet"
+        },
+        " listeners; ",
+        {
+          "blank": "instead"
+        },
+        ", they ",
+        {
+          "blank": "invite"
+        },
+        " questions and build ",
+        {
+          "blank": "lasting"
+        },
+        " trust."
+      ],
+      "choices": [
+        "invite",
+        "fasting",
+        "indeed",
+        "quiet",
+        "instead",
+        "quite",
+        "lasting",
+        "invent",
+        "speakers"
+      ],
+      "phraseNote": "look down on（看不起）；build lasting trust（建立長久的信任）。",
+      "tip": "留意 quiet（安靜的，雙音節）與 quite（相當，單音節），以及 invite 與 invent 的第二音節。"
+    },
+    {
+      "id": "c18",
+      "text": "After noticing unfair workload distribution, Clara stepped forward to stand by the overworked design team.",
+      "zh": "察覺到不公平的工作分配後，克拉拉挺身而出，力挺過度勞累的設計團隊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c18.mp3",
+      "tokens": [
+        "After noticing ",
+        {
+          "blank": "unfair"
+        },
+        " ",
+        {
+          "blank": "workload"
+        },
+        " distribution, Clara stepped ",
+        {
+          "blank": "forward"
+        },
+        " to ",
+        {
+          "blank": "stand"
+        },
+        " by the ",
+        {
+          "blank": "overworked"
+        },
+        " design team."
+      ],
+      "choices": [
+        "forward",
+        "unfair",
+        "toward",
+        "unclear",
+        "stand",
+        "stay",
+        "overlooked",
+        "overworked",
+        "workload"
+      ],
+      "phraseNote": "step forward（挺身而出）；stand by（力挺、支持）。",
+      "tip": "聽清 overworked（過度勞累）與 overlooked（被忽視），以及 unfair 與 unclear 的字中子音。"
+    },
+    {
+      "id": "c19",
+      "text": "Small acts of private kindness often boost team spirit far more effectively than grand public speeches.",
+      "zh": "私底下的小小善舉，往往比盛大的公開演說更能有效提振團隊士氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/c19.mp3",
+      "tokens": [
+        "Small acts of ",
+        {
+          "blank": "private"
+        },
+        " ",
+        {
+          "blank": "kindness"
+        },
+        " often boost team ",
+        {
+          "blank": "spirit"
+        },
+        " far more ",
+        {
+          "blank": "effectively"
+        },
+        " than grand public ",
+        {
+          "blank": "speeches"
+        },
+        "."
+      ],
+      "choices": [
+        "private",
+        "split",
+        "pirate",
+        "speakers",
+        "effectively",
+        "kindness",
+        "speeches",
+        "spirit",
+        "affectionately"
+      ],
+      "phraseNote": "boost team spirit（提振團隊士氣）；private kindness 與 public speeches 形成對比。",
+      "tip": "區分 spirit（士氣）與 split（分裂），並聽清楚 effectively（有效地）的音節數。"
+    },
+    {
+      "id": "c20",
+      "text": "When we prefer mutual respect over personal pride, ordinary collaborations can achieve truly extraordinary results.",
+      "zh": "當我們把彼此尊重置於個人驕傲之上時，平凡的合作也能締造真正非凡的成果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/c20.mp3",
+      "tokens": [
+        "When we ",
+        {
+          "blank": "prefer"
+        },
+        " ",
+        {
+          "blank": "mutual"
+        },
+        " respect over ",
+        {
+          "blank": "personal"
+        },
+        " pride, ordinary ",
+        {
+          "blank": "collaborations"
+        },
+        " can achieve truly extraordinary ",
+        {
+          "blank": "results"
+        },
+        "."
+      ],
+      "choices": [
+        "results",
+        "prefer",
+        "personnel",
+        "personal",
+        "celebrations",
+        "insults",
+        "mutual",
+        "collaborations",
+        "refer"
+      ],
+      "phraseNote": "prefer A over B（偏好 A 勝過 B）；personal pride（個人驕傲）。",
+      "tip": "留意 personal（個人的）與 personnel（全體人員）的重音差異，以及 results 與 insults。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "arrogant / capability",
+      "sentence": "Ethan certainly has the capability to lead our robotics project, yet his arrogant refusal to listen makes everyone hesitate to work with him.",
+      "sentenceZh": "伊森確實有能力領導我們的機器人專案，但他傲慢地拒絕傾聽，讓大家都不敢與他合作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m01.mp3",
+      "prompt": "說話者對伊森擔任隊長一事持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他認為伊森缺乏技術能力，根本無法勝任機器人專案"
+        },
+        {
+          "key": "B",
+          "text": "他建議隊友多包容伊森的語氣，因為領導者本來就該強勢"
+        },
+        {
+          "key": "C",
+          "text": "他肯定伊森的專業能力，但對他不願傾聽的傲慢態度感到憂慮"
+        },
+        {
+          "key": "D",
+          "text": "他覺得全隊已經完全同意由伊森全權決定專案方向"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "句中用 certainly... yet... 形成典型轉折：先肯定能力（capability），後半句再點出傲慢態度才是合作受阻的主因。",
+      "phraseNote": "hesitate to work with（對與某人合作感到猶豫）。",
+      "tip": "聽到 certainly... yet... 時，真正的批評或重點幾乎都落在 yet 後面。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "own up to / pardon",
+      "sentence": "Honestly, I can easily pardon a teammate's honest slip, as long as they own up to it instead of quietly shifting the blame.",
+      "sentenceZh": "老實說，我很容易就能原諒隊友的無心之過，只要他們願意坦承，而不是偷偷推卸責任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m02.mp3",
+      "prompt": "說話者在團隊合作中最看重的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "犯錯後願意誠實承擔責任，不推卸給別人"
+        },
+        {
+          "key": "B",
+          "text": "整個專案過程中絕對不能出現任何失誤"
+        },
+        {
+          "key": "C",
+          "text": "遇到小失誤時應該低調處理，不要讓大家知道"
+        },
+        {
+          "key": "D",
+          "text": "一旦有人犯錯，就應該立刻更換合作搭檔"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "as long as（只要）點出說話者原諒的關鍵條件：own up to it（坦承錯誤），對比 shifting the blame（推卸責任）。",
+      "phraseNote": "shift the blame（推卸責任）；own up to（坦承錯誤）。",
+      "tip": "留意 as long as 引導的條件子句，這類條件句常是考題核心。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "put ego aside / take credit for",
+      "sentence": "Look, nobody cares who came up with the winning slide first; if we can't put our ego aside, we'll lose the entire competition.",
+      "sentenceZh": "聽著，沒人在乎是誰先想出那張致勝簡報的；如果我們放不下自尊心，就會輸掉整場比賽。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m03.mp3",
+      "prompt": "說話者說這句話的主要用意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "稱讚最先提出簡報點子的隊友貢獻最大"
+        },
+        {
+          "key": "B",
+          "text": "抱怨比賽評審沒有公平記錄每個人的功勞"
+        },
+        {
+          "key": "C",
+          "text": "提議重新製作所有簡報，因為目前的內容不夠好"
+        },
+        {
+          "key": "D",
+          "text": "提醒隊友別再爭功，應以團隊整體勝負為重"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "nobody cares who... first 否定爭功的重要性，緊接著用 if we can't put our ego aside 警告過度在意個人面子會害全隊落敗。",
+      "phraseNote": "put ego aside（放下自尊心）；come up with（想出）。",
+      "tip": "句首的 Look 帶有勸阻與拉回焦點的語氣，後面通常跟著核心提醒。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "shame / private",
+      "sentence": "Correcting Maya's pronunciation was fine, but mocking her in front of the whole club crossed the line and only caused unnecessary shame.",
+      "sentenceZh": "糾正瑪雅的發音本身沒問題，但在全社團面前嘲笑她就太過分了，只會造成不必要的羞辱。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m04.mp3",
+      "prompt": "說話者批評對方的哪一項行為？",
+      "options": [
+        {
+          "key": "A",
+          "text": "根本不應該指出瑪雅在發音上的任何錯誤"
+        },
+        {
+          "key": "B",
+          "text": "不該在公開場合用嘲笑的方式糾正別人"
+        },
+        {
+          "key": "C",
+          "text": "沒有提早在社團活動前幫瑪雅練習發音"
+        },
+        {
+          "key": "D",
+          "text": "對瑪雅太過客氣，沒有給出具體的改進建議"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "前半句先承認糾正本身沒錯（was fine），but 後面明確指出問題在於 in front of the whole club（當眾）以及 mocking（嘲笑）。",
+      "phraseNote": "cross the line（越界、太過分）；cause shame（造成羞辱）。",
+      "tip": "注意 A was fine, but B crossed the line 的讓步轉折結構，不要誤選全盤否定的選項。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "diligent / praise",
+      "sentence": "Kevin rarely boasts about his hours in the lab, yet his diligent groundwork is the main reason our experiment didn't fall apart.",
+      "sentenceZh": "凱文很少炫耀自己在實驗室花的時間，但他勤奮打下的基礎，正是我們實驗沒有失敗的主因。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m05.mp3",
+      "prompt": "說話者對凱文的評價最接近下列哪一項？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他低調踏實且默默付出，是團隊成功的關鍵功臣"
+        },
+        {
+          "key": "B",
+          "text": "他因為太少發言，導致大家不了解他的實驗進度"
+        },
+        {
+          "key": "C",
+          "text": "他花太多時間在基礎工作上，拖慢了整體進度"
+        },
+        {
+          "key": "D",
+          "text": "他渴望獲得更多公開讚美，卻不好意思開口"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "rarely boasts（很少炫耀）搭配 diligent groundwork is the main reason（勤奮基礎是主因），高度肯定凱文低調卻不可或缺的貢獻。",
+      "phraseNote": "fall apart（失敗、瓦解）；groundwork（基礎工作）。",
+      "tip": "抓住 rarely boasts 與 main reason 兩個關鍵詞，就能掌握說話者的正面敬佩語氣。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "tolerance / boundary",
+      "sentence": "Showing tolerance for different working styles is great, though it doesn't mean you have to tolerate someone dumping their tasks on you every week.",
+      "sentenceZh": "包容不同的工作風格固然很好，但這並不代表你必須忍受別人每週把工作推給你。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m06.mp3",
+      "prompt": "說話者想釐清關於「包容」的什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "團隊成員應該統一工作風格，才不會產生摩擦"
+        },
+        {
+          "key": "B",
+          "text": "為了維持和諧，偶爾幫同事分擔全部工作是必要的"
+        },
+        {
+          "key": "C",
+          "text": "包容風格差異不等於無底線忍受不公平的工作推託"
+        },
+        {
+          "key": "D",
+          "text": "每週重新分配工作項目有助於提升團隊效率"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "though it doesn't mean... 用來劃清界線：包容（tolerance）有其限度，不該被濫用成推卸責任的藉口。",
+      "phraseNote": "dump tasks on someone（把工作推給某人）。",
+      "tip": "注意 doesn't mean 引導的澄清句，這類句型常考「什麼不是說話者的意思」。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "compassionate / pressure",
+      "sentence": "A lot of people mistake compassionate leadership for weakness, when in fact it takes real courage to stay kind under extreme pressure.",
+      "sentenceZh": "很多人把富有同理心的領導誤以為是軟弱，但事實上在極大壓力下仍保持善意才需要真正的勇氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m07.mp3",
+      "prompt": "說話者認為「富有同理心的領導」其實代表什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在緊急關頭容易優柔寡斷，難以做出艱難決定"
+        },
+        {
+          "key": "B",
+          "text": "在高度壓力下依然展現善意，其實需要極大的勇氣"
+        },
+        {
+          "key": "C",
+          "text": "只適用於輕鬆的日常任務，不適合高壓環境"
+        },
+        {
+          "key": "D",
+          "text": "會讓團隊成員過度放鬆，降低整體的執行力"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "mistake A for B（誤把 A 當成 B）搭配 when in fact（事實上），反駁大眾刻板印象並強調同理心背後的勇氣。",
+      "phraseNote": "mistake A for B（把 A 誤認為 B）；under extreme pressure（在極大壓力下）。",
+      "tip": "聽到 mistake... for... 和 when in fact，就知道說話者要推翻前半句的誤解。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "betray / private",
+      "sentence": "If you repeat what Claire told you in private just to get a laugh at lunch, don't be surprised when she stops trusting you.",
+      "sentenceZh": "如果你為了在午餐時博君一笑，就把克萊兒私下告訴你的事說出去，那她不再信任你時就別感到驚訝。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m08.mp3",
+      "prompt": "說話者的語氣最接近下列哪一種？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鼓勵大家在午餐時間多分享彼此的秘密來拉近距離"
+        },
+        {
+          "key": "B",
+          "text": "替克萊兒解釋她只是太敏感，過幾天就會氣消"
+        },
+        {
+          "key": "C",
+          "text": "讚美對方很會炒熱午餐氣氛，讓氣氛變輕鬆"
+        },
+        {
+          "key": "D",
+          "text": "嚴肅警告對方，洩漏私下談話必會招致信任破裂"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "don't be surprised when...（到時候別驚訝）是英文口語中非常典型的警告句型，指出背叛隱私的必然代價。",
+      "phraseNote": "in private（私下）；get a laugh（博君一笑）。",
+      "tip": "聽出 don't be surprised when 的反諷警告口吻，不要照字面理解成「不要驚訝」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "contempt / newcomer",
+      "sentence": "The moment senior members start looking down on newcomers' questions, fresh ideas dry up and the club stops growing.",
+      "sentenceZh": "一旦資深成員開始輕視新人的提問，新點子就會枯竭，社團也會停止成長。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m09.mp3",
+      "prompt": "說話者認為資深成員輕視新人會帶來什麼後果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "新人會更努力自學，減少提出重複的問題"
+        },
+        {
+          "key": "B",
+          "text": "社團能篩選出真正有實力的核心幹部"
+        },
+        {
+          "key": "C",
+          "text": "資深成員可以省下更多時間專注在比賽上"
+        },
+        {
+          "key": "D",
+          "text": "團隊會失去創新想法，整體發展陷入停滯"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "The moment...（一旦……就……）直接點出因果關係：look down on（輕視）導致 fresh ideas dry up（點子枯竭）與 stops growing。",
+      "phraseNote": "dry up（枯竭、消失）；look down on（輕視）。",
+      "tip": "留意 The moment 相當於 as soon as，後面緊接著該行為引發的負面結果。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "rage / crisis",
+      "sentence": "I get why you're frustrated with the supplier's mistake, but losing your temper right now won't fix a single box before noon.",
+      "sentenceZh": "我理解你為什麼對供應商的失誤感到挫折，但現在發脾氣並無法在中午前修好任何一箱貨。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m10.mp3",
+      "prompt": "說話者說這句話最主要想表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他覺得供應商根本沒犯錯，是對方反應過度"
+        },
+        {
+          "key": "B",
+          "text": "他理解對方的挫折，但勸對方冷靜下來解決問題"
+        },
+        {
+          "key": "C",
+          "text": "他建議立刻取消中午的活動，改天再重新舉辦"
+        },
+        {
+          "key": "D",
+          "text": "他認為應該立刻打電話向供應商大發雷霆"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "I get why...（我懂你為何……）先表達同理，but losing your temper won't fix... 委婉勸導對方收起怒氣、專注解決眼前的事。",
+      "phraseNote": "lose one's temper（發脾氣）；be frustrated with（對……感到挫折）。",
+      "tip": "口語中的 I get why... 常是勸說的起手式，重點放在 but 後方的務實建議。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "agreeable / compromise",
+      "sentence": "Neither side got every single item on its wish list, yet both teams walked out feeling the compromise was fair and agreeable.",
+      "sentenceZh": "雙方都沒有拿到願望清單上的每一項，但兩隊離開時都覺得這個折衷方案既公平又令人滿意。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m11.mp3",
+      "prompt": "根據說話者的描述，這次協商的結果如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然雙方各有讓步，但彼此都滿意這個公平的結果"
+        },
+        {
+          "key": "B",
+          "text": "其中一方完全妥協，導致另一方拿走所有資源"
+        },
+        {
+          "key": "C",
+          "text": "會議因為意見分歧太大，最後沒有達成任何共識"
+        },
+        {
+          "key": "D",
+          "text": "雙方決定把所有項目都留到下一次會議再表決"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Neither side got every single item... yet both teams walked out feeling... 說明折衷方案讓雙方都能接受且感到公平。",
+      "phraseNote": "wish list（願望清單）；walk out feeling（離開時感到……）。",
+      "tip": "聽到 Neither... yet both... 時，可判斷雖然不完美，但最終達成了雙贏共識。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "beware / flattery",
+      "sentence": "Beware of people who shower you with praise in public yet constantly criticize your work behind closed doors.",
+      "sentenceZh": "要小心那些在公開場合對你讚不絕口，私底下卻不斷批評你表現的人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m12.mp3",
+      "prompt": "說話者提醒聽者應該提防哪一種人？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只在公開場合給出嚴厲建議的直率導師"
+        },
+        {
+          "key": "B",
+          "text": "因為害羞而很少稱讚同事的內向夥伴"
+        },
+        {
+          "key": "C",
+          "text": "表面奉承、背後卻不斷說壞話的雙面人"
+        },
+        {
+          "key": "D",
+          "text": "對團隊成果要求過高、不願妥協的主管"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "in public（公開場合）與 behind closed doors（私下、背地裡）形成強烈對比，點出言行不一、表裡不合的特質。",
+      "phraseNote": "shower someone with praise（對某人讚不絕口）；behind closed doors（私底下）。",
+      "tip": "抓出 in public 與 behind closed doors 的對照，就能秒懂說話者在警告雙面行為。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "boost morale / praise",
+      "sentence": "You'd be amazed how much a two-minute word of genuine praise can boost morale after a grueling week of rehearsals.",
+      "sentenceZh": "你會很驚訝，在熬過一週精疲力竭的彩排後，短短兩分鐘真誠的稱讚竟能如此大幅提振士氣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m13.mp3",
+      "prompt": "說話者想強調什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "彩排時間太長只會讓團員失去動力，應該縮短"
+        },
+        {
+          "key": "B",
+          "text": "即使只是簡短而真誠的肯定，也能大大鼓舞團隊士氣"
+        },
+        {
+          "key": "C",
+          "text": "公開表揚必須準備冗長的演講稿，才會顯得正式"
+        },
+        {
+          "key": "D",
+          "text": "團員在壓力大時最需要的是物質獎勵而非口頭鼓勵"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "You'd be amazed how much...（你會驚訝它有多大效果）強調看似微小的 genuine praise（真誠稱讚）在疲憊時刻的巨大力量。",
+      "phraseNote": "boost morale（提振士氣）；a grueling week（精疲力竭的一週）。",
+      "tip": "留意 You'd be amazed how much 是英文中用來強調「小舉動大效果」的常見開頭。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "abuse / authority",
+      "sentence": "Being elected club president gives you the responsibility to serve members, not a license to abuse authority and skip the hard chores.",
+      "sentenceZh": "被選為社長是賦予你服務社員的責任，而不是讓你濫用職權、逃避苦差事的通行證。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m14.mp3",
+      "prompt": "說話者對「社長職位」抱持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "社長應該把雜事全部分配給幹部，專心規劃藍圖"
+        },
+        {
+          "key": "B",
+          "text": "社長因為事務繁忙，偶爾享有特權也是合情合理的"
+        },
+        {
+          "key": "C",
+          "text": "選社長時應該優先挑選最擅長指揮別人的同學"
+        },
+        {
+          "key": "D",
+          "text": "職位代表服務與責任，不應被拿來當作享特權的藉口"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "gives you A, not B 結構鮮明對照：responsibility to serve（服務責任）對比 a license to abuse authority（濫權的許可）。",
+      "phraseNote": "a license to（……的許可／藉口）；skip chores（逃避雜事）。",
+      "tip": "聽到 gives you X, not Y 時，Y 往往是說話者強烈反對的錯誤心態。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "stand by / ally",
+      "sentence": "Anyone can smile and cheer when a project goes smoothly, but a faithful ally is the one who still stands by you when things go wrong.",
+      "sentenceZh": "專案順利時誰都能微笑喝采，但忠實的盟友是在事情出錯時依然力挺你的那個人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m15.mp3",
+      "prompt": "說話者如何定義「真正的盟友」？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在團隊成功時最積極籌辦慶功活動的夥伴"
+        },
+        {
+          "key": "B",
+          "text": "擅長預測專案風險並提前退出計畫的人"
+        },
+        {
+          "key": "C",
+          "text": "在遭遇挫折與低潮時依然不離不棄、持續支持你的人"
+        },
+        {
+          "key": "D",
+          "text": "從不指出團隊缺點、永遠只說好話的朋友"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Anyone can... when things go smoothly, but... when things go wrong 透過順境與逆境的對比，定義真正的忠誠。",
+      "phraseNote": "stand by someone（力挺、支持某人）；go smoothly（進展順利）。",
+      "tip": "注意 Anyone can... but... 的對比修辭，重點永遠落在逆境中的表現。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "cautious / commitment",
+      "sentence": "Before you volunteer to lead three committees at once, be cautious—making promises you can't keep hurts trust more than saying no early.",
+      "sentenceZh": "在你自願同時帶領三個委員會之前，務必謹慎——許下做不到的承諾，比一開始就婉拒更傷信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m16.mp3",
+      "prompt": "說話者給對方的核心建議是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "量力而為，不要輕易答應超出負荷的工作，以免失信"
+        },
+        {
+          "key": "B",
+          "text": "趁年輕多接幾個委員會職務，才能快速累積人脈"
+        },
+        {
+          "key": "C",
+          "text": "只要先答應下來，到時候再請其他隊友幫忙分擔就好"
+        },
+        {
+          "key": "D",
+          "text": "直接拒絕所有社團職務，避免承擔任何團隊責任"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "be cautious 加上破折號後的解釋點出重點：over-promising（過度承諾）比提早說不（saying no early）對信任傷害更大。",
+      "phraseNote": "volunteer to（自願去做）；hurts trust more than（比……更傷信任）。",
+      "tip": "留意比較級 more than，說話者把「做不到承諾」與「提早婉拒」做比較，推崇後者。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "selfish / welfare",
+      "sentence": "Taking the easiest section of the report for yourself and leaving the messy data to newcomers sends a pretty selfish message.",
+      "sentenceZh": "把報告最簡單的部分留給自己，卻把雜亂的資料丟給新人，這傳遞出相當自私的訊號。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m17.mp3",
+      "prompt": "說話者對這種分工方式有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能讓新人快速接觸困難資料，是很好的磨練機會"
+        },
+        {
+          "key": "B",
+          "text": "依照資歷挑選喜歡的部分是團隊合作的常態"
+        },
+        {
+          "key": "C",
+          "text": "最簡單的部分通常最花時間，因此由資深者負責很合理"
+        },
+        {
+          "key": "D",
+          "text": "這種挑輕鬆工作做的行為顯得自私，對團隊觀感不好"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "sends a pretty selfish message（傳遞出相當自私的訊號）直接點出說話者對「挑輕鬆的做、把苦差事丟給新人」的不滿。",
+      "phraseNote": "leave the messy data to（把雜亂資料丟給……）；send a message（傳遞某種訊號）。",
+      "tip": "口語裡 pretty selfish 的 pretty 是「相當、頗為」的意思，別誤聽成「漂亮」。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "sympathetic / conduct",
+      "sentence": "Even though our rival school beat us in the final debate, their captain's warm and sympathetic conduct afterward won over the entire audience.",
+      "sentenceZh": "雖然對手學校在決賽辯論擊敗了我們，但他們隊長賽後溫暖且體諒的舉止贏得了全場觀眾的心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m18.mp3",
+      "prompt": "說話者提到對手隊長時，主要想表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對方是因為運氣好才在決賽中險勝，實力並不突出"
+        },
+        {
+          "key": "B",
+          "text": "對方展現了極佳的風度與同理心，贏得眾人敬佩"
+        },
+        {
+          "key": "C",
+          "text": "我方隊員因為輸掉比賽，對場上觀眾感到非常失望"
+        },
+        {
+          "key": "D",
+          "text": "對手隊長賽後的發言太過傲慢，引起觀眾反感"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even though... beat us（雖然打敗我們）搭配 won over the entire audience（贏得全場觀眾的心），展現對對手高尚風度的由衷讚賞。",
+      "phraseNote": "win over（贏得……的好感／支持）；warm conduct（溫暖的舉止）。",
+      "tip": "留意 win over 表示「贏得人心」，不是指「贏得比賽」。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "acquaint / workplace",
+      "sentence": "Spending your first week just getting acquainted with everyone's roles might feel slow, yet it prevents painful confusion later in the semester.",
+      "sentenceZh": "花第一週只用來熟悉每個人的分工或許感覺很慢，但這能避免學期中後期出現令人頭痛的混亂。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/m19.mp3",
+      "prompt": "說話者對第一週花時間熟悉分工的看法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "前期投入時間釐清角色分工，長遠來看能省去許多混亂"
+        },
+        {
+          "key": "B",
+          "text": "第一週應該立刻開始趕進度，不需要浪費時間認識彼此"
+        },
+        {
+          "key": "C",
+          "text": "分工太早決定反而會讓大家在學期中失去彈性"
+        },
+        {
+          "key": "D",
+          "text": "只有大型職場才需要釐清分工，學生社團不需要"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "might feel slow, yet it prevents painful confusion（或許感覺慢，卻能避免後續混亂），明顯支持前期打好溝通基礎。",
+      "phraseNote": "get acquainted with（熟悉……）；prevent confusion（避免混亂）。",
+      "tip": "聽到 might feel... yet it prevents...，重點落在「前期看似慢，實則必要」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "conduct / trust",
+      "sentence": "Impressive speeches can grab attention for an afternoon, but it is quiet, consistent conduct day after day that builds lasting trust.",
+      "sentenceZh": "動聽的演說或許能吸引一個下午的目光，但真正建立長久信任的，是日復一日低調而一致的行為舉止。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/m20.mp3",
+      "prompt": "說話者想透過這句話傳達什麼核心理念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要口才夠好，就能在短時間內建立穩固的團隊信任"
+        },
+        {
+          "key": "B",
+          "text": "團隊領導者應該少發表演說，避免吸引過多目光"
+        },
+        {
+          "key": "C",
+          "text": "長久的信任來自長期一致的實際行動，而非一時的華麗言辭"
+        },
+        {
+          "key": "D",
+          "text": "一個下午的演講足以改變大家對專案的整體態度"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "用分裂句 it is... that... 強調 quiet, consistent conduct（低調一致的行為）才是建立長久信任的根本，對比短暫的 speeches。",
+      "phraseNote": "day after day（日復一日）；build lasting trust（建立長久的信任）。",
+      "tip": "聽到 it is X that Y 的強調句型時，答案幾乎必然聚焦在 X 的核心概念上。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you hear how calmly Nora handled that sudden crisis during the science fair?",
+      "stemZh": "你有聽到諾拉在科展時多冷靜地處理那場突發危機嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the weather forecast says a blizzard is coming tonight.",
+          "zh": "對啊，氣象預報說今晚會有暴風雪。",
+          "audio": "sail-listening/audio/G2-L23/r01_a.mp3",
+          "trap": "文意離題：把突發危機誤連到天氣預報。"
+        },
+        {
+          "key": "B",
+          "text": "Yeah, her composure really kept the whole team from panicking.",
+          "zh": "有啊，她的鎮定真的讓整個團隊沒有陷入恐慌。",
+          "audio": "sail-listening/audio/G2-L23/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't bought my fair ticket for next month yet.",
+          "zh": "沒有，我還沒買下個月的園遊會門票。",
+          "audio": "sail-listening/audio/G2-L23/r01_c.mp3",
+          "trap": "同字陷阱：抓到 fair 就誤以為在問買門票。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my science notebook after lunch.",
+          "zh": "沒問題，午餐後你可以借我的自然筆記。",
+          "audio": "sail-listening/audio/G2-L23/r01_d.mp3",
+          "trap": "答非所問：對方在稱讚諾拉的應變，不是要借筆記。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "calmly handled that sudden crisis ↔ her composure kept the whole team from panicking",
+      "explanation": "對方問有沒有聽說諾拉冷靜處理危機，(B) 回應「有，她的鎮定穩住了全隊」，完全承接語意。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Are you agreeable to moving our weekly club meeting to Thursday afternoon?",
+      "stemZh": "你同意把我們每週的社團例會改到星期四下午嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I already met Thursday's guest speaker last semester.",
+          "zh": "對啊，我上學期就見過星期四的客座講者了。",
+          "audio": "sail-listening/audio/G2-L23/r02_a.mp3",
+          "trap": "同字陷阱：抓到 meeting 和 Thursday 卻答非所問。"
+        },
+        {
+          "key": "B",
+          "text": "No, the clubroom door is locked on weekends.",
+          "zh": "不，社團教室的門週末都會上鎖。",
+          "audio": "sail-listening/audio/G2-L23/r02_b.mp3",
+          "trap": "文意離題：問的是週四開會意願，不是週末門鎖。"
+        },
+        {
+          "key": "C",
+          "text": "Thanks, I really enjoyed the snacks at yesterday's meeting.",
+          "zh": "謝謝，我很喜歡昨天會議的點心。",
+          "audio": "sail-listening/audio/G2-L23/r02_c.mp3",
+          "trap": "答非所問：並未回應是否同意更改會議時間。"
+        },
+        {
+          "key": "D",
+          "text": "Works for me—Thursday actually fits my schedule much better.",
+          "zh": "我可以——星期四其實更符合我的時間表。",
+          "audio": "sail-listening/audio/G2-L23/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "agreeable to moving the meeting to Thursday ↔ Works for me—Thursday fits my schedule better",
+      "explanation": "問句詢問是否同意調整開會時間，(D) 用 Works for me 自然表態同意並補充原因。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why is everyone so frustrated with the new project leader lately?",
+      "stemZh": "為什麼大家最近都對新專案組長這麼挫折？",
+      "stemAudio": "sail-listening/audio/G2-L23/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He keeps taking credit for our work while ignoring our suggestions.",
+          "zh": "他一直把我們的功勞往自己身上攬，卻忽視我們的建議。",
+          "audio": "sail-listening/audio/G2-L23/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the school library closes thirty minutes earlier this week.",
+          "zh": "因為學校圖書館這週提早三十分鐘關門。",
+          "audio": "sail-listening/audio/G2-L23/r03_b.mp3",
+          "trap": "文意離題：圖書館關門與對組長感到挫折無關。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the new projector in Room 204 is much brighter.",
+          "zh": "對啊，204 教室的新投影機亮多了。",
+          "audio": "sail-listening/audio/G2-L23/r03_c.mp3",
+          "trap": "近音陷阱：把 project leader 誤聽成 projector（投影機）。"
+        },
+        {
+          "key": "D",
+          "text": "I think the deadline is next Friday at five o'clock.",
+          "zh": "我想截止時間是下週五五點。",
+          "audio": "sail-listening/audio/G2-L23/r03_d.mp3",
+          "trap": "答非所問：問的是為何挫折，不是問截止時間。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why is everyone so frustrated with the leader ↔ He keeps taking credit and ignoring suggestions",
+      "explanation": "Why 問句探詢大家對組長感到挫折的原因，(A) 具體點出他搶功又忽視建議的行為，最切題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Could you help acquaint the new volunteers with our booth setup before nine?",
+      "stemZh": "你能在九點前幫忙讓新志工熟悉一下我們的攤位布置嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I'm not acquainted with that restaurant downtown.",
+          "zh": "不，我跟市區那家餐廳不熟。",
+          "audio": "sail-listening/audio/G2-L23/r04_a.mp3",
+          "trap": "同字陷阱：抓到 acquaint 卻扯到無關的餐廳。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, nine students already signed up for the basketball team.",
+          "zh": "對，已經有九位學生報名籃球隊了。",
+          "audio": "sail-listening/audio/G2-L23/r04_b.mp3",
+          "trap": "文意離題：聽到 nine 就誤連到籃球隊人數。"
+        },
+        {
+          "key": "C",
+          "text": "Of course—I'll gather them by the main gate at eight-thirty.",
+          "zh": "當然可以——我八點半會在正門口集合他們。",
+          "audio": "sail-listening/audio/G2-L23/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer sitting in the back booth when we dine out.",
+          "zh": "其實我們出去吃飯時我比較喜歡坐裡面的包廂。",
+          "audio": "sail-listening/audio/G2-L23/r04_d.mp3",
+          "trap": "一字多義陷阱：把攤位 booth 誤會成餐廳包廂。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "help acquaint the new volunteers before nine ↔ Of course—I'll gather them at eight-thirty",
+      "explanation": "對方請求九點前協助帶新志工熟悉攤位，(C) 爽快答應並給出八點半集合的具體安排。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "I accidentally deleted the shared budget sheet—do you think the team will pardon me?",
+      "stemZh": "我不小心刪掉了共用的預算表——你覺得大家會原諒我嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pardon me, could you speak a little louder?",
+          "zh": "不好意思，你可以說大聲一點嗎？",
+          "audio": "sail-listening/audio/G2-L23/r05_a.mp3",
+          "trap": "一字多義陷阱：把 pardon（原諒）誤當成請對方重複的客套話。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the bed sheets in the dorm were washed yesterday.",
+          "zh": "對，宿舍的床單昨天洗過了。",
+          "audio": "sail-listening/audio/G2-L23/r05_b.mp3",
+          "trap": "同字陷阱：把 budget sheet（預算表）誤解成床單。"
+        },
+        {
+          "key": "C",
+          "text": "No, we don't need to buy any more paper for the printer.",
+          "zh": "不用，我們不需要再買印表機用紙了。",
+          "audio": "sail-listening/audio/G2-L23/r05_c.mp3",
+          "trap": "文意離題：未回應對方擔心不被原諒的焦慮。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely, especially if you own up to it right away and help rebuild it.",
+          "zh": "一定會的，特別是如果你馬上坦承並幫忙重建檔案。",
+          "audio": "sail-listening/audio/G2-L23/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "will the team pardon me ↔ Definitely, especially if you own up to it and help rebuild it",
+      "explanation": "對方擔心誤刪檔案不被原諒，(D) 給予肯定安慰並提出「立刻坦承＋幫忙重建」的務實建議。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "What do you think boosted the choir's morale so much before the finals?",
+      "stemZh": "你覺得是什麼在決賽前這麼大幅提振了合唱團的士氣？",
+      "stemAudio": "sail-listening/audio/G2-L23/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Our conductor praised each section's effort instead of just pointing out flaws.",
+          "zh": "我們的指揮稱讚了每個聲部的努力，而不只是挑毛病。",
+          "audio": "sail-listening/audio/G2-L23/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The final exam schedule will be posted on the bulletin board.",
+          "zh": "期末考時間表會公佈在佈告欄上。",
+          "audio": "sail-listening/audio/G2-L23/r06_b.mp3",
+          "trap": "同字陷阱：把比賽決賽 finals 誤連到期末考。"
+        },
+        {
+          "key": "C",
+          "text": "I think the moral of that fable is to tell the truth.",
+          "zh": "我覺得那則寓言的寓意是要說實話。",
+          "audio": "sail-listening/audio/G2-L23/r06_c.mp3",
+          "trap": "近音陷阱：把 morale（士氣）誤聽成 moral（寓意）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, we practiced in the auditorium for two hours.",
+          "zh": "對，我們在大禮堂練了兩小時。",
+          "audio": "sail-listening/audio/G2-L23/r06_d.mp3",
+          "trap": "答非所問：問句是 What，不能用 Yes 回答且未點出原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What boosted the choir's morale ↔ Our conductor praised each section's effort",
+      "explanation": "What 問句詢問提振士氣的原因，(A) 指出指揮肯定各聲部努力，邏輯完整且自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Should I confront Jason in front of the whole class about missing our deadline?",
+      "stemZh": "我該在全班面前質詢傑森為什麼錯過我們的截止日嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the classroom front door needs to be painted soon.",
+          "zh": "對，教室前門很快就需要重新油漆了。",
+          "audio": "sail-listening/audio/G2-L23/r07_a.mp3",
+          "trap": "同字陷阱：抓到 in front of 和 class 卻完全離題。"
+        },
+        {
+          "key": "B",
+          "text": "He missed the morning bus because of heavy traffic.",
+          "zh": "他因為塞車錯過了早班公車。",
+          "audio": "sail-listening/audio/G2-L23/r07_b.mp3",
+          "trap": "同字陷阱：把 missing deadline 誤連到搭不到公車。"
+        },
+        {
+          "key": "C",
+          "text": "I'd talk to him privately first—publicly shaming him will only make things worse.",
+          "zh": "我會先私下跟他談——當眾羞辱他只會讓事情更糟。",
+          "audio": "sail-listening/audio/G2-L23/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can hand in your essay by Friday afternoon.",
+          "zh": "沒問題，你可以星期五下午前交作文。",
+          "audio": "sail-listening/audio/G2-L23/r07_d.mp3",
+          "trap": "答非所問：對方是在徵詢處理衝突的方式，不是問交作業時間。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "confront him in front of the class ↔ talk to him privately first—publicly shaming him makes things worse",
+      "explanation": "對方猶豫該不該當眾質問隊友，(C) 建議先私下溝通以免當眾羞辱造成反效果，回應極為貼切。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How do you stay so calm and polite when everyone else is under pressure?",
+      "stemZh": "當其他人都在壓力下時，你怎麼還能保持這麼冷靜又有禮貌？",
+      "stemAudio": "sail-listening/audio/G2-L23/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My blood pressure was checked at the clinic last Monday.",
+          "zh": "我上週一在診所量過血壓了。",
+          "audio": "sail-listening/audio/G2-L23/r08_a.mp3",
+          "trap": "同字陷阱：把 under pressure（在壓力下）誤連到量血壓。"
+        },
+        {
+          "key": "B",
+          "text": "I remind myself that snapping at teammates never speeds up the work.",
+          "zh": "我會提醒自己，對隊友發脾氣從來不會讓工作變快。",
+          "audio": "sail-listening/audio/G2-L23/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the air pressure drops right before a typhoon arrives.",
+          "zh": "對，颱風來臨前氣壓會下降。",
+          "audio": "sail-listening/audio/G2-L23/r08_c.mp3",
+          "trap": "文意離題：把心理壓力誤連到氣象氣壓。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, everyone left the office before six o'clock.",
+          "zh": "其實大家六點前就離開辦公室了。",
+          "audio": "sail-listening/audio/G2-L23/r08_d.mp3",
+          "trap": "答非所問：沒有回答如何保持冷靜的方法。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How do you stay calm under pressure ↔ remind myself that snapping never speeds up the work",
+      "explanation": "How 問句請教在高壓下維持冷靜的秘訣，(B) 分享自己的心態調整方式，直接對應問題。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Don't you think it's unfair that Maya always volunteers for the hardest tasks?",
+      "stemZh": "你不覺得瑪雅總是自願接下最困難的工作很不公平嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You're right—we should rotate roles so she doesn't burn out.",
+          "zh": "你說得對——我們應該輪流分工，才不會讓她過勞。",
+          "audio": "sail-listening/audio/G2-L23/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the ticket price for the science fair is very reasonable.",
+          "zh": "不會啊，科展的票價非常合理。",
+          "audio": "sail-listening/audio/G2-L23/r09_b.mp3",
+          "trap": "近音陷阱：把 unfair（不公平）誤聽成 fair（展覽會）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, she volunteered at the animal shelter last summer.",
+          "zh": "對，她去年夏天在動物收容所當志工。",
+          "audio": "sail-listening/audio/G2-L23/r09_c.mp3",
+          "trap": "同字陷阱：抓到 volunteer 就聊起過去的志工經驗，未回應公平性。"
+        },
+        {
+          "key": "D",
+          "text": "I finished my math homework before dinner.",
+          "zh": "我晚餐前就寫完數學作業了。",
+          "audio": "sail-listening/audio/G2-L23/r09_d.mp3",
+          "trap": "文意離題：完全沒回應討論主題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "unfair that Maya always takes the hardest tasks ↔ You're right—we should rotate roles so she doesn't burn out",
+      "explanation": "對方以反問句表達對分工不均的擔憂，(A) 表示認同並提出輪流分工的解方，最符合對話邏輯。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Can we really trust Ben to keep our design plans confidential?",
+      "stemZh": "我們真的能信任班會對我們的設計圖保密嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I trust the train will arrive on schedule.",
+          "zh": "對，我相信火車會準點到達。",
+          "audio": "sail-listening/audio/G2-L23/r10_a.mp3",
+          "trap": "同字陷阱：只抓到 trust 卻扯到火車準點。"
+        },
+        {
+          "key": "B",
+          "text": "No, he doesn't know how to use the new printer yet.",
+          "zh": "不，他還不會用新印表機。",
+          "audio": "sail-listening/audio/G2-L23/r10_b.mp3",
+          "trap": "文意離題：問的是守密品格，不是印表機操作。"
+        },
+        {
+          "key": "C",
+          "text": "The design competition takes place in the main gym.",
+          "zh": "設計比賽在主體育館舉行。",
+          "audio": "sail-listening/audio/G2-L23/r10_c.mp3",
+          "trap": "答非所問：問句是 Can we...，未回答是否可信任。"
+        },
+        {
+          "key": "D",
+          "text": "Absolutely—he has never betrayed a teammate's confidence.",
+          "zh": "絕對可以——他從來沒有背叛過隊友的信任。",
+          "audio": "sail-listening/audio/G2-L23/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Can we trust Ben to keep plans confidential ↔ Absolutely—never betrayed a teammate's confidence",
+      "explanation": "問句確認是否能信任班守密，(D) 肯定回答並以他過去從未背叛信任的紀錄作擔保。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why did Chloe refuse to take on two more committees this semester?",
+      "stemZh": "克洛伊為什麼拒絕這學期再多接兩個委員會的工作？",
+      "stemAudio": "sail-listening/audio/G2-L23/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She is very committed to winning the tennis match.",
+          "zh": "她非常投入想贏得那場網球賽。",
+          "audio": "sail-listening/audio/G2-L23/r11_a.mp3",
+          "trap": "近音陷阱：把 committees（委員會）聯想到 committed（投入的）。"
+        },
+        {
+          "key": "B",
+          "text": "She's setting clear boundaries so she can stay faithful to her current team.",
+          "zh": "她在設下明確界限，好讓自己能忠於目前的團隊。",
+          "audio": "sail-listening/audio/G2-L23/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Because the school cafeteria added two new lunch options.",
+          "zh": "因為學校餐廳新增了兩道新午餐。",
+          "audio": "sail-listening/audio/G2-L23/r11_c.mp3",
+          "trap": "文意離題：與社團委員會職務無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the semester ends in late June this year.",
+          "zh": "對，今年這學期六月底結束。",
+          "audio": "sail-listening/audio/G2-L23/r11_d.mp3",
+          "trap": "答非所問：Why 問句不能用 Yes 回答。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why did she refuse two more committees ↔ setting clear boundaries to stay faithful to her current team",
+      "explanation": "Why 問句詢問拒絕多接職務的原因，(B) 說明她是為了設下界限、顧好現有承諾，合理又精準。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "How did the senior players treat the rookies after yesterday's rough loss?",
+      "stemZh": "昨天慘敗之後，資深球員怎麼對待菜鳥隊員？",
+      "stemAudio": "sail-listening/audio/G2-L23/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They lost their gym keys near the locker room.",
+          "zh": "他們在更衣室附近弄丟了體育館鑰匙。",
+          "audio": "sail-listening/audio/G2-L23/r12_a.mp3",
+          "trap": "同字陷阱：把 rough loss（慘敗）誤連到弄丟鑰匙。"
+        },
+        {
+          "key": "B",
+          "text": "The match lasted nearly two hours in the rain.",
+          "zh": "這場比賽在雨中持續了將近兩小時。",
+          "audio": "sail-listening/audio/G2-L23/r12_b.mp3",
+          "trap": "答非所問：沒有回答資深球員如何對待新人。"
+        },
+        {
+          "key": "C",
+          "text": "They were surprisingly compassionate and encouraged everyone to keep practicing.",
+          "zh": "他們出乎意料地富有同理心，還鼓勵大家繼續練習。",
+          "audio": "sail-listening/audio/G2-L23/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the seniors graduated from high school in June.",
+          "zh": "對，高三學長姐六月就畢業了。",
+          "audio": "sail-listening/audio/G2-L23/r12_d.mp3",
+          "trap": "文意離題：把 senior players 誤扯到畢業時間。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did senior players treat the rookies ↔ surprisingly compassionate and encouraged everyone",
+      "explanation": "How 問句詢問資深球員對新人的態度，(C) 描述他們展現同理心並鼓勵大家，完整回應。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Would you rather work with a brilliant perfectionist or a diligent team player?",
+      "stemZh": "你比較想跟才華洋溢的完美主義者合作，還是跟勤奮的團隊合作者？",
+      "stemAudio": "sail-listening/audio/G2-L23/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely the team player—talent means little if someone refuses to cooperate.",
+          "zh": "絕對是團隊合作者——如果一個人不願合作，再有天分也沒什麼意義。",
+          "audio": "sail-listening/audio/G2-L23/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I played on the soccer team during junior high.",
+          "zh": "對，我國中時參加過足球隊。",
+          "audio": "sail-listening/audio/G2-L23/r13_b.mp3",
+          "trap": "同字陷阱：抓到 team player 卻扯到踢足球，且選擇問句不可用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't finished reading that biography yet.",
+          "zh": "沒有，我還沒看完那本傳記。",
+          "audio": "sail-listening/audio/G2-L23/r13_c.mp3",
+          "trap": "文意離題：與合作搭檔偏好無關。"
+        },
+        {
+          "key": "D",
+          "text": "The weather looks rather cloudy this afternoon.",
+          "zh": "今天下午的天氣看起來相當陰沉。",
+          "audio": "sail-listening/audio/G2-L23/r13_d.mp3",
+          "trap": "同字陷阱：抓到 rather 就誤連到天氣形容。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Would you rather work with A or B ↔ Definitely the team player—talent means little without cooperation",
+      "explanation": "Would you rather A or B 為二選一問句，(A) 明確選出其一並說明合作比單打獨鬥更重要。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Do you think Liam's apology after interrupting the speaker sounded sincere?",
+      "stemZh": "你覺得連恩在打斷講者之後的道歉聽起來真誠嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the speakers in the auditorium are brand new.",
+          "zh": "不，大禮堂的喇叭是全新的。",
+          "audio": "sail-listening/audio/G2-L23/r14_a.mp3",
+          "trap": "一字多義陷阱：把演講者 speaker 誤解成音響喇叭。"
+        },
+        {
+          "key": "B",
+          "text": "It did—he owned up to being rude and didn't make a single excuse.",
+          "zh": "聽起來很真誠——他坦承自己無禮，而且一句藉口都沒找。",
+          "audio": "sail-listening/audio/G2-L23/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, he gave a wonderful speech at the opening ceremony.",
+          "zh": "對，他在開幕典禮發表了精彩的演講。",
+          "audio": "sail-listening/audio/G2-L23/r14_c.mp3",
+          "trap": "答非所問：問的是道歉是否真誠，不是演講好不好。"
+        },
+        {
+          "key": "D",
+          "text": "I think the lecture starts at ten in the morning.",
+          "zh": "我想演講早上十點開始。",
+          "audio": "sail-listening/audio/G2-L23/r14_d.mp3",
+          "trap": "文意離題：未回應道歉真誠度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "apology sounded sincere ↔ It did—he owned up to being rude without making excuses",
+      "explanation": "問句詢問連恩的道歉是否真誠，(B) 用 It did 肯定回應並補充他坦承無禮、不找藉口的細節。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why do you admire Coach Lin's leadership style so much?",
+      "stemZh": "你為什麼這麼欣賞林教練的領導風格？",
+      "stemAudio": "sail-listening/audio/G2-L23/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He lives just two blocks away from the stadium.",
+          "zh": "他住的地方離體育場只有兩個街區。",
+          "audio": "sail-listening/audio/G2-L23/r15_a.mp3",
+          "trap": "文意離題：住得近不是欣賞領導風格的理由。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought a new pair of running shoes yesterday.",
+          "zh": "對，我昨天買了一雙新慢跑鞋。",
+          "audio": "sail-listening/audio/G2-L23/r15_b.mp3",
+          "trap": "答非所問：Why 問句不可用 Yes 回答且完全離題。"
+        },
+        {
+          "key": "C",
+          "text": "The leadership workshop will be held in April.",
+          "zh": "領導力工作坊將在四月舉行。",
+          "audio": "sail-listening/audio/G2-L23/r15_c.mp3",
+          "trap": "同字陷阱：只抓到 leadership 卻聊工作坊日期。"
+        },
+        {
+          "key": "D",
+          "text": "Because he stays faithful to his principles and treats every player with respect.",
+          "zh": "因為他始終忠於原則，而且尊重每一位球員。",
+          "audio": "sail-listening/audio/G2-L23/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why do you admire Coach Lin's style ↔ stays faithful to his principles and treats everyone with respect",
+      "explanation": "Why 問句探詢欣賞教練的原因，(D) 以 Because 開頭，點出忠於原則與尊重每位球員的特質。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Isn't it risky to let the new director make every decision without consulting us?",
+      "stemZh": "讓新主任都不跟我們商量就自己做每個決定，這不是很冒險嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the movie director won two awards last year.",
+          "zh": "對，那位電影導演去年拿了兩座獎。",
+          "audio": "sail-listening/audio/G2-L23/r16_a.mp3",
+          "trap": "一字多義陷阱：把主任 director 誤連到電影導演。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already consulted the doctor about my cough.",
+          "zh": "不用，我已經為了咳嗽看過醫生了。",
+          "audio": "sail-listening/audio/G2-L23/r16_b.mp3",
+          "trap": "同字陷阱：抓到 consult 卻扯到看醫生。"
+        },
+        {
+          "key": "C",
+          "text": "I agree—ignoring the team's input is a fast way to lose everyone's commitment.",
+          "zh": "我同意——忽視團隊意見很快就會失去大家的投入。",
+          "audio": "sail-listening/audio/G2-L23/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The directions to the museum are printed on the back.",
+          "zh": "去博物館的路線印在背面。",
+          "audio": "sail-listening/audio/G2-L23/r16_d.mp3",
+          "trap": "近音陷阱：把 director 誤聽成 directions（路線）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "risky to decide without consulting us ↔ I agree—ignoring input loses everyone's commitment",
+      "explanation": "對方用反問句擔憂主管獨斷專行，(C) 表示同意並點出忽視意見會瓦解團隊投入度。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "How can we help the shy transfer student feel more welcome in our study group?",
+      "stemZh": "我們要怎麼幫助害羞的轉學生在讀書會裡更自在、更有歸屬感？",
+      "stemAudio": "sail-listening/audio/G2-L23/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You can transfer to the red line at the next station.",
+          "zh": "你可以在下一站轉乘紅線。",
+          "audio": "sail-listening/audio/G2-L23/r17_a.mp3",
+          "trap": "一字多義陷阱：把轉學生 transfer 誤會成捷運轉乘。"
+        },
+        {
+          "key": "B",
+          "text": "Let's ask for her thoughts directly and listen without interrupting.",
+          "zh": "我們直接詢問她的想法，並且不打斷地專心傾聽吧。",
+          "audio": "sail-listening/audio/G2-L23/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the study room is open until nine tonight.",
+          "zh": "對，自習室今晚開到九點。",
+          "audio": "sail-listening/audio/G2-L23/r17_c.mp3",
+          "trap": "答非所問：How 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "She transferred her files to a larger USB drive.",
+          "zh": "她把檔案傳到容量更大的隨身碟裡了。",
+          "audio": "sail-listening/audio/G2-L23/r17_d.mp3",
+          "trap": "一字多義陷阱：把 transfer 誤連到傳輸檔案。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "help the shy student feel welcome ↔ ask for her thoughts directly and listen without interrupting",
+      "explanation": "How 問句尋求幫助轉學生融入的方法，(B) 提出主動詢問想法並耐心傾聽的具體做法。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Did the two clubs finally settle their argument over the shared rehearsal room?",
+      "stemZh": "兩個社團最後終於解決共用彩排室的爭執了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yeah, once both captains put their ego aside, they worked out a fair schedule.",
+          "zh": "對啊，兩位社長一放下自尊心，就排出了公平的時間表。",
+          "audio": "sail-listening/audio/G2-L23/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, my parents settled in Taichung ten years ago.",
+          "zh": "沒有，我父母十年前定居在台中。",
+          "audio": "sail-listening/audio/G2-L23/r18_b.mp3",
+          "trap": "一字多義陷阱：把解決爭執 settle 誤會成定居。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the room has two large mirrors on the wall.",
+          "zh": "對，那間教室牆上有兩面大鏡子。",
+          "audio": "sail-listening/audio/G2-L23/r18_c.mp3",
+          "trap": "答非所問：沒有回答爭執是否解決。"
+        },
+        {
+          "key": "D",
+          "text": "The rehearsal starts right after the fifth period.",
+          "zh": "彩排在第五節課結束後立刻開始。",
+          "audio": "sail-listening/audio/G2-L23/r18_d.mp3",
+          "trap": "文意離題：只抓到 rehearsal 卻答成彩排時間。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "settle their argument over the room ↔ once both put ego aside, they worked out a fair schedule",
+      "explanation": "問句詢問兩社團是否解決場地爭執，(A) 回應已經解決並說明放下自我後排出公平時程。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "What struck you most about the contrast between the two guest speakers?",
+      "stemZh": "兩位客座講者之間的對比，最讓你印象深刻的是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L23/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The screen contrast on this laptop is a bit too bright.",
+          "zh": "這台筆電的螢幕對比度有點太亮了。",
+          "audio": "sail-listening/audio/G2-L23/r19_a.mp3",
+          "trap": "一字多義陷阱：把兩人對比 contrast 誤解成螢幕對比度。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, both guests arrived fifteen minutes early.",
+          "zh": "對，兩位來賓都提早十五分鐘到。",
+          "audio": "sail-listening/audio/G2-L23/r19_b.mp3",
+          "trap": "答非所問：What 問句不可用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "The thunder struck a tall tree behind the gym.",
+          "zh": "雷電擊中了體育館後面的一棵大樹。",
+          "audio": "sail-listening/audio/G2-L23/r19_c.mp3",
+          "trap": "一字多義陷阱：把令人印象深刻 struck 誤聽成雷擊。"
+        },
+        {
+          "key": "D",
+          "text": "One bragged about his awards, while the other quietly praised his teammates.",
+          "zh": "一位吹噓自己的獎項，另一位卻低調地稱讚他的隊友。",
+          "audio": "sail-listening/audio/G2-L23/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "contrast between the two speakers ↔ One bragged about awards, while the other praised teammates",
+      "explanation": "What 問句詢問兩位講者的對比之處，(D) 清楚對照「吹噓自己」與「稱讚隊友」，完全扣題。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Should we stand by Owen even though his first prototype didn't pass the test?",
+      "stemZh": "即使歐文的第一個原型沒有通過測試，我們還是應該力挺他嗎？",
+      "stemAudio": "sail-listening/audio/G2-L23/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, you can stand by the window for better light.",
+          "zh": "沒問題，你可以站在窗邊採光比較好。",
+          "audio": "sail-listening/audio/G2-L23/r20_a.mp3",
+          "trap": "一字多義陷阱：把力挺 stand by 誤解成站在旁邊。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already passed my English listening test.",
+          "zh": "不用，我已經通過英文聽力測驗了。",
+          "audio": "sail-listening/audio/G2-L23/r20_b.mp3",
+          "trap": "同字陷阱：抓到 pass the test 就扯到自己的考試。"
+        },
+        {
+          "key": "C",
+          "text": "Of course—he's been diligent from day one, and one setback shouldn't erase our trust.",
+          "zh": "當然——他從第一天就很勤奮，一次挫折不該抹滅我們的信任。",
+          "audio": "sail-listening/audio/G2-L23/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, Owen prefers sitting in the front row.",
+          "zh": "其實歐文比較喜歡坐第一排。",
+          "audio": "sail-listening/audio/G2-L23/r20_d.mp3",
+          "trap": "文意離題：完全沒回應是否支持歐文。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "stand by Owen despite one failed test ↔ Of course—diligent from day one, one setback shouldn't erase trust",
+      "explanation": "問句詢問是否該在歐文受挫時繼續支持他，(C) 堅定力挺並肯定他一向的勤奮投入。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Putting ego aside helps talented students build lasting trust together.",
+      "zh": "放下自尊心有助於有才華的學生一起建立長久的信任。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd01.mp3",
+      "hint": "注意句首的動名詞片語，以及形容信任的現在分詞。",
+      "phraseNote": "put ego aside（放下自尊心）；build lasting trust（建立長久的信任）",
+      "tip": "Putting ego 連音流暢，留意 helps 的第三人稱單數 -s 與 talented 的 -ed。"
+    },
+    {
+      "id": "fd02",
+      "text": "Arrogant conduct slowly destroys team spirit even during successful projects.",
+      "zh": "傲慢的行為即使在成功的專案中也會慢慢摧毀團隊士氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd02.mp3",
+      "hint": "留意句首形容詞與名詞搭配，以及後半句引導時間的介系詞。",
+      "phraseNote": "team spirit（團隊士氣）；arrogant conduct（傲慢的舉止）",
+      "tip": "destroys 結尾的 -s 音與 team 開頭的 t 相接，注意聽清複數 projects。"
+    },
+    {
+      "id": "fd03",
+      "text": "Diligent partners earn respect through steady commitment rather than loud praise.",
+      "zh": "勤奮的夥伴是靠穩定的投入贏得尊重，而不是靠響亮的吹捧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd03.mp3",
+      "hint": "注意句子中段表達「靠……而非……」的介系詞與連接結構。",
+      "phraseNote": "earn respect（贏得尊重）；rather than（而不是）",
+      "tip": "steady commitment 重音清楚，rather than 在口語中常輕讀連在一起。"
+    },
+    {
+      "id": "fd04",
+      "text": "Most colleagues gladly pardon an honest slip when you apologize sincerely.",
+      "zh": "當你真誠道歉時，大多數同事都很樂意原諒一次無心之失。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd04.mp3",
+      "hint": "留意副詞位置，以及句中形容失誤的「無聲 h」形容詞。",
+      "phraseNote": "pardon an honest slip（原諒無心之過）",
+      "tip": "an honest 連音聽起來像 a-nonest，因為 honest 的 h 不發音。"
+    },
+    {
+      "id": "fd05",
+      "text": "Setting clear boundaries protects your personal welfare and prevents sudden burnout.",
+      "zh": "設下明確的界限能保護你的個人福祉，並避免突然的過度勞累。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd05.mp3",
+      "hint": "注意兩個由 and 連接的第三人稱單數動詞。",
+      "phraseNote": "set clear boundaries（設下明確界限）；personal welfare（個人福祉）",
+      "tip": "protects 與 prevents 的字尾 -s 要聽清楚，boundaries 為複數形式。"
+    },
+    {
+      "id": "fd06",
+      "text": "True allies stand by each other whenever a workplace crisis occurs.",
+      "zh": "無論何時發生職場危機，真正的盟友都會彼此力挺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd06.mp3",
+      "hint": "留意句中的動詞片語與連接詞 whenever，以及句尾動詞單數形。",
+      "phraseNote": "stand by each other（彼此力挺）；workplace crisis（職場危機）",
+      "tip": "allies 複數讀作 /ˈælaɪz/，別和單數 ally 混淆；occurs 結尾有 -s。"
+    },
+    {
+      "id": "fd07",
+      "text": "Never abuse your authority or look down on quiet beginners.",
+      "zh": "絕不要濫用職權，也不要看不起安靜的新手。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd07.mp3",
+      "hint": "這是一句祈使句，注意 or 連接的兩個原形動詞結構。",
+      "phraseNote": "abuse authority（濫用職權）；look down on（輕視）",
+      "tip": "look down on 三個字在口語中連讀很快，quiet 為雙音節，別拼成 quite。"
+    },
+    {
+      "id": "fd08",
+      "text": "Sincere praise after a grueling week can immediately boost team morale.",
+      "zh": "在精疲力竭的一週後，真誠的稱讚能立刻提振團隊士氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd08.mp3",
+      "hint": "留意形容這一週的現在分詞，以及句尾表達士氣的名詞。",
+      "phraseNote": "boost team morale（提振團隊士氣）",
+      "tip": "morale 重音在第二音節 /məˈræl/，與 moral（道德）發音與拼法都不同。"
+    },
+    {
+      "id": "fd09",
+      "text": "In contrast to rude critics, compassionate mentors listen with genuine sympathy.",
+      "zh": "與粗魯的批評者相反，富有同理心的導師會帶著真誠的體諒傾聽。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd09.mp3",
+      "hint": "注意句首的對比介系詞片語，以及主詞與受詞的複數形。",
+      "phraseNote": "in contrast to（與……形成對比）；genuine sympathy（真誠的體諒）",
+      "tip": "contrast to 中間的 t 常只發一次音，compassionate 注意雙 s 拼法。"
+    },
+    {
+      "id": "fd10",
+      "text": "Beware of teammates who take credit for every shared victory.",
+      "zh": "要當心那些把每一次共同勝利都歸功於自己的隊友。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd10.mp3",
+      "hint": "注意句首動詞片語與關係子句中的常用片語。",
+      "phraseNote": "beware of（小心、提防）；take credit for（把功勞歸於自己）",
+      "tip": "Beware of 連音成 be-wa-rov，credit 的 d 在美式口語中常輕彈音。"
+    },
+    {
+      "id": "fd11",
+      "text": "Staying polite under heavy pressure is a rare and admirable virtue.",
+      "zh": "在沉重壓力下保持禮貌是一種罕見且令人欽佩的美德。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd11.mp3",
+      "hint": "句首為動名詞片語當主詞，注意後接單數動詞 is。",
+      "phraseNote": "under heavy pressure（在沉重壓力下）；a rare virtue（罕見的美德）",
+      "tip": "rare and admirable 連音順暢，virtue 結尾的 -tue 讀作 /tʃuː/。"
+    },
+    {
+      "id": "fd12",
+      "text": "Repeating private secrets can quickly betray a faithful partner's trust.",
+      "zh": "轉述私密的話很快就會背叛忠實夥伴的信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd12.mp3",
+      "hint": "留意句尾的所有格形式，以及動詞 betray 的拼寫。",
+      "phraseNote": "betray someone's trust（背叛某人的信任）",
+      "tip": "partner's 的所有格 -'s 與 trust 的 t 相連，注意不要漏寫所有格符號。"
+    },
+    {
+      "id": "fd13",
+      "text": "Our captain spent an hour acquainting new volunteers with safety rules.",
+      "zh": "我們的隊長花了一小時讓新志工熟悉安全規則。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd13.mp3",
+      "hint": "注意 spend + 時間 + V-ing 的句型與介系詞 with。",
+      "phraseNote": "acquaint someone with（使某人熟悉……）",
+      "tip": "spent an hour 連音聽起來像 spen-ta-nour，因為 hour 的 h 不發音。"
+    },
+    {
+      "id": "fd14",
+      "text": "Both groups were agreeable to sharing equipment throughout the entire semester.",
+      "zh": "兩個團體都樂意在整個學期中共同使用器材。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd14.mp3",
+      "hint": "注意 be agreeable to 後面要接動名詞 V-ing。",
+      "phraseNote": "be agreeable to + V-ing（樂意接受……）",
+      "tip": "throughout 的 th 要咬舌，equipment 為不可數名詞，絕不加 -s。"
+    },
+    {
+      "id": "fd15",
+      "text": "Shouting in rage during a disagreement rarely solves any real problem.",
+      "zh": "在意見分歧時暴怒大吼，很少能解決任何真正的問題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd15.mp3",
+      "hint": "注意動名詞主詞配單數動詞 solves，以及頻率副詞 rarely。",
+      "phraseNote": "in rage（憤怒地）；solve a problem（解決問題）",
+      "tip": "Shouting in 連音流暢，留意 disagreement 的否定前綴 dis- 與名詞尾 -ment。"
+    },
+    {
+      "id": "fd16",
+      "text": "Healthy tolerance requires open dialogue rather than silence or selfish excuses.",
+      "zh": "健康的包容需要開放的對話，而不是沉默或自私的藉口。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd16.mp3",
+      "hint": "留意名詞 tolerance 與 selfish 搭配的複數名詞 excuses。",
+      "phraseNote": "healthy tolerance（健康的包容）；open dialogue（開放的對話）",
+      "tip": "requires 結尾的 -s 與 open 相連，excuses 讀作 /ɪkˈskjuːsɪz/。"
+    },
+    {
+      "id": "fd17",
+      "text": "Choosing a cautious and sympathetic partner prevents unnecessary workplace confusion.",
+      "zh": "選擇謹慎且體諒的搭檔能避免不必要的職場混亂。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd17.mp3",
+      "hint": "主詞為動名詞片語，動詞用單數形 prevents。",
+      "phraseNote": "workplace confusion（職場混亂）",
+      "tip": "cautious and 連音滑順，留意 unnecessary 的雙 n 與雙 s 拼法。"
+    },
+    {
+      "id": "fd18",
+      "text": "Several members were frustrated with unfair roles until the leader intervened.",
+      "zh": "好幾位成員原本對不公平的分工感到挫折，直到組長介入處理。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd18.mp3",
+      "hint": "注意過去式 be 動詞搭配過去分詞 frustrated，以及句尾過去式動詞。",
+      "phraseNote": "be frustrated with（對……感到挫折）",
+      "tip": "frustrated 與 intervened 的 -ed 尾音都要聽清楚，別漏掉過去式。"
+    },
+    {
+      "id": "fd19",
+      "text": "Small acts of private kindness often reveal a speaker's true capability.",
+      "zh": "私底下的小小善舉往往能顯露一位發言者真正的能力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L23/fd19.mp3",
+      "hint": "留意複數主詞配原形動詞 reveal，以及所有格 speaker's。",
+      "phraseNote": "acts of kindness（善舉）；true capability（真正的能力）",
+      "tip": "acts of 連讀時 t 常弱化，capability 重音在第三音節 -bil-。"
+    },
+    {
+      "id": "fd20",
+      "text": "When we remain faithful to mutual respect, ordinary teams achieve extraordinary results.",
+      "zh": "當我們始終忠於彼此尊重時，平凡的團隊也能締造非凡的成果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L23/fd20.mp3",
+      "hint": "留意句首 When 子句的片語，以及 ordinary 與 extraordinary 的對比。",
+      "phraseNote": "remain faithful to（始終忠於……）；mutual respect（彼此尊重）",
+      "tip": "extraordinary 在美式發音中常把 a-o 合併讀作 /ɪkˈstrɔːrdəneri/，拼寫時別漏掉 a。"
+    }
+  ]
+}

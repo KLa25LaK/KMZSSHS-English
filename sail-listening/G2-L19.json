@@ -1,0 +1,3095 @@
+{
+  "id": "G2-L19",
+  "num": 19,
+  "label": "第 19 回：法貝熱冬日彩蛋：失落工藝、拍賣傳奇與文化密碼",
+  "enTitle": "Faberge Winter Eggs: Craftsmanship, Auctions, and Cultural Legacy",
+  "relatedReading": "對應高二閱讀第 19 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "cathedral",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大教堂；主教座堂",
+      "colloc": "a historic cathedral（歷史悠久的大教堂）",
+      "ex": "Tourists gathered outside the grand cathedral to hear the Easter bells.",
+      "exZh": "遊客聚集在宏偉的大教堂外，聆聽復活節的鐘聲。",
+      "audioW": "sail-listening/audio/G2-L19/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "legendary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "傳奇的；著名的",
+      "colloc": "a legendary jeweler（傳奇珠寶匠）",
+      "ex": "The museum displayed a legendary necklace once worn by an empress.",
+      "exZh": "博物館展出一條曾由皇后配戴的傳奇項鍊。",
+      "audioW": "sail-listening/audio/G2-L19/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "rare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "稀有的；罕見的",
+      "colloc": "a rare artifact（稀有文物）",
+      "ex": "Collectors traveled across Europe hoping to see the rare imperial egg.",
+      "exZh": "收藏家跨越歐洲，希望能親眼目睹這顆稀有的皇室彩蛋。",
+      "audioW": "sail-listening/audio/G2-L19/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "exclusively",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "專門地；獨家地",
+      "colloc": "crafted exclusively for（專為……打造）",
+      "ex": "Those delicate silver boxes were crafted exclusively for the royal family.",
+      "exZh": "那些精緻的銀盒是專為皇室成員獨家打造的。",
+      "audioW": "sail-listening/audio/G2-L19/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "royal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "皇家的；王室的",
+      "colloc": "a royal commission（皇室委託）",
+      "ex": "Every spring, the royal court exchanged handmade gifts to celebrate Easter.",
+      "exZh": "每年春天，皇室宮廷都會交換手工禮物來慶祝復活節。",
+      "audioW": "sail-listening/audio/G2-L19/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "ceremony",
+      "type": "word",
+      "pos": "n.",
+      "zh": "典禮；儀式",
+      "colloc": "a formal ceremony（正式典禮）",
+      "ex": "Hundreds of guests attended the solemn ceremony inside the winter palace.",
+      "exZh": "數百名賓客出席了冬宮內舉行的莊嚴典禮。",
+      "audioW": "sail-listening/audio/G2-L19/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "choir",
+      "type": "word",
+      "pos": "n.",
+      "zh": "合唱團；詩班",
+      "colloc": "a church choir（教會詩班）",
+      "ex": "The choir sang softly as candles lit up the cold stone hall.",
+      "exZh": "當燭光照亮冰冷的石廳時，詩班輕柔地唱起聖歌。",
+      "audioW": "sail-listening/audio/G2-L19/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "chapel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "小教堂；禮拜堂",
+      "colloc": "a private chapel（私人禮拜堂）",
+      "ex": "The emperor prayed quietly in a small chapel before meeting foreign envoys.",
+      "exZh": "皇帝在接見外國使節前，先在小禮拜堂裡靜靜祈禱。",
+      "audioW": "sail-listening/audio/G2-L19/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "sibling",
+      "type": "word",
+      "pos": "n.",
+      "zh": "兄弟姊妹；手足",
+      "colloc": "a younger sibling（年幼的手足）",
+      "ex": "She shared her sketching supplies generously with her younger siblings.",
+      "exZh": "她慷慨地與年幼的兄弟姊妹分享自己的素描用具。",
+      "audioW": "sail-listening/audio/G2-L19/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "pale",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "蒼白的；淺淡的",
+      "colloc": "pale winter light（微弱的冬日陽光）",
+      "ex": "Pale blue stones gave the ornament the look of melting river ice.",
+      "exZh": "淺藍色的寶石讓這件飾品看起來宛如融化中的河冰。",
+      "audioW": "sail-listening/audio/G2-L19/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "scheme",
+      "type": "word",
+      "pos": "n.",
+      "zh": "配色方案；計畫",
+      "colloc": "a color scheme（配色方案）",
+      "ex": "The artist chose a cool silver color scheme to evoke northern winters.",
+      "exZh": "這位藝術家選用冷調的銀色配色方案，以喚起北方冬天的意象。",
+      "audioW": "sail-listening/audio/G2-L19/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "carve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "雕刻；雕琢",
+      "colloc": "carve into crystal（在水晶上雕刻）",
+      "ex": "Skilled artisans needed months to carve fine frost lines into rock crystal.",
+      "exZh": "熟練的工匠需要花上數個月，才能在天然水晶上雕出細緻的霜紋。",
+      "audioW": "sail-listening/audio/G2-L19/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "shell",
+      "type": "word",
+      "pos": "n.",
+      "zh": "外殼；貝殼",
+      "colloc": "a translucent shell（半透明的外殼）",
+      "ex": "A hinged golden shell opened smoothly to reveal a miniature flower basket.",
+      "exZh": "附有鉸鏈的金色外殼平順開啟，露出裡面微型的花籃。",
+      "audioW": "sail-listening/audio/G2-L19/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "crystal",
+      "type": "word",
+      "pos": "n.",
+      "zh": "水晶；晶體",
+      "colloc": "clear rock crystal（澄澈的天然水晶）",
+      "ex": "Sunlight passed through the thin crystal walls and sparkled across the table.",
+      "exZh": "陽光穿透薄薄的水晶壁，在桌面上閃耀出光芒。",
+      "audioW": "sail-listening/audio/G2-L19/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "mimic",
+      "type": "word",
+      "pos": "v.",
+      "zh": "模仿；酷似",
+      "colloc": "mimic frost patterns（模仿霜花圖樣）",
+      "ex": "Tiny rose-cut diamonds were arranged to mimic frost forming on glass.",
+      "exZh": "微小的玫瑰切割鑽石經過排列，模仿玻璃上凝結的霜花。",
+      "audioW": "sail-listening/audio/G2-L19/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "fragile",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "易碎的；脆弱的",
+      "colloc": "a fragile masterpiece（易碎的傑作）",
+      "ex": "Curators wore white cotton gloves when moving the fragile crystal egg.",
+      "exZh": "策展人員搬運這顆易碎的水晶彩蛋時，都戴上了白色棉質手套。",
+      "audioW": "sail-listening/audio/G2-L19/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "blossom",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "花朵；開花",
+      "colloc": "spring blossoms（春天的花朵）",
+      "ex": "Delicate white blossoms inside the egg promised that warm weather would return.",
+      "exZh": "彩蛋裡精緻的白色花朵，預示著溫暖的天氣終將回歸。",
+      "audioW": "sail-listening/audio/G2-L19/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "symbolize",
+      "type": "word",
+      "pos": "v.",
+      "zh": "象徵；代表",
+      "colloc": "symbolize renewal（象徵重生）",
+      "ex": "In many European cultures, decorated eggs symbolize hope and new life.",
+      "exZh": "在許多歐洲文化中，裝飾彩蛋象徵著希望與新生命。",
+      "audioW": "sail-listening/audio/G2-L19/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "domain",
+      "type": "word",
+      "pos": "n.",
+      "zh": "領域；範疇",
+      "colloc": "a male-dominated domain（男性主導的領域）",
+      "ex": "In the early twentieth century, fine jewelry design remained a male domain.",
+      "exZh": "在二十世紀初期，高級珠寶設計仍是男性主導的領域。",
+      "audioW": "sail-listening/audio/G2-L19/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "sketch",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "素描；草圖；勾勒",
+      "colloc": "a detailed sketch（詳盡的草圖）",
+      "ex": "The young designer sketched frost shapes on her bedroom window each morning.",
+      "exZh": "這位年輕設計師每天早上都會勾勒臥室窗戶上的霜花形狀。",
+      "audioW": "sail-listening/audio/G2-L19/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "zh": "圖樣；花紋；模式",
+      "colloc": "an intricate pattern（繁複的花紋）",
+      "ex": "No two snowflakes share the exact same geometric pattern under a microscope.",
+      "exZh": "在顯微鏡下，沒有兩片雪花擁有完全相同的幾何圖樣。",
+      "audioW": "sail-listening/audio/G2-L19/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "watercolor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "水彩畫；水彩顏料",
+      "colloc": "a watercolor study（水彩習作）",
+      "ex": "Before cutting any stone, she painted a full-size watercolor of the egg.",
+      "exZh": "在切割任何寶石之前，她先畫了一幅與彩蛋等比例的水彩畫。",
+      "audioW": "sail-listening/audio/G2-L19/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "prominent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "著名的；突出的",
+      "colloc": "a prominent designer（傑出的設計師）",
+      "ex": "She eventually became one of the most prominent women in the workshop.",
+      "exZh": "她最終成為這間工坊裡最傑出的女性設計師之一。",
+      "audioW": "sail-listening/audio/G2-L19/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "bitter",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "殘酷的；痛苦的",
+      "colloc": "bitter cold（刺骨寒風）",
+      "ex": "Workers endured bitter winters while the empire drifted toward political unrest.",
+      "exZh": "在帝國逐漸走向政治動盪之際，工人們忍受著刺骨的寒冬。",
+      "audioW": "sail-listening/audio/G2-L19/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "irony",
+      "type": "word",
+      "pos": "n.",
+      "zh": "諷刺；反語",
+      "colloc": "historical irony（歷史的諷刺）",
+      "ex": "Historians often remark on the irony of celebrating luxury right before collapse.",
+      "exZh": "歷史學家常提及在崩潰前夕慶祝奢華的歷史諷刺。",
+      "audioW": "sail-listening/audio/G2-L19/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "considerate",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "體貼的；周到的",
+      "colloc": "a considerate gesture（體貼的舉動）",
+      "ex": "A considerate gift reflects the receiver's memories rather than just its price.",
+      "exZh": "一份體貼的禮物反映的是收禮者的回憶，而不只是它的價格。",
+      "audioW": "sail-listening/audio/G2-L19/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "accelerate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "加速；加快",
+      "colloc": "accelerate the decline（加速衰退）",
+      "ex": "Years of wartime shortages accelerated the collapse of the old dynasty.",
+      "exZh": "多年的戰時物資短缺加速了舊王朝的瓦解。",
+      "audioW": "sail-listening/audio/G2-L19/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "decline",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "衰退；下降；拒絕",
+      "colloc": "a rapid decline（迅速衰退）",
+      "ex": "Traditional hand-carving workshops suffered a steep decline after the revolution.",
+      "exZh": "革命過後，傳統手工雕刻工坊歷經了急劇的衰退。",
+      "audioW": "sail-listening/audio/G2-L19/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "tomb",
+      "type": "word",
+      "pos": "n.",
+      "zh": "墳墓；陵墓",
+      "colloc": "an ancient tomb（古老陵墓）",
+      "ex": "The quiet gallery felt almost like a tomb housing echoes of empire.",
+      "exZh": "安靜的展廳幾乎像一座陵墓，收藏著昔日帝國的餘韻。",
+      "audioW": "sail-listening/audio/G2-L19/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "ornament",
+      "type": "word",
+      "pos": "n.",
+      "zh": "裝飾品；擺飾",
+      "colloc": "a prized ornament（珍貴飾品）",
+      "ex": "What began as an Easter ornament eventually became a global cultural icon.",
+      "exZh": "原本作為復活節飾品的作品，最終成了舉世聞名的文化象徵。",
+      "audioW": "sail-listening/audio/G2-L19/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "auction",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "拍賣；拍賣會",
+      "colloc": "an international auction（國際拍賣會）",
+      "ex": "Bidders crowded the London auction room when the imperial egg went on sale.",
+      "exZh": "當這顆皇室彩蛋開拍時，競標者擠滿了倫敦的拍賣廳。",
+      "audioW": "sail-listening/audio/G2-L19/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "fetch",
+      "type": "word",
+      "pos": "v.",
+      "zh": "賣得（高價）；取來",
+      "colloc": "fetch millions at auction（在拍賣會賣得數百萬）",
+      "ex": "Experts predicted the crystal masterpiece would fetch a staggering sum.",
+      "exZh": "專家預測這件水晶傑作將會在拍賣會上賣得驚人高價。",
+      "audioW": "sail-listening/audio/G2-L19/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "bid",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "出價；競標",
+      "colloc": "place a winning bid（下達得標出價）",
+      "ex": "Two anonymous phone buyers traded rapid bids for nearly ten minutes.",
+      "exZh": "兩位匿名的電話買家激烈輪番出價了將近十分鐘。",
+      "audioW": "sail-listening/audio/G2-L19/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "gaze",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "凝視；注視",
+      "colloc": "gaze in wonder（驚嘆地凝視）",
+      "ex": "Visitors paused behind the glass case to gaze at the tiny blossoms.",
+      "exZh": "參觀者在玻璃展示櫃前駐足，凝視著裡面微小的花朵。",
+      "audioW": "sail-listening/audio/G2-L19/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "mechanical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "機械的；機械式的",
+      "colloc": "a mechanical surprise（機械驚喜機關）",
+      "ex": "Some imperial eggs concealed tiny mechanical birds that could flap their wings.",
+      "exZh": "部分皇室彩蛋裡暗藏著會拍動翅膀的微型機械小鳥。",
+      "audioW": "sail-listening/audio/G2-L19/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "stand apart from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……截然不同；脫穎而出",
+      "colloc": "stand apart from ordinary pieces（與一般作品截然不同）",
+      "ex": "Its icy transparency made the Winter Egg stand apart from gilded rivals.",
+      "exZh": "冰晶般的透明質感讓冬日彩蛋在眾多鍍金作品中脫穎而出。",
+      "audioW": "sail-listening/audio/G2-L19/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "in one's spare time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在某人空閒的時候",
+      "colloc": "paint in her spare time（在空閒時間作畫）",
+      "ex": "She studied botanical watercolors in her spare time to refine her craft.",
+      "exZh": "她在空閒時間鑽研植物水彩畫，藉此精進自己的技藝。",
+      "audioW": "sail-listening/audio/G2-L19/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "a bitter irony",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "莫大的諷刺；殘酷的諷刺",
+      "colloc": "prove a bitter irony（成為莫大的諷刺）",
+      "ex": "It was a bitter irony that the workshop closed soon after its finest triumph.",
+      "exZh": "工坊在最輝煌的成就後不久便被迫關閉，真是莫大的諷刺。",
+      "audioW": "sail-listening/audio/G2-L19/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "set a record",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "創下紀錄",
+      "colloc": "set a world auction record（創下世界拍賣紀錄）",
+      "ex": "The final hammer price set a new record for Russian decorative art.",
+      "exZh": "最終落槌價為俄羅斯裝飾藝術創下了新的拍賣紀錄。",
+      "audioW": "sail-listening/audio/G2-L19/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "strip away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "剝離；去除",
+      "colloc": "strip away the surface（剝離表象）",
+      "ex": "If you strip away the diamonds, the true genius lies in the design.",
+      "exZh": "如果剝離鑽石的光環，真正的巧思其實藏在設計本身。",
+      "audioW": "sail-listening/audio/G2-L19/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "gaze at",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "凝視；注視",
+      "colloc": "gaze at the frost（凝視霜花）",
+      "ex": "Children pressed closer to the window to gaze at the silver frost.",
+      "exZh": "孩子們湊近窗邊，凝視著窗上銀白色的霜花。",
+      "audioW": "sail-listening/audio/G2-L19/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "be set with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "鑲嵌著；飾有",
+      "colloc": "be set with tiny diamonds（鑲嵌著細小鑽石）",
+      "ex": "The delicate platinum frame was set with more than three thousand tiny stones.",
+      "exZh": "精緻的鉑金框架上鑲嵌了超過三千顆細小的寶石。",
+      "audioW": "sail-listening/audio/G2-L19/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "hand down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "代代相傳；流傳下來",
+      "colloc": "hand down craftsmanship（傳承工藝）",
+      "ex": "Master jewelers worried their engraving techniques would not be handed down.",
+      "exZh": "珠寶大師們擔心他們的雕刻技法無法代代流傳下去。",
+      "audioW": "sail-listening/audio/G2-L19/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "pay tribute to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "向……致敬",
+      "colloc": "pay tribute to winter beauty（向冬日之美致敬）",
+      "ex": "The frosted surface pays tribute to the quiet elegance of Russian winters.",
+      "exZh": "霧面霜紋的表面向俄羅斯冬日靜謐的優雅致敬。",
+      "audioW": "sail-listening/audio/G2-L19/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "fetch a high price",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "賣得高價",
+      "colloc": "fetch a high price at auction（在拍賣會上賣得高價）",
+      "ex": "Rare historical jewelry with verified documents always fetches a high price.",
+      "exZh": "附有確鑿證明的稀有歷史珠寶總能賣得高價。",
+      "audioW": "sail-listening/audio/G2-L19/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "go under the hammer",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "被公開拍賣；落槌成交",
+      "colloc": "go under the hammer in Geneva（在日內瓦公開拍賣）",
+      "ex": "Several lost pieces from the imperial estate went under the hammer last fall.",
+      "exZh": "去年秋天，好幾件曾散佚的皇室遺產作品被公開拍賣。",
+      "audioW": "sail-listening/audio/G2-L19/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "out of reach",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "遙不可及；難以企及",
+      "colloc": "stay out of reach for museums（讓博物館難以企及）",
+      "ex": "Soaring auction prices often put royal treasures out of reach for public museums.",
+      "exZh": "飆升的拍賣價格常讓公立博物館對皇室珍寶望塵莫及。",
+      "audioW": "sail-listening/audio/G2-L19/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "stand the test of time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "經得起時間的考驗",
+      "colloc": "stand the test of time（經得起時間考驗）",
+      "ex": "True craftsmanship stands the test of time long after political empires fade.",
+      "exZh": "在政治帝國消逝許久之後，真正的工藝依然經得起時間的考驗。",
+      "audioW": "sail-listening/audio/G2-L19/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "come to light",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "重見天日；曝光",
+      "colloc": "come to light after decades（數十年後重見天日）",
+      "ex": "An archive receipt finally came to light in a London basement in 1994.",
+      "exZh": "一張檔案收據終於在一九九四年於倫敦一間地下室重見天日。",
+      "audioW": "sail-listening/audio/G2-L19/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "shed light on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "闡明；使……更清楚",
+      "colloc": "shed light on a forgotten artist（讓被遺忘的藝術家重獲關注）",
+      "ex": "Newly translated diaries shed light on how female artists shaped the studio.",
+      "exZh": "新翻譯的日記闡明了女性藝術家如何形塑這間工坊。",
+      "audioW": "sail-listening/audio/G2-L19/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L19/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "The legendary Winter Egg was crafted exclusively for the royal family using crystal.",
+      "zh": "這顆傳奇的冬日彩蛋是運用水晶專為皇室家族獨家打造的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c01.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "legendary"
+        },
+        " Winter Egg was ",
+        {
+          "blank": "crafted"
+        },
+        " ",
+        {
+          "blank": "exclusively"
+        },
+        " for the ",
+        {
+          "blank": "royal"
+        },
+        " family using ",
+        {
+          "blank": "crystal"
+        },
+        "."
+      ],
+      "choices": [
+        "loyal",
+        "royal",
+        "carved",
+        "excessively",
+        "exclusively",
+        "legendary",
+        "crystal",
+        "legacy",
+        "crafted"
+      ],
+      "phraseNote": "exclusively for（專為……）搭配 royal family，點出皇室委託的獨特性。",
+      "tip": "注意 exclusively 的重音在第二音節，別和 excessively 混淆，也留意 royal 與 loyal 的字首子音差異。"
+    },
+    {
+      "id": "c02",
+      "text": "Before the Easter ceremony began, the cathedral choir sang softly inside the chapel.",
+      "zh": "在復活節典禮開始前，大教堂詩班在小禮拜堂內輕柔吟唱。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c02.mp3",
+      "tokens": [
+        "Before the Easter ",
+        {
+          "blank": "ceremony"
+        },
+        " began, the ",
+        {
+          "blank": "cathedral"
+        },
+        " ",
+        {
+          "blank": "choir"
+        },
+        " sang ",
+        {
+          "blank": "softly"
+        },
+        " inside the ",
+        {
+          "blank": "chapel"
+        },
+        "."
+      ],
+      "choices": [
+        "chapter",
+        "softly",
+        "castle",
+        "core",
+        "chapel",
+        "ceremony",
+        "cemetery",
+        "cathedral",
+        "choir"
+      ],
+      "phraseNote": "ceremony（典禮）與 cathedral choir（大教堂詩班）營造出莊嚴的宗教場景。",
+      "tip": "choir 的發音近似 /kwaɪər/，切勿與 core 混淆；留意 ceremony 與 cemetery 的字中音節差異。"
+    },
+    {
+      "id": "c03",
+      "text": "Master artisans spent months trying to carve delicate frost into the fragile shell.",
+      "zh": "資深工匠花了數個月，試圖在易碎的外殼上雕刻出細緻的霜紋。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c03.mp3",
+      "tokens": [
+        "Master ",
+        {
+          "blank": "artisans"
+        },
+        " spent months trying to ",
+        {
+          "blank": "carve"
+        },
+        " ",
+        {
+          "blank": "delicate"
+        },
+        " frost into the ",
+        {
+          "blank": "fragile"
+        },
+        " ",
+        {
+          "blank": "shell"
+        },
+        "."
+      ],
+      "choices": [
+        "carve",
+        "artisans",
+        "curve",
+        "dedicate",
+        "delicate",
+        "artists",
+        "fragile",
+        "shell",
+        "shelf"
+      ],
+      "phraseNote": "carve ... into ...（將……雕刻進……）是描寫玉石與水晶工藝的常見搭配。",
+      "tip": "留意 carve（/kɑːrv/）與 curve（/kɜːrv/）的母音區別，以及 shell 結尾清晰L音與 shelf 的 f 尾音。"
+    },
+    {
+      "id": "c04",
+      "text": "Hundreds of tiny diamonds were arranged to mimic pale frost melting under light.",
+      "zh": "數百顆細小鑽石經過排列，模仿淺淡霜花在光線下融化的模樣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c04.mp3",
+      "tokens": [
+        "Hundreds of ",
+        {
+          "blank": "tiny"
+        },
+        " diamonds were ",
+        {
+          "blank": "arranged"
+        },
+        " to ",
+        {
+          "blank": "mimic"
+        },
+        " ",
+        {
+          "blank": "pale"
+        },
+        " frost ",
+        {
+          "blank": "melting"
+        },
+        " under light."
+      ],
+      "choices": [
+        "mimic",
+        "shiny",
+        "melting",
+        "tiny",
+        "managed",
+        "pale",
+        "mirror",
+        "pail",
+        "arranged"
+      ],
+      "phraseNote": "be arranged to mimic（經排列以模仿）精準描述彩蛋表面的擬真工藝。",
+      "tip": "arranged 的過去分詞結尾 /dʒd/ 常弱化，mimic 兩個音節都很短促，別誤聽成 mirror。"
+    },
+    {
+      "id": "c05",
+      "text": "Inside the transparent egg, delicate white blossoms symbolize spring returning after bitter cold.",
+      "zh": "在透明彩蛋裡，精緻的白色花朵象徵嚴寒過後春天的回歸。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c05.mp3",
+      "tokens": [
+        "Inside the ",
+        {
+          "blank": "transparent"
+        },
+        " egg, delicate white ",
+        {
+          "blank": "blossoms"
+        },
+        " ",
+        {
+          "blank": "symbolize"
+        },
+        " spring ",
+        {
+          "blank": "returning"
+        },
+        " after ",
+        {
+          "blank": "bitter"
+        },
+        " cold."
+      ],
+      "choices": [
+        "transport",
+        "bottoms",
+        "transparent",
+        "better",
+        "bitter",
+        "symbolize",
+        "summarize",
+        "returning",
+        "blossoms"
+      ],
+      "phraseNote": "symbolize（象徵）是藝術賞析高頻動詞，常用於解讀作品的文化寓意。",
+      "tip": "留意 blossoms 的字尾 -s 複數音，以及 symbolize 與 summarize 中間音節的差異。"
+    },
+    {
+      "id": "c06",
+      "text": "In a male-dominated domain, a young female designer earned a prominent workshop role.",
+      "zh": "在男性主導的領域裡，一位年輕女性設計師贏得了工坊中的重要角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c06.mp3",
+      "tokens": [
+        "In a male-dominated ",
+        {
+          "blank": "domain"
+        },
+        ", a young ",
+        {
+          "blank": "female"
+        },
+        " ",
+        {
+          "blank": "designer"
+        },
+        " earned a ",
+        {
+          "blank": "prominent"
+        },
+        " workshop ",
+        {
+          "blank": "role"
+        },
+        "."
+      ],
+      "choices": [
+        "female",
+        "role",
+        "permanent",
+        "familiar",
+        "remain",
+        "domain",
+        "design",
+        "designer",
+        "prominent"
+      ],
+      "phraseNote": "a male-dominated domain（男性主導的領域）與 prominent role（舉足輕重的角色）形成鮮明張力。",
+      "tip": "仔細分辨 prominent（著名的、突出的）與 permanent（永久的）在第二音節的發音差別。"
+    },
+    {
+      "id": "c07",
+      "text": "In her spare time, she painted watercolor studies and sketched intricate frost patterns.",
+      "zh": "在她的空閒時間，她繪製水彩習作並勾勒出繁複的霜花圖樣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c07.mp3",
+      "tokens": [
+        "In her ",
+        {
+          "blank": "spare"
+        },
+        " time, she ",
+        {
+          "blank": "painted"
+        },
+        " ",
+        {
+          "blank": "watercolor"
+        },
+        " studies and ",
+        {
+          "blank": "sketched"
+        },
+        " intricate frost ",
+        {
+          "blank": "patterns"
+        },
+        "."
+      ],
+      "choices": [
+        "printed",
+        "watercolor",
+        "spare",
+        "waterfall",
+        "painted",
+        "scratched",
+        "sketched",
+        "share",
+        "patterns"
+      ],
+      "phraseNote": "in her spare time（在空閒時間）接續兩個藝術動作 painted 與 sketched。",
+      "tip": "留意 sketched 的 -ed 唸 /t/ 與 patterns 的複數尾音，別將 watercolor 誤聽成 waterfall。"
+    },
+    {
+      "id": "c08",
+      "text": "She shared her artistic color scheme generously with her younger siblings at home.",
+      "zh": "她在家裡慷慨地與年幼的兄弟姊妹分享自己的藝術配色方案。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c08.mp3",
+      "tokens": [
+        "She shared her ",
+        {
+          "blank": "artistic"
+        },
+        " color ",
+        {
+          "blank": "scheme"
+        },
+        " ",
+        {
+          "blank": "generously"
+        },
+        " with her ",
+        {
+          "blank": "younger"
+        },
+        " ",
+        {
+          "blank": "siblings"
+        },
+        " at home."
+      ],
+      "choices": [
+        "singers",
+        "younger",
+        "scheme",
+        "artistic",
+        "generally",
+        "scene",
+        "arctic",
+        "generously",
+        "siblings"
+      ],
+      "phraseNote": "color scheme（配色方案）在設計與藝術語境中極常見，這裡並非「陰謀」。",
+      "tip": "scheme 開頭的 sch 唸 /sk/，與 scene（/siːn/）不同；留意 generously 與 generally 的差別。"
+    },
+    {
+      "id": "c09",
+      "text": "It proved a bitter irony that wartime shortages would soon accelerate imperial decline.",
+      "zh": "戰時物資短缺很快加速了帝國衰退，這成為一場莫大的諷刺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c09.mp3",
+      "tokens": [
+        "It proved a ",
+        {
+          "blank": "bitter"
+        },
+        " ",
+        {
+          "blank": "irony"
+        },
+        " that wartime ",
+        {
+          "blank": "shortages"
+        },
+        " would soon ",
+        {
+          "blank": "accelerate"
+        },
+        " imperial ",
+        {
+          "blank": "decline"
+        },
+        "."
+      ],
+      "choices": [
+        "irony",
+        "bitter",
+        "shortages",
+        "storages",
+        "decline",
+        "declare",
+        "accelerate",
+        "butter",
+        "ivory"
+      ],
+      "phraseNote": "a bitter irony（殘酷的諷刺）與 accelerate the decline（加速衰退）為高二常見抽象搭配。",
+      "tip": "irony 唸 /ˈaɪrəni/，切勿與 ivory 混淆；注意 shortages（短缺）與 storages（儲藏）的字首差。"
+    },
+    {
+      "id": "c10",
+      "text": "Although a considerate Easter gift, the fragile ornament could not halt historical change.",
+      "zh": "雖然是份體貼的復活節禮物，這件易碎飾品仍無法阻擋歷史巨變。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c10.mp3",
+      "tokens": [
+        "Although a ",
+        {
+          "blank": "considerate"
+        },
+        " Easter gift, the ",
+        {
+          "blank": "fragile"
+        },
+        " ",
+        {
+          "blank": "ornament"
+        },
+        " could not ",
+        {
+          "blank": "halt"
+        },
+        " ",
+        {
+          "blank": "historical"
+        },
+        " change."
+      ],
+      "choices": [
+        "fragile",
+        "halt",
+        "fertile",
+        "considerate",
+        "historical",
+        "considerable",
+        "argument",
+        "ornament",
+        "hold"
+      ],
+      "phraseNote": "Although 引導的省略讓步子句，點出個人善意與時代洪流的對比。",
+      "tip": "務必區分 considerate（體貼的）與 considerable（相當大的），兩者字尾發音截然不同。"
+    },
+    {
+      "id": "c11",
+      "text": "For decades, the missing treasure seemed sealed inside a silent historical tomb.",
+      "zh": "數十年來，這件失落的珍寶彷彿被封存在一座寂靜的歷史陵墓裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c11.mp3",
+      "tokens": [
+        "For ",
+        {
+          "blank": "decades"
+        },
+        ", the ",
+        {
+          "blank": "missing"
+        },
+        " treasure seemed ",
+        {
+          "blank": "sealed"
+        },
+        " inside a ",
+        {
+          "blank": "silent"
+        },
+        " historical ",
+        {
+          "blank": "tomb"
+        },
+        "."
+      ],
+      "choices": [
+        "declines",
+        "tomb",
+        "silent",
+        "decades",
+        "tone",
+        "settled",
+        "mixing",
+        "missing",
+        "sealed"
+      ],
+      "phraseNote": "be sealed inside（被封存於……之中）搭配 silent tomb 營造出神秘失落感。",
+      "tip": "tomb 的字尾 b 不發音，唸 /tuːm/；留意 sealed 的過去分詞 -d 尾音。"
+    },
+    {
+      "id": "c12",
+      "text": "When the lost egg went under the hammer, eager collectors crowded the auction.",
+      "zh": "當失落的彩蛋被公開拍賣時，熱切的收藏家擠滿了拍賣會場。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c12.mp3",
+      "tokens": [
+        "When the lost egg went under the ",
+        {
+          "blank": "hammer"
+        },
+        ", ",
+        {
+          "blank": "eager"
+        },
+        " ",
+        {
+          "blank": "collectors"
+        },
+        " ",
+        {
+          "blank": "crowded"
+        },
+        " the ",
+        {
+          "blank": "auction"
+        },
+        "."
+      ],
+      "choices": [
+        "eager",
+        "hammer",
+        "earlier",
+        "action",
+        "manner",
+        "collectors",
+        "crowded",
+        "auction",
+        "collections"
+      ],
+      "phraseNote": "go under the hammer（被公開拍賣）是拍賣會新聞的高頻慣用語。",
+      "tip": "注意 auction（/ˈɔːkʃən/）與 action（/ˈækʃən/）的母音差異，以及 collectors 與 collections 的字尾。"
+    },
+    {
+      "id": "c13",
+      "text": "Competing phone buyers placed rapid bids, helping the rare piece set a record.",
+      "zh": "競爭激烈的電話買家迅速輪番出價，讓這件稀有作品創下了紀錄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Competing"
+        },
+        " phone buyers placed ",
+        {
+          "blank": "rapid"
+        },
+        " ",
+        {
+          "blank": "bids"
+        },
+        ", helping the ",
+        {
+          "blank": "rare"
+        },
+        " piece set a ",
+        {
+          "blank": "record"
+        },
+        "."
+      ],
+      "choices": [
+        "Competing",
+        "bits",
+        "rigid",
+        "record",
+        "rare",
+        "bids",
+        "rapid",
+        "real",
+        "Completing"
+      ],
+      "phraseNote": "place bids（出價）與 set a record（創下紀錄）完整呈現拍賣高潮。",
+      "tip": "留意 bids 的有聲子音 /dz/ 與 bits（/ts/）的差別，以及 record 作名詞時重音在第一音節。"
+    },
+    {
+      "id": "c14",
+      "text": "Experts were amazed that one small crystal ornament could fetch such high prices.",
+      "zh": "專家驚嘆一件小小的水晶飾品竟能賣得如此驚人的高價。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c14.mp3",
+      "tokens": [
+        {
+          "blank": "Experts"
+        },
+        " were ",
+        {
+          "blank": "amazed"
+        },
+        " that one small ",
+        {
+          "blank": "crystal"
+        },
+        " ",
+        {
+          "blank": "ornament"
+        },
+        " could ",
+        {
+          "blank": "fetch"
+        },
+        " such high prices."
+      ],
+      "choices": [
+        "coastal",
+        "crystal",
+        "Expects",
+        "amused",
+        "amazed",
+        "Experts",
+        "fetch",
+        "fresh",
+        "ornament"
+      ],
+      "phraseNote": "fetch + 金額（賣得某個價格）是拍賣與藝術市場的精準用法。",
+      "tip": "amazed（驚訝的）與 amused（覺得好笑的）只差一個母音；留意 fetch 結尾的 /tʃ/ 音。"
+    },
+    {
+      "id": "c15",
+      "text": "Museum visitors paused to gaze at the tiny mechanical surprise hidden inside crystal.",
+      "zh": "博物館參觀者駐足凝視藏在水晶裡面的微型機械驚喜機關。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c15.mp3",
+      "tokens": [
+        "Museum ",
+        {
+          "blank": "visitors"
+        },
+        " ",
+        {
+          "blank": "paused"
+        },
+        " to ",
+        {
+          "blank": "gaze"
+        },
+        " at the tiny ",
+        {
+          "blank": "mechanical"
+        },
+        " surprise ",
+        {
+          "blank": "hidden"
+        },
+        " inside crystal."
+      ],
+      "choices": [
+        "visions",
+        "grace",
+        "hidden",
+        "passed",
+        "medical",
+        "paused",
+        "gaze",
+        "mechanical",
+        "visitors"
+      ],
+      "phraseNote": "gaze at（凝視）搭配 mechanical surprise（機械驚喜）描繪觀展時的驚嘆。",
+      "tip": "仔細分辨 mechanical（機械的）與 medical（醫療的），以及 paused 與 passed 的母音差異。"
+    },
+    {
+      "id": "c16",
+      "text": "Its icy clarity made the Winter Egg stand apart from heavier golden pieces.",
+      "zh": "它如冰般的澄澈感，讓冬日彩蛋在較厚重的黃金作品中脫穎而出。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c16.mp3",
+      "tokens": [
+        "Its icy ",
+        {
+          "blank": "clarity"
+        },
+        " made the ",
+        {
+          "blank": "Winter"
+        },
+        " Egg ",
+        {
+          "blank": "stand"
+        },
+        " ",
+        {
+          "blank": "apart"
+        },
+        " from ",
+        {
+          "blank": "heavier"
+        },
+        " golden pieces."
+      ],
+      "choices": [
+        "a part",
+        "apart",
+        "Winter",
+        "stay",
+        "charity",
+        "stand",
+        "Wonder",
+        "clarity",
+        "heavier"
+      ],
+      "phraseNote": "stand apart from（與……截然不同／脫穎而出）用來突顯作品獨特美學。",
+      "tip": "clarity（澄澈度）與 charity（慈善）發音相近，聽句子語境即可鎖定；注意 stand apart 的連音。"
+    },
+    {
+      "id": "c17",
+      "text": "The platinum frame was set with thousands of tiny stones mimicking winter frost.",
+      "zh": "這座鉑金框架鑲嵌著數千顆細小寶石，模仿冬日霜花的模樣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c17.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "platinum"
+        },
+        " ",
+        {
+          "blank": "frame"
+        },
+        " was ",
+        {
+          "blank": "set"
+        },
+        " with ",
+        {
+          "blank": "thousands"
+        },
+        " of tiny stones ",
+        {
+          "blank": "mimicking"
+        },
+        " winter frost."
+      ],
+      "choices": [
+        "set",
+        "thousands",
+        "sent",
+        "platform",
+        "platinum",
+        "mimicking",
+        "frame",
+        "flame",
+        "thousand"
+      ],
+      "phraseNote": "be set with（鑲嵌著）是珠寶描述核心片語，後接寶石名稱。",
+      "tip": "留意 frame（/f/）與 flame（/fl/）的細微差別，以及 thousands 後接 of 的複數尾音。"
+    },
+    {
+      "id": "c18",
+      "text": "If you strip away the diamonds, true genius still shines through every sketch.",
+      "zh": "如果你剝離鑽石的光環，真正的巧思依然透現在每一張草圖之中。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c18.mp3",
+      "tokens": [
+        "If you ",
+        {
+          "blank": "strip"
+        },
+        " ",
+        {
+          "blank": "away"
+        },
+        " the ",
+        {
+          "blank": "diamonds"
+        },
+        ", true ",
+        {
+          "blank": "genius"
+        },
+        " still shines through every ",
+        {
+          "blank": "sketch"
+        },
+        "."
+      ],
+      "choices": [
+        "strip",
+        "away",
+        "demands",
+        "always",
+        "diamonds",
+        "sketch",
+        "genius",
+        "stretch",
+        "slip"
+      ],
+      "phraseNote": "strip away（剝離、去除表象）常用於引出事物的核心價值。",
+      "tip": "strip away 連讀時 p 與 a 會自然相連；注意 diamonds 與 demands 的重音位置不同。"
+    },
+    {
+      "id": "c19",
+      "text": "Recently discovered receipts finally came to light and shed light on forgotten artisans.",
+      "zh": "近期發現的收據終於重見天日，並讓被遺忘的工匠故事更加明朗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/c19.mp3",
+      "tokens": [
+        "Recently ",
+        {
+          "blank": "discovered"
+        },
+        " ",
+        {
+          "blank": "receipts"
+        },
+        " finally ",
+        {
+          "blank": "came"
+        },
+        " to light and ",
+        {
+          "blank": "shed"
+        },
+        " light on forgotten ",
+        {
+          "blank": "artisans"
+        },
+        "."
+      ],
+      "choices": [
+        "discovered",
+        "became",
+        "recipes",
+        "came",
+        "described",
+        "shed",
+        "shared",
+        "artisans",
+        "receipts"
+      ],
+      "phraseNote": "come to light（重見天日）與 shed light on（闡明）並列，強化歷史考據語氣。",
+      "tip": "receipts 的 p 不發音，唸 /rɪˈsiːts/，切勿與 recipes（食譜）混淆。"
+    },
+    {
+      "id": "c20",
+      "text": "Soaring prices put treasures out of reach, yet real craftsmanship stands time's test.",
+      "zh": "飆升的價格讓珍寶遙不可及，但真正的工藝依然經得起時間考驗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Soaring"
+        },
+        " prices put ",
+        {
+          "blank": "treasures"
+        },
+        " out of ",
+        {
+          "blank": "reach"
+        },
+        ", yet real ",
+        {
+          "blank": "craftsmanship"
+        },
+        " ",
+        {
+          "blank": "stands"
+        },
+        " time's test."
+      ],
+      "choices": [
+        "Scoring",
+        "craftsmanship",
+        "Soaring",
+        "reach",
+        "stands",
+        "treasures",
+        "rich",
+        "measures",
+        "championship"
+      ],
+      "phraseNote": "out of reach（遙不可及）呼應拍賣天價，後句以 yet 轉折強調工藝永恆。",
+      "tip": "留意 reach 長母音 /iː/ 與 rich 短母音 /ɪ/ 的區別，以及 soaring 與 scoring 的差別。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "exclusively / royal",
+      "sentence": "Unlike mass-produced souvenirs, each imperial egg was commissioned exclusively for a single member of the royal family, with its hidden surprise kept secret even from the emperor.",
+      "sentenceZh": "不同於大量生產的紀念品，每顆皇室彩蛋都是專為某一位皇室成員獨家訂製，就連皇帝本人也對裡頭隱藏的驚喜一無所知。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m01.mp3",
+      "prompt": "說話者強調「連皇帝都不知道驚喜內容」，最想突顯什麼特點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "工坊對皇室刻意隱瞞製作成本，避免遭到審查"
+        },
+        {
+          "key": "B",
+          "text": "每件作品都高度客製化且保有真正的驚喜感"
+        },
+        {
+          "key": "C",
+          "text": "皇帝對彩蛋的藝術設計其實缺乏個人興趣"
+        },
+        {
+          "key": "D",
+          "text": "這類彩蛋原本也計畫在一般市集公開販售"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Unlike 對比大量商品，exclusively 與 even from the emperor 共同凸顯其獨一無二與高度保密的驚喜設計。",
+      "phraseNote": "keep ... secret from（對……保密）；commissioned exclusively for（專為……委託製作）。",
+      "tip": "聽到 Unlike 與 even from 時，要抓住說話者想放大的核心特色，而非往負面動機過度聯想。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "stand apart from / pale",
+      "sentence": "Most imperial eggs dazzled viewers with heavy gold and bright enamel, yet the Winter Egg stood apart by using pale rock crystal to capture the quiet fragility of melting frost.",
+      "sentenceZh": "大多數皇室彩蛋以厚重黃金與鮮豔琺瑯令人目眩，但冬日彩蛋卻獨樹一幟，運用淺淡天然水晶捕捉融霜靜謐脆弱的美感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m02.mp3",
+      "prompt": "根據這段描述，冬日彩蛋與其他皇室彩蛋最主要的差異是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它以清透淡雅的水晶霜景取代繁複厚重的金飾風格"
+        },
+        {
+          "key": "B",
+          "text": "它因為製作預算不足而改用廉價的玻璃替代黃金"
+        },
+        {
+          "key": "C",
+          "text": "它是唯一沒有任何內部驚喜機關的純擺飾彩蛋"
+        },
+        {
+          "key": "D",
+          "text": "它比其他彩蛋更耐摔，適合長途運送展示"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "yet 之後的 stood apart by using pale rock crystal 直接點出其美學轉向：捨棄厚重金飾，改走清冷細膩路線。",
+      "phraseNote": "stand apart（脫穎而出、與眾不同）；quiet fragility（靜謐的脆弱感）。",
+      "tip": "轉折詞 yet 後面通常是命題焦點，留意 pale 與 fragility 帶出的清淡、易碎意象。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "domain / prominent",
+      "sentence": "In an era when luxury jewelry workshops remained almost entirely a male domain, Alma Pihl rose from an apprentice to become one of the studio's most prominent designers.",
+      "sentenceZh": "在高級珠寶工坊幾乎完全由男性主導的時代，阿爾瑪・皮爾從學徒一路成長，成為工坊最傑出的設計師之一。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m03.mp3",
+      "prompt": "說話者對阿爾瑪・皮爾的職涯成就抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為她只是憑藉家族背景才輕鬆獲得職位"
+        },
+        {
+          "key": "B",
+          "text": "惋惜她最終被迫離開珠寶界轉行從事教學"
+        },
+        {
+          "key": "C",
+          "text": "肯定她在男性主導的環境中憑實力脫穎而出"
+        },
+        {
+          "key": "D",
+          "text": "懷疑她的設計草圖實際上是由資深男匠完成"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "句首點出環境限制（almost entirely a male domain），後半句以 rose from an apprentice to become ... most prominent 展現高度敬佩。",
+      "phraseNote": "male domain（男性主導的領域）；rise from ... to become（從……一路晉升為）。",
+      "tip": "聽到 In an era when ... 建立背景阻力後，後半句的突破往往就是說話者讚賞的核心。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "sketch / in her spare time",
+      "sentence": "Rather than copying dusty museum catalogs, she spent her spare time sketching real frost patterns forming across her freezing workshop window.",
+      "sentenceZh": "她沒有照抄積滿灰塵的博物館圖錄，而是在空閒時間勾勒結在冰冷工坊窗戶上的真實霜花圖樣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m04.mp3",
+      "prompt": "這句話最能說明這位設計師的創作方式有何特色？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她偏好模仿古代宮廷流傳下來的制式花紋"
+        },
+        {
+          "key": "B",
+          "text": "她因為買不起參考書籍才被迫自行練習素描"
+        },
+        {
+          "key": "C",
+          "text": "她覺得工坊窗戶太冷而向雇主抱怨工作環境"
+        },
+        {
+          "key": "D",
+          "text": "她善於從日常生活與自然細節中汲取原創靈感"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Rather than copying ... 排除墨守成規，後接 sketching real frost patterns 顯示她重視第一手自然觀察。",
+      "phraseNote": "rather than（而非）；in her spare time（在空閒時間）。",
+      "tip": "注意 Rather than A, B 結構，正確選項必定對應後半句 B 所強調的做法。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "carve / fragile",
+      "sentence": "Carving rock crystal paper-thin without cracking it demanded such steady nerves that even veteran craftsmen hesitated before touching the stone.",
+      "sentenceZh": "將天然水晶雕得薄如紙張而不致裂開，需要極為沉穩的心性，連經驗老到的工匠在動手前都難免躊躇。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m05.mp3",
+      "prompt": "說話者提到資深工匠會躊躇，目的是為了強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這項水晶薄雕工藝的技術門檻與失誤風險極高"
+        },
+        {
+          "key": "B",
+          "text": "工坊裡多數老工匠已經年邁而無法勝任精細工作"
+        },
+        {
+          "key": "C",
+          "text": "天然水晶本身品質低劣，根本不適合拿來做珠寶"
+        },
+        {
+          "key": "D",
+          "text": "當時的雕刻工具過於昂貴，工匠害怕弄壞器械"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "even veteran craftsmen hesitated 是典型讓步強調手法，藉專家都戒慎恐懼來襯托工藝難度。",
+      "phraseNote": "paper-thin（薄如紙張）；steady nerves（沉穩的心理素質）。",
+      "tip": "聽到 such ... that even ... 結構時，重點在於襯托前面那件事的程度有多驚人。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "symbolize / blossom",
+      "sentence": "By hiding blooming spring flowers inside an icy crystal shell, the designer turned a winter gift into a quiet promise that harsh seasons never last forever.",
+      "sentenceZh": "透過將盛開的春花藏在冰冷的水晶外殼中，設計師把一件冬日禮物化為無聲的承諾：嚴酷的季節絕不會永遠持續。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m06.mp3",
+      "prompt": "說話者認為彩蛋裡藏著春花的設計傳達了什麼深層寓意？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提醒皇室成員務必在冬天來臨前囤積糧食"
+        },
+        {
+          "key": "B",
+          "text": "象徵寒冬終將過去、生機與希望必會回歸"
+        },
+        {
+          "key": "C",
+          "text": "展示工坊已經研發出在室內保存鮮花的技術"
+        },
+        {
+          "key": "D",
+          "text": "暗示俄羅斯的氣候正因工業化而逐漸變暖"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "a quiet promise that harsh seasons never last forever 直接點出「寒冬終過、希望重生」的象徵意義。",
+      "phraseNote": "turn A into B（把 A 轉化為 B）；harsh seasons（嚴酷的季節）。",
+      "tip": "留意 promise 與 never last forever 這組語意，就能精準對應象徵「希望與重生」的選項。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "bitter irony / accelerate",
+      "sentence": "There is a bitter irony in watching the royal court celebrate spring renewal with crystal eggs just as wartime misery was accelerating the empire's collapse.",
+      "sentenceZh": "看著皇室宮廷在戰時苦難正加速帝國瓦解之際，仍以水晶彩蛋慶祝新春重生，這本身就帶著一股殘酷的諷刺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m07.mp3",
+      "prompt": "說話者用「殘酷的諷刺」來形容這段歷史，主要是基於什麼對比？",
+      "options": [
+        {
+          "key": "A",
+          "text": "彩蛋原本是送給外國使節的禮物卻被退回宮中"
+        },
+        {
+          "key": "B",
+          "text": "工匠們在戰時獲得的薪資比和平時期還要豐厚"
+        },
+        {
+          "key": "C",
+          "text": "宮廷沉醉於象徵重生的奢華慶典，帝國卻正邁向崩潰"
+        },
+        {
+          "key": "D",
+          "text": "水晶彩蛋在戰爭爆發前就被下令全面禁止公開展出"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "just as 並列兩個同時發生的畫面：宮廷慶祝奢華重生 vs. 戰時苦難加速崩潰，構成強烈的歷史諷刺。",
+      "phraseNote": "a bitter irony（殘酷的諷刺）；accelerate the collapse（加速瓦解）。",
+      "tip": "聽到 irony 時，立刻尋找句中互相矛盾的兩個畫面，就能一眼看穿題目考點。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "considerate / scheme",
+      "sentence": "Critics sometimes dismiss royal ornaments as pure extravagance, yet letters show the tsar genuinely tried to choose considerate gifts reflecting his mother's favorite memories.",
+      "sentenceZh": "評論家有時將皇室飾品斥為純粹的鋪張浪費，但書信顯示沙皇確實用心挑選能呼應母親珍貴回憶的體貼禮物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m08.mp3",
+      "prompt": "說話者引用歷史書信的內容，想要修正哪一種既有印象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "皇室成員之間其實從不在節日互贈貴重禮物"
+        },
+        {
+          "key": "B",
+          "text": "沙皇本人對母親的喜好與過往回憶一無所知"
+        },
+        {
+          "key": "C",
+          "text": "這些皇室飾品在當年的製作成本其實相當低廉"
+        },
+        {
+          "key": "D",
+          "text": "皇室彩蛋不只是盲目炫富，其中也包含真誠的親情心意"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "yet letters show ... genuinely tried to choose considerate gifts 對前面 Critics dismiss ... as pure extravagance 提出平衡觀點。",
+      "phraseNote": "dismiss ... as ...（將……斥為……）；genuinely（真誠地）。",
+      "tip": "注意 Critics sometimes ... yet ... 的典型翻轉架構，說話者真正的立場落在 yet 之後。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "decline / hand down",
+      "sentence": "After the revolution shut down the workshops, many engraving secrets vanished overnight because master jewelers had no chance to hand down their techniques.",
+      "sentenceZh": "革命迫使工坊關閉後，許多雕刻密技一夜之間銷聲匿跡，因為珠寶大師們根本沒機會將技藝傳承下去。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m09.mp3",
+      "prompt": "這句話主要說明革命對當地珠寶工藝造成了什麼後果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "珍貴的手工雕刻技藝因缺乏傳承機會而失傳"
+        },
+        {
+          "key": "B",
+          "text": "工匠們趁機成立了更多獨立運作的小型工作室"
+        },
+        {
+          "key": "C",
+          "text": "革命政府出資將所有雕刻技法整理成公開教材"
+        },
+        {
+          "key": "D",
+          "text": "年輕學徒因不滿工時過長而主動放棄學習雕刻"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "vanished overnight 與 had no chance to hand down 直接指出失傳的主因是政局劇變中斷了師徒傳承。",
+      "phraseNote": "shut down（關閉）；hand down（傳承下來）。",
+      "tip": "抓住因果連接詞 because，前面是結果（密技消失），後面是原因（無從傳承）。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "come to light / tomb",
+      "sentence": "For nearly twenty years, experts feared the Winter Egg had been melted down or lost forever, until an overlooked ledger finally came to light in London.",
+      "sentenceZh": "將近二十年間，專家擔心冬日彩蛋早已被熔毀或永遠遺失，直到一本被忽略的帳冊終於在倫敦重見天日。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m10.mp3",
+      "prompt": "這段話透露出冬日彩蛋重現江湖的關鍵轉折是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "倫敦博物館主動承認自己私下收藏了這顆彩蛋"
+        },
+        {
+          "key": "B",
+          "text": "一份曾被忽視的歷史帳冊曝光，為尋回彩蛋帶來線索"
+        },
+        {
+          "key": "C",
+          "text": "專家在古墓中意外挖出完好無缺的水晶彩蛋原件"
+        },
+        {
+          "key": "D",
+          "text": "俄羅斯政府在二十年後重新打造了一顆一模一樣的複製品"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "until 引導出轉折點：an overlooked ledger finally came to light 扭轉了原本以為永遠失落的悲觀推測。",
+      "phraseNote": "melt down（熔毀）；come to light（曝光、重見天日）。",
+      "tip": "留意 feared ... until ... 的語氣轉折，until 後面交代的才是真實發生的轉機。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "go under the hammer / set a record",
+      "sentence": "When the Winter Egg went under the hammer in 2002, fierce bidding pushed the final price past nine million dollars, easily setting a world record for Faberge.",
+      "sentenceZh": "二零零二年冬日彩蛋公開拍賣時，激烈的競標將最終價格推升至超過九百萬美元，輕鬆創下法貝熱作品的世界紀錄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m11.mp3",
+      "prompt": "說話者描述這場拍賣會時，最強調哪一項事實？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這場拍賣會因買家出價過低而被迫臨時取消"
+        },
+        {
+          "key": "B",
+          "text": "彩蛋雖然成功賣出，但成交價遠不如專家原先預期"
+        },
+        {
+          "key": "C",
+          "text": "買家熱烈競標，使彩蛋以破紀錄的天價成交"
+        },
+        {
+          "key": "D",
+          "text": "所有競標者都認為這顆彩蛋的真偽仍有待商榷"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "fierce bidding 與 easily setting a world record 清楚勾勒出買氣沸騰與刷新紀錄的盛況。",
+      "phraseNote": "go under the hammer（公開拍賣）；fierce bidding（激烈競標）。",
+      "tip": "注意 past nine million dollars 與 setting a world record 的正向高張力描述。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "out of reach / fetch",
+      "sentence": "While headlines celebrate every record-breaking sale, curators quietly worry that soaring auction prices are placing irreplaceable cultural heritage permanently out of reach for public museums.",
+      "sentenceZh": "儘管新聞頭條大肆慶祝每一次破紀錄的成交，策展人們卻暗自擔憂，飆升的拍賣價格正讓無可取代的文化遺產永遠超出公立博物館的負荷範圍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m12.mp3",
+      "prompt": "策展人對於拍賣屢創天價抱持什麼樣的憂慮？",
+      "options": [
+        {
+          "key": "A",
+          "text": "新聞媒體過度報導拍賣會，導致觀眾對博物館失去興趣"
+        },
+        {
+          "key": "B",
+          "text": "私人收藏家通常不願意妥善保存易碎的歷史文物"
+        },
+        {
+          "key": "C",
+          "text": "拍賣會的手續費太高，使藝術家無法分得應有報酬"
+        },
+        {
+          "key": "D",
+          "text": "公立博物館負擔不起天價，民眾恐難再親眼欣賞這些文化遺產"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "While 對比媒體歡呼與策展人擔憂，out of reach for public museums 點出公共近用性受威脅的核心問題。",
+      "phraseNote": "irreplaceable（無可取代的）；out of reach（遙不可及、力所不及）。",
+      "tip": "聽到 While A, B 句型時，說話者要凸顯的深層觀點一定放在後半句 B。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "strip away / pattern",
+      "sentence": "If you strip away the royal gossip and million-dollar price tags, what truly captivates art historians is the sheer discipline behind every microscopic diamond setting.",
+      "sentenceZh": "如果剝離皇室八卦與百萬美元的價碼標籤，真正令藝術史學家著迷的，是每一處微米級鑲鑽背後極致的工藝紀律。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m13.mp3",
+      "prompt": "根據說話者的說法，藝術史學家最看重這件作品的哪一方面？",
+      "options": [
+        {
+          "key": "A",
+          "text": "精準細膩、一絲不苟的頂尖珠寶工藝本身"
+        },
+        {
+          "key": "B",
+          "text": "圍繞在皇室家族周遭的秘辛與宮廷傳聞"
+        },
+        {
+          "key": "C",
+          "text": "作品在國際拍賣市場上不斷攀升的投資價值"
+        },
+        {
+          "key": "D",
+          "text": "這顆彩蛋在電影與流行文化中的曝光次數"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "If you strip away ... 排除外在話題（八卦與天價），what truly captivates ... 直接鎖定工藝紀律。",
+      "phraseNote": "strip away（剝離表象）；sheer discipline（極致的紀律與精準）。",
+      "tip": "聽到 what truly captivates ... 時，後方名詞片語就是題目答案的直接線索。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "gaze at / mechanical",
+      "sentence": "Even visitors who know nothing about Russian history instinctively slow down to gaze at the tiny mechanical blossoms, proving that genuine beauty needs no translation.",
+      "sentenceZh": "就連對俄羅斯歷史一無所知的參觀者，也會本能地放慢腳步凝視微型的機械花朵，證明真正的美無須翻譯。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m14.mp3",
+      "prompt": "說話者想藉由參觀者的反應說明什麼道理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不懂歷史背景的觀眾通常無法體會珠寶展覽的樂趣"
+        },
+        {
+          "key": "B",
+          "text": "卓越藝術的動人魅力能夠跨越歷史與文化隔閡"
+        },
+        {
+          "key": "C",
+          "text": "博物館應該在展櫃旁提供更多外語翻譯導覽牌"
+        },
+        {
+          "key": "D",
+          "text": "機械機關比靜態繪畫更容易吸引年輕族群購票"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even visitors who know nothing ... instinctively slow down 與 needs no translation 共同點出美感的普世感染力。",
+      "phraseNote": "instinctively（本能地）；need no translation（無須翻譯、跨越隔閡）。",
+      "tip": "句尾的 proving that ... 通常直接總結說話者的核心論點，是聽力解題的黃金訊號。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "shed light on / watercolor",
+      "sentence": "Those surviving watercolor sketches do far more than show pretty designs; they shed light on how female artists quietly shaped an industry that rarely wrote down their names.",
+      "sentenceZh": "那些留存下來的水彩草圖遠不只是展示漂亮的圖案；它們還揭示了女性藝術家如何默默形塑一個很少記下她們名字的產業。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m15.mp3",
+      "prompt": "說話者認為留存下來的水彩草圖具有什麼更重要的價值？",
+      "options": [
+        {
+          "key": "A",
+          "text": "證明當年的水彩顏料品質比現代顏料更耐久"
+        },
+        {
+          "key": "B",
+          "text": "提供拍賣行辨別真偽彩蛋的唯一科學依據"
+        },
+        {
+          "key": "C",
+          "text": "還原了長期被歷史忽略的女性藝術家之關鍵貢獻"
+        },
+        {
+          "key": "D",
+          "text": "顯示工坊老闆刻意銷毀了大多數男匠的設計手稿"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "do far more than A; they shed light on B 結構中，重心完全落在分號後對女性貢獻的歷史平反。",
+      "phraseNote": "do far more than（遠不只是）；shed light on（闡明、揭示）。",
+      "tip": "聽到 do far more than ... 時，先預期後面會有層次更高的真正重點。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "cathedral / ceremony",
+      "sentence": "To understand why Easter eggs carried such emotional weight, you have to imagine candlelit cathedral ceremonies where choirs sang through the long northern night.",
+      "sentenceZh": "要理解為什麼復活節彩蛋承載如此深厚的情感分量，你得想像燭光搖曳的大教堂儀式，詩班在漫長的北方冬夜裡吟唱聖歌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m16.mp3",
+      "prompt": "說話者建議聽眾想像大教堂儀式的場景，用意為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "批評當時的宗教儀式過於冗長且耗費民脂民膏"
+        },
+        {
+          "key": "B",
+          "text": "解釋為什麼現代觀光客喜歡在冬天造訪俄羅斯教堂"
+        },
+        {
+          "key": "C",
+          "text": "強調彩蛋原本是為了募款修建大教堂而發行的商品"
+        },
+        {
+          "key": "D",
+          "text": "幫助聽眾體會彩蛋背後的文化氛圍與情感意義"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "To understand why ... carried such emotional weight 開宗明義點出目的：藉由文化語境理解物件的情感深度。",
+      "phraseNote": "carry emotional weight（承載情感分量）；candlelit（燭光照亮的）。",
+      "tip": "句首的 To understand why ... 直接揭示說話者舉例的目的，務必先聽清這半句。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "pay tribute to / mimic",
+      "sentence": "Instead of trying to overpower nature with loud colors, the Winter Egg pays quiet tribute to the season by mimicking the delicate geometry of frost.",
+      "sentenceZh": "冬日彩蛋沒有試圖用張揚的色彩壓過自然，而是透過模仿霜花細緻的幾何構造，向冬季致上靜謐的敬意。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m17.mp3",
+      "prompt": "這句話最能反映出冬日彩蛋的哪一種美學理念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "以謙遜細膩的手法呼應並禮讚大自然的原本之美"
+        },
+        {
+          "key": "B",
+          "text": "主張人工珠寶的華麗程度永遠勝過自然界景觀"
+        },
+        {
+          "key": "C",
+          "text": "刻意使用強烈對比色來突顯皇室不可侵犯的威嚴"
+        },
+        {
+          "key": "D",
+          "text": "透過抽象幾何圖形表達對寒冷氣候的抗拒與不滿"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Instead of trying to overpower nature ... pays quiet tribute to 點出「順應並致敬自然」的內斂美學。",
+      "phraseNote": "pay tribute to（向……致敬）；overpower（壓過、蓋過）。",
+      "tip": "注意 Instead of ... 排除的正是「張揚壓過自然」，後句才是真正的設計哲學。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "bid / rare",
+      "sentence": "Whenever a verified imperial piece appears at auction, collectors aren't just bidding on gold and diamonds; they are competing to own a tangible fragment of vanished history.",
+      "sentenceZh": "每當一件經證實的皇室作品現身拍賣會，收藏家競標的並不只是黃金與鑽石；他們爭相擁有的是一段消逝歷史的真實片段。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m18.mp3",
+      "prompt": "說話者認為收藏家願意出高價競標皇室彩蛋的深層原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為黃金與鑽石的國際原料價格每年都穩定翻倍"
+        },
+        {
+          "key": "B",
+          "text": "因為作品承載了無法再造的歷史記憶與時代見證"
+        },
+        {
+          "key": "C",
+          "text": "因為拍賣行保證十年內可以原價加息購回藏品"
+        },
+        {
+          "key": "D",
+          "text": "因為收藏家想把彩蛋拆解後重新改製成現代首飾"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "aren't just bidding on A; they are competing to own B 強調歷史象徵價值遠超過物質原料價值。",
+      "phraseNote": "tangible fragment（具體可觸的片段）；vanished history（消逝的歷史）。",
+      "tip": "聽到 not just A; B 句型時，正確答案必定位於分號或 but also 之後的 B。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "stand the test of time / ornament",
+      "sentence": "Political dynasties rise and crumble, yet an ornament crafted with patience and imagination can still move strangers more than a century later.",
+      "sentenceZh": "政治王朝會興起也會崩塌，但一件以耐心與想像力雕琢而成的飾品，在一個多世紀後依然能打動素昧平生的觀者。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/m19.mp3",
+      "prompt": "說話者藉這句話表達了對藝術與工藝的什麼信念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "政治勢力越強大的朝代，留下的藝術品數量就越少"
+        },
+        {
+          "key": "B",
+          "text": "現代觀眾對百年前的工藝品已逐漸失去耐心與興趣"
+        },
+        {
+          "key": "C",
+          "text": "真正用心打造的藝術傑作能超越政權興衰、長久動人"
+        },
+        {
+          "key": "D",
+          "text": "飾品唯有搭配王室頭銜，才能在百年後維持高人氣"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Political dynasties rise and crumble, yet ... still move strangers 鮮明對比政權短暫與藝術永恆。",
+      "phraseNote": "rise and crumble（興起與崩塌）；move strangers（打動陌生人）。",
+      "tip": "抓住 yet 帶出的對比主軸：王朝會消逝，唯有匠心之作長存人心。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "fragile / accelerate",
+      "sentence": "Museum conservators warn that moving fragile crystal pieces too frequently for touring shows could accelerate microscopic cracking, no matter how impressive the ticket sales look.",
+      "sentenceZh": "博物館文物修復師警告，為了巡迴特展過於頻繁地搬運易碎的水晶作品，可能會加速微細裂痕的產生，無論票房數字看起來多麼亮眼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/m20.mp3",
+      "prompt": "文物修復師對頻繁舉辦巡迴展覽抱持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "贊成多辦巡迴展，因為高票房能為修復室帶來更多經費"
+        },
+        {
+          "key": "B",
+          "text": "認為現代防震包裝已經完全消除了搬運水晶的風險"
+        },
+        {
+          "key": "C",
+          "text": "建議博物館改用塑膠模型取代所有水晶文物進行展示"
+        },
+        {
+          "key": "D",
+          "text": "主張應以文物保存安全為優先，不該為了票房而頻繁移動"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "warn that ... could accelerate microscopic cracking, no matter how impressive the ticket sales 明確展現「保存優先於商業收益」的立場。",
+      "phraseNote": "touring shows（巡迴展覽）；no matter how（無論多麼）。",
+      "tip": "留意動詞 warn（警告）以及句尾的 no matter how，立刻就能判斷說話者反對過度商業考量。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you get a chance to see the Faberge exhibition at the art museum?",
+      "stemZh": "你有機會去美術館看那個法貝熱特展嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a carton of organic eggs at the market.",
+          "zh": "有啊，我在市場買了一盒有機雞蛋。",
+          "audio": "sail-listening/audio/G2-L19/r01_a.mp3",
+          "trap": "聯想陷阱：把法貝熱彩蛋特展誤會成去買生鮮雞蛋。"
+        },
+        {
+          "key": "B",
+          "text": "I went yesterday—the Winter Egg was even more delicate than I expected.",
+          "zh": "我昨天去了——冬日彩蛋比我想像中還要精緻。",
+          "audio": "sail-listening/audio/G2-L19/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the museum café closes right after lunch.",
+          "zh": "沒有，美術館咖啡廳午飯後就關門了。",
+          "audio": "sail-listening/audio/G2-L19/r01_c.mp3",
+          "trap": "答非所問：對方問是否看了展覽，不是問咖啡廳營業時間。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can exhibit my math notes to the class tomorrow.",
+          "zh": "沒問題，我明天可以把數學筆記展示給全班看。",
+          "audio": "sail-listening/audio/G2-L19/r01_d.mp3",
+          "trap": "同根字陷阱：抓到 exhibition 就跳去講 exhibit notes。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "see the Faberge exhibition ↔ went yesterday—the Winter Egg was even more delicate",
+      "explanation": "問句詢問是否去看了法貝熱特展，(B) 回答昨天去了並分享對冬日彩蛋的親眼感受，最自然貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "How could craftsmen carve rock crystal so thin without breaking it?",
+      "stemZh": "工匠怎麼有辦法把天然水晶雕得那麼薄卻不會弄破？",
+      "stemAudio": "sail-listening/audio/G2-L19/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It took months of slow handwork and extraordinary patience.",
+          "zh": "那需要好幾個月緩慢的手工雕琢和過人的耐心。",
+          "audio": "sail-listening/audio/G2-L19/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I broke my favorite coffee mug this morning.",
+          "zh": "對啊，我今天早上打破了最喜歡的馬克杯。",
+          "audio": "sail-listening/audio/G2-L19/r02_b.mp3",
+          "trap": "同字陷阱：只抓到 breaking 就扯到打破馬克杯。"
+        },
+        {
+          "key": "C",
+          "text": "Because the winter coat was too thin for the snow.",
+          "zh": "因為那件冬衣太薄了，擋不住大雪。",
+          "audio": "sail-listening/audio/G2-L19/r02_c.mp3",
+          "trap": "語境錯置：把形容水晶的 thin 誤聯想到冬衣太薄。"
+        },
+        {
+          "key": "D",
+          "text": "The rock concert starts at eight o'clock sharp.",
+          "zh": "這場搖滾演唱會八點整準時開始。",
+          "audio": "sail-listening/audio/G2-L19/r02_d.mp3",
+          "trap": "一字多義陷阱：把 rock crystal（天然水晶）的 rock 誤聽成搖滾樂。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How could craftsmen carve crystal so thin ↔ took months of slow handwork and extraordinary patience",
+      "explanation": "問句以 How 詢問工匠如何辦到薄雕水晶，(A) 直接說明需要數月慢工與極高耐心，回應最精準。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Isn't it amazing that a young female artist designed the famous Winter Egg?",
+      "stemZh": "由一位年輕女性藝術家設計出著名的冬日彩蛋，這不是很令人驚嘆嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I prefer summer vacations by the beach.",
+          "zh": "不，我比較喜歡去海邊度暑假。",
+          "audio": "sail-listening/audio/G2-L19/r03_a.mp3",
+          "trap": "離題聯想：抓到 Winter 就跳去聊暑假行程。"
+        },
+        {
+          "key": "B",
+          "text": "She lives in an apartment across from the train station.",
+          "zh": "她住在火車站對面的一間公寓裡。",
+          "audio": "sail-listening/audio/G2-L19/r03_b.mp3",
+          "trap": "時空錯置：將歷史人物誤當成現代熟人，且未回應讚嘆。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely, especially since jewelry workshops were mostly male back then.",
+          "zh": "真的，尤其當時的珠寶工坊幾乎都是男性的天下。",
+          "audio": "sail-listening/audio/G2-L19/r03_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the painting class costs fifty dollars per month.",
+          "zh": "對啊，那堂繪畫課每個月學費五十美元。",
+          "audio": "sail-listening/audio/G2-L19/r03_d.mp3",
+          "trap": "答非所問：未回應設計者的歷史突破，反而在講學費。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "amazing that a young female artist designed it ↔ Definitely, especially since workshops were mostly male",
+      "explanation": "問句以反問語氣讚嘆女性設計師的成就，(C) 表示高度認同並補充時代背景，對話最流暢。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Where did she get the idea for those icy frost patterns?",
+      "stemZh": "她是從哪裡得到那些冰霜圖樣的靈感的？",
+      "stemAudio": "sail-listening/audio/G2-L19/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually buy winter gloves at the department store.",
+          "zh": "我通常在百貨公司買冬季手套。",
+          "audio": "sail-listening/audio/G2-L19/r04_a.mp3",
+          "trap": "答非所問：把來源問句當成詢問購物地點。"
+        },
+        {
+          "key": "B",
+          "text": "The ice cream melted before we reached the park.",
+          "zh": "我們還沒走到公園，冰淇淋就融化了。",
+          "audio": "sail-listening/audio/G2-L19/r04_b.mp3",
+          "trap": "詞彙聯想：聽到 icy 就扯到融化的冰淇淋。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my sweater has a nice striped pattern on the sleeves.",
+          "zh": "對啊，我毛衣的袖子上有漂亮的條紋圖案。",
+          "audio": "sail-listening/audio/G2-L19/r04_c.mp3",
+          "trap": "同字陷阱：只抓到 pattern 就離題描述毛衣。"
+        },
+        {
+          "key": "D",
+          "text": "She noticed frost forming on her freezing studio window and sketched it.",
+          "zh": "她注意到冰冷工作室窗戶上結的霜花，便把它素描下來。",
+          "audio": "sail-listening/audio/G2-L19/r04_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Where did she get the idea ↔ noticed frost forming on her studio window and sketched it",
+      "explanation": "問句詢問冰霜圖樣的靈感來源，(D) 具體回答她觀察並素描窗上霜花，完全切題。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Why did the Winter Egg fetch such an unbelievable price at auction?",
+      "stemZh": "為什麼冬日彩蛋在拍賣會上能賣得如此驚人的高價？",
+      "stemAudio": "sail-listening/audio/G2-L19/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Collectors prize its rarity, royal history, and unmatched craftsmanship.",
+          "zh": "收藏家珍視它的稀有性、皇室歷史與無可匹敵的工藝。",
+          "audio": "sail-listening/audio/G2-L19/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Could you fetch my umbrella from the hallway?",
+          "zh": "你可以幫我從走廊拿一下雨傘嗎？",
+          "audio": "sail-listening/audio/G2-L19/r05_b.mp3",
+          "trap": "一字多義陷阱：把拍賣用語 fetch（賣得）誤用成「去拿東西」。"
+        },
+        {
+          "key": "C",
+          "text": "The supermarket lowered the price of fresh apples today.",
+          "zh": "超市今天調降了新鮮蘋果的價格。",
+          "audio": "sail-listening/audio/G2-L19/r05_c.mp3",
+          "trap": "文意離題：抓到 price 就講成超市促銷。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the auction room had very comfortable red chairs.",
+          "zh": "對啊，拍賣廳裡的紅色椅子坐起來非常舒服。",
+          "audio": "sail-listening/audio/G2-L19/r05_d.mp3",
+          "trap": "答非所問：未回答高價原因，反而在講場地座椅。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why did it fetch such an unbelievable price ↔ prize its rarity, royal history, and craftsmanship",
+      "explanation": "問句以 Why 詢問天價成交的原因，(A) 點出稀有度、皇室淵源與頂尖工藝三大主因，最合理。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Do you know what the hidden spring blossoms inside the egg symbolize?",
+      "stemZh": "你知道彩蛋裡暗藏的春花象徵著什麼嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I forgot to water the potted plants on my balcony.",
+          "zh": "不知道，我忘了幫陽台上的盆栽澆水。",
+          "audio": "sail-listening/audio/G2-L19/r06_a.mp3",
+          "trap": "生活離題：抓到 blossoms 卻聊成忘記澆花。"
+        },
+        {
+          "key": "B",
+          "text": "They represent renewal and the promise that winter will eventually end.",
+          "zh": "它們代表重生，以及寒冬終將結束的承諾。",
+          "audio": "sail-listening/audio/G2-L19/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The florist opens at nine o'clock every Saturday morning.",
+          "zh": "那家花店每個星期六早上九點開門。",
+          "audio": "sail-listening/audio/G2-L19/r06_c.mp3",
+          "trap": "答非所問：詢問象徵意義，並非詢問花店營業時間。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I hid the spare house key under the doormat.",
+          "zh": "對啊，我把備用家門鑰匙藏在門墊下面。",
+          "audio": "sail-listening/audio/G2-L19/r06_d.mp3",
+          "trap": "同字陷阱：把 hidden blossoms 誤聯想到藏鑰匙。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "what the spring blossoms symbolize ↔ represent renewal and the promise that winter will end",
+      "explanation": "問句詢問春花的象徵意義，(B) 用 represent renewal 精準同義替換 symbolize，回答最恰當。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "How did historians finally track down the missing egg after so many years?",
+      "stemZh": "歷史學家過了這麼多年，最後是怎麼追查到這顆失落彩蛋的下落的？",
+      "stemAudio": "sail-listening/audio/G2-L19/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually jog around the school track after class.",
+          "zh": "我下課後通常會在學校操場跑道慢跑。",
+          "audio": "sail-listening/audio/G2-L19/r07_a.mp3",
+          "trap": "同字陷阱：把 track down（追查）誤聽成操場跑道 track。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I missed the early bus by two minutes.",
+          "zh": "對啊，我差兩分鐘沒趕上早班公車。",
+          "audio": "sail-listening/audio/G2-L19/r07_b.mp3",
+          "trap": "同字陷阱：把 missing（失落的）誤聯想到錯過公車。"
+        },
+        {
+          "key": "C",
+          "text": "An overlooked sales record turned up in a London archive and gave them a lead.",
+          "zh": "一份被忽略的銷售紀錄在倫敦檔案館現身，給了他們線索。",
+          "audio": "sail-listening/audio/G2-L19/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "History class has been moved to Room 304 this semester.",
+          "zh": "歷史課這學期改到三零四教室上課。",
+          "audio": "sail-listening/audio/G2-L19/r07_d.mp3",
+          "trap": "答非所問：對方問考據經過，不是問教室異動。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did historians track down the missing egg ↔ An overlooked sales record turned up in a London archive",
+      "explanation": "問句詢問歷史學家如何找到失落彩蛋，(C) 說明倫敦檔案館出現舊紀錄提供關鍵線索，切合題意。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Are public museums still able to compete when royal treasures go under the hammer?",
+      "stemZh": "當皇室珍寶公開拍賣時，公立博物館還有辦法參與競標嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please hand me that hammer so I can fix the shelf.",
+          "zh": "請把那把鐵鎚遞給我，好讓我修一下架子。",
+          "audio": "sail-listening/audio/G2-L19/r08_a.mp3",
+          "trap": "慣用語直譯陷阱：把 go under the hammer（拍賣）誤當成真鐵鎚。"
+        },
+        {
+          "key": "B",
+          "text": "The museum gift shop sells lovely postcards and bookmarks.",
+          "zh": "博物館禮品店賣很可愛的明信片和書籤。",
+          "audio": "sail-listening/audio/G2-L19/r08_b.mp3",
+          "trap": "答非所問：未回應博物館競標能力，反而在介紹紀念品店。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the public library stays open until nine on weekdays.",
+          "zh": "對啊，公立圖書館平日開到晚上九點。",
+          "audio": "sail-listening/audio/G2-L19/r08_c.mp3",
+          "trap": "混淆場所：把 public museums 誤聽成公立圖書館。"
+        },
+        {
+          "key": "D",
+          "text": "Rarely—soaring private bids usually push those pieces far out of reach.",
+          "zh": "很少——飆升的私人出價通常會讓那些作品遠遠超出負荷。",
+          "audio": "sail-listening/audio/G2-L19/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "still able to compete ↔ Rarely—soaring private bids push pieces out of reach",
+      "explanation": "問句詢問公立博物館是否還能競爭，(D) 回答「很少」，並解釋私人天價讓博物館難以企及，最符合語境。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "What makes the Winter Egg stand apart from the other imperial Easter eggs?",
+      "stemZh": "是什麼讓冬日彩蛋在其他皇室復活節彩蛋中脫穎而出？",
+      "stemAudio": "sail-listening/audio/G2-L19/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Its translucent crystal shell and frost motif feel much lighter than heavy gold.",
+          "zh": "它半透明的水晶外殼與霜花主題，比厚重黃金顯得輕盈許多。",
+          "audio": "sail-listening/audio/G2-L19/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Please stand apart by at least one meter while waiting in line.",
+          "zh": "排隊等候時請彼此保持至少一公尺的距離。",
+          "audio": "sail-listening/audio/G2-L19/r09_b.mp3",
+          "trap": "片語誤解：把 stand apart from（脫穎而出）誤解成排隊站開。"
+        },
+        {
+          "key": "C",
+          "text": "I usually eat boiled eggs with toast for breakfast.",
+          "zh": "我早餐通常吃水煮蛋配吐司。",
+          "audio": "sail-listening/audio/G2-L19/r09_c.mp3",
+          "trap": "日常離題：聽到 eggs 就扯到早餐菜單。"
+        },
+        {
+          "key": "D",
+          "text": "No, we don't have a school holiday on Easter Monday.",
+          "zh": "沒有，我們復活節星期一學校沒有放假。",
+          "audio": "sail-listening/audio/G2-L19/r09_d.mp3",
+          "trap": "答非所問：未說明彩蛋特色，卻在回答放假問題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What makes it stand apart ↔ translucent crystal shell and frost motif feel much lighter",
+      "explanation": "問句詢問冬日彩蛋與眾不同之處，(A) 具體比較水晶霜花與厚重黃金的風格差異，最精準。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why do some historians call the Winter Egg a bitter irony?",
+      "stemZh": "為什麼有些歷史學家稱冬日彩蛋是一場殘酷的諷刺？",
+      "stemAudio": "sail-listening/audio/G2-L19/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because dark chocolate tastes much more bitter than milk chocolate.",
+          "zh": "因為黑巧克力吃起來比牛奶巧克力苦多了。",
+          "audio": "sail-listening/audio/G2-L19/r10_a.mp3",
+          "trap": "一字多義陷阱：把形容諷刺的 bitter 誤解成食物苦味。"
+        },
+        {
+          "key": "B",
+          "text": "It celebrated spring luxury just before war and revolution toppled the empire.",
+          "zh": "它在戰爭與革命推翻帝國前夕慶祝新春奢華。",
+          "audio": "sail-listening/audio/G2-L19/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I need to iron my school uniform before Monday.",
+          "zh": "對啊，我星期一前得把學校制服燙一下。",
+          "audio": "sail-listening/audio/G2-L19/r10_c.mp3",
+          "trap": "近音陷阱：把 irony（諷刺）誤聽成 iron（熨燙）。"
+        },
+        {
+          "key": "D",
+          "text": "The history professor gave us a very fair midterm exam.",
+          "zh": "歷史教授給了我們一份非常公平的期中考卷。",
+          "audio": "sail-listening/audio/G2-L19/r10_d.mp3",
+          "trap": "答非所問：完全未回應歷史諷刺的原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why call it a bitter irony ↔ celebrated luxury just before war and revolution toppled the empire",
+      "explanation": "問句詢問為何稱其為殘酷的諷刺，(B) 點出奢華慶典與帝國將傾的強烈反差，回答最到位。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Didn't the museum warn us not to lean against the crystal display case?",
+      "stemZh": "博物館不是有警告我們不要靠在水晶展示櫃上嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I packed my raincoat inside my suitcase.",
+          "zh": "沒有，我把雨衣收進行李箱裡了。",
+          "audio": "sail-listening/audio/G2-L19/r11_a.mp3",
+          "trap": "近音陷阱：把 display case（展示櫃）誤聽成 suitcase（行李箱）。"
+        },
+        {
+          "key": "B",
+          "text": "The weather forecast says the sky will stay crystal clear.",
+          "zh": "氣象預報說天空會保持晴朗無雲。",
+          "audio": "sail-listening/audio/G2-L19/r11_b.mp3",
+          "trap": "詞彙聯想：聽到 crystal 就離題講天氣晴朗。"
+        },
+        {
+          "key": "C",
+          "text": "Right, the curator said the piece is extremely fragile, so let's step back.",
+          "zh": "沒錯，策展人說這件作品極為易碎，我們往後退一點吧。",
+          "audio": "sail-listening/audio/G2-L19/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I leaned a lot from the documentary last night.",
+          "zh": "對啊，我昨晚從那部紀錄片學到很多東西。",
+          "audio": "sail-listening/audio/G2-L19/r11_d.mp3",
+          "trap": "近音混淆：把 lean（倚靠）與 learn（學習）混淆。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "warn us not to lean against the display case ↔ curator said the piece is fragile, so let's step back",
+      "explanation": "問句提醒對方博物館的警告，(C) 認同並因文物易碎提議往後退一步，反應最合理。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why did she paint full-size watercolors before anyone cut the stone?",
+      "stemZh": "為什麼她在任何人切割寶石之前，都會先畫等比例的水彩畫？",
+      "stemAudio": "sail-listening/audio/G2-L19/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the water fountain near the entrance was out of order.",
+          "zh": "因為入口附近的飲水機故障了。",
+          "audio": "sail-listening/audio/G2-L19/r12_a.mp3",
+          "trap": "拆字陷阱：把 watercolors（水彩畫）誤聯想到飲水機。"
+        },
+        {
+          "key": "B",
+          "text": "No, the stone bridge was built over two hundred years ago.",
+          "zh": "不，那座石橋是兩百多年前建造的。",
+          "audio": "sail-listening/audio/G2-L19/r12_b.mp3",
+          "trap": "文意離題：只抓到 stone 就談起古石橋。"
+        },
+        {
+          "key": "C",
+          "text": "She bought a new box of colored pencils at the stationery shop.",
+          "zh": "她在文具店買了一盒新的色鉛筆。",
+          "audio": "sail-listening/audio/G2-L19/r12_c.mp3",
+          "trap": "答非所問：問的是事前畫水彩的目的，不是買文具。"
+        },
+        {
+          "key": "D",
+          "text": "That helped the jewelers check every tiny detail before risking costly materials.",
+          "zh": "那有助於珠寶匠在動用昂貴材料冒險之前，先確認每個細微處。",
+          "audio": "sail-listening/audio/G2-L19/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why paint watercolors before cutting ↔ check every tiny detail before risking costly materials",
+      "explanation": "問句詢問先繪製水彩圖稿的原因，(D) 解釋為了在切割昂貴寶石前先確認細節，邏輯最嚴密。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Would you say the workshop's engraving skills were successfully handed down?",
+      "stemZh": "你認為這間工坊的雕刻技藝有成功代代傳承下來嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sadly no—the revolution scattered the artisans before many secrets could be taught.",
+          "zh": "很遺憾沒有——革命在許多密技來得及傳授前就讓工匠四散了。",
+          "audio": "sail-listening/audio/G2-L19/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Please hand down your completed worksheets to the front row.",
+          "zh": "請把你們寫完的學習單傳到第一排。",
+          "audio": "sail-listening/audio/G2-L19/r13_b.mp3",
+          "trap": "片語誤用：把 hand down（傳承）誤當成傳遞考卷。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my grandfather's pocket watch still keeps accurate time.",
+          "zh": "對啊，我爺爺的懷錶現在走時還是很準。",
+          "audio": "sail-listening/audio/G2-L19/r13_c.mp3",
+          "trap": "文意離題：未回應工坊技藝傳承與否，反而在聊懷錶。"
+        },
+        {
+          "key": "D",
+          "text": "The workshop offers weekend pottery classes for beginners.",
+          "zh": "那間工作坊週末有開給初學者的陶藝課。",
+          "audio": "sail-listening/audio/G2-L19/r13_d.mp3",
+          "trap": "時空錯置：把歷史珠寶工坊當成現代社區教室。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "were engraving skills handed down ↔ Sadly no—revolution scattered artisans before secrets could be taught",
+      "explanation": "問句詢問雕刻技藝是否成功傳承，(A) 明確回答沒有並點出革命使工匠四散的原因，最準確。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Have you noticed how the tiny diamonds are set across the platinum frame?",
+      "stemZh": "你有注意到那些細小鑽石是如何鑲嵌在鉑金框架上的嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I haven't set my alarm clock for tomorrow morning yet.",
+          "zh": "還沒，我還沒設明天早上的鬧鐘。",
+          "audio": "sail-listening/audio/G2-L19/r14_a.mp3",
+          "trap": "一字多義陷阱：把 be set（鑲嵌）誤聽成設定鬧鐘。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, they sparkle just like frost crystals catching morning sunlight.",
+          "zh": "有啊，它們閃耀得就像迎著晨光的冰霜結晶一樣。",
+          "audio": "sail-listening/audio/G2-L19/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The picture frame fell off the wall during the earthquake.",
+          "zh": "那個相框在地震時從牆上掉了下來。",
+          "audio": "sail-listening/audio/G2-L19/r14_c.mp3",
+          "trap": "語境錯置：抓到 frame 就扯到掉下來的相框。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, we can frame the group photo after graduation.",
+          "zh": "好啊，我們畢業後可以把合照裱框起來。",
+          "audio": "sail-listening/audio/G2-L19/r14_d.mp3",
+          "trap": "答非所問：對方在欣賞珠寶鑲嵌，不是在討論裱框照片。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "noticed how tiny diamonds are set ↔ sparkle just like frost crystals catching sunlight",
+      "explanation": "問句引導對方觀察鑲鑽細節，(B) 回應有注意到並形容其如晨光冰霜般閃耀，最自然。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Do you think the newly translated diaries will shed light on the studio's daily life?",
+      "stemZh": "你覺得這些新翻譯的日記會讓這間工坊的日常生活更明朗嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please turn on the reading light; it's getting dark in here.",
+          "zh": "請把閱讀燈打開，這裡越來越暗了。",
+          "audio": "sail-listening/audio/G2-L19/r15_a.mp3",
+          "trap": "慣用語直譯陷阱：把 shed light on（闡明）誤解成開燈。"
+        },
+        {
+          "key": "B",
+          "text": "No, I stopped keeping a personal diary in junior high.",
+          "zh": "沒有，我國中就不再寫個人日記了。",
+          "audio": "sail-listening/audio/G2-L19/r15_b.mp3",
+          "trap": "答非所問：將歷史檔案日記離題成個人習慣。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—they reveal how designers collaborated under tight royal deadlines.",
+          "zh": "肯定會——它們揭示了設計師們如何在緊迫的皇室期限下合作。",
+          "audio": "sail-listening/audio/G2-L19/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the translator moved to a brighter studio downtown.",
+          "zh": "對啊，那位譯者搬到市中心一間更明亮的工作室了。",
+          "audio": "sail-listening/audio/G2-L19/r15_d.mp3",
+          "trap": "字面拼湊：把 light 與 studio 拼湊成明亮的工作室。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "shed light on the studio's daily life ↔ reveal how designers collaborated under tight deadlines",
+      "explanation": "問句詢問新譯日記能否闡明工坊日常，(C) 以 reveal 呼應 shed light on 並舉出具體內容，最貼切。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why was the cathedral choir mentioned at the start of the audio guide?",
+      "stemZh": "為什麼語音導覽開頭會提到大教堂詩班？",
+      "stemAudio": "sail-listening/audio/G2-L19/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because my sister joined the school choir last semester.",
+          "zh": "因為我姊姊上學期加入了學校合唱團。",
+          "audio": "sail-listening/audio/G2-L19/r16_a.mp3",
+          "trap": "個人離題：抓到 choir 就談自己家人。"
+        },
+        {
+          "key": "B",
+          "text": "You can borrow a free audio guide at the ticket desk.",
+          "zh": "你可以在售票櫃台免費借用一台語音導覽機。",
+          "audio": "sail-listening/audio/G2-L19/r16_b.mp3",
+          "trap": "答非所問：問的是導覽內容用意，不是去哪裡借機器。"
+        },
+        {
+          "key": "C",
+          "text": "No, the concert hall was completely silent during the performance.",
+          "zh": "沒有，演出期間音樂廳裡完全鴉雀無聲。",
+          "audio": "sail-listening/audio/G2-L19/r16_c.mp3",
+          "trap": "文意離題：與語音導覽提及詩班的原因無關。"
+        },
+        {
+          "key": "D",
+          "text": "It sets the solemn Easter mood before introducing the royal gifts.",
+          "zh": "它在介紹皇室禮物之前，先營造出莊嚴的復活節氛圍。",
+          "audio": "sail-listening/audio/G2-L19/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why was the cathedral choir mentioned ↔ sets the solemn Easter mood before introducing royal gifts",
+      "explanation": "問句詢問導覽開頭提及詩班的用意，(D) 解釋這是為了先烘托復活節的莊嚴氛圍，邏輯最通順。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Isn't it risky to ship such a fragile artifact overseas for a touring show?",
+      "stemZh": "把這麼易碎的文物運到海外參加巡迴展，難道不會很冒險嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is, which is why conservators insist on strict temperature and vibration controls.",
+          "zh": "確實很冒險，所以文物修復師堅持要有嚴格的溫控與防震措施。",
+          "audio": "sail-listening/audio/G2-L19/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the cargo ship arrived at the harbor ahead of schedule.",
+          "zh": "不會，那艘貨輪提早抵達港口了。",
+          "audio": "sail-listening/audio/G2-L19/r17_b.mp3",
+          "trap": "詞性混淆：把動詞 ship（運送）誤聽成名詞貨輪。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I really enjoyed the magic show at the carnival.",
+          "zh": "對啊，我很喜歡嘉年華上的魔術表演。",
+          "audio": "sail-listening/audio/G2-L19/r17_c.mp3",
+          "trap": "同字陷阱：把 touring show（巡迴展）離題成魔術秀。"
+        },
+        {
+          "key": "D",
+          "text": "I think overseas flights are cheaper in late November.",
+          "zh": "我覺得十一月底的國際機票比較便宜。",
+          "audio": "sail-listening/audio/G2-L19/r17_d.mp3",
+          "trap": "文意離題：只抓到 overseas 就開始聊機票價格。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "risky to ship such a fragile artifact ↔ It is, which is why conservators insist on strict controls",
+      "explanation": "問句質疑跨海運送易碎文物的風險，(A) 坦承確實有風險並說明修復師採取的保護措施，最合理。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Did the anonymous phone bidder ever reveal who actually bought the egg?",
+      "stemZh": "那位匿名電話競標者後來有透露到底是誰買下這顆彩蛋嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my phone battery died right before dinner.",
+          "zh": "沒有，我的手機電池在晚飯前就沒電了。",
+          "audio": "sail-listening/audio/G2-L19/r18_a.mp3",
+          "trap": "日常離題：抓到 phone 就扯到手機沒電。"
+        },
+        {
+          "key": "B",
+          "text": "Not at first—the buyer stayed private for years to avoid media attention.",
+          "zh": "一開始沒有——買家為了避免媒體關注，低調保密了好幾年。",
+          "audio": "sail-listening/audio/G2-L19/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I bid farewell to my host family at the airport.",
+          "zh": "對啊，我在機場向寄宿家庭道別了。",
+          "audio": "sail-listening/audio/G2-L19/r18_c.mp3",
+          "trap": "同字多義陷阱：把 bidder（競標者）誤聯想到 bid farewell（道別）。"
+        },
+        {
+          "key": "D",
+          "text": "The auctioneer spoke so fast that I couldn't hear the numbers.",
+          "zh": "拍賣官講得太快，我聽不清楚數字。",
+          "audio": "sail-listening/audio/G2-L19/r18_d.mp3",
+          "trap": "答非所問：問的是買家身分是否曝光，不是拍賣官語速。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "ever reveal who bought the egg ↔ Not at first—the buyer stayed private for years",
+      "explanation": "問句詢問匿名買家身分是否公開，(B) 回答起初並未公開且長年保持低調，完全切題。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Why do people still gaze in wonder at a century-old Easter ornament?",
+      "stemZh": "為什麼人們至今仍會驚嘆地凝視一件百年前的復活節飾品？",
+      "stemAudio": "sail-listening/audio/G2-L19/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the planetarium lets us gaze at distant stars every Friday.",
+          "zh": "因為天文館每週五都會讓我們凝視遙遠的星辰。",
+          "audio": "sail-listening/audio/G2-L19/r19_a.mp3",
+          "trap": "同片語離題：抓到 gaze at 就跳去講看星星。"
+        },
+        {
+          "key": "B",
+          "text": "We usually hang shiny ornaments on our tree in December.",
+          "zh": "我們通常在十二月會把閃亮的裝飾品掛在樹上。",
+          "audio": "sail-listening/audio/G2-L19/r19_b.mp3",
+          "trap": "語境錯置：把復活節皇室彩蛋離題成聖誕樹掛飾。"
+        },
+        {
+          "key": "C",
+          "text": "Because patience, beauty, and storytelling never really go out of style.",
+          "zh": "因為耐心、美感與故事性從來不會真正過時。",
+          "audio": "sail-listening/audio/G2-L19/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, my grandmother lived to be nearly a century old.",
+          "zh": "對啊，我祖母活到將近一百歲。",
+          "audio": "sail-listening/audio/G2-L19/r19_d.mp3",
+          "trap": "同字陷阱：抓到 century-old 就聊起自家長輩高壽。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why still gaze in wonder at a century-old ornament ↔ patience, beauty, and storytelling never go out of style",
+      "explanation": "問句詢問百年飾品至今仍令人驚嘆的原因，(C) 點出耐心、美感與故事性歷久彌新，回應深刻自然。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Do you mind if we stay ten more minutes to examine the watercolor sketches?",
+      "stemZh": "你介意我們再多留十分鐘，仔細看看那些水彩草圖嗎？",
+      "stemAudio": "sail-listening/audio/G2-L19/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I already examined my backpack and found my keys.",
+          "zh": "介意，我已經檢查過背包而且找到鑰匙了。",
+          "audio": "sail-listening/audio/G2-L19/r20_a.mp3",
+          "trap": "同字離題：把 examine（端詳）離題成翻背包找鑰匙。"
+        },
+        {
+          "key": "B",
+          "text": "No, I painted my bedroom walls pale yellow last summer.",
+          "zh": "不，我去年夏天把臥室牆壁漆成了淡黃色。",
+          "audio": "sail-listening/audio/G2-L19/r20_b.mp3",
+          "trap": "文意離題：只抓到畫圖聯想就談油漆牆壁。"
+        },
+        {
+          "key": "C",
+          "text": "The train to Taipei leaves every fifteen minutes.",
+          "zh": "往台北的火車每十五分鐘有一班。",
+          "audio": "sail-listening/audio/G2-L19/r20_c.mp3",
+          "trap": "答非所問：未回應是否介意多留十分鐘。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all—I'd love to compare them with the finished egg anyway.",
+          "zh": "一點也不介意——反正我也很想把它們跟完成的彩蛋對照一下。",
+          "audio": "sail-listening/audio/G2-L19/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Do you mind if we stay ten more minutes ↔ Not at all—I'd love to compare them with the finished egg",
+      "explanation": "面對 Do you mind if ... 的禮貌請求，(D) 以 Not at all 表示不介意並呼應參觀水彩草圖，最得體。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "The legendary Winter Egg was crafted exclusively for Russian royalty.",
+      "zh": "這顆傳奇的冬日彩蛋是專為俄羅斯皇室獨家打造的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd01.mp3",
+      "hint": "注意副詞 exclusively 與句尾不可數名詞 royalty 的拼法。",
+      "phraseNote": "be crafted exclusively for（專為……獨家打造）",
+      "tip": "crafted exclusively 連音流暢，留意 crafted 的 -ed 唸 /ɪd/。"
+    },
+    {
+      "id": "fd02",
+      "text": "Artisans carved delicate frost patterns into translucent rock crystal.",
+      "zh": "工匠將細緻的霜花圖樣雕刻進半透明的天然水晶裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd02.mp3",
+      "hint": "留意過去式動詞 carved、複數名詞 patterns 與形容詞 translucent。",
+      "phraseNote": "carve ... into ...（將……雕刻進……）",
+      "tip": "carved delicate 之間 d 與 d 會合併停頓，別漏拼 carved 的 -ed。"
+    },
+    {
+      "id": "fd03",
+      "text": "Tiny diamonds were set in platinum to mimic melting ice.",
+      "zh": "細小的鑽石鑲嵌在鉑金上，模仿正在融化的冰霜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd03.mp3",
+      "hint": "注意被動片語 were set in 與動詞 mimic 的拼法。",
+      "phraseNote": "be set in（鑲嵌在……之中）",
+      "tip": "set in 連讀成 /ˈsetɪn/，留意 diamonds 結尾的複數 -s。"
+    },
+    {
+      "id": "fd04",
+      "text": "White blossoms inside the fragile shell symbolize hope and renewal.",
+      "zh": "易碎外殼裡的白色花朵象徵著希望與重生。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd04.mp3",
+      "hint": "留意複數主詞 blossoms 與動詞 symbolize 的單複數一致。",
+      "phraseNote": "symbolize hope and renewal（象徵希望與重生）",
+      "tip": "fragile 在美式英語常唸 /ˈfrædʒəl/，別被尾音誤導拼錯。"
+    },
+    {
+      "id": "fd05",
+      "text": "She sketched winter frost on her window in her spare time.",
+      "zh": "她在空閒時間勾勒窗戶上的冬日霜花。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd05.mp3",
+      "hint": "注意過去式動詞 sketched 與時間片語 in her spare time。",
+      "phraseNote": "in her spare time（在她空閒的時候）",
+      "tip": "sketched 的 -ed 發清音 /t/，與後方 winter 銜接時聲音極輕。"
+    },
+    {
+      "id": "fd06",
+      "text": "Alma Pihl rose to a prominent role in a male domain.",
+      "zh": "阿爾瑪・皮爾在男性主導的領域中晉升為重要人物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd06.mp3",
+      "hint": "注意人名 Alma Pihl 以及形容詞 prominent 與名詞 domain。",
+      "phraseNote": "a prominent role（舉足輕重的角色）",
+      "tip": "in a male 連讀快速，留意 prominent 不要誤拼成 permanent。"
+    },
+    {
+      "id": "fd07",
+      "text": "Before cutting crystal, she painted detailed watercolor studies of the egg.",
+      "zh": "在切割水晶之前，她先畫了詳盡的彩蛋水彩習作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd07.mp3",
+      "hint": "留意分詞片語 Before cutting 以及複合字 watercolor。",
+      "phraseNote": "watercolor studies（水彩習作）",
+      "tip": "painted detailed 兩者都是 -ed 結尾，仔細聽出過去式節奏。"
+    },
+    {
+      "id": "fd08",
+      "text": "Pale blue stones gave the ornament a cool winter color scheme.",
+      "zh": "淺藍色寶石賦予這件飾品冷調的冬日配色方案。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd08.mp3",
+      "hint": "注意句首形容詞 Pale、名詞 ornament 與搭配詞 color scheme。",
+      "phraseNote": "color scheme（配色方案）",
+      "tip": "scheme 的 sch 唸 /sk/，別漏掉 c；留意 stones 的複數尾音。"
+    },
+    {
+      "id": "fd09",
+      "text": "The cathedral choir sang softly during the solemn Easter ceremony.",
+      "zh": "大教堂詩班在莊嚴的復活節典禮期間輕柔吟唱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd09.mp3",
+      "hint": "留意 cathedral、choir、solemn 與 ceremony 四個核心拼字。",
+      "phraseNote": "solemn Easter ceremony（莊嚴的復活節典禮）",
+      "tip": "solemn 尾端的 n 不發音，choir 唸 /kwaɪər/，聽音辨字要小心。"
+    },
+    {
+      "id": "fd10",
+      "text": "War and unrest soon accelerated the decline of the royal dynasty.",
+      "zh": "戰爭與動盪很快加速了皇室王朝的衰退。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd10.mp3",
+      "hint": "注意過去式 accelerated 與名詞 decline、dynasty 的拼法。",
+      "phraseNote": "accelerate the decline（加速衰退）",
+      "tip": "accelerated 的 -ed 唸 /ɪd/，decline of 連讀非常緊密。"
+    },
+    {
+      "id": "fd11",
+      "text": "It proved a bitter irony when the famous workshop suddenly closed.",
+      "zh": "當這間著名工坊突然關閉時，這成為一場莫大的諷刺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd11.mp3",
+      "hint": "留意慣用語 a bitter irony 與副詞 suddenly。",
+      "phraseNote": "a bitter irony（莫大的諷刺）",
+      "tip": "irony 重音在第一音節 /ˈaɪrəni/，留意 proved 的過去式尾音。"
+    },
+    {
+      "id": "fd12",
+      "text": "A considerate gift often reflects shared memories rather than high price.",
+      "zh": "一份體貼的禮物往往反映共同回憶，而非高昂的價格。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd12.mp3",
+      "hint": "注意形容詞 considerate 與對比片語 rather than。",
+      "phraseNote": "rather than（而非）",
+      "tip": "reflects 字尾 /kts/ 容易弱化，請依單數主詞補上 -s。"
+    },
+    {
+      "id": "fd13",
+      "text": "Master jewelers had no chance to hand down their engraving secrets.",
+      "zh": "珠寶大師們沒有機會將他們的雕刻密技傳承下去。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd13.mp3",
+      "hint": "留意動詞片語 hand down 與名詞 engraving secrets。",
+      "phraseNote": "hand down（代代相傳）",
+      "tip": "hand down 的兩個 d 合併為一拍停頓，別漏掉 hand 結尾的 d。"
+    },
+    {
+      "id": "fd14",
+      "text": "An overlooked receipt finally came to light in a London archive.",
+      "zh": "一張被忽略的收據終於在倫敦檔案館重見天日。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd14.mp3",
+      "hint": "注意形容詞 overlooked、名詞 receipt 與片語 came to light。",
+      "phraseNote": "come to light（重見天日）",
+      "tip": "receipt 的 p 不發音，留意 archive 的 ch 唸 /k/。"
+    },
+    {
+      "id": "fd15",
+      "text": "The rare egg went under the hammer and set a record.",
+      "zh": "這顆稀有彩蛋被公開拍賣，並創下了紀錄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd15.mp3",
+      "hint": "留意兩個拍賣核心片語 went under the hammer 與 set a record。",
+      "phraseNote": "go under the hammer（被公開拍賣）",
+      "tip": "went under 連讀成 /wenˈtʌndər/，set a record 節奏輕快。"
+    },
+    {
+      "id": "fd16",
+      "text": "Competing phone bidders helped the fragile masterpiece fetch millions at auction.",
+      "zh": "競爭激烈的電話競標者讓這件易碎傑作在拍賣會上賣得數百萬。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd16.mp3",
+      "hint": "注意名詞 bidders、動詞 fetch 與片語 at auction。",
+      "phraseNote": "fetch millions at auction（在拍賣會上賣得數百萬）",
+      "tip": "helped 尾音 /t/ 與後方 the 連讀時會弱化，別忘記過去式。"
+    },
+    {
+      "id": "fd17",
+      "text": "Soaring prices often put royal treasures out of reach for museums.",
+      "zh": "飆升的價格常讓皇室珍寶超出公立博物館的負荷範圍。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd17.mp3",
+      "hint": "注意現在分詞 Soaring 與片語 out of reach。",
+      "phraseNote": "out of reach（遙不可及）",
+      "tip": "out of 連讀近似 /ˈaʊɾəv/，留意 treasures 與 museums 的複數 -s。"
+    },
+    {
+      "id": "fd18",
+      "text": "Visitors paused behind glass to gaze at the tiny mechanical blossoms.",
+      "zh": "參觀者在玻璃櫃後駐足，凝視著微小的機械花朵。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd18.mp3",
+      "hint": "留意動詞片語 gaze at 與形容詞 mechanical。",
+      "phraseNote": "gaze at（凝視）",
+      "tip": "gaze at 連讀成 /ɡeɪzæt/，paused 的 -ed 唸 /d/。"
+    },
+    {
+      "id": "fd19",
+      "text": "Strip away the diamonds, and pure artistic discipline still shines through.",
+      "zh": "剝離鑽石的光環，純粹的藝術紀律依然閃耀其中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L19/fd19.mp3",
+      "hint": "注意祈使句開頭 Strip away 與抽象名詞 discipline。",
+      "phraseNote": "strip away（剝離表象）",
+      "tip": "strip away 連音自然，留意 discipline 中的 sc 組合拼法。"
+    },
+    {
+      "id": "fd20",
+      "text": "True craftsmanship stands the test of time long after empires fade.",
+      "zh": "在帝國消逝許久之後，真正的工藝依然經得起時間考驗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L19/fd20.mp3",
+      "hint": "留意核心名詞 craftsmanship 與慣用語 stands the test of time。",
+      "phraseNote": "stand the test of time（經得起時間的考驗）",
+      "tip": "stands the 與 test of 連讀流暢，注意主詞單數動詞要加 -s。"
+    }
+  ]
+}

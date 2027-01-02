@@ -1,0 +1,3098 @@
+{
+  "id": "G2-L24",
+  "num": 24,
+  "label": "第 24 回：從選票到法庭：現代民主社會的司法、監察與官僚運作",
+  "enTitle": "Ballots, Attorneys, and Bureaucracy: How Civic Institutions Function",
+  "relatedReading": "對應高二閱讀第 24 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "ballot",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "選票；投票",
+      "colloc": "cast a secret ballot（投下不記名選票）",
+      "ex": "Every registered voter receives a paper ballot at the local polling station.",
+      "exZh": "每位完成登記的選民都會在當地投票所領到一張紙本選票。",
+      "audioW": "sail-listening/audio/G2-L24/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "civic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "公民的；市民的",
+      "colloc": "civic duty（公民義務）",
+      "ex": "High school students learn how civic institutions protect everyday freedoms.",
+      "exZh": "高中生學習公民機構如何保障日常生活中的自由。",
+      "audioW": "sail-listening/audio/G2-L24/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "constitutional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "憲法的；合憲的",
+      "colloc": "constitutional protection（憲法保障）",
+      "ex": "Judges decided whether the new surveillance rule violated constitutional principles.",
+      "exZh": "法官裁定這項新的監控規定是否違反了憲法原則。",
+      "audioW": "sail-listening/audio/G2-L24/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "official",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "公務員；官員；官方的",
+      "colloc": "a government official（政府官員）",
+      "ex": "The election official verified each signature before counting the sealed ballots.",
+      "exZh": "選務官員在計算彌封選票前逐一核對了每個簽名。",
+      "audioW": "sail-listening/audio/G2-L24/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "comply",
+      "type": "word",
+      "pos": "v.",
+      "zh": "遵守；依規定辦理",
+      "colloc": "comply with regulations（遵守法規）",
+      "ex": "All local agencies must comply with the updated data privacy guidelines.",
+      "exZh": "所有地方機關都必須遵守最新修訂的資料隱私準則。",
+      "audioW": "sail-listening/audio/G2-L24/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "policy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "政策；方針",
+      "colloc": "public policy（公共政策）",
+      "ex": "Citizens attended the town meeting to debate the city's housing policy.",
+      "exZh": "市民參加鎮民大會，針對市政府的住宅政策展開辯論。",
+      "audioW": "sail-listening/audio/G2-L24/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "controversial",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有爭議的；引起爭論的",
+      "colloc": "a controversial ruling（具爭議的裁決）",
+      "ex": "The controversial tax bill sparked heated arguments across the entire country.",
+      "exZh": "這項具爭議性的稅改法案在全國各地引發激烈爭論。",
+      "audioW": "sail-listening/audio/G2-L24/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "attorney",
+      "type": "word",
+      "pos": "n.",
+      "zh": "律師；檢察官",
+      "colloc": "a defense attorney（辯護律師）",
+      "ex": "The defense attorney questioned the witness carefully about the missing documents.",
+      "exZh": "辯護律師針對遺失的文件仔細訊問了那名證人。",
+      "audioW": "sail-listening/audio/G2-L24/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "confront",
+      "type": "word",
+      "pos": "v.",
+      "zh": "面對；質問；對質",
+      "colloc": "confront a witness（與證人對質）",
+      "ex": "Lawmakers used the public hearing to confront officials over wasted funds.",
+      "exZh": "議員利用公聽會就公款浪費問題當面質問官員。",
+      "audioW": "sail-listening/audio/G2-L24/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "thorough",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "徹底的；詳盡的",
+      "colloc": "a thorough investigation（徹底的調查）",
+      "ex": "The oversight committee promised a thorough review of every single contract.",
+      "exZh": "監察委員會承諾對每一份合約進行徹底審查。",
+      "audioW": "sail-listening/audio/G2-L24/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "convict",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "判罪；定罪；囚犯",
+      "colloc": "convict a suspect（判嫌疑人有罪）",
+      "ex": "Without solid physical evidence, the jury refused to convict the defendant.",
+      "exZh": "在缺乏確鑿物證的情況下，陪審團拒絕判被告有罪。",
+      "audioW": "sail-listening/audio/G2-L24/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "code",
+      "type": "word",
+      "pos": "n.",
+      "zh": "法典；規範；代碼",
+      "colloc": "the criminal code（刑法典）",
+      "ex": "Legal scholars suggested revising the outdated sections of the civil code.",
+      "exZh": "法學學者建議修訂民法典中已過時的條文。",
+      "audioW": "sail-listening/audio/G2-L24/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "strict",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴格的；嚴密的",
+      "colloc": "strict guidelines（嚴格的準則）",
+      "ex": "Courtrooms enforce strict rules to guarantee fair treatment for both sides.",
+      "exZh": "法庭執行嚴格規定，以確保雙方都獲得公平對待。",
+      "audioW": "sail-listening/audio/G2-L24/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "ban",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "禁止；禁令",
+      "colloc": "impose a strict ban（實施嚴格禁令）",
+      "ex": "The council voted to ban officials from accepting expensive private gifts.",
+      "exZh": "議會表決通過，禁止官員收受昂貴的私人禮物。",
+      "audioW": "sail-listening/audio/G2-L24/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "torture",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "酷刑；折磨",
+      "colloc": "prohibit torture（禁止酷刑）",
+      "ex": "International treaties forbid the use of torture during police interrogations.",
+      "exZh": "國際條約禁止警方在偵訊過程中使用酷刑。",
+      "audioW": "sail-listening/audio/G2-L24/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "prisoner",
+      "type": "word",
+      "pos": "n.",
+      "zh": "囚犯；受刑人",
+      "colloc": "prisoner rights（受刑人權益）",
+      "ex": "Independent inspectors visit prisons regularly to check how prisoners are treated.",
+      "exZh": "獨立監察員定期探訪監獄，檢視受刑人受到的對待。",
+      "audioW": "sail-listening/audio/G2-L24/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "punishment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "懲罰；處分",
+      "colloc": "fair punishment（公正的處罰）",
+      "ex": "Judges must ensure that the punishment fits the seriousness of the crime.",
+      "exZh": "法官必須確保懲罰的輕重與罪行的嚴重程度相符。",
+      "audioW": "sail-listening/audio/G2-L24/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "offense",
+      "type": "word",
+      "pos": "n.",
+      "zh": "罪行；違規；冒犯",
+      "colloc": "a minor offense（輕微違規）",
+      "ex": "A first-time traffic offense usually results in a warning or small fine.",
+      "exZh": "初犯交通違規通常只會收到警告或小額罰單。",
+      "audioW": "sail-listening/audio/G2-L24/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "conviction",
+      "type": "word",
+      "pos": "n.",
+      "zh": "定罪；堅定信念",
+      "colloc": "overturn a conviction（推翻定罪判決）",
+      "ex": "New DNA testing eventually overturned the man's wrongful conviction.",
+      "exZh": "新的 DNA 檢測最終推翻了這名男子的冤罪判決。",
+      "audioW": "sail-listening/audio/G2-L24/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "intervene",
+      "type": "word",
+      "pos": "v.",
+      "zh": "介入；干預；調停",
+      "colloc": "intervene in a dispute（介入爭端）",
+      "ex": "The higher court had to intervene when local officials ignored the ruling.",
+      "exZh": "當地官員無視裁決時，上級法院不得不出面介入。",
+      "audioW": "sail-listening/audio/G2-L24/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "commission",
+      "type": "word",
+      "pos": "n.",
+      "zh": "委員會；委託",
+      "colloc": "an oversight commission（監察委員會）",
+      "ex": "An independent commission was formed to monitor campaign spending fairly.",
+      "exZh": "當局成立了獨立委員會，以公正監督競選經費。",
+      "audioW": "sail-listening/audio/G2-L24/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "chairperson",
+      "type": "word",
+      "pos": "n.",
+      "zh": "主席；主持人",
+      "colloc": "committee chairperson（委員會主席）",
+      "ex": "The chairperson called the hearing to order and announced the speaking rules.",
+      "exZh": "主席宣布聽證會開始，並說明發言規則。",
+      "audioW": "sail-listening/audio/G2-L24/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "confidential",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "機密的；保密的",
+      "colloc": "confidential records（機密檔案）",
+      "ex": "Clerks must keep confidential witness addresses locked in a secure cabinet.",
+      "exZh": "書記官必須將機密的證人住址鎖在安全檔案櫃中。",
+      "audioW": "sail-listening/audio/G2-L24/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "witness",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "證人；目擊者；見證",
+      "colloc": "an eyewitness account（目擊證人證詞）",
+      "ex": "A reliable witness stepped forward to describe what happened outside the bank.",
+      "exZh": "一位可靠的目擊證人挺身而出，描述銀行外發生的經過。",
+      "audioW": "sail-listening/audio/G2-L24/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "bureaucracy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "官僚體制；繁複行政程序",
+      "colloc": "slow bureaucracy（緩慢的官僚體制）",
+      "ex": "Small business owners often complain that bureaucracy slows down routine permits.",
+      "exZh": "小企業主常抱怨官僚體制拖慢了例行許可證的核發。",
+      "audioW": "sail-listening/audio/G2-L24/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "accommodate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "容納；配合；遷就",
+      "colloc": "accommodate special needs（配合特殊需求）",
+      "ex": "Voting centers added ramps and large-print sheets to accommodate elderly citizens.",
+      "exZh": "投票所增設坡道與大字版選票，以配合年長公民的需求。",
+      "audioW": "sail-listening/audio/G2-L24/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "requirement",
+      "type": "word",
+      "pos": "n.",
+      "zh": "規定；必要條件；要求",
+      "colloc": "a legal requirement（法定要件）",
+      "ex": "Bringing valid photo identification is a standard requirement at most offices.",
+      "exZh": "攜帶附照片的有效證件是多數公家機關的基本規定。",
+      "audioW": "sail-listening/audio/G2-L24/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "urgent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "緊急的；迫切的",
+      "colloc": "an urgent appeal（緊急上訴／呼籲）",
+      "ex": "The emergency relief fund was designed to handle urgent community needs.",
+      "exZh": "這筆緊急救濟基金是為了因應迫切的社區需求而設立。",
+      "audioW": "sail-listening/audio/G2-L24/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "relief",
+      "type": "word",
+      "pos": "n.",
+      "zh": "救濟；寬慰；減輕",
+      "colloc": "disaster relief（災害救濟）",
+      "ex": "Families affected by the flood finally received financial relief last week.",
+      "exZh": "受水患影響的家庭上週終於領到了財務救濟金。",
+      "audioW": "sail-listening/audio/G2-L24/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "anticipate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "預期；提前因應",
+      "colloc": "anticipate high turnout（預期高投票率）",
+      "ex": "Election planners anticipated heavy turnout and printed extra ballot sheets early.",
+      "exZh": "選務規劃人員預期投票率會很高，便提早加印了額外選票。",
+      "audioW": "sail-listening/audio/G2-L24/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "alter",
+      "type": "word",
+      "pos": "v.",
+      "zh": "修改；改變",
+      "colloc": "alter existing rules（修改現行規定）",
+      "ex": "No single official has the power to alter court records privately.",
+      "exZh": "沒有任何單一官員有權私下竄改法院紀錄。",
+      "audioW": "sail-listening/audio/G2-L24/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "intervention",
+      "type": "word",
+      "pos": "n.",
+      "zh": "介入；干預；干涉",
+      "colloc": "judicial intervention（司法介入）",
+      "ex": "Timely intervention by consumer advocates stopped the unfair billing practice.",
+      "exZh": "消費者權益倡議者的及時介入，阻止了這項不公平的收費做法。",
+      "audioW": "sail-listening/audio/G2-L24/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "violate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "違反；侵犯",
+      "colloc": "violate civil rights（侵犯公民權利）",
+      "ex": "Searching a home without a warrant can violate basic privacy rights.",
+      "exZh": "沒有搜索票就搜查民宅可能會侵犯基本隱私權。",
+      "audioW": "sail-listening/audio/G2-L24/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "violation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "違規；侵犯行為",
+      "colloc": "a safety violation（安全違規）",
+      "ex": "Inspectors fined the factory for a serious environmental violation.",
+      "exZh": "稽查人員因嚴重的環保違規行為對該工廠開罰。",
+      "audioW": "sail-listening/audio/G2-L24/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "contemplate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "審慎考慮；沉思",
+      "colloc": "contemplate reform（審慎考慮改革）",
+      "ex": "The senate is contemplating major reforms to speed up court hearings.",
+      "exZh": "參議院正審慎考慮重大改革，以加快法庭審理速度。",
+      "audioW": "sail-listening/audio/G2-L24/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "cast a ballot",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "投下選票",
+      "colloc": "cast a ballot in person（親自投下選票）",
+      "ex": "Millions of citizens lined up early to cast a ballot on election day.",
+      "exZh": "數百萬名公民在選舉日一早就排隊準備投下選票。",
+      "audioW": "sail-listening/audio/G2-L24/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "comply with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "遵守；依循",
+      "colloc": "comply with court orders（遵守法院命令）",
+      "ex": "Every public contractor is required to comply with strict transparency rules.",
+      "exZh": "每家政府承包商都必須遵守嚴格的資訊公開規定。",
+      "audioW": "sail-listening/audio/G2-L24/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "judicial review",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "司法審查；違憲審查",
+      "colloc": "subject to judicial review（接受司法審查）",
+      "ex": "Through judicial review, courts can strike down laws that conflict with the constitution.",
+      "exZh": "透過司法審查，法院可以宣告牴觸憲法的法律無效。",
+      "audioW": "sail-listening/audio/G2-L24/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "constitutional right",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "憲法保障的權利",
+      "colloc": "protect constitutional rights（保障憲法權利）",
+      "ex": "Free speech and fair trials are widely recognized as core constitutional rights.",
+      "exZh": "言論自由與公平審判被公認為核心的憲法保障權利。",
+      "audioW": "sail-listening/audio/G2-L24/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "in vain",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "徒勞無功；白費力氣",
+      "colloc": "protest in vain（徒勞抗議）",
+      "ex": "Residents feared their petitions would be in vain unless lawmakers listened.",
+      "exZh": "居民擔心除非議員願意傾聽，否則他們的請願將徒勞無功。",
+      "audioW": "sail-listening/audio/G2-L24/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "seek relief",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "尋求救濟；申請紓困",
+      "colloc": "seek legal relief（尋求法律救濟）",
+      "ex": "Small farmers visited the county office to seek relief after the typhoon.",
+      "exZh": "小農在颱風過後前往縣府辦公室申請救濟補助。",
+      "audioW": "sail-listening/audio/G2-L24/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "stand trial",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "受審；出庭受審",
+      "colloc": "stand trial for fraud（因詐欺案受審）",
+      "ex": "The former executive will stand trial next month for tax fraud.",
+      "exZh": "這名前高階主管將於下個月因逃漏稅案出庭受審。",
+      "audioW": "sail-listening/audio/G2-L24/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "beyond a reasonable doubt",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "毫無合理懷疑",
+      "colloc": "prove guilt beyond a reasonable doubt（毫無合理懷疑地證明有罪）",
+      "ex": "Prosecutors must prove a defendant's guilt beyond a reasonable doubt.",
+      "exZh": "檢察官必須在毫無合理懷疑的標準下證明被告有罪。",
+      "audioW": "sail-listening/audio/G2-L24/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "cut through red tape",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "破除繁文縟節",
+      "colloc": "cut through red tape quickly（迅速破除繁文縟節）",
+      "ex": "The new online portal helps citizens cut through red tape when renewing licenses.",
+      "exZh": "新的線上入口網站能幫助民眾在換發證照時省去繁文縟節。",
+      "audioW": "sail-listening/audio/G2-L24/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "under oath",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "宣誓作證；在宣誓下",
+      "colloc": "testify under oath（宣誓作證）",
+      "ex": "Lying under oath during a court hearing is a serious criminal offense.",
+      "exZh": "在法庭審理期間宣誓後作偽證是一項嚴重的刑事罪行。",
+      "audioW": "sail-listening/audio/G2-L24/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "rule of law",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "法治；依法行政",
+      "colloc": "uphold the rule of law（維護法治）",
+      "ex": "Under the rule of law, even top leaders must obey the same legal code.",
+      "exZh": "在法治原則下，就連最高領導人也必須遵守同一套法典。",
+      "audioW": "sail-listening/audio/G2-L24/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "checks and balances",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "權力制衡機制",
+      "colloc": "a system of checks and balances（權力制衡制度）",
+      "ex": "Checks and balances prevent any single branch of government from abusing power.",
+      "exZh": "權力制衡機制能防止任何單一政府部門濫用職權。",
+      "audioW": "sail-listening/audio/G2-L24/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "public hearing",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "公聽會",
+      "colloc": "hold a public hearing（舉辦公聽會）",
+      "ex": "The city council scheduled a public hearing before voting on the transit fee.",
+      "exZh": "市議會在表決交通費率前安排了一場公聽會。",
+      "audioW": "sail-listening/audio/G2-L24/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "file a complaint",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "提出申訴；正式檢舉",
+      "colloc": "file a formal complaint（提出正式申訴）",
+      "ex": "Citizens can file a complaint online if an agency refuses to release public records.",
+      "exZh": "若機關拒絕公開政府檔案，民眾可以上網提出申訴。",
+      "audioW": "sail-listening/audio/G2-L24/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "uphold the standard",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "維護標準；堅守準則",
+      "colloc": "uphold ethical standards（堅守倫理標準）",
+      "ex": "Independent judges work hard to uphold the standard of impartiality in every case.",
+      "exZh": "獨立的法官致力於在每起案件中維護公正不偏的標準。",
+      "audioW": "sail-listening/audio/G2-L24/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L24/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Every citizen should verify the official instructions before casting a ballot at the civic center.",
+      "zh": "每位公民在公民中心投票前，都應該先確認官方指示。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c01.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "citizen"
+        },
+        " should verify the ",
+        {
+          "blank": "official"
+        },
+        " instructions before ",
+        {
+          "blank": "casting"
+        },
+        " a ",
+        {
+          "blank": "ballot"
+        },
+        " at the ",
+        {
+          "blank": "civic"
+        },
+        " center."
+      ],
+      "choices": [
+        "costing",
+        "casting",
+        "office",
+        "civic",
+        "civil",
+        "ballet",
+        "official",
+        "ballot",
+        "citizen"
+      ],
+      "phraseNote": "cast a ballot（投下選票）；civic center（公民中心／市民活動中心）。",
+      "tip": "留意 ballot（選票）與 ballet（芭蕾）的尾音差異，以及 civic 與 civil 的字尾辨別。"
+    },
+    {
+      "id": "c02",
+      "text": "Although the new policy sounded controversial, lawmakers insisted it followed strict constitutional standards.",
+      "zh": "雖然這項新政策聽起來頗具爭議，但議員堅持它符合嚴格的憲法標準。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c02.mp3",
+      "tokens": [
+        "Although the new ",
+        {
+          "blank": "policy"
+        },
+        " sounded ",
+        {
+          "blank": "controversial"
+        },
+        ", lawmakers ",
+        {
+          "blank": "insisted"
+        },
+        " it followed ",
+        {
+          "blank": "strict"
+        },
+        " ",
+        {
+          "blank": "constitutional"
+        },
+        " standards."
+      ],
+      "choices": [
+        "policy",
+        "constitution",
+        "restricted",
+        "conversational",
+        "police",
+        "insisted",
+        "strict",
+        "constitutional",
+        "controversial"
+      ],
+      "phraseNote": "constitutional standards（憲法標準）；insist that...（堅持……）。",
+      "tip": "區分 policy（政策）與 police（警察）的重音位置，並聽清 strict 開頭的子音群。"
+    },
+    {
+      "id": "c03",
+      "text": "The defense attorney prepared a thorough argument to confront the weak claims in court.",
+      "zh": "辯護律師準備了詳盡的論點，要在法庭上反駁那些薄弱的指控。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c03.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "defense"
+        },
+        " ",
+        {
+          "blank": "attorney"
+        },
+        " prepared a ",
+        {
+          "blank": "thorough"
+        },
+        " argument to ",
+        {
+          "blank": "confront"
+        },
+        " the weak ",
+        {
+          "blank": "claims"
+        },
+        " in court."
+      ],
+      "choices": [
+        "claims",
+        "thorough",
+        "confront",
+        "comfort",
+        "clams",
+        "through",
+        "defense",
+        "journey",
+        "attorney"
+      ],
+      "phraseNote": "defense attorney（辯護律師）；confront claims（正面反駁指控）。",
+      "tip": "thorough（徹底的）發音接近 /ˈθɝːoʊ/，切勿與 through（穿過）混淆。"
+    },
+    {
+      "id": "c04",
+      "text": "Without reliable proof, the jury refused to convict the suspect of such a serious offense.",
+      "zh": "在沒有可靠證據的情況下，陪審團拒絕判這名嫌疑人犯下如此嚴重的罪行。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c04.mp3",
+      "tokens": [
+        "Without ",
+        {
+          "blank": "reliable"
+        },
+        " proof, the jury ",
+        {
+          "blank": "refused"
+        },
+        " to ",
+        {
+          "blank": "convict"
+        },
+        " the ",
+        {
+          "blank": "suspect"
+        },
+        " of such a serious ",
+        {
+          "blank": "offense"
+        },
+        "."
+      ],
+      "choices": [
+        "convict",
+        "respect",
+        "suspect",
+        "convince",
+        "reliable",
+        "confused",
+        "offense",
+        "refused",
+        "defense"
+      ],
+      "phraseNote": "convict A of B（判 A 犯下 B 罪）；serious offense（重罪）。",
+      "tip": "convict 作動詞時重音在第二音節 /kənˈvɪkt/，與 convince 尾音不同。"
+    },
+    {
+      "id": "c05",
+      "text": "International codes place a strict ban on torture and require humane treatment for every prisoner.",
+      "zh": "國際法規嚴格禁止酷刑，並要求對每位受刑人給予人道待遇。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c05.mp3",
+      "tokens": [
+        "International ",
+        {
+          "blank": "codes"
+        },
+        " place a strict ",
+        {
+          "blank": "ban"
+        },
+        " on ",
+        {
+          "blank": "torture"
+        },
+        " and require ",
+        {
+          "blank": "humane"
+        },
+        " treatment for every ",
+        {
+          "blank": "prisoner"
+        },
+        "."
+      ],
+      "choices": [
+        "codes",
+        "torture",
+        "human",
+        "prisoner",
+        "ban",
+        "pan",
+        "coats",
+        "teacher",
+        "humane"
+      ],
+      "phraseNote": "place a strict ban on...（對……實施嚴格禁令）；humane treatment（人道待遇）。",
+      "tip": "分辨 humane（人道的，重音在後）與 human（人類的），以及 ban 與 pan 的字首音。"
+    },
+    {
+      "id": "c06",
+      "text": "An independent commission will intervene whenever local agencies fail to comply with transparency rules.",
+      "zh": "只要地方機關未遵守資訊公開規定，獨立委員會就會出面介入。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c06.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "independent"
+        },
+        " ",
+        {
+          "blank": "commission"
+        },
+        " will ",
+        {
+          "blank": "intervene"
+        },
+        " whenever local agencies fail to ",
+        {
+          "blank": "comply"
+        },
+        " with ",
+        {
+          "blank": "transparency"
+        },
+        " rules."
+      ],
+      "choices": [
+        "apply",
+        "commission",
+        "independent",
+        "comply",
+        "transparency",
+        "intervene",
+        "permission",
+        "committee",
+        "interview"
+      ],
+      "phraseNote": "comply with（遵守）；independent commission（獨立委員會）。",
+      "tip": "留意 intervene（介入）與 interview（面試）的字尾音，以及 comply 與 apply 的字首差異。"
+    },
+    {
+      "id": "c07",
+      "text": "During the public hearing, the chairperson reminded witnesses that they were speaking under oath.",
+      "zh": "在公聽會上，主席提醒證人們他們是在宣誓下作證。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c07.mp3",
+      "tokens": [
+        "During the ",
+        {
+          "blank": "public"
+        },
+        " ",
+        {
+          "blank": "hearing"
+        },
+        ", the ",
+        {
+          "blank": "chairperson"
+        },
+        " reminded ",
+        {
+          "blank": "witnesses"
+        },
+        " that they were speaking under ",
+        {
+          "blank": "oath"
+        },
+        "."
+      ],
+      "choices": [
+        "public",
+        "oath",
+        "witnesses",
+        "hearing",
+        "wearing",
+        "both",
+        "chairperson",
+        "publish",
+        "weaknesses"
+      ],
+      "phraseNote": "public hearing（公聽會）；under oath（在宣誓下）。",
+      "tip": "witnesses 複數結尾多一個音節 /ɪz/，oath 結尾是咬舌無聲 /θ/。"
+    },
+    {
+      "id": "c08",
+      "text": "Clerks must lock confidential files safely so that nobody can alter official court records.",
+      "zh": "書記官必須將機密檔案妥善上鎖，以免有人竄改官方的法院紀錄。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c08.mp3",
+      "tokens": [
+        "Clerks must lock ",
+        {
+          "blank": "confidential"
+        },
+        " ",
+        {
+          "blank": "files"
+        },
+        " safely so that nobody can ",
+        {
+          "blank": "alter"
+        },
+        " ",
+        {
+          "blank": "official"
+        },
+        " court ",
+        {
+          "blank": "records"
+        },
+        "."
+      ],
+      "choices": [
+        "confident",
+        "records",
+        "recalls",
+        "files",
+        "piles",
+        "official",
+        "alter",
+        "confidential",
+        "altar"
+      ],
+      "phraseNote": "confidential files（機密檔案）；alter records（竄改紀錄）。",
+      "tip": "區分 confidential（機密的）與 confident（有自信的），以及動詞 alter 與名詞 altar。"
+    },
+    {
+      "id": "c09",
+      "text": "Slow bureaucracy often frustrates citizens who urgently seek relief after a sudden natural disaster.",
+      "zh": "緩慢的官僚體制常讓在突發天災後急需救濟的民眾感到沮喪。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c09.mp3",
+      "tokens": [
+        "Slow ",
+        {
+          "blank": "bureaucracy"
+        },
+        " often ",
+        {
+          "blank": "frustrates"
+        },
+        " citizens who ",
+        {
+          "blank": "urgently"
+        },
+        " ",
+        {
+          "blank": "seek"
+        },
+        " ",
+        {
+          "blank": "relief"
+        },
+        " after a sudden natural disaster."
+      ],
+      "choices": [
+        "belief",
+        "seek",
+        "bureaucracy",
+        "democracy",
+        "frustrates",
+        "currently",
+        "urgently",
+        "relief",
+        "sick"
+      ],
+      "phraseNote": "seek relief（尋求救濟）；slow bureaucracy（緩慢的官僚程序）。",
+      "tip": "留意 relief（救濟）與 belief（信念）的字首音，並熟悉 bureaucracy 的重音在第二音節。"
+    },
+    {
+      "id": "c10",
+      "text": "The new digital portal helps small businesses cut through red tape and meet each requirement.",
+      "zh": "這個新的數位入口網站能協助小企業破除繁文縟節並符合各項規定。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c10.mp3",
+      "tokens": [
+        "The new ",
+        {
+          "blank": "digital"
+        },
+        " portal ",
+        {
+          "blank": "helps"
+        },
+        " small businesses cut through red ",
+        {
+          "blank": "tape"
+        },
+        " and ",
+        {
+          "blank": "meet"
+        },
+        " each ",
+        {
+          "blank": "requirement"
+        },
+        "."
+      ],
+      "choices": [
+        "digital",
+        "meet",
+        "keeps",
+        "meat",
+        "type",
+        "requirement",
+        "retirement",
+        "tape",
+        "helps"
+      ],
+      "phraseNote": "cut through red tape（破除繁文縟節）；meet a requirement（符合規定）。",
+      "tip": "注意 requirement（規定）與 retirement（退休）只差中間音節，聽力測驗常考辨音。"
+    },
+    {
+      "id": "c11",
+      "text": "Because election staff anticipated heavy turnout, they printed an extra batch of paper sheets.",
+      "zh": "由於選務人員預期投票率會很高，他們多印了一批紙本選票。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c11.mp3",
+      "tokens": [
+        "Because election staff ",
+        {
+          "blank": "anticipated"
+        },
+        " heavy ",
+        {
+          "blank": "turnout"
+        },
+        ", they ",
+        {
+          "blank": "printed"
+        },
+        " an extra ",
+        {
+          "blank": "batch"
+        },
+        " of paper ",
+        {
+          "blank": "sheets"
+        },
+        "."
+      ],
+      "choices": [
+        "patch",
+        "participated",
+        "printed",
+        "planted",
+        "anticipated",
+        "seats",
+        "sheets",
+        "batch",
+        "turnout"
+      ],
+      "phraseNote": "anticipate heavy turnout（預期高投票率）；a batch of（一批）。",
+      "tip": "區分 batch（一批）與 patch（補丁），以及 sheets 的長母音 /iː/ 與咬舌 /ʃ/。"
+    },
+    {
+      "id": "c12",
+      "text": "Several legal scholars are contemplating reforms that would shorten routine delays in regional courts.",
+      "zh": "幾位法學學者正審慎考慮能縮短地方法院例行延宕的改革方案。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c12.mp3",
+      "tokens": [
+        "Several legal ",
+        {
+          "blank": "scholars"
+        },
+        " are ",
+        {
+          "blank": "contemplating"
+        },
+        " ",
+        {
+          "blank": "reforms"
+        },
+        " that would shorten ",
+        {
+          "blank": "routine"
+        },
+        " ",
+        {
+          "blank": "delays"
+        },
+        " in regional courts."
+      ],
+      "choices": [
+        "reports",
+        "reforms",
+        "delays",
+        "routine",
+        "contemplating",
+        "dollars",
+        "scholars",
+        "relays",
+        "complaining"
+      ],
+      "phraseNote": "contemplate reforms（審慎考慮改革）；routine delays（例行延宕）。",
+      "tip": "contemplating 與 complaining 音近，留意中間的 /təm/ 音節。"
+    },
+    {
+      "id": "c13",
+      "text": "A fair punishment should match the actual offense rather than reflect personal anger or bias.",
+      "zh": "公正的懲罰應該與實際罪行相稱，而非反映個人憤怒或偏見。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c13.mp3",
+      "tokens": [
+        "A fair ",
+        {
+          "blank": "punishment"
+        },
+        " should ",
+        {
+          "blank": "match"
+        },
+        " the actual ",
+        {
+          "blank": "offense"
+        },
+        " rather than reflect ",
+        {
+          "blank": "personal"
+        },
+        " anger or ",
+        {
+          "blank": "bias"
+        },
+        "."
+      ],
+      "choices": [
+        "march",
+        "bias",
+        "personnel",
+        "publish",
+        "match",
+        "punishment",
+        "personal",
+        "offense",
+        "fence"
+      ],
+      "phraseNote": "rather than（而非）；match the offense（與罪行相稱）。",
+      "tip": "留意 personal（個人的，重音在前）與 personnel（人事部門，重音在後）的差別。"
+    },
+    {
+      "id": "c14",
+      "text": "Inspectors discovered a serious safety violation and issued an urgent order to halt operations.",
+      "zh": "稽查員發現一項嚴重的安全違規，並發布緊急命令要求暫停運作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c14.mp3",
+      "tokens": [
+        "Inspectors ",
+        {
+          "blank": "discovered"
+        },
+        " a serious safety ",
+        {
+          "blank": "violation"
+        },
+        " and ",
+        {
+          "blank": "issued"
+        },
+        " an ",
+        {
+          "blank": "urgent"
+        },
+        " order to halt ",
+        {
+          "blank": "operations"
+        },
+        "."
+      ],
+      "choices": [
+        "violation",
+        "operations",
+        "violent",
+        "options",
+        "current",
+        "urgent",
+        "discovered",
+        "covered",
+        "issued"
+      ],
+      "phraseNote": "safety violation（安全違規）；issue an order（發布命令）。",
+      "tip": "聽清 violation（違規）與 violent（暴力的）詞尾不同，以及 issued 的過去式 -d 尾音。"
+    },
+    {
+      "id": "c15",
+      "text": "Through judicial review, independent courts can strike down rules that violate basic constitutional rights.",
+      "zh": "透過司法審查，獨立法院可以宣告侵犯基本憲法權利的規定無效。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c15.mp3",
+      "tokens": [
+        "Through ",
+        {
+          "blank": "judicial"
+        },
+        " ",
+        {
+          "blank": "review"
+        },
+        ", independent courts can ",
+        {
+          "blank": "strike"
+        },
+        " down rules that ",
+        {
+          "blank": "violate"
+        },
+        " basic constitutional ",
+        {
+          "blank": "rights"
+        },
+        "."
+      ],
+      "choices": [
+        "strike",
+        "writes",
+        "rights",
+        "judicial",
+        "stroke",
+        "revise",
+        "review",
+        "violate",
+        "official"
+      ],
+      "phraseNote": "judicial review（司法審查）；strike down（宣告無效）。",
+      "tip": "rights（權利）與 writes（寫）同音，須靠前後文 constitutional 來判斷拼字。"
+    },
+    {
+      "id": "c16",
+      "text": "Our system of checks and balances ensures no single branch can rule without public oversight.",
+      "zh": "我們的權力制衡制度確保沒有任何單一部門能在缺乏公眾監督下執政。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c16.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "system"
+        },
+        " of ",
+        {
+          "blank": "checks"
+        },
+        " and ",
+        {
+          "blank": "balances"
+        },
+        " ensures no single ",
+        {
+          "blank": "branch"
+        },
+        " can rule without public ",
+        {
+          "blank": "oversight"
+        },
+        "."
+      ],
+      "choices": [
+        "branch",
+        "branches",
+        "oversight",
+        "system",
+        "bench",
+        "balances",
+        "checks",
+        "overtime",
+        "cheeks"
+      ],
+      "phraseNote": "checks and balances（權力制衡）；public oversight（公眾監督）。",
+      "tip": "分辨 checks（制衡）與 cheeks（臉頰）的母音長短，以及 branch 與 bench 的差別。"
+    },
+    {
+      "id": "c17",
+      "text": "Poll workers added wider booths to accommodate elderly voters and anyone with mobility challenges.",
+      "zh": "選務人員增設了更寬敞的圈票處，以配合年長選民及行動不便者的需求。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c17.mp3",
+      "tokens": [
+        "Poll ",
+        {
+          "blank": "workers"
+        },
+        " added wider ",
+        {
+          "blank": "booths"
+        },
+        " to ",
+        {
+          "blank": "accommodate"
+        },
+        " ",
+        {
+          "blank": "elderly"
+        },
+        " voters and anyone with ",
+        {
+          "blank": "mobility"
+        },
+        " challenges."
+      ],
+      "choices": [
+        "mobility",
+        "accumulate",
+        "ability",
+        "boots",
+        "booths",
+        "elderly",
+        "accommodate",
+        "workers",
+        "orderly"
+      ],
+      "phraseNote": "accommodate elderly voters（配合年長選民的需求）；voting booth（圈票處）。",
+      "tip": "booths 結尾有 /ðz/ 音，別與 boots 混淆；accommodate 留意中間的 /kɑːm/。"
+    },
+    {
+      "id": "c18",
+      "text": "Prosecutors must prove a defendant's guilt beyond a reasonable doubt before securing a conviction.",
+      "zh": "檢察官必須在毫無合理懷疑的標準下證明被告有罪，才能使其定罪。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c18.mp3",
+      "tokens": [
+        "Prosecutors must ",
+        {
+          "blank": "prove"
+        },
+        " a defendant's ",
+        {
+          "blank": "guilt"
+        },
+        " beyond a ",
+        {
+          "blank": "reasonable"
+        },
+        " ",
+        {
+          "blank": "doubt"
+        },
+        " before securing a ",
+        {
+          "blank": "conviction"
+        },
+        "."
+      ],
+      "choices": [
+        "conviction",
+        "prove",
+        "guilt",
+        "condition",
+        "built",
+        "double",
+        "reasonable",
+        "approve",
+        "doubt"
+      ],
+      "phraseNote": "beyond a reasonable doubt（毫無合理懷疑）；secure a conviction（使之定罪）。",
+      "tip": "doubt 中的 b 不發音 /daʊt/；guilt（有罪）與 built（建造）字首音不同。"
+    },
+    {
+      "id": "c19",
+      "text": "Citizens felt their petitions were in vain until an oversight intervention forced officials to respond.",
+      "zh": "民眾原本覺得他們的請願徒勞無功，直到監察介入迫使官員回應。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/c19.mp3",
+      "tokens": [
+        "Citizens felt their ",
+        {
+          "blank": "petitions"
+        },
+        " were in ",
+        {
+          "blank": "vain"
+        },
+        " until an ",
+        {
+          "blank": "oversight"
+        },
+        " ",
+        {
+          "blank": "intervention"
+        },
+        " forced officials to ",
+        {
+          "blank": "respond"
+        },
+        "."
+      ],
+      "choices": [
+        "invention",
+        "intervention",
+        "vain",
+        "positions",
+        "report",
+        "respond",
+        "vein",
+        "oversight",
+        "petitions"
+      ],
+      "phraseNote": "in vain（徒勞無功）；oversight intervention（監察介入）。",
+      "tip": "vain（徒勞的）與 vein（靜脈）同音，須靠固定片語 in vain 辨識；區分 intervention 與 invention。"
+    },
+    {
+      "id": "c20",
+      "text": "Anyone who believes a tax payment was calculated unfairly can file a formal complaint online.",
+      "zh": "任何認為稅款計算不公的人，都可以上網提出正式申訴。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/c20.mp3",
+      "tokens": [
+        "Anyone who believes a ",
+        {
+          "blank": "tax"
+        },
+        " ",
+        {
+          "blank": "payment"
+        },
+        " was ",
+        {
+          "blank": "calculated"
+        },
+        " unfairly can ",
+        {
+          "blank": "file"
+        },
+        " a formal ",
+        {
+          "blank": "complaint"
+        },
+        " online."
+      ],
+      "choices": [
+        "payment",
+        "complete",
+        "tasks",
+        "tax",
+        "pavement",
+        "complaint",
+        "calculated",
+        "file",
+        "fill"
+      ],
+      "phraseNote": "file a formal complaint（提出正式申訴）；tax payment（稅款繳納）。",
+      "tip": "留意 payment（付款）與 pavement（人行道）、file（提交）與 fill（填滿）的母音差異。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "ballot / civic",
+      "sentence": "While some citizens dismiss a single ballot as powerless, local school and transit policies are frequently decided by just a few hundred votes.",
+      "sentenceZh": "雖然有些公民認為一張選票微不足道，但地方的學校與交通政策往往就取決於短短幾百票的差距。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m01.mp3",
+      "prompt": "說話者想強調什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "多數選民對學校與交通政策缺乏興趣，因此投票率偏低"
+        },
+        {
+          "key": "B",
+          "text": "地方選舉的選票統計常出現誤差，需要重新驗票"
+        },
+        {
+          "key": "C",
+          "text": "看似微小的個人選票，其實足以左右切身的地方政策"
+        },
+        {
+          "key": "D",
+          "text": "公民應該把注意力放在全國大選，而非地方事務"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "While 引導讓步，先點出「一張選票無力」的常見想法，再用後半句「幾百票就決定政策」反駁，強調每一票都很關鍵。",
+      "phraseNote": "dismiss A as B（把 A 輕忽為 B）；frequently decided by（經常取決於）。",
+      "tip": "聽到句首 While 要預期前後語意對比，說話者的真正立場落在後半句。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "bureaucracy / red tape",
+      "sentence": "Bureaucracy gets a bad reputation for slowing everything down, yet standardized paperwork is precisely what prevents officials from handing out favors to their friends.",
+      "sentenceZh": "官僚體制常因拖慢一切效率而名聲不佳，但標準化的書面流程正是防止官員徇私圖利親友的關鍵。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m02.mp3",
+      "prompt": "說話者對官僚體制的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然行政程序偏慢，但書面規範能有效防止官員私相授受"
+        },
+        {
+          "key": "B",
+          "text": "標準化的書面文件已完全過時，應該全面廢除以提升效率"
+        },
+        {
+          "key": "C",
+          "text": "官員經常利用繁瑣的紙本流程，暗中偏袒自己的親朋好友"
+        },
+        {
+          "key": "D",
+          "text": "民眾對官僚體制的不滿毫無根據，因為實際效率其實很高"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "yet 轉折出說話者的核心看法：官僚程序雖慢，但標準化文件具備防弊功能，因此態度是「肯定其制度必要性」。",
+      "phraseNote": "get a bad reputation（名聲不佳）；hand out favors（私相授受、給好處）。",
+      "tip": "留意轉折詞 yet 與強調結構 precisely what，答案重點通常緊跟在後。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "judicial review / constitutional",
+      "sentence": "Even when a controversial law enjoys strong support in parliament, courts can still strike it down through judicial review if it violates constitutional rights.",
+      "sentenceZh": "即使一項具爭議的法律在國會獲得強力支持，只要它侵犯憲法權利，法院仍可透過司法審查宣告其無效。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m03.mp3",
+      "prompt": "這句話主要說明司法審查的什麼功能？",
+      "options": [
+        {
+          "key": "A",
+          "text": "國會議員可以透過司法審查，推翻法院作出的爭議判決"
+        },
+        {
+          "key": "B",
+          "text": "只要獲得國會多數支持，任何法案都能自動符合憲法規範"
+        },
+        {
+          "key": "C",
+          "text": "法院必須尊重國會決議，不能對已通過的法律進行干涉"
+        },
+        {
+          "key": "D",
+          "text": "法院能以憲法為依據，制衡並否決違憲的多數立法"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even when 帶出讓步條件（國會強力支持），主句說明法院仍可宣告違憲法律無效，凸顯權力制衡。",
+      "phraseNote": "strike down（宣告法律無效）；enjoy strong support（獲得強力支持）。",
+      "tip": "注意 Even when... still... 的句型，重點在後段法院的制衡權力。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "beyond a reasonable doubt / convict",
+      "sentence": "A defense attorney does not have to prove who actually committed the crime; rather, showing that the prosecution's evidence leaves reasonable doubt is enough to block a conviction.",
+      "sentenceZh": "辯護律師不必證明究竟是誰犯下罪行；相反地，只要指出檢方證據仍存有合理懷疑，就足以阻止定罪。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m04.mp3",
+      "prompt": "說話者想釐清法庭審理中的哪項原則？",
+      "options": [
+        {
+          "key": "A",
+          "text": "辯護律師必須找出真正的兇手，被告才能獲得無罪釋放"
+        },
+        {
+          "key": "B",
+          "text": "只要能動搖檢方證據的確定性，辯方就無須另行指認真兇"
+        },
+        {
+          "key": "C",
+          "text": "檢察官與辯護律師在法庭上承擔完全相同的舉證責任"
+        },
+        {
+          "key": "D",
+          "text": "只要陪審團對案件有絲毫興趣，就會立刻判處被告有罪"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "not... rather...（不是……而是……）明確界定辯護律師的職責：只需提出合理懷疑，不必找出真兇。",
+      "phraseNote": "block a conviction（阻止定罪）；leave reasonable doubt（留有合理懷疑）。",
+      "tip": "聽到 rather 時特別專注，它會把前句的迷思修正為正確觀點。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "confidential / witness",
+      "sentence": "Although the public deserves to know how hearings unfold, the commission must keep witness identities confidential so ordinary people feel safe coming forward.",
+      "sentenceZh": "雖然大眾有權了解聽證會的進展，但委員會仍必須對證人身分保密，好讓一般民眾敢於挺身而出。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m05.mp3",
+      "prompt": "說話者認為委員會為何必須保密？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了保障證人安全，讓一般民眾願意放心出面作證"
+        },
+        {
+          "key": "B",
+          "text": "為了避免聽證會的過程被媒體過度報導而拖延進度"
+        },
+        {
+          "key": "C",
+          "text": "因為委員會不希望民眾知道政府內部的審查流程"
+        },
+        {
+          "key": "D",
+          "text": "因為多數證人提供的資料並不具備公開的價值"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "so 引導目的子句：保密不是為了黑箱作業，而是為了讓普通人安心作證。",
+      "phraseNote": "come forward（挺身而出、出面作證）；unfold（展開、進行）。",
+      "tip": "留意 Although 後的轉折主句與 so 引導的目的原因。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "torture / reliable",
+      "sentence": "Strict laws ban torture not only because it is cruel, but also because frightened prisoners will confess to almost anything just to stop the pain.",
+      "sentenceZh": "嚴格的法律禁止酷刑，不僅因為它殘忍，更因為恐懼的囚犯為了止痛幾乎什麼都會認罪。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m06.mp3",
+      "prompt": "根據說話者，禁止酷刑的另一項重要理由為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "酷刑會耗費過多警力與監獄管理預算"
+        },
+        {
+          "key": "B",
+          "text": "多數受刑人在承受痛苦後仍會拒絕開口招供"
+        },
+        {
+          "key": "C",
+          "text": "使用酷刑會違反警察局內部的例行輪班規定"
+        },
+        {
+          "key": "D",
+          "text": "逼供得來的自白並不可靠，囚犯可能只為止痛而亂認罪"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "not only... but also... 強調除了人道理由，酷刑逼出的供詞缺乏真實性。",
+      "phraseNote": "confess to（承認某罪行）；just to stop the pain（只為了止痛）。",
+      "tip": "聽到 not only... but also... 時，考題常針對 but also 後方的進階理由發問。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "comply with / oversight",
+      "sentence": "Passing strict privacy rules means little unless an independent oversight office actually checks whether agencies comply with them.",
+      "sentenceZh": "制定嚴格的隱私規定意義不大，除非有獨立的監察機構實際查核各機關是否確實遵守。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m07.mp3",
+      "prompt": "說話者最擔心什麼情況？",
+      "options": [
+        {
+          "key": "A",
+          "text": "獨立監察機構的權力過大，會干擾各機關的日常運作"
+        },
+        {
+          "key": "B",
+          "text": "法規若缺乏獨立機構的實際稽核，很可能淪為空談"
+        },
+        {
+          "key": "C",
+          "text": "現行的隱私規定過於嚴苛，讓公務機關難以配合執行"
+        },
+        {
+          "key": "D",
+          "text": "民眾對政府機關的隱私保護措施普遍缺乏基本了解"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "means little unless...（意義不大，除非……）點出「光有法律不夠，必須有獨立監督落實」。",
+      "phraseNote": "mean little（沒什麼意義）；comply with（遵守）。",
+      "tip": "注意否定語氣 means little 與條件詞 unless 的搭配。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "urgent / relief",
+      "sentence": "After the earthquake, cutting through red tape allowed county officials to deliver urgent relief within forty-eight hours instead of waiting weeks for routine approvals.",
+      "sentenceZh": "地震過後，破除繁文縟節讓縣府官員得以在四十八小時內送達緊急救濟，而不必等上數週的例行核准。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m08.mp3",
+      "prompt": "說話者對縣府這次的做法有何評價？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為跳過例行審核程序會導致救濟金發放嚴重不公"
+        },
+        {
+          "key": "B",
+          "text": "批評官員等了四十八小時才開始發放物資，動作太慢"
+        },
+        {
+          "key": "C",
+          "text": "肯定簡化行政流程能大幅加快災後的緊急救援速度"
+        },
+        {
+          "key": "D",
+          "text": "建議未來所有政府補助案都應等待數週的標準審查"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "allowed... within forty-eight hours instead of waiting weeks 呈現鮮明對比，正面肯定彈性簡化流程的效率。",
+      "phraseNote": "cut through red tape（破除繁文縟節）；routine approvals（例行核准）。",
+      "tip": "留意 instead of 前後的時間對比（48小時 vs. 數週），即可掌握說話者的肯定態度。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "conviction / alter",
+      "sentence": "Once fresh forensic evidence surfaced, the appeals panel did not hesitate to overturn the decade-old conviction, proving the justice system can correct its own mistakes.",
+      "sentenceZh": "新的鑑識證據一出現，上訴合議庭便毫不猶豫地推翻了十年前的定罪判決，證明司法體系有能力修正自身錯誤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m09.mp3",
+      "prompt": "說話者認為這項判決代表了什麼意義？",
+      "options": [
+        {
+          "key": "A",
+          "text": "十年前的鑑識技術完全不可信，所有舊案都應重審"
+        },
+        {
+          "key": "B",
+          "text": "司法制度具備自我修正的能力，願意依新證據平反誤判"
+        },
+        {
+          "key": "C",
+          "text": "上訴合議庭在未經充分討論的情況下就草率推翻原判"
+        },
+        {
+          "key": "D",
+          "text": "新證據出現後，法院通常會拖延多年才願意重新開庭"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "did not hesitate to overturn... proving the justice system can correct its own mistakes 明確肯定司法的自我修正機制。",
+      "phraseNote": "surface（浮現、曝光）；overturn a conviction（推翻定罪）。",
+      "tip": "留意句尾分詞構句 proving...，它直接總結了說話者的核心觀點。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "public hearing / in vain",
+      "sentence": "Residents worried their comments at the public hearing would be in vain, yet the council actually altered two major clauses of the zoning bill the very next week.",
+      "sentenceZh": "居民原以為在公聽會上發表的意見會徒勞無功，但議會隔週真的修改了分區法案中的兩項主要條款。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m10.mp3",
+      "prompt": "這句話傳達出什麼結果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "市議會無視居民反對，照原案通過了整份分區法案"
+        },
+        {
+          "key": "B",
+          "text": "居民因為擔心白費力氣，最後決定集體缺席公聽會"
+        },
+        {
+          "key": "C",
+          "text": "公聽會的討論陷入僵局，導致法案被無限期擱置"
+        },
+        {
+          "key": "D",
+          "text": "居民的發聲發揮了實質影響，促使議會修改法案內容"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "yet 轉折了原本「徒勞無功」的擔憂，actually altered 證實公民參與確實帶來具體改變。",
+      "phraseNote": "in vain（徒勞無功）；alter clauses（修改條款）。",
+      "tip": "注意 worried... yet actually... 的轉折結構，結果與原本的擔心相反。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "accommodate / ballot",
+      "sentence": "Providing large-print ballots and wheelchair ramps is not a special favor; it is a basic requirement if we want every eligible citizen to vote freely.",
+      "sentenceZh": "提供大字版選票與輪椅坡道並非特別施捨，而是確保每位合格公民都能自由投票的基本要件。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m11.mp3",
+      "prompt": "說話者對投票所無障礙設施的看法為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這屬於保障平等投票權的基本配備，而非額外的特殊恩惠"
+        },
+        {
+          "key": "B",
+          "text": "只有大型投票所才需要考量這些設施，小站可依預算決定"
+        },
+        {
+          "key": "C",
+          "text": "增設這些設施會增加選務負擔，應由選民自行提前申請"
+        },
+        {
+          "key": "D",
+          "text": "大字版選票容易洩漏投票秘密，因此不建議全面推廣"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "not a special favor; it is a basic requirement 以鮮明對比強調無障礙設施是公民權的基本保障。",
+      "phraseNote": "not A; it is B（不是 A，而是 B）；eligible citizen（具資格的公民）。",
+      "tip": "聽到 not a special favor 後，重點會落在分號後的定義句。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "chairperson / confront",
+      "sentence": "Rather than letting the debate turn into personal attacks, the chairperson kept the committee focused on verifying the exact tax records.",
+      "sentenceZh": "主席沒有讓這場辯論演變成個人攻擊，而是讓委員會專注於查核確切的稅務紀錄。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m12.mp3",
+      "prompt": "說話者如何描述這位主席的表現？",
+      "options": [
+        {
+          "key": "A",
+          "text": "主席偏袒特定委員，阻止其他人對稅務紀錄提出質疑"
+        },
+        {
+          "key": "B",
+          "text": "主席對現場失控的爭吵束手無策，只能提早結束會議"
+        },
+        {
+          "key": "C",
+          "text": "主席有效引導會議焦點，避免討論偏離到人身攻擊"
+        },
+        {
+          "key": "D",
+          "text": "主席要求委員暫停查核稅務紀錄，先處理人事糾紛"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Rather than... kept the committee focused on... 讚許主席專業控場，讓討論回歸事實查核。",
+      "phraseNote": "turn into personal attacks（演變成人身攻擊）；keep focused on（保持專注於）。",
+      "tip": "留意 Rather than 後方是被避免掉的壞情況，主句才是實際發生的正面做法。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "punishment / offense",
+      "sentence": "Critics argue that handing out harsh prison sentences for minor administrative offenses only crowds jails without making neighborhoods any safer.",
+      "sentenceZh": "批評者主張，對輕微的行政違規判處嚴厲刑期只會讓監獄人滿為患，卻無助於提升社區安全。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m13.mp3",
+      "prompt": "批評者反對這項做法的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "輕微行政違規應該改由地方警察直接現場開罰即可"
+        },
+        {
+          "key": "B",
+          "text": "嚴厲刑期雖然能大幅降低犯罪率，但監獄建設費用太高"
+        },
+        {
+          "key": "C",
+          "text": "多數民眾認為行政違規比暴力犯罪更危害社區治安"
+        },
+        {
+          "key": "D",
+          "text": "對輕微違規施以重罰既造成監獄擁擠，又無法改善治安"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "only crowds jails without making neighborhoods any safer 清楚列出兩大弊端：監獄超載且無助治安。",
+      "phraseNote": "hand out sentences（判處刑期）；administrative offense（行政違規）。",
+      "tip": "注意 only... without... 結構，常表達「有副作用卻沒好處」的批判立場。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "anticipate / official",
+      "sentence": "Good election officials do not wait for long lines to spark frustration; they anticipate peak hours and assign extra clerks ahead of time.",
+      "sentenceZh": "優秀的選務官員不會等到大排長龍引發民怨才處理；他們會預判尖峰時段並提前增派書記人員。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m14.mp3",
+      "prompt": "說話者認為優秀的選務官員具備哪項特質？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能主動預估投票尖峰並提早調度人力，避免現場壅塞"
+        },
+        {
+          "key": "B",
+          "text": "會在選民抱怨之後迅速道歉，並延長晚間的投票時間"
+        },
+        {
+          "key": "C",
+          "text": "習慣依照往年固定人數排班，不會隨意更動人力配置"
+        },
+        {
+          "key": "D",
+          "text": "會限制尖峰時段入場的選民人數，以維持投票所秩序"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "do not wait... they anticipate... and assign extra clerks ahead of time 凸顯「提前因應」的主動精神。",
+      "phraseNote": "spark frustration（引發不滿）；ahead of time（提前）。",
+      "tip": "聽到 do not wait... 後，留意分號後正面描述的實際做法。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "rule of law / official",
+      "sentence": "The true test of the rule of law is not how quickly ordinary citizens are fined, but whether senior officials face the exact same legal standard when they break the rules.",
+      "sentenceZh": "法治真正的考驗不在於對一般民眾開罰的速度有多快，而在於高階官員違法時是否也面對完全相同的法律標準。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m15.mp3",
+      "prompt": "說話者認為衡量「法治」最關鍵的指標是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "政府對一般市民開立罰單與催繳罰款的行政效率"
+        },
+        {
+          "key": "B",
+          "text": "高階官員違法時是否與平民一樣受到同等法律約束"
+        },
+        {
+          "key": "C",
+          "text": "法律條文是否寫得足夠簡單，讓所有民眾都能讀懂"
+        },
+        {
+          "key": "D",
+          "text": "法院每年審理的案件總數是否比前一年有所增加"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "not A, but B 結構明確指出：高層是否同樣受法律約束，才是法治的核心檢驗。",
+      "phraseNote": "the true test of（對……的真正考驗）；face the same legal standard（面對相同的法律標準）。",
+      "tip": "抓住 not... but whether... 的焦點轉移，答案在 but 後方。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "contemplate / code",
+      "sentence": "Before altering a decades-old civil code, lawmakers ought to contemplate how small wording changes could affect thousands of everyday rental contracts.",
+      "sentenceZh": "在修改沿用數十年的民法典之前，議員應該審慎考慮微小的字句更動會如何影響數以千計的日常租賃合約。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m16.mp3",
+      "prompt": "說話者對修法提出什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "沿用數十年的法典早已不合時宜，應該儘速全面重寫"
+        },
+        {
+          "key": "B",
+          "text": "租賃合約屬於私人事務，不應受到民法典條文的規範"
+        },
+        {
+          "key": "C",
+          "text": "修法前應仔細評估措辭微調對大眾日常契約的連鎖影響"
+        },
+        {
+          "key": "D",
+          "text": "議員應該直接交由房東與房客自行決定合約的法律效力"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Before altering... ought to contemplate... 提醒修法須謹慎評估看似微小的措辭變動所帶來的廣泛影響。",
+      "phraseNote": "decades-old（沿用數十年的）；wording changes（措辭更動）。",
+      "tip": "留意 ought to（應該）表達的建議語氣，重點在於謹慎評估後果。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "intervention / policy",
+      "sentence": "While national intervention can rescue a struggling city budget, local leaders worry it often comes with strict strings attached that limit community choices.",
+      "sentenceZh": "雖然中央介入可以挽救吃緊的城市預算，但地方領袖擔心這往往附帶嚴格條件，進而限縮社區的自主選擇。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m17.mp3",
+      "prompt": "地方領袖對中央介入的顧慮是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "接受中央協助可能附帶嚴苛條件，削弱地方的決策自主權"
+        },
+        {
+          "key": "B",
+          "text": "中央政府提供的預算援助金額通常不足以解決財務危機"
+        },
+        {
+          "key": "C",
+          "text": "市民會反對中央介入，因為這會導致地方稅率立即調漲"
+        },
+        {
+          "key": "D",
+          "text": "中央官員不熟悉地方預算格式，容易造成會計作業延誤"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "comes with strict strings attached that limit community choices 點出「附帶條件、限縮自主權」的擔憂。",
+      "phraseNote": "strings attached（附帶條件）；struggling budget（吃緊的預算）。",
+      "tip": "熟悉慣用語 strings attached（附帶條件），就能秒懂地方領袖的顧慮。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "under oath / witness",
+      "sentence": "Testifying under oath does not magically prevent mistakes in memory, which is why attorneys cross-check every witness account against timestamps and receipts.",
+      "sentenceZh": "宣誓作證並不會神奇地消除記憶誤差，這正是律師會用時間戳記與收據逐一交叉比對每份證詞的原因。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m18.mp3",
+      "prompt": "說話者為什麼提到時間戳記與收據？",
+      "options": [
+        {
+          "key": "A",
+          "text": "說明證人宣誓後仍常刻意說謊，因此必須收集財務資料"
+        },
+        {
+          "key": "B",
+          "text": "批評律師過於依賴紙本收據，忽略了證人的現場感受"
+        },
+        {
+          "key": "C",
+          "text": "解釋法院規定每位證人出庭時都必須隨身攜帶消費收據"
+        },
+        {
+          "key": "D",
+          "text": "說明人類記憶難免出錯，故須以客觀紀錄查核證詞真偽"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "does not magically prevent mistakes in memory, which is why... 解釋交叉比對客觀證據的必要性。",
+      "phraseNote": "cross-check A against B（用 B 交叉比對 A）；timestamps（時間戳記）。",
+      "tip": "聽到 which is why 時，前後構成因果關係：記憶會出錯 → 需要客觀佐證。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "violation / file a complaint",
+      "sentence": "When employees know they can file a confidential complaint without fearing retaliation, internal violations are usually caught long before they grow into public scandals.",
+      "sentenceZh": "當員工知道自己可以匿名申訴而不必擔心報復時，內部違規往往在演變成公開醜聞前就能被及早揪出。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/m19.mp3",
+      "prompt": "說話者想強調保密申訴機制的什麼好處？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能減少員工對主管的誤會，讓辦公室氣氛更加融洽"
+        },
+        {
+          "key": "B",
+          "text": "能讓內部問題及早曝光並處理，避免惡化成重大醜聞"
+        },
+        {
+          "key": "C",
+          "text": "能取代外部監察委員會的功能，大幅節省公部門開支"
+        },
+        {
+          "key": "D",
+          "text": "能讓媒體更快速取得內部消息，提高新聞報導的準確度"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "caught long before they grow into public scandals 點出保密吹哨機制的「防微杜漸」效果。",
+      "phraseNote": "fear retaliation（擔心遭到報復）；grow into public scandals（演變成公開醜聞）。",
+      "tip": "留意 long before 的時間先後關係，重點在於「提早發現、避免擴大」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "checks and balances / standard",
+      "sentence": "Checks and balances can make lawmaking look messy and slow from the outside, yet that built-in friction is what keeps democratic standards intact over generations.",
+      "sentenceZh": "權力制衡從外部看來或許讓立法顯得混亂又緩慢，但這種內建的摩擦機制正是讓民主標準得以世代維繫的關鍵。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/m20.mp3",
+      "prompt": "說話者如何看待權力制衡帶來的「摩擦與緩慢」？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這是民主制度設計不良的缺陷，應設法加快立法流程"
+        },
+        {
+          "key": "B",
+          "text": "覺得外部觀察者誤解了立法速度，其實議會效率非常高"
+        },
+        {
+          "key": "C",
+          "text": "肯定這種必要的制衡阻力，認為它能長久守護民主準則"
+        },
+        {
+          "key": "D",
+          "text": "主張只有在新興民主國家才需要透過摩擦來建立標準"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "yet that built-in friction is what keeps democratic standards intact 表達高度肯定：看似沒效率的制衡正是保護民主的護欄。",
+      "phraseNote": "built-in friction（內建的摩擦／阻力）；keep... intact（使……保持完整無損）。",
+      "tip": "聽到 yet 轉折後，留意 intact（完整無損）所傳達的正面評價。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you already check where your polling station is before election day?",
+      "stemZh": "你在選舉日之前已經查好自己的投票所在哪裡了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the ballet performance starts at seven in the main hall.",
+          "zh": "對啊，芭蕾舞演出七點在主廳開始。",
+          "audio": "sail-listening/audio/G2-L24/r01_a.mp3",
+          "trap": "近音陷阱：把 ballot / polling 聯想到 ballet（芭蕾）。"
+        },
+        {
+          "key": "B",
+          "text": "I did—it's at the elementary school just two blocks from my house.",
+          "zh": "查好了——就在離我家只有兩個街區的國小裡。",
+          "audio": "sail-listening/audio/G2-L24/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I don't think the weather will rain on Saturday morning.",
+          "zh": "沒有，我覺得週六早上應該不會下雨。",
+          "audio": "sail-listening/audio/G2-L24/r01_c.mp3",
+          "trap": "答非所問：對方問投票所位置，不是問天氣。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can drop your library books off at the front desk.",
+          "zh": "沒問題，你可以把圖書館的書放在櫃檯歸還。",
+          "audio": "sail-listening/audio/G2-L24/r01_d.mp3",
+          "trap": "情境離題：與投票所查詢無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "check where your polling station is ↔ I did—it's at the elementary school two blocks away",
+      "explanation": "問句詢問是否已確認投票所位置，(B) 直接回應已查好並說出地點，最自然切題。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did the city council decide to hold another public hearing on the parking policy?",
+      "stemZh": "市議會為什麼決定針對停車政策再辦一場公聽會？",
+      "stemAudio": "sail-listening/audio/G2-L24/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the new parking garage has three underground levels.",
+          "zh": "因為新的停車場有三層地下室。",
+          "audio": "sail-listening/audio/G2-L24/r02_a.mp3",
+          "trap": "關鍵字陷阱：只抓到 parking，未回答為何加開公聽會。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I heard the concert hall has excellent acoustics.",
+          "zh": "對啊，我聽說那間音樂廳的音響效果很棒。",
+          "audio": "sail-listening/audio/G2-L24/r02_b.mp3",
+          "trap": "同字陷阱：把 hearing（公聽會）誤當作「聽覺／音樂會」。"
+        },
+        {
+          "key": "C",
+          "text": "They already voted on the school lunch menu last Tuesday.",
+          "zh": "他們上週二已經表決完學校營養午餐菜單了。",
+          "audio": "sail-listening/audio/G2-L24/r02_c.mp3",
+          "trap": "話題偏離：回答的是無關議題。"
+        },
+        {
+          "key": "D",
+          "text": "Too many neighborhood residents asked for a chance to voice their concerns.",
+          "zh": "太多社區居民要求有機會表達他們的疑慮。",
+          "audio": "sail-listening/audio/G2-L24/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why hold another public hearing ↔ Too many residents asked for a chance to voice their concerns",
+      "explanation": "問句詢問為何加開公聽會，(D) 說明許多居民希望表達意見，直接回應原因。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Excuse me, what documents do I need to meet the requirement for renewing my ID?",
+      "stemZh": "請問換發身分證需要準備哪些文件才能符合規定？",
+      "stemAudio": "sail-listening/audio/G2-L24/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Just bring your old card, one recent photo, and a filled-out application sheet.",
+          "zh": "只要帶舊證件、一張近期照片和填好的申請表就好。",
+          "audio": "sail-listening/audio/G2-L24/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The office closes at five, so you should come back tomorrow.",
+          "zh": "辦公室五點關門，所以你明天再來吧。",
+          "audio": "sail-listening/audio/G2-L24/r03_b.mp3",
+          "trap": "答非所問：問的是「需要什麼文件」，不是「營業時間」。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I really enjoyed reading the new civic history textbook.",
+          "zh": "對啊，我真的很喜歡讀那本新的公民歷史課本。",
+          "audio": "sail-listening/audio/G2-L24/r03_c.mp3",
+          "trap": "文意離題：與換發證件所需文件毫無關聯。"
+        },
+        {
+          "key": "D",
+          "text": "No, my brother retired from the city government last spring.",
+          "zh": "沒有，我哥哥去年春天從市政府退休了。",
+          "audio": "sail-listening/audio/G2-L24/r03_d.mp3",
+          "trap": "近音陷阱：把 requirement（規定）誤聽成 retirement（退休）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "what documents to meet the requirement ↔ old card, recent photo, and filled-out application sheet",
+      "explanation": "問句詢問換證必備文件，(A) 清楚列出所需三樣物品，最直接實用。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How did your civic studies presentation on checks and balances go this morning?",
+      "stemZh": "你今天早上關於權力制衡的公民報告進行得怎麼樣？",
+      "stemAudio": "sail-listening/audio/G2-L24/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I paid by check because my credit card wasn't working.",
+          "zh": "我用支票付款，因為我的信用卡刷不過。",
+          "audio": "sail-listening/audio/G2-L24/r04_a.mp3",
+          "trap": "同字陷阱：把 checks（制衡）誤會成 check（支票）。"
+        },
+        {
+          "key": "B",
+          "text": "It's hard to keep my balance when I ride a crowded bus.",
+          "zh": "在擁擠的公車上很難保持身體平衡。",
+          "audio": "sail-listening/audio/G2-L24/r04_b.mp3",
+          "trap": "同字陷阱：把 balances 誤當成身體平衡。"
+        },
+        {
+          "key": "C",
+          "text": "Pretty well—the teacher liked our real-life example of judicial review.",
+          "zh": "蠻順利的——老師很喜歡我們舉的司法審查實例。",
+          "audio": "sail-listening/audio/G2-L24/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't checked my bank account balance this week.",
+          "zh": "沒有，我這週還沒查過銀行帳戶餘額。",
+          "audio": "sail-listening/audio/G2-L24/r04_d.mp3",
+          "trap": "同字陷阱：把 checks and balances 聯想到銀行餘額。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did your presentation on checks and balances go ↔ Pretty well—liked our example of judicial review",
+      "explanation": "問句關心公民課報告的表現，(C) 回覆「蠻順利」並補充老師的回饋，最符合情境。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Are all companies required to comply with the updated data privacy code?",
+      "stemZh": "所有公司都必須遵守最新修訂的資料隱私規範嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I forgot the Wi-Fi code for the third-floor study room.",
+          "zh": "我忘了三樓自習室的無線網路密碼。",
+          "audio": "sail-listening/audio/G2-L24/r05_a.mp3",
+          "trap": "同字陷阱：把 code（法規／規範）誤當作網路密碼。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, any firm handling customer records must follow it by next month.",
+          "zh": "是的，任何處理客戶紀錄的公司都必須在下個月前落實。",
+          "audio": "sail-listening/audio/G2-L24/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't apply for the summer internship at that company.",
+          "zh": "沒有，我沒有申請那家公司的暑期實習。",
+          "audio": "sail-listening/audio/G2-L24/r05_c.mp3",
+          "trap": "近音陷阱：把 comply（遵守）誤聽成 apply（申請）。"
+        },
+        {
+          "key": "D",
+          "text": "That's a very comfortable coat for cold winter mornings.",
+          "zh": "那件外套在寒冷的冬晨穿起來很舒服。",
+          "audio": "sail-listening/audio/G2-L24/r05_d.mp3",
+          "trap": "近音陷阱：把 code 誤聽成 coat（外套）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "required to comply with the updated code ↔ Yes, any firm must follow it by next month",
+      "explanation": "問句確認企業是否都須遵守新隱私規範，(B) 以 must follow it 呼應 comply with，準確回答。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why did the defense attorney ask the judge to pause the hearing?",
+      "stemZh": "辯護律師為什麼請求法官暫停審理？",
+      "stemAudio": "sail-listening/audio/G2-L24/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She needed extra time to review a new batch of confidential records.",
+          "zh": "她需要額外時間來審閱一批新的機密檔案。",
+          "audio": "sail-listening/audio/G2-L24/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "He bought a brand-new suit before starting his job at the bank.",
+          "zh": "他在銀行上班前買了一套全新西裝。",
+          "audio": "sail-listening/audio/G2-L24/r06_b.mp3",
+          "trap": "文意離題：與法庭暫停審理毫無關係。"
+        },
+        {
+          "key": "C",
+          "text": "Because the courtroom air conditioner was way too noisy.",
+          "zh": "因為法庭的冷氣聲音實在太大了。",
+          "audio": "sail-listening/audio/G2-L24/r06_c.mp3",
+          "trap": "不合常理：通常不會只因冷氣吵就由辯護律師正式聲請暫停開庭。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I returned the borrowed umbrella to my classmate yesterday.",
+          "zh": "對啊，我昨天把借來的雨傘還給同學了。",
+          "audio": "sail-listening/audio/G2-L24/r06_d.mp3",
+          "trap": "近音陷阱：把 attorney 聯想或答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why ask the judge to pause the hearing ↔ needed extra time to review new confidential records",
+      "explanation": "問句詢問辯護律師聲請休庭的原因，(A) 指出要審閱新一批機密檔案，符合法庭實務。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Do you think the new online portal actually helps cut through red tape?",
+      "stemZh": "你覺得這個新的線上入口網站真的有助於破除繁文縟節嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I ran out of red tape while wrapping those gift boxes.",
+          "zh": "沒有，我包裝那些禮盒時紅色膠帶用完了。",
+          "audio": "sail-listening/audio/G2-L24/r07_a.mp3",
+          "trap": "字面陷阱：把慣用語 red tape（繁文縟節）直譯成「紅色膠帶」。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the scissors on my desk are sharp enough to cut thick paper.",
+          "zh": "對啊，我桌上的剪刀夠利，可以剪厚紙。",
+          "audio": "sail-listening/audio/G2-L24/r07_b.mp3",
+          "trap": "字面陷阱：抓到 cut 卻完全沒聽懂慣用語。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—I renewed my permit in ten minutes instead of standing in line.",
+          "zh": "絕對有——我十分鐘就辦好換證，不用現場排隊。",
+          "audio": "sail-listening/audio/G2-L24/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The art museum's new entrance gate looks very modern.",
+          "zh": "美術館的新入口大門看起來很現代。",
+          "audio": "sail-listening/audio/G2-L24/r07_d.mp3",
+          "trap": "近音／同字陷阱：把 portal（網站入口）誤當作實體大門。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "helps cut through red tape ↔ Definitely—renewed my permit in ten minutes instead of standing in line",
+      "explanation": "cut through red tape 意為「簡化繁瑣行政程序」，(C) 以十分鐘辦好換證具體佐證，最恰當。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Wait—is it true that the appeals court overturned the man's conviction?",
+      "stemZh": "等等——上訴法院真的推翻了那名男子的定罪判決嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, he convinced everyone to join the weekend cleanup team.",
+          "zh": "對啊，他說服了大家一起參加週末淨灘。",
+          "audio": "sail-listening/audio/G2-L24/r08_a.mp3",
+          "trap": "近音陷阱：把 conviction（定罪）誤聽成 convince（說服）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the tennis court is closed for resurfacing until Friday.",
+          "zh": "沒有，網球場整修地面到週五才開放。",
+          "audio": "sail-listening/audio/G2-L24/r08_b.mp3",
+          "trap": "同字陷阱：把 court（法院）誤當成「球場」。"
+        },
+        {
+          "key": "C",
+          "text": "I usually turn over my pancakes after two minutes.",
+          "zh": "我通常兩分鐘後就會把鬆餅翻面。",
+          "audio": "sail-listening/audio/G2-L24/r08_c.mp3",
+          "trap": "同字陷阱：把 overturn（推翻判決）誤聯想到翻鬆餅。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, new lab tests proved he couldn't have been at the scene.",
+          "zh": "是的，新的實驗室檢測證明他當時不可能在現場。",
+          "audio": "sail-listening/audio/G2-L24/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "overturned the man's conviction ↔ Yes, new lab tests proved he couldn't have been at the scene",
+      "explanation": "問句確認是否推翻定罪，(D) 證實並說明新檢測證明他不在場，回應精準。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Can ordinary citizens file a complaint if a local agency ignores their request?",
+      "stemZh": "如果地方機關無視民眾的申請，一般公民可以提出申訴嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, just put those loose sheets into the blue folder.",
+          "zh": "沒問題，把那些散頁放進藍色資料夾就好。",
+          "audio": "sail-listening/audio/G2-L24/r09_a.mp3",
+          "trap": "同字陷阱：把 file（正式提交）誤當成「歸檔進資料夾」。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I completed the math worksheet before dinner.",
+          "zh": "對啊，我晚餐前就寫完數學學習單了。",
+          "audio": "sail-listening/audio/G2-L24/r09_b.mp3",
+          "trap": "近音陷阱：把 complaint（申訴）誤聽成 complete（完成）。"
+        },
+        {
+          "key": "C",
+          "text": "Of course—there's an independent oversight office specifically for that.",
+          "zh": "當然可以——有一個獨立的監察單位專門處理這類申訴。",
+          "audio": "sail-listening/audio/G2-L24/r09_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the travel agency hasn't confirmed our hotel booking yet.",
+          "zh": "沒有，旅行社還沒確認我們的飯店訂房。",
+          "audio": "sail-listening/audio/G2-L24/r09_d.mp3",
+          "trap": "同字陷阱：把 local agency（地方機關）誤聯想到旅行社。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "file a complaint if an agency ignores their request ↔ Of course—independent oversight office for that",
+      "explanation": "問句詢問能否提出申訴，(C) 肯定回應並指出有專門的獨立監察單位受理，最合適。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why was the factory hit with such a heavy fine this morning?",
+      "stemZh": "那家工廠今天早上為什麼被開了這麼重的一張罰單？",
+      "stemAudio": "sail-listening/audio/G2-L24/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inspectors found a major safety violation during a surprise check.",
+          "zh": "稽查員在突襲檢查時發現了一項重大安全違規。",
+          "audio": "sail-listening/audio/G2-L24/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I'm doing fine, thanks for asking about my cold.",
+          "zh": "我好多了，謝謝你關心我的感冒。",
+          "audio": "sail-listening/audio/G2-L24/r10_b.mp3",
+          "trap": "同字陷阱：把 fine（罰款）誤當作「身體很好」。"
+        },
+        {
+          "key": "C",
+          "text": "The band played a really loud violin solo at the end.",
+          "zh": "樂團在最後演奏了一段很大聲的小提琴獨奏。",
+          "audio": "sail-listening/audio/G2-L24/r10_c.mp3",
+          "trap": "近音陷阱：聯想到 violin，與罰款無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, it's much heavier than the box we carried yesterday.",
+          "zh": "對啊，它比我們昨天搬的那個箱子重多了。",
+          "audio": "sail-listening/audio/G2-L24/r10_d.mp3",
+          "trap": "字面陷阱：把 heavy fine（高額罰款）誤解成重量很重。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why hit with a heavy fine ↔ Inspectors found a major safety violation",
+      "explanation": "問句詢問工廠受重罰的原因，(A) 說明稽查發現重大安全違規，因果清楚。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Did the chairperson allow extra time for questions at the end of the session?",
+      "stemZh": "主席在會議尾聲有開放額外的提問時間嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, that wooden chair has been sitting in the hallway all week.",
+          "zh": "沒有，那張木頭椅子整個禮拜都放在走廊上。",
+          "audio": "sail-listening/audio/G2-L24/r11_a.mp3",
+          "trap": "字面陷阱：只抓到 chairperson 中的 chair（椅子）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the winter sports season starts right after New Year's.",
+          "zh": "對啊，冬季運動賽季在新年後馬上就開始了。",
+          "audio": "sail-listening/audio/G2-L24/r11_b.mp3",
+          "trap": "近音陷阱：把 session（會議）誤聽成 season（季節）。"
+        },
+        {
+          "key": "C",
+          "text": "I forgot to set my alarm clock for six-thirty this morning.",
+          "zh": "我今天早上忘了設六點半的鬧鐘。",
+          "audio": "sail-listening/audio/G2-L24/r11_c.mp3",
+          "trap": "文意離題：與會議提問時間無關。"
+        },
+        {
+          "key": "D",
+          "text": "Only ten minutes, because the committee had another urgent vote scheduled.",
+          "zh": "只有十分鐘，因為委員會還排了另一場緊急表決。",
+          "audio": "sail-listening/audio/G2-L24/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "allow extra time for questions ↔ Only ten minutes, because another urgent vote was scheduled",
+      "explanation": "問句詢問是否開放額外提問時間，(D) 回答只有十分鐘並說明原因，自然真實。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "How are polling stations accommodating elderly voters who have trouble standing in line?",
+      "stemZh": "投票所如何配合不便久站排隊的年長選民？",
+      "stemAudio": "sail-listening/audio/G2-L24/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The hotel can accommodate up to two hundred guests for the conference.",
+          "zh": "這間飯店可以容納多達兩百位研討會賓客。",
+          "audio": "sail-listening/audio/G2-L24/r12_a.mp3",
+          "trap": "同字陷阱：雖用到 accommodate，但談的是飯店容納人數而非投票所。"
+        },
+        {
+          "key": "B",
+          "text": "They set up priority seating and a dedicated express lane near the entrance.",
+          "zh": "他們在入口附近設了優先座位區與專屬快速通道。",
+          "audio": "sail-listening/audio/G2-L24/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, my grandfather has lived in this quiet neighborhood for forty years.",
+          "zh": "對啊，我爺爺在這個安靜的社區住了四十年。",
+          "audio": "sail-listening/audio/G2-L24/r12_c.mp3",
+          "trap": "答非所問：只呼應了年長者，未說明投票所的協助措施。"
+        },
+        {
+          "key": "D",
+          "text": "No, the train line is delayed because of signal maintenance.",
+          "zh": "沒有，這條鐵路線因號誌維修而誤點。",
+          "audio": "sail-listening/audio/G2-L24/r12_d.mp3",
+          "trap": "同字陷阱：把 standing in line（排隊）誤聯想到鐵路線。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How accommodating elderly voters ↔ priority seating and a dedicated express lane",
+      "explanation": "問句詢問投票所對年長者的便民措施，(B) 具體回答優先座位與快速通道，最貼切。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Do you think the senate will actually alter the controversial tax bill before Friday?",
+      "stemZh": "你認為參議院在週五前真的會修改那項具爭議的稅改法案嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Probably—several key members are still negotiating changes to the middle-class rate.",
+          "zh": "有可能——好幾位關鍵議員還在協商中產階級稅率的調整。",
+          "audio": "sail-listening/audio/G2-L24/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the wedding altar was decorated with white lilies and candles.",
+          "zh": "沒有，婚禮祭壇用白百合和蠟燭裝飾得很美。",
+          "audio": "sail-listening/audio/G2-L24/r13_b.mp3",
+          "trap": "同音陷阱：把 alter（修改）誤聽成 altar（祭壇）。"
+        },
+        {
+          "key": "C",
+          "text": "I already paid the restaurant bill before everyone stood up.",
+          "zh": "大家站起來之前我就先付完餐廳帳單了。",
+          "audio": "sail-listening/audio/G2-L24/r13_c.mp3",
+          "trap": "同字陷阱：把 tax bill（稅改法案）誤當成餐廳帳單。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, we took a taxi straight from the airport to the hotel.",
+          "zh": "對啊，我們從機場直接搭計程車到飯店。",
+          "audio": "sail-listening/audio/G2-L24/r13_d.mp3",
+          "trap": "近音陷阱：把 tax 誤聽成 taxi。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "will the senate alter the tax bill ↔ Probably—key members still negotiating changes",
+      "explanation": "問句詢問法案是否會修改，(A) 回應有可能並補充議員仍在協商調整，符合政治新聞語境。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Were our neighborhood's petitions completely in vain?",
+      "stemZh": "我們社區的請願書全都徒勞無功了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the nurse found a vein on the first try.",
+          "zh": "對啊，護理師第一次就找到靜脈了。",
+          "audio": "sail-listening/audio/G2-L24/r14_a.mp3",
+          "trap": "同音陷阱：把 in vain（徒勞無功）誤聽成 vein（靜脈）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the weather vane on the barn roof points west.",
+          "zh": "沒有，穀倉屋頂的風向標指向西方。",
+          "audio": "sail-listening/audio/G2-L24/r14_b.mp3",
+          "trap": "同音陷阱：把 vain 誤聽成 vane（風向標）。"
+        },
+        {
+          "key": "C",
+          "text": "Not at all—the transport office just agreed to install a new crosswalk.",
+          "zh": "才沒有呢——交通局剛剛同意增設一條新的斑馬線。",
+          "audio": "sail-listening/audio/G2-L24/r14_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I really like the vanilla ice cream from that corner shop.",
+          "zh": "我真的很喜歡轉角那家店的香草冰淇淋。",
+          "audio": "sail-listening/audio/G2-L24/r14_d.mp3",
+          "trap": "近音陷阱：把 vain 聯想到 vanilla。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "petitions completely in vain ↔ Not at all—transport office agreed to install a new crosswalk",
+      "explanation": "問句擔心請願白費功夫，(C) 以「才沒有呢」否定並說出具體成果，最自然。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why did the county need to intervene in the town's water dispute?",
+      "stemZh": "縣府為什麼必須介入那個鎮上的用水糾紛？",
+      "stemAudio": "sail-listening/audio/G2-L24/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My job interview lasted almost forty-five minutes yesterday.",
+          "zh": "我昨天的求職面試進行了將近四十五分鐘。",
+          "audio": "sail-listening/audio/G2-L24/r15_a.mp3",
+          "trap": "近音陷阱：把 intervene（介入）誤聽成 interview（面試）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, please bring two bottles of sparkling water for the picnic.",
+          "zh": "好啊，野餐請帶兩瓶氣泡水。",
+          "audio": "sail-listening/audio/G2-L24/r15_b.mp3",
+          "trap": "關鍵字陷阱：只抓到 water，完全離題。"
+        },
+        {
+          "key": "C",
+          "text": "The town library is open until nine on Wednesday evenings.",
+          "zh": "鎮立圖書館週三晚上開到九點。",
+          "audio": "sail-listening/audio/G2-L24/r15_c.mp3",
+          "trap": "文意離題：與用水糾紛無關。"
+        },
+        {
+          "key": "D",
+          "text": "Because neither side could agree on a fair sharing plan after months of talks.",
+          "zh": "因為雙方談了好幾個月，還是無法就公平的分配方案達成共識。",
+          "audio": "sail-listening/audio/G2-L24/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why intervene in the water dispute ↔ neither side could agree after months of talks",
+      "explanation": "問句詢問縣府介入調停的原因，(D) 說明雙方久談無共識，邏輯通順。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Did the eyewitness seem nervous while testifying under oath?",
+      "stemZh": "那位目擊證人在宣誓作證時看起來有緊張嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I usually eat warm oats with sliced bananas for breakfast.",
+          "zh": "對啊，我早餐通常吃溫燕麥配香蕉片。",
+          "audio": "sail-listening/audio/G2-L24/r16_a.mp3",
+          "trap": "近音陷阱：把 oath（宣誓）誤聽成 oats（燕麥）。"
+        },
+        {
+          "key": "B",
+          "text": "A little at first, but she stayed calm and answered every question clearly.",
+          "zh": "一開始有一點，但她保持冷靜，每個問題都答得很清楚。",
+          "audio": "sail-listening/audio/G2-L24/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, my new eyeglasses won't be ready until next Tuesday.",
+          "zh": "沒有，我的新眼鏡要到下週二才會做好。",
+          "audio": "sail-listening/audio/G2-L24/r16_c.mp3",
+          "trap": "字面陷阱：把 eyewitness（目擊證人）拆解聯想到眼鏡。"
+        },
+        {
+          "key": "D",
+          "text": "The chemistry test was much shorter than we expected.",
+          "zh": "這場化學考試比我們預期的短得多。",
+          "audio": "sail-listening/audio/G2-L24/r16_d.mp3",
+          "trap": "同字根陷阱：把 testifying（作證）誤聽成 test（考試）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "seem nervous while testifying under oath ↔ A little at first, but stayed calm and answered clearly",
+      "explanation": "問句詢問目擊證人出庭作證時的狀態，(B) 具體描述由微緊張轉為冷靜清晰，最符合語境。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "How soon can affected small farmers expect to receive disaster relief?",
+      "stemZh": "受災小農最快多久能領到災害救濟金？",
+      "stemAudio": "sail-listening/audio/G2-L24/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "What a relief—I finally found my lost house keys!",
+          "zh": "真是鬆了一口氣——我終於找到弄丟的家裡鑰匙了！",
+          "audio": "sail-listening/audio/G2-L24/r17_a.mp3",
+          "trap": "同字多義陷阱：把 disaster relief（救濟金）當作日常口語「鬆口氣」。"
+        },
+        {
+          "key": "B",
+          "text": "The leaf colors in the mountains are gorgeous every November.",
+          "zh": "每年十一月山上的楓葉顏色都很美。",
+          "audio": "sail-listening/audio/G2-L24/r17_b.mp3",
+          "trap": "近音陷阱：把 relief 誤聽成 leaf。"
+        },
+        {
+          "key": "C",
+          "text": "The ministry says approved payments should arrive within ten business days.",
+          "zh": "部會表示核准的款項應該會在十個工作天內入帳。",
+          "audio": "sail-listening/audio/G2-L24/r17_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, my uncle grows organic strawberries in the southern valley.",
+          "zh": "對啊，我叔叔在南部山谷種有機草莓。",
+          "audio": "sail-listening/audio/G2-L24/r17_d.mp3",
+          "trap": "關鍵字陷阱：只抓到 farmers，未回答救濟金發放時間。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How soon receive disaster relief ↔ approved payments should arrive within ten business days",
+      "explanation": "問句詢問救濟金何時發放，(C) 給出具體工作天數，直接回應時間問題。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Isn't the oversight commission supposed to release its thorough report today?",
+      "stemZh": "監察委員會今天不是應該要公布它的詳盡報告嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They pushed it back to Monday so they could double-check the final figures.",
+          "zh": "他們延到週一才公布，好再次核對最終數據。",
+          "audio": "sail-listening/audio/G2-L24/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I walked right through the park on my way to school.",
+          "zh": "對啊，我上學路上直接穿過了公園。",
+          "audio": "sail-listening/audio/G2-L24/r18_b.mp3",
+          "trap": "近音陷阱：把 thorough（徹底的）誤聽成 through（穿過）。"
+        },
+        {
+          "key": "C",
+          "text": "No, sales staff earn a five-percent commission on each car.",
+          "zh": "沒有，業務人員每賣一輛車可以抽百分之五的佣金。",
+          "audio": "sail-listening/audio/G2-L24/r18_c.mp3",
+          "trap": "同字多義陷阱：把 commission（委員會）誤當作「佣金」。"
+        },
+        {
+          "key": "D",
+          "text": "I already returned that library book before the due date.",
+          "zh": "我在到期前就已經把那本圖書館的書還了。",
+          "audio": "sail-listening/audio/G2-L24/r18_d.mp3",
+          "trap": "文意離題：與報告公布無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "supposed to release its thorough report today ↔ pushed it back to Monday to double-check figures",
+      "explanation": "問句確認報告是否今天公布，(A) 說明延期至週一及核對數據的原因，回應自然。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Should we anticipate long wait times at the tax office this afternoon?",
+      "stemZh": "我們今天下午去稅務局應該會遇到大排長龍嗎？",
+      "stemAudio": "sail-listening/audio/G2-L24/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I didn't participate in the school speech contest this year.",
+          "zh": "沒有，我今年沒有參加學校的演講比賽。",
+          "audio": "sail-listening/audio/G2-L24/r19_a.mp3",
+          "trap": "近音陷阱：把 anticipate（預期）誤聽成 participate（參加）。"
+        },
+        {
+          "key": "B",
+          "text": "The antique clock in the living room stopped working last night.",
+          "zh": "客廳裡那座古董鐘昨晚停了。",
+          "audio": "sail-listening/audio/G2-L24/r19_b.mp3",
+          "trap": "近音陷阱：把 anticipate 誤聽成 antique。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my uncle works as a taxi driver near the train station.",
+          "zh": "對啊，我叔叔在火車站附近開計程車。",
+          "audio": "sail-listening/audio/G2-L24/r19_c.mp3",
+          "trap": "近音陷阱：把 tax 誤聽成 taxi。"
+        },
+        {
+          "key": "D",
+          "text": "Probably—the filing deadline is tomorrow, so everyone is rushing in.",
+          "zh": "很可能會——明天就是報稅截止日，所以大家都趕著去辦。",
+          "audio": "sail-listening/audio/G2-L24/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "anticipate long wait times at the tax office ↔ Probably—filing deadline is tomorrow",
+      "explanation": "問句詢問下午稅務局是否會久候，(D) 提醒明天是報稅截止日因此人潮多，切題有理。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Why is the council contemplating a ban on officials accepting private gifts?",
+      "stemZh": "議會為什麼正在審慎考慮禁止官員收受私人禮物？",
+      "stemAudio": "sail-listening/audio/G2-L24/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the marching band practiced outside until sunset.",
+          "zh": "因為樂儀隊在戶外一路練習到日落。",
+          "audio": "sail-listening/audio/G2-L24/r20_a.mp3",
+          "trap": "近音陷阱：把 ban（禁令）誤聽成 band（樂隊）。"
+        },
+        {
+          "key": "B",
+          "text": "They want to prevent conflicts of interest and rebuild public trust.",
+          "zh": "他們想防止利益衝突並重建公眾信任。",
+          "audio": "sail-listening/audio/G2-L24/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I wrapped my sister's birthday gift in silver paper.",
+          "zh": "對啊，我用銀色包裝紙把妹妹的生日禮物包好了。",
+          "audio": "sail-listening/audio/G2-L24/r20_c.mp3",
+          "trap": "關鍵字陷阱：只抓到 gift，未回應為何立法禁止。"
+        },
+        {
+          "key": "D",
+          "text": "No, nobody complained about the cafeteria menu this week.",
+          "zh": "沒有，這週沒有人抱怨餐廳菜單。",
+          "audio": "sail-listening/audio/G2-L24/r20_d.mp3",
+          "trap": "近音陷阱：把 contemplating（審慎考慮）誤聽成 complaining（抱怨）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why contemplating a ban on private gifts ↔ prevent conflicts of interest and rebuild public trust",
+      "explanation": "問句詢問為何考慮禁止官員收禮，(B) 點出避免利益衝突與重建公信力，最精準。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Every eligible citizen can cast a secret ballot on election day.",
+      "zh": "每位合格公民都可以在選舉日投下不記名選票。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd01.mp3",
+      "hint": "注意句首的形容詞與動詞片語 cast a secret ballot。",
+      "phraseNote": "cast a secret ballot（投下不記名選票）",
+      "tip": "cast a 連音流暢，留意 ballot 字尾的 -t 不必過度用力。"
+    },
+    {
+      "id": "fd02",
+      "text": "Independent courts protect constitutional rights through careful judicial review.",
+      "zh": "獨立法院透過審慎的司法審查保障憲法權利。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd02.mp3",
+      "hint": "留意兩個多音節形容詞 constitutional 與 judicial。",
+      "phraseNote": "judicial review（司法審查）；constitutional rights（憲法權利）",
+      "tip": "protect constitutional 兩個 t 相連時會減音，別漏拼 protect 的結尾。"
+    },
+    {
+      "id": "fd03",
+      "text": "All public agencies must comply with the strict privacy code.",
+      "zh": "所有公家機關都必須遵守嚴格的隱私規範。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd03.mp3",
+      "hint": "抓住助動詞後的片語 comply with 與句尾名詞片語。",
+      "phraseNote": "comply with（遵守）",
+      "tip": "must comply 中的 t 常弱化，comply with 連讀時注意 with 的咬舌音。"
+    },
+    {
+      "id": "fd04",
+      "text": "The defense attorney confronted the witness with official tax records.",
+      "zh": "辯護律師拿官方稅務紀錄當面質問那名證人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd04.mp3",
+      "hint": "注意過去式動詞 confronted 與句尾的複數名詞。",
+      "phraseNote": "defense attorney（辯護律師）；confront A with B（拿 B 質問 A）",
+      "tip": "confronted 過去式 -ed 發 /ɪd/ 音節，records 複數 -s 不可漏聽。"
+    },
+    {
+      "id": "fd05",
+      "text": "International law places a strict ban on torture in every prison.",
+      "zh": "國際法在每座監獄都嚴格禁止酷刑。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd05.mp3",
+      "hint": "留意第三人稱單數動詞 places 與介系詞片語 on torture。",
+      "phraseNote": "place a strict ban on（嚴格禁止）",
+      "tip": "places a 連音明顯，torture 的字尾 -ture 發 /tʃɚ/。"
+    },
+    {
+      "id": "fd06",
+      "text": "A fair punishment should always match the seriousness of the offense.",
+      "zh": "公正的懲罰應該始終與罪行的嚴重程度相符。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd06.mp3",
+      "hint": "注意情態動詞 should 與抽象名詞 seriousness。",
+      "phraseNote": "match the seriousness of（與……的嚴重程度相符）",
+      "tip": "seriousness 字尾有 /nəs/，of the 弱讀速度快，要靠語法補齊。"
+    },
+    {
+      "id": "fd07",
+      "text": "Prosecutors must prove guilt beyond a reasonable doubt in criminal trials.",
+      "zh": "檢察官在刑事審判中必須在毫無合理懷疑下證明有罪。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd07.mp3",
+      "hint": "熟悉固定法律片語 beyond a reasonable doubt。",
+      "phraseNote": "beyond a reasonable doubt（毫無合理懷疑）",
+      "tip": "doubt 中的 b 不發音，beyond a 連讀時 d 與 a 相接。"
+    },
+    {
+      "id": "fd08",
+      "text": "The oversight commission promised a thorough review of the controversial policy.",
+      "zh": "監察委員會承諾對這項具爭議的政策進行徹底審查。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd08.mp3",
+      "hint": "留意主詞名詞片語與兩個形容詞 thorough、controversial。",
+      "phraseNote": "oversight commission（監察委員會）；thorough review（徹底審查）",
+      "tip": "promised a 連音清楚，thorough 切勿誤拼成 through。"
+    },
+    {
+      "id": "fd09",
+      "text": "Clerks lock confidential files away so nobody can alter court records.",
+      "zh": "書記官將機密檔案鎖好，以免有人竄改法院紀錄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd09.mp3",
+      "hint": "注意形容詞 confidential 與動詞 alter 的拼字。",
+      "phraseNote": "confidential files（機密檔案）；alter records（竄改紀錄）",
+      "tip": "alter（改變）與 altar（祭壇）同音，在此為動詞應拼 alter。"
+    },
+    {
+      "id": "fd10",
+      "text": "The chairperson opened the public hearing and welcomed every registered witness.",
+      "zh": "主席宣布公聽會開始，並歡迎每位已登記的證人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd10.mp3",
+      "hint": "注意兩個過去式動詞 opened 與 welcomed。",
+      "phraseNote": "public hearing（公聽會）",
+      "tip": "opened 與 welcomed 結尾的 -ed 皆發 /d/ 音，易在快速朗讀中弱化。"
+    },
+    {
+      "id": "fd11",
+      "text": "Slow bureaucracy can delay urgent relief after a major flood.",
+      "zh": "緩慢的官僚體制可能會延誤重大水患後的緊急救濟。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd11.mp3",
+      "hint": "熟悉名詞 bureaucracy 與片語 urgent relief。",
+      "phraseNote": "urgent relief（緊急救濟）",
+      "tip": "bureaucracy 拼字較長（b-u-r-e-a-u-c-r-a-c-y），聽寫時可依音節拆記。"
+    },
+    {
+      "id": "fd12",
+      "text": "Online services help ordinary citizens cut through red tape quickly.",
+      "zh": "線上服務能幫助一般民眾迅速破除繁文縟節。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd12.mp3",
+      "hint": "抓住慣用語 cut through red tape 與句尾副詞。",
+      "phraseNote": "cut through red tape（破除繁文縟節）",
+      "tip": "red tape 兩個字連讀時 d 會停頓但不爆破，別漏掉 red。"
+    },
+    {
+      "id": "fd13",
+      "text": "Voting centers added ramps to accommodate elderly citizens with mobility needs.",
+      "zh": "投票所增設了坡道，以配合有行動需求的年長公民。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd13.mp3",
+      "hint": "留意不定詞後的動詞 accommodate（雙 c 雙 m）。",
+      "phraseNote": "accommodate... needs（配合……的需求）",
+      "tip": "accommodate 常拼錯 c 與 m 的數量，記憶口訣「兩間雙人房 cc mm」。"
+    },
+    {
+      "id": "fd14",
+      "text": "Every applicant must meet the basic residency requirement before registering online.",
+      "zh": "每位申請人在線上登記前都必須符合基本的居住規定。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd14.mp3",
+      "hint": "注意主詞 Every applicant 與名詞片語 basic residency requirement。",
+      "phraseNote": "meet the requirement（符合規定）",
+      "tip": "requirement 別與 retirement 混淆，registering 留意中間的 /dʒɪs/ 音節。"
+    },
+    {
+      "id": "fd15",
+      "text": "Election planners anticipated heavy turnout and printed extra ballot sheets.",
+      "zh": "選務規劃人員預期高投票率，便加印了額外選票。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd15.mp3",
+      "hint": "留意兩個過去式動詞 anticipated 與 printed。",
+      "phraseNote": "anticipate heavy turnout（預期高投票率）",
+      "tip": "anticipated 與 printed 的 -ed 都發 /ɪd/，ballot sheets 留意複數 -s。"
+    },
+    {
+      "id": "fd16",
+      "text": "Checks and balances prevent any single branch from abusing public power.",
+      "zh": "權力制衡能防止任何單一部門濫用公權力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd16.mp3",
+      "hint": "注意固定片語 prevent A from V-ing 與主詞 checks and balances。",
+      "phraseNote": "checks and balances（權力制衡）；prevent... from...（防止……）",
+      "tip": "checks and 連讀時 and 常弱讀為 /ən/，別漏掉 checks 的複數 -s。"
+    },
+    {
+      "id": "fd17",
+      "text": "Lying under oath during a trial is a serious criminal offense.",
+      "zh": "在審判期間宣誓作偽證是一項嚴重的刑事罪行。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd17.mp3",
+      "hint": "注意動名詞主詞 Lying 與片語 under oath。",
+      "phraseNote": "under oath（在宣誓下）",
+      "tip": "Lying 拼字為 L-y-i-n-g，oath 結尾的 th 為無聲咬舌音 /θ/。"
+    },
+    {
+      "id": "fd18",
+      "text": "Under the rule of law, every official must obey the same code.",
+      "zh": "在法治原則下，每位官員都必須遵守同一套法典。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd18.mp3",
+      "hint": "熟悉句首片語 Under the rule of law 與動詞 obey。",
+      "phraseNote": "rule of law（法治）",
+      "tip": "rule of law 連讀自然，official 與 obey 之間由 must 連接。"
+    },
+    {
+      "id": "fd19",
+      "text": "Residents feared their petitions were in vain until the council intervened.",
+      "zh": "居民原本擔心請願徒勞無功，直到議會出面介入。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L24/fd19.mp3",
+      "hint": "注意片語 in vain 與句尾過去式動詞 intervened。",
+      "phraseNote": "in vain（徒勞無功）",
+      "tip": "vain 與 vein 同音，依固定片語拼 vain；intervened 留意字尾 -d。"
+    },
+    {
+      "id": "fd20",
+      "text": "Citizens can file a formal complaint whenever an agency violates transparency rules.",
+      "zh": "每當機關違反資訊公開規定時，民眾都可以提出正式申訴。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L24/fd20.mp3",
+      "hint": "抓住片語 file a formal complaint 與連接詞 whenever。",
+      "phraseNote": "file a formal complaint（提出正式申訴）",
+      "tip": "file a 連音流暢，violates 第三人稱單數 -s 尾音要聽清楚。"
+    }
+  ]
+}
