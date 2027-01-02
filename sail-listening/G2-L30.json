@@ -1,0 +1,3093 @@
+{
+  "id": "G2-L30",
+  "num": 30,
+  "label": "第 30 回：給高二生的航行指南：如何在不確定中找到自己的方向",
+  "enTitle": "Charting Your Course: Purpose, Perseverance, and Lifelong Growth",
+  "relatedReading": "對應高二閱讀第 30 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；意外的",
+      "colloc": "a sudden shift（突然的轉變）",
+      "ex": "A sudden change in plans taught us to stay flexible.",
+      "exZh": "計畫的突然改變教會我們保持彈性。",
+      "audioW": "sail-listening/audio/G2-L30/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "smooth",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "順利的；平穩的",
+      "colloc": "a smooth transition（順利的過渡）",
+      "ex": "No journey into young adulthood is completely smooth from start to finish.",
+      "exZh": "沒有任何邁向成年的旅程能從頭到尾完全一帆風順。",
+      "audioW": "sail-listening/audio/G2-L30/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "target",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "目標；瞄準",
+      "colloc": "set a clear target（設定明確目標）",
+      "ex": "Setting one clear target each semester keeps students focused and calm.",
+      "exZh": "每學期設定一個明確目標能讓學生保持專注又平靜。",
+      "audioW": "sail-listening/audio/G2-L30/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "struggle",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "掙扎；奮鬥；努力",
+      "colloc": "struggle with doubt（與懷疑掙扎）",
+      "ex": "Many sophomores struggle to balance club activities with heavy schoolwork.",
+      "exZh": "許多高二生都在社團活動與繁重課業之間苦苦尋求平衡。",
+      "audioW": "sail-listening/audio/G2-L30/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "blues",
+      "type": "word",
+      "pos": "n.",
+      "zh": "憂鬱；低落情緒；藍調",
+      "colloc": "beat the winter blues（擺脫冬季憂鬱）",
+      "ex": "Going for a brisk jog after class helps me shake off the blues.",
+      "exZh": "放學後去快走慢跑能幫我擺脫低落的情緒。",
+      "audioW": "sail-listening/audio/G2-L30/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "social",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "社會的；社交的",
+      "colloc": "social pressure（社會壓力）",
+      "ex": "Social comparison online often makes teenagers forget their own strengths.",
+      "exZh": "網路上的社群比較常讓青少年忘記自己的優點。",
+      "audioW": "sail-listening/audio/G2-L30/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "celebrity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "名人；明星",
+      "colloc": "celebrity culture（名人文化）",
+      "ex": "Chasing celebrity lifestyles rarely leads to lasting personal happiness.",
+      "exZh": "追逐名人的生活方式很少能帶來長久的個人快樂。",
+      "audioW": "sail-listening/audio/G2-L30/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "tale",
+      "type": "word",
+      "pos": "n.",
+      "zh": "故事；敘述；傳說",
+      "colloc": "a tale of resilience（韌性的故事）",
+      "ex": "Our homeroom teacher shared a moving tale about overcoming early failure.",
+      "exZh": "我們班導分享了一則關於克服早期失敗的動人故事。",
+      "audioW": "sail-listening/audio/G2-L30/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "boom",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "繁榮；熱潮；迅速成長",
+      "colloc": "a tech boom（科技熱潮）",
+      "ex": "The recent boom in artificial intelligence has created many new career paths.",
+      "exZh": "近期人工智慧的熱潮創造了許多嶄新的職涯道路。",
+      "audioW": "sail-listening/audio/G2-L30/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "suppose",
+      "type": "word",
+      "pos": "v.",
+      "zh": "假設；猜想；認為",
+      "colloc": "be supposed to（應該）",
+      "ex": "Students are not supposed to have every life decision figured out at sixteen.",
+      "exZh": "學生本來就不該在十六歲就把所有人生決定都想清楚。",
+      "audioW": "sail-listening/audio/G2-L30/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "strict",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴格的；嚴謹的",
+      "colloc": "a strict routine（嚴格的作息）",
+      "ex": "Keeping a strict sleep schedule improved her concentration during morning exams.",
+      "exZh": "維持嚴格的睡眠作息讓她在早上的考試中更能專注。",
+      "audioW": "sail-listening/audio/G2-L30/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "voyage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "航行；旅程",
+      "colloc": "a voyage of discovery（探索之旅）",
+      "ex": "High school can feel like an exciting voyage across unfamiliar waters.",
+      "exZh": "高中生活有時就像一場航向陌生海域的精彩航行。",
+      "audioW": "sail-listening/audio/G2-L30/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "adulthood",
+      "type": "word",
+      "pos": "n.",
+      "zh": "成年；成人期",
+      "colloc": "enter adulthood（步入成年）",
+      "ex": "Learning to manage your own time is essential before entering adulthood.",
+      "exZh": "在步入成年之前，學會管理自己的時間至關重要。",
+      "audioW": "sail-listening/audio/G2-L30/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "direct",
+      "type": "word",
+      "pos": "adj./v.",
+      "zh": "直接的；引導；指引",
+      "colloc": "direct one's energy（引導精力）",
+      "ex": "A thoughtful mentor can help direct your curiosity toward meaningful work.",
+      "exZh": "一位用心的導師能幫助你將好奇心引導向有意義的事物。",
+      "audioW": "sail-listening/audio/G2-L30/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "path",
+      "type": "word",
+      "pos": "n.",
+      "zh": "道路；途徑；方向",
+      "colloc": "a career path（職涯道路）",
+      "ex": "Every student eventually discovers a unique path that fits their interests.",
+      "exZh": "每位學生最終都會找到一條契合自己興趣的獨特道路。",
+      "audioW": "sail-listening/audio/G2-L30/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "compulsory",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "必修的；強制性的",
+      "colloc": "compulsory courses（必修課程）",
+      "ex": "Besides compulsory classes, students should explore electives that spark curiosity.",
+      "exZh": "除了必修課程之外，學生也該探索能點燃好奇心的選修課。",
+      "audioW": "sail-listening/audio/G2-L30/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "direction",
+      "type": "word",
+      "pos": "n.",
+      "zh": "方向；指引；趨勢",
+      "colloc": "a sense of direction（方向感）",
+      "ex": "Talking openly with older alumni gave me a clearer sense of direction.",
+      "exZh": "與學長姐坦誠交流讓我對未來有了更清楚的方向感。",
+      "audioW": "sail-listening/audio/G2-L30/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "puzzle",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "拼圖；難題；使困惑",
+      "colloc": "a piece of the puzzle（拼圖的一塊）",
+      "ex": "Each small experiment adds another useful piece to your future puzzle.",
+      "exZh": "每一次小小的嘗試都會為你的未來拼圖補上實用的一塊。",
+      "audioW": "sail-listening/audio/G2-L30/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "arouse",
+      "type": "word",
+      "pos": "v.",
+      "zh": "喚起；激起；引發",
+      "colloc": "arouse curiosity（激起好奇心）",
+      "ex": "That guest lecture on marine biology aroused her deep interest in science.",
+      "exZh": "那場關於海洋生物學的客座演講激起了她對科學的濃厚興趣。",
+      "audioW": "sail-listening/audio/G2-L30/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "project",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "專案；計畫；投射",
+      "colloc": "a group project（小組專題）",
+      "ex": "Leading a semester project taught Kevin how to listen to teammates.",
+      "exZh": "帶領學期專題教會了凱文如何傾聽隊友的意見。",
+      "audioW": "sail-listening/audio/G2-L30/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "alongside",
+      "type": "word",
+      "pos": "prep.",
+      "zh": "在……旁邊；與……並肩",
+      "colloc": "work alongside mentors（與導師並肩合作）",
+      "ex": "Growing alongside supportive classmates makes tough exam seasons much easier.",
+      "exZh": "與互相支持的同學並肩成長，讓艱難的考試季輕鬆許多。",
+      "audioW": "sail-listening/audio/G2-L30/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "delegate",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "委派；授權；代表",
+      "colloc": "delegate tasks wisely（明智地分配任務）",
+      "ex": "Good club leaders learn to delegate tasks instead of doing everything alone.",
+      "exZh": "優秀的社團幹部會學會分配任務，而不是獨自扛下所有事。",
+      "audioW": "sail-listening/audio/G2-L30/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "modest",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "謙虛的；適度的；不大的",
+      "colloc": "modest progress（適度的進展）",
+      "ex": "Even modest daily habits can build remarkable confidence over one school year.",
+      "exZh": "即使是微小的日常習慣，在一學年內也能累積出驚人的自信。",
+      "audioW": "sail-listening/audio/G2-L30/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "doubt",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "懷疑；疑慮",
+      "colloc": "self-doubt（自我懷疑）",
+      "ex": "Whenever self-doubt creeps in, review how far you have already come.",
+      "exZh": "每當自我懷疑悄悄湧上心頭時，回頭看看自己已經走了多遠。",
+      "audioW": "sail-listening/audio/G2-L30/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "progress",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "進步；進展；前進",
+      "colloc": "make steady progress（穩步前進）",
+      "ex": "True progress is measured by steady growth rather than instant perfection.",
+      "exZh": "真正的進步是用穩健的成長來衡量，而不是瞬間的完美。",
+      "audioW": "sail-listening/audio/G2-L30/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "patient",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有耐心的",
+      "colloc": "be patient with oneself（對自己有耐心）",
+      "ex": "You need to be patient with yourself while learning a complex skill.",
+      "exZh": "在學習一項複雜技能時，你需要對自己多一點耐心。",
+      "audioW": "sail-listening/audio/G2-L30/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "activist",
+      "type": "word",
+      "pos": "n.",
+      "zh": "社會運動者；行動派人士",
+      "colloc": "a youth activist（青年倡議者）",
+      "ex": "The student activist organized a campus drive to reduce single-use plastic.",
+      "exZh": "這位學生倡議者在校園發起活動，以減少一次性塑膠的使用。",
+      "audioW": "sail-listening/audio/G2-L30/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "purpose",
+      "type": "word",
+      "pos": "n.",
+      "zh": "目的；目標；意義",
+      "colloc": "a clear purpose（明確的目標）",
+      "ex": "Having a clear purpose turns dull daily practice into meaningful preparation.",
+      "exZh": "擁有明確的目標能把枯燥的日常練習化為有意義的準備。",
+      "audioW": "sail-listening/audio/G2-L30/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "satisfy",
+      "type": "word",
+      "pos": "v.",
+      "zh": "滿足；使滿意；符合",
+      "colloc": "satisfy one's curiosity（滿足好奇心）",
+      "ex": "Simply chasing high scores rarely satisfies a student's deeper curiosity.",
+      "exZh": "單純追逐高分很少能滿足學生內心更深層的好奇心。",
+      "audioW": "sail-listening/audio/G2-L30/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "model",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "榜樣；模型；示範",
+      "colloc": "a positive model（正面典範）",
+      "ex": "She chose a calm, hardworking senior as her academic model.",
+      "exZh": "她選擇了一位沉穩又努力的學姊作為自己的學習典範。",
+      "audioW": "sail-listening/audio/G2-L30/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "constraint",
+      "type": "word",
+      "pos": "n.",
+      "zh": "限制；約束",
+      "colloc": "time constraints（時間限制）",
+      "ex": "Tight time constraints often push teams to invent smarter solutions.",
+      "exZh": "緊迫的時間限制往往會促使團隊想出更聰明的解決方案。",
+      "audioW": "sail-listening/audio/G2-L30/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "cite",
+      "type": "word",
+      "pos": "v.",
+      "zh": "引用；舉出（例子）",
+      "colloc": "cite a study（引用一項研究）",
+      "ex": "In her speech, she cited three researchers who studied adolescent motivation.",
+      "exZh": "她在演講中引用了三位研究青少年動機的學者觀點。",
+      "audioW": "sail-listening/audio/G2-L30/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "convert",
+      "type": "word",
+      "pos": "v.",
+      "zh": "轉換；轉化",
+      "colloc": "convert setbacks into lessons（把挫折化為教訓）",
+      "ex": "Resilient learners know how to convert painful setbacks into practical lessons.",
+      "exZh": "具韌性的學習者懂得如何把痛苦的挫折轉化為實用的經驗。",
+      "audioW": "sail-listening/audio/G2-L30/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "feedback",
+      "type": "word",
+      "pos": "n.",
+      "zh": "回饋；意見；反應",
+      "colloc": "constructive feedback（建設性回饋）",
+      "ex": "Constructive feedback from teachers helps you spot blind spots much faster.",
+      "exZh": "老師具建設性的回饋能幫你更快發現自己的盲點。",
+      "audioW": "sail-listening/audio/G2-L30/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "competent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有能力的；勝任的",
+      "colloc": "become more competent（變得更能勝任）",
+      "ex": "Regular practice gradually turns nervous beginners into competent public speakers.",
+      "exZh": "規律的練習會讓緊張的新手逐漸成為稱職的公開演講者。",
+      "audioW": "sail-listening/audio/G2-L30/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "engage in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "參與；投入",
+      "colloc": "engage in community work（投入社區服務）",
+      "ex": "Students who engage in hands-on workshops often discover hidden talents.",
+      "exZh": "投入實作工作坊的學生常常會發掘自己隱藏的天賦。",
+      "audioW": "sail-listening/audio/G2-L30/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "give way to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "讓位於；被……取代",
+      "colloc": "give way to confidence（被自信取代）",
+      "ex": "With steady preparation, her early anxiety gradually gave way to quiet confidence.",
+      "exZh": "透過穩健的準備，她早期的焦慮逐漸被沉著的自信取代。",
+      "audioW": "sail-listening/audio/G2-L30/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "surrender to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "屈服於；向……妥協",
+      "colloc": "surrender to fear（向恐懼屈服）",
+      "ex": "Refusing to surrender to fear is the first victory of any journey.",
+      "exZh": "拒絕向恐懼屈服是任何旅程中的第一場勝利。",
+      "audioW": "sail-listening/audio/G2-L30/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "neither... nor...",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "既不……也不……",
+      "colloc": "neither easy nor impossible（既不容易也非不可能）",
+      "ex": "Neither a single test score nor one mistake defines your entire future.",
+      "exZh": "無論是單次考試分數還是一次失誤，都無法定義你的整個人生。",
+      "audioW": "sail-listening/audio/G2-L30/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "both... and...",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "既……又……；兩者都",
+      "colloc": "both curiosity and discipline（好奇心與自律兼備）",
+      "ex": "Lasting growth requires both bold curiosity and steady daily discipline.",
+      "exZh": "長久的成長需要大膽的好奇心與穩定的日常自律兼備。",
+      "audioW": "sail-listening/audio/G2-L30/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "feel at home",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "感到自在；如魚得水",
+      "colloc": "feel at home in a role（在某個角色中自在從容）",
+      "ex": "After two months in the debate club, Leo finally felt at home on stage.",
+      "exZh": "加入辯論社兩個月後，里歐終於在舞台上感到自在從容。",
+      "audioW": "sail-listening/audio/G2-L30/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "be hard up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "手頭緊的；經濟拮据的",
+      "colloc": "be hard up for funds（資金吃緊）",
+      "ex": "Even when their family was hard up, his parents supported his love of reading.",
+      "exZh": "即使家裡手頭很緊，他的父母依然支持他熱愛閱讀。",
+      "audioW": "sail-listening/audio/G2-L30/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "chart one's own course",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "規劃自己的人生航向",
+      "colloc": "chart your own course（走出自己的航線）",
+      "ex": "Second year of high school is a great time to chart your own course.",
+      "exZh": "高二是開始規劃自己人生航向的絕佳時機。",
+      "audioW": "sail-listening/audio/G2-L30/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "sense of purpose",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "目標感；使命感",
+      "colloc": "find a sense of purpose（找到目標感）",
+      "ex": "Volunteering at the local library gave Maya a stronger sense of purpose.",
+      "exZh": "在當地圖書館當志工讓瑪雅獲得了更強烈的目標感。",
+      "audioW": "sail-listening/audio/G2-L30/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "step by step",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一步步地；循序漸進地",
+      "colloc": "improve step by step（一步步進步）",
+      "ex": "You can master almost any difficult subject if you tackle it step by step.",
+      "exZh": "只要一步步去面對，你幾乎能精通任何困難的科目。",
+      "audioW": "sail-listening/audio/G2-L30/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "role model",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "榜樣；楷模",
+      "colloc": "an inspiring role model（鼓舞人心的榜樣）",
+      "ex": "An inspiring role model shows us what patience and effort can achieve.",
+      "exZh": "一位鼓舞人心的榜樣能讓我們看見耐心與努力能達成什麼成就。",
+      "audioW": "sail-listening/audio/G2-L30/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "pose a challenge",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "構成挑戰；帶來考驗",
+      "colloc": "pose a serious challenge（帶來嚴峻挑戰）",
+      "ex": "Balancing three major projects at once can pose a challenge for any sophomore.",
+      "exZh": "同時兼顧三項大型專題對任何高二生來說都是一大考驗。",
+      "audioW": "sail-listening/audio/G2-L30/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take feedback seriously",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "認真看待回饋",
+      "colloc": "take feedback seriously（虛心接受意見）",
+      "ex": "Writers improve rapidly when they take feedback seriously without feeling defeated.",
+      "exZh": "當寫作者認真看待回饋卻不被擊垮時，進步會非常迅速。",
+      "audioW": "sail-listening/audio/G2-L30/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "in favor of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "支持；贊成",
+      "colloc": "vote in favor of（投票贊成）",
+      "ex": "Most classmates voted in favor of adding a weekly study reflection session.",
+      "exZh": "大多數同學都投票贊成每週增加一次學習反思時段。",
+      "audioW": "sail-listening/audio/G2-L30/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "ease the tension",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "緩和緊張氣氛",
+      "colloc": "ease the tension（化解緊繃情緒）",
+      "ex": "A warm joke before the presentation helped ease the tension in the room.",
+      "exZh": "簡報前一個溫暖的笑話幫忙緩和了教室裡的緊張氣氛。",
+      "audioW": "sail-listening/audio/G2-L30/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L30/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although a sudden change in schedule caused brief tension, our team stayed smooth and focused.",
+      "zh": "雖然行程突然變動造成短暫的緊張，我們團隊依然保持平穩與專注。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c01.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " a ",
+        {
+          "blank": "sudden"
+        },
+        " change in schedule caused brief ",
+        {
+          "blank": "tension"
+        },
+        ", our team stayed ",
+        {
+          "blank": "smooth"
+        },
+        " and ",
+        {
+          "blank": "focused"
+        },
+        "."
+      ],
+      "choices": [
+        "suddenly",
+        "sudden",
+        "smoothest",
+        "smooth",
+        "Although",
+        "focus",
+        "tension",
+        "attention",
+        "focused"
+      ],
+      "phraseNote": "Although 引導讓步子句，對比突發壓力與團隊的沉穩表現。",
+      "tip": "留意 tension（緊張）與 attention（注意力）開頭音節的差異，以及 focused 結尾的 /t/ 音。"
+    },
+    {
+      "id": "c02",
+      "text": "Setting one realistic target every month helps students make steady progress without burning out.",
+      "zh": "每個月設定一個實際的目標能幫助學生穩步前進而不致精疲力竭。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Setting"
+        },
+        " one ",
+        {
+          "blank": "realistic"
+        },
+        " ",
+        {
+          "blank": "target"
+        },
+        " every month helps students make ",
+        {
+          "blank": "steady"
+        },
+        " ",
+        {
+          "blank": "progress"
+        },
+        " without burning out."
+      ],
+      "choices": [
+        "steady",
+        "Sitting",
+        "Setting",
+        "target",
+        "progress",
+        "realistic",
+        "targeted",
+        "process",
+        "realize"
+      ],
+      "phraseNote": "make steady progress（穩步前進）；burn out（精疲力竭）。",
+      "tip": "注意 progress（進步）與 process（過程）在子音 /g/ 與 /s/ 上的聽辨區別。"
+    },
+    {
+      "id": "c03",
+      "text": "When sophomores struggle with self-doubt, talking openly alongside trusted mentors can quickly restore calm.",
+      "zh": "當高二生與自我懷疑掙扎時，在信任的導師身旁坦誠交談能迅速找回平靜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c03.mp3",
+      "tokens": [
+        "When sophomores ",
+        {
+          "blank": "struggle"
+        },
+        " with ",
+        {
+          "blank": "self-doubt"
+        },
+        ", talking ",
+        {
+          "blank": "openly"
+        },
+        " ",
+        {
+          "blank": "alongside"
+        },
+        " trusted mentors can quickly ",
+        {
+          "blank": "restore"
+        },
+        " calm."
+      ],
+      "choices": [
+        "struggled",
+        "self-doubt",
+        "store",
+        "openly",
+        "doubtful",
+        "restore",
+        "along",
+        "alongside",
+        "struggle"
+      ],
+      "phraseNote": "struggle with（與……苦戰）；alongside（在……身旁、並肩）。",
+      "tip": "留意 doubt 中的 b 不發音，alongside 的重音在最後音節 -side。"
+    },
+    {
+      "id": "c04",
+      "text": "Instead of chasing celebrity lifestyles online, teenagers should direct their energy toward meaningful daily habits.",
+      "zh": "與其在網路上追逐名人的生活方式，青少年應該把精力引導到有意義的日常習慣上。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c04.mp3",
+      "tokens": [
+        {
+          "blank": "Instead"
+        },
+        " of chasing ",
+        {
+          "blank": "celebrity"
+        },
+        " lifestyles online, teenagers should ",
+        {
+          "blank": "direct"
+        },
+        " their ",
+        {
+          "blank": "energy"
+        },
+        " toward ",
+        {
+          "blank": "meaningful"
+        },
+        " daily habits."
+      ],
+      "choices": [
+        "meaningful",
+        "celebrate",
+        "direction",
+        "celebrity",
+        "Instead",
+        "meaning",
+        "energetic",
+        "energy",
+        "direct"
+      ],
+      "phraseNote": "Instead of（與其……不如……）；direct energy toward（把精力引導向）。",
+      "tip": "辨別 celebrity（名人）與 celebrate（慶祝）的字尾音節，以及 direct 的重音位置。"
+    },
+    {
+      "id": "c05",
+      "text": "High school feels like a long voyage toward adulthood where every mistake teaches something valuable.",
+      "zh": "高中就像一場邁向成年的漫長航行，每一次失誤都能教會我們寶貴的事物。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c05.mp3",
+      "tokens": [
+        "High school feels like a long ",
+        {
+          "blank": "voyage"
+        },
+        " ",
+        {
+          "blank": "toward"
+        },
+        " ",
+        {
+          "blank": "adulthood"
+        },
+        " where every ",
+        {
+          "blank": "mistake"
+        },
+        " teaches something ",
+        {
+          "blank": "valuable"
+        },
+        "."
+      ],
+      "choices": [
+        "adult",
+        "mistake",
+        "toward",
+        "forward",
+        "voyage",
+        "village",
+        "adulthood",
+        "valuable",
+        "value"
+      ],
+      "phraseNote": "a voyage toward adulthood（邁向成年的航行）。",
+      "tip": "注意 voyage（航行）雙母音 /ɔɪ/ 與 village（村莊）的區別，以及 adulthood 的複合重音。"
+    },
+    {
+      "id": "c06",
+      "text": "Beyond compulsory classes, students are encouraged to engage in creative projects that arouse genuine curiosity.",
+      "zh": "除了必修課程之外，學校也鼓勵學生參與能激起真正好奇心的創意專題。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c06.mp3",
+      "tokens": [
+        "Beyond ",
+        {
+          "blank": "compulsory"
+        },
+        " classes, students are ",
+        {
+          "blank": "encouraged"
+        },
+        " to ",
+        {
+          "blank": "engage"
+        },
+        " in creative ",
+        {
+          "blank": "projects"
+        },
+        " that ",
+        {
+          "blank": "arouse"
+        },
+        " genuine curiosity."
+      ],
+      "choices": [
+        "compel",
+        "compulsory",
+        "courage",
+        "encouraged",
+        "arouse",
+        "engaged",
+        "around",
+        "projects",
+        "engage"
+      ],
+      "phraseNote": "engage in（參與、投入）；arouse curiosity（激起好奇心）。",
+      "tip": "留意 compulsory 重音在第二音節 -pul-，以及 arouse 與 around 字尾子音的不同。"
+    },
+    {
+      "id": "c07",
+      "text": "Rather than surrendering to the afternoon blues, she took a brisk walk to clear her mind.",
+      "zh": "與其屈服於午後的低落情緒，她選擇快走一圈來釐清思緒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c07.mp3",
+      "tokens": [
+        {
+          "blank": "Rather"
+        },
+        " than ",
+        {
+          "blank": "surrendering"
+        },
+        " to the afternoon ",
+        {
+          "blank": "blues"
+        },
+        ", she took a ",
+        {
+          "blank": "brisk"
+        },
+        " walk to ",
+        {
+          "blank": "clear"
+        },
+        " her mind."
+      ],
+      "choices": [
+        "brisk",
+        "blue",
+        "surrender",
+        "break",
+        "clearly",
+        "Rather",
+        "blues",
+        "clear",
+        "surrendering"
+      ],
+      "phraseNote": "Rather than + V-ing（與其……不如……）；surrender to（屈服於）。",
+      "tip": "聽辨 blues（憂鬱情緒）的複數 /z/ 尾音，以及 surrendering 的四個音節節奏。"
+    },
+    {
+      "id": "c08",
+      "text": "A modest daily routine often produces stronger results than a strict plan you quit after three days.",
+      "zh": "適度的日常作息往往比撐不過三天就放棄的嚴格計畫更能帶來好成果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c08.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "modest"
+        },
+        " daily ",
+        {
+          "blank": "routine"
+        },
+        " often ",
+        {
+          "blank": "produces"
+        },
+        " stronger results than a ",
+        {
+          "blank": "strict"
+        },
+        " plan you ",
+        {
+          "blank": "quit"
+        },
+        " after three days."
+      ],
+      "choices": [
+        "routine",
+        "produces",
+        "strictly",
+        "produce",
+        "modern",
+        "quit",
+        "modest",
+        "quite",
+        "strict"
+      ],
+      "phraseNote": "modest（適度的、不過度誇張的）；routine（日常作息）。",
+      "tip": "注意 modest 與 modern 字尾音完全不同，quit（放棄）與 quite（相當）母音長短有別。"
+    },
+    {
+      "id": "c09",
+      "text": "Before you suppose a dream is unreachable, break the big puzzle into smaller manageable pieces.",
+      "zh": "在你假設一個夢想遙不可及之前，先把這幅大拼圖拆成較小、可處理的區塊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c09.mp3",
+      "tokens": [
+        "Before you ",
+        {
+          "blank": "suppose"
+        },
+        " a dream is ",
+        {
+          "blank": "unreachable"
+        },
+        ", break the big ",
+        {
+          "blank": "puzzle"
+        },
+        " into ",
+        {
+          "blank": "smaller"
+        },
+        " ",
+        {
+          "blank": "manageable"
+        },
+        " pieces."
+      ],
+      "choices": [
+        "support",
+        "puzzle",
+        "puzzled",
+        "smaller",
+        "manageable",
+        "reachable",
+        "suppose",
+        "manage",
+        "unreachable"
+      ],
+      "phraseNote": "break... into smaller pieces（把……拆成較小部分）。",
+      "tip": "留意 suppose（假設）與 support（支持）的字尾音，以及 unreachable 的否定字首 un-。"
+    },
+    {
+      "id": "c10",
+      "text": "Our class leader learned to delegate responsibilities wisely so nobody felt overwhelmed by tight time constraints.",
+      "zh": "我們班長學會明智地分配責任，讓大家都不會被緊迫的時間限制壓垮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c10.mp3",
+      "tokens": [
+        "Our class leader learned to ",
+        {
+          "blank": "delegate"
+        },
+        " ",
+        {
+          "blank": "responsibilities"
+        },
+        " ",
+        {
+          "blank": "wisely"
+        },
+        " so nobody felt ",
+        {
+          "blank": "overwhelmed"
+        },
+        " by tight time ",
+        {
+          "blank": "constraints"
+        },
+        "."
+      ],
+      "choices": [
+        "delicate",
+        "contains",
+        "responsibilities",
+        "wisely",
+        "overwhelmed",
+        "constraints",
+        "wise",
+        "delegate",
+        "responsible"
+      ],
+      "phraseNote": "delegate responsibilities（分配職責）；time constraints（時間限制）。",
+      "tip": "區分 delegate（委派）與 delicate（精緻的），以及 constraints 結尾的 /ts/ 音。"
+    },
+    {
+      "id": "c11",
+      "text": "When you take constructive feedback seriously, early anxiety gradually gives way to genuine competence.",
+      "zh": "當你認真看待建設性回饋時，早期的焦慮會逐漸被真正的能力所取代。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c11.mp3",
+      "tokens": [
+        "When you take ",
+        {
+          "blank": "constructive"
+        },
+        " ",
+        {
+          "blank": "feedback"
+        },
+        " ",
+        {
+          "blank": "seriously"
+        },
+        ", early anxiety ",
+        {
+          "blank": "gradually"
+        },
+        " gives way to genuine ",
+        {
+          "blank": "competence"
+        },
+        "."
+      ],
+      "choices": [
+        "competence",
+        "feedback",
+        "construct",
+        "seriously",
+        "serious",
+        "constructive",
+        "gradually",
+        "competent",
+        "feed"
+      ],
+      "phraseNote": "take feedback seriously（認真看待回饋）；give way to（被……取代）。",
+      "tip": "留意 feedback 是不可數名詞沒有 -s，competence（能力）為名詞型態。"
+    },
+    {
+      "id": "c12",
+      "text": "Neither a single exam score nor social pressure should force you to abandon your true direction.",
+      "zh": "無論是單次考試分數或社會壓力，都不應該迫使你放棄自己真正的方向。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Neither"
+        },
+        " a ",
+        {
+          "blank": "single"
+        },
+        " exam score nor ",
+        {
+          "blank": "social"
+        },
+        " pressure should force you to ",
+        {
+          "blank": "abandon"
+        },
+        " your true ",
+        {
+          "blank": "direction"
+        },
+        "."
+      ],
+      "choices": [
+        "single",
+        "direction",
+        "Neither",
+        "abandon",
+        "direct",
+        "social",
+        "society",
+        "signal",
+        "Either"
+      ],
+      "phraseNote": "Neither... nor...（既不……也不……），強調兩者皆非。",
+      "tip": "注意 single（單一的）與 signal（訊號）的差異，以及 Neither 的句首強調重音。"
+    },
+    {
+      "id": "c13",
+      "text": "In her inspiring speech, the youth activist cited several real tales of students overcoming quiet setbacks.",
+      "zh": "在這場鼓舞人心的演講中，這位青年倡議者引用了好幾個學生克服無聲挫折的真實故事。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c13.mp3",
+      "tokens": [
+        "In her ",
+        {
+          "blank": "inspiring"
+        },
+        " speech, the youth ",
+        {
+          "blank": "activist"
+        },
+        " ",
+        {
+          "blank": "cited"
+        },
+        " several real ",
+        {
+          "blank": "tales"
+        },
+        " of students overcoming quiet ",
+        {
+          "blank": "setbacks"
+        },
+        "."
+      ],
+      "choices": [
+        "setbacks",
+        "inspiring",
+        "activist",
+        "cited",
+        "active",
+        "tails",
+        "tales",
+        "inspired",
+        "sight"
+      ],
+      "phraseNote": "cite（引用、舉例）；overcome setbacks（克服挫折）。",
+      "tip": "注意 cited（引用）與 sighted 同音，需依上下文判斷；tales 與 tails 亦為同音字。"
+    },
+    {
+      "id": "c14",
+      "text": "Even during an unexpected tech boom, employers still favor graduates who combine curiosity with patience.",
+      "zh": "即使在意料之外的科技熱潮期間，雇主依然偏愛兼具好奇心與耐心的畢業生。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c14.mp3",
+      "tokens": [
+        "Even during an ",
+        {
+          "blank": "unexpected"
+        },
+        " tech ",
+        {
+          "blank": "boom"
+        },
+        ", employers still ",
+        {
+          "blank": "favor"
+        },
+        " graduates who ",
+        {
+          "blank": "combine"
+        },
+        " curiosity with ",
+        {
+          "blank": "patience"
+        },
+        "."
+      ],
+      "choices": [
+        "unexpected",
+        "boom",
+        "expected",
+        "patient",
+        "combine",
+        "favor",
+        "bloom",
+        "favorite",
+        "patience"
+      ],
+      "phraseNote": "favor（偏愛、支持）；combine A with B（把 A 與 B 結合）。",
+      "tip": "區分 boom（繁榮熱潮）與 bloom（開花），以及名詞 patience（耐心）與形容詞 patient。"
+    },
+    {
+      "id": "c15",
+      "text": "By converting painful mistakes into practical lessons, competent learners keep moving forward step by step.",
+      "zh": "透過把痛苦的失誤轉化為實用的經驗，有能力的學習者會一步步繼續前進。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c15.mp3",
+      "tokens": [
+        "By ",
+        {
+          "blank": "converting"
+        },
+        " painful mistakes into ",
+        {
+          "blank": "practical"
+        },
+        " ",
+        {
+          "blank": "lessons"
+        },
+        ", ",
+        {
+          "blank": "competent"
+        },
+        " learners keep moving ",
+        {
+          "blank": "forward"
+        },
+        " step by step."
+      ],
+      "choices": [
+        "lessons",
+        "competent",
+        "practice",
+        "forward",
+        "toward",
+        "converting",
+        "practical",
+        "lessen",
+        "convert"
+      ],
+      "phraseNote": "convert A into B（把 A 轉化為 B）；step by step（一步步地）。",
+      "tip": "留意 lessons（教訓）與 lessen（減輕）同音，以及 converting 的 -ing 連音。"
+    },
+    {
+      "id": "c16",
+      "text": "Choosing an honest role model can satisfy your need for guidance without copying someone else's path.",
+      "zh": "選擇一位真誠的榜樣能滿足你對指引的需求，同時不必照抄別人的道路。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c16.mp3",
+      "tokens": [
+        "Choosing an ",
+        {
+          "blank": "honest"
+        },
+        " role ",
+        {
+          "blank": "model"
+        },
+        " can ",
+        {
+          "blank": "satisfy"
+        },
+        " your need for ",
+        {
+          "blank": "guidance"
+        },
+        " without copying someone else's ",
+        {
+          "blank": "path"
+        },
+        "."
+      ],
+      "choices": [
+        "honestly",
+        "honest",
+        "satisfy",
+        "modern",
+        "model",
+        "guidance",
+        "guide",
+        "satisfied",
+        "path"
+      ],
+      "phraseNote": "role model（榜樣）；satisfy one's need for（滿足對……的需求）。",
+      "tip": "注意 honest 開頭 h 不發音，guidance 重音在第一音節 gui-。"
+    },
+    {
+      "id": "c17",
+      "text": "Both careful reflection and bold action are essential when teenagers try to chart their own course.",
+      "zh": "當青少年試圖規劃自己的人生航向時，仔細反思與大膽行動兩者都不可或缺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c17.mp3",
+      "tokens": [
+        "Both ",
+        {
+          "blank": "careful"
+        },
+        " ",
+        {
+          "blank": "reflection"
+        },
+        " and ",
+        {
+          "blank": "bold"
+        },
+        " action are ",
+        {
+          "blank": "essential"
+        },
+        " when teenagers try to chart their own ",
+        {
+          "blank": "course"
+        },
+        "."
+      ],
+      "choices": [
+        "carefully",
+        "careful",
+        "reflection",
+        "cause",
+        "bold",
+        "essential",
+        "course",
+        "bald",
+        "reflect"
+      ],
+      "phraseNote": "Both... and...（兩者都）；chart one's own course（規劃自己的人生航向）。",
+      "tip": "區分 bold（大膽的）與 bald（禿頭的），以及 course（航線）與 cause（原因）。"
+    },
+    {
+      "id": "c18",
+      "text": "Even though her family was hard up, she never let financial limits weaken her sense of purpose.",
+      "zh": "儘管家裡經濟拮据，她從不讓財務限制削弱自己的目標感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c18.mp3",
+      "tokens": [
+        "Even ",
+        {
+          "blank": "though"
+        },
+        " her family was hard up, she never let ",
+        {
+          "blank": "financial"
+        },
+        " ",
+        {
+          "blank": "limits"
+        },
+        " ",
+        {
+          "blank": "weaken"
+        },
+        " her sense of ",
+        {
+          "blank": "purpose"
+        },
+        "."
+      ],
+      "choices": [
+        "limits",
+        "financial",
+        "weak",
+        "finance",
+        "limited",
+        "weaken",
+        "purpose",
+        "though",
+        "through"
+      ],
+      "phraseNote": "be hard up（手頭緊）；sense of purpose（目標感）。",
+      "tip": "注意 though（雖然）與 through（穿過）的母音差異，以及 weaken（削弱）的動詞字尾 -en。"
+    },
+    {
+      "id": "c19",
+      "text": "Before the committee can authorize the new club theme, we must show how it ensures student safety.",
+      "zh": "在委員會批准新的社團主題之前，我們必須說明它如何確保學生安全。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/c19.mp3",
+      "tokens": [
+        "Before the ",
+        {
+          "blank": "committee"
+        },
+        " can ",
+        {
+          "blank": "authorize"
+        },
+        " the new club ",
+        {
+          "blank": "theme"
+        },
+        ", we must show how it ",
+        {
+          "blank": "ensures"
+        },
+        " student ",
+        {
+          "blank": "safety"
+        },
+        "."
+      ],
+      "choices": [
+        "safe",
+        "authorize",
+        "committee",
+        "commit",
+        "theme",
+        "safety",
+        "seem",
+        "author",
+        "ensures"
+      ],
+      "phraseNote": "authorize（授權、批准）；ensure safety（確保安全）。",
+      "tip": "留意 theme（主題）的 /θ/ 咬舌音，別和 seem（似乎）的 /s/ 混淆。"
+    },
+    {
+      "id": "c20",
+      "text": "A friendly smile before a tough interview can ease the tension and help you feel at home.",
+      "zh": "在艱難的面試前一個友善的微笑能緩和緊張氣氛，並讓你感到自在從容。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/c20.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "friendly"
+        },
+        " smile before a ",
+        {
+          "blank": "tough"
+        },
+        " ",
+        {
+          "blank": "interview"
+        },
+        " can ease the ",
+        {
+          "blank": "tension"
+        },
+        " and help you feel at ",
+        {
+          "blank": "home"
+        },
+        "."
+      ],
+      "choices": [
+        "friendly",
+        "review",
+        "tension",
+        "interview",
+        "attention",
+        "friend",
+        "tough",
+        "home",
+        "though"
+      ],
+      "phraseNote": "ease the tension（緩和緊張氣氛）；feel at home（感到自在）。",
+      "tip": "區分 tough /tʌf/（艱難的）與 though /ðoʊ/（雖然）的發音差異。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "smooth / voyage",
+      "sentence": "High school is rarely a smooth voyage, yet every rough wave teaches you how to steer with greater skill.",
+      "sentenceZh": "高中很少是一場一帆風順的航行，但每一道風浪都會教會你如何更熟練地掌舵。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m01.mp3",
+      "prompt": "說話者對高中階段的困難抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高中充滿風浪，因此學生應該避開所有具挑戰性的選擇"
+        },
+        {
+          "key": "B",
+          "text": "只要事前規劃夠完善，高中生活就能完全平順無波"
+        },
+        {
+          "key": "C",
+          "text": "雖然過程難免遭遇挫折，但困難本身能培養應變與掌舵的能力"
+        },
+        {
+          "key": "D",
+          "text": "只有在畢業之後，學生才需要開始學習如何面對人生的風浪"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "yet 帶出關鍵轉折：承認不平順（rarely smooth），卻肯定風浪帶來成長與技能。",
+      "phraseNote": "steer（掌舵、引導方向）；rarely（很少）。",
+      "tip": "聽到 yet 時提高警覺，說話者的核心立場通常落在轉折之後。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "suppose / adulthood",
+      "sentence": "You're not supposed to have your entire adulthood mapped out at sixteen; exploring patiently is part of the process.",
+      "sentenceZh": "你本來就不該在十六歲就把整個成年人生都規劃完畢；耐心地探索本來就是過程的一部分。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m02.mp3",
+      "prompt": "說話者最想傳達給高二生的訊息是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不需要因為還沒有完整的人生藍圖而過度焦慮，耐心探索很正常"
+        },
+        {
+          "key": "B",
+          "text": "十六歲就必須確定未來的職業，否則成年後會來不及調整"
+        },
+        {
+          "key": "C",
+          "text": "高中生應該停止思考未來，把規劃留到大學畢業後再說"
+        },
+        {
+          "key": "D",
+          "text": "探索興趣會浪費寶貴時間，應該直接按照大人的安排走"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "not supposed to（本來就不必）直接緩解焦慮，並將探索定位為成長的必經過程。",
+      "phraseNote": "map out（詳細規劃）；be supposed to（應該）。",
+      "tip": "留意否定詞 not 與 supposed to 連讀，語氣偏向安慰與鼓勵。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "celebrity / social",
+      "sentence": "Scrolling through celebrity success tales online makes progress look sudden, even though most careers are built quietly over years.",
+      "sentenceZh": "在網路上滑名人的成功故事會讓進步看起來像是瞬間發生，儘管多數職涯其實是多年默默累積而成的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m03.mp3",
+      "prompt": "說話者對網路上的名人成功故事持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為多看名人故事能幫助學生找到瞬間成功的捷徑"
+        },
+        {
+          "key": "B",
+          "text": "覺得名人大多不願意在網路上分享自己的真實工作內容"
+        },
+        {
+          "key": "C",
+          "text": "肯定社群媒體忠實呈現了職涯累積的漫長過程"
+        },
+        {
+          "key": "D",
+          "text": "提醒聽眾別被表面上的迅速成功誤導，忽略背後的長期累積"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "makes... look sudden 與 even though... built quietly over years 形成鮮明對比，點出網路呈現的假象。",
+      "phraseNote": "scroll through（滑動瀏覽）；over years（歷經多年）。",
+      "tip": "抓到 even though（儘管），就能掌握說話者真正想強調的事實。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "neither... nor...",
+      "sentence": "Neither a single disappointing score nor one awkward presentation can erase months of sincere effort.",
+      "sentenceZh": "無論是一次令人失望的分數，還是一場尷尬的簡報，都無法抹去數個月真誠的努力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m04.mp3",
+      "prompt": "說話者想藉這句話鼓勵聽眾什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "考試分數與簡報表現對高中生而言毫無參考價值"
+        },
+        {
+          "key": "B",
+          "text": "別因為單一次的失常表現就全盤否定自己長期的付出"
+        },
+        {
+          "key": "C",
+          "text": "只要平常夠努力，就完全不需要在意簡報技巧的改進"
+        },
+        {
+          "key": "D",
+          "text": "面對令人失望的成績時，應該立刻轉換跑道避免再受挫"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Neither... nor... 否定單次失誤的決定性，強調長期累積的努力依然有價值。",
+      "phraseNote": "erase（抹去、消除）；sincere effort（真誠的努力）。",
+      "tip": "聽到 Neither... nor... 要留意動詞前的雙重否定主詞，語氣堅定而正向。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "delegate / constraint",
+      "sentence": "When I finally learned to delegate tasks under tight time constraints, our club project stopped feeling like a lonely burden.",
+      "sentenceZh": "當我終於學會在緊迫的時間限制下分配任務後，我們的社團專題就不再像是一份孤單的重擔了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m05.mp3",
+      "prompt": "說話者從這次社團專題經驗中學到了什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "善用分工合作能減輕個人壓力，讓團隊任務更順利"
+        },
+        {
+          "key": "B",
+          "text": "時間太緊迫時，自己獨自完成所有工作比分工更快"
+        },
+        {
+          "key": "C",
+          "text": "社團專題應該取消時間限制，才不會造成幹部負擔"
+        },
+        {
+          "key": "D",
+          "text": "把工作交給別人之後，原本的組長就不需要再參與專題"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "stopped feeling like a lonely burden 明確表達學會委派任務後的正面轉變。",
+      "phraseNote": "under tight time constraints（在緊迫的時間限制下）。",
+      "tip": "注意 stopped feeling like 代表「不再有……的感覺」，是狀態轉好的訊號。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "feedback / convert",
+      "sentence": "At first, critical feedback stung my pride, but once I converted those notes into concrete changes, my essays improved dramatically.",
+      "sentenceZh": "一開始，批評性的回饋刺痛了我的自尊，但一旦我把那些建議轉化為具體修改，我的作文就大幅進步了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m06.mp3",
+      "prompt": "說話者對批評性回饋的態度有什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從原本樂於接受建議，變成後來拒絕閱讀任何評語"
+        },
+        {
+          "key": "B",
+          "text": "認為老師的批評過於嚴厲，對寫作進步其實幫助不大"
+        },
+        {
+          "key": "C",
+          "text": "從起初覺得受傷，轉變為把建議化為實際行動並看見成效"
+        },
+        {
+          "key": "D",
+          "text": "發現只要修改表面格式，不需要在意回饋的深層內容"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "At first... but once... 清楚勾勒出心態從排斥到接納並獲益的轉折。",
+      "phraseNote": "sting one's pride（刺痛自尊）；concrete changes（具體改變）。",
+      "tip": "At first 後面常接 but 帶出後續的成長與反轉，答案常在後半句。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "compulsory / arouse",
+      "sentence": "Compulsory courses build your foundation, yet it is often an unexpected elective or club talk that arouses a lifelong passion.",
+      "sentenceZh": "必修課能打下你的基礎，但往往是一堂意想不到的選修課或社團講座，才真正點燃一生的熱情。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m07.mp3",
+      "prompt": "說話者如何看待必修課與選修探索之間的關係？",
+      "options": [
+        {
+          "key": "A",
+          "text": "必修課過於枯燥，應該全面以自由選修課程取代"
+        },
+        {
+          "key": "B",
+          "text": "只有參加社團講座才能學到知識，課堂學習並不重要"
+        },
+        {
+          "key": "C",
+          "text": "學生必須等到修完所有必修課，才能開始探索個人熱情"
+        },
+        {
+          "key": "D",
+          "text": "必修課負責扎根，而多元的選修與體驗則常能激發深層興趣"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "說話者並未否定必修課（build your foundation），而是補充多元體驗在激發熱情上的獨特作用。",
+      "phraseNote": "build one's foundation（打下基礎）；lifelong passion（一生的熱情）。",
+      "tip": "小心以偏概全的選項，注意說話者同時肯定了兩者的不同功能。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "modest / progress",
+      "sentence": "Do not underestimate modest daily progress; reading ten pages every night quietly adds up to dozens of books a year.",
+      "sentenceZh": "別低估每天微小的進步；每晚讀十頁書，一年下來就會默默累積成好幾十本書。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m08.mp3",
+      "prompt": "說話者舉每晚讀十頁書的例子，主要是想說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高中生每天至少要讀完一整本書才算有真正進步"
+        },
+        {
+          "key": "B",
+          "text": "看似不起眼的日常累積，長期下來會產生驚人的成果"
+        },
+        {
+          "key": "C",
+          "text": "晚上讀書的吸收效果一定比白天讀書來得好"
+        },
+        {
+          "key": "D",
+          "text": "閱讀量多寡並不重要，重點是挑選最艱深的書籍"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Do not underestimate... 加上具體數字對比（ten pages vs. dozens of books），凸顯複利累積的力量。",
+      "phraseNote": "underestimate（低估）；add up to（累積達到）。",
+      "tip": "留意祈使句 Do not underestimate，後面常跟著具體例證來支撐論點。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "surrender to / blues",
+      "sentence": "Feeling the blues after a setback is completely human, as long as you do not surrender to it and stop trying.",
+      "sentenceZh": "挫折後感到低落完全是人之常情，只要你不向低落屈服而停止嘗試就好。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m09.mp3",
+      "prompt": "說話者認為面對挫折後的情緒低落應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "必須立刻壓抑所有負面情緒，假裝自己完全不在意"
+        },
+        {
+          "key": "B",
+          "text": "一旦感到心情低落，就代表自己不適合繼續朝這條路前進"
+        },
+        {
+          "key": "C",
+          "text": "可以接納短暫的低落情緒，但不能因此放棄繼續行動"
+        },
+        {
+          "key": "D",
+          "text": "應該徹底停止一切努力，直到心情完全恢復為止"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "completely human 接納情緒，as long as 則劃出關鍵底線：不可向低落投降。",
+      "phraseNote": "as long as（只要）；surrender to（屈服於）。",
+      "tip": "as long as 引導條件子句，往往是說話者最核心的建議所在。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "model / path",
+      "sentence": "Admiring a role model should inspire your own direction rather than pressure you into walking their exact same path.",
+      "sentenceZh": "欣賞一位榜樣應該用來啟發你自己的方向，而不是給你壓力、逼你走上和他們一模一樣的路。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m10.mp3",
+      "prompt": "說話者建議學生該如何看待自己欣賞的榜樣？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從榜樣身上汲取靈感，但仍要走出屬於自己的道路"
+        },
+        {
+          "key": "B",
+          "text": "完全複製榜樣的求學與職涯選擇，才能確保成功"
+        },
+        {
+          "key": "C",
+          "text": "避免尋找任何榜樣，以免受到他人經驗的過度影響"
+        },
+        {
+          "key": "D",
+          "text": "只向與自己背景完全相同的學長姐請教未來方向"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "rather than（而不是）清楚對比「獲得啟發」與「盲目複製」兩種做法。",
+      "phraseNote": "rather than（而不是）；exact same path（一模一樣的道路）。",
+      "tip": "聽到 rather than 時，說話者支持的是前面那項，反對的是後面那項。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "strict / satisfy",
+      "sentence": "Following a strict checklist chosen only to satisfy other people's expectations may earn applause, yet still leave you feeling empty.",
+      "sentenceZh": "照著一份只為了滿足他人期待的嚴格清單行事，或許能贏得掌聲，卻仍會讓你內心感到空虛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m11.mp3",
+      "prompt": "說話者想藉這句話提醒聽眾注意什麼問題？",
+      "options": [
+        {
+          "key": "A",
+          "text": "制定嚴格的待辦清單會降低讀書與工作的實際效率"
+        },
+        {
+          "key": "B",
+          "text": "為了別人的期待努力完全不可能獲得外界的肯定"
+        },
+        {
+          "key": "C",
+          "text": "高中生應該拒絕聽取父母或老師提出的任何建議"
+        },
+        {
+          "key": "D",
+          "text": "只迎合他人標準而忽略內心需求，即使看似成功也難獲得滿足"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "may earn applause, yet still leave you feeling empty 點出外在肯定不等於內在滿足。",
+      "phraseNote": "earn applause（贏得掌聲）；leave someone feeling empty（讓人感到空虛）。",
+      "tip": "注意 may... yet still... 的讓步結構，重點在後半句的反思。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "give way to / feel at home",
+      "sentence": "Every confident speaker I admire once stood trembling backstage until repeated practice made fear give way to feeling at home.",
+      "sentenceZh": "我所欣賞的每位自信演講者，都曾在後台發抖過，直到反覆練習讓恐懼讓位給自在從容。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m12.mp3",
+      "prompt": "說話者提到演講者曾在後台發抖，用意為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "說明天生容易緊張的人其實不適合從事公開演講"
+        },
+        {
+          "key": "B",
+          "text": "強調自信並非天生，而是透過反覆練習逐步克服恐懼換來的"
+        },
+        {
+          "key": "C",
+          "text": "認為在後台感到緊張代表事前的準備工作嚴重不足"
+        },
+        {
+          "key": "D",
+          "text": "建議學生在完全不會緊張之前，不要輕易上台發言"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "once stood trembling 與 until repeated practice 對比出「自信是練出來的」核心觀點。",
+      "phraseNote": "give way to（讓位於）；feel at home（感到自在）。",
+      "tip": "留意時間詞 once（曾經）與 until（直到），呈現前後的成長變化。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "puzzle / direction",
+      "sentence": "Instead of waiting for one grand moment of clarity, treat each small project as a puzzle piece that gradually reveals your direction.",
+      "sentenceZh": "與其苦等一個豁然開朗的重大時刻，不如把每個小專題當作一塊拼圖，慢慢拼出你的方向。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m13.mp3",
+      "prompt": "說話者認為要如何找到未來的方向？",
+      "options": [
+        {
+          "key": "A",
+          "text": "靜靜等待靈感突然降臨，不必急著參與任何活動"
+        },
+        {
+          "key": "B",
+          "text": "一開始就必須想出宏大計畫，小型專題沒有太大幫助"
+        },
+        {
+          "key": "C",
+          "text": "透過一次次具體的小嘗試，逐步拼湊出適合自己的輪廓"
+        },
+        {
+          "key": "D",
+          "text": "只參加與未來科系直接相關的大型競賽，省去摸索時間"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Instead of waiting... treat each small project as... 明確主張「在行動中逐步釐清方向」。",
+      "phraseNote": "moment of clarity（豁然開朗的時刻）；reveal（揭示、展現）。",
+      "tip": "Instead of 後面是被否定的做法，真正建議在後半句的祈使句 treat..."
+    },
+    {
+      "id": "m14",
+      "targetWord": "hard up / purpose",
+      "sentence": "Being hard up during college taught my sister to be resourceful, turning tight limits into a sharper sense of purpose.",
+      "sentenceZh": "大學時期手頭拮据教會了我姊姊如何隨機應變，反而把緊迫的限制化成了更鮮明的目標感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m14.mp3",
+      "prompt": "關於姊姊在大學時期的經濟困境，說話者表達了什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "經濟上的限制反而激發了她的解決問題能力與清晰目標"
+        },
+        {
+          "key": "B",
+          "text": "手頭太緊讓她無法順利完成學業，最後只好中途休學"
+        },
+        {
+          "key": "C",
+          "text": "大學生應該把所有精力都放在打工賺錢，課業可以放一邊"
+        },
+        {
+          "key": "D",
+          "text": "缺乏資源讓她對未來感到迷惘，失去了原本的學習熱情"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "taught... to be resourceful 與 turning... into a sharper sense of purpose 皆為正向轉化。",
+      "phraseNote": "be hard up（手頭緊）；resourceful（足智多謀、善於應變的）。",
+      "tip": "注意分詞構句 turning... into...，用來補充說明前句帶來的正向結果。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "cite / competent",
+      "sentence": "When you cite clear evidence during a class debate, listeners immediately recognize you as thoughtful and competent.",
+      "sentenceZh": "當你在課堂辯論中引用明確證據時，聽眾會立刻把你看作深思熟慮又有能力的人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m15.mp3",
+      "prompt": "說話者認為在課堂辯論中引用證據有什麼效果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "會讓發言聽起來過於學術化，反而與同學產生距離感"
+        },
+        {
+          "key": "B",
+          "text": "雖然能拉長演講時間，但對說服力沒有實質幫助"
+        },
+        {
+          "key": "C",
+          "text": "只有在對手提問時才需要補充證據，平常不必主動引用"
+        },
+        {
+          "key": "D",
+          "text": "能迅速建立專業可信度，展現思考深度與勝任能力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "immediately recognize you as thoughtful and competent 清楚說明引證對建立信任的效果。",
+      "phraseNote": "cite evidence（引用證據）；recognize... as...（把……視為）。",
+      "tip": "聽辨 thoughtful（思慮周密的）與 competent（有能力的）兩個正向形容詞。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "activist / alongside",
+      "sentence": "Working alongside local student activists showed me that even teenagers without formal titles can spark meaningful community change.",
+      "sentenceZh": "與當地學生倡議者並肩合作讓我明白，即使是沒有正式頭銜的青少年，也能點燃有意義的社區改變。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m16.mp3",
+      "prompt": "說話者從這次社區合作中得到什麼體悟？",
+      "options": [
+        {
+          "key": "A",
+          "text": "必須先取得正式的幹部頭銜，才能對社區產生影響力"
+        },
+        {
+          "key": "B",
+          "text": "年齡與職位不是限制，青少年同樣能促成有意義的改變"
+        },
+        {
+          "key": "C",
+          "text": "社區服務應該完全交給專業成人組織，學生只需旁觀"
+        },
+        {
+          "key": "D",
+          "text": "參與社運活動會占用太多時間，不適合高中生投入"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "even teenagers without formal titles can spark meaningful change 強調行動力不受頭銜限制。",
+      "phraseNote": "work alongside（並肩合作）；formal titles（正式頭銜）。",
+      "tip": "even... without...（即使沒有……也……）是典型的破除迷思句型。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "both... and... / patient",
+      "sentence": "Mastering a second language demands both curious ears and a patient heart; rushing for instant fluency only builds frustration.",
+      "sentenceZh": "精通第二語言既需要充滿好奇的雙耳，也需要一顆有耐心的心；急著追求瞬間流利只會累積挫折感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m17.mp3",
+      "prompt": "說話者對學習第二語言提出什麼忠告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "保持好奇與耐心穩定累積，別因急於求成而陷入挫折"
+        },
+        {
+          "key": "B",
+          "text": "只要每天聽力練習夠久，幾週內就能達到完全流利"
+        },
+        {
+          "key": "C",
+          "text": "學習語言最重要的是天賦，後天的耐心並不能改變結果"
+        },
+        {
+          "key": "D",
+          "text": "遇到挫折時應該暫停練習，等有興趣時再重新開始"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "前半句點出成功要素（curious + patient），分號後半句警示急躁（rushing）的反效果。",
+      "phraseNote": "instant fluency（瞬間流利）；build frustration（累積挫折）。",
+      "tip": "注意 rushing for（急於求取）帶有負面提醒，對應 only builds frustration。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "pose a challenge / boom",
+      "sentence": "The rapid boom in online tools poses a challenge for students: knowing which information to trust matters more than finding answers fast.",
+      "sentenceZh": "線上工具的迅速蓬勃對學生構成一項考驗：懂得判斷該相信哪些資訊，比快速找到答案更重要。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m18.mp3",
+      "prompt": "面對線上工具的快速發展，說話者認為學生最需要培養什麼能力？",
+      "options": [
+        {
+          "key": "A",
+          "text": "盡量減少使用線上工具，全部改回紙本查資料"
+        },
+        {
+          "key": "B",
+          "text": "訓練自己以最快的速度搜尋並複製標準答案"
+        },
+        {
+          "key": "C",
+          "text": "學會自己開發線上工具，才能跟上科技熱潮"
+        },
+        {
+          "key": "D",
+          "text": "具備辨別資訊真偽與可靠度的判斷力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "冒號後直接點出關鍵比較：knowing which information to trust matters more than finding answers fast。",
+      "phraseNote": "pose a challenge（構成挑戰）；matter more than（比……更重要）。",
+      "tip": "聽到比較級 matters more than 時，比較對象的前者就是說話者最重視的重點。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "in favor of / tension",
+      "sentence": "Although half the class initially disagreed, an open discussion eased the tension and left almost everyone in favor of the revised plan.",
+      "sentenceZh": "雖然全班一開始有一半的人不同意，但一場開放的討論緩和了緊張氣氛，最後幾乎所有人都支持修訂後的方案。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/m19.mp3",
+      "prompt": "這場開放討論帶來了什麼結果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "討論讓雙方的對立更加嚴重，最後只好取消原本的方案"
+        },
+        {
+          "key": "B",
+          "text": "班長強行通過原案，沒有採納任何同學的修改意見"
+        },
+        {
+          "key": "C",
+          "text": "氣氛獲得緩和，絕大多數同學對調整後的方案達成共識"
+        },
+        {
+          "key": "D",
+          "text": "大家雖然同意了修訂版，但彼此之間仍充滿緊張與不滿"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "eased the tension（緩和緊張）加上 almost everyone in favor of（幾乎人人支持）清楚呈現正向共識。",
+      "phraseNote": "ease the tension（緩和緊張）；in favor of（支持、贊成）。",
+      "tip": "留意時間轉折 initially disagreed（起初反對）到最後 almost everyone in favor of。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "chart one's own course / doubt",
+      "sentence": "Charting your own course does not mean you never feel doubt; it means you keep adjusting your sails whenever the wind shifts.",
+      "sentenceZh": "規劃自己的人生航向並不代表你永遠不會感到懷疑；而是每當風向轉變時，你都願意不斷調整風帆。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/m20.mp3",
+      "prompt": "說話者對「規劃自己的人生航向」下了什麼定義？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一旦定下目標就絕不能有任何遲疑或修改計畫"
+        },
+        {
+          "key": "B",
+          "text": "允許懷疑存在，並在環境變化時保持彈性、持續調整方向"
+        },
+        {
+          "key": "C",
+          "text": "完全順著風向漂流，不需要自己設定任何航行目標"
+        },
+        {
+          "key": "D",
+          "text": "等到所有不確定性都消失後，再開始出發航行"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "does not mean...; it means... 是經典的釐清定義句型，強調面對變動時的彈性調整。",
+      "phraseNote": "chart one's own course（規劃自己的航向）；adjust one's sails（調整風帆）。",
+      "tip": "聽到 does not mean..., it means... 時，答案必定對應後半句的真正定義。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Have you decided which elective project you want to join next semester?",
+      "stemZh": "你決定下學期要參加哪一個選修專題了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the projector in room four is working fine now.",
+          "zh": "是的，四號教室的投影機現在運作正常。",
+          "audio": "sail-listening/audio/G2-L30/r01_a.mp3",
+          "trap": "字根陷阱：把 project（專題計畫）誤聯想到 projector（投影機）。"
+        },
+        {
+          "key": "B",
+          "text": "Not yet—I'm torn between urban design and marine biology.",
+          "zh": "還沒——我在都市設計和海洋生物學之間猶豫不決。",
+          "audio": "sail-listening/audio/G2-L30/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I already finished my compulsory math homework.",
+          "zh": "沒有，我已經寫完必修的數學作業了。",
+          "audio": "sail-listening/audio/G2-L30/r01_c.mp3",
+          "trap": "答非所問：對方問的是下學期的選修專題選擇，不是數學作業。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the semester ended two weeks earlier this year.",
+          "zh": "當然，這學期今年提早了兩週結束。",
+          "audio": "sail-listening/audio/G2-L30/r01_d.mp3",
+          "trap": "文意離題：只抓到 semester（學期）一詞，未回答選擇問題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "decided which elective project to join ↔ Not yet—torn between urban design and marine biology",
+      "explanation": "問句詢問是否決定好要加入哪個選修專題，(B) 回答「還沒，正在兩個領域間猶豫」最自然貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why do you look so down after getting your mock exam paper back?",
+      "stemZh": "你拿回模擬考考卷後怎麼看起來這麼沮喪？",
+      "stemAudio": "sail-listening/audio/G2-L30/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I studied hard all month, yet my score barely moved.",
+          "zh": "我整個月份都很努力讀書，但分數幾乎沒有起色。",
+          "audio": "sail-listening/audio/G2-L30/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the exam hall is located downstairs on the first floor.",
+          "zh": "因為考場就在樓下的一樓。",
+          "audio": "sail-listening/audio/G2-L30/r02_b.mp3",
+          "trap": "同字陷阱：把 look down（看起來沮喪）誤聽成 downstairs（樓下）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I will hand in the paper before Friday afternoon.",
+          "zh": "好的，我會在週五下午前把報告交出去。",
+          "audio": "sail-listening/audio/G2-L30/r02_c.mp3",
+          "trap": "時態與語意錯位：對方問原因（Why），而非詢問繳交時間。"
+        },
+        {
+          "key": "D",
+          "text": "Thanks, my new backpack feels much lighter now.",
+          "zh": "謝謝，我的新背包現在背起來輕多了。",
+          "audio": "sail-listening/audio/G2-L30/r02_d.mp3",
+          "trap": "答非所問：完全未回應考試沮喪的原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "look so down after mock exam ↔ studied hard yet score barely moved",
+      "explanation": "問句詢問考完模擬考沮喪的原因，(A) 說明努力了一個月但分數沒起色，合理回應 Why 問句。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Would you mind giving me some honest feedback on my speech draft?",
+      "stemZh": "你介意給我這份演講稿一些真誠的回饋嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, I fed the stray cat behind the gym already.",
+          "zh": "沒問題，我已經餵過體育館後面的流浪貓了。",
+          "audio": "sail-listening/audio/G2-L30/r03_a.mp3",
+          "trap": "近音陷阱：把 feedback（回饋）誤聽成 fed（餵食）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the draft from the open window is quite chilly.",
+          "zh": "不，從開著的窗戶吹進來的穿堂風滿冷的。",
+          "audio": "sail-listening/audio/G2-L30/r03_b.mp3",
+          "trap": "一字多義陷阱：把 speech draft（演講草稿）誤解成 draft（冷風）。"
+        },
+        {
+          "key": "C",
+          "text": "I prefer listening to smooth jazz while doing homework.",
+          "zh": "我寫作業時比較喜歡聽輕柔的爵士樂。",
+          "audio": "sail-listening/audio/G2-L30/r03_c.mp3",
+          "trap": "文意離題：未回應是否願意幫忙看演講稿。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all—send it over tonight and I'll leave notes.",
+          "zh": "一點也不介意——今晚寄給我，我會幫你寫上建議。",
+          "audio": "sail-listening/audio/G2-L30/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Would you mind giving feedback ↔ Not at all—send it over and I'll leave notes",
+      "explanation": "面對 Would you mind...?（你介意……嗎？），回答 Not at all（一點也不介意）並表示願意幫忙，(D) 最道地。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How did you manage to finish the club proposal under such tight time constraints?",
+      "stemZh": "你在這麼緊迫的時間限制下，是怎麼完成社團企劃書的？",
+      "stemAudio": "sail-listening/audio/G2-L30/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We took the express train back to Taipei last night.",
+          "zh": "我們昨晚搭快車回台北了。",
+          "audio": "sail-listening/audio/G2-L30/r04_a.mp3",
+          "trap": "近音陷阱：把 constraints（限制）誤聽成 train（火車）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the proposal was rejected by the student council.",
+          "zh": "對，那份企劃書被學生會駁回了。",
+          "audio": "sail-listening/audio/G2-L30/r04_b.mp3",
+          "trap": "問答不符：對方問的是「如何完成（How）」，不是 Yes/No 問題。"
+        },
+        {
+          "key": "C",
+          "text": "I delegated the budget and poster design to two teammates.",
+          "zh": "我把預算和海報設計分配給了兩位隊友。",
+          "audio": "sail-listening/audio/G2-L30/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No problem, I have plenty of free time next Tuesday.",
+          "zh": "沒問題，我下週二有很多空閒時間。",
+          "audio": "sail-listening/audio/G2-L30/r04_d.mp3",
+          "trap": "時態錯位：問句詢問過去完成的方法，卻回答下週二的行程。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did you manage under tight constraints ↔ delegated budget and design to teammates",
+      "explanation": "問句詢問在時間緊迫下完成企劃的方法，(C) 說明透過分工（delegated）完成，切中核心。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Do you think I should quit the debate team just because I froze on stage once?",
+      "stemZh": "你覺得我應該因為在台上腦袋空白過一次就退出辯論社嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely not—even experienced speakers struggle during their first round.",
+          "zh": "絕對不要——連有經驗的講者在第一輪比賽也常會卡關。",
+          "audio": "sail-listening/audio/G2-L30/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the frozen yogurt shop near school just reopened.",
+          "zh": "對啊，學校附近那家優格冰店剛重新開幕。",
+          "audio": "sail-listening/audio/G2-L30/r05_b.mp3",
+          "trap": "同字陷阱：把 froze on stage（在台上僵住）誤聯想到 frozen yogurt（冷凍優格）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, the stage lights were replaced last summer.",
+          "zh": "當然，舞台燈光去年夏天就換新了。",
+          "audio": "sail-listening/audio/G2-L30/r05_c.mp3",
+          "trap": "文意離題：只抓到 stage（舞台），沒有給予是否退社的建議。"
+        },
+        {
+          "key": "D",
+          "text": "I bought two tickets for the school play already.",
+          "zh": "我已經買了兩張校園舞台劇的門票了。",
+          "audio": "sail-listening/audio/G2-L30/r05_d.mp3",
+          "trap": "答非所問：完全偏離辯論社退社與否的討論。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "quit debate team because froze once ↔ Definitely not—even experienced speakers struggle",
+      "explanation": "對方因一次怯場而猶豫是否退社，(A) 堅定勸阻並以過來人經驗安撫，回應最恰當。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "What aroused your interest in environmental activism in the first place?",
+      "stemZh": "當初是什麼激起你對環境倡議的興趣的？",
+      "stemAudio": "sail-listening/audio/G2-L30/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually wake up around six thirty on weekdays.",
+          "zh": "我平日通常在六點半左右起床。",
+          "audio": "sail-listening/audio/G2-L30/r06_a.mp3",
+          "trap": "近音陷阱：把 aroused（激起）誤聯想到 around（大約）或起床。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, our club meets every Wednesday after school.",
+          "zh": "對，我們社團每週三放學後聚會。",
+          "audio": "sail-listening/audio/G2-L30/r06_b.mp3",
+          "trap": "問答不符：What 問句詢問起因，不能用 Yes 開頭回答。"
+        },
+        {
+          "key": "C",
+          "text": "The interest rate at that bank went up slightly.",
+          "zh": "那家銀行的利率稍微調高了。",
+          "audio": "sail-listening/audio/G2-L30/r06_c.mp3",
+          "trap": "一字多義陷阱：把 interest（興趣）誤解成銀行利率（interest rate）。"
+        },
+        {
+          "key": "D",
+          "text": "Joining a beach cleanup last summer completely opened my eyes.",
+          "zh": "去年夏天參加一場淨灘活動徹底讓我大開眼界。",
+          "audio": "sail-listening/audio/G2-L30/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What aroused your interest in activism ↔ Joining a beach cleanup opened my eyes",
+      "explanation": "問句詢問對環境倡議產生興趣的契機，(D) 回答去年參加淨灘的啟發，完全吻合。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Are you still feeling stressed about choosing between science and humanities?",
+      "stemZh": "你現在還是對要在自然組和社會組之間做選擇感到壓力很大嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I already returned the science magazine to the library.",
+          "zh": "不，我已經把那本科學雜誌還給圖書館了。",
+          "audio": "sail-listening/audio/G2-L30/r07_a.mp3",
+          "trap": "同字陷阱：只抓到 science（科學），未回應選組的壓力。"
+        },
+        {
+          "key": "B",
+          "text": "A little, though talking with my counselor gave me clearer direction.",
+          "zh": "有一點，不過和輔導老師聊過後我有了比較清楚的方向。",
+          "audio": "sail-listening/audio/G2-L30/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the class schedule is posted outside the office.",
+          "zh": "是的，課表貼在辦公室外面。",
+          "audio": "sail-listening/audio/G2-L30/r07_c.mp3",
+          "trap": "答非所問：對方關心選組壓力，不是問課表位置。"
+        },
+        {
+          "key": "D",
+          "text": "I think human history is taught on Thursday mornings.",
+          "zh": "我記得世界歷史是在週四早上上課。",
+          "audio": "sail-listening/audio/G2-L30/r07_d.mp3",
+          "trap": "文意離題：只聯想到 humanities（人文），未回應情緒狀態。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "still feeling stressed about choosing ↔ A little, though counselor gave clearer direction",
+      "explanation": "問句關心對方選組的壓力現況，(B) 坦承仍有一點壓力但已透過輔導釐清方向，自然真實。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How can I keep myself motivated when my daily English practice feels repetitive?",
+      "stemZh": "當每天的英文練習覺得很重複枯燥時，我要怎麼讓自己保持動力？",
+      "stemAudio": "sail-listening/audio/G2-L30/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please repeat the third sentence more slowly.",
+          "zh": "請把第三句再慢慢重複唸一次。",
+          "audio": "sail-listening/audio/G2-L30/r08_a.mp3",
+          "trap": "字根陷阱：把 repetitive（重複的）誤聽成請求 repeat（重唸）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I practiced the piano for an hour yesterday.",
+          "zh": "對，我昨天練了一小時的鋼琴。",
+          "audio": "sail-listening/audio/G2-L30/r08_b.mp3",
+          "trap": "問答不符：How 問句尋求方法建議，不能回答無關的 Yes。"
+        },
+        {
+          "key": "C",
+          "text": "Try setting a modest weekly target and rewarding yourself when you hit it.",
+          "zh": "試著設定一個適度的每週目標，達成時犒賞自己一下。",
+          "audio": "sail-listening/audio/G2-L30/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Our English teacher moved to a larger classroom this month.",
+          "zh": "我們英文老師這個月換到一間比較大的教室了。",
+          "audio": "sail-listening/audio/G2-L30/r08_d.mp3",
+          "trap": "文意離題：只抓到 English，未提供維持動力的方法。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "keep motivated when practice feels repetitive ↔ set a modest weekly target and reward yourself",
+      "explanation": "問句請教如何在枯燥練習中保持動力，(C) 提出設定適度每週目標並給予獎勵的實用建議。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Did the student committee finally authorize our campus podcast theme?",
+      "stemZh": "學生委員會最後有批准我們的校園播客主題嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, they approved it as long as we keep each episode under ten minutes.",
+          "zh": "有，只要我們把每集控制在十分鐘以內，他們就批准了。",
+          "audio": "sail-listening/audio/G2-L30/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the author of that novel won't visit until November.",
+          "zh": "沒有，那本小說的作者要到十一月才會來訪。",
+          "audio": "sail-listening/audio/G2-L30/r09_b.mp3",
+          "trap": "近音陷阱：把 authorize（批准）誤聽成 author（作者）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, the theme park tickets sold out before noon.",
+          "zh": "當然，主題樂園的門票中午前就賣光了。",
+          "audio": "sail-listening/audio/G2-L30/r09_c.mp3",
+          "trap": "同字陷阱：把 podcast theme（播客主題）誤聯想到 theme park（主題樂園）。"
+        },
+        {
+          "key": "D",
+          "text": "I usually listen to music on my walk home.",
+          "zh": "我走路回家時通常都會聽音樂。",
+          "audio": "sail-listening/audio/G2-L30/r09_d.mp3",
+          "trap": "答非所問：未回答委員會是否批准。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "authorize our podcast theme ↔ Yes, they approved it under ten minutes",
+      "explanation": "問句詢問委員會是否批准播客主題，(A) 用 approved 換字回應並補充附帶條件，最精準。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Who would you call your biggest role model during high school?",
+      "stemZh": "在高中階段，你會把誰稱作你最大的榜樣？",
+      "stemAudio": "sail-listening/audio/G2-L30/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I built a wooden model airplane for my science fair.",
+          "zh": "我為了科展做了一架木頭模型飛機。",
+          "audio": "sail-listening/audio/G2-L30/r10_a.mp3",
+          "trap": "一字多義陷阱：把 role model（榜樣）誤解成 model airplane（模型飛機）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the school band is looking for a new drummer.",
+          "zh": "對，學校樂團正在找新的鼓手。",
+          "audio": "sail-listening/audio/G2-L30/r10_b.mp3",
+          "trap": "問答不符：Who 問句問人，不能用 Yes 開頭。"
+        },
+        {
+          "key": "C",
+          "text": "I'll call you back right after basketball practice.",
+          "zh": "我籃球練習一結束就回電給你。",
+          "audio": "sail-listening/audio/G2-L30/r10_c.mp3",
+          "trap": "一字多義陷阱：把 call（稱作）誤聽成打電話（call back）。"
+        },
+        {
+          "key": "D",
+          "text": "Probably my older cousin—she stays patient even under heavy pressure.",
+          "zh": "大概是我表姊吧——她就算在沉重壓力下依然很有耐心。",
+          "audio": "sail-listening/audio/G2-L30/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "biggest role model ↔ Probably my older cousin—stays patient under pressure",
+      "explanation": "問句詢問誰是高中時期最大的榜樣，(D) 明確指出表姊並說明值得學習的特質。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Aren't you worried about the sudden change in our presentation order?",
+      "stemZh": "你不擔心我們簡報順序突然被更動嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I ordered fried rice from the cafeteria already.",
+          "zh": "是的，我已經在餐廳點了炒飯。",
+          "audio": "sail-listening/audio/G2-L30/r11_a.mp3",
+          "trap": "一字多義陷阱：把 presentation order（簡報順序）誤解成點餐（order）。"
+        },
+        {
+          "key": "B",
+          "text": "A bit, so I'm reviewing my opening lines right now to stay calm.",
+          "zh": "有一點，所以我現在正在複習開場白好讓自己保持冷靜。",
+          "audio": "sail-listening/audio/G2-L30/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the weather suddenly cleared up this morning.",
+          "zh": "沒有，今天早上天氣突然放晴了。",
+          "audio": "sail-listening/audio/G2-L30/r11_c.mp3",
+          "trap": "同字陷阱：只抓到 sudden（突然），卻談起天氣。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can keep the extra change on the desk.",
+          "zh": "沒問題，多出來的零錢你可以放在桌上。",
+          "audio": "sail-listening/audio/G2-L30/r11_d.mp3",
+          "trap": "一字多義陷阱：把 change（更動）誤解成零錢（extra change）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "worried about sudden change in presentation order ↔ A bit, reviewing opening lines to stay calm",
+      "explanation": "問句關心對方是否擔心簡報順序突變，(B) 承認有點緊張並說明正在複習開場白因應。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "What helped you feel at home after transferring to this school?",
+      "stemZh": "轉學到這所學校後，是什麼讓你感到自在從容的？",
+      "stemAudio": "sail-listening/audio/G2-L30/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My home is about fifteen minutes from the train station.",
+          "zh": "我家離火車站大概十五分鐘路程。",
+          "audio": "sail-listening/audio/G2-L30/r12_a.mp3",
+          "trap": "字面陷阱：把 feel at home（感到自在）誤解成問住家（home）位置。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I transferred my notes into a new digital folder.",
+          "zh": "對，我把筆記轉移到新的數位資料夾了。",
+          "audio": "sail-listening/audio/G2-L30/r12_b.mp3",
+          "trap": "一字多義陷阱：把 transferring schools（轉學）誤聯想到轉移檔案。"
+        },
+        {
+          "key": "C",
+          "text": "Joining the volunteer club introduced me to warm, supportive friends.",
+          "zh": "加入志工社讓我認識了一群溫暖又互相支持的朋友。",
+          "audio": "sail-listening/audio/G2-L30/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the school bus leaves at seven ten sharp.",
+          "zh": "不，校車七點十分準時發車。",
+          "audio": "sail-listening/audio/G2-L30/r12_d.mp3",
+          "trap": "問答不符：What 問句詢問原因，而非校車時間。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What helped you feel at home ↔ Joining volunteer club introduced warm friends",
+      "explanation": "問句詢問轉學後能適應自在的原因，(C) 回答參加志工社結交了溫暖的朋友，語意連貫。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why did your team vote in favor of postponing the charity bazaar by a week?",
+      "stemZh": "你們團隊為什麼投票贊成把愛心義賣延後一週？",
+      "stemAudio": "sail-listening/audio/G2-L30/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We needed extra time to check safety rules and recruit volunteers.",
+          "zh": "我們需要多一點時間確認安全規定並招募志工。",
+          "audio": "sail-listening/audio/G2-L30/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Could you do me a favor and carry these boxes upstairs?",
+          "zh": "你能幫我個忙，把這些箱子搬上樓嗎？",
+          "audio": "sail-listening/audio/G2-L30/r13_b.mp3",
+          "trap": "一字多義陷阱：把 in favor of（贊成）誤聯想到 do a favor（幫個忙）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my favorite booth sold handmade bookmarks last year.",
+          "zh": "對，我去年最喜歡的攤位賣手工書籤。",
+          "audio": "sail-listening/audio/G2-L30/r13_c.mp3",
+          "trap": "近音陷阱：把 favor（支持）誤聽成 favorite（最喜歡的）。"
+        },
+        {
+          "key": "D",
+          "text": "The charity concert starts at seven in the auditorium.",
+          "zh": "愛心音樂會七點在大禮堂開始。",
+          "audio": "sail-listening/audio/G2-L30/r13_d.mp3",
+          "trap": "答非所問：對方問的是延後義賣的原因，不是音樂會時間。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why vote in favor of postponing ↔ needed extra time for safety rules and volunteers",
+      "explanation": "問句詢問贊成延後義賣的理由，(A) 說明需要時間確認安全規定與招募志工，合理且具體。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Do you ever feel like social media makes you doubt your own pace?",
+      "stemZh": "你曾經覺得社群媒體會讓你懷疑自己的步調嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I paid for the lunch in cash without any doubt.",
+          "zh": "沒有，我毫無疑問是用現金付午餐錢的。",
+          "audio": "sail-listening/audio/G2-L30/r14_a.mp3",
+          "trap": "同字陷阱：硬湊 doubt 一字，但內容與社群媒體毫無關聯。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the running track is closed for repairs this week.",
+          "zh": "對，跑道這週因為維修暫停開放。",
+          "audio": "sail-listening/audio/G2-L30/r14_b.mp3",
+          "trap": "聯想陷阱：把 pace（人生步調）誤聯想到操場跑步。"
+        },
+        {
+          "key": "C",
+          "text": "I prefer drinking iced tea after social studies class.",
+          "zh": "我上完社會課後比較喜歡喝冰茶。",
+          "audio": "sail-listening/audio/G2-L30/r14_c.mp3",
+          "trap": "同字陷阱：把 social media（社群媒體）誤聯想到 social studies（社會科）。"
+        },
+        {
+          "key": "D",
+          "text": "All the time—that's why I mute notifications during exam weeks.",
+          "zh": "一直都會——所以我考試週都會把通知設成靜音。",
+          "audio": "sail-listening/audio/G2-L30/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "social media makes you doubt your pace ↔ All the time—mute notifications during exams",
+      "explanation": "問句詢問是否會因社群媒體而自我懷疑，(D) 回答「經常如此」並分享靜音的做法，自然真實。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How did you ease the tension before your group's final oral defense?",
+      "stemZh": "你們小組在期末口試前是怎麼緩和緊張氣氛的？",
+      "stemAudio": "sail-listening/audio/G2-L30/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We defended the championship title three years in a row.",
+          "zh": "我們連續三年衛冕冠軍頭銜。",
+          "audio": "sail-listening/audio/G2-L30/r15_a.mp3",
+          "trap": "同字陷阱：把 oral defense（口試答辯）誤解成體育衛冕（defend title）。"
+        },
+        {
+          "key": "B",
+          "text": "Pay closer attention to the instructions on page twelve.",
+          "zh": "請更仔細注意第十二頁的說明。",
+          "audio": "sail-listening/audio/G2-L30/r15_b.mp3",
+          "trap": "近音陷阱：把 tension（緊張）誤聽成 attention（注意）。"
+        },
+        {
+          "key": "C",
+          "text": "Our leader told a funny rehearsal story and everyone burst out laughing.",
+          "zh": "我們組長講了一個好笑的排練插曲，大家都笑翻了。",
+          "audio": "sail-listening/audio/G2-L30/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the final exam was much easier than we expected.",
+          "zh": "對，期末考比我們預期的簡單多了。",
+          "audio": "sail-listening/audio/G2-L30/r15_d.mp3",
+          "trap": "近音與問答不符：把 ease（緩和）聯想到 easier，且未回應 How 問句。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did you ease the tension ↔ leader told a funny story and everyone laughed",
+      "explanation": "問句詢問口試前緩和緊張的方法，(C) 說明組長講笑話讓大家大笑放鬆，完美切題。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Could you tell me why you cited that psychology study in your essay?",
+      "stemZh": "你可以告訴我，你為什麼在作文裡引用那篇心理學研究嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The construction site across the street is really noisy today.",
+          "zh": "街對面的建築工地今天真的很吵。",
+          "audio": "sail-listening/audio/G2-L30/r16_a.mp3",
+          "trap": "同音陷阱：把 cited（引用）誤聽成 site（工地）。"
+        },
+        {
+          "key": "B",
+          "text": "It clearly explains how small habits build lasting confidence.",
+          "zh": "它清楚解釋了微小習慣如何建立長久的自信。",
+          "audio": "sail-listening/audio/G2-L30/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I have great eyesight and don't need glasses.",
+          "zh": "是的，我視力很好，不需要戴眼鏡。",
+          "audio": "sail-listening/audio/G2-L30/r16_c.mp3",
+          "trap": "同音陷阱：把 cited 誤聯想到 eyesight（視力）。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished typing the conclusion paragraph yet.",
+          "zh": "還沒，我還沒打完結論段。",
+          "audio": "sail-listening/audio/G2-L30/r16_d.mp3",
+          "trap": "答非所問：對方問的是引用原因，不是寫作進度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "why you cited that psychology study ↔ explains how small habits build confidence",
+      "explanation": "問句詢問引用心理學研究的原因，(B) 說明該研究正好闡述微小習慣如何建立自信，邏輯清楚。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Is it really possible to combine my love of art with a practical career?",
+      "stemZh": "把對藝術的熱愛和務實的職涯結合在一起，真的有可能嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, the combination lock on my locker is broken.",
+          "zh": "當然，我置物櫃的密碼鎖壞掉了。",
+          "audio": "sail-listening/audio/G2-L30/r17_a.mp3",
+          "trap": "字根陷阱：把 combine（結合）誤聯想到 combination lock（密碼鎖）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the art museum is closed every Monday.",
+          "zh": "不，美術館每週一休館。",
+          "audio": "sail-listening/audio/G2-L30/r17_b.mp3",
+          "trap": "文意離題：只抓到 art（藝術），未回應職涯結合的問題。"
+        },
+        {
+          "key": "C",
+          "text": "I bought a new set of watercolor brushes yesterday.",
+          "zh": "我昨天買了一套新的水彩筆。",
+          "audio": "sail-listening/audio/G2-L30/r17_c.mp3",
+          "trap": "答非所問：與職涯規劃無關。"
+        },
+        {
+          "key": "D",
+          "text": "Absolutely—fields like product design and animation need both skills.",
+          "zh": "絕對可以——像產品設計和動畫這類領域就需要兩種能力兼備。",
+          "audio": "sail-listening/audio/G2-L30/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "combine love of art with practical career ↔ product design and animation need both",
+      "explanation": "問句詢問藝術熱情與務實職涯能否結合，(D) 肯定回答並舉產品設計與動畫為例，具說服力。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "What do you do when you're hard up for cash but still want to learn new skills?",
+      "stemZh": "當你手頭很緊、卻還是想學新技能時，你會怎麼做？",
+      "stemAudio": "sail-listening/audio/G2-L30/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I use free library courses and open lectures from universities.",
+          "zh": "我會利用免費的圖書館課程和大學開放式講座。",
+          "audio": "sail-listening/audio/G2-L30/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "That math problem was really hard to solve without a calculator.",
+          "zh": "那題數學沒有計算機真的很難算。",
+          "audio": "sail-listening/audio/G2-L30/r18_b.mp3",
+          "trap": "同字陷阱：把 hard up（手頭緊）誤解成 hard（困難的）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I picked up my new student ID card this morning.",
+          "zh": "對，我今天早上領了新的學生證。",
+          "audio": "sail-listening/audio/G2-L30/r18_c.mp3",
+          "trap": "問答不符：What 問句問做法，不能用 Yes 開頭。"
+        },
+        {
+          "key": "D",
+          "text": "Please put your hands up if you have a question.",
+          "zh": "如果有問題請舉手。",
+          "audio": "sail-listening/audio/G2-L30/r18_d.mp3",
+          "trap": "近音陷阱：把 hard up 誤聽成 hands up（舉手）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "hard up for cash but want to learn ↔ use free library courses and open lectures",
+      "explanation": "問句詢問預算有限時如何學習新技能，(A) 回答善用免費圖書館資源與開放式課程，最貼切。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Did our homeroom teacher's tale about failing her first interview surprise you?",
+      "stemZh": "我們班導分享她第一次面試失敗的故事，有讓你驚訝嗎？",
+      "stemAudio": "sail-listening/audio/G2-L30/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the dog wagged its tail as soon as we arrived.",
+          "zh": "有啊，我們一到那隻狗就搖尾巴了。",
+          "audio": "sail-listening/audio/G2-L30/r19_a.mp3",
+          "trap": "同音陷阱：把 tale（故事）誤聽成 tail（尾巴）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the teacher's desk is right next to the whiteboard.",
+          "zh": "沒有，老師的講桌就在白板旁邊。",
+          "audio": "sail-listening/audio/G2-L30/r19_b.mp3",
+          "trap": "答非所問：未回應是否對老師的故事感到驚訝。"
+        },
+        {
+          "key": "C",
+          "text": "It really did—she always seems so competent and composed in class.",
+          "zh": "真的很驚訝——她在課堂上看起來總是那麼能幹又沉著。",
+          "audio": "sail-listening/audio/G2-L30/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can tell you the time if you forgot your watch.",
+          "zh": "沒問題，如果你忘了戴手錶我可以告訴你時間。",
+          "audio": "sail-listening/audio/G2-L30/r19_d.mp3",
+          "trap": "近音陷阱：把 tale（故事）誤聽成 tell（告訴）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "tale about failing interview surprise you ↔ It really did—always seems competent and composed",
+      "explanation": "問句詢問老師分享失敗經歷是否令人驚訝，(C) 表示很驚訝因為老師平常看起來非常能幹沉著。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Where should I start if I want to chart my own course before senior year?",
+      "stemZh": "如果我想在高三前規劃好自己的人生航向，應該從哪裡開始？",
+      "stemAudio": "sail-listening/audio/G2-L30/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The main course tonight is grilled chicken with vegetables.",
+          "zh": "今晚的主菜是烤雞配蔬菜。",
+          "audio": "sail-listening/audio/G2-L30/r20_a.mp3",
+          "trap": "一字多義陷阱：把 course（航向）誤解成主菜（main course）。"
+        },
+        {
+          "key": "B",
+          "text": "Start by listing three topics that genuinely excite you and testing one.",
+          "zh": "先列出三個真正讓你感到興奮的主題，然後挑一個實際試試看。",
+          "audio": "sail-listening/audio/G2-L30/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the weather chart shows heavy rain this weekend.",
+          "zh": "對，氣象圖顯示這個週末會下大雨。",
+          "audio": "sail-listening/audio/G2-L30/r20_c.mp3",
+          "trap": "同字陷阱：把 chart（規劃）誤聯想到 weather chart（氣象圖）。"
+        },
+        {
+          "key": "D",
+          "text": "Seniors usually take their graduation photos in October.",
+          "zh": "高三生通常在十月拍畢業照。",
+          "audio": "sail-listening/audio/G2-L30/r20_d.mp3",
+          "trap": "文意離題：只抓到 senior（高三），未提供規劃起點。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Where should I start to chart my own course ↔ list three exciting topics and test one",
+      "explanation": "問句請教規劃人生航向的起點，(B) 建議先列出三個有興趣的主題並實際嘗試一個，具體可行。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "No voyage into adulthood is completely smooth from start to finish.",
+      "zh": "沒有任何邁向成年的航行能從頭到尾完全平順。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd01.mp3",
+      "hint": "注意句首的否定詞、表示航行的名詞，以及句尾的固定片語。",
+      "phraseNote": "from start to finish（從頭到尾）",
+      "tip": "voyage 的雙母音 /ɔɪ/ 清楚飽滿，smooth 結尾咬舌音 /ð/ 不要漏聽。"
+    },
+    {
+      "id": "fd02",
+      "text": "Setting one clear target helps you make steady progress.",
+      "zh": "設定一個明確的目標能幫助你穩步前進。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd02.mp3",
+      "hint": "留意動名詞開頭、表示穩定的形容詞與不可數名詞 progress。",
+      "phraseNote": "make steady progress（穩步前進）",
+      "tip": "progress 沒有複數 s，注意 helps you 連讀時常見的輕微 /ʃ/ 滑音。"
+    },
+    {
+      "id": "fd03",
+      "text": "Every sophomore struggles with quiet doubt from time to time.",
+      "zh": "每位高二生偶爾都會與內心的懷疑掙扎。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd03.mp3",
+      "hint": "注意第三人稱單數動詞字尾、靜音字母 b 的名詞與句尾時間片語。",
+      "phraseNote": "from time to time（偶爾、不時）",
+      "tip": "struggles 結尾有 /z/ 音，doubt 中的 b 不發音。"
+    },
+    {
+      "id": "fd04",
+      "text": "Do not let sudden setbacks force you to surrender to fear.",
+      "zh": "別讓突然的挫折迫使你向恐懼屈服。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd04.mp3",
+      "hint": "注意否定祈使句、複數名詞 setbacks 與「屈服於」片語。",
+      "phraseNote": "surrender to（屈服於）",
+      "tip": "setbacks 的複數 /s/ 與 force 連讀流暢，surrender 重音在第二音節。"
+    },
+    {
+      "id": "fd05",
+      "text": "Constructive feedback can convert painful mistakes into useful lessons.",
+      "zh": "建設性的回饋能把痛苦的失誤轉化為有用的教訓。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd05.mp3",
+      "hint": "留意不可數名詞 feedback、動詞 convert 與介系詞 into。",
+      "phraseNote": "convert A into B（把 A 轉化為 B）",
+      "tip": "mistakes into 連音自然，注意 lessons 結尾的 /z/ 複數音。"
+    },
+    {
+      "id": "fd06",
+      "text": "Good team leaders learn to delegate tasks under tight constraints.",
+      "zh": "優秀的團隊領導者會學會在緊迫的限制下分配任務。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd06.mp3",
+      "hint": "注意動詞 delegate（委派）與句尾複數名詞 constraints。",
+      "phraseNote": "under tight constraints（在緊迫的限制下）",
+      "tip": "tasks under 連讀清楚，constraints 結尾的 /ts/ 音要聽仔細。"
+    },
+    {
+      "id": "fd07",
+      "text": "Neither a single score nor social pressure defines your future.",
+      "zh": "無論是單次分數或社會壓力，都無法定義你的未來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd07.mp3",
+      "hint": "留意成對連接詞 Neither... nor... 以及第三人稱單數動詞。",
+      "phraseNote": "neither... nor...（既不……也不……）",
+      "tip": "Neither... nor... 連接單數主詞時，動詞 defines 要加 -s。"
+    },
+    {
+      "id": "fd08",
+      "text": "Both bold curiosity and patient discipline support lifelong growth.",
+      "zh": "大膽的好奇心與有耐心的自律兩者都支撐著終身成長。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd08.mp3",
+      "hint": "注意 Both... and... 對稱結構與句尾複合名詞片語。",
+      "phraseNote": "both... and...（既……又……）",
+      "tip": "curiosity 重音在第三音節 -o-，discipline 中的 c 不發音。"
+    },
+    {
+      "id": "fd09",
+      "text": "With steady practice, early anxiety gradually gives way to confidence.",
+      "zh": "透過穩定的練習，早期的焦慮會逐漸讓位給自信。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd09.mp3",
+      "hint": "留意副詞 gradually 以及表示「被……取代」的三字片語。",
+      "phraseNote": "give way to（讓位於、被……取代）",
+      "tip": "gives way to 的第三人稱單數 -s 不要漏拼，anxiety 重音在第二音節。"
+    },
+    {
+      "id": "fd10",
+      "text": "Beyond compulsory classes, engage in projects that arouse your curiosity.",
+      "zh": "在必修課之外，投入能激起你好奇心的專題吧。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd10.mp3",
+      "hint": "注意形容詞 compulsory、祈使動詞片語 engage in 與動詞 arouse。",
+      "phraseNote": "engage in（參與、投入）",
+      "tip": "engage in 連讀時 /dʒ/ 與 /ɪ/ 緊密相連，projects 需加複數 s。"
+    },
+    {
+      "id": "fd11",
+      "text": "An inspiring role model shows us what patient effort achieves.",
+      "zh": "一位鼓舞人心的榜樣向我們展現耐心努力能達成的成果。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd11.mp3",
+      "hint": "留意不定冠詞 An、名詞片語 role model 與句尾單數動詞。",
+      "phraseNote": "role model（榜樣、楷模）",
+      "tip": "An inspiring 連音緊密，achieves 結尾的 /z/ 音要聽清楚。"
+    },
+    {
+      "id": "fd12",
+      "text": "She cited three studies to satisfy the committee's strict standards.",
+      "zh": "她引用了三項研究以符合委員會嚴格的標準。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd12.mp3",
+      "hint": "注意過去式動詞 cited、所有格 committee's 與複數名詞。",
+      "phraseNote": "satisfy strict standards（符合嚴格標準）",
+      "tip": "cited 讀作 /ˈsaɪtɪd/，別誤拼為 sited；standards 結尾有複數 s。"
+    },
+    {
+      "id": "fd13",
+      "text": "A warm joke before class helped ease the tension immediately.",
+      "zh": "課前一個溫暖的笑話立刻幫忙緩和了緊張氣氛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd13.mp3",
+      "hint": "留意過去式 helped 後接原形動詞 ease 與副詞 immediately。",
+      "phraseNote": "ease the tension（緩和緊張氣氛）",
+      "tip": "helped ease 連讀時 /t/ 音輕輕滑入 ease，tension 結尾發 /ʃən/。"
+    },
+    {
+      "id": "fd14",
+      "text": "Even when they were hard up, her parents valued education.",
+      "zh": "即使在手頭拮据的時候，她的父母依然重視教育。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd14.mp3",
+      "hint": "注意讓步子句 Even when、片語 hard up 與過去式動詞 valued。",
+      "phraseNote": "be hard up（手頭緊的）",
+      "tip": "hard up 連讀時 /d/ 接 /ʌ/ 非常自然，valued 結尾發 /d/。"
+    },
+    {
+      "id": "fd15",
+      "text": "Working alongside youth activists gave him a clearer sense of purpose.",
+      "zh": "與青年倡議者並肩合作讓他有了更清楚的目標感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd15.mp3",
+      "hint": "留意動名詞開頭、介系詞 alongside 與名詞片語 sense of purpose。",
+      "phraseNote": "sense of purpose（目標感）",
+      "tip": "alongside 重音在 -side，activists 結尾有複數 /s/ 音。"
+    },
+    {
+      "id": "fd16",
+      "text": "After two months in debate club, Leo felt completely at home.",
+      "zh": "加入辯論社兩個月後，里歐感到完全自在從容。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd16.mp3",
+      "hint": "注意過去式 felt、副詞 completely 與句尾固定片語。",
+      "phraseNote": "feel at home（感到自在從容）",
+      "tip": "months 的 /θs/ 複數尾音常被弱化，需結合 two 判斷複數。"
+    },
+    {
+      "id": "fd17",
+      "text": "Most classmates voted in favor of combining art with technology.",
+      "zh": "大多數同學都投票贊成把藝術與科技結合起來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd17.mp3",
+      "hint": "留意過去式 voted、片語 in favor of 與介系詞後的動名詞。",
+      "phraseNote": "in favor of（支持、贊成）",
+      "tip": "favor of 連音滑順，of 後接動名詞 combining。"
+    },
+    {
+      "id": "fd18",
+      "text": "Chasing celebrity tales online rarely brings lasting personal satisfaction.",
+      "zh": "在網路上追逐名人故事很少能帶來長久的個人滿足感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd18.mp3",
+      "hint": "注意動名詞開頭、複數名詞 tales 與頻率副詞 rarely。",
+      "phraseNote": "rarely brings（很少帶來）",
+      "tip": "celebrity tales 注意複數 s，satisfaction 重音在第三音節 -fac-。"
+    },
+    {
+      "id": "fd19",
+      "text": "You can master complex skills by practicing patiently step by step.",
+      "zh": "你可以透過一步步耐心練習來精通複雜的技能。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L30/fd19.mp3",
+      "hint": "留意介系詞 by 後的動名詞、副詞 patiently 與句尾片語。",
+      "phraseNote": "step by step（一步步地）",
+      "tip": "complex skills 中兩個相鄰的 /s/ 音容易黏在一起，注意完整拼寫。"
+    },
+    {
+      "id": "fd20",
+      "text": "High school is your chance to chart your own course boldly.",
+      "zh": "高中是你大膽規劃自己人生航向的機會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L30/fd20.mp3",
+      "hint": "注意不定詞片語 chart your own course 與句尾副詞 boldly。",
+      "phraseNote": "chart one's own course（規劃自己的人生航向）",
+      "tip": "chart your 連讀流暢，course 別誤聽成 cause，boldly 結尾有 -ly。"
+    }
+  ]
+}

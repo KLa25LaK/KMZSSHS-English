@@ -1,0 +1,3096 @@
+{
+  "id": "G2-L25",
+  "num": 25,
+  "label": "第 25 回：通勤族的未來城市：從建築美學、公設到無縫大眾運輸",
+  "enTitle": "Designing the Commuter City: Architecture, Transit, and Urban Living",
+  "relatedReading": "對應高二閱讀第 25 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "commuter",
+      "type": "word",
+      "pos": "n.",
+      "zh": "通勤者；上下班族",
+      "colloc": "daily commuters（每日通勤族）",
+      "ex": "Thousands of commuters pack the downtown station every weekday morning.",
+      "exZh": "每個平日早晨都有數千名通勤族擠滿市中心車站。",
+      "audioW": "sail-listening/audio/G2-L25/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "rapid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "迅速的；快速的",
+      "colloc": "rapid transit（捷運；快速大眾運輸）",
+      "ex": "The new rapid bus lane cut travel time across town in half.",
+      "exZh": "新設的快速公車道讓穿越市區的車程縮短了一半。",
+      "audioW": "sail-listening/audio/G2-L25/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "metro",
+      "type": "word",
+      "pos": "n.",
+      "zh": "捷運；地鐵",
+      "colloc": "ride the metro（搭捷運）",
+      "ex": "Taking the metro is much more reliable than driving during heavy rain.",
+      "exZh": "下大雨時搭捷運比自己開車可靠得多。",
+      "audioW": "sail-listening/audio/G2-L25/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "steel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鋼；鋼鐵",
+      "colloc": "curved steel arches（弧形鋼拱）",
+      "ex": "Workers raised massive steel beams to support the elevated train roof.",
+      "exZh": "工人吊起巨大的鋼樑來支撐高架車站的屋頂。",
+      "audioW": "sail-listening/audio/G2-L25/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "railway",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鐵路；鐵道系統",
+      "colloc": "a coastal railway（海岸鐵路）",
+      "ex": "The updated railway now links three suburban towns directly to the airport.",
+      "exZh": "升級後的鐵路如今將三個郊區城鎮直接連接到機場。",
+      "audioW": "sail-listening/audio/G2-L25/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "overpass",
+      "type": "word",
+      "pos": "n.",
+      "zh": "高架橋；人行天橋",
+      "colloc": "a pedestrian overpass（人行天橋）",
+      "ex": "A wide glass overpass lets students cross the busy highway safely.",
+      "exZh": "寬敞的玻璃天橋讓學生能夠安全穿越繁忙的公路。",
+      "audioW": "sail-listening/audio/G2-L25/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "civic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "市民的；公民的；城市的",
+      "colloc": "civic pride（市民榮譽感）",
+      "ex": "Residents gathered at the civic plaza to vote on the park redesign.",
+      "exZh": "居民齊聚市民廣場，就公園改建方案進行投票。",
+      "audioW": "sail-listening/audio/G2-L25/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "delegation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "代表團",
+      "colloc": "a visiting delegation（來訪的代表團）",
+      "ex": "A delegation of urban planners toured our newest solar-powered train hub.",
+      "exZh": "一組都市規劃師代表團參觀了我們最新的太陽能轉運站。",
+      "audioW": "sail-listening/audio/G2-L25/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "subway",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地鐵；地下鐵",
+      "colloc": "an underground subway line（地下鐵路線）",
+      "ex": "Clear color-coded signs help first-time visitors navigate the subway effortlessly.",
+      "exZh": "清楚的分色標誌讓初次造訪的旅客輕鬆看懂地鐵動線。",
+      "audioW": "sail-listening/audio/G2-L25/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "coordinate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "協調；使配合",
+      "colloc": "coordinate schedules（協調班表）",
+      "ex": "City engineers worked closely to coordinate bus departures with train arrivals.",
+      "exZh": "市府工程師密切合作，讓公車發車時間與火車進站互相銜接。",
+      "audioW": "sail-listening/audio/G2-L25/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "thoughtful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "體貼的；深思熟慮的",
+      "colloc": "thoughtful design（貼心的設計）",
+      "ex": "Thoughtful details like shaded benches make waiting in summer far more pleasant.",
+      "exZh": "遮陽長椅等貼心細節讓夏天等車變得舒適許多。",
+      "audioW": "sail-listening/audio/G2-L25/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "architecture",
+      "type": "word",
+      "pos": "n.",
+      "zh": "建築；建築風格",
+      "colloc": "public architecture（公共建築）",
+      "ex": "The station blends traditional wood architecture with sleek modern glass walls.",
+      "exZh": "這座車站融合了傳統木造建築與俐落的現代玻璃帷幕。",
+      "audioW": "sail-listening/audio/G2-L25/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "permanently",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "永久地；長期地",
+      "colloc": "permanently closed（永久封閉）",
+      "ex": "The city decided to permanently turn the old alley into a bikeway.",
+      "exZh": "市政府決定將這條老巷道永久改建為自行車道。",
+      "audioW": "sail-listening/audio/G2-L25/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "platform",
+      "type": "word",
+      "pos": "n.",
+      "zh": "月台；平台",
+      "colloc": "a crowded platform（擁擠的月台）",
+      "ex": "Please step behind the yellow line until the express train reaches the platform.",
+      "exZh": "在特快車抵達月台前，請退到黃線後方。",
+      "audioW": "sail-listening/audio/G2-L25/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "architect",
+      "type": "word",
+      "pos": "n.",
+      "zh": "建築師；設計者",
+      "colloc": "a lead architect（首席建築師）",
+      "ex": "The lead architect designed high ceilings so fresh air could flow naturally.",
+      "exZh": "首席建築師設計了挑高天花板，讓新鮮空氣自然流通。",
+      "audioW": "sail-listening/audio/G2-L25/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "refuse",
+      "type": "word",
+      "pos": "v.",
+      "zh": "拒絕；不願",
+      "colloc": "refuse to compromise（拒絕妥協）",
+      "ex": "Many residents refused to accept a noisy highway cutting through their neighborhood.",
+      "exZh": "許多居民拒絕接受一條吵雜的高速公路穿過他們的社區。",
+      "audioW": "sail-listening/audio/G2-L25/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "clinical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "冷冰冰的；缺乏溫度的；臨床的",
+      "colloc": "a clinical atmosphere（冷冰冰的氛圍）",
+      "ex": "Warm stone floors kept the huge terminal from feeling cold and clinical.",
+      "exZh": "溫潤的石材地板讓這座大型航廈不至於顯得冰冷死板。",
+      "audioW": "sail-listening/audio/G2-L25/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "stone",
+      "type": "word",
+      "pos": "n.",
+      "zh": "石材；石頭",
+      "colloc": "local stone（當地石材）",
+      "ex": "Builders used local stone along the plaza walls to honor regional history.",
+      "exZh": "施工團隊在廣場牆面採用當地石材，向地方歷史致敬。",
+      "audioW": "sail-listening/audio/G2-L25/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "daylight",
+      "type": "word",
+      "pos": "n.",
+      "zh": "日光；自然光；白晝",
+      "colloc": "natural daylight（自然日光）",
+      "ex": "Wide skylights flood the underground hall with natural daylight all afternoon.",
+      "exZh": "寬大的天窗讓整個下午都有自然光灑滿地下大廳。",
+      "audioW": "sail-listening/audio/G2-L25/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "booth",
+      "type": "word",
+      "pos": "n.",
+      "zh": "服務亭；售票亭；攤位",
+      "colloc": "an information booth（服務台／諮詢亭）",
+      "ex": "Lost tourists can pick up free transit maps at the central booth.",
+      "exZh": "迷路的觀光客可以在中央服務亭領取免費的大眾運輸地圖。",
+      "audioW": "sail-listening/audio/G2-L25/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "direction",
+      "type": "word",
+      "pos": "n.",
+      "zh": "方向；指示；指引",
+      "colloc": "clear directions（清楚的指引）",
+      "ex": "Digital boards above every escalator show the direction to each exit clearly.",
+      "exZh": "每座電扶梯上方的電子看板都清楚標示各出口方向。",
+      "audioW": "sail-listening/audio/G2-L25/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "translator",
+      "type": "word",
+      "pos": "n.",
+      "zh": "翻譯人員；翻譯工具",
+      "colloc": "a voice translator（語音翻譯器）",
+      "ex": "Station staff use a pocket translator to assist international passengers quickly.",
+      "exZh": "站務人員使用口袋型翻譯器迅速協助外籍旅客。",
+      "audioW": "sail-listening/audio/G2-L25/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "direct",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "直達的；直接的",
+      "colloc": "a direct route（直達路線）",
+      "ex": "The new direct shuttle connects the science park straight to the main station.",
+      "exZh": "新開通的直達接駁車將科學園區直接連結至總站。",
+      "audioW": "sail-listening/audio/G2-L25/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "corporate",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "企業的；公司的",
+      "colloc": "corporate offices（企業辦公室）",
+      "ex": "Several corporate towers now offer free metro passes to encourage green commuting.",
+      "exZh": "好幾棟企業大樓現在提供免費捷運月票以鼓勵綠色通勤。",
+      "audioW": "sail-listening/audio/G2-L25/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "regular",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "定期的；規律的；常態的",
+      "colloc": "regular service（定時班次）",
+      "ex": "Regular maintenance overnight keeps the metro doors working without sudden breakdowns.",
+      "exZh": "夜間定期維修能確保捷運車門順暢運作，不致突然故障。",
+      "audioW": "sail-listening/audio/G2-L25/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "appliance",
+      "type": "word",
+      "pos": "n.",
+      "zh": "家電；器具",
+      "colloc": "smart appliances（智慧家電）",
+      "ex": "Energy-saving appliances inside the station lounge cut electricity waste noticeably.",
+      "exZh": "車站休息室裡的節能家電明顯減少了電力浪費。",
+      "audioW": "sail-listening/audio/G2-L25/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "smooth",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "順暢的；平穩的",
+      "colloc": "a smooth transfer（順暢的轉乘）",
+      "ex": "Level walkways allow wheelchair users to enjoy a smooth ride onto every car.",
+      "exZh": "無高低差的走道讓輪椅使用者能平穩順暢地進入每節車廂。",
+      "audioW": "sail-listening/audio/G2-L25/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "commute",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "通勤；上下班路程",
+      "colloc": "a daily commute（每日通勤）",
+      "ex": "She reads audiobooks to make her forty-minute morning commute fly by.",
+      "exZh": "她聽有聲書，讓四十分鐘的早晨通勤不知不覺過去。",
+      "audioW": "sail-listening/audio/G2-L25/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "tension",
+      "type": "word",
+      "pos": "n.",
+      "zh": "緊張氣氛；張力；對立",
+      "colloc": "ease social tension（緩和社會對立）",
+      "ex": "Open town hall meetings helped reduce tension over rising neighborhood rent.",
+      "exZh": "公開的市民座談會有助於緩和社區房租上漲引發的緊張氣氛。",
+      "audioW": "sail-listening/audio/G2-L25/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "bid",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "投標；出價；爭取",
+      "colloc": "win a bid（贏得標案）",
+      "ex": "Three local architecture firms submitted bids to remodel the historic railway depot.",
+      "exZh": "三家在地建築師事務所提交標案，爭取改建這座歷史火車站。",
+      "audioW": "sail-listening/audio/G2-L25/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "vacancy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "空缺；空房；閒置空間",
+      "colloc": "a high vacancy rate（高空置率）",
+      "ex": "Better transit access quickly lowered shop vacancies along the quiet main street.",
+      "exZh": "更便利的交通很快就降低了這條安靜主街的店面空置率。",
+      "audioW": "sail-listening/audio/G2-L25/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "abnormal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "異常的；不尋常的",
+      "colloc": "abnormal noise（異常噪音）",
+      "ex": "Sensors alerted engineers immediately when a train wheel made an abnormal sound.",
+      "exZh": "當列車車輪發出異常聲響時，感測器立刻向工程師發出警報。",
+      "audioW": "sail-listening/audio/G2-L25/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "confrontation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "對峙；衝突；正面交鋒",
+      "colloc": "avoid confrontation（避免衝突）",
+      "ex": "Planners listened patiently to shopkeepers to prevent a bitter public confrontation.",
+      "exZh": "規劃人員耐心傾聽店家意見，以避免演變成激烈的公開衝突。",
+      "audioW": "sail-listening/audio/G2-L25/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "concede",
+      "type": "word",
+      "pos": "v.",
+      "zh": "承認；讓步",
+      "colloc": "concede a point（承認某個論點）",
+      "ex": "Even critics had to concede that the redesigned plaza felt much safer.",
+      "exZh": "連批評者也不得不承認，重新設計後的廣場安全感大幅提升。",
+      "audioW": "sail-listening/audio/G2-L25/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "triumph",
+      "type": "word",
+      "pos": "n.",
+      "zh": "勝利；重大成就",
+      "colloc": "a civic triumph（城市的重大成就）",
+      "ex": "Turning an abandoned overpass into a sky garden became a true civic triumph.",
+      "exZh": "將廢棄高架橋改造成空中花園，成為城市的一大驕傲成就。",
+      "audioW": "sail-listening/audio/G2-L25/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "stay awake",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "保持清醒",
+      "colloc": "stay awake on the train（在火車上保持清醒）",
+      "ex": "Tired commuters grabbed hot coffee at the booth to stay awake.",
+      "exZh": "疲憊的通勤族在攤位買杯熱咖啡好讓自己保持清醒。",
+      "audioW": "sail-listening/audio/G2-L25/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "draw in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "吸引（人潮、投資等）",
+      "colloc": "draw in visitors（吸引遊客）",
+      "ex": "Weekend flower markets near the station draw in families from across town.",
+      "exZh": "車站旁的週末花市吸引了全城各地的家庭前來。",
+      "audioW": "sail-listening/audio/G2-L25/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "in favor of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "支持；贊成",
+      "colloc": "vote in favor of（投票贊成）",
+      "ex": "Over eighty percent of residents voted in favor of expanding the bike lanes.",
+      "exZh": "超過八成的居民投票贊成擴建自行車道。",
+      "audioW": "sail-listening/audio/G2-L25/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "live from hand to mouth",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "勉強糊口；入不敷出",
+      "colloc": "live from hand to mouth（勉強度日）",
+      "ex": "Rising rent forced many service workers to live from hand to mouth.",
+      "exZh": "不斷攀升的房租迫使許多服務業勞工過著勉強糊口的生活。",
+      "audioW": "sail-listening/audio/G2-L25/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "on behalf of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "代表（某人或某團體）",
+      "colloc": "speak on behalf of（代表……發言）",
+      "ex": "The council member spoke on behalf of elderly riders needing more elevators.",
+      "exZh": "市議員代表需要更多電梯的年長乘客發聲。",
+      "audioW": "sail-listening/audio/G2-L25/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "spark a debate",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "引發爭論；掀起討論",
+      "colloc": "spark a heated debate（引發熱烈爭論）",
+      "ex": "The proposal to raise parking fees sparked a lively debate among commuters.",
+      "exZh": "調漲停車費的提案在通勤族之間掀起了熱烈討論。",
+      "audioW": "sail-listening/audio/G2-L25/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "transfer to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "轉乘（捷運、公車等）",
+      "colloc": "transfer to the blue line（轉乘藍線）",
+      "ex": "Passengers can transfer to the airport express without leaving the covered walkway.",
+      "exZh": "旅客不必離開遮雨廊道就能轉乘機場捷運。",
+      "audioW": "sail-listening/audio/G2-L25/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "rush hour",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "尖峰時段；上下班尖峰",
+      "colloc": "during rush hour（在尖峰時段）",
+      "ex": "Extra metro trains run every two minutes during evening rush hour.",
+      "exZh": "傍晚尖峰時段每兩分鐘就有一班加開的捷運列車。",
+      "audioW": "sail-listening/audio/G2-L25/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "cut down on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "減少；縮減",
+      "colloc": "cut down on traffic（減少車流）",
+      "ex": "Seamless transit hubs help cities cut down on both traffic and air pollution.",
+      "exZh": "無縫轉乘樞紐有助於城市同時減少車流與空氣汙染。",
+      "audioW": "sail-listening/audio/G2-L25/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "bridge the gap",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "縮小差距；彌合分歧",
+      "colloc": "bridge the gap between（縮小……之間的差距）",
+      "ex": "Affordable rail passes help bridge the gap between suburban neighborhoods and job centers.",
+      "exZh": "平價鐵路月票有助於拉近郊區社區與就業中心之間的距離。",
+      "audioW": "sail-listening/audio/G2-L25/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "take pride in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "以……為傲",
+      "colloc": "take pride in one's city（以自己的城市為傲）",
+      "ex": "Citizens take great pride in their clean, punctual, and welcoming metro system.",
+      "exZh": "市民對乾淨、準點又友善的捷運系統深感自豪。",
+      "audioW": "sail-listening/audio/G2-L25/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "blend in with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……融為一體",
+      "colloc": "blend in with the surroundings（與周遭環境融為一體）",
+      "ex": "The stone station roof was shaped to blend in with nearby hills.",
+      "exZh": "這座石材車站屋頂的造型經過設計，與鄰近山丘融為一體。",
+      "audioW": "sail-listening/audio/G2-L25/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "put up with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "忍受；容忍",
+      "colloc": "put up with delays（忍受誤點）",
+      "ex": "Few commuters want to put up with crowded platforms and broken escalators.",
+      "exZh": "幾乎沒有通勤族願意忍受擁擠的月台和故障的電扶梯。",
+      "audioW": "sail-listening/audio/G2-L25/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "pave the way for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "為……鋪路；創造條件",
+      "colloc": "pave the way for growth（為成長鋪路）",
+      "ex": "Early investment in public rail paved the way for vibrant neighborhood cafes.",
+      "exZh": "早期對公共鐵路的投資為充滿活力的社區咖啡館鋪平了道路。",
+      "audioW": "sail-listening/audio/G2-L25/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "keep track of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "追蹤；掌握（動態或班次）",
+      "colloc": "keep track of arrivals（掌握進站時間）",
+      "ex": "Smartphone apps let riders keep track of bus arrivals down to the second.",
+      "exZh": "智慧型手機應用程式讓乘客能精準掌握公車進站的秒數。",
+      "audioW": "sail-listening/audio/G2-L25/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L25/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although the rapid metro looks sleek, thoughtful architecture makes daily commuters feel genuinely welcome.",
+      "zh": "雖然快速捷運看起來俐落現代，但貼心的建築設計才讓每日通勤族真正感到賓至如歸。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c01.mp3",
+      "tokens": [
+        "Although the ",
+        {
+          "blank": "rapid"
+        },
+        " metro looks sleek, ",
+        {
+          "blank": "thoughtful"
+        },
+        " ",
+        {
+          "blank": "architecture"
+        },
+        " makes daily ",
+        {
+          "blank": "commuters"
+        },
+        " feel genuinely ",
+        {
+          "blank": "welcome"
+        },
+        "."
+      ],
+      "choices": [
+        "welcome",
+        "computers",
+        "architect",
+        "thoughtful",
+        "thankful",
+        "rapid",
+        "commuters",
+        "architecture",
+        "rabid"
+      ],
+      "phraseNote": "Although 引導讓步句，對比「外觀俐落」與「讓人有歸屬感的貼心建築」。",
+      "tip": "留意 commuters 複數 -s 尾音與 architecture 的重音落在第一音節。"
+    },
+    {
+      "id": "c02",
+      "text": "Wide skylights bring natural daylight into the underground platform so the space never feels clinical.",
+      "zh": "寬大的天窗將自然日光引入地下月台，使空間絕不會顯得冰冷死板。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c02.mp3",
+      "tokens": [
+        "Wide skylights bring ",
+        {
+          "blank": "natural"
+        },
+        " ",
+        {
+          "blank": "daylight"
+        },
+        " into the ",
+        {
+          "blank": "underground"
+        },
+        " ",
+        {
+          "blank": "platform"
+        },
+        " so the space never feels ",
+        {
+          "blank": "clinical"
+        },
+        "."
+      ],
+      "choices": [
+        "daylight",
+        "critical",
+        "underneath",
+        "clinical",
+        "platform",
+        "natural",
+        "sunlight",
+        "national",
+        "underground"
+      ],
+      "phraseNote": "feel clinical 形容公共空間像醫院般冷冰冰、缺乏人情味。",
+      "tip": "注意 clinical 與 critical 的母音及子音差異，聽清楚 l 與 r。"
+    },
+    {
+      "id": "c03",
+      "text": "City engineers coordinate suburban railway schedules with express buses to guarantee a smooth transfer.",
+      "zh": "市府工程師協調郊區鐵路班表與快速公車，以確保順暢的轉乘體驗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c03.mp3",
+      "tokens": [
+        "City engineers ",
+        {
+          "blank": "coordinate"
+        },
+        " suburban ",
+        {
+          "blank": "railway"
+        },
+        " ",
+        {
+          "blank": "schedules"
+        },
+        " with express buses to guarantee a ",
+        {
+          "blank": "smooth"
+        },
+        " ",
+        {
+          "blank": "transfer"
+        },
+        "."
+      ],
+      "choices": [
+        "schools",
+        "coordinate",
+        "railway",
+        "highway",
+        "cooperate",
+        "smart",
+        "transfer",
+        "schedules",
+        "smooth"
+      ],
+      "phraseNote": "coordinate A with B 表示「協調 A 與 B 使其互相配合」。",
+      "tip": "coordinate 有四個音節，別和 cooperate 混淆；smooth 結尾為無聲或有聲 th 氣音。"
+    },
+    {
+      "id": "c04",
+      "text": "A visiting delegation of planners admired how local stone walls blend with curved steel arches.",
+      "zh": "一組來訪的規劃師代表團讚嘆當地石牆如何與弧形鋼拱完美融合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c04.mp3",
+      "tokens": [
+        "A visiting ",
+        {
+          "blank": "delegation"
+        },
+        " of ",
+        {
+          "blank": "planners"
+        },
+        " admired how local ",
+        {
+          "blank": "stone"
+        },
+        " walls ",
+        {
+          "blank": "blend"
+        },
+        " with curved ",
+        {
+          "blank": "steel"
+        },
+        " arches."
+      ],
+      "choices": [
+        "stone",
+        "destination",
+        "steel",
+        "delegation",
+        "blend",
+        "planters",
+        "steal",
+        "planners",
+        "store"
+      ],
+      "phraseNote": "blend with 表示「與……和諧融合」，常形容建築材質搭配。",
+      "tip": "steel 與 steal 同音，必須靠後方名詞 arches 判斷為「鋼鐵」。"
+    },
+    {
+      "id": "c05",
+      "text": "Because the historic overpass was permanently closed to cars, families now stroll above traffic safely.",
+      "zh": "由於這座歷史高架橋永久禁止汽車通行，家庭如今能在車流上方安心散步。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c05.mp3",
+      "tokens": [
+        "Because the ",
+        {
+          "blank": "historic"
+        },
+        " ",
+        {
+          "blank": "overpass"
+        },
+        " was ",
+        {
+          "blank": "permanently"
+        },
+        " closed to cars, families now ",
+        {
+          "blank": "stroll"
+        },
+        " above traffic ",
+        {
+          "blank": "safely"
+        },
+        "."
+      ],
+      "choices": [
+        "scroll",
+        "permanently",
+        "underpass",
+        "personally",
+        "overpass",
+        "historic",
+        "safely",
+        "stroll",
+        "history"
+      ],
+      "phraseNote": "be permanently closed to cars 指「永久封閉、禁止車輛進入」。",
+      "tip": "overpass 與 underpass 只有字首不同，聽清楚開頭的 o- 與 u-。"
+    },
+    {
+      "id": "c06",
+      "text": "Helpful staff at the central booth use a pocket translator to give tourists clear directions.",
+      "zh": "中央服務亭的熱心人員使用口袋型翻譯器，為觀光客提供清楚的指引。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c06.mp3",
+      "tokens": [
+        "Helpful staff at the ",
+        {
+          "blank": "central"
+        },
+        " ",
+        {
+          "blank": "booth"
+        },
+        " use a pocket ",
+        {
+          "blank": "translator"
+        },
+        " to give tourists ",
+        {
+          "blank": "clear"
+        },
+        " ",
+        {
+          "blank": "directions"
+        },
+        "."
+      ],
+      "choices": [
+        "transformer",
+        "translator",
+        "directions",
+        "both",
+        "directs",
+        "booth",
+        "center",
+        "clear",
+        "central"
+      ],
+      "phraseNote": "give clear directions 表示「給予清楚的指路或方向說明」。",
+      "tip": "booth 的母音是長音 /uː/，別和 both /oʊ/ 聽混了。"
+    },
+    {
+      "id": "c07",
+      "text": "Many tired riders buy hot coffee near the subway exit just to stay awake during morning meetings.",
+      "zh": "許多疲憊的乘客在地鐵出口旁買杯熱咖啡，只為在早會期間保持清醒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c07.mp3",
+      "tokens": [
+        "Many tired ",
+        {
+          "blank": "riders"
+        },
+        " buy hot coffee near the ",
+        {
+          "blank": "subway"
+        },
+        " ",
+        {
+          "blank": "exit"
+        },
+        " just to stay ",
+        {
+          "blank": "awake"
+        },
+        " during morning ",
+        {
+          "blank": "meetings"
+        },
+        "."
+      ],
+      "choices": [
+        "awake",
+        "writers",
+        "exit",
+        "meetings",
+        "await",
+        "subway",
+        "highway",
+        "exist",
+        "riders"
+      ],
+      "phraseNote": "stay awake 為固定片語，意為「保持清醒、不打瞌睡」。",
+      "tip": "exit 與 exist 拼法與發音相近，留意 exit 沒有 s 的音。"
+    },
+    {
+      "id": "c08",
+      "text": "Three corporate firms submitted competing bids to redesign the civic plaza around the main terminal.",
+      "zh": "三家企業公司提交了競爭標案，爭取重新設計總站周圍的市民廣場。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c08.mp3",
+      "tokens": [
+        "Three ",
+        {
+          "blank": "corporate"
+        },
+        " firms ",
+        {
+          "blank": "submitted"
+        },
+        " competing ",
+        {
+          "blank": "bids"
+        },
+        " to redesign the ",
+        {
+          "blank": "civic"
+        },
+        " plaza around the main ",
+        {
+          "blank": "terminal"
+        },
+        "."
+      ],
+      "choices": [
+        "civil",
+        "submitted",
+        "civic",
+        "corporate",
+        "bits",
+        "terminal",
+        "admitted",
+        "bids",
+        "cooperate"
+      ],
+      "phraseNote": "submit a bid 表示「投標、遞交標案」；civic plaza 指「市民廣場」。",
+      "tip": "bids 結尾濁音 /dz/ 與 bits 清音 /ts/ 差別細微，靠語境「投標」確認。"
+    },
+    {
+      "id": "c09",
+      "text": "When sensors detect abnormal vibrations along the track, technicians schedule regular inspections immediately.",
+      "zh": "當感測器偵測到軌道出現異常震動時，技術人員會立刻安排定期檢修。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c09.mp3",
+      "tokens": [
+        "When sensors ",
+        {
+          "blank": "detect"
+        },
+        " ",
+        {
+          "blank": "abnormal"
+        },
+        " vibrations along the ",
+        {
+          "blank": "track"
+        },
+        ", technicians schedule ",
+        {
+          "blank": "regular"
+        },
+        " inspections ",
+        {
+          "blank": "immediately"
+        },
+        "."
+      ],
+      "choices": [
+        "track",
+        "abnormal",
+        "detect",
+        "normal",
+        "immediately",
+        "recently",
+        "protect",
+        "truck",
+        "regular"
+      ],
+      "phraseNote": "detect abnormal vibrations 意為「偵測到異常震動」。",
+      "tip": "track /æ/ 與 truck /ʌ/ 母音不同，搭配 railway/metro 語境可知是軌道。"
+    },
+    {
+      "id": "c10",
+      "text": "Although residents initially refused the new station plan, open hearings eased neighborhood tension noticeably.",
+      "zh": "雖然居民起初拒絕新的車站計畫，但公開聽證會明顯緩和了社區的緊張氣氛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c10.mp3",
+      "tokens": [
+        "Although residents ",
+        {
+          "blank": "initially"
+        },
+        " ",
+        {
+          "blank": "refused"
+        },
+        " the new station plan, open ",
+        {
+          "blank": "hearings"
+        },
+        " ",
+        {
+          "blank": "eased"
+        },
+        " neighborhood ",
+        {
+          "blank": "tension"
+        },
+        " noticeably."
+      ],
+      "choices": [
+        "eased",
+        "headings",
+        "hearings",
+        "tension",
+        "actually",
+        "attention",
+        "refused",
+        "confused",
+        "initially"
+      ],
+      "phraseNote": "ease tension 表示「緩和緊張局勢」；public/open hearings 指「公聽會」。",
+      "tip": "refused 與 confused 押韻，聽清楚字首 re-；tension 別漏聽重音前的 t。"
+    },
+    {
+      "id": "c11",
+      "text": "Rising rent near express hubs can force low-income workers to live from hand to mouth.",
+      "zh": "快速轉運站周邊飆升的房租，可能迫使低收入勞工過著勉強糊口的生活。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c11.mp3",
+      "tokens": [
+        "Rising ",
+        {
+          "blank": "rent"
+        },
+        " near ",
+        {
+          "blank": "express"
+        },
+        " hubs can ",
+        {
+          "blank": "force"
+        },
+        " low-income ",
+        {
+          "blank": "workers"
+        },
+        " to live from hand to ",
+        {
+          "blank": "mouth"
+        },
+        "."
+      ],
+      "choices": [
+        "impress",
+        "focus",
+        "rate",
+        "express",
+        "month",
+        "rent",
+        "workers",
+        "force",
+        "mouth"
+      ],
+      "phraseNote": "live from hand to mouth 為高頻習語，形容「僅夠糊口、手頭拮据」。",
+      "tip": "mouth /maʊθ/ 與 month /mʌnθ/ 發音不同，聽到 hand to 就可預期 mouth。"
+    },
+    {
+      "id": "c12",
+      "text": "Even skeptical critics had to concede that turning empty vacancies into studios sparked neighborhood pride.",
+      "zh": "就連抱持懷疑的批評者也不得不承認，把閒置空屋改成工作室點燃了社區榮譽感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c12.mp3",
+      "tokens": [
+        "Even skeptical ",
+        {
+          "blank": "critics"
+        },
+        " had to ",
+        {
+          "blank": "concede"
+        },
+        " that turning empty ",
+        {
+          "blank": "vacancies"
+        },
+        " into studios ",
+        {
+          "blank": "sparked"
+        },
+        " neighborhood ",
+        {
+          "blank": "pride"
+        },
+        "."
+      ],
+      "choices": [
+        "clinics",
+        "parked",
+        "critics",
+        "concede",
+        "vacations",
+        "vacancies",
+        "consider",
+        "sparked",
+        "pride"
+      ],
+      "phraseNote": "concede that... 表示「不得不承認……」；vacancies 指「空置店面或空房」。",
+      "tip": "vacancies 與 vacations 字首相同，留意後半音節的 -cancies。"
+    },
+    {
+      "id": "c13",
+      "text": "The lead architect spoke on behalf of elderly passengers who depend on direct elevator access.",
+      "zh": "首席建築師代表依賴直達電梯的年長乘客發言。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c13.mp3",
+      "tokens": [
+        "The lead ",
+        {
+          "blank": "architect"
+        },
+        " spoke on ",
+        {
+          "blank": "behalf"
+        },
+        " of ",
+        {
+          "blank": "elderly"
+        },
+        " passengers who ",
+        {
+          "blank": "depend"
+        },
+        " on ",
+        {
+          "blank": "direct"
+        },
+        " elevator access."
+      ],
+      "choices": [
+        "behind",
+        "direct",
+        "architecture",
+        "architect",
+        "elderly",
+        "behalf",
+        "early",
+        "depend",
+        "defend"
+      ],
+      "phraseNote": "on behalf of 表示「代表某人或某群體」；direct access 指「直達動線」。",
+      "tip": "behalf 中的 l 不發音，別聽成 behind；depend 與 defend 差一個子音。"
+    },
+    {
+      "id": "c14",
+      "text": "Over eighty percent of commuters voted in favor of expanding night buses during winter rush hour.",
+      "zh": "超過八成的通勤族投票贊成在冬季尖峰時段擴增夜間公車班次。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c14.mp3",
+      "tokens": [
+        "Over eighty ",
+        {
+          "blank": "percent"
+        },
+        " of commuters ",
+        {
+          "blank": "voted"
+        },
+        " in ",
+        {
+          "blank": "favor"
+        },
+        " of ",
+        {
+          "blank": "expanding"
+        },
+        " night buses during winter ",
+        {
+          "blank": "rush"
+        },
+        " hour."
+      ],
+      "choices": [
+        "expecting",
+        "present",
+        "favor",
+        "percent",
+        "rush",
+        "flavor",
+        "expanding",
+        "voted",
+        "noted"
+      ],
+      "phraseNote": "vote in favor of 意為「投票贊成」；rush hour 指「上下班尖峰時段」。",
+      "tip": "favor 與 flavor 差一個 l 音，搭配 in ... of 可迅速鎖定 favor。"
+    },
+    {
+      "id": "c15",
+      "text": "Weekend craft markets beneath the elevated railway draw in young families and support small shops.",
+      "zh": "高架鐵路下方的週末手作市集吸引年輕家庭前來，也支撐了在地小店。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c15.mp3",
+      "tokens": [
+        "Weekend craft markets ",
+        {
+          "blank": "beneath"
+        },
+        " the ",
+        {
+          "blank": "elevated"
+        },
+        " railway ",
+        {
+          "blank": "draw"
+        },
+        " in young ",
+        {
+          "blank": "families"
+        },
+        " and ",
+        {
+          "blank": "support"
+        },
+        " small shops."
+      ],
+      "choices": [
+        "families",
+        "support",
+        "draw",
+        "drop",
+        "familiar",
+        "beneath",
+        "between",
+        "elevated",
+        "educated"
+      ],
+      "phraseNote": "draw in 意為「吸引（人潮、顧客）」；elevated railway 指「高架鐵路」。",
+      "tip": "beneath 與 between 易混淆，留意 beneath 結尾的 th 音。"
+    },
+    {
+      "id": "c16",
+      "text": "Energy-saving appliances inside the station lounge cut down on monthly power bills without sacrificing comfort.",
+      "zh": "車站休息室裡的節能家電在不犧牲舒適度的前提下，縮減了每月電費帳單。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c16.mp3",
+      "tokens": [
+        "Energy-saving ",
+        {
+          "blank": "appliances"
+        },
+        " inside the station ",
+        {
+          "blank": "lounge"
+        },
+        " cut down on ",
+        {
+          "blank": "monthly"
+        },
+        " power ",
+        {
+          "blank": "bills"
+        },
+        " without sacrificing ",
+        {
+          "blank": "comfort"
+        },
+        "."
+      ],
+      "choices": [
+        "confirm",
+        "comfort",
+        "bills",
+        "mostly",
+        "monthly",
+        "launch",
+        "lounge",
+        "appliances",
+        "applications"
+      ],
+      "phraseNote": "cut down on 表示「減少、縮減」；without sacrificing comfort 為常見考句。",
+      "tip": "appliances（家電）與 applications（申請／應用程式）字尾不同，請聽清 -ances。"
+    },
+    {
+      "id": "c17",
+      "text": "Rather than risking a bitter confrontation, city leaders invited merchants to co-design the pedestrian zone.",
+      "zh": "市府領袖沒有冒著引發激烈對峙的風險，而是邀請商家共同設計行人徒步區。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c17.mp3",
+      "tokens": [
+        "Rather than risking a ",
+        {
+          "blank": "bitter"
+        },
+        " ",
+        {
+          "blank": "confrontation"
+        },
+        ", city leaders invited ",
+        {
+          "blank": "merchants"
+        },
+        " to co-design the ",
+        {
+          "blank": "pedestrian"
+        },
+        " ",
+        {
+          "blank": "zone"
+        },
+        "."
+      ],
+      "choices": [
+        "better",
+        "bitter",
+        "zone",
+        "merchants",
+        "pedestrian",
+        "phone",
+        "confirmation",
+        "confrontation",
+        "mechanics"
+      ],
+      "phraseNote": "bitter confrontation 指「激烈的衝突對峙」；co-design 指「共同設計」。",
+      "tip": "bitter /ɪ/ 與 better /ɛ/ 母音不同，搭配 confrontation 表示「激烈的」。"
+    },
+    {
+      "id": "c18",
+      "text": "Affordable commuter passes bridge the gap between outer suburbs and downtown job opportunities effectively.",
+      "zh": "平價的通勤月票有效拉近了外圍郊區與市中心就業機會之間的距離。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c18.mp3",
+      "tokens": [
+        {
+          "blank": "Affordable"
+        },
+        " commuter ",
+        {
+          "blank": "passes"
+        },
+        " ",
+        {
+          "blank": "bridge"
+        },
+        " the gap between outer ",
+        {
+          "blank": "suburbs"
+        },
+        " and downtown job ",
+        {
+          "blank": "opportunities"
+        },
+        " effectively."
+      ],
+      "choices": [
+        "passes",
+        "subjects",
+        "suburbs",
+        "Available",
+        "Affordable",
+        "pauses",
+        "opportunities",
+        "bring",
+        "bridge"
+      ],
+      "phraseNote": "bridge the gap between A and B 表示「縮小 A 與 B 之間的差距」。",
+      "tip": "Affordable（負擔得起的）與 Available（可取得的）開頭音節相似，聽清 -ford-。"
+    },
+    {
+      "id": "c19",
+      "text": "Real-time mobile apps help busy students keep track of sudden delays before leaving home.",
+      "zh": "即時手機應用程式幫助忙碌的學生在出門前就能掌握突發的誤點資訊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/c19.mp3",
+      "tokens": [
+        "Real-time ",
+        {
+          "blank": "mobile"
+        },
+        " apps help ",
+        {
+          "blank": "busy"
+        },
+        " students keep ",
+        {
+          "blank": "track"
+        },
+        " of ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "delays"
+        },
+        " before leaving home."
+      ],
+      "choices": [
+        "track",
+        "mobile",
+        "modern",
+        "sudden",
+        "easy",
+        "busy",
+        "certain",
+        "delays",
+        "trick"
+      ],
+      "phraseNote": "keep track of 意為「隨時追蹤、掌握動態」。",
+      "tip": "sudden delays 連讀流暢，注意 delays 複數結尾的 /z/ 音。"
+    },
+    {
+      "id": "c20",
+      "text": "Transforming a noisy steel yard into a green transit hub proved to be a civic triumph.",
+      "zh": "將吵雜的鋼鐵調車場改造成綠色轉運樞紐，證明是一項市民共享的重大成就。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Transforming"
+        },
+        " a ",
+        {
+          "blank": "noisy"
+        },
+        " steel yard into a ",
+        {
+          "blank": "green"
+        },
+        " transit hub ",
+        {
+          "blank": "proved"
+        },
+        " to be a civic ",
+        {
+          "blank": "triumph"
+        },
+        "."
+      ],
+      "choices": [
+        "improved",
+        "great",
+        "noisy",
+        "Transforming",
+        "Transferring",
+        "triumph",
+        "green",
+        "nosy",
+        "proved"
+      ],
+      "phraseNote": "prove to be a civic triumph 表示「證明是一項城市級的重大勝利」。",
+      "tip": "Transforming（改造）與 Transferring（轉乘）只差中間音節，注意 -form-。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "clinical / thoughtful",
+      "sentence": "Many commuters assume steel-and-glass stations have to feel cold and clinical, yet thoughtful lighting and warm stone floors can turn a rush-hour hub into a welcoming civic space.",
+      "sentenceZh": "許多通勤族以為鋼鐵與玻璃打造的車站一定冷冰冰的，但貼心的照明與溫潤的石材地板，能把尖峰轉運樞紐變成親切的市民空間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m01.mp3",
+      "prompt": "說話者想透過這句話傳達什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鋼鐵與玻璃建材不適合用來興建現代化的捷運車站"
+        },
+        {
+          "key": "B",
+          "text": "尖峰時段人潮過多，再好的照明設計也無法改善車站氛圍"
+        },
+        {
+          "key": "C",
+          "text": "透過用心的燈光與材質搭配，現代化車站也能兼具溫度與親和力"
+        },
+        {
+          "key": "D",
+          "text": "通勤族只在乎列車是否準點，並不在意車站地板的材質"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "yet 轉折帶出核心立場：推翻「現代車站一定冰冷」的刻板印象，肯定貼心設計的價值。",
+      "phraseNote": "cold and clinical（冷冰冰的）；turn A into B（把 A 變成 B）。",
+      "tip": "聽到 Many commuters assume... 先預判後面會用 yet 或 but 反轉大眾的既定印象。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "coordinate / smooth",
+      "sentence": "Building a faster metro line alone will not solve suburban congestion unless city agencies coordinate bus feeders so commuters enjoy a truly smooth transfer.",
+      "sentenceZh": "光是蓋一條更快的捷運線無法解決郊區塞車，除非市府各單位協調接駁公車，讓通勤族享有真正順暢的轉乘。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m02.mp3",
+      "prompt": "根據說話者，解決郊區塞車的關鍵是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不能只靠蓋捷運，還必須整合接駁公車班次以實現無縫轉乘"
+        },
+        {
+          "key": "B",
+          "text": "應該優先拓寬郊區公路，並暫緩所有新的捷運建設"
+        },
+        {
+          "key": "C",
+          "text": "捷運票價過高才是造成郊區通勤族不願搭車的主因"
+        },
+        {
+          "key": "D",
+          "text": "市府各單位已經完成公車與捷運的全面整合，塞車問題已解"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "unless 引導必要條件，點出「單靠硬體速度不夠，跨運具協調轉乘才是關鍵」。",
+      "phraseNote": "unless（除非）；bus feeders（接駁公車）。",
+      "tip": "留意否定詞 will not 搭配條件句 unless，這是學測聽力最常考的條件立場結構。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "concede / triumph",
+      "sentence": "Even residents who originally opposed the elevated railway had to concede that turning the space beneath the overpass into a lively park was an unexpected civic triumph.",
+      "sentenceZh": "就連原本反對高架鐵路的居民也不得不承認，把高架橋下空間改造成熱鬧的公園是一項出乎意料的市民成就。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m03.mp3",
+      "prompt": "這句話顯示原本反對高架鐵路的居民現在態度如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他們仍然堅持應該立即拆除高架橋，恢復原本的平面道路"
+        },
+        {
+          "key": "B",
+          "text": "他們認為橋下公園噪音太大，完全不適合社區家庭活動"
+        },
+        {
+          "key": "C",
+          "text": "他們抱怨公園改建預算超支，要求市政府公開道歉"
+        },
+        {
+          "key": "D",
+          "text": "他們雖曾反對，如今卻也不得不認可橋下公園帶來的正面成果"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even... had to concede that... 展現「連反對者都折服」的強烈肯定語氣。",
+      "phraseNote": "had to concede（不得不承認）；civic triumph（城市的重大成就）。",
+      "tip": "聽到 Even... had to concede 就知道說話者要強調結果好到連反對派都無法否認。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "live from hand to mouth / tension",
+      "sentence": "While sleek metro hubs draw in corporate investment, planners warn that unchecked rent hikes can push longtime tenants to live from hand to mouth and fuel social tension.",
+      "sentenceZh": "雖然俐落的捷運樞紐能吸引企業投資，但規劃師警告，缺乏管制的房租飆漲可能迫使老住戶勉強糊口，並加劇社會對立。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m04.mp3",
+      "prompt": "規劃師對捷運樞紐帶來的發展有什麼擔憂？",
+      "options": [
+        {
+          "key": "A",
+          "text": "捷運樞紐太過昂貴，無法吸引任何大型企業進駐投資"
+        },
+        {
+          "key": "B",
+          "text": "若放任房租暴漲，可能排擠原有住戶並引發社會緊張"
+        },
+        {
+          "key": "C",
+          "text": "老住戶普遍反對企業投資，導致車站周邊商業全面停擺"
+        },
+        {
+          "key": "D",
+          "text": "捷運通車後房價會大幅下跌，讓房東面臨嚴重的財務危機"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "While 讓步肯定經濟效益，但主句 warn that 才是說話者強調的警訊：高房租與社會張力。",
+      "phraseNote": "draw in（吸引）；live from hand to mouth（勉強糊口）；fuel social tension（助長社會對立）。",
+      "tip": "聽到 While... warn that... 時，重點一定在 warn that 後方的負面風險。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "daylight / permanently",
+      "sentence": "Before the architects cut skylights through the concrete roof, the subway hall felt so gloomy that several regular riders permanently switched back to driving.",
+      "sentenceZh": "在建築師於水泥屋頂開鑿天窗之前，地鐵大廳陰暗得讓好幾位常客永久改回自行開車。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m05.mp3",
+      "prompt": "說話者提到「常客改回開車」是為了說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "過去地下車站缺乏自然光的陰暗環境，確實嚴重影響民眾搭乘意願"
+        },
+        {
+          "key": "B",
+          "text": "開鑿天窗會讓地鐵大廳夏天過熱，反而嚇跑原本的乘客"
+        },
+        {
+          "key": "C",
+          "text": "建築師認為水泥屋頂比玻璃天窗更堅固，因此拒絕改建"
+        },
+        {
+          "key": "D",
+          "text": "通勤族本來就偏愛自己開車，與車站照明設計毫無關聯"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Before... felt so gloomy that... 用因果關係凸顯「自然光設計」對留住乘客的重要性。",
+      "phraseNote": "so... that...（如此……以至於……）；switch back to（改回原本的方式）。",
+      "tip": "注意 Before 引導的是「改善前的慘況」，不要誤會成現在的狀況。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "on behalf of / refusal",
+      "sentence": "Speaking on behalf of three hundred shopkeepers, Ms. Lin refused to sign the redevelopment contract until the city promised temporary booths during construction.",
+      "sentenceZh": "代表三百位商家發言的林女士，在市政府承諾施工期間提供臨時攤位前，拒絕簽署改建合約。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m06.mp3",
+      "prompt": "林女士拒絕簽約的主要立場是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她堅決反對任何形式的車站改建，希望永遠維持現狀"
+        },
+        {
+          "key": "B",
+          "text": "她只關心自己店面的利益，並不代表其他商家的立場"
+        },
+        {
+          "key": "C",
+          "text": "她要求市府先保障施工期間的營業安置，才願意配合改建"
+        },
+        {
+          "key": "D",
+          "text": "她已經與市府簽約，並對臨時攤位的設計感到非常滿意"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "refused to... until... 明確表達「有條件的合作」，不是全面反對，而是爭取過渡保障。",
+      "phraseNote": "on behalf of（代表）；refuse to... until...（直到……才願意……）。",
+      "tip": "聽到 refused... until... 要小心：不是永遠拒絕，而是設定了必須先滿足的條件。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "in favor of / spark a debate",
+      "sentence": "Although the proposal to ban private cars downtown sparked a heated debate, a surprising majority of young commuters actually came out in favor of it.",
+      "sentenceZh": "雖然市中心禁止私人汽車的提案引發熱烈爭論，但令人驚訝的是，多數年輕通勤族其實表態支持。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m07.mp3",
+      "prompt": "根據這句話，年輕通勤族對市中心禁車提案的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "年輕通勤族發起了激烈抗議，全面反對這項禁車政策"
+        },
+        {
+          "key": "B",
+          "text": "年輕通勤族對這項交通政策毫無興趣，完全沒有參與討論"
+        },
+        {
+          "key": "C",
+          "text": "只有極少數年輕人支持禁車，多數人仍堅持開車上班"
+        },
+        {
+          "key": "D",
+          "text": "儘管提案充滿爭議，大多數年輕通勤族卻出乎意料地表示贊成"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Although 帶出爭議背景，主句 a surprising majority... came out in favor of 點出年輕族群的支持立場。",
+      "phraseNote": "spark a heated debate（引發激烈爭論）；in favor of（贊成、支持）。",
+      "tip": "捕捉關鍵副詞與片語 surprising majority 和 in favor of，就能立刻排除反對選項。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "translator / direction",
+      "sentence": "Installing a real-time voice translator at every information booth may seem like a small upgrade, yet it removes a huge barrier for foreign visitors asking for directions.",
+      "sentenceZh": "在每個服務亭安裝即時語音翻譯器看似只是小升級，卻為問路的外國旅客消除了巨大的障礙。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m08.mp3",
+      "prompt": "說話者如何評價在服務亭安裝即時語音翻譯器的做法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這項設備花費過高，對本地通勤族來說完全沒有任何幫助"
+        },
+        {
+          "key": "B",
+          "text": "雖然看似只是小改動，對協助外國旅客問路卻有極大成效"
+        },
+        {
+          "key": "C",
+          "text": "語音翻譯器經常出錯，反而讓外國旅客更容易迷失方向"
+        },
+        {
+          "key": "D",
+          "text": "服務亭應該全面裁撤人力，只留下機器來回答所有問題"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "may seem like a small upgrade, yet it removes a huge barrier 是典型的「看似微小、實則關鍵」的正面評價。",
+      "phraseNote": "seem like（看似）；remove a huge barrier（消除巨大障礙）。",
+      "tip": "聽到 may seem like... yet... 時，答案往往強調「小投資帶來大效益」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "abnormal / regular",
+      "sentence": "Passengers rarely notice the overnight crew checking every bolt and rail, yet those regular inspections catch abnormal wear long before rush-hour delays can happen.",
+      "sentenceZh": "乘客很少注意到夜間團隊檢查每一顆螺栓與鐵軌，但正是這些定期檢修在尖峰誤點發生前就抓出異常磨損。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m09.mp3",
+      "prompt": "說話者想透過這句話肯定什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "夜間維護團隊默默進行的定期檢修，對預防尖峰誤點功不可沒"
+        },
+        {
+          "key": "B",
+          "text": "尖峰時段經常誤點，證明夜間團隊的檢查工作不夠落實"
+        },
+        {
+          "key": "C",
+          "text": "乘客應該在夜間自行檢查鐵軌，以減輕工程人員的負擔"
+        },
+        {
+          "key": "D",
+          "text": "捷運軌道非常耐用，其實不需要每天晚上派人檢查螺栓"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "rarely notice... yet... 凸顯幕後人員的默默付出與預防性維護的價值。",
+      "phraseNote": "catch abnormal wear（及早發現異常磨損）；long before（遠在……之前）。",
+      "tip": "聽到 rarely notice... yet... 表示說話者在為容易被忽略的幕後功臣發聲。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "put up with / direct",
+      "sentence": "Commuters are willing to walk an extra five minutes to a direct express stop if it means they no longer have to put up with two crowded transfers.",
+      "sentenceZh": "只要能不必再忍受兩次擁擠的轉乘，通勤族很樂意多走五分鐘去搭直達快車。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m10.mp3",
+      "prompt": "這句話反映出通勤族對路線選擇的什麼偏好？",
+      "options": [
+        {
+          "key": "A",
+          "text": "通勤族最排斥走路，寧願多轉乘幾次也不想多走五分鐘"
+        },
+        {
+          "key": "B",
+          "text": "直達快車的票價太貴，導致多數通勤族寧可選擇慢車"
+        },
+        {
+          "key": "C",
+          "text": "比起多次擁擠轉乘，通勤族寧願稍微多走一點路換取直達便利"
+        },
+        {
+          "key": "D",
+          "text": "車站之間的距離太近，讓通勤族覺得直達快車沒有必要"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "be willing to... if it means no longer having to put up with... 清楚呈現通勤族的權衡取捨。",
+      "phraseNote": "put up with（忍受）；direct express stop（直達快車站）。",
+      "tip": "抓出「願意做 A（多走五分鐘）」來「換取避免 B（兩次擁擠轉乘）」的交換關係。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "vacancy / draw in",
+      "sentence": "Once the city added shaded walkways and weekend flower stalls outside the terminal, empty shop vacancies along the block vanished within six months.",
+      "sentenceZh": "一旦市政府在總站外增設遮蔭步道與週末花攤，整條街區空置的店面在六個月內就全數租出。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m11.mp3",
+      "prompt": "說話者想藉此說明什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "總站外增設花攤搶走了附近實體店面的生意，導致店家倒閉"
+        },
+        {
+          "key": "B",
+          "text": "遮蔭步道施工長達六個月，讓這條街區的商業活動陷入停滯"
+        },
+        {
+          "key": "C",
+          "text": "市政府強迫所有店家在總站外擺攤，才讓街區看起來熱鬧"
+        },
+        {
+          "key": "D",
+          "text": "友善的公共空間與特色市集，成功帶動周邊商圈活化並消除空置率"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Once... vanished within six months 用具體時間與結果展現公共設計對商圈復甦的立即效果。",
+      "phraseNote": "shop vacancies（店面空置）；vanish（消失）。",
+      "tip": "注意 vacancies vanished 意為「空房／空店消失」，也就是「全都租出去、生意變好」，別誤會成店家倒閉！"
+    },
+    {
+      "id": "m12",
+      "targetWord": "confrontation / bid",
+      "sentence": "Rather than letting the station bid turn into a bitter confrontation, the mayor invited both architects and local residents to review every blueprint together.",
+      "sentenceZh": "市長沒有讓車站標案演變成激烈的對峙，而是邀請建築師與在地居民一起審查每一張藍圖。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m12.mp3",
+      "prompt": "市長採取這種做法的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了加快施工速度，直接跳過所有公開招標與審查程序"
+        },
+        {
+          "key": "B",
+          "text": "透過讓各方共同參與審圖，避免標案引發對立並凝聚共識"
+        },
+        {
+          "key": "C",
+          "text": "想把設計失敗的責任推給在地居民，減輕建築師的壓力"
+        },
+        {
+          "key": "D",
+          "text": "打算取消車站改建標案，改由市政府內部人員自行繪製藍圖"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Rather than... invited both... together 顯示市長以開放透明的參與機制化解潛在衝突。",
+      "phraseNote": "Rather than（而不是）；bitter confrontation（激烈對峙）。",
+      "tip": "聽到 Rather than A, ... B 表示說話者肯定的是 B 這種避免衝突的解決方案。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "bridge the gap / corporate",
+      "sentence": "Subsidized commuter passes do more than save individual riders money; they bridge the gap between affordable outer suburbs and major corporate districts.",
+      "sentenceZh": "獲得補助的通勤月票不只是幫個別乘客省錢，它還拉近了平價外圍郊區與主要企業區之間的距離。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m13.mp3",
+      "prompt": "說話者對「通勤月票補助」的看法為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它不僅減輕個人交通負擔，更有促進郊區與市中心就業連結的深層價值"
+        },
+        {
+          "key": "B",
+          "text": "它只對大型企業老闆有利，對一般郊區住戶幾乎沒有實質幫助"
+        },
+        {
+          "key": "C",
+          "text": "它會鼓勵太多人搬到市中心，反而讓外圍郊區變得荒涼"
+        },
+        {
+          "key": "D",
+          "text": "政府不該補助通勤月票，應該把預算全數投入興建企業大樓"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "do more than A; they B 結構用來強調「超越表面好處的更大社會效益」。",
+      "phraseNote": "do more than（不僅僅是）；bridge the gap between（拉近……之間的距離）。",
+      "tip": "聽到 do more than... 後面緊接著的分句，通常就是說話者最想突顯的核心論點。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "stay awake / appliance",
+      "sentence": "Smart climate appliances inside the new metro cars adjust airflow automatically so exhausted evening commuters neither shiver in winter nor struggle to stay awake in stuffy heat.",
+      "sentenceZh": "新捷運車廂內的智慧空調設備會自動調節氣流，讓疲憊的夜間通勤族既不會在冬天發抖，也不必在悶熱中苦撐著保持清醒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m14.mp3",
+      "prompt": "關於新捷運車廂的智慧空調設備，說話者強調了什麼優點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它能完全消除車廂內的噪音，讓通勤族在車上安穩入睡"
+        },
+        {
+          "key": "B",
+          "text": "它只會在夏季悶熱時啟動，冬天則完全關閉以節省電力"
+        },
+        {
+          "key": "C",
+          "text": "它能自動維持舒適溫度與空氣流通，讓四季通勤都更怡人"
+        },
+        {
+          "key": "D",
+          "text": "它需要乘客手動調整設定，才能避免車廂內過冷或過熱"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "neither... nor... 具體描繪冬冷夏悶兩種痛點都被自動解決，強調乘車舒適度的全面提升。",
+      "phraseNote": "neither... nor...（既不……也不……）；stay awake（保持清醒）。",
+      "tip": "聽到 neither shiver... nor struggle to stay awake，可推知溫度與通風都控制得恰到好處。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "blend in with / stone",
+      "sentence": "Instead of erecting a flashy tower that clashed with the old harbor, the architect chose weathered stone so the ferry terminal would blend in with the coastline.",
+      "sentenceZh": "建築師沒有蓋一座與老港口格格不入的浮誇高塔，而是選用帶歲月感的石材，讓渡輪碼頭與海岸線融為一體。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m15.mp3",
+      "prompt": "這位建築師的設計理念最符合下列哪一項描述？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建築物應該越搶眼越高大越好，才能成為港口的全新地標"
+        },
+        {
+          "key": "B",
+          "text": "舊港口已經過時，應該全部拆除改建為現代化摩天大樓"
+        },
+        {
+          "key": "C",
+          "text": "為了節省建築成本，直接拿港口邊廢棄的石塊來蓋碼頭"
+        },
+        {
+          "key": "D",
+          "text": "尊重在地歷史與自然景觀，透過材質選擇讓新建築和諧融入環境"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Instead of flashy... chose weathered stone so... blend in with 清楚傳達低調融合環境的美學觀。",
+      "phraseNote": "clash with（與……格格不入）；blend in with（與……融為一體）。",
+      "tip": "Instead of A, ... B 是考立場的黃金訊號，先排除 A（浮誇高塔），鎖定 B（融入海岸）。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "keep track of / rush hour",
+      "sentence": "While real-time apps help tech-savvy students keep track of rush-hour arrivals, stations must still display oversized boards for older riders who prefer not to stare at tiny screens.",
+      "sentenceZh": "雖然即時應用程式能幫助熟稔科技的學生掌握尖峰進站時間，但車站仍必須設置大型看板，服務不喜歡盯著小螢幕的年長乘客。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m16.mp3",
+      "prompt": "說話者在這句話中主張什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "所有車站都應該全面淘汰實體看板，改由手機應用程式取代"
+        },
+        {
+          "key": "B",
+          "text": "數位工具固然方便，但實體大型看板對照顧年長乘客依然不可或缺"
+        },
+        {
+          "key": "C",
+          "text": "年輕學生在尖峰時段滑手機容易造成月台擁擠，應該加以禁止"
+        },
+        {
+          "key": "D",
+          "text": "年長乘客應該去上科技課程，學會用手機查詢列車進站時間"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "While... must still... 展現「科技便利與無障礙包容並重」的立場。",
+      "phraseNote": "tech-savvy（懂科技的）；keep track of（掌握動態）。",
+      "tip": "聽到 must still 時，說話者的核心主張就落在後面，強調「實體看板仍必須保留」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "pave the way for / cut down on",
+      "sentence": "Critics once dismissed the riverside bike overpass as an expensive luxury, yet it cut down on morning car trips and paved the way for three thriving neighborhood cafes.",
+      "sentenceZh": "批評者曾把河濱自行車天橋貶為昂貴的奢侈品，但它不只減少了早晨開車通勤，還為三家生意興隆的社區咖啡館鋪平了道路。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m17.mp3",
+      "prompt": "說話者如何回應當初對河濱自行車天橋的批評？",
+      "options": [
+        {
+          "key": "A",
+          "text": "用減碳通勤與帶動社區商機的實際成果，證明這項建設物超所值"
+        },
+        {
+          "key": "B",
+          "text": "同意批評者的看法，認為河濱自行車天橋確實花費過高且不實用"
+        },
+        {
+          "key": "C",
+          "text": "指出這座天橋雖然漂亮，但完全沒有減少早晨的汽車流量"
+        },
+        {
+          "key": "D",
+          "text": "認為社區咖啡館應該分攤天橋的興建費用，以減輕市府負擔"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "once dismissed... yet... 用實際雙重效益反駁早期的負面批評。",
+      "phraseNote": "dismiss A as B（把 A 貶低為 B）；cut down on（減少）；pave the way for（為……鋪路）。",
+      "tip": "聽到 Critics once dismissed... yet... 就知道說話者要舉出實際成效來打臉批評者。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "delegation / take pride in",
+      "sentence": "When a delegation from northern Europe praised our spotless platforms and punctual trains, local transit workers felt they had every reason to take pride in their daily effort.",
+      "sentenceZh": "當來自北歐的代表團讚揚我們一塵不染的月台與準點的列車時，在地交通人員覺得自己完全有理由為日常的努力感到自豪。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m18.mp3",
+      "prompt": "北歐代表團的讚揚對在地交通人員產生了什麼影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓他們覺得壓力倍增，擔心未來無法維持同樣的服務水準"
+        },
+        {
+          "key": "B",
+          "text": "讓他們決定全面仿效北歐的鐵路制度，放棄原有的管理方式"
+        },
+        {
+          "key": "C",
+          "text": "讓他們深感努力獲得國際肯定，對自己的日常工作充滿榮譽感"
+        },
+        {
+          "key": "D",
+          "text": "讓他們要求市政府立刻調薪，以回報他們維持月台整潔的辛勞"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "had every reason to take pride in 表現出高度的成就感與職業自豪。",
+      "phraseNote": "have every reason to（完全有理由）；take pride in（以……為傲）。",
+      "tip": "注意 spotless（一塵不染）與 punctual（準點的）都是高度正面的評價詞。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "commute / smooth",
+      "sentence": "A great commuter city does not measure success solely by train speed, but by how calm, safe, and predictable the journey feels from your front door to your desk.",
+      "sentenceZh": "一座偉大的通勤城市不該只用列車速度來衡量成功，而要看從家門到辦公桌的整段旅程有多平靜、安全且可預期。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/m19.mp3",
+      "prompt": "在說話者眼中，評斷一座通勤城市是否成功的真正標準是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "列車的最高行駛速度是否能打破世界紀錄"
+        },
+        {
+          "key": "B",
+          "text": "市中心是否擁有足夠的免費停車場供上班族使用"
+        },
+        {
+          "key": "C",
+          "text": "通勤族是否能在上班途中順道完成所有日常採買"
+        },
+        {
+          "key": "D",
+          "text": "整段門對門的通勤過程是否讓人感到安心、平順且節奏穩定"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "not solely by A, but by B 是經典的「重新定義標準」句型，重點完全落在 B。",
+      "phraseNote": "not solely by... but by...（不只看……更要看……）；from your front door to your desk（門對門全程）。",
+      "tip": "聽到 not solely... but by... 時，立刻把「速度」劃掉，專心聽 but by 後面的三個形容詞。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "architecture / civic",
+      "sentence": "Public transit architecture should never treat commuters like cargo to be moved quickly; it should honor them as citizens who deserve beauty and dignity every single day.",
+      "sentenceZh": "大眾運輸建築絕不該把通勤族當成需要快速運送的貨物，而應該尊重他們是每天都值得享有美感與尊嚴的公民。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/m20.mp3",
+      "prompt": "這句話最能體現說話者對公共運輸建築的哪一種理念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "車站應以貨運與客運共構為優先，以發揮最大空間效益"
+        },
+        {
+          "key": "B",
+          "text": "公共運輸設計應以人為本，讓每日通勤也能享有美感與尊嚴"
+        },
+        {
+          "key": "C",
+          "text": "大眾運輸的唯一任務就是盡快把人送到目的地，裝飾並不重要"
+        },
+        {
+          "key": "D",
+          "text": "美觀的建築只適合保留給美術館，不該浪費在日常車站上"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "should never treat... like cargo; it should honor them as citizens 用強烈對比點出以人為本的建築美學。",
+      "phraseNote": "treat A like B（把 A 當作 B 對待）；honor... as citizens（尊崇其為公民）。",
+      "tip": "cargo（貨物）與 citizens（公民）形成鮮明對照，迅速鎖定「以人為本」的正確選項。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "How long does your morning commute take since the new rapid metro opened?",
+      "stemZh": "自從新的快速捷運開通後，你早上通勤要花多久時間？",
+      "stemAudio": "sail-listening/audio/G2-L25/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "About two dollars if you use a student pass.",
+          "zh": "如果你用學生卡的話大概兩美元。",
+          "audio": "sail-listening/audio/G2-L25/r01_a.mp3",
+          "trap": "答非所問：問的是時間（How long），不是票價。"
+        },
+        {
+          "key": "B",
+          "text": "Only twenty minutes now—it cut my old bus ride in half.",
+          "zh": "現在只要二十分鐘——比我以前搭公車省了一半時間。",
+          "audio": "sail-listening/audio/G2-L25/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the new coffee booth opens at seven sharp.",
+          "zh": "對啊，新開的咖啡攤七點整準時營業。",
+          "audio": "sail-listening/audio/G2-L25/r01_c.mp3",
+          "trap": "同字陷阱：抓住 opened 就聊起咖啡攤營業時間。"
+        },
+        {
+          "key": "D",
+          "text": "I usually compute my expenses on Sunday nights.",
+          "zh": "我通常星期天晚上計算開支。",
+          "audio": "sail-listening/audio/G2-L25/r01_d.mp3",
+          "trap": "近音陷阱：把 commute（通勤）誤聽為 compute（計算）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How long does your morning commute take ↔ Only twenty minutes now—cut my old bus ride in half",
+      "explanation": "問句詢問新捷運通車後的通勤時間，(B) 直接回答只要二十分鐘並補充省下一半時間，最自然切題。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Excuse me, which platform do I need for the direct train to the airport?",
+      "stemZh": "不好意思，請問直達機場的列車要在哪一個月台搭車？",
+      "stemAudio": "sail-listening/audio/G2-L25/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The director is attending a meeting on the fifth floor.",
+          "zh": "主管正在五樓開會。",
+          "audio": "sail-listening/audio/G2-L25/r02_a.mp3",
+          "trap": "衍生字陷阱：把 direct（直達的）聯想到 director（主管）。"
+        },
+        {
+          "key": "B",
+          "text": "You can buy a bottle of water right over there.",
+          "zh": "你可以在那邊買瓶水。",
+          "audio": "sail-listening/audio/G2-L25/r02_b.mp3",
+          "trap": "文意離題：完全沒回答搭車月台在哪裡。"
+        },
+        {
+          "key": "C",
+          "text": "The flight takes about three hours in good weather.",
+          "zh": "天氣好的話這趟班機大約飛三小時。",
+          "audio": "sail-listening/audio/G2-L25/r02_c.mp3",
+          "trap": "偷換概念：問的是去機場的火車月台，不是飛行時間。"
+        },
+        {
+          "key": "D",
+          "text": "Head down the escalator to Platform Three—the next one leaves in five minutes.",
+          "zh": "搭電扶梯下去到第三月台——下一班五分鐘後發車。",
+          "audio": "sail-listening/audio/G2-L25/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "which platform for the direct train ↔ Head down the escalator to Platform Three",
+      "explanation": "旅客詢問直達機場列車的月台位置，(D) 明確指引前往第三月台並提醒發車時間，最合乎情境。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Did you hear that the city council voted in favor of turning the old overpass into a sky park?",
+      "stemZh": "你聽說市議會投票贊成把舊高架橋改造成空中公園了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I did! It's going to be a wonderful place for evening walks.",
+          "zh": "聽說了！那裡以後會成為傍晚散步的好地方。",
+          "audio": "sail-listening/audio/G2-L25/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No thanks, I already passed my driving test last month.",
+          "zh": "不用謝，我上個月已經通過駕照考試了。",
+          "audio": "sail-listening/audio/G2-L25/r03_b.mp3",
+          "trap": "拆字陷阱：把 overpass（高架橋）誤聽聯想到 pass a test。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, could you do me a quick favor and hold my bag?",
+          "zh": "當然，能幫我個小忙拿一下包包嗎？",
+          "audio": "sail-listening/audio/G2-L25/r03_c.mp3",
+          "trap": "同字陷阱：把 in favor of（贊成）誤解為 do a favor（幫忙）。"
+        },
+        {
+          "key": "D",
+          "text": "Sorry, the parking garage closes at ten tonight.",
+          "zh": "抱歉，停車場今晚十點就關門了。",
+          "audio": "sail-listening/audio/G2-L25/r03_d.mp3",
+          "trap": "文意離題：把空中公園（sky park）誤聽成停車（park）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "voted in favor of turning the old overpass into a sky park ↔ I did! wonderful place for evening walks",
+      "explanation": "對方分享市議會通過空中公園改建案的消息，(A) 回應已經聽說並表達期待，最符合自然對話。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Why did the station architect insist on adding such wide glass skylights?",
+      "stemZh": "為什麼車站建築師堅持要加裝這麼寬大的玻璃天窗？",
+      "stemAudio": "sail-listening/audio/G2-L25/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the train tickets were slightly cheaper online.",
+          "zh": "因為網路上買火車票稍微便宜一點。",
+          "audio": "sail-listening/audio/G2-L25/r04_a.mp3",
+          "trap": "文意離題：與建築師加裝天窗的理由無關。"
+        },
+        {
+          "key": "B",
+          "text": "No, my glasses are still sitting on my desk at home.",
+          "zh": "沒有，我的眼鏡還放在家裡書桌上。",
+          "audio": "sail-listening/audio/G2-L25/r04_b.mp3",
+          "trap": "同字陷阱：把 glass skylights（玻璃天窗）誤聯想到 glasses（眼鏡）。"
+        },
+        {
+          "key": "C",
+          "text": "She wanted natural daylight to keep the underground hall from feeling clinical.",
+          "zh": "她希望自然光能讓地下大廳不至於顯得冰冷死板。",
+          "audio": "sail-listening/audio/G2-L25/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "They plan to build a tall stone statue outside next spring.",
+          "zh": "他們計畫明年春天在外面立一座高大的石雕。",
+          "audio": "sail-listening/audio/G2-L25/r04_d.mp3",
+          "trap": "答非所問：問的是「為什麼裝天窗」，卻回答「明年要蓋石雕」。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why insist on wide glass skylights ↔ wanted natural daylight to keep the hall from feeling clinical",
+      "explanation": "問句詢問建築師堅持設計天窗的原因，(C) 以自然採光與改善地下空間氛圍作答，邏輯最完整。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Could you speak on behalf of our neighborhood at tonight's transit hearing?",
+      "stemZh": "你今晚能在交通公聽會上代表我們社區發言嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I only ate half of my sandwich before leaving work.",
+          "zh": "我下班前只吃了一半的三明治。",
+          "audio": "sail-listening/audio/G2-L25/r05_a.mp3",
+          "trap": "近音陷阱：把 behalf（代表）誤聽為 half（一半）。"
+        },
+        {
+          "key": "B",
+          "text": "I'd be glad to—just email me the main concerns before five.",
+          "zh": "我很樂意——五點前把大家最關心的重點寄給我就好。",
+          "audio": "sail-listening/audio/G2-L25/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I heard the express train arrives every ten minutes.",
+          "zh": "對，我聽說特快車每十分鐘就有一班。",
+          "audio": "sail-listening/audio/G2-L25/r05_c.mp3",
+          "trap": "同字陷阱：把 hearing（公聽會）誤聯想到 heard（聽說）。"
+        },
+        {
+          "key": "D",
+          "text": "The neighborhood library is closed for repairs this week.",
+          "zh": "社區圖書館這週整修休館。",
+          "audio": "sail-listening/audio/G2-L25/r05_d.mp3",
+          "trap": "答非所問：未回應是否願意代表發言的請求。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Could you speak on behalf of our neighborhood ↔ I'd be glad to—just email me the main concerns",
+      "explanation": "對方請求代表社區在公聽會發言，(B) 爽快答應並請對方先提供重點，最得體自然。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Are the suburban buses well coordinated with the midnight railway arrivals?",
+      "stemZh": "郊區公車的班次有和午夜進站的火車配合好嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the conductor checked our tickets twice on board.",
+          "zh": "有啊，列車長在車上查了我們兩次票。",
+          "audio": "sail-listening/audio/G2-L25/r06_a.mp3",
+          "trap": "文意離題：只聊到火車查票，沒回答公車銜接。"
+        },
+        {
+          "key": "B",
+          "text": "I usually go to bed long before midnight on weekdays.",
+          "zh": "我平日通常在午夜前很久就上床睡覺了。",
+          "audio": "sail-listening/audio/G2-L25/r06_b.mp3",
+          "trap": "離題回應：抓住 midnight 談個人作息，未回答交通銜接。"
+        },
+        {
+          "key": "C",
+          "text": "The station maps are printed in four different colors.",
+          "zh": "車站地圖印成四種不同顏色。",
+          "audio": "sail-listening/audio/G2-L25/r06_c.mp3",
+          "trap": "答非所問：地圖顏色與深夜公車班次銜接無關。"
+        },
+        {
+          "key": "D",
+          "text": "They are now—a shuttle waits right outside Exit Two after every late train.",
+          "zh": "現在配合得很好——每班深夜列車到站後，二號出口外都有接駁車等著。",
+          "audio": "sail-listening/audio/G2-L25/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "well coordinated with midnight arrivals ↔ They are now—a shuttle waits after every late train",
+      "explanation": "問句關心深夜火車與郊區公車的銜接狀況，(D) 肯定答覆並具體說明二號出口外有接駁車等候，最精準。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "How do the station staff help international tourists who don't speak the local language?",
+      "stemZh": "站務人員都怎麼協助不會說當地語言的國際觀光客？",
+      "stemAudio": "sail-listening/audio/G2-L25/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Each information booth has a pocket voice translator and multilingual maps.",
+          "zh": "每個服務亭都備有口袋語音翻譯器和多語地圖。",
+          "audio": "sail-listening/audio/G2-L25/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Most tourists prefer visiting the night market on Fridays.",
+          "zh": "多數觀光客喜歡星期五去逛夜市。",
+          "audio": "sail-listening/audio/G2-L25/r07_b.mp3",
+          "trap": "文意離題：問的是站務協助方式，不是觀光客行程。"
+        },
+        {
+          "key": "C",
+          "text": "I'm taking a Spanish class at the community center.",
+          "zh": "我正在社區中心上西班牙文課。",
+          "audio": "sail-listening/audio/G2-L25/r07_c.mp3",
+          "trap": "聯想陷阱：聽到 language 就聊起自己學外語。"
+        },
+        {
+          "key": "D",
+          "text": "The international airport is forty minutes away by taxi.",
+          "zh": "搭計程車去國際機場要四十分鐘。",
+          "audio": "sail-listening/audio/G2-L25/r07_d.mp3",
+          "trap": "同字陷阱：抓住 international 卻回答機場距離。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "help international tourists who don't speak the local language ↔ pocket voice translator and multilingual maps",
+      "explanation": "問句詢問協助外籍旅客的方式，(A) 具體點出服務亭的語音翻譯器與多語地圖，完全切題。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Did the proposal to raise downtown parking fees spark much debate?",
+      "stemZh": "調漲市中心停車費的提案引發很多爭論嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I saw a small spark coming from the old toaster.",
+          "zh": "沒有，我看到舊烤麵包機冒出一個小火花。",
+          "audio": "sail-listening/audio/G2-L25/r08_a.mp3",
+          "trap": "多義字陷阱：把 spark a debate（引發爭論）誤解為電器火花。"
+        },
+        {
+          "key": "B",
+          "text": "You can park your bicycle near the south gate for free.",
+          "zh": "你可以把腳踏車免費停在南門附近。",
+          "audio": "sail-listening/audio/G2-L25/r08_b.mp3",
+          "trap": "答非所問：問的是提案是否引發爭論，不是問停車位置。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—drivers were frustrated, though many metro riders supported it.",
+          "zh": "當然——開車族很沮喪，不過很多捷運族倒是很支持。",
+          "audio": "sail-listening/audio/G2-L25/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The downtown museum just raised a brand-new flag.",
+          "zh": "市中心博物館剛剛升起一面全新的旗子。",
+          "audio": "sail-listening/audio/G2-L25/r08_d.mp3",
+          "trap": "同字陷阱：把 raise fees（調漲費用）聯想到 raise a flag。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "spark much debate ↔ Definitely—drivers were frustrated, though many metro riders supported it",
+      "explanation": "問句詢問調漲停車費是否掀起爭論，(C) 肯定回應並點出開車族與捷運族兩派不同反應，最自然。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Why are there so many empty shop vacancies near the old railway depot?",
+      "stemZh": "為什麼舊火車站附近有這麼多空置的店面？",
+      "stemAudio": "sail-listening/audio/G2-L25/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Foot traffic dropped after the express hub moved two blocks north.",
+          "zh": "自從快車轉運站往北搬了兩個街區後，人潮就減少了。",
+          "audio": "sail-listening/audio/G2-L25/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I'm taking a two-week vacation to the mountains next month.",
+          "zh": "我下個月要去山上度兩週的假。",
+          "audio": "sail-listening/audio/G2-L25/r09_b.mp3",
+          "trap": "近音陷阱：把 vacancies（空置店面）誤聽為 vacation（度假）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the bakery on the corner sells fresh bread every morning.",
+          "zh": "對啊，轉角那家麵包店每天早上都賣新鮮麵包。",
+          "audio": "sail-listening/audio/G2-L25/r09_c.mp3",
+          "trap": "文意離題：並未解釋店面空置的原因。"
+        },
+        {
+          "key": "D",
+          "text": "The depot roof was repaired with steel sheets last autumn.",
+          "zh": "車站屋頂去年秋天用鋼板修補過了。",
+          "audio": "sail-listening/audio/G2-L25/r09_d.mp3",
+          "trap": "答非所問：屋頂修繕無法解釋為何周邊店面閒置。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why so many empty shop vacancies ↔ Foot traffic dropped after the express hub moved",
+      "explanation": "問句詢問舊車站周邊店面空置的原因，(A) 指出轉運站北移導致人潮流失，因果合理。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "How do you manage to stay awake on the early six-o'clock commuter train?",
+      "stemZh": "你搭清晨六點的通勤火車時，都是怎麼讓自己保持清醒的？",
+      "stemAudio": "sail-listening/audio/G2-L25/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The train tracks run right behind my uncle's backyard.",
+          "zh": "火車鐵軌就從我叔叔家後院經過。",
+          "audio": "sail-listening/audio/G2-L25/r10_a.mp3",
+          "trap": "文意離題：與如何保持清醒毫無關聯。"
+        },
+        {
+          "key": "B",
+          "text": "I usually stay at my cousin's apartment during summer break.",
+          "zh": "我暑假通常住在表哥的公寓裡。",
+          "audio": "sail-listening/audio/G2-L25/r10_b.mp3",
+          "trap": "同字陷阱：抓住 stay 卻聊起住宿地點。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the ticket machine accepts both coins and credit cards.",
+          "zh": "對，售票機同時收硬幣和信用卡。",
+          "audio": "sail-listening/audio/G2-L25/r10_c.mp3",
+          "trap": "答非所問：售票機付款方式與提神無關。"
+        },
+        {
+          "key": "D",
+          "text": "I grab an iced coffee at the platform booth and listen to upbeat podcasts.",
+          "zh": "我會在月台攤位買杯冰咖啡，然後聽節奏輕快的播客。",
+          "audio": "sail-listening/audio/G2-L25/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How manage to stay awake ↔ grab an iced coffee and listen to upbeat podcasts",
+      "explanation": "問句請教早班通勤列車上提神的方法，(D) 分享買冰咖啡和聽播客的做法，最貼近日常對話。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Have you noticed fewer traffic jams since the company offered free metro passes?",
+      "stemZh": "自從公司提供免費捷運月票後，你有注意到塞車變少了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I prefer strawberry jam on my morning toast.",
+          "zh": "不，我早上吐司比較喜歡抹草莓果醬。",
+          "audio": "sail-listening/audio/G2-L25/r11_a.mp3",
+          "trap": "多義字陷阱：把 traffic jams（塞車）誤解為果醬 jam。"
+        },
+        {
+          "key": "B",
+          "text": "For sure—half of my department stopped driving to the office.",
+          "zh": "當然有——我們部門有一半的人都不再開車上班了。",
+          "audio": "sail-listening/audio/G2-L25/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Please pass me the stapler when you're done with it.",
+          "zh": "你用完釘書機時請遞給我。",
+          "audio": "sail-listening/audio/G2-L25/r11_c.mp3",
+          "trap": "多義字陷阱：把 metro passes（月票）誤解為 pass（傳遞）。"
+        },
+        {
+          "key": "D",
+          "text": "The metro map was updated to include two new suburban stops.",
+          "zh": "捷運地圖更新了，新增了兩個郊區站點。",
+          "audio": "sail-listening/audio/G2-L25/r11_d.mp3",
+          "trap": "答非所問：未回應公司周邊塞車是否減少。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "noticed fewer traffic jams since free metro passes ↔ For sure—half of my department stopped driving",
+      "explanation": "問句詢問免費月票是否改善塞車，(B) 肯定回應並以同事改搭捷運為例佐證，最自然。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "What happened when the engineers detected an abnormal sound on Line Two?",
+      "stemZh": "當工程師在二號線偵測到異常聲響時，他們怎麼處理的？",
+      "stemAudio": "sail-listening/audio/G2-L25/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The concert hall has amazing sound quality in every row.",
+          "zh": "那座音樂廳每一排的音質都棒透了。",
+          "audio": "sail-listening/audio/G2-L25/r12_a.mp3",
+          "trap": "同字陷阱：把 abnormal sound（異常聲響）聯想到音樂廳音質。"
+        },
+        {
+          "key": "B",
+          "text": "Line Two is painted bright blue on the pocket guide.",
+          "zh": "二號線在袖珍導覽上標成亮藍色。",
+          "audio": "sail-listening/audio/G2-L25/r12_b.mp3",
+          "trap": "答非所問：沒回答工程師的處置方式。"
+        },
+        {
+          "key": "C",
+          "text": "They paused service for ten minutes and replaced a loose bolt right away.",
+          "zh": "他們暫停行駛十分鐘，立刻更換了一顆鬆脫的螺栓。",
+          "audio": "sail-listening/audio/G2-L25/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, everything felt completely normal during my afternoon ride.",
+          "zh": "對，我下午搭車時一切都覺得很正常。",
+          "audio": "sail-listening/audio/G2-L25/r12_d.mp3",
+          "trap": "反義／離題陷阱：問的是工程師當下的處置，不是下午搭乘感想。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What happened when engineers detected an abnormal sound ↔ paused service and replaced a loose bolt",
+      "explanation": "問句詢問工程師發現異音後的處理過程，(C) 說明短暫停駛並即時更換鬆脫螺栓，最符合邏輯。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Do you think the visiting delegation was impressed by our new transit hub?",
+      "stemZh": "你覺得來訪的代表團對我們的新轉運樞紐印象深刻嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—they kept taking photos of the timber roof and smooth transfer signs.",
+          "zh": "絕對有——他們一直拍木造屋頂和順暢的轉乘標誌。",
+          "audio": "sail-listening/audio/G2-L25/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I deleted those old emails from my inbox yesterday.",
+          "zh": "沒有，我昨天已經把收件匣裡那些舊信刪掉了。",
+          "audio": "sail-listening/audio/G2-L25/r13_b.mp3",
+          "trap": "近音陷阱：把 delegation（代表團）誤聽聯想到 deleted（刪除）。"
+        },
+        {
+          "key": "C",
+          "text": "The bus hub is located right across from the civic hospital.",
+          "zh": "公車轉運站就在市立醫院正對面。",
+          "audio": "sail-listening/audio/G2-L25/r13_c.mp3",
+          "trap": "答非所問：問的是代表團的觀感，不是轉運站位置。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, we need to press the green button before crossing.",
+          "zh": "對，我們過馬路前要先按綠色按鈕。",
+          "audio": "sail-listening/audio/G2-L25/r13_d.mp3",
+          "trap": "拆字陷阱：把 impressed（印象深刻）誤聯想到 press（按壓）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "visiting delegation was impressed ↔ Definitely—they kept taking photos of the roof and signs",
+      "explanation": "問句詢問代表團對新轉運站的評價，(A) 以他們不停拍照留念的細節證實印象深刻，最自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "How did the mayor prevent a bitter confrontation with local shopkeepers over the construction?",
+      "stemZh": "市長是怎麼避免與當地商家因施工爆發激烈衝突的？",
+      "stemAudio": "sail-listening/audio/G2-L25/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The coffee at that corner shop tastes way too bitter for me.",
+          "zh": "轉角那家店的咖啡對我來說太苦了。",
+          "audio": "sail-listening/audio/G2-L25/r14_a.mp3",
+          "trap": "多義字陷阱：把 bitter confrontation（激烈衝突）誤解為咖啡苦澀。"
+        },
+        {
+          "key": "B",
+          "text": "The construction workers start pouring concrete at eight sharp.",
+          "zh": "施工工人八點整準時開始灌漿。",
+          "audio": "sail-listening/audio/G2-L25/r14_b.mp3",
+          "trap": "答非所問：沒說明市長如何化解衝突。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the mayor's office is on the top floor of city hall.",
+          "zh": "對，市長辦公室在市政廳頂樓。",
+          "audio": "sail-listening/audio/G2-L25/r14_c.mp3",
+          "trap": "文意離題：只提到市長辦公室位置。"
+        },
+        {
+          "key": "D",
+          "text": "She met with them early and promised lower rent plus clearer walking signs.",
+          "zh": "她提早與店家座談，並承諾減免租金以及增設更清楚的行人指引。",
+          "audio": "sail-listening/audio/G2-L25/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How prevent a bitter confrontation ↔ met with them early and promised lower rent plus clearer signs",
+      "explanation": "問句詢問市長化解商家衝突的做法，(D) 具體指出提早溝通與配套承諾，切中要點。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Is it easy to transfer from the coastal railway to the city subway here?",
+      "stemZh": "在這裡從海岸鐵路轉乘市區地鐵方便嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I transferred the lecture notes to my tablet last night.",
+          "zh": "我昨晚把上課筆記傳到平板裡了。",
+          "audio": "sail-listening/audio/G2-L25/r15_a.mp3",
+          "trap": "多義字陷阱：把 transfer（轉乘）誤解為傳輸檔案。"
+        },
+        {
+          "key": "B",
+          "text": "Super easy—just follow the covered stone walkway for two minutes.",
+          "zh": "超級方便——只要沿著有遮雨棚的石材走道走兩分鐘就到了。",
+          "audio": "sail-listening/audio/G2-L25/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the coast looks gorgeous around sunset in July.",
+          "zh": "對啊，七月的海岸在日落時分美極了。",
+          "audio": "sail-listening/audio/G2-L25/r15_c.mp3",
+          "trap": "聯想陷阱：抓住 coastal 就聊起海邊風景。"
+        },
+        {
+          "key": "D",
+          "text": "The subway sandwich shop next door closes at nine.",
+          "zh": "隔壁那家潛艇堡店九點打烊。",
+          "audio": "sail-listening/audio/G2-L25/r15_d.mp3",
+          "trap": "多義字陷阱：把 subway（地鐵）誤解成潛艇堡店。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "easy to transfer from railway to subway ↔ Super easy—follow the covered walkway for two minutes",
+      "explanation": "問句詢問鐵路轉乘地鐵是否便利，(B) 回應非常方便並給出兩分鐘步行的具體指引，最貼切。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why did so many longtime critics finally concede that the pedestrian zone worked?",
+      "stemZh": "為什麼這麼多長期批評者最後都承認行人徒步區成功了？",
+      "stemAudio": "sail-listening/audio/G2-L25/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the concert seats sold out in less than an hour.",
+          "zh": "因為演唱會座位不到一小時就賣光了。",
+          "audio": "sail-listening/audio/G2-L25/r16_a.mp3",
+          "trap": "近音陷阱：把 concede（承認）誤聽為 concert/seats。"
+        },
+        {
+          "key": "B",
+          "text": "No, my cousin works in the industrial zone outside town.",
+          "zh": "不，我表哥在城外的工業區上班。",
+          "audio": "sail-listening/audio/G2-L25/r16_b.mp3",
+          "trap": "同字陷阱：抓住 zone 卻聊起工業區。"
+        },
+        {
+          "key": "C",
+          "text": "Sales at local cafes jumped thirty percent once cars were removed.",
+          "zh": "一旦車輛禁行後，在地咖啡館的營業額就大漲了三成。",
+          "audio": "sail-listening/audio/G2-L25/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The traffic lights were adjusted to stay green a bit longer.",
+          "zh": "紅綠燈調整過了，綠燈時間變得稍微長一點。",
+          "audio": "sail-listening/audio/G2-L25/r16_d.mp3",
+          "trap": "答非所問：沒解釋為何批評者轉而肯定徒步區。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why critics finally concede the pedestrian zone worked ↔ Sales at local cafes jumped thirty percent",
+      "explanation": "問句詢問批評者改口承認徒步區成功的原因，(C) 提出商家業績大漲三成的具體證據，最有說服力。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "How do you keep track of sudden bus delays during rainy rush hour?",
+      "stemZh": "下雨天的尖峰時段，你都怎麼掌握公車突發的誤點狀況？",
+      "stemAudio": "sail-listening/audio/G2-L25/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I check the city transit app before stepping out of my building.",
+          "zh": "我走出大樓前都會先看市府的大眾運輸應用程式。",
+          "audio": "sail-listening/audio/G2-L25/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Our school track team practices indoors whenever it pours.",
+          "zh": "只要下大雨，我們學校田徑隊就會改在室內練習。",
+          "audio": "sail-listening/audio/G2-L25/r17_b.mp3",
+          "trap": "多義字陷阱：把 keep track of（掌握）誤解為田徑隊 track team。"
+        },
+        {
+          "key": "C",
+          "text": "Don't forget to pack a folding umbrella in your backpack.",
+          "zh": "別忘了在背包裡塞一把摺疊傘。",
+          "audio": "sail-listening/audio/G2-L25/r17_c.mp3",
+          "trap": "文意離題：雖有下雨語境，但未回答如何掌握公車誤點。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I was in a big rush to finish my science report.",
+          "zh": "對啊，我剛剛超趕著要把自然報告寫完。",
+          "audio": "sail-listening/audio/G2-L25/r17_d.mp3",
+          "trap": "同字陷阱：把 rush hour（尖峰時段）誤聯想到 in a rush（趕時間）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How keep track of sudden bus delays ↔ check the city transit app before stepping out",
+      "explanation": "問句詢問雨天尖峰如何掌握公車誤點，(A) 回答出門前先查大眾運輸 App，最直接實用。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Which architecture firm ended up winning the bid for the new civic library?",
+      "stemZh": "最後是哪一家建築師事務所贏得新市立圖書館的標案？",
+      "stemAudio": "sail-listening/audio/G2-L25/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You can borrow up to ten books with a student library card.",
+          "zh": "用學生借書證一次最多可以借十本書。",
+          "audio": "sail-listening/audio/G2-L25/r18_a.mp3",
+          "trap": "文意離題：借書規定與得標廠商無關。"
+        },
+        {
+          "key": "B",
+          "text": "The bidding starts at fifty dollars for that vintage lamp.",
+          "zh": "那盞復古檯燈的起標價是五十美元。",
+          "audio": "sail-listening/audio/G2-L25/r18_b.mp3",
+          "trap": "語境錯置：把工程投標（bid）誤解成拍賣喊價。"
+        },
+        {
+          "key": "C",
+          "text": "I need a quiet corner to study for Friday's history quiz.",
+          "zh": "我需要一個安靜的角落準備星期五的歷史小考。",
+          "audio": "sail-listening/audio/G2-L25/r18_c.mp3",
+          "trap": "答非所問：沒回答是哪家事務所贏得標案。"
+        },
+        {
+          "key": "D",
+          "text": "A local team won—their design blends recycled wood with open daylight courtyards.",
+          "zh": "一家在地團隊得標——他們的設計融合了再生木材與開放式採光中庭。",
+          "audio": "sail-listening/audio/G2-L25/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Which architecture firm won the bid ↔ A local team won—design blends wood with daylight courtyards",
+      "explanation": "問句詢問哪家建築團隊贏得圖書館標案，(D) 回答是在地團隊並簡述得標設計特色，最切題。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Won't installing energy-saving appliances across every station lounge cost a fortune?",
+      "stemZh": "在每個車站休息室安裝節能家電，不會花掉一大筆錢嗎？",
+      "stemAudio": "sail-listening/audio/G2-L25/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I already submitted my college application last Friday.",
+          "zh": "我上週五已經送出大學申請表了。",
+          "audio": "sail-listening/audio/G2-L25/r19_a.mp3",
+          "trap": "近音陷阱：把 appliances（家電）誤聽為 application（申請表）。"
+        },
+        {
+          "key": "B",
+          "text": "Up front, yes—but the lower monthly power bills pay it back within three years.",
+          "zh": "前期確實要一筆錢——但每月省下的電費三年內就能回本。",
+          "audio": "sail-listening/audio/G2-L25/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the fortune teller at the night market was really funny.",
+          "zh": "對啊，夜市那位算命師真的超有趣的。",
+          "audio": "sail-listening/audio/G2-L25/r19_c.mp3",
+          "trap": "多義字陷阱：把 cost a fortune（花大錢）誤解為算命 fortune teller。"
+        },
+        {
+          "key": "D",
+          "text": "The airport lounge serves complimentary tea and fresh fruit.",
+          "zh": "機場貴賓室供應免費的茶與新鮮水果。",
+          "audio": "sail-listening/audio/G2-L25/r19_d.mp3",
+          "trap": "同字陷阱：抓住 lounge 卻談起機場貴賓室餐點。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Won't energy-saving appliances cost a fortune ↔ Up front, yes—lower monthly bills pay it back within three years",
+      "explanation": "對方擔心節能家電太花錢，(B) 先承認前期成本，再補充三年內靠省電回本，回應最有說服力。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What makes residents take such great pride in this redesigned metro line?",
+      "stemZh": "是什麼讓居民對這條重新設計的捷運線感到如此自豪？",
+      "stemAudio": "sail-listening/audio/G2-L25/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The ticket price hasn't changed since the line opened.",
+          "zh": "這條線通車以來票價一直都沒漲過。",
+          "audio": "sail-listening/audio/G2-L25/r20_a.mp3",
+          "trap": "近音陷阱：把 pride（自豪）誤聽聯想到 price（票價）。"
+        },
+        {
+          "key": "B",
+          "text": "Please wait in line until the passengers step off first.",
+          "zh": "請排隊等車上乘客先下車。",
+          "audio": "sail-listening/audio/G2-L25/r20_b.mp3",
+          "trap": "同字陷阱：把 metro line（捷運線）誤解成排隊 wait in line。"
+        },
+        {
+          "key": "C",
+          "text": "Every station showcases local stone art and keeps transfers completely step-free.",
+          "zh": "每座車站都展現了在地石雕藝術，而且全程無階梯順暢轉乘。",
+          "audio": "sail-listening/audio/G2-L25/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, my uncle has lived in this quiet town for twenty years.",
+          "zh": "對，我叔叔在這個安靜的小鎮住了二十年了。",
+          "audio": "sail-listening/audio/G2-L25/r20_d.mp3",
+          "trap": "文意離題：未說明居民以捷運線為傲的原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What makes residents take pride in this metro line ↔ showcases local stone art and step-free transfers",
+      "explanation": "問句詢問居民對捷運線深感自豪的原因，(C) 點出在地石材美學與無障礙轉乘兩大亮點，最完整貼切。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Thoughtful architecture makes daily commuters feel calm during busy rush hour.",
+      "zh": "貼心的建築設計讓每日通勤族在繁忙尖峰時段依然感到平靜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd01.mp3",
+      "hint": "注意句首的形容詞與名詞搭配，以及結尾的尖峰時段片語。",
+      "phraseNote": "rush hour（尖峰時段）",
+      "tip": "makes daily 連讀自然，留意 commuters 複數結尾的 /z/ 音。"
+    },
+    {
+      "id": "fd02",
+      "text": "Wide skylights bring warm daylight down into the underground metro platform.",
+      "zh": "寬大的天窗將溫暖的日光引入地下的捷運月台。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd02.mp3",
+      "hint": "留意三個複合或雙音節名詞：天窗、日光與地下月台。",
+      "phraseNote": "bring... down into（將……引入下方）",
+      "tip": "bring warm daylight 節奏平穩，注意 platform 第二音節的 -form。"
+    },
+    {
+      "id": "fd03",
+      "text": "City planners coordinate suburban buses with rapid trains for smooth transfers.",
+      "zh": "都市規劃師協調郊區公車與快速列車，打造順暢的轉乘。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd03.mp3",
+      "hint": "注意動詞 coordinate 與句尾形容順暢轉乘的複數名詞。",
+      "phraseNote": "coordinate A with B（協調 A 與 B 互相配合）",
+      "tip": "planners 複數 -s 與 coordinate 的四音節節奏要聽清楚。"
+    },
+    {
+      "id": "fd04",
+      "text": "A visiting delegation admired how local stone blended with curved steel.",
+      "zh": "來訪的代表團讚嘆當地石材如何與弧形鋼構完美融合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd04.mp3",
+      "hint": "留意兩個過去式動詞 admired 與 blended 的 -ed 尾音。",
+      "phraseNote": "blend with（與……融合）",
+      "tip": "blended with 的 /d/ 與 /w/ 銜接緊密，別漏寫過去式字尾。"
+    },
+    {
+      "id": "fd05",
+      "text": "Turning the old overpass into a sky park became a triumph.",
+      "zh": "將舊高架橋改造成空中公園成了一項重大成就。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd05.mp3",
+      "hint": "動名詞 Turning 開頭，注意「高架橋」與句尾「重大成就」的拼法。",
+      "phraseNote": "turn A into B（把 A 改造成 B）",
+      "tip": "became a triumph 連讀流暢，triumph 結尾 ph 發 /f/ 音。"
+    },
+    {
+      "id": "fd06",
+      "text": "Staff at the central booth use a translator to give directions.",
+      "zh": "中央服務亭的人員使用翻譯器為旅客提供方向指引。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd06.mp3",
+      "hint": "注意「服務亭」、「翻譯器」與複數「方向指引」。",
+      "phraseNote": "give directions（指路；提供方向指引）",
+      "tip": "use a translator 連音清晰，booth 結尾 th 為無聲氣音。"
+    },
+    {
+      "id": "fd07",
+      "text": "Tired commuters buy hot coffee near the subway to stay awake.",
+      "zh": "疲憊的通勤族在地鐵旁買熱咖啡以保持清醒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd07.mp3",
+      "hint": "注意句首過去分詞形容詞 Tired 與句尾不定詞片語。",
+      "phraseNote": "stay awake（保持清醒）",
+      "tip": "stay awake 兩個母音相連時會有輕微 /j/ 滑音過渡。"
+    },
+    {
+      "id": "fd08",
+      "text": "Three corporate firms submitted competing bids for the civic plaza project.",
+      "zh": "三家企業公司為這項市民廣場計畫提交了競爭標案。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd08.mp3",
+      "hint": "留意過去式 submitted 的雙寫 t 與複數名詞 bids。",
+      "phraseNote": "submit a bid（遞交標案；投標）",
+      "tip": "civic plaza project 三字連讀，注意 civic 與 civil 的區別。"
+    },
+    {
+      "id": "fd09",
+      "text": "Regular overnight inspections catch abnormal wheel noise before morning delays start.",
+      "zh": "定期的夜間檢修能在早晨誤點發生前就抓出異常的車輪噪音。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd09.mp3",
+      "hint": "注意 Regular、abnormal 等形容詞與句尾複數 delays。",
+      "phraseNote": "regular inspections（定期檢修）",
+      "tip": "catch abnormal 連讀時 ch 與 a 緊密相連，別漏掉字首 ab-。"
+    },
+    {
+      "id": "fd10",
+      "text": "Open town meetings eased neighborhood tension over the new railway route.",
+      "zh": "公開的市民會議緩和了社區對新鐵道路線的緊張氣氛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd10.mp3",
+      "hint": "注意過去式 eased 與「緊張氣氛」、「鐵道路線」的拼法。",
+      "phraseNote": "ease tension（緩和緊張氣氛）",
+      "tip": "eased neighborhood 中 eased 結尾的 /d/ 音較輕，靠過去式語境補齊。"
+    },
+    {
+      "id": "fd11",
+      "text": "Steep rent hikes can force service workers to live from hand to mouth.",
+      "zh": "急劇的房租漲幅可能迫使服務業勞工過著勉強糊口的生活。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd11.mp3",
+      "hint": "句尾是五個字的固定習語，形容手頭拮据、僅夠糊口。",
+      "phraseNote": "live from hand to mouth（勉強糊口）",
+      "tip": "hand to mouth 連讀時 hand 的 d 常弱化，靠片語結構完整拼出。"
+    },
+    {
+      "id": "fd12",
+      "text": "Even skeptical critics had to concede that empty shop vacancies dropped.",
+      "zh": "就連抱持懷疑的批評者也不得不承認空置店面減少了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd12.mp3",
+      "hint": "注意動詞 concede 與複數名詞 vacancies、過去式 dropped。",
+      "phraseNote": "have to concede that...（不得不承認……）",
+      "tip": "critics 複數與 dropped 結尾的 /t/ 音在語速快時容易漏聽。"
+    },
+    {
+      "id": "fd13",
+      "text": "The architect spoke on behalf of seniors needing direct elevator access.",
+      "zh": "建築師代表需要直達電梯的長輩們發言。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd13.mp3",
+      "hint": "注意「代表」片語 on behalf of 與現在分詞片語 needing...",
+      "phraseNote": "on behalf of（代表……）",
+      "tip": "behalf 中的 l 不發音，direct access 連讀清晰。"
+    },
+    {
+      "id": "fd14",
+      "text": "Most young riders voted in favor of expanding late night buses.",
+      "zh": "多數年輕乘客投票贊成擴增深夜公車班次。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd14.mp3",
+      "hint": "注意「贊成」片語 in favor of 後方接動名詞 expanding。",
+      "phraseNote": "vote in favor of（投票贊成）",
+      "tip": "in favor of 連讀非常緊密，of 常弱讀為 /əv/。"
+    },
+    {
+      "id": "fd15",
+      "text": "Weekend flower markets beneath the railway draw in families every Sunday.",
+      "zh": "鐵路下方的週末花市每個星期天都吸引許多家庭前來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd15.mp3",
+      "hint": "注意介系詞 beneath 與動詞片語 draw in。",
+      "phraseNote": "draw in（吸引人潮）",
+      "tip": "draw in 連讀順暢，留意 beneath 結尾的 th 音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Smart appliances inside the station lounge cut down on electricity waste.",
+      "zh": "車站休息室裡的智慧家電減少了電力的浪費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd16.mp3",
+      "hint": "注意複數名詞 appliances 與三字動詞片語 cut down on。",
+      "phraseNote": "cut down on（減少；縮減）",
+      "tip": "cut down on 連讀成一串節奏，electricity 的重音在第三音節。"
+    },
+    {
+      "id": "fd17",
+      "text": "Listening patiently to local merchants prevented a bitter public confrontation.",
+      "zh": "耐心傾聽在地商家的心聲避免了一場激烈的公開對峙。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd17.mp3",
+      "hint": "動名詞 Listening 開頭，注意過去式 prevented 與句尾名詞。",
+      "phraseNote": "a bitter confrontation（一場激烈的對峙）",
+      "tip": "prevented a 連音流暢，confrontation 的重音落在 -ta-。"
+    },
+    {
+      "id": "fd18",
+      "text": "Affordable rail passes bridge the gap between suburbs and downtown offices.",
+      "zh": "平價的鐵路月票拉近了郊區與市中心辦公室之間的距離。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd18.mp3",
+      "hint": "注意句首形容詞 Affordable 與固定片語 bridge the gap。",
+      "phraseNote": "bridge the gap between A and B（縮小 A 與 B 之間的差距）",
+      "tip": "passes 複數音節清楚，suburbs 的重音在第一音節。"
+    },
+    {
+      "id": "fd19",
+      "text": "Real-time transit apps help students keep track of sudden bus delays.",
+      "zh": "即時大眾運輸應用程式幫助學生掌握突發的公車誤點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L25/fd19.mp3",
+      "hint": "注意開頭複合形容詞 Real-time 與片語 keep track of。",
+      "phraseNote": "keep track of（追蹤；掌握動態）",
+      "tip": "keep track of 連讀時 p 與 t 輕微停頓，delays 結尾有 /z/ 音。"
+    },
+    {
+      "id": "fd20",
+      "text": "Citizens take pride in a clean, punctual, and welcoming metro system.",
+      "zh": "市民對乾淨、準點又親切的捷運系統深感自豪。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L25/fd20.mp3",
+      "hint": "注意「以……為傲」片語與三個並列形容詞的逗號位置。",
+      "phraseNote": "take pride in（以……為傲）",
+      "tip": "take pride in 連讀成 /teɪk praɪd ɪn/，punctual 注意中間的 c 發 /k/。"
+    }
+  ]
+}

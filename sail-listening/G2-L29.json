@@ -1,0 +1,3087 @@
+{
+  "id": "G2-L29",
+  "num": 29,
+  "label": "第 29 回：結帳前的五秒鐘：從商品陳列、標價到理性消費選擇",
+  "enTitle": "The Psychology of Everyday Choices: Smart Shopping and Value",
+  "relatedReading": "對應高二閱讀第 29 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "ordinary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "普通的；平常的",
+      "colloc": "an ordinary shopping trip（一趟平常的採買）",
+      "ex": "Even an ordinary trip to the grocery store involves dozens of quick decisions.",
+      "exZh": "就連一趟平常的超市採買，也牽涉到數十個快速決定。",
+      "audioW": "sail-listening/audio/G2-L29/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "aisle",
+      "type": "word",
+      "pos": "n.",
+      "zh": "走道；通道",
+      "colloc": "the snack aisle（零食走道）",
+      "ex": "Supermarkets place colorful snacks along the widest aisle to catch our eye.",
+      "exZh": "超市會把色彩繽紛的零食擺在最寬敞的走道旁以吸引目光。",
+      "audioW": "sail-listening/audio/G2-L29/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "stage",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "階段；舞台；精心安排",
+      "colloc": "the final stage of checkout（結帳的最後階段）",
+      "ex": "Stores carefully stage bright displays right near the checkout counter.",
+      "exZh": "商家會在結帳櫃檯旁精心布置顯眼的陳列架。",
+      "audioW": "sail-listening/audio/G2-L29/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "offer",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "提供；特價優惠",
+      "colloc": "a limited-time offer（限時優惠）",
+      "ex": "That limited-time offer made the ordinary coffee beans seem far more tempting.",
+      "exZh": "那個限時優惠讓普通的咖啡豆看起來誘人許多。",
+      "audioW": "sail-listening/audio/G2-L29/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "spot",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "發現；地點；斑點",
+      "colloc": "spot a hidden fee（發現隱藏費用）",
+      "ex": "Careful shoppers can quickly spot when a discount tag is misleading.",
+      "exZh": "細心的消費者能迅速察覺特價標籤何時具有誤導性。",
+      "audioW": "sail-listening/audio/G2-L29/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "simply",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "僅僅；只不過；簡直",
+      "colloc": "simply out of habit（單純出於習慣）",
+      "ex": "Many people toss extra items into their basket simply out of habit.",
+      "exZh": "許多人把多餘的商品放進購物籃，單純只是出於習慣。",
+      "audioW": "sail-listening/audio/G2-L29/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "conform",
+      "type": "word",
+      "pos": "v.",
+      "zh": "遵從；符合；順應",
+      "colloc": "conform to social trends（順應社會潮流）",
+      "ex": "Teenagers often buy trendy sneakers just to conform to their peer group.",
+      "exZh": "青少年常買流行球鞋，只是為了融入並順應同儕群體。",
+      "audioW": "sail-listening/audio/G2-L29/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "parcel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "包裹；郵包",
+      "colloc": "an online shopping parcel（網購包裹）",
+      "ex": "Waiting for an online parcel to arrive gives many shoppers a brief thrill.",
+      "exZh": "等待網購包裹送達的過程，會給許多消費者帶來短暫的興奮感。",
+      "audioW": "sail-listening/audio/G2-L29/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "tremendous",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "巨大的；驚人的",
+      "colloc": "tremendous pressure（巨大的壓力）",
+      "ex": "Flash sales create tremendous pressure to click buy before the timer ends.",
+      "exZh": "限時搶購會製造巨大的壓力，催促人在倒數結束前按下購買鍵。",
+      "audioW": "sail-listening/audio/G2-L29/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "selection",
+      "type": "word",
+      "pos": "n.",
+      "zh": "選擇；挑選；精選品",
+      "colloc": "a wide selection of goods（琳瑯滿目的商品選擇）",
+      "ex": "Facing too wide a selection of toothpaste can actually make choosing harder.",
+      "exZh": "面對過於龐雜的牙膏選擇，反而會讓人更難做決定。",
+      "audioW": "sail-listening/audio/G2-L29/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "suggest",
+      "type": "word",
+      "pos": "v.",
+      "zh": "建議；暗示；顯示",
+      "colloc": "suggest a smart habit（建議一個聰明習慣）",
+      "ex": "Studies suggest that writing a shopping list cuts impulse spending sharply.",
+      "exZh": "研究顯示，寫下購物清單能大幅減少衝動消費。",
+      "audioW": "sail-listening/audio/G2-L29/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "spark",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "引發；激起；火花",
+      "colloc": "spark an urge to buy（激起購買衝動）",
+      "ex": "A bright red clearance sign can instantly spark the urge to buy.",
+      "exZh": "醒目的紅色出清標牌能瞬間激起購買衝動。",
+      "audioW": "sail-listening/audio/G2-L29/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "reward",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "獎勵；回饋；報酬",
+      "colloc": "an instant reward（即時的獎賞）",
+      "ex": "Buying a small treat after exams feels like a well-earned reward.",
+      "exZh": "考完試買份小點心，感覺就像一份應得的獎勵。",
+      "audioW": "sail-listening/audio/G2-L29/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "circuit",
+      "type": "word",
+      "pos": "n.",
+      "zh": "迴路；電路；巡迴",
+      "colloc": "the brain's reward circuit（大腦的獎賞迴路）",
+      "ex": "Seeing a huge discount lights up the reward circuit inside our brain.",
+      "exZh": "看到大幅折扣時，我們大腦中的獎賞迴路就會被點亮。",
+      "audioW": "sail-listening/audio/G2-L29/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "quality",
+      "type": "word",
+      "pos": "n.",
+      "zh": "品質；特質",
+      "colloc": "high quality at a fair price（價格公道的高品質）",
+      "ex": "Smart buyers check fabric quality instead of trusting a flashy brand name.",
+      "exZh": "聰明的買家會檢查布料品質，而不是盲目相信響亮的品牌名稱。",
+      "audioW": "sail-listening/audio/G2-L29/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "purchase",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "購買；採購；購得物",
+      "colloc": "an unplanned purchase（計畫外的購買）",
+      "ex": "Pausing for five seconds before payment helps prevent an unplanned purchase.",
+      "exZh": "在付款前暫停五秒鐘，有助於避免計畫外的消費。",
+      "audioW": "sail-listening/audio/G2-L29/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "relief",
+      "type": "word",
+      "pos": "n.",
+      "zh": "寬慰；解脫；放鬆",
+      "colloc": "a wave of relief（一陣寬慰感）",
+      "ex": "She felt genuine relief when she realized she had saved enough for rent.",
+      "exZh": "當她發現自己存夠了房租時，感到由衷的寬慰。",
+      "audioW": "sail-listening/audio/G2-L29/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "contrary",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "相反的；對立的",
+      "colloc": "contrary to popular belief（與普遍認知相反）",
+      "ex": "Contrary to popular belief, higher prices do not always guarantee better durability.",
+      "exZh": "與普遍認知相反，較高的價格並不總能保證更好的耐用度。",
+      "audioW": "sail-listening/audio/G2-L29/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "urge",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "衝動；強烈建議；驅使",
+      "colloc": "resist the urge to spend（抗拒花錢的衝動）",
+      "ex": "He took a deep breath to resist the urge to buy another jacket.",
+      "exZh": "他深吸一口氣，抗拒想再買一件外套的衝動。",
+      "audioW": "sail-listening/audio/G2-L29/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "transfer",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "轉移；轉帳；調動",
+      "colloc": "transfer money online（線上轉帳）",
+      "ex": "Mobile wallets let users transfer payment in seconds without feeling cash leave.",
+      "exZh": "行動錢包讓使用者幾秒內就完成轉帳，幾乎感受不到現金流失。",
+      "audioW": "sail-listening/audio/G2-L29/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "anonymous",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "匿名的；無名的",
+      "colloc": "an anonymous online review（匿名網路評論）",
+      "ex": "You should never trust an anonymous five-star review without checking details.",
+      "exZh": "在未查證細節前，千萬別輕信匿名的五星評論。",
+      "audioW": "sail-listening/audio/G2-L29/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "review",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "評論；檢視；複習",
+      "colloc": "read customer reviews（閱讀顧客評論）",
+      "ex": "Comparing honest customer reviews saved me from buying a noisy blender.",
+      "exZh": "比較誠實的顧客評論讓我免於買到一台很吵的果汁機。",
+      "audioW": "sail-listening/audio/G2-L29/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "awe",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "驚嘆；敬畏",
+      "colloc": "stare in awe（驚嘆地凝視）",
+      "ex": "Tourists stood in awe before the flagship store's towering glass display.",
+      "exZh": "遊客站在旗艦店高聳的玻璃櫥窗前驚嘆不已。",
+      "audioW": "sail-listening/audio/G2-L29/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "surrender",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "屈服；放棄；投降",
+      "colloc": "surrender to temptation（屈服於誘惑）",
+      "ex": "Tired shoppers are far more likely to surrender to sweet treats at checkout.",
+      "exZh": "疲憊的購物者在結帳時更容易屈服於甜食的誘惑。",
+      "audioW": "sail-listening/audio/G2-L29/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "unfortunately",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "不幸的是；遺憾地",
+      "colloc": "unfortunately miss a refund（遺憾錯過退款期限）",
+      "ex": "Unfortunately, many impulse buys end up sitting untouched in a closet.",
+      "exZh": "遺憾的是，許多衝動買下的東西最後都原封不動地堆在衣櫃裡。",
+      "audioW": "sail-listening/audio/G2-L29/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "acquisition",
+      "type": "word",
+      "pos": "n.",
+      "zh": "獲得；購得物；收購",
+      "colloc": "a prized acquisition（珍貴的戰利品）",
+      "ex": "The joy of a new acquisition often fades within just a few days.",
+      "exZh": "獲得新物品的喜悅往往在短短幾天內就會消退。",
+      "audioW": "sail-listening/audio/G2-L29/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "agony",
+      "type": "word",
+      "pos": "n.",
+      "zh": "煎熬；極度痛苦",
+      "colloc": "the agony of buyer's regret（買後後悔的煎熬）",
+      "ex": "Checking a huge credit card bill can bring the agony of instant regret.",
+      "exZh": "看到龐大的信用卡帳單時，會帶來瞬間後悔的煎熬。",
+      "audioW": "sail-listening/audio/G2-L29/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "collector",
+      "type": "word",
+      "pos": "n.",
+      "zh": "收藏家；收集者",
+      "colloc": "a dedicated collector（熱衷的收藏家）",
+      "ex": "Limited editions are designed to excite any dedicated sneaker collector.",
+      "exZh": "限量版商品就是設計來讓任何熱衷的球鞋收藏家熱血沸騰的。",
+      "audioW": "sail-listening/audio/G2-L29/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "mug",
+      "type": "word",
+      "pos": "n.",
+      "zh": "馬克杯；大杯",
+      "colloc": "a ceramic coffee mug（陶瓷咖啡馬克杯）",
+      "ex": "I almost bought a cute ceramic mug even though I already own six.",
+      "exZh": "儘管我已經有六個馬克杯了，我還是差點又買了一個可愛的陶瓷杯。",
+      "audioW": "sail-listening/audio/G2-L29/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "tribal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "族群的；部落的",
+      "colloc": "tribal brand loyalty（族群式的品牌忠誠度）",
+      "ex": "Some smartphone fans show almost tribal loyalty toward their favorite company.",
+      "exZh": "有些智慧型手機迷對自己喜愛的品牌展現出近乎族群式的忠誠度。",
+      "audioW": "sail-listening/audio/G2-L29/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "logo",
+      "type": "word",
+      "pos": "n.",
+      "zh": "標誌；商標",
+      "colloc": "a recognizable brand logo（辨識度高的品牌標誌）",
+      "ex": "Two plain white T-shirts differed in price solely because of a tiny logo.",
+      "exZh": "兩件素白T恤的價差竟然只取決於一個小小的品牌標誌。",
+      "audioW": "sail-listening/audio/G2-L29/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "rare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "稀有的；罕見的；珍貴的",
+      "colloc": "a rare collector's item（稀有的收藏品）",
+      "ex": "Calling a product rare makes shoppers fear missing out if they wait.",
+      "exZh": "宣稱商品很稀有，會讓消費者害怕一等就錯失良機。",
+      "audioW": "sail-listening/audio/G2-L29/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "bargain",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "特價品；划算交易；討價還價",
+      "colloc": "a genuine bargain（真正的划算好貨）",
+      "ex": "A half-price coat is only a bargain if you actually plan to wear it.",
+      "exZh": "半價外套只有在你真的打算穿的時候，才算得上是划算好貨。",
+      "audioW": "sail-listening/audio/G2-L29/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "routine",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "日常慣例；常規的",
+      "colloc": "a weekly shopping routine（每週採買慣例）",
+      "ex": "Checking unit prices has become part of my weekly grocery routine.",
+      "exZh": "核對單位價格已經成為我每週採買日用品的日常慣例。",
+      "audioW": "sail-listening/audio/G2-L29/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "payment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "付款；支付；款項",
+      "colloc": "contactless payment（感應式付款）",
+      "ex": "Tap-to-pay makes payment so smooth that we barely notice the total cost.",
+      "exZh": "感應式支付讓付款太過順暢，我們幾乎沒注意到總花費。",
+      "audioW": "sail-listening/audio/G2-L29/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "part and parcel",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "不可或缺的一部分；必然的環節",
+      "colloc": "part and parcel of modern retail（現代零售不可或缺的一環）",
+      "ex": "Subtle background music is part and parcel of modern supermarket design.",
+      "exZh": "柔和的背景音樂是現代超市設計中不可或缺的一環。",
+      "audioW": "sail-listening/audio/G2-L29/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "be contrary to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與⋯⋯相反；違背⋯⋯",
+      "colloc": "be contrary to one's budget（違背自己的預算）",
+      "ex": "Buying luxury gadgets on credit is contrary to his goal of saving money.",
+      "exZh": "刷卡買昂貴電子產品與他存錢的目標背道而馳。",
+      "audioW": "sail-listening/audio/G2-L29/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "turn to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "求助於；轉向（某人或某方法）",
+      "colloc": "turn to price-tracking apps（求助於比價應用程式）",
+      "ex": "Before buying electronics, many students turn to independent review videos.",
+      "exZh": "在購買電子產品前，許多學生會求助於獨立評測影片。",
+      "audioW": "sail-listening/audio/G2-L29/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "make ends meet",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "使收支相抵；勉強維持生計",
+      "colloc": "struggle to make ends meet（勉強維持收支平衡）",
+      "ex": "Cutting daily impulse drinks helped the college student make ends meet.",
+      "exZh": "戒掉每天衝動買飲料的習慣，幫助這位大學生維持收支平衡。",
+      "audioW": "sail-listening/audio/G2-L29/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "pass on to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "將（成本等）轉嫁給；傳遞給",
+      "colloc": "pass extra costs on to buyers（將額外成本轉嫁給買家）",
+      "ex": "Companies often pass rising packaging costs directly on to everyday consumers.",
+      "exZh": "企業常將上漲的包裝成本直接轉嫁給一般消費者。",
+      "audioW": "sail-listening/audio/G2-L29/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "transfer to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "轉移到；轉往",
+      "colloc": "transfer savings to a separate account（將存款轉入獨立帳戶）",
+      "ex": "She automatically transfers ten percent of her allowance to a savings account.",
+      "exZh": "她會自動將零用錢的百分之十轉入儲蓄帳戶。",
+      "audioW": "sail-listening/audio/G2-L29/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "grab the headlines",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "登上頭條；搶佔媒體版面",
+      "colloc": "grab the headlines nationwide（登上全國頭條新聞）",
+      "ex": "A viral lawsuit over hidden subscription fees quickly grabbed the headlines.",
+      "exZh": "一樁關於隱藏訂閱費用的熱門訴訟很快登上頭條版面。",
+      "audioW": "sail-listening/audio/G2-L29/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "on impulse",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一時衝動地",
+      "colloc": "buy snacks on impulse（一時衝動買零食）",
+      "ex": "Never shop on an empty stomach, or you will grab snacks on impulse.",
+      "exZh": "千萬別空著肚子去逛街，否則你會一時衝動抓一堆零食。",
+      "audioW": "sail-listening/audio/G2-L29/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "eye level",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "視線齊平的高度",
+      "colloc": "placed at eye level（擺在視線齊平的高度）",
+      "ex": "High-margin brands pay extra to have their boxes placed at eye level.",
+      "exZh": "高利潤品牌會多付費，讓自家商品擺在與視線齊平的貨架高度。",
+      "audioW": "sail-listening/audio/G2-L29/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "value for money",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "物有所值；高性價比",
+      "colloc": "great value for money（極具性價比）",
+      "ex": "The store-brand oats offered much better value for money than the famous box.",
+      "exZh": "通路自有品牌的燕麥片比知名品牌盒裝更具性價比。",
+      "audioW": "sail-listening/audio/G2-L29/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "stick to a budget",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "嚴格遵守預算",
+      "colloc": "stick to a monthly budget（嚴格遵守每月預算）",
+      "ex": "Using cash for weekend outings makes it easier to stick to a budget.",
+      "exZh": "週末出遊使用現金，會讓人更容易嚴格遵守預算。",
+      "audioW": "sail-listening/audio/G2-L29/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "fall for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "上當；被（行銷手法等）吸引",
+      "colloc": "fall for a pricing trick（掉進標價陷阱）",
+      "ex": "Even experienced shoppers sometimes fall for a ninety-nine-cent price tag.",
+      "exZh": "就連經驗豐富的購物者，有時也會掉進尾數九九分的標價陷阱。",
+      "audioW": "sail-listening/audio/G2-L29/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "second thoughts",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "重新考慮；猶豫",
+      "colloc": "have second thoughts about buying（對購買產生猶豫）",
+      "ex": "Waiting twenty-four hours gave me second thoughts about those pricey headphones.",
+      "exZh": "等待二十四小時讓我對那副昂貴耳機重新考慮起來。",
+      "audioW": "sail-listening/audio/G2-L29/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "in the long run",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從長遠來看",
+      "colloc": "save more in the long run（從長遠來看省更多）",
+      "ex": "Repairing a sturdy backpack saves far more money in the long run.",
+      "exZh": "修補耐用的背包從長遠來看能省下更多錢。",
+      "audioW": "sail-listening/audio/G2-L29/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "give in to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "屈服於；抵擋不住（誘惑）",
+      "colloc": "give in to a flash sale（抵擋不住限時特賣）",
+      "ex": "Take five quiet seconds before you give in to a flashy online discount.",
+      "exZh": "在抵擋不住花俏的網路折扣前，先安靜暫停五秒鐘吧。",
+      "audioW": "sail-listening/audio/G2-L29/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L29/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Supermarkets place costly brands at eye level along every ordinary shopping aisle.",
+      "zh": "超市會在每條平常的購物走道上，把高價品牌擺在視線齊平的高度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c01.mp3",
+      "tokens": [
+        "Supermarkets ",
+        {
+          "blank": "place"
+        },
+        " ",
+        {
+          "blank": "costly"
+        },
+        " brands at eye ",
+        {
+          "blank": "level"
+        },
+        " along every ",
+        {
+          "blank": "ordinary"
+        },
+        " shopping ",
+        {
+          "blank": "aisle"
+        },
+        "."
+      ],
+      "choices": [
+        "label",
+        "ordinary",
+        "aisle",
+        "mostly",
+        "level",
+        "place",
+        "orderly",
+        "space",
+        "costly"
+      ],
+      "phraseNote": "at eye level（在視線齊平處）；aisle（走道，注意 s 不發音）。",
+      "tip": "留意 aisle 發音像 I'll，不要誤判成島嶼 island 或其他字。"
+    },
+    {
+      "id": "c02",
+      "text": "Although a flashy discount may spark excitement, careful buyers still check product quality.",
+      "zh": "雖然花俏的折扣可能激起興奮感，但細心的買家仍會檢查商品品質。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " a ",
+        {
+          "blank": "flashy"
+        },
+        " discount may ",
+        {
+          "blank": "spark"
+        },
+        " excitement, ",
+        {
+          "blank": "careful"
+        },
+        " buyers still check product ",
+        {
+          "blank": "quality"
+        },
+        "."
+      ],
+      "choices": [
+        "flashy",
+        "Although",
+        "quality",
+        "freshly",
+        "bark",
+        "Through",
+        "spark",
+        "quantity",
+        "careful"
+      ],
+      "phraseNote": "spark excitement（激起興奮感）；Although 引導讓步轉折。",
+      "tip": "分辨 quality（品質）與 quantity（數量）的母音與重音差異。"
+    },
+    {
+      "id": "c03",
+      "text": "Pausing for five seconds before payment often prevents an unplanned purchase on impulse.",
+      "zh": "在付款前暫停五秒鐘，往往能避免一次一時衝動的計畫外消費。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c03.mp3",
+      "tokens": [
+        {
+          "blank": "Pausing"
+        },
+        " for five seconds before ",
+        {
+          "blank": "payment"
+        },
+        " often ",
+        {
+          "blank": "prevents"
+        },
+        " an ",
+        {
+          "blank": "unplanned"
+        },
+        " purchase on ",
+        {
+          "blank": "impulse"
+        },
+        "."
+      ],
+      "choices": [
+        "impulse",
+        "unplanned",
+        "implant",
+        "pavement",
+        "presents",
+        "Passing",
+        "prevents",
+        "Pausing",
+        "payment"
+      ],
+      "phraseNote": "on impulse（一時衝動地）；unplanned purchase（計畫外的購買）。",
+      "tip": "注意 Pausing 與 Passing 的母音長短，以及 payment 與 pavement 的子音差別。"
+    },
+    {
+      "id": "c04",
+      "text": "Contrary to popular belief, a tremendous selection of choices can actually exhaust shoppers.",
+      "zh": "與普遍認知相反，龐大的商品選擇其實可能讓消費者精疲力竭。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c04.mp3",
+      "tokens": [
+        {
+          "blank": "Contrary"
+        },
+        " to ",
+        {
+          "blank": "popular"
+        },
+        " belief, a ",
+        {
+          "blank": "tremendous"
+        },
+        " ",
+        {
+          "blank": "selection"
+        },
+        " of choices can actually ",
+        {
+          "blank": "exhaust"
+        },
+        " shoppers."
+      ],
+      "choices": [
+        "proper",
+        "selection",
+        "popular",
+        "collection",
+        "nervous",
+        "tremendous",
+        "Contrary",
+        "exhaust",
+        "Country"
+      ],
+      "phraseNote": "Contrary to popular belief（與普遍認知相反）是論說文常見轉折片語。",
+      "tip": "聽清 selection（選擇）與 collection（收藏）字首音節的差別。"
+    },
+    {
+      "id": "c05",
+      "text": "Many teens conform to peer trends simply to display a recognizable brand logo.",
+      "zh": "許多青少年順應同儕潮流，只不過是為了展示一個辨識度高的品牌標誌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c05.mp3",
+      "tokens": [
+        "Many teens ",
+        {
+          "blank": "conform"
+        },
+        " to peer ",
+        {
+          "blank": "trends"
+        },
+        " ",
+        {
+          "blank": "simply"
+        },
+        " to ",
+        {
+          "blank": "display"
+        },
+        " a recognizable brand ",
+        {
+          "blank": "logo"
+        },
+        "."
+      ],
+      "choices": [
+        "logo",
+        "friends",
+        "conform",
+        "display",
+        "delay",
+        "confirm",
+        "similarly",
+        "trends",
+        "simply"
+      ],
+      "phraseNote": "conform to（順應、遵從）；simply to（只不過是為了）。",
+      "tip": "小心區分 conform（順應）與 confirm（確認），第二音節母音不同。"
+    },
+    {
+      "id": "c06",
+      "text": "That limited offer lit up my reward circuit and made me surrender quickly.",
+      "zh": "那個限時優惠點亮了我的獎賞迴路，讓我很快就屈服下單了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c06.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "limited"
+        },
+        " ",
+        {
+          "blank": "offer"
+        },
+        " lit up my ",
+        {
+          "blank": "reward"
+        },
+        " ",
+        {
+          "blank": "circuit"
+        },
+        " and made me ",
+        {
+          "blank": "surrender"
+        },
+        " quickly."
+      ],
+      "choices": [
+        "circle",
+        "limited",
+        "circuit",
+        "often",
+        "reward",
+        "award",
+        "lifted",
+        "surrender",
+        "offer"
+      ],
+      "phraseNote": "reward circuit（大腦獎賞迴路）；surrender（屈服）。",
+      "tip": "留意 reward（獎勵）與 award（獎項），以及 circuit 與 circle 的尾音。"
+    },
+    {
+      "id": "c07",
+      "text": "Before you fall for an anonymous review, verify whether real buyers praised durability.",
+      "zh": "在你輕信匿名評論之前，先查證真正的買家是否稱讚過耐用度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c07.mp3",
+      "tokens": [
+        "Before you ",
+        {
+          "blank": "fall"
+        },
+        " for an ",
+        {
+          "blank": "anonymous"
+        },
+        " ",
+        {
+          "blank": "review"
+        },
+        ", ",
+        {
+          "blank": "verify"
+        },
+        " whether real buyers praised ",
+        {
+          "blank": "durability"
+        },
+        "."
+      ],
+      "choices": [
+        "preview",
+        "enormous",
+        "durability",
+        "review",
+        "fail",
+        "anonymous",
+        "fall",
+        "verify",
+        "terrify"
+      ],
+      "phraseNote": "fall for（輕信、上當）；anonymous review（匿名評論）。",
+      "tip": "anonymous 重音在第二音節，別和 enormous（巨大的）混淆。"
+    },
+    {
+      "id": "c08",
+      "text": "Companies sometimes pass rising shipping costs on to customers through hidden checkout fees.",
+      "zh": "企業有時會透過隱藏的結帳費用，將上漲的運費轉嫁給顧客。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c08.mp3",
+      "tokens": [
+        "Companies sometimes ",
+        {
+          "blank": "pass"
+        },
+        " ",
+        {
+          "blank": "rising"
+        },
+        " shipping ",
+        {
+          "blank": "costs"
+        },
+        " on to ",
+        {
+          "blank": "customers"
+        },
+        " through ",
+        {
+          "blank": "hidden"
+        },
+        " checkout fees."
+      ],
+      "choices": [
+        "rising",
+        "costs",
+        "coats",
+        "customers",
+        "customs",
+        "hidden",
+        "pass",
+        "past",
+        "raising"
+      ],
+      "phraseNote": "pass ... on to（將成本等轉嫁給⋯⋯）。",
+      "tip": "留意 costs 的複數尾音 -sts，以及 rising（自動上漲）與 raising 的用法。"
+    },
+    {
+      "id": "c09",
+      "text": "Tracking every weekly parcel helped her spot wasteful habits and stick to budget.",
+      "zh": "追蹤每週收到的包裹，幫助她發現浪費的習慣並守住預算。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c09.mp3",
+      "tokens": [
+        {
+          "blank": "Tracking"
+        },
+        " every weekly ",
+        {
+          "blank": "parcel"
+        },
+        " helped her ",
+        {
+          "blank": "spot"
+        },
+        " ",
+        {
+          "blank": "wasteful"
+        },
+        " habits and stick to ",
+        {
+          "blank": "budget"
+        },
+        "."
+      ],
+      "choices": [
+        "grateful",
+        "spot",
+        "stop",
+        "Tracking",
+        "parcel",
+        "Packing",
+        "budget",
+        "partial",
+        "wasteful"
+      ],
+      "phraseNote": "spot wasteful habits（察覺浪費的習慣）；stick to budget（守住預算）。",
+      "tip": "parcel（包裹）與 partial（部分的）發音相近，需靠前後文辨義。"
+    },
+    {
+      "id": "c10",
+      "text": "Unfortunately, the thrill of a new acquisition rarely lasts longer than one week.",
+      "zh": "遺憾的是，獲得新物品的快感很少能持續超過一個星期。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c10.mp3",
+      "tokens": [
+        {
+          "blank": "Unfortunately"
+        },
+        ", the ",
+        {
+          "blank": "thrill"
+        },
+        " of a new ",
+        {
+          "blank": "acquisition"
+        },
+        " ",
+        {
+          "blank": "rarely"
+        },
+        " ",
+        {
+          "blank": "lasts"
+        },
+        " longer than one week."
+      ],
+      "choices": [
+        "acquisition",
+        "position",
+        "rarely",
+        "really",
+        "thrill",
+        "drill",
+        "Fortunately",
+        "lasts",
+        "Unfortunately"
+      ],
+      "phraseNote": "acquisition（獲得物、戰利品）；rarely（很少）。",
+      "tip": "聽清字首 Un- 帶出的負面語氣，別把 rarely 聽成 really。"
+    },
+    {
+      "id": "c11",
+      "text": "To make ends meet, college students often turn to honest unit price comparisons.",
+      "zh": "為了使收支相抵，大學生常會求助於誠實的單位價格比較。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c11.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "make"
+        },
+        " ",
+        {
+          "blank": "ends"
+        },
+        " meet, college students often ",
+        {
+          "blank": "turn"
+        },
+        " to ",
+        {
+          "blank": "honest"
+        },
+        " unit price ",
+        {
+          "blank": "comparisons"
+        },
+        "."
+      ],
+      "choices": [
+        "comparisons",
+        "ends",
+        "modest",
+        "honest",
+        "take",
+        "make",
+        "turn",
+        "sends",
+        "burn"
+      ],
+      "phraseNote": "make ends meet（使收支相抵）；turn to（求助於）。",
+      "tip": "連音 make ends meet 唸得很快，要當成完整慣用語一起辨識。"
+    },
+    {
+      "id": "c12",
+      "text": "A dedicated collector might stand in awe before a rare vintage ceramic mug.",
+      "zh": "熱衷的收藏家可能會在稀有的復古陶瓷馬克杯前驚嘆不已。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c12.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "dedicated"
+        },
+        " ",
+        {
+          "blank": "collector"
+        },
+        " might stand in ",
+        {
+          "blank": "awe"
+        },
+        " before a ",
+        {
+          "blank": "rare"
+        },
+        " vintage ceramic ",
+        {
+          "blank": "mug"
+        },
+        "."
+      ],
+      "choices": [
+        "director",
+        "decorated",
+        "collector",
+        "bare",
+        "mug",
+        "owe",
+        "rare",
+        "awe",
+        "dedicated"
+      ],
+      "phraseNote": "stand in awe（驚嘆地站著）；rare（稀有的）。",
+      "tip": "awe 發音為長母音，與 owe（欠債）不同，務必留意母音開口。"
+    },
+    {
+      "id": "c13",
+      "text": "Smart shoppers compare store brands because they usually provide better value for money.",
+      "zh": "聰明的消費者會比較通路自有品牌，因為它們通常提供更高的性價比。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Smart"
+        },
+        " shoppers ",
+        {
+          "blank": "compare"
+        },
+        " store brands because they ",
+        {
+          "blank": "usually"
+        },
+        " ",
+        {
+          "blank": "provide"
+        },
+        " better ",
+        {
+          "blank": "value"
+        },
+        " for money."
+      ],
+      "choices": [
+        "divide",
+        "Smart",
+        "usually",
+        "provide",
+        "Small",
+        "prepare",
+        "actually",
+        "compare",
+        "value"
+      ],
+      "phraseNote": "value for money（物有所值、高性價比）。",
+      "tip": "留意 compare（比較）與 prepare（準備）字首子音的差別。"
+    },
+    {
+      "id": "c14",
+      "text": "Waiting overnight gave him second thoughts and spared him the agony of regret.",
+      "zh": "等了一晚讓他重新考慮，也讓他免於承受後悔的煎熬。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c14.mp3",
+      "tokens": [
+        {
+          "blank": "Waiting"
+        },
+        " ",
+        {
+          "blank": "overnight"
+        },
+        " gave him second ",
+        {
+          "blank": "thoughts"
+        },
+        " and ",
+        {
+          "blank": "spared"
+        },
+        " him the ",
+        {
+          "blank": "agony"
+        },
+        " of regret."
+      ],
+      "choices": [
+        "thoughts",
+        "Wasting",
+        "taught",
+        "overtime",
+        "spared",
+        "Waiting",
+        "agony",
+        "overnight",
+        "shared"
+      ],
+      "phraseNote": "have/give second thoughts（重新考慮）；agony（煎熬）。",
+      "tip": "注意 spared（使免於）與 shared（分享）子音 p 與 sh 的對比。"
+    },
+    {
+      "id": "c15",
+      "text": "Subtle lighting and slow music are part and parcel of modern retail psychology.",
+      "zh": "柔和的燈光與舒緩的音樂是現代零售心理學中不可或缺的一環。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c15.mp3",
+      "tokens": [
+        {
+          "blank": "Subtle"
+        },
+        " ",
+        {
+          "blank": "lighting"
+        },
+        " and slow music are part and ",
+        {
+          "blank": "parcel"
+        },
+        " of ",
+        {
+          "blank": "modern"
+        },
+        " retail ",
+        {
+          "blank": "psychology"
+        },
+        "."
+      ],
+      "choices": [
+        "lighting",
+        "partial",
+        "Sudden",
+        "parcel",
+        "modern",
+        "psychology",
+        "Subtle",
+        "modest",
+        "fighting"
+      ],
+      "phraseNote": "part and parcel of（⋯⋯不可或缺的一部分）。",
+      "tip": "Subtle 的 b 不發音，psychology 的 p 不發音，聽力時要靠重音辨認。"
+    },
+    {
+      "id": "c16",
+      "text": "When you transfer savings automatically, you feel genuine relief at the month's end.",
+      "zh": "當你設定自動轉帳儲蓄時，月底就能感受到由衷的寬慰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c16.mp3",
+      "tokens": [
+        "When you ",
+        {
+          "blank": "transfer"
+        },
+        " ",
+        {
+          "blank": "savings"
+        },
+        " ",
+        {
+          "blank": "automatically"
+        },
+        ", you feel ",
+        {
+          "blank": "genuine"
+        },
+        " ",
+        {
+          "blank": "relief"
+        },
+        " at the month's end."
+      ],
+      "choices": [
+        "transform",
+        "automatically",
+        "servings",
+        "general",
+        "relief",
+        "savings",
+        "transfer",
+        "genuine",
+        "accidentally"
+      ],
+      "phraseNote": "transfer savings（轉存儲蓄）；genuine relief（由衷的寬慰）。",
+      "tip": "分辨 transfer（轉移、轉帳）與 transform（轉變）字尾音節的差別。"
+    },
+    {
+      "id": "c17",
+      "text": "Calling a shirt half off is no bargain unless you truly need it.",
+      "zh": "除非你真的需要，否則標榜半價的襯衫根本算不上划算好貨。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c17.mp3",
+      "tokens": [
+        {
+          "blank": "Calling"
+        },
+        " a shirt ",
+        {
+          "blank": "half"
+        },
+        " off is no ",
+        {
+          "blank": "bargain"
+        },
+        " ",
+        {
+          "blank": "unless"
+        },
+        " you ",
+        {
+          "blank": "truly"
+        },
+        " need it."
+      ],
+      "choices": [
+        "Falling",
+        "unless",
+        "truly",
+        "until",
+        "have",
+        "bargain",
+        "Calling",
+        "margin",
+        "half"
+      ],
+      "phraseNote": "bargain（划算好貨）；unless（除非）引導條件句。",
+      "tip": "留意 unless（除非）與 until（直到）的語意與尾音差異。"
+    },
+    {
+      "id": "c18",
+      "text": "That scandal over fake online reviews quickly grabbed the headlines across national media.",
+      "zh": "那起關於假造網路評論的醜聞很快就在全國媒體上登上頭條。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c18.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "scandal"
+        },
+        " over ",
+        {
+          "blank": "fake"
+        },
+        " online ",
+        {
+          "blank": "reviews"
+        },
+        " quickly ",
+        {
+          "blank": "grabbed"
+        },
+        " the ",
+        {
+          "blank": "headlines"
+        },
+        " across national media."
+      ],
+      "choices": [
+        "grabbed",
+        "fade",
+        "headlines",
+        "dropped",
+        "sandal",
+        "renews",
+        "reviews",
+        "fake",
+        "scandal"
+      ],
+      "phraseNote": "grab the headlines（登上頭條、搶佔版面）。",
+      "tip": "注意 grabbed 過去式 -ed 與 the 連讀時容易弱化，需結合句意判斷時態。"
+    },
+    {
+      "id": "c19",
+      "text": "Experts suggest checking your monthly routine before you give in to flash sales.",
+      "zh": "專家建議在抵擋不住限時特賣前，先檢視自己的每月消費慣例。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Experts"
+        },
+        " ",
+        {
+          "blank": "suggest"
+        },
+        " checking your ",
+        {
+          "blank": "monthly"
+        },
+        " ",
+        {
+          "blank": "routine"
+        },
+        " before you give in to ",
+        {
+          "blank": "flash"
+        },
+        " sales."
+      ],
+      "choices": [
+        "Expects",
+        "monthly",
+        "suspect",
+        "mostly",
+        "flash",
+        "Experts",
+        "routine",
+        "protein",
+        "suggest"
+      ],
+      "phraseNote": "give in to（屈服於）；flash sales（限時閃購）。",
+      "tip": "辨識 Experts（名詞：專家）與 Expects（動詞：期待），以及 suggest 與 suspect。"
+    },
+    {
+      "id": "c20",
+      "text": "Choosing sturdy shoes costs more today, yet it saves money in the long run.",
+      "zh": "挑選耐穿的鞋子今天花費較多，但從長遠來看反而更省錢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Choosing"
+        },
+        " ",
+        {
+          "blank": "sturdy"
+        },
+        " shoes ",
+        {
+          "blank": "costs"
+        },
+        " more today, yet it ",
+        {
+          "blank": "saves"
+        },
+        " money in the ",
+        {
+          "blank": "long"
+        },
+        " run."
+      ],
+      "choices": [
+        "safes",
+        "steady",
+        "long",
+        "Closing",
+        "saves",
+        "sturdy",
+        "costs",
+        "Choosing",
+        "counts"
+      ],
+      "phraseNote": "in the long run（從長遠來看）；sturdy（堅固耐穿的）。",
+      "tip": "注意 sturdy（堅固的）與 steady（穩定的）母音差異。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "bargain / value for money",
+      "sentence": "A jacket marked forty percent off might look like a great bargain, yet if it hangs unworn in your closet all winter, you did not save money—you wasted it.",
+      "sentenceZh": "一件打六折的外套看起來也許很划算，但如果整個冬天都原封不動掛在衣櫃裡，你不是省了錢，而是浪費了錢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m01.mp3",
+      "prompt": "說話者想透過這句話傳達什麼消費觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "冬季外套通常在換季前打折幅度最大，應該趁早搶購"
+        },
+        {
+          "key": "B",
+          "text": "只要折扣超過四成，就能確保這筆消費絕對物有所值"
+        },
+        {
+          "key": "C",
+          "text": "商品是否真的划算，取決於實際使用頻率而非折扣幅度"
+        },
+        {
+          "key": "D",
+          "text": "整理衣櫃能幫助消費者找到更多還能穿的過季保暖衣物"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "說話者以「打六折卻整冬沒穿」的對比，點破「買便宜不等於省錢」的盲點，強調實用價值。",
+      "phraseNote": "hang unworn（掛著沒穿）；not ...—you wasted it 用破折號強化轉折結論。",
+      "tip": "聽到 yet 與破折號後的短句，通常是說話者最核心的立場。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "eye level / stage",
+      "sentence": "Notice how supermarkets rarely put basic store-brand oats at eye level; instead, they reserve that prime shelf space for colorful boxes with much higher profit margins.",
+      "sentenceZh": "注意看超市很少把基本的自有品牌燕麥片擺在視線齊平處；相反地，他們把那個黃金貨架空間留給色彩鮮豔、利潤高得多的盒裝商品。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m02.mp3",
+      "prompt": "根據說話者的觀察，超市陳列商品的主要考量是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "利用最容易被看見的貨架位置，優先推銷利潤較高的品牌"
+        },
+        {
+          "key": "B",
+          "text": "把色彩鮮豔的商品放低，好讓小朋友也能輕鬆拿取挑選"
+        },
+        {
+          "key": "C",
+          "text": "將自有品牌放在顯眼處，協助預算有限的家庭節省開支"
+        },
+        {
+          "key": "D",
+          "text": "為了保持走道整齊，將不同品牌的燕麥片隨機分散擺放"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "rarely 與 instead 形成明確對比，揭示貨架高度背後是以「高利潤」為導向的商業布局。",
+      "phraseNote": "at eye level（在視線齊平的高度）；prime shelf space（黃金貨架空間）。",
+      "tip": "聽到 instead 後的訊息，往往直接點出真正的動機或原因。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "payment / transfer",
+      "sentence": "When you tap a phone to pay instead of counting out paper bills, the transaction feels almost painless, which quietly encourages people to spend more than planned.",
+      "sentenceZh": "當你用手機感應付款而不是一張張數鈔票時，交易過程幾乎毫無痛感，這會悄悄促使人們花得比原定計畫還多。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m03.mp3",
+      "prompt": "說話者對手機感應付款抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "感應支付能有效縮短排隊時間，讓消費者更有餘裕核對明細"
+        },
+        {
+          "key": "B",
+          "text": "使用現金找零容易算錯金額，因此行動支付比現金更省錢"
+        },
+        {
+          "key": "C",
+          "text": "多數人改用手機付款後，會因為有電子紀錄而大幅減少開銷"
+        },
+        {
+          "key": "D",
+          "text": "付款過程過於無痛順暢，反而容易讓人不知不覺超支消費"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "almost painless（幾乎無痛）加上 quietly encourages people to spend more，說明說話者提醒其潛在的超支風險。",
+      "phraseNote": "count out paper bills（數鈔票）；more than planned（超出原定計畫）。",
+      "tip": "留意 which 引導的結果子句，常帶出說話者真正想警示的影響。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "tremendous / selection",
+      "sentence": "We tend to assume that having fifty flavors of jam on one shelf is a luxury, yet psychological research shows too many choices often leave shoppers anxious and dissatisfied.",
+      "sentenceZh": "我們往往以為單一貨架上有五十種果醬口味是一種享受，但心理學研究顯示，過多的選擇常讓消費者感到焦慮與不滿。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m04.mp3",
+      "prompt": "這句話主要在說明什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "超市應持續引進更多冷門口味，以滿足不同年齡層顧客的偏好"
+        },
+        {
+          "key": "B",
+          "text": "看似豐富龐大的商品選擇，反而可能造成決策壓力與購後不滿"
+        },
+        {
+          "key": "C",
+          "text": "消費者在購買果醬時最重視價格，不太在意架上有多少種口味"
+        },
+        {
+          "key": "D",
+          "text": "心理學家建議店家取消試吃活動，以免顧客在貨架前猶豫太久"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "We tend to assume ... yet research shows ... 是典型的「破除迷思」句型，指出選擇過多的反效果。",
+      "phraseNote": "tend to assume（往往以為）；leave shoppers anxious（讓購物者感到焦慮）。",
+      "tip": "聽到 We tend to assume 時，就要預判後方會出現與直覺相反的轉折觀點。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "anonymous / review",
+      "sentence": "Before you trust a product with hundreds of glowing anonymous reviews, take a moment to read the three-star comments, where real flaws usually surface.",
+      "sentenceZh": "在你相信一款擁有數百則匿名好評的商品前，先花點時間看看三星評論，真正的缺點通常會在那裡浮現。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m05.mp3",
+      "prompt": "說話者建議網購時應該如何看待顧客評論？",
+      "options": [
+        {
+          "key": "A",
+          "text": "直接忽略所有匿名留言，只購買實體店面有展示的商品"
+        },
+        {
+          "key": "B",
+          "text": "只要五星好評超過百則，就代表商品品質已經過充分驗證"
+        },
+        {
+          "key": "C",
+          "text": "特別留意中等評分的意見，藉此找出商品可能存在的實際缺點"
+        },
+        {
+          "key": "D",
+          "text": "優先參考一星負評，因為情緒激動的留言最能反映完整真相"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "take a moment to read the three-star comments 直接提出具體做法，點出中肯評論更有參考價值。",
+      "phraseNote": "glowing reviews（極力讚美的好評）；surface（浮現、顯露）。",
+      "tip": "祈使句 take a moment to ... 是說話者給出的明確行動建議。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "surrender / impulse",
+      "sentence": "It is no accident that candy bars and mini gadgets line the checkout lane; stores know your willpower is weakest right after a long, tiring shopping trip.",
+      "sentenceZh": "巧克力棒和小玩意排滿結帳走道絕非巧合；店家知道在漫長又疲憊的採買之後，你的意志力正處於最薄弱的時刻。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m06.mp3",
+      "prompt": "根據說話者的說法，店家在結帳區擺放小商品的用意為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "趁顧客逛累、自制力下降時，誘發臨時起意的衝動消費"
+        },
+        {
+          "key": "B",
+          "text": "讓排隊等待結帳的顧客有東西可看，減少久候帶來的不耐煩"
+        },
+        {
+          "key": "C",
+          "text": "提醒消費者補齊原本寫在購物清單上卻忘記拿取的日常用品"
+        },
+        {
+          "key": "D",
+          "text": "協助行動不便的顧客不必走進深處貨架就能買到基本零食"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "It is no accident 強調這是刻意設計，willpower is weakest 點出利用決策疲勞促成衝動購買。",
+      "phraseNote": "It is no accident that（⋯⋯絕非巧合）；checkout lane（結帳通道）。",
+      "tip": "抓到關鍵詞 willpower is weakest，就能準確判斷店家的心理策略。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "logo / tribal",
+      "sentence": "When two cotton shirts come from the exact same factory, paying triple just for a tiny stitched logo says more about social signaling than about comfort.",
+      "sentenceZh": "當兩件純棉襯衫來自完全相同的工廠時，只為了一個小小繡線標誌而多付三倍價錢，反映的與其說是舒適度，不如說是身分象徵。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m07.mp3",
+      "prompt": "說話者對高價品牌標誌的態度是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "品牌標誌代表更嚴格的品管流程，因此多付三倍價格相當合理"
+        },
+        {
+          "key": "B",
+          "text": "同工廠生產的衣物在布料厚度上仍有明顯落差，不能單看外觀"
+        },
+        {
+          "key": "C",
+          "text": "消費者購買純棉襯衫時，多半只關心洗滌後是否容易起毛球"
+        },
+        {
+          "key": "D",
+          "text": "為相同品質的商品多付高價，主要是為了外在認同而非實際穿著感受"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "says more about social signaling than about comfort 委婉批評了為標誌買單的從眾與炫耀心理。",
+      "phraseNote": "paying triple（付三倍價錢）；social signaling（社會身分訊號）。",
+      "tip": "留意 says more about X than about Y 的比較結構，重點在 X。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "second thoughts / pause",
+      "sentence": "Simply pausing for five seconds to ask whether you would still want the item next month can cool down the brain's reward circuit remarkably fast.",
+      "sentenceZh": "只要暫停五秒鐘，問自己下個月是否還會想要這件商品，就能讓大腦的獎賞迴路以驚人的速度冷靜下來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m08.mp3",
+      "prompt": "說話者認為「結帳前暫停五秒」有什麼效果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能讓消費者有足夠時間比較不同信用卡的現金回饋比例"
+        },
+        {
+          "key": "B",
+          "text": "有助於快速降溫一時的購買衝動，回歸較理性的判斷"
+        },
+        {
+          "key": "C",
+          "text": "會讓大腦完全失去購物樂趣，從此再也不想逛任何商店"
+        },
+        {
+          "key": "D",
+          "text": "主要適用於購買家電等高價商品，對日常小額消費幫助不大"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "cool down the brain's reward circuit remarkably fast 清楚點出短暫停頓就能有效抑制衝動。",
+      "phraseNote": "cool down（冷靜下來）；remarkably fast（出奇地快）。",
+      "tip": "Simply pausing 引出低門檻的方法，後面緊接的就是它帶來的正面效果。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "rare / urge",
+      "sentence": "Marking a mass-produced mug as a limited seasonal edition creates artificial scarcity, pushing buyers to act fast before they even check if they need another cup.",
+      "sentenceZh": "把大量生產的馬克杯標榜成季節限定版，會製造出人為稀缺感，催促買家連自己需不需要新杯子都還沒確認就急著下單。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m09.mp3",
+      "prompt": "說話者揭露了「季節限定」行銷手法的什麼機制？",
+      "options": [
+        {
+          "key": "A",
+          "text": "限定商品因產量極少且手工製作，確實具有長期的增值潛力"
+        },
+        {
+          "key": "B",
+          "text": "消費者通常會在確認家中空間足夠後，才決定是否收藏限定杯款"
+        },
+        {
+          "key": "C",
+          "text": "刻意營造稀缺氛圍以製造緊迫感，讓買家來不及理性思考需求"
+        },
+        {
+          "key": "D",
+          "text": "這類促銷活動主要目的是出清過季庫存，並以低於成本的價格回饋"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "artificial scarcity（人為稀缺）與 before they even check if they need 點出商家刻意製造急迫感。",
+      "phraseNote": "mass-produced（大量生產的）；artificial scarcity（人為稀缺）。",
+      "tip": "聽到 artificial（人為的）就代表說話者對該行銷話術持保留或揭露態度。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "make ends meet / routine",
+      "sentence": "She didn't need a dramatic raise to finally make ends meet; trimming three unplanned convenience-store stops a week quietly freed up thousands of dollars a year.",
+      "sentenceZh": "她並不需要大幅加薪才終於達到收支平衡；每週減少三次計畫外的超商消費，就悄悄為她一年省下好幾千元。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m10.mp3",
+      "prompt": "這段話最想強調什麼理財觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "戒除頻繁的小額衝動消費，長期累積下來也能顯著改善財務狀況"
+        },
+        {
+          "key": "B",
+          "text": "若想在物價上漲的環境下維持收支平衡，爭取加薪仍是唯一途徑"
+        },
+        {
+          "key": "C",
+          "text": "便利商店的商品品質普遍不如大型量販店，應該完全停止前往消費"
+        },
+        {
+          "key": "D",
+          "text": "只要每週記帳一次，就能在完全不改變消費習慣的情況下存到錢"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "didn't need a dramatic raise 與 trimming three unplanned stops 對比，強調日常小額節流的力量。",
+      "phraseNote": "make ends meet（收支相抵）；free up（騰出資金或時間）。",
+      "tip": "分號前後呈現「不需要大動作，小習慣就有效」的因果邏輯。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "pass on to / offer",
+      "sentence": "Whenever an online store advertises free shipping on every order, remember that delivery costs rarely vanish—they are usually baked into the item price and passed on to you.",
+      "sentenceZh": "每當網店宣傳全館免運時，要記得運費很少會憑空消失——它通常早已算進商品標價裡，再轉嫁到你身上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m11.mp3",
+      "prompt": "說話者對「全館免運」的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "網購平台為了搶佔市佔率，大多願意長期自行吸收全部物流成本"
+        },
+        {
+          "key": "B",
+          "text": "免運優惠能確保商品售價低於實體店面，是最划算的網購時機"
+        },
+        {
+          "key": "C",
+          "text": "只要湊滿免運門檻，就代表這筆訂單完全沒有任何隱藏費用"
+        },
+        {
+          "key": "D",
+          "text": "運費往往已隱含在商品定價之中，實際上仍是由消費者負擔"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "rarely vanish 與 baked into the item price and passed on to you 直接揭露免運背後的定價現實。",
+      "phraseNote": "baked into（已算入、內含於）；pass on to（轉嫁給）。",
+      "tip": "破折號後的解釋句直接回答了運費真正的去向。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "acquisition / agony",
+      "sentence": "Psychologists note that the excitement of a new acquisition peaks right before you open the parcel, whereas the agony of an empty wallet lingers all month.",
+      "sentenceZh": "心理學家指出，獲得新物品的興奮感在拆開包裹前就達到頂峰，而荷包空空的煎熬卻會持續整個月份。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m12.mp3",
+      "prompt": "說話者引用心理學家的觀點想說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "網購時選擇快速到貨服務，能讓購物帶來的快樂延長好幾週"
+        },
+        {
+          "key": "B",
+          "text": "衝動購物的短暫快感轉瞬即逝，事後的財務壓力卻更為持久"
+        },
+        {
+          "key": "C",
+          "text": "拆包裹的期待感對心理健康有益，因此偶爾透支消費無傷大雅"
+        },
+        {
+          "key": "D",
+          "text": "消費者通常會在月底收到帳單時，才發現自己買錯了商品尺寸"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "peaks right before you open（極短暫）與 lingers all month（持續整月）形成鮮明對照。",
+      "phraseNote": "peak（達到頂峰）；whereas（然而、反之）；linger（揮之不去）。",
+      "tip": "聽到 whereas 要立刻抓取前後兩端「短暫快感 vs. 持久負擔」的對比。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "contrary to / quality",
+      "sentence": "Contrary to what flashy commercials suggest, independent lab tests repeatedly find that mid-priced appliances perform just as reliably as luxury models.",
+      "sentenceZh": "與花俏廣告所暗示的相反，獨立實驗室測試一再發現，中價位家電的耐用表現其實與奢華款一樣可靠。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m13.mp3",
+      "prompt": "獨立實驗室的測試結果支持哪一項結論？",
+      "options": [
+        {
+          "key": "A",
+          "text": "奢華款家電的維修零件較容易取得，因此長期使用更省心"
+        },
+        {
+          "key": "B",
+          "text": "低價家電的故障率普遍偏高，消費者應一律選購最高價機型"
+        },
+        {
+          "key": "C",
+          "text": "不必迷信高價奢華品牌，中價位產品往往已具備同等可靠品質"
+        },
+        {
+          "key": "D",
+          "text": "電視廣告提供的規格數據比實驗室報告更貼近一般家庭的使用情境"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Contrary to ... 與 just as reliably as luxury models 明確肯定中價位產品的性價比。",
+      "phraseNote": "independent lab tests（獨立實驗室測試）；just as reliably as（一樣可靠）。",
+      "tip": "句首 Contrary to 提示本句要反駁廣告說法，重點在獨立測試的發現。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "in the long run / quality",
+      "sentence": "Buying the cheapest pair of running shoes might ease your wallet today, but replacing worn-out soles every four months costs far more in the long run.",
+      "sentenceZh": "買最便宜的跑鞋也許今天能讓荷包輕鬆一點，但每四個月就得更換磨平的鞋底，從長遠來看花費反而高得多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m14.mp3",
+      "prompt": "這句話反映了哪一種消費智慧？",
+      "options": [
+        {
+          "key": "A",
+          "text": "單看眼前最低售價反而可能更花錢，應把耐用度納入長期成本考量"
+        },
+        {
+          "key": "B",
+          "text": "跑鞋屬於高消耗品，無論價格高低都應該每四個月定期汰換一次"
+        },
+        {
+          "key": "C",
+          "text": "預算有限的學生在挑選運動用品時，應優先考慮最便宜的入門款"
+        },
+        {
+          "key": "D",
+          "text": "只要學會自行修補鞋底，就能讓平價跑鞋穿得跟昂貴品牌一樣久"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "ease your wallet today 與 costs far more in the long run 對比，主張著眼於長期總成本。",
+      "phraseNote": "worn-out soles（磨平的鞋底）；in the long run（從長遠來看）。",
+      "tip": "but 後方的 in the long run 是說話者真正推崇的評估標準。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "conform / urge",
+      "sentence": "When every classmate shows up with the same trendy water bottle, resisting the urge to buy one can feel surprisingly tough, even if your old bottle works fine.",
+      "sentenceZh": "當每位同學都帶著同一款流行水壺出現時，即使你的舊水壺還很好用，要抗拒跟風買一個的衝動卻出乎意料地困難。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m15.mp3",
+      "prompt": "說話者在這句話中承認了什麼心理現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "流行水壺的保溫功能確實遠勝舊款，才會吸引全班同學一起更換"
+        },
+        {
+          "key": "B",
+          "text": "多數學生只在舊物品損壞無法使用時，才會考慮購買新款替代品"
+        },
+        {
+          "key": "C",
+          "text": "同儕討論能幫助大家挑出最耐用的商品，減少踩雷的消費風險"
+        },
+        {
+          "key": "D",
+          "text": "即使原本物品仍堪用，同儕從眾壓力仍會讓人很難抗拒購買衝動"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "resisting the urge ... can feel surprisingly tough, even if your old bottle works fine 坦承同儕壓力的強大影響。",
+      "phraseNote": "resist the urge（抗拒衝動）；even if（即使）。",
+      "tip": "留意 even if 引導的條件，凸顯購買動機其實來自跟風而非實際需求。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "stick to a budget / transfer",
+      "sentence": "Instead of waiting to save whatever happens to be left at the end of the month, transfer a fixed amount to savings the very day your allowance arrives.",
+      "sentenceZh": "與其等到月底再把碰巧剩下的錢存起來，不如在拿到零用錢的當天就先轉一筆固定金額到儲蓄帳戶。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m16.mp3",
+      "prompt": "說話者推薦哪一種存錢策略？",
+      "options": [
+        {
+          "key": "A",
+          "text": "月底結算完所有娛樂開銷後，再把剩餘零錢全部投入存錢筒"
+        },
+        {
+          "key": "B",
+          "text": "一領到錢就優先撥出固定比例儲蓄，避免不知不覺全數花光"
+        },
+        {
+          "key": "C",
+          "text": "將零用錢全數交由家人代管，需要買東西時再逐筆申請提領"
+        },
+        {
+          "key": "D",
+          "text": "盡量減少領取現金的次數，改用分期付款來分散每月的支出壓力"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Instead of waiting ... transfer a fixed amount the very day 明確主張「先存再花」的儲蓄紀律。",
+      "phraseNote": "whatever happens to be left（碰巧剩下的錢）；the very day（就在當天）。",
+      "tip": "Instead of A, do B 是標準建議句型，答案一定落在後半句的 B。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "fall for / spot",
+      "sentence": "Once you learn to check the price per hundred grams on the shelf label, you will rarely fall for oversized boxes that are mostly filled with air.",
+      "sentenceZh": "一旦你學會核對貨架標籤上的每百公克單價，就很少會再被那些裡面多半裝著空氣的超大包裝給騙了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m17.mp3",
+      "prompt": "說話者建議用什麼方法避免落入包裝陷阱？",
+      "options": [
+        {
+          "key": "A",
+          "text": "優先挑選外盒體積最大的家庭號包裝，通常整體分量最充足"
+        },
+        {
+          "key": "B",
+          "text": "購買前先搖晃商品確認內容物重量，而不必浪費時間看標籤"
+        },
+        {
+          "key": "C",
+          "text": "比較貨架上標示的單位重量價格，不被誇大的外盒體積誤導"
+        },
+        {
+          "key": "D",
+          "text": "只購買透明包裝的食品，因為不透明紙盒全都有偷工減料之嫌"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "check the price per hundred grams 直接點出「看單位價格」是識破過度包裝的關鍵工具。",
+      "phraseNote": "price per hundred grams（每百公克單價）；fall for（上當受騙）。",
+      "tip": "抓到 Once you learn to ... 的具體方法，就能快速排除錯誤選項。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "turn to / routine",
+      "sentence": "I used to treat late-night online shopping as my default way to unwind after exams, until I realized I was buying stress relief rather than things I truly needed.",
+      "sentenceZh": "我以前常把深夜網購當成考後放鬆的預設方式，直到我意識到自己買的其實是紓壓，而不是真正需要的東西。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m18.mp3",
+      "prompt": "說話者對過去深夜網購的習慣有什麼反思？",
+      "options": [
+        {
+          "key": "A",
+          "text": "察覺自己是在用購物逃避壓力，而非出於對商品的真實需求"
+        },
+        {
+          "key": "B",
+          "text": "認為考後適度網購是最有效率的紓壓管道，應該繼續維持習慣"
+        },
+        {
+          "key": "C",
+          "text": "發現深夜時段的網購折扣最多，因此才常在半夜下單買必需品"
+        },
+        {
+          "key": "D",
+          "text": "後悔當初沒有把網購時間改到白天，導致睡眠不足影響隔天上課"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "until I realized I was buying stress relief rather than things I truly needed 是清楚的自我覺察與反思。",
+      "phraseNote": "default way to unwind（預設的放鬆方式）；rather than（而不是）。",
+      "tip": "I used to ... until I realized ... 代表說話者已修正過去的想法，重點在 realized 後方。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "grab the headlines / part and parcel",
+      "sentence": "While dramatic scandals over fake discounts grab the headlines, subtle shelf layouts and soothing music quietly shape far more of our daily spending.",
+      "sentenceZh": "雖然關於假折扣的誇張醜聞總能登上頭條，但細微的貨架動線與舒緩音樂其實悄悄左右了我們更多的日常消費。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/m19.mp3",
+      "prompt": "說話者想透過對比凸顯什麼事實？",
+      "options": [
+        {
+          "key": "A",
+          "text": "媒體過度報導假折扣事件，導致消費者對所有實體商店失去信任"
+        },
+        {
+          "key": "B",
+          "text": "只有大型百貨公司才會運用背景音樂與動線設計來吸引顧客停留"
+        },
+        {
+          "key": "C",
+          "text": "相較於貨架擺設，虛假標價對民眾每月荷包造成的損失嚴重得多"
+        },
+        {
+          "key": "D",
+          "text": "比起轟動的消費醜聞，不起眼的賣場環境設計對日常消費影響更深遠"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "While A grabs the headlines, B quietly shapes far more 強調「不易察覺的環境設計」影響力更大。",
+      "phraseNote": "grab the headlines（登上頭條）；soothing music（舒緩的音樂）。",
+      "tip": "While 帶出讓步背景，主句才是說話者真正想突顯的重點。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "give in to / relief",
+      "sentence": "Walking out of a weekend market without giving in to a single flashy deal might feel dull for a minute, yet checking your intact bank balance brings lasting relief.",
+      "sentenceZh": "在週末市集裡沒有屈服於任何一筆花俏特賣就走出來，也許會有一分鐘覺得平淡，但看著完好無缺的存款餘額卻能帶來長久的寬慰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/m20.mp3",
+      "prompt": "說話者對克制消費後的感受有何描述？",
+      "options": [
+        {
+          "key": "A",
+          "text": "克制不買特價品會讓人整個週末都感到遺憾，反而不如買點小東西"
+        },
+        {
+          "key": "B",
+          "text": "當下或許略顯平淡，但守住存款後換來的安心感更持久踏實"
+        },
+        {
+          "key": "C",
+          "text": "週末市集的商品大多品質不佳，因此本來就不值得花時間逛街"
+        },
+        {
+          "key": "D",
+          "text": "只有在存款快見底時，人們才能體會克制消費所帶來的成就感"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "feel dull for a minute 與 brings lasting relief 形成時間與情緒上的對比，肯定理性克制的回報。",
+      "phraseNote": "give in to（屈服於）；intact bank balance（完好無損的銀行餘額）。",
+      "tip": "留意 for a minute（短暫）對比 lasting（長久），答案即指向持久的安心感。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Are you really going to buy that limited-edition ceramic mug right now?",
+      "stemZh": "你真的現在就要買那個限量版陶瓷馬克杯嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I already washed the dishes after dinner.",
+          "zh": "對啊，我晚餐後已經把碗盤洗好了。",
+          "audio": "sail-listening/audio/G2-L29/r01_a.mp3",
+          "trap": "文意離題：只聯想到餐具清洗，未回應購買決定。"
+        },
+        {
+          "key": "B",
+          "text": "Let me wait five seconds—I already have four mugs at home.",
+          "zh": "讓我先停五秒——我家裡已經有四個馬克杯了。",
+          "audio": "sail-listening/audio/G2-L29/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the museum exhibit closes at five o'clock.",
+          "zh": "不，博物館展覽五點就關門了。",
+          "audio": "sail-listening/audio/G2-L29/r01_c.mp3",
+          "trap": "答非所問：把 limited-edition 誤聯想到展覽時間。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my notes before the quiz.",
+          "zh": "沒問題，小考前你可以借我的筆記。",
+          "audio": "sail-listening/audio/G2-L29/r01_d.mp3",
+          "trap": "情境錯置：與是否購買馬克杯完全無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "buy that limited-edition mug right now ↔ Let me wait five seconds—I already have four mugs",
+      "explanation": "問句詢問對方是否真的要立刻買下限量馬克杯，(B) 決定先暫停五秒並意識到家裡已經有四個杯子，自然呼應理性消費。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why do you always check the bottom shelf instead of grabbing the box at eye level?",
+      "stemZh": "你為什麼總是看最底層的貨架，而不直接拿視線齊平那盒？",
+      "stemAudio": "sail-listening/audio/G2-L29/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because my glasses are still on my desk at home.",
+          "zh": "因為我的眼鏡還留在家裡的書桌上。",
+          "audio": "sail-listening/audio/G2-L29/r02_a.mp3",
+          "trap": "字面聯想陷阱：把 eye level 誤聯想到視力與眼鏡。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the bookstore opens at ten on Sundays.",
+          "zh": "對，這家書店週日早上十點開門。",
+          "audio": "sail-listening/audio/G2-L29/r02_b.mp3",
+          "trap": "答非所問：對 Why 問句用 Yes 回答且主題錯誤。"
+        },
+        {
+          "key": "C",
+          "text": "I usually take the elevator to the top floor.",
+          "zh": "我通常搭電梯到頂樓。",
+          "audio": "sail-listening/audio/G2-L29/r02_c.mp3",
+          "trap": "同音/字面聯想：把 bottom shelf 聯想到樓層電梯。"
+        },
+        {
+          "key": "D",
+          "text": "Store brands down there usually offer much better value for money.",
+          "zh": "放在下面那些自有品牌通常性價比高得多。",
+          "audio": "sail-listening/audio/G2-L29/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "check the bottom shelf instead of eye level ↔ Store brands down there offer better value for money",
+      "explanation": "問句詢問為何總看底層貨架，(D) 說明底層的自有品牌性價比更高，精準回應原因。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Did you end up buying those sneakers during last night's flash sale?",
+      "stemZh": "你昨晚限時特賣時最後有買那雙球鞋嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I slept on it and realized I didn't really need another pair.",
+          "zh": "沒買，我想了一晚，發現自己其實不需要再買一雙。",
+          "audio": "sail-listening/audio/G2-L29/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the camera flash was too bright in the gym.",
+          "zh": "對，體育館裡的相機閃光燈太亮了。",
+          "audio": "sail-listening/audio/G2-L29/r03_b.mp3",
+          "trap": "同字陷阱：把 flash sale 的 flash 誤解為相機閃光燈。"
+        },
+        {
+          "key": "C",
+          "text": "I ran three laps around the track this morning.",
+          "zh": "我今天早上在操場跑了三圈。",
+          "audio": "sail-listening/audio/G2-L29/r03_c.mp3",
+          "trap": "聯想離題：聽到 sneakers 就離題聊跑步。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the shoe store is across from the bank.",
+          "zh": "當然，鞋店就在銀行對面。",
+          "audio": "sail-listening/audio/G2-L29/r03_d.mp3",
+          "trap": "答非所問：對方問是否下單，不是問鞋店位置。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "end up buying during flash sale ↔ No, slept on it and didn't really need another pair",
+      "explanation": "問句詢問限時特賣最後有沒有買球鞋，(A) 回答沒有並說明冷靜一晚後的理性判斷，最自然貼切。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How did you manage to stick to your monthly budget this semester?",
+      "stemZh": "你這學期是怎麼做到嚴格遵守每月預算的？",
+      "stemAudio": "sail-listening/audio/G2-L29/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I glued the poster neatly onto the classroom wall.",
+          "zh": "我把海報整齊地貼在教室牆上了。",
+          "audio": "sail-listening/audio/G2-L29/r04_a.mp3",
+          "trap": "同字陷阱：把 stick to（遵守）誤解成黏貼。"
+        },
+        {
+          "key": "B",
+          "text": "The semester ends right before Lunar New Year.",
+          "zh": "這學期剛好在農曆年前結束。",
+          "audio": "sail-listening/audio/G2-L29/r04_b.mp3",
+          "trap": "答非所問：只抓到 semester，未回答如何守住預算。"
+        },
+        {
+          "key": "C",
+          "text": "I transfer my savings first and use cash for weekend outings.",
+          "zh": "我會先轉出儲蓄，週末出遊則只用現金。",
+          "audio": "sail-listening/audio/G2-L29/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't read the club budget report yet.",
+          "zh": "還沒，我還沒看過社團的預算報告。",
+          "audio": "sail-listening/audio/G2-L29/r04_d.mp3",
+          "trap": "對象錯置：把個人每月預算誤聽成社團報告。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "manage to stick to monthly budget ↔ transfer savings first and use cash for weekend outings",
+      "explanation": "問句詢問如何守住每月預算，(C) 分享先存錢、出遊付現的具體做法，完全切合 How 問句。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Do you think these five-star anonymous reviews are actually trustworthy?",
+      "stemZh": "你覺得這些匿名的五星評論真的可信嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I have to review chapter four before Friday's test.",
+          "zh": "對，星期五考試前我得複習第四章。",
+          "audio": "sail-listening/audio/G2-L29/r05_a.mp3",
+          "trap": "一字多義陷阱：把 review（商品評論）誤解成複習功課。"
+        },
+        {
+          "key": "B",
+          "text": "I'd check the three-star comments first—they usually mention real flaws.",
+          "zh": "我會先看三星評論——裡面通常會提到真正的缺點。",
+          "audio": "sail-listening/audio/G2-L29/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The hotel has five stars and a huge swimming pool.",
+          "zh": "那家飯店有五星級還有超大游泳池。",
+          "audio": "sail-listening/audio/G2-L29/r05_c.mp3",
+          "trap": "聯想離題：看到 five-star 就聯想到飯店星等。"
+        },
+        {
+          "key": "D",
+          "text": "No, I forgot to write my name on the worksheet.",
+          "zh": "沒有，我忘了在學習單上寫名字。",
+          "audio": "sail-listening/audio/G2-L29/r05_d.mp3",
+          "trap": "字面聯想：由 anonymous 誤聯想到忘記寫名字。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "anonymous reviews trustworthy ↔ check three-star comments for real flaws",
+      "explanation": "問句詢問匿名五星評論是否可信，(B) 建議先看三星評論找真實缺點，直接給出精明消費者的回應。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why is this plain white T-shirt three times more expensive than the one next to it?",
+      "stemZh": "為什麼這件素白T恤比旁邊那件貴三倍？",
+      "stemAudio": "sail-listening/audio/G2-L29/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the laundry room is closed for repairs today.",
+          "zh": "因為洗衣間今天維修不開放。",
+          "audio": "sail-listening/audio/G2-L29/r06_a.mp3",
+          "trap": "聯想離題：由 T-shirt 聯想到洗衣服，未解釋價差。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, white shirts look great with dark jeans.",
+          "zh": "對啊，白襯衫配深色牛仔褲很好看。",
+          "audio": "sail-listening/audio/G2-L29/r06_b.mp3",
+          "trap": "答非所問：對 Why 問句答 Yes 且偏離價格主題。"
+        },
+        {
+          "key": "C",
+          "text": "I bought three tickets for Saturday's concert.",
+          "zh": "我買了三張週六演唱會的門票。",
+          "audio": "sail-listening/audio/G2-L29/r06_c.mp3",
+          "trap": "數字干擾：只抓到 three times 的數字聯想。"
+        },
+        {
+          "key": "D",
+          "text": "Honestly, you're mostly paying for that tiny designer logo on the pocket.",
+          "zh": "老實說，你多付的錢大半都是在買口袋上那個小小的設計師標誌。",
+          "audio": "sail-listening/audio/G2-L29/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "three times more expensive ↔ mostly paying for that tiny designer logo",
+      "explanation": "問句詢問同款素白T恤為何貴三倍，(D) 一針見血點出價差來自品牌標誌，回應自然到位。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Isn't this fifty-percent-off winter coat an incredible bargain?",
+      "stemZh": "這件打五折的冬季外套難道不是超划算的好貨嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only if you'll actually wear it—otherwise it's still wasted money.",
+          "zh": "前提是你真的會穿它——否則一樣是浪費錢。",
+          "audio": "sail-listening/audio/G2-L29/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I wore a raincoat when it poured yesterday.",
+          "zh": "對啊，昨天下大雨時我穿了雨衣。",
+          "audio": "sail-listening/audio/G2-L29/r07_b.mp3",
+          "trap": "聯想離題：由 coat 偏題到昨天穿雨衣。"
+        },
+        {
+          "key": "C",
+          "text": "The weather forecast says it will stay warm all week.",
+          "zh": "氣象預報說這整週都會很暖和。",
+          "audio": "sail-listening/audio/G2-L29/r07_c.mp3",
+          "trap": "未直接回應：雖提天氣但未回應是否划算的詢問。"
+        },
+        {
+          "key": "D",
+          "text": "I usually bargain with the coach for extra practice time.",
+          "zh": "我通常會跟教練商量多練一點時間。",
+          "audio": "sail-listening/audio/G2-L29/r07_d.mp3",
+          "trap": "同字陷阱：把名詞 bargain（划算好貨）誤聯想到動詞商量。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "fifty-percent-off coat an incredible bargain ↔ Only if you'll actually wear it",
+      "explanation": "問句以反問語氣稱讚五折外套很划算，(A) 理性提醒「真的會穿才算省錢」，切中單元核心。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Don't you feel tempted by all those snacks lined up along the checkout aisle?",
+      "stemZh": "看到結帳走道排滿那些零食，你不會覺得很誘人嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I prefer a window seat rather than an aisle seat on planes.",
+          "zh": "搭飛機時我比較喜歡靠窗位而不是走道位。",
+          "audio": "sail-listening/audio/G2-L29/r08_a.mp3",
+          "trap": "同字陷阱：把商店走道 aisle 誤聯想到飛機走道位。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we checked out of the hotel before eleven.",
+          "zh": "對，我們十一點前就退房了。",
+          "audio": "sail-listening/audio/G2-L29/r08_b.mp3",
+          "trap": "同字陷阱：把 checkout（結帳）誤解成飯店退房。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—that's why I keep my shopping list right in my hand.",
+          "zh": "當然會——所以我才把購物清單一直握在手裡。",
+          "audio": "sail-listening/audio/G2-L29/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The bakery down the street sells fresh bread at noon.",
+          "zh": "街角那家麵包店中午會賣剛出爐的麵包。",
+          "audio": "sail-listening/audio/G2-L29/r08_d.mp3",
+          "trap": "文意離題：只聊麵包店，未回應是否受結帳區零食誘惑。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "tempted by snacks at checkout aisle ↔ Definitely—that's why I keep my shopping list in hand",
+      "explanation": "問句詢問是否會被結帳區零食誘惑，(C) 坦承會並分享隨手拿清單克制的方法，語氣自然。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "This website promises free shipping—should we order everything from there?",
+      "stemZh": "這個網站標榜免運費——我們乾脆全部都在那裡訂嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the cargo ship arrived at the harbor this morning.",
+          "zh": "對，貨輪今天早上已經抵達港口了。",
+          "audio": "sail-listening/audio/G2-L29/r09_a.mp3",
+          "trap": "字面陷阱：把 shipping（運費/配送）誤解成船隻進港。"
+        },
+        {
+          "key": "B",
+          "text": "Let's compare the item prices first; shipping costs are often hidden inside.",
+          "zh": "先比較一下商品單價吧；運費常常都藏在售價裡了。",
+          "audio": "sail-listening/audio/G2-L29/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I promised to help my sister with her math homework.",
+          "zh": "不行，我答應要幫我妹妹看數學作業。",
+          "audio": "sail-listening/audio/G2-L29/r09_c.mp3",
+          "trap": "同字干擾：抓到 promises 而完全離題。"
+        },
+        {
+          "key": "D",
+          "text": "We ordered two bowls of beef noodles for lunch.",
+          "zh": "我們午餐點了兩碗牛肉麵。",
+          "audio": "sail-listening/audio/G2-L29/r09_d.mp3",
+          "trap": "一字多義陷阱：把網購下單 order 誤聯想到餐廳點餐。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "promises free shipping ↔ compare item prices first; shipping costs often hidden inside",
+      "explanation": "對方因免運而想全部在該站下單，(B) 提醒先比價，因為運費常已轉嫁在商品定價內，回應精準。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why are you staring at those two cereal boxes with your calculator open?",
+      "stemZh": "你怎麼開著計算機盯著那兩盒麥片看？",
+      "stemAudio": "sail-listening/audio/G2-L29/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because math class starts in ten minutes.",
+          "zh": "因為數學課十分鐘後就要開始了。",
+          "audio": "sail-listening/audio/G2-L29/r10_a.mp3",
+          "trap": "聯想離題：看到 calculator 就誤以為要上數學課。"
+        },
+        {
+          "key": "B",
+          "text": "I usually eat toast and eggs for breakfast.",
+          "zh": "我早餐通常吃吐司配蛋。",
+          "audio": "sail-listening/audio/G2-L29/r10_b.mp3",
+          "trap": "答非所問：未解釋為何用計算機看麥片盒。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can borrow my calculator after the exam.",
+          "zh": "沒問題，考完試你可以借我的計算機。",
+          "audio": "sail-listening/audio/G2-L29/r10_c.mp3",
+          "trap": "情境錯置：對方在問原因，不是要借計算機。"
+        },
+        {
+          "key": "D",
+          "text": "I'm checking the price per hundred grams—the bigger box isn't always cheaper.",
+          "zh": "我在算每百公克的單價——大盒的不一定比較便宜。",
+          "audio": "sail-listening/audio/G2-L29/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "staring at cereal boxes with calculator ↔ checking price per hundred grams",
+      "explanation": "問句詢問為何拿計算機盯著麥片盒，(D) 說明在換算單位價格，自然且符合精明購物情境。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "I thought you were saving up for a new tablet—why did another parcel arrive today?",
+      "stemZh": "我以為你在存錢買新平板——今天怎麼又有包裹寄來？",
+      "stemAudio": "sail-listening/audio/G2-L29/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I gave in to a midnight discount, and now I'm already having second thoughts.",
+          "zh": "我昨晚抵擋不住午夜特賣，現在已經開始後悔重想了。",
+          "audio": "sail-listening/audio/G2-L29/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the post office is closed on national holidays.",
+          "zh": "對，郵局在國定假日沒有營業。",
+          "audio": "sail-listening/audio/G2-L29/r11_b.mp3",
+          "trap": "答非所問：未解釋為何又收到網購包裹。"
+        },
+        {
+          "key": "C",
+          "text": "My new tablet comes with a blue protective case.",
+          "zh": "我的新平板附了一個藍色的保護殼。",
+          "audio": "sail-listening/audio/G2-L29/r11_c.mp3",
+          "trap": "邏輯矛盾：對方明明在問為何還在存錢卻又買別的東西。"
+        },
+        {
+          "key": "D",
+          "text": "The teacher handed out two worksheets in history class.",
+          "zh": "歷史課老師發了兩張學習單。",
+          "audio": "sail-listening/audio/G2-L29/r11_d.mp3",
+          "trap": "完全離題：與網購包裹無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "saving for a tablet, why another parcel ↔ gave in to a midnight discount, having second thoughts",
+      "explanation": "對方疑惑為何存錢期間又收到包裹，(A) 坦承一時衝動抵擋不住特賣並已開始猶豫，語意連貫。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Do you think paying by cash really helps control impulse spending?",
+      "stemZh": "你覺得付現金真的有助於控制衝動消費嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the ATM next to the station is out of service.",
+          "zh": "不行，車站旁的提款機故障了。",
+          "audio": "sail-listening/audio/G2-L29/r12_a.mp3",
+          "trap": "文意離題：只講提款機故障，未回答現金是否有助克制。"
+        },
+        {
+          "key": "B",
+          "text": "I controlled the remote while we watched the movie.",
+          "zh": "看電影時遙控器是由我拿著的。",
+          "audio": "sail-listening/audio/G2-L29/r12_b.mp3",
+          "trap": "同字陷阱：把 control（控制消費）誤聯想到遙控器。"
+        },
+        {
+          "key": "C",
+          "text": "For me, yes—handing over actual bills makes every purchase feel much more real.",
+          "zh": "對我來說真的有用——親手遞出鈔票會讓每筆消費更有真實感。",
+          "audio": "sail-listening/audio/G2-L29/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I cashed my birthday check at the bank yesterday.",
+          "zh": "對，我昨天在銀行把生日支票換成現金了。",
+          "audio": "sail-listening/audio/G2-L29/r12_d.mp3",
+          "trap": "答非所問：只回應到 cash 的動詞用法。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "paying by cash helps control impulse spending ↔ handing over actual bills makes purchase feel more real",
+      "explanation": "問句詢問付現金是否真能抑制衝動消費，(C) 給予肯定並說明實體鈔票帶來的心理感受，最切題。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why did you walk out of the sneaker shop empty-handed after trying on five pairs?",
+      "stemZh": "你試穿了五雙鞋，怎麼最後空手走出鞋店？",
+      "stemAudio": "sail-listening/audio/G2-L29/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because I forgot to wash my hands before lunch.",
+          "zh": "因為我午餐前忘了洗手。",
+          "audio": "sail-listening/audio/G2-L29/r13_a.mp3",
+          "trap": "字面陷阱：把 empty-handed 誤聯想到洗手。"
+        },
+        {
+          "key": "B",
+          "text": "None of them felt sturdy enough to justify the steep price tag.",
+          "zh": "沒有一雙覺得夠耐穿，實在配不上那麼高的標價。",
+          "audio": "sail-listening/audio/G2-L29/r13_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the shop assistant was very polite to us.",
+          "zh": "對，店員對我們非常有禮貌。",
+          "audio": "sail-listening/audio/G2-L29/r13_c.mp3",
+          "trap": "答非所問：對 Why 問句答 Yes 且未說明不買的原因。"
+        },
+        {
+          "key": "D",
+          "text": "I walked twenty minutes to get to the train station.",
+          "zh": "我走了二十分鐘才到火車站。",
+          "audio": "sail-listening/audio/G2-L29/r13_d.mp3",
+          "trap": "同字聯想：只抓到 walk 就離題聊走路去車站。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "walk out empty-handed ↔ None felt sturdy enough to justify the steep price",
+      "explanation": "問句詢問試穿五雙卻空手離開的原因，(B) 表示品質不足以支撐高價，精準回應。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Everyone in our class is buying that trendy tumbler—should I get one too?",
+      "stemZh": "我們班每個人都在買那個流行保溫杯——我是不是也該買一個？",
+      "stemAudio": "sail-listening/audio/G2-L29/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the gym class was moved indoors because of rain.",
+          "zh": "對，體育課因為下雨改到室內上了。",
+          "audio": "sail-listening/audio/G2-L29/r14_a.mp3",
+          "trap": "同字干擾：只抓到 class 而答非所問。"
+        },
+        {
+          "key": "B",
+          "text": "The water fountain on the third floor has cold water.",
+          "zh": "三樓的飲水機有冰水可以裝。",
+          "audio": "sail-listening/audio/G2-L29/r14_b.mp3",
+          "trap": "聯想離題：由水杯偏題到飲水機。"
+        },
+        {
+          "key": "C",
+          "text": "I bought a fresh bunch of bananas at the fruit stand.",
+          "zh": "我在水果攤買了一串新鮮香蕉。",
+          "audio": "sail-listening/audio/G2-L29/r14_c.mp3",
+          "trap": "完全離題：與是否跟風買保溫杯無關。"
+        },
+        {
+          "key": "D",
+          "text": "If your current bottle works fine, there's no need to conform just to fit in.",
+          "zh": "如果你現在的水壺還很好用，沒必要只為了合群而跟風購買。",
+          "audio": "sail-listening/audio/G2-L29/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "everyone buying trendy tumbler, should I get one ↔ no need to conform if current bottle works fine",
+      "explanation": "問句詢問是否該跟風買流行保溫杯，(D) 提醒若舊水壺仍堪用就不必盲從同儕，符合理性消費立場。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Have you noticed how supermarkets play slow, relaxing music in the afternoon?",
+      "stemZh": "你有沒有注意到超市下午常會放節奏緩慢、讓人放鬆的音樂？",
+      "stemAudio": "sail-listening/audio/G2-L29/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yeah, it's part and parcel of getting shoppers to stroll longer and buy more.",
+          "zh": "有啊，那就是讓顧客多逛久一點、多買一點的必備手法。",
+          "audio": "sail-listening/audio/G2-L29/r15_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I don't play the piano anymore.",
+          "zh": "沒有，我現在已經不彈鋼琴了。",
+          "audio": "sail-listening/audio/G2-L29/r15_b.mp3",
+          "trap": "同字陷阱：把播放音樂的 play 誤聽成演奏樂器。"
+        },
+        {
+          "key": "C",
+          "text": "The afternoon bus is usually crowded with students.",
+          "zh": "下午的公車通常擠滿了學生。",
+          "audio": "sail-listening/audio/G2-L29/r15_c.mp3",
+          "trap": "時間干擾：只抓到 afternoon 而偏離主題。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can turn down the volume in my bedroom.",
+          "zh": "沒問題，我可以把臥室的音量轉小。",
+          "audio": "sail-listening/audio/G2-L29/r15_d.mp3",
+          "trap": "情境錯置：對象是超市背景音樂，不是臥室音量。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "supermarkets play slow music ↔ part and parcel of getting shoppers to stroll longer and buy more",
+      "explanation": "問句聊到超市播放慢節奏音樂的現象，(A) 呼應並點出這是延長停留時間的零售心理手法。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Which blender would you pick—the luxury brand or this mid-priced store model?",
+      "stemZh": "你會挑哪一台果汁機——奢華大牌還是這台通路中價位款式？",
+      "stemAudio": "sail-listening/audio/G2-L29/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I prefer mango smoothies over strawberry milkshakes.",
+          "zh": "比起草莓奶昔，我比較喜歡芒果冰沙。",
+          "audio": "sail-listening/audio/G2-L29/r16_a.mp3",
+          "trap": "聯想離題：由 blender 偏題到喜歡的飲料口味。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the kitchen counter needs to be wiped clean.",
+          "zh": "對，廚房流理台需要擦乾淨。",
+          "audio": "sail-listening/audio/G2-L29/r16_b.mp3",
+          "trap": "答非所問：對選擇問句答 Yes 且完全離題。"
+        },
+        {
+          "key": "C",
+          "text": "The mid-priced one—independent reviews say it's just as durable for half the cost.",
+          "zh": "中價位那台——獨立評測說它一樣耐用，價格卻只要一半。",
+          "audio": "sail-listening/audio/G2-L29/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "We picked up my cousin at the airport last night.",
+          "zh": "我們昨晚去機場接了我表弟。",
+          "audio": "sail-listening/audio/G2-L29/r16_d.mp3",
+          "trap": "同字陷阱：把挑選 pick 誤聽成接送 pick up。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "luxury brand or mid-priced model ↔ mid-priced one—just as durable for half the cost",
+      "explanation": "問句為二選一提問，(C) 明確選擇中價位款式並以獨立評測與高性價比作佐證，回應完整。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why do you always write a shopping list before stepping into the grocery store?",
+      "stemZh": "你為什麼進超市前總要先寫購物清單？",
+      "stemAudio": "sail-listening/audio/G2-L29/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because my handwriting looks neater with a blue pen.",
+          "zh": "因為我用藍筆寫字看起來比較工整。",
+          "audio": "sail-listening/audio/G2-L29/r17_a.mp3",
+          "trap": "焦點錯誤：只談寫字美觀，未說明列清單的消費目的。"
+        },
+        {
+          "key": "B",
+          "text": "It keeps me focused so I don't toss random snacks into my basket on impulse.",
+          "zh": "這樣能讓我保持專注，不會一時衝動把一堆零食丟進籃子。",
+          "audio": "sail-listening/audio/G2-L29/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The grocery store just remodeled its entrance last week.",
+          "zh": "那家超市上週才剛重新裝修完入口。",
+          "audio": "sail-listening/audio/G2-L29/r17_c.mp3",
+          "trap": "文意離題：未回應為何要先寫清單。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I stepped on a puddle outside the subway.",
+          "zh": "對，我在捷運站外踩到水窪了。",
+          "audio": "sail-listening/audio/G2-L29/r17_d.mp3",
+          "trap": "字面陷阱：把 stepping into 誤聯想到踩到水窪。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "write a shopping list before entering ↔ keeps me focused so I don't buy snacks on impulse",
+      "explanation": "問句詢問進超市前先寫清單的原因，(B) 說明能防止一時衝動亂買零食，切中要點。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Are you still thinking about ordering those noise-canceling headphones tonight?",
+      "stemZh": "你還在考慮今晚要不要訂那副降噪耳機嗎？",
+      "stemAudio": "sail-listening/audio/G2-L29/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the library is always quiet on Tuesday mornings.",
+          "zh": "對，圖書館週二早上總是很安靜。",
+          "audio": "sail-listening/audio/G2-L29/r18_a.mp3",
+          "trap": "聯想離題：由 noise-canceling 偏題到圖書館安靜。"
+        },
+        {
+          "key": "B",
+          "text": "My phone battery ran out before I got home.",
+          "zh": "我到家前手機就沒電了。",
+          "audio": "sail-listening/audio/G2-L29/r18_b.mp3",
+          "trap": "完全離題：與是否購買耳機無關。"
+        },
+        {
+          "key": "C",
+          "text": "I ordered a hot latte with less sugar.",
+          "zh": "我點了一杯微糖熱拿鐵。",
+          "audio": "sail-listening/audio/G2-L29/r18_c.mp3",
+          "trap": "一字多義陷阱：把網購 order 誤聯想到點咖啡。"
+        },
+        {
+          "key": "D",
+          "text": "I'll wait forty-eight hours first—if I still want them then, I'll check my budget.",
+          "zh": "我先等四十八小時再說——如果到時候還想要，再看看預算。",
+          "audio": "sail-listening/audio/G2-L29/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "thinking about ordering headphones tonight ↔ wait forty-eight hours first, then check budget",
+      "explanation": "問句詢問今晚是否要訂耳機，(D) 採取冷靜期策略先等兩天再看預算，回應非常自然。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How come you stopped buying bottled tea every afternoon after school?",
+      "stemZh": "你怎麼放學後不再每天下午買瓶裝茶了？",
+      "stemAudio": "sail-listening/audio/G2-L29/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Once I added up the monthly total, I realized bringing my own saved a fortune.",
+          "zh": "等我把每個月的總花費加總後，發現自己帶茶省了一大筆錢。",
+          "audio": "sail-listening/audio/G2-L29/r19_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the convenience store ran out of umbrellas.",
+          "zh": "因為便利商店的雨傘賣完了。",
+          "audio": "sail-listening/audio/G2-L29/r19_b.mp3",
+          "trap": "文意離題：雨傘缺貨與停買瓶裝茶毫無關聯。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, green tea tastes better without ice.",
+          "zh": "對，綠茶不加冰比較好喝。",
+          "audio": "sail-listening/audio/G2-L29/r19_c.mp3",
+          "trap": "答非所問：對 How come 問句答 Yes 且未說明原因。"
+        },
+        {
+          "key": "D",
+          "text": "School usually lets out at five on Thursdays.",
+          "zh": "星期四通常五點放學。",
+          "audio": "sail-listening/audio/G2-L29/r19_d.mp3",
+          "trap": "時間干擾：只回應到 after school，未回答原因。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How come you stopped buying bottled tea ↔ added up monthly total, bringing my own saved a fortune",
+      "explanation": "問句詢問不再天天買瓶裝茶的原因，(A) 說明算出月總額後驚覺自備能省大錢，切合省錢習慣。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What did you learn from that article about the five seconds before checkout?",
+      "stemZh": "你從那篇講結帳前五秒鐘的文章裡學到了什麼？",
+      "stemAudio": "sail-listening/audio/G2-L29/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It takes five minutes to walk from here to the night market.",
+          "zh": "從這裡走到夜市大概要五分鐘。",
+          "audio": "sail-listening/audio/G2-L29/r20_a.mp3",
+          "trap": "數字干擾：把 five seconds 誤聯想到步行五分鐘。"
+        },
+        {
+          "key": "B",
+          "text": "I returned the library book two days before the due date.",
+          "zh": "我在到期前兩天就把圖書館的書還了。",
+          "audio": "sail-listening/audio/G2-L29/r20_b.mp3",
+          "trap": "文意離題：與消費心理文章無關。"
+        },
+        {
+          "key": "C",
+          "text": "Taking one brief pause to ask if I truly need an item prevents so much regret.",
+          "zh": "花一小段時間停下來問自己是否真的需要，能避免非常多後悔。",
+          "audio": "sail-listening/audio/G2-L29/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the checkout counter near the exit is open now.",
+          "zh": "對，靠近出口的結帳櫃檯現在有開。",
+          "audio": "sail-listening/audio/G2-L29/r20_d.mp3",
+          "trap": "答非所問：對 What 問句答 Yes 且偏題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What did you learn from the article ↔ brief pause to ask if I truly need it prevents regret",
+      "explanation": "問句詢問從結帳前五秒文章學到的收穫，(C) 總結短暫停頓自問需求就能避免後悔，完美收尾。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Supermarkets place costly brands at eye level along every aisle.",
+      "zh": "超市會在每條走道上把高價品牌擺在視線齊平的高度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd01.mp3",
+      "hint": "注意名詞複數字尾、介系詞片語，以及最後一個不發音子音的走道單字。",
+      "phraseNote": "at eye level（在視線齊平的高度）",
+      "tip": "aisle 的 s 不發音，place costly 連讀時要抓準兩個字的分界。"
+    },
+    {
+      "id": "fd02",
+      "text": "Pausing for five seconds before payment prevents many unplanned purchases.",
+      "zh": "在付款前暫停五秒鐘，能避免許多計畫外的消費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd02.mp3",
+      "hint": "留意句首動名詞、三單動詞字尾，以及最後的複數名詞。",
+      "phraseNote": "unplanned purchases（計畫外的購買）",
+      "tip": "prevents 結尾的 -ts 與 many 連讀很快，purchases 要聽出複數 -es 音節。"
+    },
+    {
+      "id": "fd03",
+      "text": "A huge discount can instantly spark the brain's reward circuit.",
+      "zh": "大幅折扣能瞬間點燃大腦的獎賞迴路。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd03.mp3",
+      "hint": "注意助動詞後接副詞與原形動詞，以及所有格後面的專業名詞片語。",
+      "phraseNote": "reward circuit（獎賞迴路）",
+      "tip": "brain's 與 reward 連音自然，circuit 字尾的 t 輕唸，別誤拼成 circle。"
+    },
+    {
+      "id": "fd04",
+      "text": "Contrary to popular belief, higher prices rarely guarantee better quality.",
+      "zh": "與普遍認知相反，較高的價格很少能保證更好的品質。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd04.mp3",
+      "hint": "開頭是常見轉折片語，注意比較級形容詞與頻率副詞的拼法。",
+      "phraseNote": "Contrary to popular belief（與普遍認知相反）",
+      "tip": "rarely（很少）別誤聽成 really，quality 注意字尾 -ity 音節。"
+    },
+    {
+      "id": "fd05",
+      "text": "Always check anonymous reviews carefully before clicking the buy button.",
+      "zh": "在按下購買鍵之前，務必仔細查證匿名評論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd05.mp3",
+      "hint": "這是祈使句，留意四音節的匿名形容詞與分詞結構。",
+      "phraseNote": "anonymous reviews（匿名評論）",
+      "tip": "check anonymous 連讀時 k 會接到母音 a，注意 reviews 的複數 -s。"
+    },
+    {
+      "id": "fd06",
+      "text": "Many teens conform to peer trends for a tiny logo.",
+      "zh": "許多青少年為了小小的品牌標誌而順應同儕潮流。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd06.mp3",
+      "hint": "留意動詞與介系詞的固定搭配，以及句尾的品牌相關名詞。",
+      "phraseNote": "conform to（順應、遵從）",
+      "tip": "conform 與 confirm 只有母音微差，搭配 to 使用時必為 conform。"
+    },
+    {
+      "id": "fd07",
+      "text": "Stores often pass rising shipping costs on to everyday buyers.",
+      "zh": "店家常將上漲的運費成本轉嫁給一般買家。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd07.mp3",
+      "hint": "注意動詞片語拆開包夾受詞的結構，以及複數名詞字尾。",
+      "phraseNote": "pass ... on to（將⋯⋯轉嫁給）",
+      "tip": "on to 連讀流暢，costs 的複數 -sts 音容易弱化，拼寫別漏掉 s。"
+    },
+    {
+      "id": "fd08",
+      "text": "Writing a clear shopping list helps you stick to budget.",
+      "zh": "寫下清楚的購物清單有助於你守住預算。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd08.mp3",
+      "hint": "句首為動名詞片語當主詞，注意後面三單動詞與固定片語。",
+      "phraseNote": "stick to budget（守住預算）",
+      "tip": "helps you 連讀時 s 與 y 常帶出輕微滑音，list 的 t 易被吞音。"
+    },
+    {
+      "id": "fd09",
+      "text": "Even experienced shoppers sometimes fall for a ninety-nine-cent price tag.",
+      "zh": "就連經驗豐富的消費者，有時也會掉進九九分標價的陷阱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd09.mp3",
+      "hint": "留意連字號複合形容詞，以及表示上當受騙的動詞片語。",
+      "phraseNote": "fall for（上當、掉進陷阱）",
+      "tip": "experienced 過去分詞的 -ed 唸 /t/，注意與 shoppers 的連接。"
+    },
+    {
+      "id": "fd10",
+      "text": "Cutting daily impulse drinks helped the student make ends meet.",
+      "zh": "減少每天衝動買飲料的習慣，幫助這位學生維持收支平衡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd10.mp3",
+      "hint": "句首動名詞當主詞，句尾則是代表收支相抵的三字慣用語。",
+      "phraseNote": "make ends meet（使收支相抵）",
+      "tip": "make ends meet 三字連讀節奏緊湊，注意 ends 的複數 s。"
+    },
+    {
+      "id": "fd11",
+      "text": "The thrill of a new acquisition fades within several days.",
+      "zh": "獲得新物品的興奮感在幾天之內就會消退。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd11.mp3",
+      "hint": "主詞核心為單數名詞，注意後方的三單動詞與時間介系詞。",
+      "phraseNote": "a new acquisition（新購得的物品）",
+      "tip": "acquisition 重音在第三音節 -zi-，fades 尾音 /z/ 要聽清楚。"
+    },
+    {
+      "id": "fd12",
+      "text": "Waiting overnight often gives shoppers second thoughts about pricey items.",
+      "zh": "等上一晚往往會讓消費者對昂貴商品重新考慮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd12.mp3",
+      "hint": "留意副詞修飾句首動名詞，以及表示猶豫重想的複數片語。",
+      "phraseNote": "second thoughts（重新考慮、猶豫）",
+      "tip": "second thoughts 連讀時 d 幾乎不發音，pricey 拼寫注意 ey。"
+    },
+    {
+      "id": "fd13",
+      "text": "Subtle background music is part and parcel of retail design.",
+      "zh": "柔和的背景音樂是零售空間設計中不可或缺的一環。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd13.mp3",
+      "hint": "句首形容詞含有不發音字母，中間有一個四字對稱慣用語。",
+      "phraseNote": "part and parcel of（⋯⋯不可或缺的一部分）",
+      "tip": "Subtle 的 b 不發音；part and parcel 連讀時 and 會弱化成 /ən/。"
+    },
+    {
+      "id": "fd14",
+      "text": "Tired buyers easily surrender to sweet treats near checkout counters.",
+      "zh": "疲憊的買家在結帳櫃檯附近很容易屈服於甜食的誘惑。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd14.mp3",
+      "hint": "注意表示屈服的動詞搭配介系詞 to，以及句尾複數名詞。",
+      "phraseNote": "surrender to（屈服於）",
+      "tip": "sweet treats 押韻清晰，留意 checkout 與 counters 的重音位置。"
+    },
+    {
+      "id": "fd15",
+      "text": "Store brands frequently provide much better value for your money.",
+      "zh": "通路自有品牌經常能為你的荷包提供更高的性價比。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd15.mp3",
+      "hint": "留意頻率副詞的位置，以及表示物有所值的常用名詞片語。",
+      "phraseNote": "value for money（物有所值、高性價比）",
+      "tip": "frequently 重音在第一音節，better value 連讀自然流暢。"
+    },
+    {
+      "id": "fd16",
+      "text": "Automatically transferring savings brings genuine relief at the month's end.",
+      "zh": "自動轉存儲蓄會在月底帶來由衷的寬慰感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd16.mp3",
+      "hint": "句首副詞修飾動名詞當主詞，注意後面三單動詞與所有格。",
+      "phraseNote": "genuine relief（由衷的寬慰）",
+      "tip": "transferring 雙寫 r，month's end 連讀時要留意所有格的 s。"
+    },
+    {
+      "id": "fd17",
+      "text": "A viral scandal over fake discounts quickly grabbed the headlines.",
+      "zh": "一樁關於假折扣的熱門醜聞很快登上了頭條版面。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd17.mp3",
+      "hint": "注意主詞片語中的介系詞 over，以及表示登上頭條的動詞片語。",
+      "phraseNote": "grab the headlines（登上頭條）",
+      "tip": "grabbed 過去式雙寫 b，與 the 連讀時 d 音輕化。"
+    },
+    {
+      "id": "fd18",
+      "text": "Calling a product rare pushes shoppers to act without thinking.",
+      "zh": "宣稱商品稀有會促使消費者不加思索就立刻行動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd18.mp3",
+      "hint": "句首動名詞片語當主詞，留意 pushes 後接不定詞的結構。",
+      "phraseNote": "act without thinking（不加思索就行動）",
+      "tip": "rare 的長母音別聽成 real，pushes 有兩個音節要聽出 -es。"
+    },
+    {
+      "id": "fd19",
+      "text": "Half-price coats are no bargain unless you truly wear them.",
+      "zh": "除非你真的會穿，否則半價外套根本算不上划算好貨。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L29/fd19.mp3",
+      "hint": "注意開頭複合形容詞與否定名詞搭配，以及引導條件的連接詞。",
+      "phraseNote": "no bargain（根本不算划算）",
+      "tip": "unless（除非）與 until 不同，wear 與 where 同音須靠句意判斷。"
+    },
+    {
+      "id": "fd20",
+      "text": "Buying sturdy shoes saves far more money in the long run.",
+      "zh": "購買耐穿的鞋子從長遠來看能省下更多錢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L29/fd20.mp3",
+      "hint": "句首動名詞當主詞，句尾為表示從長遠來看的高頻片語。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "sturdy（堅固耐穿的）別和 steady 混淆，saves 注意三單字尾 s。"
+    }
+  ]
+}

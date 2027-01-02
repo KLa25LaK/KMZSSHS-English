@@ -1,0 +1,3096 @@
+{
+  "id": "G2-L26",
+  "num": 26,
+  "label": "第 26 回：從深海生物到星際電報：探索地球與宇宙最後邊疆",
+  "enTitle": "Deep Sea to Deep Space: Mapping the Final Frontiers",
+  "relatedReading": "對應高二閱讀第 26 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "canal",
+      "type": "word",
+      "pos": "n.",
+      "zh": "運河；水道",
+      "colloc": "ancient canals on Mars（火星上的古老水道）",
+      "ex": "Early astronomers mistook shadows on Mars for man-made canals.",
+      "exZh": "早期的天文學家曾把火星上的陰影誤認為人工運河。",
+      "audioW": "sail-listening/audio/G2-L26/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "telegraph",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "電報；發電報",
+      "colloc": "wireless telegraph（無線電報）",
+      "ex": "Engineers built a powerful telegraph station along the windy coast.",
+      "exZh": "工程師在風勢強勁的海岸邊建了一座強大的電報站。",
+      "audioW": "sail-listening/audio/G2-L26/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "telegram",
+      "type": "word",
+      "pos": "n.",
+      "zh": "電報（訊息）",
+      "colloc": "send an urgent telegram（發送緊急電報）",
+      "ex": "The captain sent a brief telegram right after reaching the harbor.",
+      "exZh": "船長一抵達港口便立刻發送了一封簡短的電報。",
+      "audioW": "sail-listening/audio/G2-L26/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "vast",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "廣大的；遼闊的",
+      "colloc": "the vast ocean floor（廣闊的海床）",
+      "ex": "Most of the vast deep ocean remains completely unexplored today.",
+      "exZh": "廣闊的深海至今仍有絕大部分完全未被探索。",
+      "audioW": "sail-listening/audio/G2-L26/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "youthful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "年輕的；充滿活力的",
+      "colloc": "youthful curiosity（年輕的好奇心）",
+      "ex": "Her youthful enthusiasm inspired the whole marine research team.",
+      "exZh": "她充滿活力的熱情鼓舞了整個海洋研究團隊。",
+      "audioW": "sail-listening/audio/G2-L26/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "telescope",
+      "type": "word",
+      "pos": "n.",
+      "zh": "望遠鏡",
+      "colloc": "a space telescope（太空望遠鏡）",
+      "ex": "A modern telescope can capture faint light from distant galaxies.",
+      "exZh": "現代望遠鏡能夠捕捉來自遙遠星系的微弱光線。",
+      "audioW": "sail-listening/audio/G2-L26/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "frequent",
+      "type": "word",
+      "pos": "adj./v.",
+      "zh": "頻繁的；常造訪",
+      "colloc": "frequent underwater earthquakes（頻繁的海底地震）",
+      "ex": "Frequent storms forced the research vessel to delay its dive.",
+      "exZh": "頻繁的暴風雨迫使這艘研究船延後下潛任務。",
+      "audioW": "sail-listening/audio/G2-L26/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "bulk",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大量；主體；龐大體積",
+      "colloc": "the bulk of the funding（大部分的經費）",
+      "ex": "The bulk of our planet is covered by deep saltwater oceans.",
+      "exZh": "我們星球的大部分表面都被深邃的鹹水海洋覆蓋。",
+      "audioW": "sail-listening/audio/G2-L26/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "reality",
+      "type": "word",
+      "pos": "n.",
+      "zh": "現實；真實情況",
+      "colloc": "face the harsh reality（面對殘酷的現實）",
+      "ex": "High-resolution images finally revealed the reality of the Martian surface.",
+      "exZh": "高解析度影像終於揭開了火星表面的真實面貌。",
+      "audioW": "sail-listening/audio/G2-L26/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "voyage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "航行；遠航",
+      "colloc": "a deep-sea voyage（深海航行）",
+      "ex": "The six-month ocean voyage collected rare samples from volcanic vents.",
+      "exZh": "這趟為期六個月的海洋航行從海底火山口採集了罕見樣本。",
+      "audioW": "sail-listening/audio/G2-L26/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "technician",
+      "type": "word",
+      "pos": "n.",
+      "zh": "技術員；技師",
+      "colloc": "a skilled lab technician（熟練的實驗室技師）",
+      "ex": "Each technician double-checked the submarine sensors before launch.",
+      "exZh": "每位技師在發射前都再次檢查了潛艇的感測器。",
+      "audioW": "sail-listening/audio/G2-L26/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "壓力；水壓；氣壓",
+      "colloc": "crushing water pressure（足以壓碎物體的水壓）",
+      "ex": "Only specially adapted creatures can survive under extreme ocean pressure.",
+      "exZh": "只有經過特殊演化的生物才能在極端海底水壓下存活。",
+      "audioW": "sail-listening/audio/G2-L26/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "marine",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "海洋的；海生的",
+      "colloc": "marine biology（海洋生物學）",
+      "ex": "Marine biologists discovered glowing worms near the hydrothermal vents.",
+      "exZh": "海洋生物學家在深海熱泉附近發現了會發光的蠕蟲。",
+      "audioW": "sail-listening/audio/G2-L26/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "sample",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "樣本；採樣",
+      "colloc": "collect rock samples（採集岩石樣本）",
+      "ex": "The robotic arm carefully gathered mineral samples from the seabed.",
+      "exZh": "機械手臂小心翼翼地從海床採集了礦物樣本。",
+      "audioW": "sail-listening/audio/G2-L26/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "blacksmith",
+      "type": "word",
+      "pos": "n.",
+      "zh": "鐵匠；鍛造工匠",
+      "colloc": "like a skilled blacksmith（如同熟練的鐵匠）",
+      "ex": "The snail builds iron scales almost like an underwater blacksmith.",
+      "exZh": "這種海螺幾乎像水下鐵匠般替自己打造鐵質鱗片。",
+      "audioW": "sail-listening/audio/G2-L26/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "shell",
+      "type": "word",
+      "pos": "n.",
+      "zh": "外殼；貝殼",
+      "colloc": "a metal-coated shell（覆有金屬的外殼）",
+      "ex": "Its layered shell protects the soft body from boiling acid water.",
+      "exZh": "它層層堆疊的外殼能保護柔軟的身軀免受滾燙酸水傷害。",
+      "audioW": "sail-listening/audio/G2-L26/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "survive",
+      "type": "word",
+      "pos": "v.",
+      "zh": "生存；存活",
+      "colloc": "survive harsh conditions（在嚴酷環境中存活）",
+      "ex": "Few organisms can survive without sunlight for their entire lives.",
+      "exZh": "很少有生物能夠終生在沒有陽光的情況下存活。",
+      "audioW": "sail-listening/audio/G2-L26/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "chaos",
+      "type": "word",
+      "pos": "n.",
+      "zh": "混亂；無序",
+      "colloc": "weather chaos（氣候混亂）",
+      "ex": "A sudden radio blackout caused brief chaos in the control room.",
+      "exZh": "突如其來的無線電中斷在控制室裡引發了短暫混亂。",
+      "audioW": "sail-listening/audio/G2-L26/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "astonish",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使驚訝；使大為震驚",
+      "colloc": "astonish the scientific world（震驚科學界）",
+      "ex": "The iron-armored snail continues to astonish biologists around the globe.",
+      "exZh": "這隻披著鐵甲的海螺持續令全球生物學家驚嘆不已。",
+      "audioW": "sail-listening/audio/G2-L26/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "conception",
+      "type": "word",
+      "pos": "n.",
+      "zh": "概念；構想",
+      "colloc": "challenge our conception（挑戰我們的概念）",
+      "ex": "Deep-sea discoveries completely changed our conception of where life thrives.",
+      "exZh": "深海發現徹底改變了我們對生命繁衍之處的概念。",
+      "audioW": "sail-listening/audio/G2-L26/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "predict",
+      "type": "word",
+      "pos": "v.",
+      "zh": "預測；預報",
+      "colloc": "predict solar storms（預測太陽風暴）",
+      "ex": "Satellites help scientists predict dangerous storms days in advance.",
+      "exZh": "人造衛星能協助科學家提前數天預測危險的風暴。",
+      "audioW": "sail-listening/audio/G2-L26/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "zh": "模式；規律；圖樣",
+      "colloc": "recognize a repeating pattern（辨識重複規律）",
+      "ex": "Researchers noticed a strange repeating pattern in the radio signals.",
+      "exZh": "研究人員在無線電訊號中注意到一種奇特的重複規律。",
+      "audioW": "sail-listening/audio/G2-L26/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "coincidence",
+      "type": "word",
+      "pos": "n.",
+      "zh": "巧合；不謀而合",
+      "colloc": "pure coincidence（純屬巧合）",
+      "ex": "Was the matching signal a breakthrough or just pure coincidence?",
+      "exZh": "那個吻合的訊號究竟是重大突破，還是純屬巧合？",
+      "audioW": "sail-listening/audio/G2-L26/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "timetable",
+      "type": "word",
+      "pos": "n.",
+      "zh": "時間表；進度表",
+      "colloc": "stick to a strict timetable（遵守嚴格時間表）",
+      "ex": "The launch team revised the timetable after spotting a minor leak.",
+      "exZh": "發射團隊在發現輕微滲漏後修訂了時間表。",
+      "audioW": "sail-listening/audio/G2-L26/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "clause",
+      "type": "word",
+      "pos": "n.",
+      "zh": "條款；子句",
+      "colloc": "a strict safety clause（嚴格的安全條款）",
+      "ex": "Every international space treaty includes a clause protecting planetary environments.",
+      "exZh": "每項國際太空條約都包含保護行星環境的條款。",
+      "audioW": "sail-listening/audio/G2-L26/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "controversy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "爭議；爭論",
+      "colloc": "deep-sea mining controversy（深海採礦爭議）",
+      "ex": "Plans to mine the ocean floor quickly sparked global controversy.",
+      "exZh": "開採海床的計畫迅速在全球引發了爭議。",
+      "audioW": "sail-listening/audio/G2-L26/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "administrative",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "行政的；管理的",
+      "colloc": "administrative hurdles（行政障礙）",
+      "ex": "Administrative delays kept the research ship docked for three extra weeks.",
+      "exZh": "行政延誤讓這艘研究船在港口多停靠了三個星期。",
+      "audioW": "sail-listening/audio/G2-L26/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "columnist",
+      "type": "word",
+      "pos": "n.",
+      "zh": "專欄作家",
+      "colloc": "a science columnist（科學專欄作家）",
+      "ex": "A popular newspaper columnist mocked the idea of Martian signals.",
+      "exZh": "一位知名的報紙專欄作家曾嘲諷火星訊號的想法。",
+      "audioW": "sail-listening/audio/G2-L26/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "tendency",
+      "type": "word",
+      "pos": "n.",
+      "zh": "傾向；趨勢",
+      "colloc": "a natural tendency（天生的傾向）",
+      "ex": "Humans have a strong tendency to see familiar shapes in random noise.",
+      "exZh": "人類有強烈的傾向，會在隨機雜訊中看出熟悉的形狀。",
+      "audioW": "sail-listening/audio/G2-L26/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "consensus",
+      "type": "word",
+      "pos": "n.",
+      "zh": "共識；一致意見",
+      "colloc": "scientific consensus（科學共識）",
+      "ex": "Scientists gradually reached a consensus on protecting deep-sea vents.",
+      "exZh": "科學家逐漸就保護深海熱泉達成了共識。",
+      "audioW": "sail-listening/audio/G2-L26/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "advocate",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "提倡；擁護者",
+      "colloc": "advocate ocean conservation（提倡海洋保育）",
+      "ex": "Many researchers now advocate strict limits on deep-sea mineral mining.",
+      "exZh": "許多研究人員現在提倡對深海礦物開採設下嚴格限制。",
+      "audioW": "sail-listening/audio/G2-L26/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "technological",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "科技的；技術的",
+      "colloc": "a technological leap（科技大躍進）",
+      "ex": "Rapid technological advances made remote ocean mapping far more affordable.",
+      "exZh": "快速的科技進展讓遠端海洋測繪變得更加負擔得起。",
+      "audioW": "sail-listening/audio/G2-L26/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "satellite",
+      "type": "word",
+      "pos": "n.",
+      "zh": "人造衛星；衛星",
+      "colloc": "orbiting weather satellites（繞行軌道的氣象衛星）",
+      "ex": "Modern satellites relay high-speed data from ships in remote waters.",
+      "exZh": "現代人造衛星能從偏遠海域的船隻中繼傳送高速資料。",
+      "audioW": "sail-listening/audio/G2-L26/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "fragile",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "脆弱的；易碎的",
+      "colloc": "a fragile ecosystem（脆弱的生態系）",
+      "ex": "Even a single mining machine could destroy a fragile seabed habitat.",
+      "exZh": "哪怕只是一台採礦機，都可能摧毀脆弱的海床棲地。",
+      "audioW": "sail-listening/audio/G2-L26/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "articulate",
+      "type": "word",
+      "pos": "v./adj.",
+      "zh": "清楚表達；表達清晰的",
+      "colloc": "articulate a clear vision（清楚闡述願景）",
+      "ex": "She can articulate complex marine science in simple everyday language.",
+      "exZh": "她能用簡單日常的語言清楚闡述複雜的海洋科學。",
+      "audioW": "sail-listening/audio/G2-L26/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "experiment with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "試驗；拿⋯⋯做實驗",
+      "colloc": "experiment with radio waves（試驗無線電波）",
+      "ex": "Inventors began to experiment with long-distance radio signals over water.",
+      "exZh": "發明家開始試驗橫跨海洋的長距離無線電訊號。",
+      "audioW": "sail-listening/audio/G2-L26/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "go over",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "仔細檢視；複查",
+      "colloc": "go over the data（仔細檢視數據）",
+      "ex": "Let's go over the satellite readings one more time before publishing.",
+      "exZh": "發表之前，我們再把衛星讀數仔細檢視一遍吧。",
+      "audioW": "sail-listening/audio/G2-L26/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "lead to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "導致；促成",
+      "colloc": "lead to unexpected discoveries（促成意外發現）",
+      "ex": "A simple technical mistake can sometimes lead to a major discovery.",
+      "exZh": "一個簡單的技術失誤有時也能促成重大的科學發現。",
+      "audioW": "sail-listening/audio/G2-L26/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "tug-of-war",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "拉鋸戰；拔河",
+      "colloc": "a political tug-of-war（政治拉鋸戰）",
+      "ex": "Deep-sea mining has turned into a tug-of-war between profit and protection.",
+      "exZh": "深海採礦已經演變成利益與保育之間的一場拉鋸戰。",
+      "audioW": "sail-listening/audio/G2-L26/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "keep track of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "追蹤；掌握⋯⋯的動態",
+      "colloc": "keep track of ocean currents（追蹤洋流動態）",
+      "ex": "Floating buoys help scientists keep track of shifting Pacific currents.",
+      "exZh": "漂浮浮標能協助科學家持續追蹤太平洋洋流的變化。",
+      "audioW": "sail-listening/audio/G2-L26/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "by coincidence",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "巧合地；湊巧",
+      "colloc": "happen by coincidence（巧合地發生）",
+      "ex": "Two separate labs spotted the same rare sea snail by coincidence.",
+      "exZh": "兩間獨立的實驗室巧合地在同一週發現了這種罕見海螺。",
+      "audioW": "sail-listening/audio/G2-L26/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "reach a consensus",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "達成共識",
+      "colloc": "struggle to reach a consensus（難以達成共識）",
+      "ex": "Nations still struggle to reach a consensus on outer space rules.",
+      "exZh": "各國至今仍難以就外太空規範達成一致共識。",
+      "audioW": "sail-listening/audio/G2-L26/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "under extreme pressure",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在極端壓力下",
+      "colloc": "thrive under extreme pressure（在極端壓力下繁衍）",
+      "ex": "Deep-sea creatures have evolved remarkable ways to live under extreme pressure.",
+      "exZh": "深海生物已經演化出在極端水壓下生存的驚人方式。",
+      "audioW": "sail-listening/audio/G2-L26/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "spark controversy",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "引發爭議",
+      "colloc": "spark fierce controversy（引發激烈爭議）",
+      "ex": "The bold claim of alien radio waves immediately sparked controversy.",
+      "exZh": "外星無線電波的大膽宣稱立刻引發了激烈爭議。",
+      "audioW": "sail-listening/audio/G2-L26/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "the bulk of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "大部分的；主體",
+      "colloc": "the bulk of the mission（任務的大部分）",
+      "ex": "Robotic probes now handle the bulk of hazardous deep-ocean exploration.",
+      "exZh": "機械探測器現在承擔了大部分高風險的深海探索工作。",
+      "audioW": "sail-listening/audio/G2-L26/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "mirror reality",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "反映現實",
+      "colloc": "fail to mirror reality（未能反映現實）",
+      "ex": "Early hand-drawn maps of Mars did not truly mirror reality.",
+      "exZh": "早期手繪的火星地圖並未真正反映現實狀況。",
+      "audioW": "sail-listening/audio/G2-L26/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "against all odds",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "克服萬難；出乎意料地",
+      "colloc": "survive against all odds（克服萬難存活下來）",
+      "ex": "Against all odds, the tiny iron-shelled snail thrives near boiling vents.",
+      "exZh": "克服萬難，這隻小小的鐵殼海螺在滾燙的熱泉旁蓬勃生長。",
+      "audioW": "sail-listening/audio/G2-L26/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "push the boundaries",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "突破極限；拓展邊界",
+      "colloc": "push the boundaries of science（突破科學極限）",
+      "ex": "Every deep-space probe aims to push the boundaries of human knowledge.",
+      "exZh": "每一艘深空探測器都旨在突破人類知識的邊界。",
+      "audioW": "sail-listening/audio/G2-L26/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "shed light on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "闡明；使⋯⋯更清楚",
+      "colloc": "shed light on early life（闡明早期生命）",
+      "ex": "New seabed samples could shed light on how life began on Earth.",
+      "exZh": "新的海床樣本或許能闡明地球上的生命是如何起源的。",
+      "audioW": "sail-listening/audio/G2-L26/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "stand the test of time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "經得起時間考驗",
+      "colloc": "theories that stand the test of time（經得起時間考驗的理論）",
+      "ex": "Only scientific theories backed by solid evidence stand the test of time.",
+      "exZh": "唯有具備扎實證據支持的科學理論，才能經得起時間的考驗。",
+      "audioW": "sail-listening/audio/G2-L26/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L26/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Early astronomers peered through basic telescopes and mistook dark shadows on Mars for artificial canals.",
+      "zh": "早期天文學家用陽春的望遠鏡觀測，把火星上的暗影誤認為人工運河。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c01.mp3",
+      "tokens": [
+        "Early ",
+        {
+          "blank": "astronomers"
+        },
+        " peered through basic ",
+        {
+          "blank": "telescopes"
+        },
+        " and ",
+        {
+          "blank": "mistook"
+        },
+        " dark shadows on Mars for ",
+        {
+          "blank": "artificial"
+        },
+        " ",
+        {
+          "blank": "canals"
+        },
+        "."
+      ],
+      "choices": [
+        "artistic",
+        "mistook",
+        "astronomers",
+        "microscopes",
+        "artificial",
+        "channels",
+        "telescopes",
+        "canals",
+        "astronauts"
+      ],
+      "phraseNote": "mistake A for B（把 A 誤認為 B）是閱讀與聽力都常見的高頻搭配。",
+      "tip": "留意 telescopes 與 canals 的複數尾音 -s，別把 canals（運河）聽成 channels（頻道）。"
+    },
+    {
+      "id": "c02",
+      "text": "When inventors began to experiment with wireless telegraphy, newspapers buzzed about possible signals from space.",
+      "zh": "當發明家開始試驗無線電報時，報紙熱烈討論來自太空的可能訊號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c02.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "inventors"
+        },
+        " began to ",
+        {
+          "blank": "experiment"
+        },
+        " with ",
+        {
+          "blank": "wireless"
+        },
+        " telegraphy, ",
+        {
+          "blank": "newspapers"
+        },
+        " buzzed about possible ",
+        {
+          "blank": "signals"
+        },
+        " from space."
+      ],
+      "choices": [
+        "inventors",
+        "singles",
+        "signals",
+        "wirelessly",
+        "experiment",
+        "experience",
+        "newspapers",
+        "wireless",
+        "investors"
+      ],
+      "phraseNote": "experiment with（拿⋯⋯做實驗）常與新科技或方法連用。",
+      "tip": "注意 inventors（發明家）與 investors（投資人）只有一個子音之差，靠語境區分。"
+    },
+    {
+      "id": "c03",
+      "text": "A single mysterious telegram could spark fierce controversy among scientists and columnists within hours.",
+      "zh": "一封神祕的電報就能在數小時內引發科學家與專欄作家之間的激烈爭議。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c03.mp3",
+      "tokens": [
+        "A single ",
+        {
+          "blank": "mysterious"
+        },
+        " ",
+        {
+          "blank": "telegram"
+        },
+        " could spark fierce ",
+        {
+          "blank": "controversy"
+        },
+        " among scientists and ",
+        {
+          "blank": "columnists"
+        },
+        " within ",
+        {
+          "blank": "hours"
+        },
+        "."
+      ],
+      "choices": [
+        "ours",
+        "convenience",
+        "telegram",
+        "telegraph",
+        "colonists",
+        "hours",
+        "controversy",
+        "columnists",
+        "mysterious"
+      ],
+      "phraseNote": "spark controversy（引發爭議）是新聞與學術討論常見的動詞搭配。",
+      "tip": "telegram 是電報訊息本身，telegraph 是電報系統；columnists 重音在第一音節。"
+    },
+    {
+      "id": "c04",
+      "text": "Because deep-sea vents sit under crushing pressure, marine biologists rely on robotic probes for samples.",
+      "zh": "由於深海熱泉承受著足以壓碎物體的水壓，海洋生物學家仰賴機械探測器來採集樣本。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c04.mp3",
+      "tokens": [
+        "Because deep-sea vents sit under ",
+        {
+          "blank": "crushing"
+        },
+        " ",
+        {
+          "blank": "pressure"
+        },
+        ", ",
+        {
+          "blank": "marine"
+        },
+        " biologists rely on ",
+        {
+          "blank": "robotic"
+        },
+        " probes for ",
+        {
+          "blank": "samples"
+        },
+        "."
+      ],
+      "choices": [
+        "crashing",
+        "crushing",
+        "samples",
+        "examples",
+        "pleasure",
+        "marina",
+        "pressure",
+        "marine",
+        "robotic"
+      ],
+      "phraseNote": "rely on A for B（仰賴 A 取得 B）；under crushing pressure（在極大水壓下）。",
+      "tip": "pressure（壓力）和 pleasure（樂趣）母音與子音相近，結合 crushing 與 marine 語境即可辨識。"
+    },
+    {
+      "id": "c05",
+      "text": "Almost like a skilled blacksmith, this astonishing sea snail coats its shell with real iron.",
+      "zh": "幾乎像個熟練的鐵匠，這隻令人驚嘆的海螺用真正的鐵覆蓋在自己的外殼上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c05.mp3",
+      "tokens": [
+        "Almost like a ",
+        {
+          "blank": "skilled"
+        },
+        " ",
+        {
+          "blank": "blacksmith"
+        },
+        ", this ",
+        {
+          "blank": "astonishing"
+        },
+        " sea snail ",
+        {
+          "blank": "coats"
+        },
+        " its ",
+        {
+          "blank": "shell"
+        },
+        " with real iron."
+      ],
+      "choices": [
+        "costs",
+        "blacksmith",
+        "skilledly",
+        "astonishing",
+        "coats",
+        "shell",
+        "astonished",
+        "skilled",
+        "shelf"
+      ],
+      "phraseNote": "coat A with B（在 A 表面覆蓋一層 B）；astonishing 修飾令人驚嘆的事物。",
+      "tip": "留意 coats（覆蓋）與 costs（花費）以及 shell（外殼）與 shelf（架子）的尾音差異。"
+    },
+    {
+      "id": "c06",
+      "text": "Recent ocean voyages have completely reshaped our conception of how fragile life survives extreme heat.",
+      "zh": "近期的海洋航行徹底重塑了我們對於脆弱生命如何在極端高溫下存活的概念。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c06.mp3",
+      "tokens": [
+        "Recent ocean ",
+        {
+          "blank": "voyages"
+        },
+        " have completely ",
+        {
+          "blank": "reshaped"
+        },
+        " our ",
+        {
+          "blank": "conception"
+        },
+        " of how ",
+        {
+          "blank": "fragile"
+        },
+        " life ",
+        {
+          "blank": "survives"
+        },
+        " extreme heat."
+      ],
+      "choices": [
+        "fragile",
+        "services",
+        "villages",
+        "survives",
+        "reshaped",
+        "agile",
+        "perception",
+        "voyages",
+        "conception"
+      ],
+      "phraseNote": "reshape one's conception of（重塑某人對⋯⋯的概念）是高二常考的學術片語。",
+      "tip": "conception（概念）和 perception（知覺）字尾相同，注意字首 con- 與 per- 的發音。"
+    },
+    {
+      "id": "c07",
+      "text": "Every lab technician must carefully go over the safety timetable before the submarine begins diving.",
+      "zh": "在潛艇開始下潛前，每位實驗室技師都必須仔細檢視安全時間表。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c07.mp3",
+      "tokens": [
+        "Every lab ",
+        {
+          "blank": "technician"
+        },
+        " must ",
+        {
+          "blank": "carefully"
+        },
+        " go over the safety ",
+        {
+          "blank": "timetable"
+        },
+        " before the ",
+        {
+          "blank": "submarine"
+        },
+        " begins ",
+        {
+          "blank": "diving"
+        },
+        "."
+      ],
+      "choices": [
+        "driving",
+        "timetable",
+        "marine",
+        "technician",
+        "submarine",
+        "technique",
+        "carefully",
+        "diving",
+        "turntable"
+      ],
+      "phraseNote": "go over（仔細檢視、複查）在職場與實驗室對話中極常出現。",
+      "tip": "區分 technician（技師）與 technique（技術），以及 diving（潛水）與 driving（駕駛）。"
+    },
+    {
+      "id": "c08",
+      "text": "Although the repeating radio pattern looked promising, researchers later confirmed it happened purely by coincidence.",
+      "zh": "雖然那個重複的無線電規律看起來很有希望，研究人員後來證實那純屬巧合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c08.mp3",
+      "tokens": [
+        "Although the ",
+        {
+          "blank": "repeating"
+        },
+        " radio ",
+        {
+          "blank": "pattern"
+        },
+        " looked ",
+        {
+          "blank": "promising"
+        },
+        ", researchers later ",
+        {
+          "blank": "confirmed"
+        },
+        " it happened purely by ",
+        {
+          "blank": "coincidence"
+        },
+        "."
+      ],
+      "choices": [
+        "conformed",
+        "pattern",
+        "patient",
+        "coincidence",
+        "promising",
+        "reporting",
+        "confidence",
+        "repeating",
+        "confirmed"
+      ],
+      "phraseNote": "purely by coincidence（純屬巧合）常用來否定兩件事的因果關聯。",
+      "tip": "confirmed（證實）與 conformed（順從）只差一個母音，留意重音節的 /ɜːr/ 與 /ɔːr/。"
+    },
+    {
+      "id": "c09",
+      "text": "Frequent solar storms can disrupt orbiting satellites and create sudden chaos for global navigation systems.",
+      "zh": "頻繁的太陽風暴可能干擾繞行軌道的衛星，並對全球導航系統造成突發混亂。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c09.mp3",
+      "tokens": [
+        {
+          "blank": "Frequent"
+        },
+        " solar storms can ",
+        {
+          "blank": "disrupt"
+        },
+        " ",
+        {
+          "blank": "orbiting"
+        },
+        " ",
+        {
+          "blank": "satellites"
+        },
+        " and create sudden ",
+        {
+          "blank": "chaos"
+        },
+        " for global navigation systems."
+      ],
+      "choices": [
+        "disrupt",
+        "satellites",
+        "settlements",
+        "Fragment",
+        "orbiting",
+        "chorus",
+        "corrupt",
+        "chaos",
+        "Frequent"
+      ],
+      "phraseNote": "disrupt（干擾、打亂）常與系統、通訊或行程搭配。",
+      "tip": "chaos 的 ch 發 /k/ 音，讀作 /ˈkeɪ.ɑːs/，別和 chorus（合唱團）混淆。"
+    },
+    {
+      "id": "c10",
+      "text": "Human observers have a natural tendency to connect random dots into shapes that mirror reality.",
+      "zh": "人類觀察者天生有一種傾向，會把隨機的點連成看似反映現實的形狀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c10.mp3",
+      "tokens": [
+        "Human ",
+        {
+          "blank": "observers"
+        },
+        " have a natural ",
+        {
+          "blank": "tendency"
+        },
+        " to connect ",
+        {
+          "blank": "random"
+        },
+        " dots into ",
+        {
+          "blank": "shapes"
+        },
+        " that mirror ",
+        {
+          "blank": "reality"
+        },
+        "."
+      ],
+      "choices": [
+        "shapes",
+        "seldom",
+        "servers",
+        "reality",
+        "tendency",
+        "emergency",
+        "random",
+        "realize",
+        "observers"
+      ],
+      "phraseNote": "have a tendency to + V（有做某事的傾向）；mirror reality（反映現實）。",
+      "tip": "tendency 的重音在第一音節 /ˈten.dən.si/，與 emergency 的重音位置不同。"
+    },
+    {
+      "id": "c11",
+      "text": "The bulk of the ocean floor stays pitch dark, yet diverse organisms thrive there against odds.",
+      "zh": "海床的絕大部分始終一片漆黑，但多樣的生物仍在那裡克服重重困難蓬勃生長。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c11.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "bulk"
+        },
+        " of the ocean ",
+        {
+          "blank": "floor"
+        },
+        " stays pitch dark, yet ",
+        {
+          "blank": "diverse"
+        },
+        " ",
+        {
+          "blank": "organisms"
+        },
+        " ",
+        {
+          "blank": "thrive"
+        },
+        " there against odds."
+      ],
+      "choices": [
+        "organisms",
+        "floor",
+        "adverse",
+        "drive",
+        "bulk",
+        "diverse",
+        "thrive",
+        "organs",
+        "bark"
+      ],
+      "phraseNote": "the bulk of（大部分的）；thrive（繁茂、蓬勃生長）常與 harsh environment 形成對比。",
+      "tip": "diverse（多樣的）與 adverse（不利的）字首不同，organisms 注意有四個音節。"
+    },
+    {
+      "id": "c12",
+      "text": "After months of administrative delays, the international panel finally reached a consensus on seabed protection.",
+      "zh": "經過數個月的行政延誤後，這個國際小組終於就海床保護達成了共識。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c12.mp3",
+      "tokens": [
+        "After months of ",
+        {
+          "blank": "administrative"
+        },
+        " ",
+        {
+          "blank": "delays"
+        },
+        ", the ",
+        {
+          "blank": "international"
+        },
+        " panel finally reached a ",
+        {
+          "blank": "consensus"
+        },
+        " on seabed ",
+        {
+          "blank": "protection"
+        },
+        "."
+      ],
+      "choices": [
+        "relays",
+        "administration",
+        "protection",
+        "consensus",
+        "administrative",
+        "international",
+        "conscience",
+        "projection",
+        "delays"
+      ],
+      "phraseNote": "reach a consensus on（就⋯⋯達成共識）是國際新聞與公聽會的高頻片語。",
+      "tip": "consensus（共識）與 conscience（良心）拼法與發音皆易混淆，留意 -sen- 的發音。"
+    },
+    {
+      "id": "c13",
+      "text": "Conservation groups strongly advocate adding a binding environmental clause to every deep-sea mining contract.",
+      "zh": "保育團體強烈提倡在每一份深海採礦合約中加入具約束力的環境條款。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Conservation"
+        },
+        " groups strongly ",
+        {
+          "blank": "advocate"
+        },
+        " adding a ",
+        {
+          "blank": "binding"
+        },
+        " environmental ",
+        {
+          "blank": "clause"
+        },
+        " to every deep-sea mining ",
+        {
+          "blank": "contract"
+        },
+        "."
+      ],
+      "choices": [
+        "contract",
+        "clause",
+        "adequate",
+        "Conservation",
+        "binding",
+        "cause",
+        "contact",
+        "Conversation",
+        "advocate"
+      ],
+      "phraseNote": "advocate + V-ing（提倡做某事）；environmental clause（環境條款）。",
+      "tip": "Conservation（保育）與 Conversation（對話）是學測必考易混字，聽清楚 ser 與 ver 的順序！"
+    },
+    {
+      "id": "c14",
+      "text": "The debate over ocean resources has become a bitter tug-of-war between industrial profit and ecology.",
+      "zh": "關於海洋資源的辯論已經演變成產業利益與生態保護之間一場激烈的拉鋸戰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c14.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "debate"
+        },
+        " over ocean ",
+        {
+          "blank": "resources"
+        },
+        " has become a ",
+        {
+          "blank": "bitter"
+        },
+        " tug-of-war between ",
+        {
+          "blank": "industrial"
+        },
+        " profit and ",
+        {
+          "blank": "ecology"
+        },
+        "."
+      ],
+      "choices": [
+        "economy",
+        "ecology",
+        "delay",
+        "better",
+        "resources",
+        "debate",
+        "industrial",
+        "bitter",
+        "sources"
+      ],
+      "phraseNote": "a bitter tug-of-war（激烈的拉鋸戰）生動形容雙方僵持不下的角力。",
+      "tip": "bitter（苦的、激烈的）與 better（更好的）母音不同，ecology（生態）別聽成 economy（經濟）。"
+    },
+    {
+      "id": "c15",
+      "text": "Rapid technological leaps allow scientists to keep track of shifting currents across vast polar seas.",
+      "zh": "快速的科技大躍進讓科學家得以持續追蹤廣闊極地海域中不斷變化的洋流。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c15.mp3",
+      "tokens": [
+        "Rapid ",
+        {
+          "blank": "technological"
+        },
+        " ",
+        {
+          "blank": "leaps"
+        },
+        " allow scientists to keep track of ",
+        {
+          "blank": "shifting"
+        },
+        " ",
+        {
+          "blank": "currents"
+        },
+        " across ",
+        {
+          "blank": "vast"
+        },
+        " polar seas."
+      ],
+      "choices": [
+        "lips",
+        "shifting",
+        "fast",
+        "currents",
+        "technology",
+        "vast",
+        "lifting",
+        "leaps",
+        "technological"
+      ],
+      "phraseNote": "keep track of（追蹤、掌握動態）；technological leaps（科技躍進）。",
+      "tip": "vast（廣闊的）開頭是 /v/ 需咬下唇，別聽成 fast（快速的）；leaps 是長母音 /iː/。"
+    },
+    {
+      "id": "c16",
+      "text": "Weather satellites now predict tropical storms with remarkable accuracy, giving coastal nations precious preparation time.",
+      "zh": "氣象衛星現在能以驚人的準確度預測熱帶風暴，為沿海國家爭取寶貴的準備時間。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c16.mp3",
+      "tokens": [
+        "Weather ",
+        {
+          "blank": "satellites"
+        },
+        " now ",
+        {
+          "blank": "predict"
+        },
+        " ",
+        {
+          "blank": "tropical"
+        },
+        " storms with remarkable ",
+        {
+          "blank": "accuracy"
+        },
+        ", giving coastal nations ",
+        {
+          "blank": "precious"
+        },
+        " preparation time."
+      ],
+      "choices": [
+        "tropical",
+        "previous",
+        "satellites",
+        "accuracy",
+        "protect",
+        "currency",
+        "predict",
+        "typical",
+        "precious"
+      ],
+      "phraseNote": "with remarkable accuracy（以驚人的準確度）用來形容儀器或預測表現優異。",
+      "tip": "predict（預測）與 protect（保護）字首母音不同；precious（寶貴的）別和 previous（先前的）混淆。"
+    },
+    {
+      "id": "c17",
+      "text": "Her youthful curiosity and articulate lectures inspired hundreds of students to study deep-ocean biology.",
+      "zh": "她充滿活力的好奇心與表達清晰的演講，啟發了數百名學生投入深海生物學研究。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c17.mp3",
+      "tokens": [
+        "Her ",
+        {
+          "blank": "youthful"
+        },
+        " ",
+        {
+          "blank": "curiosity"
+        },
+        " and ",
+        {
+          "blank": "articulate"
+        },
+        " ",
+        {
+          "blank": "lectures"
+        },
+        " inspired hundreds of students to study deep-ocean ",
+        {
+          "blank": "biology"
+        },
+        "."
+      ],
+      "choices": [
+        "biology",
+        "generosity",
+        "useful",
+        "lectures",
+        "pictures",
+        "articles",
+        "youthful",
+        "articulate",
+        "curiosity"
+      ],
+      "phraseNote": "articulate 作形容詞時重音在第二音節 /ɑːrˈtɪk.jə.lət/，意為「口齒清晰、表達流暢的」。",
+      "tip": "youthful（年輕的）開頭是 /juːθ/，與 useful（有用的）的 /juːs/ 尾音不同。"
+    },
+    {
+      "id": "c18",
+      "text": "Even a minor software glitch during launch can lead to costly setbacks for space agencies.",
+      "zh": "哪怕只是發射期間一個微小的軟體故障，都可能為太空機構帶來代價高昂的挫折。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c18.mp3",
+      "tokens": [
+        "Even a ",
+        {
+          "blank": "minor"
+        },
+        " software ",
+        {
+          "blank": "glitch"
+        },
+        " during ",
+        {
+          "blank": "launch"
+        },
+        " can lead to ",
+        {
+          "blank": "costly"
+        },
+        " setbacks for space ",
+        {
+          "blank": "agencies"
+        },
+        "."
+      ],
+      "choices": [
+        "agents",
+        "minor",
+        "lunch",
+        "agencies",
+        "miner",
+        "coastal",
+        "launch",
+        "costly",
+        "glitch"
+      ],
+      "phraseNote": "lead to + N（導致⋯⋯）；costly setbacks（代價高昂的挫折）。",
+      "tip": "launch（發射）的母音是 /ɔː/，與 lunch（午餐）的 /ʌ/ 不同；minor 與 miner 同音靠語境辨別。"
+    },
+    {
+      "id": "c19",
+      "text": "Fresh mineral samples from volcanic vents could shed light on how early life first emerged.",
+      "zh": "來自海底火山口的新鮮礦物樣本，或許能闡明早期生命最初是如何出現的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/c19.mp3",
+      "tokens": [
+        "Fresh ",
+        {
+          "blank": "mineral"
+        },
+        " ",
+        {
+          "blank": "samples"
+        },
+        " from ",
+        {
+          "blank": "volcanic"
+        },
+        " vents could shed ",
+        {
+          "blank": "light"
+        },
+        " on how early life first ",
+        {
+          "blank": "emerged"
+        },
+        "."
+      ],
+      "choices": [
+        "volcanic",
+        "mechanic",
+        "merged",
+        "mineral",
+        "samples",
+        "flight",
+        "emerged",
+        "light",
+        "minimal"
+      ],
+      "phraseNote": "shed light on（闡明、替⋯⋯帶來新線索）是科普文章極常見的片語。",
+      "tip": "mineral（礦物的）與 minimal（最小的）只有一個子音差別；emerged（出現）別聽成 merged（合併）。"
+    },
+    {
+      "id": "c20",
+      "text": "Bold scientific claims must be tested repeatedly before they can truly stand the test of time.",
+      "zh": "大膽的科學宣稱必須經過反覆檢驗，才能真正經得起時間的考驗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/c20.mp3",
+      "tokens": [
+        "Bold ",
+        {
+          "blank": "scientific"
+        },
+        " ",
+        {
+          "blank": "claims"
+        },
+        " must be tested ",
+        {
+          "blank": "repeatedly"
+        },
+        " before they can ",
+        {
+          "blank": "truly"
+        },
+        " stand the ",
+        {
+          "blank": "test"
+        },
+        " of time."
+      ],
+      "choices": [
+        "text",
+        "rapidly",
+        "scientific",
+        "clams",
+        "test",
+        "specific",
+        "repeatedly",
+        "truly",
+        "claims"
+      ],
+      "phraseNote": "stand the test of time（經得起時間考驗）用來形容禁得起長久檢視的理論或作品。",
+      "tip": "repeatedly（反覆地）有四個音節，別和三音節的 rapidly（快速地）混淆。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "canal / reality",
+      "sentence": "While early telescope sketches made Martian canals seem almost certain, sharper spacecraft photos eventually exposed them as mere optical illusions.",
+      "sentenceZh": "雖然早期的望遠鏡素描讓火星運河看似幾近確鑿，但更清晰的太空船照片最終揭露它們不過是視覺錯覺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m01.mp3",
+      "prompt": "說話者對早期「火星運河」的說法抱持什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為太空船照片證實了火星運河曾由古老文明開鑿"
+        },
+        {
+          "key": "B",
+          "text": "認為早期的素描比現代太空影像更能捕捉火星的細節"
+        },
+        {
+          "key": "C",
+          "text": "認為那是早期觀測受限所產生的錯覺，而非真實地貌"
+        },
+        {
+          "key": "D",
+          "text": "認為天文學家刻意捏造運河圖樣來吸引大眾關注"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "While 引導前後對比，後半句用 exposed them as mere optical illusions 明確指出火星運河只是視覺錯覺。",
+      "phraseNote": "expose A as B（揭露 A 其實是 B）；mere（僅僅是、不過是）帶有否定誇張的語氣。",
+      "tip": "聽到 While 先預期後段會有反轉，留意 mere optical illusions 傳達的否定立場。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "coincidence / pattern",
+      "sentence": "Before jumping to conclusions about alien broadcasts, the engineer urged everyone to check whether the repeating pattern was simply a coincidence.",
+      "sentenceZh": "在對外星廣播貿然下結論之前，這位工程師敦促大家先確認那個重複規律是否純屬巧合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m02.mp3",
+      "prompt": "這位工程師最希望團隊採取什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先保持審慎並排除巧合的可能，不要太快認定是外星訊號"
+        },
+        {
+          "key": "B",
+          "text": "立刻向媒體公布發現外星廣播的重大消息"
+        },
+        {
+          "key": "C",
+          "text": "停止所有無線電觀測，因為重複規律毫無研究價值"
+        },
+        {
+          "key": "D",
+          "text": "直接認定這組規律是人為惡作劇所製造的干擾"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Before jumping to conclusions 與 urged everyone to check 展現工程師審慎查證、反對草率定論的立場。",
+      "phraseNote": "jump to conclusions（貿然下結論）；urge someone to V（敦促某人做某事）。",
+      "tip": "聽到 Before jumping to conclusions 就能預判說話者在提醒對方冷靜查證。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "astonish / pressure",
+      "sentence": "What truly astonishes marine biologists isn't just that this iron-shelled snail survives boiling vents, but that it actually thrives under such crushing pressure.",
+      "sentenceZh": "真正讓海洋生物學家驚嘆的，不只是這隻鐵殼海螺能在滾燙熱泉中存活，而是牠竟能在如此驚人的水壓下蓬勃繁衍。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m03.mp3",
+      "prompt": "說話者想強調關於鐵殼海螺的哪一件事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "牠必須定期游到淺海區域才能避開滾燙的水溫"
+        },
+        {
+          "key": "B",
+          "text": "牠在極端深海環境中不只勉強求生，甚至展現驚人的生命力"
+        },
+        {
+          "key": "C",
+          "text": "牠的鐵質外殼在高水壓下非常容易碎裂受損"
+        },
+        {
+          "key": "D",
+          "text": "海洋生物學家對牠的生存方式已經完全習以為常"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "not just... but that it actually thrives 是遞進結構，重點落在後半句「不只存活，而是蓬勃繁衍」。",
+      "phraseNote": "not just A, but B（不只是 A，而且還是 B）；thrive（蓬勃生長）。",
+      "tip": "留意強調句 What truly astonishes... 以及轉折遞進的 actually thrives。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "controversy / tug-of-war",
+      "sentence": "Deep-sea mining has turned into a bitter tug-of-war: tech firms want rare metals for batteries, whereas ecologists warn we could wipe out species we haven't even named yet.",
+      "sentenceZh": "深海採礦已演變成一場激烈的拉鋸戰：科技公司想要電池所需的稀有金屬，而生態學家則警告我們可能會消滅連名字都還沒取的物種。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m04.mp3",
+      "prompt": "根據這句話，深海採礦引發爭議的核心原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "科技公司與生態學家都認為深海沒有足夠的稀有金屬"
+        },
+        {
+          "key": "B",
+          "text": "電池製造商拒絕使用任何來自陸地礦場的金屬原料"
+        },
+        {
+          "key": "C",
+          "text": "深海物種的命名程序過於繁瑣，拖慢了採礦進度"
+        },
+        {
+          "key": "D",
+          "text": "產業對稀有金屬的需求與保護未知深海生態之間存在嚴重衝突"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "whereas 清楚呈現科技公司（要稀有金屬）與生態學家（怕消滅未知物種）兩方的對立立場。",
+      "phraseNote": "wipe out（徹底消滅）；whereas（然而，用於對比兩方觀點）。",
+      "tip": "聽到冒號後的對比結構與 whereas，快速抓住雙方各自在乎的核心利益。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "consensus / administrative",
+      "sentence": "Even though scientists have reached a clear consensus on protecting volcanic vents, administrative red tape still slows down every new marine reserve.",
+      "sentenceZh": "即使科學界已就保護海底火山口達成明確共識，繁瑣的行政程序仍然拖慢了每一座新海洋保護區的設立。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m05.mp3",
+      "prompt": "說話者對目前設立海洋保護區的進度抱持什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對行政效率低落拖累保育進度感到無奈與不滿"
+        },
+        {
+          "key": "B",
+          "text": "認為科學家之間意見分歧才是最大的阻礙"
+        },
+        {
+          "key": "C",
+          "text": "讚賞行政單位在審核保護區時展現的高效率"
+        },
+        {
+          "key": "D",
+          "text": "覺得海底火山口不需要額外設立任何保護區"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Even though 點出「科學界已有共識」，後半句用 red tape still slows down 表達對行政繁文縟節的不滿。",
+      "phraseNote": "red tape（繁文縟節、冗長行政手續）；slow down（拖慢）。",
+      "tip": "Even though 後面通常是讓步背景，說話者真正的抱怨或重點在後半句。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "columnist / conception",
+      "sentence": "At first, that famous columnist ridiculed wireless telegraphy as a passing fad, yet within a decade it completely transformed global communication.",
+      "sentenceZh": "起初，那位知名專欄作家嘲笑無線電報不過是一時流行，但不到十年，它就徹底改變了全球通訊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m06.mp3",
+      "prompt": "說話者提到這位專欄作家的目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "證明專欄作家在科技趨勢預測上一向極為精準"
+        },
+        {
+          "key": "B",
+          "text": "說明無線電報在十年後便因退流行而遭淘汰"
+        },
+        {
+          "key": "C",
+          "text": "藉由先前的看衰與後來的成功對比，凸顯這項科技影響之大"
+        },
+        {
+          "key": "D",
+          "text": "指出媒體評論成功阻止了無線電報的普及"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "At first... ridiculed 與 yet... completely transformed 形成強烈反差，用來突顯無線電報的劃時代影響。",
+      "phraseNote": "a passing fad（一時的流行）；ridicule（嘲笑、奚落）。",
+      "tip": "注意時間對比 At first 與 within a decade，以及轉折詞 yet 帶出的實際結果。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "bulk / technological",
+      "sentence": "Thanks to recent technological leaps, unmanned probes now handle the bulk of risky seabed mapping so human crews can stay safely aboard ship.",
+      "sentenceZh": "多虧近期的科技大躍進，無人探測器現在承擔了大部分高風險的海床測繪工作，讓研究人員能安全留在船上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m07.mp3",
+      "prompt": "說話者對無人探測器在深海研究中的角色持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為無人探測器讓研究人員失去親自觀察的機會，弊大於利"
+        },
+        {
+          "key": "B",
+          "text": "肯定科技進步讓無人設備分擔危險任務，大幅提升人員安全"
+        },
+        {
+          "key": "C",
+          "text": "指出無人探測器目前只能處理極少數的淺海測繪工作"
+        },
+        {
+          "key": "D",
+          "text": "擔心無人探測器的操作費用過高，難以取代人力"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Thanks to（多虧了）帶有正面肯定的語氣，搭配 stay safely aboard ship 強調科技提升安全性的好處。",
+      "phraseNote": "unmanned probes（無人探測器）；handle the bulk of（承擔大部分）。",
+      "tip": "句首的 Thanks to 通常是正面評價的強烈訊號。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "tendency / mirror reality",
+      "sentence": "When we stare at fuzzy images from distant planets, our natural tendency to spot familiar faces can easily fool us into thinking illusions mirror reality.",
+      "sentenceZh": "當我們盯著來自遙遠行星的模糊影像時，天生想辨認熟悉形狀的傾向很容易騙我們以為錯覺反映了現實。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m08.mp3",
+      "prompt": "說話者藉這句話想提醒聽眾注意什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "遙遠行星上確實存在許多酷似人類臉孔的天然岩石"
+        },
+        {
+          "key": "B",
+          "text": "現代太空望遠鏡的鏡頭普遍有嚴重模糊的瑕疵"
+        },
+        {
+          "key": "C",
+          "text": "人們不應該花費時間研究來自遙遠星球的影像資料"
+        },
+        {
+          "key": "D",
+          "text": "人類大腦容易在模糊影像中過度腦補，把錯覺當成真實"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "natural tendency... can easily fool us 清楚點出人類心理傾向會導致誤判，把錯覺當作現實。",
+      "phraseNote": "fool someone into V-ing（騙使某人誤以為⋯⋯）；fuzzy images（模糊影像）。",
+      "tip": "留意 fool us into thinking 這個片語，它直接暗示後面的想法是錯誤的。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "advocate / fragile",
+      "sentence": "Dr. Lin doesn't oppose all ocean research, of course; she simply advocates stricter rules so heavy equipment won't crush fragile deep-sea habitats.",
+      "sentenceZh": "林博士當然不是反對所有海洋研究；她只是提倡更嚴格的規範，避免重型設備壓毀脆弱的深海棲地。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m09.mp3",
+      "prompt": "說話者想幫林博士澄清什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她並非反對海洋探索，而是主張在研究中加強對脆弱棲地的保護"
+        },
+        {
+          "key": "B",
+          "text": "她要求立即全面禁止任何形式的深海科學考察"
+        },
+        {
+          "key": "C",
+          "text": "她認為重型設備對深海棲地不會造成任何實質破壞"
+        },
+        {
+          "key": "D",
+          "text": "她打算親自設計更輕巧的潛艇來取代現有研究船"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "doesn't oppose all...; she simply advocates... 是典型的澄清句型，排除極端誤解並點出真實訴求。",
+      "phraseNote": "simply advocates（只是提倡）；fragile habitats（脆弱棲地）。",
+      "tip": "聽到 doesn't oppose..., simply... 就知道說話者在幫某人釐清並非全盤反對。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "satellite / predict",
+      "sentence": "People often complain about weather forecasts, yet they rarely realize how many orbiting satellites work around the clock just to predict one approaching storm.",
+      "sentenceZh": "人們經常抱怨氣象預報，卻很少意識到為了預測一場逼近的風暴，有多少繞行軌道的衛星正日以繼夜地運作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m10.mp3",
+      "prompt": "說話者對一般大眾抱怨氣象預報的現象有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為氣象衛星經常故障，因此大眾的抱怨完全合理"
+        },
+        {
+          "key": "B",
+          "text": "建議減少氣象衛星數量，改用傳統地面觀測就好"
+        },
+        {
+          "key": "C",
+          "text": "認為大眾忽略了背後龐大衛星系統不分晝夜運作的努力"
+        },
+        {
+          "key": "D",
+          "text": "指出目前的衛星技術仍無法預測任何熱帶風暴的動向"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "yet they rarely realize 帶出說話者為氣象科技抱不平、提醒大眾別低估幕後努力的語氣。",
+      "phraseNote": "work around the clock（日以繼夜地運作）；approaching storm（逼近的風暴）。",
+      "tip": "注意 complain 與 rarely realize 的對比，說話者站在肯定衛星系統的一方。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "timetable / technician",
+      "sentence": "Yes, pushing back the dive timetable is frustrating, but I'd much rather give the technicians an extra afternoon than risk a sensor failure two miles underwater.",
+      "sentenceZh": "沒錯，延後下潛時間表確實令人沮喪，但我寧可多給技師一個下午檢查，也不願冒著在海下兩英里感測器故障的風險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m11.mp3",
+      "prompt": "說話者對延後下潛時間表持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為技師動作太慢，應該照原訂時間準時下潛"
+        },
+        {
+          "key": "B",
+          "text": "雖然覺得可惜，但認為為了水下安全而延後是值得的"
+        },
+        {
+          "key": "C",
+          "text": "打算取消整趟深海任務，因為感測器已經徹底損壞"
+        },
+        {
+          "key": "D",
+          "text": "覺得海下兩英里的環境對感測器不會有任何影響"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Yes... is frustrating, but I'd much rather A than B 清楚表達「安全優先於進度」的務實取捨。",
+      "phraseNote": "push back（延後）；would rather A than B（寧可 A 也不願 B）。",
+      "tip": "聽到 would much rather A than B，答案一定偏向說話者選擇的 A（多花時間確保安全）。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "clause / consensus",
+      "sentence": "Without an enforcement clause, even the noblest space treaty ends up being little more than a polite promise on paper.",
+      "sentenceZh": "如果沒有執行條款，再崇高的太空條約最終也不過是紙上一句客套的承諾罷了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m12.mp3",
+      "prompt": "說話者對太空條約的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要條約立意夠崇高，各國自然就會嚴格遵守"
+        },
+        {
+          "key": "B",
+          "text": "太空條約應該盡量用客氣的文字撰寫，避免引發爭執"
+        },
+        {
+          "key": "C",
+          "text": "目前所有的國際太空條約都已經具備完善的罰則"
+        },
+        {
+          "key": "D",
+          "text": "缺乏具體執行條款的條約將流於形式，難以發揮約束力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Without... ends up being little more than a polite promise 強烈批判沒有執行機制的條約只是空談。",
+      "phraseNote": "little more than（不過是、幾乎只是）；on paper（紙上談兵、停留在紙面）。",
+      "tip": "聽到 little more than 要警覺，這是否定或貶低該事物實際效用的關鍵片語。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "voyage / shed light on",
+      "sentence": "Critics wondered why we spend millions on a single deep-ocean voyage, until the mud samples shed light on bacteria that could inspire new antibiotics.",
+      "sentenceZh": "批評者曾質疑我們為何要花費數百萬進行單趟深海航行，直到海泥樣本揭露了可能啟發新抗生素的細菌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m13.mp3",
+      "prompt": "說話者想透過這件事證明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "看似昂貴的深海探索，往往能帶來造福醫學與人類的意外價值"
+        },
+        {
+          "key": "B",
+          "text": "深海航行花費太高，未來應該將經費全數轉移到陸地醫院"
+        },
+        {
+          "key": "C",
+          "text": "批評者一開始就大力支持採集海泥樣本來研發新藥"
+        },
+        {
+          "key": "D",
+          "text": "深海泥土中的細菌對人類健康造成嚴重威脅，不應帶回實驗室"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Critics wondered why..., until... shed light on 用實際醫療應用反駁先前的經費質疑。",
+      "phraseNote": "shed light on（闡明、帶來新發現）；inspire new antibiotics（啟發新抗生素）。",
+      "tip": "注意 Critics wondered... until... 的轉折結構，until 後面才是真正扭轉局勢的關鍵成果。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "articulate / youthful",
+      "sentence": "Despite her youthful appearance, Maya articulated the satellite budget so persuasively that even the toughest committee members nodded in agreement.",
+      "sentenceZh": "儘管瑪雅外表看起來很年輕，她闡述衛星預算時極具說服力，連最嚴苛的委員都點頭同意。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m14.mp3",
+      "prompt": "這句話主要想稱讚瑪雅的哪項特質？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她懂得利用年輕的外表博取委員會的同情"
+        },
+        {
+          "key": "B",
+          "text": "她大幅刪減了衛星預算，讓所有委員省下開支"
+        },
+        {
+          "key": "C",
+          "text": "她表達清晰且具說服力，憑實力贏得嚴格委員的認可"
+        },
+        {
+          "key": "D",
+          "text": "她在會議中保持沉默，避免與資深委員發生爭執"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Despite her youthful appearance 與 articulated... so persuasively 強調她的專業口條與說服力超越年齡刻板印象。",
+      "phraseNote": "so... that...（如此⋯⋯以至於⋯⋯）；nod in agreement（點頭表示同意）。",
+      "tip": "Despite 引導的是外在印象，真正的讚美落在後半句的 persuasively 與 nodded in agreement。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "go over / chaos",
+      "sentence": "If the ground crew had taken ten minutes to go over the signal log, we could have avoided all that chaos during last night's broadcast.",
+      "sentenceZh": "如果地面團隊當時肯花十分鐘仔細檢視訊號紀錄，我們昨晚轉播時就能避免那一場混亂了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m15.mp3",
+      "prompt": "說話者對昨晚轉播發生的混亂抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為昨晚的突發狀況純屬天災，地面團隊已盡力而為"
+        },
+        {
+          "key": "B",
+          "text": "覺得那場混亂原本只要事前花點時間檢查就能輕易避免"
+        },
+        {
+          "key": "C",
+          "text": "讚許地面團隊在十分鐘內就迅速化解了轉播危機"
+        },
+        {
+          "key": "D",
+          "text": "認為訊號紀錄太過冗長，根本沒有必要事先檢查"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "If... had taken..., we could have avoided... 是與過去事實相反的假設語氣，帶有明顯的惋惜與責怪。",
+      "phraseNote": "could have avoided（本來可以避免的）；go over（仔細檢查）。",
+      "tip": "聽到與過去事實相反的假設語氣 If... had..., could have...，通常隱含「早知道就該這麼做」的遺憾。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "lead to / experiment with",
+      "sentence": "Not every lab experiment leads to an instant breakthrough, yet even failed trials quietly teach technicians what to adjust next time.",
+      "sentenceZh": "並非每次實驗室試驗都能立刻帶來突破，但即便是失敗的嘗試，也會默默教會技師下次該如何調整。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m16.mp3",
+      "prompt": "說話者對「失敗的實驗」抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為失敗的實驗只是浪費經費，應該盡量避免嘗試新方法"
+        },
+        {
+          "key": "B",
+          "text": "指出唯有立刻帶來突破的實驗才值得被記錄下來"
+        },
+        {
+          "key": "C",
+          "text": "覺得技師如果不夠熟練，就應該立刻更換研究團隊"
+        },
+        {
+          "key": "D",
+          "text": "肯定失敗經驗的價值，認為它能為下一次改進提供關鍵線索"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "yet even failed trials quietly teach... 轉折出對失敗經驗的正面肯定。",
+      "phraseNote": "an instant breakthrough（立即的突破）；failed trials（失敗的嘗試）。",
+      "tip": "聽到 Not every... yet even...，說話者的核心觀點在後半句對失敗的正面詮釋。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "keep track of / vast",
+      "sentence": "With oceans this vast, relying on research ships alone is like trying to map a whole forest using only a tiny flashlight.",
+      "sentenceZh": "面對如此遼闊的海洋，單靠研究船來探索，就好比想只拿一支小手電筒繪製整座森林的地圖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m17.mp3",
+      "prompt": "說話者用「小手電筒與整座森林」的比喻想表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只靠研究船的涵蓋範圍遠遠不夠，需要搭配衛星等更廣域的工具"
+        },
+        {
+          "key": "B",
+          "text": "研究船上的照明設備過於老舊，需要全面更換為新型探照燈"
+        },
+        {
+          "key": "C",
+          "text": "探索森林比繪製深海地圖困難得多，耗時也更長"
+        },
+        {
+          "key": "D",
+          "text": "研究船已經足夠繪製整個海洋的精細地圖，無須其他輔助"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "like trying to map a whole forest using only a tiny flashlight 生動凸顯「單靠研究船」規模太小、遠不足以覆蓋廣闊海洋。",
+      "phraseNote": "rely on A alone（單單仰賴 A）；tiny flashlight（小手電筒，比喻視野有限）。",
+      "tip": "遇到類比句 is like... 時，抓住「極大（整座森林）」對比「極小（小手電筒）」的落差。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "against all odds / survive",
+      "sentence": "Finding life thriving around boiling ocean vents against all odds has convinced astrobiologists to keep searching for microbes on icy moons.",
+      "sentenceZh": "發現生命竟能克服萬難在滾燙的海底熱泉旁繁衍，讓天體生物學家深信應該繼續在冰封衛星上尋找微生物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m18.mp3",
+      "prompt": "深海熱泉的發現對太空探索帶來了什麼影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓科學家斷定外太空的冰封衛星絕不可能孕育任何生命"
+        },
+        {
+          "key": "B",
+          "text": "證明地球上的海洋生物其實最早來自其他行星的衛星"
+        },
+        {
+          "key": "C",
+          "text": "鼓舞科學家相信極端環境也能有生命，因此更有信心探索冰封衛星"
+        },
+        {
+          "key": "D",
+          "text": "迫使太空總署暫停所有衛星任務，轉而專注研究海底火山"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "has convinced astrobiologists to keep searching 說明深海極端生命的發現擴展了科學家對外星生命可能性的信心。",
+      "phraseNote": "convince someone to V（說服某人做某事）；icy moons（冰封衛星）。",
+      "tip": "留意因果動詞 convinced，前因是深海生命克服萬難存活，後果是更有信心探索外太空。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "stand the test of time / telegraph",
+      "sentence": "Although the brass telegraph key now sits in a museum, the core idea of turning messages into coded pulses still stands the test of time in modern digital networks.",
+      "sentenceZh": "雖然黃銅電報鍵如今靜靜躺在博物館裡，但將訊息轉為編碼脈衝的核心概念，在現代數位網路中依然經得起時間考驗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/m19.mp3",
+      "prompt": "說話者想透過電報與現代網路的比較表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "現代數位網路的傳輸速度其實不如早期的黃銅電報"
+        },
+        {
+          "key": "B",
+          "text": "舊硬體雖已被淘汰，但背後的編碼核心概念至今依然適用"
+        },
+        {
+          "key": "C",
+          "text": "博物館應該把現代網路設備也一併收藏展示"
+        },
+        {
+          "key": "D",
+          "text": "數位網路已經完全捨棄了過去電報時代的所有運作原理"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Although... sits in a museum 與 the core idea... still stands the test of time 對比「外殼過時」與「核心原理歷久彌新」。",
+      "phraseNote": "coded pulses（編碼脈衝）；stand the test of time（經得起時間考驗）。",
+      "tip": "Although 帶出舊事物退場，後半句的 still 才是說話者想強調的延續價值。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "push the boundaries / reality",
+      "sentence": "Exploring deep trenches and distant stars may sound like science fiction, yet pushing those boundaries often turns yesterday's fantasy into tomorrow's everyday reality.",
+      "sentenceZh": "探索深海海溝與遙遠星辰聽起來或許像科幻小說，但不斷突破這些邊界，往往會把昨日的幻想化為明日的日常現實。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/m20.mp3",
+      "prompt": "說話者對探索深海與太空抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這些領域太過不切實際，只適合當作科幻小說題材"
+        },
+        {
+          "key": "B",
+          "text": "擔心過度探索深海與太空會讓人類忽略眼前的現實生活"
+        },
+        {
+          "key": "C",
+          "text": "認為人類目前的科技早已觸及極限，無法再有任何突破"
+        },
+        {
+          "key": "D",
+          "text": "抱持樂觀與鼓勵的態度，相信前沿探索終將帶來實際應用"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "may sound like science fiction, yet... turns yesterday's fantasy into tomorrow's everyday reality 展現高度正向與鼓舞的態度。",
+      "phraseNote": "push the boundaries（突破極限）；turn A into B（把 A 轉化為 B）。",
+      "tip": "聽到 may sound like..., yet...，通常表示說話者要推翻「不切實際」的刻板印象。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you get a chance to watch that documentary about iron-shelled snails living near deep-sea vents?",
+      "stemZh": "你有機會看那部介紹住在深海熱泉旁的鐵殼海螺的紀錄片嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I ironed my uniform before leaving for school.",
+          "zh": "有啊，我出門上學前就把制服燙好了。",
+          "audio": "sail-listening/audio/G2-L26/r01_a.mp3",
+          "trap": "同字陷阱：把 iron-shelled（鐵殼的）誤聯想到動詞 iron（燙衣服）。"
+        },
+        {
+          "key": "B",
+          "text": "I did! I couldn't believe a living creature can survive that much heat and pressure.",
+          "zh": "我看了！真不敢相信活生生的生物竟然能承受那麼高的熱度與水壓。",
+          "audio": "sail-listening/audio/G2-L26/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the ticket office closed right after the afternoon concert.",
+          "zh": "沒有，售票處在下午的音樂會結束後就關門了。",
+          "audio": "sail-listening/audio/G2-L26/r01_c.mp3",
+          "trap": "文意離題：沒回應紀錄片內容。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my biology notebook tomorrow morning.",
+          "zh": "沒問題，你明天早上可以借我的生物筆記本。",
+          "audio": "sail-listening/audio/G2-L26/r01_d.mp3",
+          "trap": "答非所問：對方問有沒有看紀錄片，不是要借筆記。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "watch that documentary about iron-shelled snails ↔ I did! couldn't believe a living creature can survive that much heat and pressure",
+      "explanation": "問句詢問是否看過深海鐵殼海螺的紀錄片，(B) 回答「看了」並分享對牠耐高溫高壓的驚嘆，最自然合邏輯。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Could you help me go over the satellite data before I hand it in to Professor Chen?",
+      "stemZh": "在我把衛星數據交給陳教授之前，你能幫我仔細檢視一遍嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No thanks, I already went over the bridge on my way home.",
+          "zh": "不用謝，我回家的路上已經過了那座橋。",
+          "audio": "sail-listening/audio/G2-L26/r02_a.mp3",
+          "trap": "片語誤解：把 go over（仔細檢視）誤會成字面的「走過」。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the professor's office is on the third floor.",
+          "zh": "是的，教授的辦公室在三樓。",
+          "audio": "sail-listening/audio/G2-L26/r02_b.mp3",
+          "trap": "答非所問：對方請求幫忙檢查數據，不是問辦公室位置。"
+        },
+        {
+          "key": "C",
+          "text": "The weather forecast says it might rain all weekend.",
+          "zh": "氣象預報說整個週末可能都會下雨。",
+          "audio": "sail-listening/audio/G2-L26/r02_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Of course—send me the file and I'll check the numbers right away.",
+          "zh": "當然沒問題——把檔案傳給我，我馬上幫你核對數字。",
+          "audio": "sail-listening/audio/G2-L26/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "help me go over the satellite data ↔ send me the file and I'll check the numbers right away",
+      "explanation": "對方請求幫忙複查衛星數據（go over），(D) 爽快答應並請對方傳檔案過來核對，最貼切。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why did the marine research team push back tomorrow's dive timetable?",
+      "stemZh": "海洋研究團隊為什麼延後了明天的下潛時間表？",
+      "stemAudio": "sail-listening/audio/G2-L26/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because a technician spotted a tiny leak in one of the pressure sensors.",
+          "zh": "因為有位技師在其中一個壓力感測器發現了微小滲漏。",
+          "audio": "sail-listening/audio/G2-L26/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "They pushed the dining table closer to the window for more light.",
+          "zh": "他們把餐桌推得離窗戶更近，好讓光線更充足。",
+          "audio": "sail-listening/audio/G2-L26/r03_b.mp3",
+          "trap": "音近與詞彙陷阱：把 push back timetable 誤聽成 push the dining table。"
+        },
+        {
+          "key": "C",
+          "text": "Tomorrow's lecture starts promptly at nine in the auditorium.",
+          "zh": "明天的演講九點整在大禮堂準時開始。",
+          "audio": "sail-listening/audio/G2-L26/r03_c.mp3",
+          "trap": "文意離題：未回答下潛延後的原因。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I really enjoyed visiting the aquarium last summer.",
+          "zh": "是的，我去年夏天去水族館玩得很開心。",
+          "audio": "sail-listening/audio/G2-L26/r03_d.mp3",
+          "trap": "答非所問：Why 問句不能用 Yes 回答。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why push back tomorrow's dive timetable ↔ Because a technician spotted a tiny leak in one of the pressure sensors",
+      "explanation": "問句詢問延後下潛進度的原因，(A) 用 Because 說明技師發現感測器滲漏，完全切題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Wait—did astronomers back then really believe those dark lines on Mars were artificial canals?",
+      "stemZh": "等等——當時的天文學家真的相信火星上那些暗線是人工運河嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I prefer watching nature channels rather than sports.",
+          "zh": "不，比起體育台，我更喜歡看自然頻道。",
+          "audio": "sail-listening/audio/G2-L26/r04_a.mp3",
+          "trap": "音近陷阱：把 canals（運河）聽成 channels（電視頻道）。"
+        },
+        {
+          "key": "B",
+          "text": "The art gallery downtown is closed every Monday.",
+          "zh": "市中心的美術館每週一休館。",
+          "audio": "sail-listening/audio/G2-L26/r04_b.mp3",
+          "trap": "詞彙聯想陷阱：只抓到 artificial 聯想到 art。"
+        },
+        {
+          "key": "C",
+          "text": "Many of them did, until clearer telescope photos proved they were just shadows.",
+          "zh": "確實有不少人相信，直到更清晰的望遠鏡照片證明那只是陰影。",
+          "audio": "sail-listening/audio/G2-L26/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can draw a straight line with this ruler.",
+          "zh": "沒問題，我可以用這把尺畫出一條直線。",
+          "audio": "sail-listening/audio/G2-L26/r04_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "really believe dark lines on Mars were artificial canals ↔ Many of them did, until clearer telescope photos proved they were just shadows",
+      "explanation": "對方驚訝地確認早期天文學家是否真的相信火星運河，(C) 回應「確實有不少人相信」並補充後來被照片推翻的經過，最自然。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Do you think those repeating radio signals were really sent from another planet, or was it just a coincidence?",
+      "stemZh": "你覺得那些重複的無線電訊號真的是從別的星球傳來的，還是只是巧合？",
+      "stemAudio": "sail-listening/audio/G2-L26/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm pretty sure it's just interference from an orbiting satellite—pure coincidence.",
+          "zh": "我很確定那只是繞行衛星造成的干擾——純屬巧合。",
+          "audio": "sail-listening/audio/G2-L26/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I have complete confidence in our basketball team this year.",
+          "zh": "是的，我對我們籃球隊今年的表現充滿信心。",
+          "audio": "sail-listening/audio/G2-L26/r05_b.mp3",
+          "trap": "音近陷阱：把 coincidence（巧合）聽成 confidence（信心）。"
+        },
+        {
+          "key": "C",
+          "text": "The radio station plays classical music every Friday night.",
+          "zh": "那個廣播電台每週五晚上都會播放古典音樂。",
+          "audio": "sail-listening/audio/G2-L26/r05_c.mp3",
+          "trap": "文意離題：只抓到 radio 一詞。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't planted any flowers in the backyard yet.",
+          "zh": "沒有，我還沒在後院種任何花。",
+          "audio": "sail-listening/audio/G2-L26/r05_d.mp3",
+          "trap": "音近陷阱：把 planet（行星）聽成 planted（種植）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "another planet or just a coincidence ↔ interference from an orbiting satellite—pure coincidence",
+      "explanation": "選擇問句詢問外星訊號還是巧合，(A) 明確選出「純屬巧合」並給出衛星干擾的合理推測。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "How did the committee finally settle the controversy over deep-sea mineral mining?",
+      "stemZh": "委員會最後是怎麼平息深海礦物開採的爭議的？",
+      "stemAudio": "sail-listening/audio/G2-L26/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It's still a tough conversation, so let's talk after lunch.",
+          "zh": "這還是個艱難的對話，我們午餐後再聊吧。",
+          "audio": "sail-listening/audio/G2-L26/r06_a.mp3",
+          "trap": "音近陷阱：把 controversy（爭議）與 conversation（對話）混淆。"
+        },
+        {
+          "key": "B",
+          "text": "They haven't yet—nations are still struggling to reach a consensus on safety clauses.",
+          "zh": "還沒解決呢——各國至今仍在為安全條款難以達成共識。",
+          "audio": "sail-listening/audio/G2-L26/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I bought a bottle of mineral water at the convenience store.",
+          "zh": "我在便利商店買了一瓶礦泉水。",
+          "audio": "sail-listening/audio/G2-L26/r06_c.mp3",
+          "trap": "同字陷阱：把 mineral mining 誤聯想到 mineral water。"
+        },
+        {
+          "key": "D",
+          "text": "The museum opens a new exhibit on fossils next month.",
+          "zh": "博物館下個月會推出新的化石特展。",
+          "audio": "sail-listening/audio/G2-L26/r06_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How did the committee settle the controversy ↔ They haven't yet—still struggling to reach a consensus",
+      "explanation": "問句問委員會如何解決爭議，(B) 說明其實尚未解決，各國仍在為條款尋求共識，非常道地。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "What impressed you most about Dr. Wu's talk on space telescopes?",
+      "stemZh": "吳博士關於太空望遠鏡的演講，哪一點最令你印象深刻？",
+      "stemAudio": "sail-listening/audio/G2-L26/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She left her umbrella near the front entrance of the hall.",
+          "zh": "她把雨傘忘在禮堂正門入口附近了。",
+          "audio": "sail-listening/audio/G2-L26/r07_a.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the lecture lasted nearly two hours without a break.",
+          "zh": "是的，這場演講沒有休息，持續了將近兩小時。",
+          "audio": "sail-listening/audio/G2-L26/r07_b.mp3",
+          "trap": "答非所問：What 問句不能用 Yes 回應。"
+        },
+        {
+          "key": "C",
+          "text": "I've never seen a speaker articulate complex physics so clearly and effortlessly.",
+          "zh": "我從沒見過哪位講者能把複雜的物理學闡述得如此清晰流暢。",
+          "audio": "sail-listening/audio/G2-L26/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I think the telescope is way too heavy to carry upstairs.",
+          "zh": "我覺得這支望遠鏡太重了，搬不上樓。",
+          "audio": "sail-listening/audio/G2-L26/r07_d.mp3",
+          "trap": "離題誤解：對方談的是演講內容與表現，非搬運望遠鏡。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What impressed you most about Dr. Wu's talk ↔ articulate complex physics so clearly and effortlessly",
+      "explanation": "問句詢問演講最令人印象深刻之處，(C) 稱讚講者能將複雜物理清楚表達（articulate），最符合語境。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Isn't it risky to send human divers down to map the deepest ocean trenches?",
+      "stemZh": "派人類潛水員下潛去測繪最深的海溝，不會太危險嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the map of the subway system is printed on the wall.",
+          "zh": "不會，地鐵系統的地圖就印在牆上。",
+          "audio": "sail-listening/audio/G2-L26/r08_a.mp3",
+          "trap": "同字陷阱：把動詞 map（測繪）聯想到地鐵地圖。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, I can drive you to the harbor before seven.",
+          "zh": "沒問題，我七點前可以開車載你去港口。",
+          "audio": "sail-listening/audio/G2-L26/r08_b.mp3",
+          "trap": "音近陷阱：把 divers（潛水員）聽成 drive（開車）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the trench coat is on sale at the department store.",
+          "zh": "對啊，那件風衣正在百貨公司特價中。",
+          "audio": "sail-listening/audio/G2-L26/r08_c.mp3",
+          "trap": "同字陷阱：把 ocean trenches（海溝）誤聯想到 trench coat（風衣）。"
+        },
+        {
+          "key": "D",
+          "text": "It definitely would be, which is why robotic probes now handle the bulk of that work.",
+          "zh": "那肯定非常危險，所以現在大部分的工作都交給機械探測器處理了。",
+          "audio": "sail-listening/audio/G2-L26/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "risky to send human divers ↔ definitely would be, which is why robotic probes handle the bulk of that work",
+      "explanation": "對方質疑派人類下潛深海溝太危險，(D) 認同很危險並順勢補充目前改由無人探測器承擔大部分工作。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "How do scientists keep track of shifting currents across such a vast ocean?",
+      "stemZh": "科學家是怎麼在如此廣闊的海洋中追蹤不斷變化的洋流的？",
+      "stemAudio": "sail-listening/audio/G2-L26/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They combine data from orbiting satellites with thousands of floating sensors.",
+          "zh": "他們結合了繞行衛星的數據以及數千個漂浮感測器的資料。",
+          "audio": "sail-listening/audio/G2-L26/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The runner broke the school record on the outdoor track yesterday.",
+          "zh": "那位跑者昨天在戶外跑道打破了校史紀錄。",
+          "audio": "sail-listening/audio/G2-L26/r09_b.mp3",
+          "trap": "同字陷阱：把 keep track of（追蹤）的 track 誤聽成跑道。"
+        },
+        {
+          "key": "C",
+          "text": "Currently, our library allows students to borrow up to five books.",
+          "zh": "目前我們圖書館允許學生一次借閱最多五本書。",
+          "audio": "sail-listening/audio/G2-L26/r09_c.mp3",
+          "trap": "同源字陷阱：把 ocean currents（洋流）聯想到 currently（目前）。"
+        },
+        {
+          "key": "D",
+          "text": "It was a very fast boat, so we arrived twenty minutes early.",
+          "zh": "那艘船速度非常快，所以我們提早二十分鐘到了。",
+          "audio": "sail-listening/audio/G2-L26/r09_d.mp3",
+          "trap": "音近陷阱：把 vast（廣闊的）聽成 fast（快速的）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How keep track of shifting currents ↔ combine data from orbiting satellites with thousands of floating sensors",
+      "explanation": "問句詢問追蹤洋流的方法，(A) 具體回答「結合衛星數據與漂浮感測器」，完全切題。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why was the expedition ship stuck in port for three extra weeks?",
+      "stemZh": "那艘探險船為什麼在港口多滯留了三個星期？",
+      "stemAudio": "sail-listening/audio/G2-L26/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the crew wanted to paint the ship bright blue.",
+          "zh": "因為船員想把整艘船漆成亮藍色。",
+          "audio": "sail-listening/audio/G2-L26/r10_a.mp3",
+          "trap": "不合常理且偏離核心語境。"
+        },
+        {
+          "key": "B",
+          "text": "Administrative delays held up their environmental research permits.",
+          "zh": "行政延誤卡住了他們的環境研究許可證。",
+          "audio": "sail-listening/audio/G2-L26/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the port is only a ten-minute walk from the train station.",
+          "zh": "是的，港口離火車站走路只要十分鐘。",
+          "audio": "sail-listening/audio/G2-L26/r10_c.mp3",
+          "trap": "答非所問：Why 問句不能用 Yes 回應。"
+        },
+        {
+          "key": "D",
+          "text": "The ship returned safely after a six-month voyage across the Pacific.",
+          "zh": "這艘船在橫越太平洋六個月後安全返航了。",
+          "audio": "sail-listening/audio/G2-L26/r10_d.mp3",
+          "trap": "未回答滯留港口的具體原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why stuck in port for three extra weeks ↔ Administrative delays held up their environmental research permits",
+      "explanation": "問句問探險船滯留的原因，(B) 點出「行政延誤導致研究許可證卡關」，直接切中要害。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Do you really think sending a simple telegram across the ocean was a big deal back in the 1800s?",
+      "stemZh": "你真的覺得在十九世紀跨海發一封簡單的電報是什麼大事嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the program starts at eight on channel five.",
+          "zh": "是的，那個節目八點在第五台播出。",
+          "audio": "sail-listening/audio/G2-L26/r11_a.mp3",
+          "trap": "音近陷阱：把 telegram 聽成 program。"
+        },
+        {
+          "key": "B",
+          "text": "No, I prefer texting my friends instead of writing long emails.",
+          "zh": "不，比起寫長電子郵件，我更喜歡傳簡訊給朋友。",
+          "audio": "sail-listening/audio/G2-L26/r11_b.mp3",
+          "trap": "離題：未針對十九世紀的歷史背景回應。"
+        },
+        {
+          "key": "C",
+          "text": "Absolutely! Before that, messages took weeks by ship instead of minutes.",
+          "zh": "當然是大事！在那之前，訊息靠船運送要花好幾週，而不是幾分鐘。",
+          "audio": "sail-listening/audio/G2-L26/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I'm afraid the post office is closed for the national holiday.",
+          "zh": "恐怕郵局因為國定假日休館了。",
+          "audio": "sail-listening/audio/G2-L26/r11_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "was sending a telegram across the ocean a big deal ↔ Absolutely! messages took weeks by ship instead of minutes",
+      "explanation": "對方質疑早期跨海電報是否真有那麼重要，(C) 強烈肯定並以「從數週縮短到數分鐘」說明其劃時代意義。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why are conservationists so worried about testing mining machines near hydrothermal vents?",
+      "stemZh": "保育人士為什麼這麼擔心在深海熱泉附近測試採礦機？",
+      "stemAudio": "sail-listening/audio/G2-L26/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the conversation lasted much longer than they expected.",
+          "zh": "因為那場對話持續得比他們預期的久得多。",
+          "audio": "sail-listening/audio/G2-L26/r12_a.mp3",
+          "trap": "音近陷阱：把 conservationists（保育人士）聽成 conversation（對話）。"
+        },
+        {
+          "key": "B",
+          "text": "They plan to take the mining tour during summer vacation.",
+          "zh": "他們打算暑假期間去參加礦場導覽。",
+          "audio": "sail-listening/audio/G2-L26/r12_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "The test results will be posted online next Tuesday afternoon.",
+          "zh": "測驗結果下週二下午會公布在網路上。",
+          "audio": "sail-listening/audio/G2-L26/r12_c.mp3",
+          "trap": "同字陷阱：把 testing machines 聯想到考試成績。"
+        },
+        {
+          "key": "D",
+          "text": "Because even a short trial could stir up mud and wipe out fragile habitats.",
+          "zh": "因為哪怕只是短暫測試，都可能攪起泥沙並摧毀脆弱棲地。",
+          "audio": "sail-listening/audio/G2-L26/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why worried about testing mining machines ↔ even a short trial could stir up mud and wipe out fragile habitats",
+      "explanation": "問句詢問保育人士擔憂的原因，(D) 具體說明測試會攪動海床泥沙並破壞脆弱棲地，最合邏輯。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Have the marine biologists finished analyzing the volcanic rock samples from last month's voyage?",
+      "stemZh": "海洋生物學家分析完上個月航行採回來的火山岩樣本了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not quite—they're still checking a few unusual minerals under the microscope.",
+          "zh": "還沒完全結束——他們還在顯微鏡下檢查幾種不尋常的礦物。",
+          "audio": "sail-listening/audio/G2-L26/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the rock concert last month was completely sold out.",
+          "zh": "對啊，上個月那場搖滾演唱會的門票全數售罄。",
+          "audio": "sail-listening/audio/G2-L26/r13_b.mp3",
+          "trap": "同字陷阱：把 rock samples（岩石樣本）誤聯想到 rock concert（搖滾演唱會）。"
+        },
+        {
+          "key": "C",
+          "text": "I sampled three kinds of cheese at the farmer's market.",
+          "zh": "我在農夫市集試吃了三種起司。",
+          "audio": "sail-listening/audio/G2-L26/r13_c.mp3",
+          "trap": "詞義偏移：把科學樣本 samples 聯想到食物試吃。"
+        },
+        {
+          "key": "D",
+          "text": "No, we usually take the ferry when we visit the island.",
+          "zh": "沒有，我們去那座島時通常都搭渡輪。",
+          "audio": "sail-listening/audio/G2-L26/r13_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "finished analyzing the volcanic rock samples ↔ Not quite—still checking a few unusual minerals under the microscope",
+      "explanation": "問句確認是否分析完火山岩樣本，(A) 回答「還沒完全完成」並補充目前正在顯微鏡下檢驗礦物，最自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "I heard that famous newspaper columnist mocked your lab's new space project in yesterday's paper.",
+      "stemZh": "我聽說那位知名報紙專欄作家在昨天的報紙上嘲諷了你們實驗室的新太空計畫。",
+      "stemAudio": "sail-listening/audio/G2-L26/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the marble columns in the library look very impressive.",
+          "zh": "對啊，圖書館裡的大理石柱看起來氣勢非凡。",
+          "audio": "sail-listening/audio/G2-L26/r14_a.mp3",
+          "trap": "同根詞陷阱：把 columnist（專欄作家）聽成 columns（柱子）。"
+        },
+        {
+          "key": "B",
+          "text": "Let him talk—solid data will speak for itself once our satellite launches.",
+          "zh": "隨他說去吧——等我們的衛星升空後，扎實的數據自然會證明一切。",
+          "audio": "sail-listening/audio/G2-L26/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I already folded the newspaper and put it in the recycling bin.",
+          "zh": "我已經把報紙摺好放進回收桶了。",
+          "audio": "sail-listening/audio/G2-L26/r14_c.mp3",
+          "trap": "文意離題：只抓到 newspaper。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my project binder before class starts.",
+          "zh": "沒問題，上課前你可以借我的專題資料夾。",
+          "audio": "sail-listening/audio/G2-L26/r14_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "columnist mocked your lab's new space project ↔ Let him talk—solid data will speak for itself once our satellite launches",
+      "explanation": "對方轉述實驗室計畫遭專欄作家嘲諷，(B) 展現沉著自信「讓他說吧，等衛星發射後用數據說話」，最貼合語境。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What makes you think those new seabed samples might shed light on early life on Earth?",
+      "stemZh": "你為什麼覺得那些新的海床樣本或許能闡明地球早期生命的起源？",
+      "stemAudio": "sail-listening/audio/G2-L26/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please turn off the ceiling light before you leave the lab.",
+          "zh": "離開實驗室前請記得關掉天花板的燈。",
+          "audio": "sail-listening/audio/G2-L26/r15_a.mp3",
+          "trap": "同字陷阱：把 shed light on（闡明）的 light 誤解為電燈。"
+        },
+        {
+          "key": "B",
+          "text": "The backpack feels much lighter now that I took out the heavy books.",
+          "zh": "把厚重的書拿出來後，這個背包感覺輕多了。",
+          "audio": "sail-listening/audio/G2-L26/r15_b.mp3",
+          "trap": "同字陷阱：把 light 聯想到重量「輕的」。"
+        },
+        {
+          "key": "C",
+          "text": "Because the microbes inside them survive without sunlight, just like Earth's earliest cells.",
+          "zh": "因為裡面的微生物能在沒有陽光下存活，就跟地球最早的細胞一樣。",
+          "audio": "sail-listening/audio/G2-L26/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I woke up early this morning to catch the first bus.",
+          "zh": "對啊，我今天早上很早就起床趕第一班公車了。",
+          "audio": "sail-listening/audio/G2-L26/r15_d.mp3",
+          "trap": "同字陷阱：只抓到 early 一詞。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why might seabed samples shed light on early life ↔ microbes inside survive without sunlight, just like Earth's earliest cells",
+      "explanation": "問句詢問為何海床樣本有助了解早期生命，(C) 以「微生物不靠陽光存活、與早期細胞相似」作答，專業又精準。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Shouldn't our space agency add a stricter environmental clause before signing the agreement?",
+      "stemZh": "我們的太空機構在簽署協議前，是不是應該加上一條更嚴格的環境條款？",
+      "stemAudio": "sail-listening/audio/G2-L26/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, Santa Claus usually appears in the winter parade downtown.",
+          "zh": "對啊，聖誕老人通常會出現在市中心的冬季遊行裡。",
+          "audio": "sail-listening/audio/G2-L26/r16_a.mp3",
+          "trap": "同音陷阱：把 clause（條款）聽成 Santa Claus（聖誕老人）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the weather is much warmer than it was last week.",
+          "zh": "不會，天氣比上週暖和多了。",
+          "audio": "sail-listening/audio/G2-L26/r16_b.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "C",
+          "text": "I forgot to sign my name at the bottom of the permission slip.",
+          "zh": "我忘了在同意書最下方簽名了。",
+          "audio": "sail-listening/audio/G2-L26/r16_c.mp3",
+          "trap": "同字陷阱：只抓到 signing。"
+        },
+        {
+          "key": "D",
+          "text": "I completely agree—otherwise there's nothing stopping companies from leaving debris in orbit.",
+          "zh": "我完全同意——否則就沒有任何規範能阻止企業把太空垃圾留在軌道上。",
+          "audio": "sail-listening/audio/G2-L26/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "add a stricter environmental clause ↔ I completely agree—otherwise nothing stopping companies from leaving debris in orbit",
+      "explanation": "否定疑問句徵詢贊同「是否該加嚴環境條款」，(D) 表示完全同意並指出若不加規範將無法阻止軌道垃圾，最合邏輯。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why do you still experiment with older radio receivers when we already have high-speed satellites?",
+      "stemZh": "既然我們已經有高速衛星了，你為什麼還在試驗老舊的無線電接收器？",
+      "stemAudio": "sail-listening/audio/G2-L26/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because simple radio systems still work as a reliable backup during severe solar storms.",
+          "zh": "因為在嚴重的太陽風暴期間，簡單的無線電系統依然能當作可靠的備援。",
+          "audio": "sail-listening/audio/G2-L26/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The experiment takes place in room 204 every Wednesday afternoon.",
+          "zh": "這堂實驗課每週三下午在 204 教室進行。",
+          "audio": "sail-listening/audio/G2-L26/r17_b.mp3",
+          "trap": "答非所問：問的是為何試驗舊設備，不是問上課時間地點。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I received your birthday card in the mail yesterday.",
+          "zh": "有啊，我昨天在信箱裡收到你的生日卡片了。",
+          "audio": "sail-listening/audio/G2-L26/r17_c.mp3",
+          "trap": "同源字陷阱：把 receivers（接收器）聯想到 received（收到）。"
+        },
+        {
+          "key": "D",
+          "text": "High-speed trains make traveling between cities so convenient.",
+          "zh": "高鐵讓城市之間的往來變得非常方便。",
+          "audio": "sail-listening/audio/G2-L26/r17_d.mp3",
+          "trap": "同字陷阱：把 high-speed satellites 聯想到高鐵。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why still experiment with older radio receivers ↔ simple radio systems still work as a reliable backup during solar storms",
+      "explanation": "問句問為何仍測試舊型無線電接收器，(A) 說明在太陽風暴時它可作為可靠備援，理由充分。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Do you think this bold theory about underground oceans on distant moons will stand the test of time?",
+      "stemZh": "你認為關於遙遠衛星上有地下海洋的這個大膽理論，能經得起時間的考驗嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I didn't have enough time to finish the last math test.",
+          "zh": "沒有，我沒有足夠的時間寫完最後一張數學考卷。",
+          "audio": "sail-listening/audio/G2-L26/r18_a.mp3",
+          "trap": "同字陷阱：把 stand the test of time 誤解成「有時間寫完考卷」。"
+        },
+        {
+          "key": "B",
+          "text": "Only if future probes bring back direct chemical proof to back it up.",
+          "zh": "唯有未來的探測器帶回直接的化學證據來支持它，才有可能。",
+          "audio": "sail-listening/audio/G2-L26/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The full moon looked especially bright over the bay last night.",
+          "zh": "昨晚海灣上空的滿月看起來特別明亮。",
+          "audio": "sail-listening/audio/G2-L26/r18_c.mp3",
+          "trap": "文意離題：只抓到 moon。"
+        },
+        {
+          "key": "D",
+          "text": "Please stand in line until the museum doors open at nine.",
+          "zh": "請排隊等候，直到博物館九點開門。",
+          "audio": "sail-listening/audio/G2-L26/r18_d.mp3",
+          "trap": "同字陷阱：把 stand 誤聽成站著排隊。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "will this bold theory stand the test of time ↔ Only if future probes bring back direct chemical proof to back it up",
+      "explanation": "問句問新理論能否經得起時間考驗，(B) 條件式回答「唯有未來探測器帶回直接證據才行」，非常符合科學思維。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How come you're staying so late in the lab—are you trying to predict tomorrow's storm path?",
+      "stemZh": "你怎麼在實驗室待到這麼晚——你在試著預測明天的風暴路徑嗎？",
+      "stemAudio": "sail-listening/audio/G2-L26/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I brought a thick raincoat to protect myself from the wind.",
+          "zh": "對啊，我帶了一件厚雨衣來防風。",
+          "audio": "sail-listening/audio/G2-L26/r19_a.mp3",
+          "trap": "音近陷阱：把 predict（預測）聽成 protect（保護）。"
+        },
+        {
+          "key": "B",
+          "text": "The walking path around the lake is closed for repairs.",
+          "zh": "環湖步道目前正在整修封閉。",
+          "audio": "sail-listening/audio/G2-L26/r19_b.mp3",
+          "trap": "同字陷阱：把 storm path（風暴路徑）誤解成散步步道。"
+        },
+        {
+          "key": "C",
+          "text": "Pretty much—our latest satellite feed just came in, and I want to update the model.",
+          "zh": "差不多是這樣——我們最新的衛星訊號剛傳進來，我想更新一下模型。",
+          "audio": "sail-listening/audio/G2-L26/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the store stays open until ten o'clock on weekdays.",
+          "zh": "沒有，那家店平日營業到晚上十點。",
+          "audio": "sail-listening/audio/G2-L26/r19_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "trying to predict tomorrow's storm path ↔ Pretty much—latest satellite feed came in, want to update the model",
+      "explanation": "對方關心為何晚歸並猜測在預測風暴路徑，(C) 以「差不多是這樣」回應並說明要更新氣象模型，自然流暢。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Isn't it amazing how youthful curiosity can still push the boundaries of modern science?",
+      "stemZh": "充滿活力的好奇心至今仍能不斷突破現代科學的邊界，這點是不是很令人驚嘆？",
+      "stemAudio": "sail-listening/audio/G2-L26/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, this dictionary is really useful for looking up new phrases.",
+          "zh": "對啊，這本字典拿來查新片語真的非常有用。",
+          "audio": "sail-listening/audio/G2-L26/r20_a.mp3",
+          "trap": "音近陷阱：把 youthful（年輕有活力的）聽成 useful（有用的）。"
+        },
+        {
+          "key": "B",
+          "text": "Please don't push the door—you have to pull it toward you.",
+          "zh": "請別推那扇門——你得往自己這邊拉。",
+          "audio": "sail-listening/audio/G2-L26/r20_b.mp3",
+          "trap": "字面陷阱：把 push the boundaries（突破邊界）誤解成推門。"
+        },
+        {
+          "key": "C",
+          "text": "I'm curious about what we're having for dinner tonight.",
+          "zh": "我很好奇我們今天晚餐要吃什麼。",
+          "audio": "sail-listening/audio/G2-L26/r20_c.mp3",
+          "trap": "文意離題：只抓到 curious 的日常聯想。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely! Some of the biggest breakthroughs start with a student asking a simple question.",
+          "zh": "絕對是的！許多最重大的突破，都是從一位學生提出一個簡單的問題開始的。",
+          "audio": "sail-listening/audio/G2-L26/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "youthful curiosity can push the boundaries of science ↔ Definitely! biggest breakthroughs start with a student asking a simple question",
+      "explanation": "對方感嘆年輕的好奇心能推動科學突破，(D) 高度認同並舉學生提問開啟重大發現為例，回應極佳。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Early astronomers mistook shadows on Mars for man-made canals.",
+      "zh": "早期的天文學家把火星上的陰影誤認為人工運河。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd01.mp3",
+      "hint": "注意過去式動詞 mistook 與複合形容詞 man-made，以及句尾複數名詞。",
+      "phraseNote": "mistake A for B（把 A 誤認為 B）",
+      "tip": "shadows on Mars 連音流暢，canals 結尾的 -s 帶濁音 /z/。"
+    },
+    {
+      "id": "fd02",
+      "text": "Inventors soon began to experiment with wireless telegraph signals.",
+      "zh": "發明家很快便開始試驗無線電報訊號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd02.mp3",
+      "hint": "留意片語動詞 experiment with，以及修飾訊號的兩個名詞性定語。",
+      "phraseNote": "experiment with（拿⋯⋯做實驗）",
+      "tip": "experiment with 連讀時 t 音弱化，telegraph 結尾發 /f/ 音。"
+    },
+    {
+      "id": "fd03",
+      "text": "Deep-sea snails build iron shells almost like skilled blacksmiths.",
+      "zh": "深海海螺幾乎像熟練的鐵匠般替自己打造鐵殼。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd03.mp3",
+      "hint": "注意複合詞 Deep-sea 與 blacksmiths 的複數尾音。",
+      "phraseNote": "build iron shells（打造鐵質外殼）",
+      "tip": "skilled blacksmiths 的 d 音在 b 前不爆破，直接過渡到 blacksmiths。"
+    },
+    {
+      "id": "fd04",
+      "text": "Rare creatures survive under crushing pressure near volcanic vents.",
+      "zh": "罕見的生物在海底火山口附近足以壓碎物體的水壓下存活。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd04.mp3",
+      "hint": "留意動詞 survive 與介系詞片語 under crushing pressure。",
+      "phraseNote": "under crushing pressure（在驚人的壓力下）",
+      "tip": "crushing pressure 兩個詞都有 /ʃ/ 音，仔細區分拼法。"
+    },
+    {
+      "id": "fd05",
+      "text": "The robotic probe collected fresh mineral samples from the seabed.",
+      "zh": "這艘機械探測器從海床採集了新鮮的礦物樣本。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd05.mp3",
+      "hint": "注意過去式 collected 以及形容樣本的兩個字（新鮮的、礦物）。",
+      "phraseNote": "collect mineral samples（採集礦物樣本）",
+      "tip": "collected fresh 連音輕快，mineral 有三個音節別拼成 minimal。"
+    },
+    {
+      "id": "fd06",
+      "text": "Every technician must go over the timetable before diving.",
+      "zh": "每位技師在下潛前都必須仔細檢視時間表。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd06.mp3",
+      "hint": "留意單數名詞 technician、動詞片語 go over 與介系詞後的動名詞。",
+      "phraseNote": "go over（仔細檢視、複查）",
+      "tip": "go over 中間有自然的 /w/ 滑音相連，timetable 是單一複合字。"
+    },
+    {
+      "id": "fd07",
+      "text": "The strange radio pattern turned out to be pure coincidence.",
+      "zh": "那個奇特的無線電規律結果證明純屬巧合。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd07.mp3",
+      "hint": "注意片語 turned out to be 以及句尾表示巧合的名詞。",
+      "phraseNote": "turn out to be（結果證明是）；pure coincidence（純屬巧合）",
+      "tip": "turned out 連讀成 /tɜːrnd aʊt/，coincidence 重音在第二音節。"
+    },
+    {
+      "id": "fd08",
+      "text": "Orbiting satellites help scientists predict dangerous tropical storms early.",
+      "zh": "繞行軌道的衛星協助科學家提早預測危險的熱帶風暴。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd08.mp3",
+      "hint": "留意句首的現在分詞 Orbiting 與 help 後方的原形動詞。",
+      "phraseNote": "predict tropical storms（預測熱帶風暴）",
+      "tip": "satellites 與 scientists 兩個複數名詞的 -s 尾音都要聽清楚。"
+    },
+    {
+      "id": "fd09",
+      "text": "Frequent solar storms can trigger sudden chaos in global networks.",
+      "zh": "頻繁的太陽風暴可能在全球網路中引發突發混亂。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd09.mp3",
+      "hint": "注意句首形容詞 Frequent 與表示混亂的名詞拼法。",
+      "phraseNote": "trigger sudden chaos（引發突發混亂）",
+      "tip": "chaos 拼法含 ch 但發 /k/ 音，別拼成 kaos。"
+    },
+    {
+      "id": "fd10",
+      "text": "Plans for deep-sea mining immediately sparked worldwide environmental controversy.",
+      "zh": "深海採礦計畫立刻在全球引發了環境爭議。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd10.mp3",
+      "hint": "留意過去式動詞 sparked 以及句尾四音節的爭議名詞。",
+      "phraseNote": "spark controversy（引發爭議）",
+      "tip": "environmental 中的 n 在 m 前常弱化，拼寫時別漏掉。"
+    },
+    {
+      "id": "fd11",
+      "text": "Administrative delays kept the research voyage docked for weeks.",
+      "zh": "行政延誤讓這趟研究航行在港口停靠了好幾個星期。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd11.mp3",
+      "hint": "注意句首的長形容詞 Administrative 與過去分詞 docked。",
+      "phraseNote": "keep... docked（讓船隻停靠在港內）",
+      "tip": "Administrative 重音在第二音節 -min-，docked 結尾發 /t/ 音。"
+    },
+    {
+      "id": "fd12",
+      "text": "Nations still struggle to reach a consensus on ocean protection.",
+      "zh": "各國至今仍難以就海洋保護達成共識。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd12.mp3",
+      "hint": "留意固定搭配 reach a consensus 以及後接的介系詞 on。",
+      "phraseNote": "reach a consensus on（就⋯⋯達成共識）",
+      "tip": "reach a 連音流暢，consensus 拼寫注意中間是 s-e-n-s。"
+    },
+    {
+      "id": "fd13",
+      "text": "Many marine biologists advocate adding a strict safety clause.",
+      "zh": "許多海洋生物學家提倡加入一條嚴格的安全條款。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd13.mp3",
+      "hint": "注意動詞 advocate 後面直接接動名詞 adding。",
+      "phraseNote": "advocate + V-ing（提倡做某事）",
+      "tip": "clause 結尾有不發音的 e，別拼成 claws（爪子）。"
+    },
+    {
+      "id": "fd14",
+      "text": "The seabed debate has become a bitter political tug-of-war.",
+      "zh": "這場海床辯論已經演變成一場激烈的政治拉鋸戰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd14.mp3",
+      "hint": "留意現在完成式 has become 與句尾帶連字號的複合名詞。",
+      "phraseNote": "a bitter tug-of-war（激烈的拉鋸戰）",
+      "tip": "tug-of-war 連讀時 of 弱化為 /əv/，三個字需用連字號連接。"
+    },
+    {
+      "id": "fd15",
+      "text": "Rapid technological leaps let drones handle the bulk of mapping.",
+      "zh": "快速的科技大躍進讓無人載具承擔了大部分的測繪工作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd15.mp3",
+      "hint": "注意複數名詞 leaps、drones 以及片語 the bulk of。",
+      "phraseNote": "the bulk of（大部分的）",
+      "tip": "the bulk of 連讀時 k 與 of 緊密相連，聽起來像 /bʌl.kəv/。"
+    },
+    {
+      "id": "fd16",
+      "text": "Floating sensors help researchers keep track of shifting ocean currents.",
+      "zh": "漂浮感測器協助研究人員追蹤不斷變化的洋流。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd16.mp3",
+      "hint": "留意動詞片語 keep track of 與現在分詞 shifting。",
+      "phraseNote": "keep track of（追蹤、掌握動態）",
+      "tip": "track of 連音順暢，currents 複數尾音 /ts/ 要清楚。"
+    },
+    {
+      "id": "fd17",
+      "text": "Even one careless mining trial could destroy fragile seabed habitats.",
+      "zh": "哪怕只是一次草率的採礦測試，都可能摧毀脆弱的海床棲地。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd17.mp3",
+      "hint": "注意形容詞 careless、fragile 以及句尾的複數名詞 habitats。",
+      "phraseNote": "fragile habitats（脆弱的棲地）",
+      "tip": "fragile 在美式英語常讀作 /ˈfrædʒ.əl/，別拼成 fradgile。"
+    },
+    {
+      "id": "fd18",
+      "text": "Her articulate speech reshaped our conception of deep-space exploration.",
+      "zh": "她表達清晰的演說重塑了我們對深空探索的概念。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd18.mp3",
+      "hint": "留意形容詞 articulate、過去式 reshaped 與名詞 conception。",
+      "phraseNote": "reshape one's conception of（重塑某人對⋯⋯的概念）",
+      "tip": "reshaped our 連讀時 d（發 /t/）與 our 相連，deep-space 帶連字號。"
+    },
+    {
+      "id": "fd19",
+      "text": "New seabed discoveries could shed light on how life began.",
+      "zh": "新的海床發現或許能闡明生命是如何起源的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L26/fd19.mp3",
+      "hint": "注意複數名詞 discoveries 與動詞片語 shed light on。",
+      "phraseNote": "shed light on（闡明、揭示）",
+      "tip": "shed light on 連讀流暢，light 結尾的 t 遇母音 on 常閃音化。"
+    },
+    {
+      "id": "fd20",
+      "text": "Solid scientific theories must always stand the test of time.",
+      "zh": "扎實的科學理論必須永遠經得起時間的考驗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L26/fd20.mp3",
+      "hint": "留意複數名詞 theories 與句尾的慣用語 stand the test of time。",
+      "phraseNote": "stand the test of time（經得起時間考驗）",
+      "tip": "test of 連音時 t 與 of 順暢銜接，注意 theories 的複數拼法 -ies。"
+    }
+  ]
+}

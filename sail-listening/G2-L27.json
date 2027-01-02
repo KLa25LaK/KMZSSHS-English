@@ -1,0 +1,3098 @@
+{
+  "id": "G2-L27",
+  "num": 27,
+  "label": "第 27 回：古董盔甲與千年遺產：考古學家如何還原失落的帝國",
+  "enTitle": "Relics of the Past: What Armor, Tombs, and Artifacts Reveal",
+  "relatedReading": "對應高二閱讀第 27 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "canvas",
+      "type": "word",
+      "pos": "n.",
+      "zh": "帆布；油畫布",
+      "colloc": "a canvas tent（帆布帳篷）",
+      "ex": "Workers pitched a sturdy canvas tent over the open excavation pit.",
+      "exZh": "工作人員在露天發掘坑上方搭起了一座堅固的帆布帳篷。",
+      "audioW": "sail-listening/audio/G2-L27/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "site",
+      "type": "word",
+      "pos": "n.",
+      "zh": "遺址；地點",
+      "colloc": "an archaeological site（考古遺址）",
+      "ex": "Rain forced the research team to cover the hillside site immediately.",
+      "exZh": "大雨迫使研究團隊立刻將這處山坡遺址覆蓋保護起來。",
+      "audioW": "sail-listening/audio/G2-L27/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "tremble",
+      "type": "word",
+      "pos": "v.",
+      "zh": "顫抖；微震",
+      "colloc": "tremble with excitement（激動得發抖）",
+      "ex": "Her hands began to tremble as she brushed dust off the gold seal.",
+      "exZh": "當她輕輕刷掉金印上的灰塵時，她的雙手開始顫抖。",
+      "audioW": "sail-listening/audio/G2-L27/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "soil",
+      "type": "word",
+      "pos": "n.",
+      "zh": "土壤；泥土",
+      "colloc": "damp dark soil（潮濕的深色土壤）",
+      "ex": "Dry desert soil preserved the wooden weapons for more than two millennia.",
+      "exZh": "乾燥的沙漠土壤將這些木製武器保存了超過兩千年。",
+      "audioW": "sail-listening/audio/G2-L27/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "bronze",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "青銅；青銅製的",
+      "colloc": "a bronze helmet（青銅頭盔）",
+      "ex": "The museum placed the newly restored bronze shield under soft lighting.",
+      "exZh": "博物館將這面剛修復完成的青銅盾牌置於柔和燈光下展示。",
+      "audioW": "sail-listening/audio/G2-L27/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "armor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "盔甲；裝甲",
+      "colloc": "a suit of armor（一副盔甲）",
+      "ex": "Heavy metal armor protected imperial soldiers during close combat on horseback.",
+      "exZh": "沉重的金屬盔甲在騎馬近戰時保護了帝國士兵。",
+      "audioW": "sail-listening/audio/G2-L27/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "carve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "雕刻；刻畫",
+      "colloc": "carve patterns into stone（在石頭上雕刻花紋）",
+      "ex": "Ancient craftsmen carved tiny cloud patterns along the edge of the blade.",
+      "exZh": "古代工匠沿著刀刃邊緣雕刻了細緻的雲紋圖案。",
+      "audioW": "sail-listening/audio/G2-L27/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "tortoise",
+      "type": "word",
+      "pos": "n.",
+      "zh": "陸龜；烏龜",
+      "colloc": "a giant tortoise（巨型陸龜）",
+      "ex": "Early royal priests used tortoise shells to record questions about harvests.",
+      "exZh": "早期的王室祭司使用龜甲來記錄關於收成的占卜問題。",
+      "audioW": "sail-listening/audio/G2-L27/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "shell",
+      "type": "word",
+      "pos": "n.",
+      "zh": "殼；甲殼",
+      "colloc": "a carved shell（刻有文字的甲殼）",
+      "ex": "The cracked shell still carried faint marks from an ancient fire ritual.",
+      "exZh": "這片裂開的甲殼上仍留有古代火祭儀式的微弱痕跡。",
+      "audioW": "sail-listening/audio/G2-L27/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "trivial",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "微不足道的；瑣碎的",
+      "colloc": "a trivial detail（微不足道的細節）",
+      "ex": "What looks like a trivial scratch can actually reveal how tools were made.",
+      "exZh": "看似微不足道的刮痕，其實能揭示當時工具的製作方式。",
+      "audioW": "sail-listening/audio/G2-L27/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "historian",
+      "type": "word",
+      "pos": "n.",
+      "zh": "歷史學家",
+      "colloc": "a respected historian（受敬重的歷史學家）",
+      "ex": "The historian compared tomb inscriptions with official palace diaries from that era.",
+      "exZh": "這位歷史學家將墓室銘文與那個時代的官方宮廷日誌做了對比。",
+      "audioW": "sail-listening/audio/G2-L27/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "antique",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "古董；古老的",
+      "colloc": "an antique vase（古董花瓶）",
+      "ex": "Collectors must verify the legal origin of every antique before purchasing it.",
+      "exZh": "收藏家在購買任何古董之前，都必須查明其合法來源。",
+      "audioW": "sail-listening/audio/G2-L27/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "cluster",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "群；簇；聚集",
+      "colloc": "a cluster of graves（一群墓葬）",
+      "ex": "Aerial photos revealed a tight cluster of stone foundations beneath the pasture.",
+      "exZh": "空拍照片顯示牧場下方聚集了一群緊密排列的石造地基。",
+      "audioW": "sail-listening/audio/G2-L27/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "tomb",
+      "type": "word",
+      "pos": "n.",
+      "zh": "陵墓；墳墓",
+      "colloc": "a royal tomb（皇家陵墓）",
+      "ex": "Archaeologists waited for official permits before opening the sealed mountain tomb.",
+      "exZh": "考古學家在開啟這座封閉的山間陵墓前，先等候官方核發許可。",
+      "audioW": "sail-listening/audio/G2-L27/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "prince",
+      "type": "word",
+      "pos": "n.",
+      "zh": "王子；親王",
+      "colloc": "a young prince（年輕王子）",
+      "ex": "Inscriptions on the jade belt identified the grave as belonging to a prince.",
+      "exZh": "玉帶上的銘文證實這座墓穴屬於一位王子。",
+      "audioW": "sail-listening/audio/G2-L27/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "alongside",
+      "type": "word",
+      "pos": "prep.",
+      "zh": "在⋯⋯旁邊；與⋯⋯並列",
+      "colloc": "buried alongside（與⋯⋯合葬於一旁）",
+      "ex": "Two pottery horses stood neatly alongside the commander in the main chamber.",
+      "exZh": "兩匹陶馬整齊地立於主墓室中指揮官的身旁。",
+      "audioW": "sail-listening/audio/G2-L27/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "faithful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "忠誠的；忠實的",
+      "colloc": "a faithful companion（忠實的夥伴）",
+      "ex": "The inscription praised the officer as a faithful servant of the empire.",
+      "exZh": "銘文讚揚這位軍官是帝國忠誠的僕人。",
+      "audioW": "sail-listening/audio/G2-L27/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "bodyguard",
+      "type": "word",
+      "pos": "n.",
+      "zh": "護衛；保鏢",
+      "colloc": "a royal bodyguard（皇家護衛）",
+      "ex": "Clay figures of armed bodyguards lined the narrow hallway leading underground.",
+      "exZh": "手持武器的陶製護衛雕像排列在通往地底的狹窄走廊兩側。",
+      "audioW": "sail-listening/audio/G2-L27/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "reveal",
+      "type": "word",
+      "pos": "v.",
+      "zh": "揭示；展現",
+      "colloc": "reveal hidden clues（揭露隱藏的線索）",
+      "ex": "Chemical tests on the cup revealed traces of spiced honey wine.",
+      "exZh": "對這只杯子進行的化學檢測顯示出香料蜂蜜酒的殘留痕跡。",
+      "audioW": "sail-listening/audio/G2-L27/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "brooch",
+      "type": "word",
+      "pos": "n.",
+      "zh": "胸針；別針",
+      "colloc": "a silver brooch（銀質胸針）",
+      "ex": "A delicate silver brooch pinned the noblewoman's wool cloak at her shoulder.",
+      "exZh": "一枚精緻的銀質胸針將這位貴族女子的羊毛斗篷別在肩上。",
+      "audioW": "sail-listening/audio/G2-L27/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "affection",
+      "type": "word",
+      "pos": "n.",
+      "zh": "感情；摯愛",
+      "colloc": "deep affection（深厚的情感）",
+      "ex": "The brief poem engraved inside the ring expressed deep affection for her.",
+      "exZh": "刻在戒指內側的短詩表達了對她深厚的情感。",
+      "audioW": "sail-listening/audio/G2-L27/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "beloved",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "摯愛的；心愛的",
+      "colloc": "a beloved ruler（受愛戴的統治者）",
+      "ex": "Citizens built a quiet stone memorial to honor their beloved queen.",
+      "exZh": "市民建造了一座靜謐的石造紀念碑，以緬懷他們摯愛的女王。",
+      "audioW": "sail-listening/audio/G2-L27/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "mixture",
+      "type": "word",
+      "pos": "n.",
+      "zh": "混合物；合金成分",
+      "colloc": "a metal mixture（金屬混合物）",
+      "ex": "Metallurgists analyzed the exact mixture of copper and tin in the spearhead.",
+      "exZh": "冶金學家分析了矛頭中銅與錫的確切混合比例。",
+      "audioW": "sail-listening/audio/G2-L27/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "movable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可移動的；活動式的",
+      "colloc": "movable metal plates（可活動的金屬甲片）",
+      "ex": "Small movable plates allowed the soldier to bend his arm freely.",
+      "exZh": "細小的活動式甲片讓士兵能夠自如地彎曲手臂。",
+      "audioW": "sail-listening/audio/G2-L27/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "continental",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "大陸的；跨洲的",
+      "colloc": "continental trade routes（跨大陸貿易路線）",
+      "ex": "Foreign beads in the burial chamber pointed to wide continental trade networks.",
+      "exZh": "墓室裡的外來珠飾指向了廣闊的跨大陸貿易網絡。",
+      "audioW": "sail-listening/audio/G2-L27/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "layer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地層；層次",
+      "colloc": "a deep soil layer（深層土壤）",
+      "ex": "Each layer of ash and clay tells a different chapter of city life.",
+      "exZh": "每一層灰燼與黏土都訴說著城市生活的不同篇章。",
+      "audioW": "sail-listening/audio/G2-L27/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "triumph",
+      "type": "word",
+      "pos": "n.",
+      "zh": "重大成就；勝利",
+      "colloc": "a scientific triumph（科學上的重大成就）",
+      "ex": "Reconstructing the shattered mural after five years felt like a quiet triumph.",
+      "exZh": "耗時五年將碎裂的壁畫完整復原，宛如一場低調卻偉大的勝利。",
+      "audioW": "sail-listening/audio/G2-L27/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "legacy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "遺產；歷史傳承",
+      "colloc": "a cultural legacy（文化遺產）",
+      "ex": "Preserving these ancient workshops protects a priceless legacy for future generations.",
+      "exZh": "保存這些古老作坊能為後代守護一份無價的文化遺產。",
+      "audioW": "sail-listening/audio/G2-L27/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "complication",
+      "type": "word",
+      "pos": "n.",
+      "zh": "複雜情況；難題",
+      "colloc": "a legal complication（法律上的複雜難題）",
+      "ex": "Ownership claims from two museums created an unexpected complication for the loan.",
+      "exZh": "兩間博物館同時主張所有權，為這次借展帶來意料之外的複雜難題。",
+      "audioW": "sail-listening/audio/G2-L27/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "colonial",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "殖民時期的；殖民地的",
+      "colloc": "colonial era records（殖民時期的紀錄）",
+      "ex": "Many disputed artifacts left their home countries during the colonial period.",
+      "exZh": "許多具爭議性的文物都是在殖民時期離開原本的國家。",
+      "audioW": "sail-listening/audio/G2-L27/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "certificate",
+      "type": "word",
+      "pos": "n.",
+      "zh": "證明書；執照",
+      "colloc": "an export certificate（出口證明書）",
+      "ex": "Customs officers requested an official certificate before clearing the museum crate.",
+      "exZh": "海關人員在放行博物館木箱前，要求出示官方證明書。",
+      "audioW": "sail-listening/audio/G2-L27/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "sacred",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "神聖的；不可侵犯的",
+      "colloc": "a sacred ritual object（神聖的儀式器物）",
+      "ex": "Local elders explained that the carved mask remained sacred to their community.",
+      "exZh": "當地長老解釋，這副雕刻面具對他們的社群而言依然神聖不可侵犯。",
+      "audioW": "sail-listening/audio/G2-L27/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "burial",
+      "type": "word",
+      "pos": "n.",
+      "zh": "埋葬；墓葬",
+      "colloc": "an ancient burial ground（古代墓葬區）",
+      "ex": "Construction halted immediately when workers uncovered an untouched burial chamber.",
+      "exZh": "當工人發現一座未曾被擾動的墓室時，工程立刻全面停工。",
+      "audioW": "sail-listening/audio/G2-L27/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "consent",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "同意；許可",
+      "colloc": "written consent（書面同意）",
+      "ex": "The university refused to display the bones without the tribe's full consent.",
+      "exZh": "該大學在未取得部落完全同意前，拒絕展出這些遺骸。",
+      "audioW": "sail-listening/audio/G2-L27/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "fragile",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "脆弱的；易碎的",
+      "colloc": "fragile ancient silk（脆弱的古代絲綢）",
+      "ex": "Technicians moved the fragile painted bowl using cushioned tools and steady hands.",
+      "exZh": "技術人員使用緩衝工具並穩住雙手，小心移動這只脆弱的彩繪碗。",
+      "audioW": "sail-listening/audio/G2-L27/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "do someone a favor",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "幫某人一個忙",
+      "colloc": "do the curator a favor（幫策展人一個忙）",
+      "ex": "Could you do me a favor and check the humidity inside case four?",
+      "exZh": "你能幫我一個忙，檢查一下第四號展櫃裡的濕度嗎？",
+      "audioW": "sail-listening/audio/G2-L27/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "serve as",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "作為；充當",
+      "colloc": "serve as evidence（作為證據）",
+      "ex": "The stamped clay jars serve as reliable proof of early grain taxes.",
+      "exZh": "這些蓋有印記的陶罐可作為早期穀物稅收的可靠證據。",
+      "audioW": "sail-listening/audio/G2-L27/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "be offensive to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對⋯⋯有冒犯之意；冒犯⋯⋯",
+      "colloc": "be offensive to descendants（對後裔造成冒犯）",
+      "ex": "Displaying private funeral items without explanation can be offensive to living descendants.",
+      "exZh": "未加說明就展出私人陪葬品，可能會對在世的後裔造成冒犯。",
+      "audioW": "sail-listening/audio/G2-L27/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "reach an accord",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "達成協議；取得共識",
+      "colloc": "reach a fair accord（達成公平協議）",
+      "ex": "Both governments finally reached an accord to share the exhibition for three years.",
+      "exZh": "雙方政府終於達成協議，將這批展品共同展出三年。",
+      "audioW": "sail-listening/audio/G2-L27/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "without consent",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "未經同意；未獲許可",
+      "colloc": "removed without consent（未經同意被帶走）",
+      "ex": "Several temple carvings were taken without consent over a century ago.",
+      "exZh": "好幾件寺廟雕刻在一百多年前未經同意就被帶走了。",
+      "audioW": "sail-listening/audio/G2-L27/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "return to its rightful home",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "歸還原屬之地；物歸原主",
+      "colloc": "return an artifact to its rightful home（將文物物歸原主）",
+      "ex": "Applause filled the hall when the bronze crown returned to its rightful home.",
+      "exZh": "當這頂青銅王冠物歸原主時，大廳裡響起了熱烈掌聲。",
+      "audioW": "sail-listening/audio/G2-L27/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "date back to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "追溯至⋯⋯時期",
+      "colloc": "date back to the fourth century（追溯至西元四世紀）",
+      "ex": "Carbon testing confirmed that the timber bridge dates back to the Han dynasty.",
+      "exZh": "碳定年檢測證實這座木橋可追溯至漢代。",
+      "audioW": "sail-listening/audio/G2-L27/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "shed light on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "闡明；為⋯⋯提供新線索",
+      "colloc": "shed light on daily life（為日常生活提供新線索）",
+      "ex": "Even broken kitchen pots can shed light on how ordinary families cooked.",
+      "exZh": "即使是破碎的廚房陶鍋，也能為一般家庭的烹飪方式提供新線索。",
+      "audioW": "sail-listening/audio/G2-L27/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "stand the test of time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "經得起時間的考驗",
+      "colloc": "stand the test of time（歷久彌新）",
+      "ex": "Well-fitted stone arches from that empire still stand the test of time today.",
+      "exZh": "那個帝國精巧砌合的石拱門至今仍經得起時間的考驗。",
+      "audioW": "sail-listening/audio/G2-L27/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "handle with care",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "小心輕放；謹慎處理",
+      "colloc": "handle fragile relics with care（謹慎處理脆弱文物）",
+      "ex": "Every volunteer is trained to handle ancient scrolls with extreme care.",
+      "exZh": "每位志工都受過訓練，會以極度謹慎的態度處理古代卷軸。",
+      "audioW": "sail-listening/audio/G2-L27/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "dig up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "挖掘出；查出",
+      "colloc": "dig up hidden relics（挖掘出隱藏的文物）",
+      "ex": "Heavy spring floods unexpectedly dug up dozens of silver coins along the riverbank.",
+      "exZh": "春季大洪水意外地在河岸邊沖刷出數十枚銀幣。",
+      "audioW": "sail-listening/audio/G2-L27/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "piece together",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "拼湊出；還原全貌",
+      "colloc": "piece together a lost history（拼湊出失落的歷史）",
+      "ex": "Scholars used trade receipts and maps to piece together the fallen empire's economy.",
+      "exZh": "學者利用貿易收據與地圖，拼湊出這個覆滅帝國的經濟全貌。",
+      "audioW": "sail-listening/audio/G2-L27/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "on display",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "展出中；公開陳列",
+      "colloc": "go on display（開始展出）",
+      "ex": "The restored royal armor will go on display at the national museum next month.",
+      "exZh": "修復後的皇家盔甲將於下個月在國家博物館公開展出。",
+      "audioW": "sail-listening/audio/G2-L27/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "in honor of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "為紀念⋯⋯；向⋯⋯致敬",
+      "colloc": "built in honor of a ruler（為紀念統治者而建）",
+      "ex": "The stone tower was erected in honor of soldiers who defended the northern pass.",
+      "exZh": "這座石塔是為了紀念守衛北方關隘的士兵而建造的。",
+      "audioW": "sail-listening/audio/G2-L27/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "settle a dispute",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "解決爭議；平息糾紛",
+      "colloc": "settle an ownership dispute（解決所有權爭議）",
+      "ex": "An international panel helped both institutions settle the long dispute peacefully.",
+      "exZh": "一個國際小組協助雙方機構和平解決了這起長期的爭議。",
+      "audioW": "sail-listening/audio/G2-L27/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L27/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Under the canvas tent, the archaeologist's hands began to tremble as she cleared soft soil from the bronze armor.",
+      "zh": "在帆布帳篷下，當考古學家撥開青銅盔甲上鬆軟的泥土時，她的雙手開始顫抖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c01.mp3",
+      "tokens": [
+        "Under the ",
+        {
+          "blank": "canvas"
+        },
+        " tent, the archaeologist's hands began to ",
+        {
+          "blank": "tremble"
+        },
+        " as she cleared soft ",
+        {
+          "blank": "soil"
+        },
+        " from the ",
+        {
+          "blank": "bronze"
+        },
+        " ",
+        {
+          "blank": "armor"
+        },
+        "."
+      ],
+      "choices": [
+        "canvass",
+        "brunch",
+        "spoil",
+        "canvas",
+        "tremble",
+        "bronze",
+        "soil",
+        "tumble",
+        "armor"
+      ],
+      "phraseNote": "clear ... from ...（從⋯⋯清除⋯⋯）常用於描述發掘現場的清理工作。",
+      "tip": "留意 tremble（顫抖）與 tumble（跌倒）、soil（土壤）與 spoil（腐壞）的母音差異。"
+    },
+    {
+      "id": "c02",
+      "text": "What appears to be a trivial scratch on a carved tortoise shell can actually reveal ancient writing habits.",
+      "zh": "刻有紋飾的龜甲上看似微不足道的刮痕，其實能揭示古代的書寫習慣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c02.mp3",
+      "tokens": [
+        "What appears to be a ",
+        {
+          "blank": "trivial"
+        },
+        " scratch on a ",
+        {
+          "blank": "carved"
+        },
+        " ",
+        {
+          "blank": "tortoise"
+        },
+        " ",
+        {
+          "blank": "shell"
+        },
+        " can actually ",
+        {
+          "blank": "reveal"
+        },
+        " ancient writing habits."
+      ],
+      "choices": [
+        "reveal",
+        "carved",
+        "shelf",
+        "tortoise",
+        "curved",
+        "shell",
+        "review",
+        "travel",
+        "trivial"
+      ],
+      "phraseNote": "What appears to be ...（看似⋯⋯的事物）常引出反轉觀點，與 actually 呼應。",
+      "tip": "聽辨 carved（雕刻的）與 curved（彎曲的）以及 reveal 與 review 的字尾音差。"
+    },
+    {
+      "id": "c03",
+      "text": "Every historian knows that a single antique coin can serve as a reliable record of continental trade.",
+      "zh": "每位歷史學家都知道，一枚古董硬幣就能充當跨大陸貿易的可靠紀錄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c03.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "historian"
+        },
+        " knows that a single ",
+        {
+          "blank": "antique"
+        },
+        " coin can ",
+        {
+          "blank": "serve"
+        },
+        " as a reliable ",
+        {
+          "blank": "record"
+        },
+        " of ",
+        {
+          "blank": "continental"
+        },
+        " trade."
+      ],
+      "choices": [
+        "serve",
+        "continent",
+        "unique",
+        "antique",
+        "save",
+        "history",
+        "historian",
+        "continental",
+        "record"
+      ],
+      "phraseNote": "serve as（作為；充當）是學測與英聽高頻動詞片語，後面接名詞表示功能或角色。",
+      "tip": "注意 historian 重音在第二音節，以及 continental 結尾 -al 的清晰發音。"
+    },
+    {
+      "id": "c04",
+      "text": "Near a cluster of narrow stone walls, the team uncovered a royal tomb built for a young prince and his bodyguard.",
+      "zh": "在一群狹窄的石牆附近，團隊發現了一座為年輕王子與其護衛建造的皇家陵墓。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c04.mp3",
+      "tokens": [
+        "Near a ",
+        {
+          "blank": "cluster"
+        },
+        " of ",
+        {
+          "blank": "narrow"
+        },
+        " stone walls, the team uncovered a royal ",
+        {
+          "blank": "tomb"
+        },
+        " built for a young ",
+        {
+          "blank": "prince"
+        },
+        " and his ",
+        {
+          "blank": "bodyguard"
+        },
+        "."
+      ],
+      "choices": [
+        "clutter",
+        "princess",
+        "cluster",
+        "arrow",
+        "narrow",
+        "tomb",
+        "comb",
+        "prince",
+        "bodyguard"
+      ],
+      "phraseNote": "a cluster of（一群；一簇）常搭配建築、墓葬或文物群使用。",
+      "tip": "tomb 中的字尾 b 不發音，發音近似 room，別和 comb 混淆。"
+    },
+    {
+      "id": "c05",
+      "text": "The faithful officer was buried alongside his ruler, wearing a silver brooch that symbolized lasting affection.",
+      "zh": "這位忠誠的軍官被安葬在統治者身旁，身上別著一枚象徵長久情誼的銀質胸針。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c05.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "faithful"
+        },
+        " officer was buried ",
+        {
+          "blank": "alongside"
+        },
+        " his ruler, wearing a ",
+        {
+          "blank": "silver"
+        },
+        " ",
+        {
+          "blank": "brooch"
+        },
+        " that symbolized lasting ",
+        {
+          "blank": "affection"
+        },
+        "."
+      ],
+      "choices": [
+        "brooch",
+        "faith",
+        "affection",
+        "alongside",
+        "sliver",
+        "inside",
+        "infection",
+        "faithful",
+        "silver"
+      ],
+      "phraseNote": "be buried alongside（被合葬在⋯⋯身旁）清楚交代墓室中的相對位置。",
+      "tip": "留意 silver（銀）與 sliver（細片）、affection（感情）與 infection（感染）的區別。"
+    },
+    {
+      "id": "c06",
+      "text": "Lab tests proved that the armor was made from a rare mixture of metals with movable shoulder plates.",
+      "zh": "實驗室檢測證實，這副盔甲是由稀有金屬混合物製成，並配有活動式護肩甲片。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c06.mp3",
+      "tokens": [
+        "Lab tests ",
+        {
+          "blank": "proved"
+        },
+        " that the ",
+        {
+          "blank": "armor"
+        },
+        " was made from a ",
+        {
+          "blank": "rare"
+        },
+        " ",
+        {
+          "blank": "mixture"
+        },
+        " of metals with ",
+        {
+          "blank": "movable"
+        },
+        " shoulder plates."
+      ],
+      "choices": [
+        "rare",
+        "mixture",
+        "proved",
+        "removed",
+        "improved",
+        "texture",
+        "armor",
+        "movable",
+        "raw"
+      ],
+      "phraseNote": "a mixture of（⋯⋯的混合物）在科普與考古聽力題中非常常見。",
+      "tip": "注意 proved 過去式字尾 -d，以及 movable 的重音在第一音節。"
+    },
+    {
+      "id": "c07",
+      "text": "Peeling back each layer of volcanic ash required patient teamwork, turning a slow task into a scientific triumph and legacy.",
+      "zh": "逐層剝除火山灰需要充滿耐心的團隊合作，讓緩慢的工作化為科學成就與文化傳承。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c07.mp3",
+      "tokens": [
+        "Peeling back each ",
+        {
+          "blank": "layer"
+        },
+        " of volcanic ash required ",
+        {
+          "blank": "patient"
+        },
+        " teamwork, turning a slow ",
+        {
+          "blank": "task"
+        },
+        " into a scientific ",
+        {
+          "blank": "triumph"
+        },
+        " and ",
+        {
+          "blank": "legacy"
+        },
+        "."
+      ],
+      "choices": [
+        "task",
+        "taste",
+        "patient",
+        "legacy",
+        "layer",
+        "lawyer",
+        "trophy",
+        "triumph",
+        "patience"
+      ],
+      "phraseNote": "peel back each layer（逐層揭開）生動描繪考古分層發掘的過程。",
+      "tip": "區分 layer（層）與 lawyer（律師），並聽清 patient（有耐心的）與 patience 的詞性差異。"
+    },
+    {
+      "id": "c08",
+      "text": "Before the beloved queen's crown could go on display, a colonial ownership complication delayed the export certificate for months.",
+      "zh": "在這位受愛戴女王的王冠展出之前，一項殖民時期的所有權難題讓出口證明延宕了數個月。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c08.mp3",
+      "tokens": [
+        "Before the ",
+        {
+          "blank": "beloved"
+        },
+        " queen's crown could go on display, a ",
+        {
+          "blank": "colonial"
+        },
+        " ownership ",
+        {
+          "blank": "complication"
+        },
+        " delayed the export ",
+        {
+          "blank": "certificate"
+        },
+        " for ",
+        {
+          "blank": "months"
+        },
+        "."
+      ],
+      "choices": [
+        "colonial",
+        "completion",
+        "believe",
+        "colony",
+        "certain",
+        "complication",
+        "certificate",
+        "months",
+        "beloved"
+      ],
+      "phraseNote": "go on display（公開展出）與 export certificate（出口證明書）皆為博物館實務常用語。",
+      "tip": "complication（複雜難題）與 completion（完成）發音相近，需透過中間音節辨別。"
+    },
+    {
+      "id": "c09",
+      "text": "Local elders warned that removing sacred objects from a burial site without consent would be deeply offensive.",
+      "zh": "當地長老警告，未經同意就從墓葬遺址移走神聖器物會造成極大冒犯。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c09.mp3",
+      "tokens": [
+        "Local elders warned that removing ",
+        {
+          "blank": "sacred"
+        },
+        " objects from a ",
+        {
+          "blank": "burial"
+        },
+        " ",
+        {
+          "blank": "site"
+        },
+        " without ",
+        {
+          "blank": "consent"
+        },
+        " would be deeply ",
+        {
+          "blank": "offensive"
+        },
+        "."
+      ],
+      "choices": [
+        "content",
+        "site",
+        "scared",
+        "offensive",
+        "sacred",
+        "barrier",
+        "burial",
+        "defensive",
+        "consent"
+      ],
+      "phraseNote": "without consent（未經同意）與 be offensive to（對⋯⋯有冒犯之意）常同時出現在文保議題中。",
+      "tip": "sacred（神聖的）與 scared（害怕的）僅差一個字母，母音完全不同，務必聽清楚。"
+    },
+    {
+      "id": "c10",
+      "text": "After years of talks, both nations signed an accord to return the fragile statues and settle the dispute.",
+      "zh": "經過多年協商，兩國簽署協議，決定歸還這些脆弱的雕像並平息爭議。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c10.mp3",
+      "tokens": [
+        "After years of talks, both ",
+        {
+          "blank": "nations"
+        },
+        " signed an ",
+        {
+          "blank": "accord"
+        },
+        " to ",
+        {
+          "blank": "return"
+        },
+        " the ",
+        {
+          "blank": "fragile"
+        },
+        " statues and ",
+        {
+          "blank": "settle"
+        },
+        " the dispute."
+      ],
+      "choices": [
+        "fragile",
+        "settle",
+        "turn",
+        "subtle",
+        "accord",
+        "nations",
+        "return",
+        "record",
+        "notions"
+      ],
+      "phraseNote": "sign an accord（簽署協議）與 settle the dispute（解決爭議）是正式場合的高頻搭配。",
+      "tip": "留意 accord（協議）與 record（紀錄）的開頭音，以及 settle（解決）與 subtle 的差異。"
+    },
+    {
+      "id": "c11",
+      "text": "Could you do the curator a favor and check whether the antique canvas is temporarily stored in the cool vault?",
+      "zh": "你能幫策展人一個忙，確認那幅古董油畫布是否暫時存放在涼爽的庫房裡嗎？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c11.mp3",
+      "tokens": [
+        "Could you do the curator a ",
+        {
+          "blank": "favor"
+        },
+        " and check whether the ",
+        {
+          "blank": "antique"
+        },
+        " ",
+        {
+          "blank": "canvas"
+        },
+        " is ",
+        {
+          "blank": "temporarily"
+        },
+        " stored in the cool ",
+        {
+          "blank": "vault"
+        },
+        "?"
+      ],
+      "choices": [
+        "canvas",
+        "vault",
+        "temporarily",
+        "fault",
+        "flavor",
+        "antique",
+        "favor",
+        "unique",
+        "regularly"
+      ],
+      "phraseNote": "do someone a favor（幫某人一個忙）是日常與職場極常見的禮貌請求句型。",
+      "tip": "favor（幫忙）與 flavor（風味）差一個 l 音，temporarily 則要留意多音節重音。"
+    },
+    {
+      "id": "c12",
+      "text": "Thunderous applause filled the gallery when the rare bronze drum finally returned to its original source with full respect.",
+      "zh": "當這面稀有的青銅鼓終於獲得充分尊重並歸還原屬之地時，展廳裡響起雷鳴般的掌聲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c12.mp3",
+      "tokens": [
+        "Thunderous ",
+        {
+          "blank": "applause"
+        },
+        " filled the gallery when the ",
+        {
+          "blank": "rare"
+        },
+        " ",
+        {
+          "blank": "bronze"
+        },
+        " drum finally returned to its original ",
+        {
+          "blank": "source"
+        },
+        " with full ",
+        {
+          "blank": "respect"
+        },
+        "."
+      ],
+      "choices": [
+        "suspect",
+        "bronze",
+        "rare",
+        "course",
+        "source",
+        "raw",
+        "applause",
+        "respect",
+        "pause"
+      ],
+      "phraseNote": "thunderous applause（雷鳴般的掌聲）與 full respect（充分尊重）強化正面積極的語氣。",
+      "tip": "注意 source（來源）與 course（課程／路線）的開頭子音，以及 applause 的雙音節節奏。"
+    },
+    {
+      "id": "c13",
+      "text": "By studying trivial kitchen scraps alongside royal records, scholars can piece together a far clearer memory of daily style.",
+      "zh": "透過將瑣碎的廚房殘跡與皇室紀錄並列研究，學者能拼湊出更清晰的日常生活風貌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c13.mp3",
+      "tokens": [
+        "By studying ",
+        {
+          "blank": "trivial"
+        },
+        " kitchen scraps alongside royal ",
+        {
+          "blank": "records"
+        },
+        ", scholars can ",
+        {
+          "blank": "piece"
+        },
+        " together a far clearer ",
+        {
+          "blank": "memory"
+        },
+        " of daily ",
+        {
+          "blank": "style"
+        },
+        "."
+      ],
+      "choices": [
+        "style",
+        "peace",
+        "triple",
+        "memory",
+        "member",
+        "records",
+        "still",
+        "piece",
+        "trivial"
+      ],
+      "phraseNote": "piece together（拼湊出）常與 clues、history 或 memory 搭配使用。",
+      "tip": "留意 piece 與 peace 同音，需依上下文 piece together 判斷拼字。"
+    },
+    {
+      "id": "c14",
+      "text": "The stone inscription earned international praise because its clear purpose was to honor faithful builders rather than conquerors.",
+      "zh": "這塊石碑銘文贏得國際讚譽，因為其明確目的是致敬忠實的工匠而非征服者。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c14.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "stone"
+        },
+        " inscription earned international ",
+        {
+          "blank": "praise"
+        },
+        " because its clear ",
+        {
+          "blank": "purpose"
+        },
+        " was to honor ",
+        {
+          "blank": "faithful"
+        },
+        " builders rather than ",
+        {
+          "blank": "conquerors"
+        },
+        "."
+      ],
+      "choices": [
+        "price",
+        "propose",
+        "praise",
+        "purpose",
+        "conquerors",
+        "tone",
+        "faith",
+        "faithful",
+        "stone"
+      ],
+      "phraseNote": "rather than（而不是）用於強調對比，聽力題常考說話者真正認同的對象。",
+      "tip": "區分 praise（讚美）與 price（價格），以及 purpose（目的）與 propose（提議）。"
+    },
+    {
+      "id": "c15",
+      "text": "Every workplace at the dig must protect fragile bones from sudden rain while keeping historical tools organized by soil layer.",
+      "zh": "發掘現場的每個工作區域都必須保護脆弱骨骼免受驟雨侵襲，同時依土層整理歷史工具。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c15.mp3",
+      "tokens": [
+        "Every ",
+        {
+          "blank": "workplace"
+        },
+        " at the dig must protect ",
+        {
+          "blank": "fragile"
+        },
+        " bones from sudden rain while keeping ",
+        {
+          "blank": "historical"
+        },
+        " tools organized by ",
+        {
+          "blank": "soil"
+        },
+        " ",
+        {
+          "blank": "layer"
+        },
+        "."
+      ],
+      "choices": [
+        "layer",
+        "workshop",
+        "soil",
+        "workplace",
+        "historic",
+        "historical",
+        "fragile",
+        "oil",
+        "agile"
+      ],
+      "phraseNote": "organized by soil layer（依土層分類整理）是田野考古標準流程。",
+      "tip": "注意 historical（歷史相關的）與 historic（具歷史意義的）結尾差異，以及 fragile 重音在前。"
+    },
+    {
+      "id": "c16",
+      "text": "Researchers proved that the silver clasp did not simply hold a cloak; it also marked a prince of high rank.",
+      "zh": "研究人員證實這枚銀扣不只是用來固定斗篷，它也象徵著位階崇高的王子。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c16.mp3",
+      "tokens": [
+        "Researchers ",
+        {
+          "blank": "proved"
+        },
+        " that the ",
+        {
+          "blank": "silver"
+        },
+        " clasp did not ",
+        {
+          "blank": "simply"
+        },
+        " hold a cloak; it also marked a ",
+        {
+          "blank": "prince"
+        },
+        " of high ",
+        {
+          "blank": "rank"
+        },
+        "."
+      ],
+      "choices": [
+        "sample",
+        "bank",
+        "print",
+        "simply",
+        "proved",
+        "approved",
+        "prince",
+        "rank",
+        "silver"
+      ],
+      "phraseNote": "not simply ...; it also ...（不僅僅是⋯⋯；同時也⋯⋯）常引出更深層的功能或意義。",
+      "tip": "留意 simply（僅僅）與 sample（樣本）的母音區別，以及 rank 的字尾 k。"
+    },
+    {
+      "id": "c17",
+      "text": "Even a tiny possibility of damaging the sacred tomb convinced the committee to halt drilling and respect local customs.",
+      "zh": "只要有一丁點損壞神聖陵墓的可能性，就足以說服委員會停止鑽探並尊重當地習俗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c17.mp3",
+      "tokens": [
+        "Even a tiny ",
+        {
+          "blank": "possibility"
+        },
+        " of damaging the ",
+        {
+          "blank": "sacred"
+        },
+        " ",
+        {
+          "blank": "tomb"
+        },
+        " convinced the committee to halt drilling and ",
+        {
+          "blank": "respect"
+        },
+        " local ",
+        {
+          "blank": "customs"
+        },
+        "."
+      ],
+      "choices": [
+        "customs",
+        "possibility",
+        "tomb",
+        "possible",
+        "sacred",
+        "scared",
+        "inspect",
+        "costumes",
+        "respect"
+      ],
+      "phraseNote": "convince ... to halt ...（說服⋯⋯停止⋯⋯）呈現審慎且重視倫理的立場。",
+      "tip": "區分 customs（習俗）與 costumes（戲服），以及 respect 與 inspect 的字首音。"
+    },
+    {
+      "id": "c18",
+      "text": "When the continental museum offered a temporary loan, local leaders insisted on a formal accord that recognized their cultural legacy.",
+      "zh": "當這座跨洲大型博物館提出暫時借展時，當地領袖堅持要簽訂正式協議以承認他們的文化遺產。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c18.mp3",
+      "tokens": [
+        "When the ",
+        {
+          "blank": "continental"
+        },
+        " museum offered a ",
+        {
+          "blank": "temporary"
+        },
+        " loan, local leaders insisted on a formal ",
+        {
+          "blank": "accord"
+        },
+        " that recognized their ",
+        {
+          "blank": "cultural"
+        },
+        " ",
+        {
+          "blank": "legacy"
+        },
+        "."
+      ],
+      "choices": [
+        "continental",
+        "cultural",
+        "legacy",
+        "contemporary",
+        "accord",
+        "legend",
+        "continent",
+        "temporary",
+        "record"
+      ],
+      "phraseNote": "insist on（堅持要求）後接名詞，明確點出談判中的核心條件。",
+      "tip": "注意 temporary（暫時的）與 contemporary（當代的）發音接近，需聽清開頭音節。"
+    },
+    {
+      "id": "c19",
+      "text": "Volunteers carefully brushed damp soil off the carved shell, revealing a cluster of dates that historians had never seen.",
+      "zh": "志工小心刷去刻紋甲殼上的潮濕泥土，揭露了一群歷史學家從未見過的紀年文字。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/c19.mp3",
+      "tokens": [
+        "Volunteers carefully brushed damp ",
+        {
+          "blank": "soil"
+        },
+        " off the ",
+        {
+          "blank": "carved"
+        },
+        " ",
+        {
+          "blank": "shell"
+        },
+        ", revealing a ",
+        {
+          "blank": "cluster"
+        },
+        " of dates that ",
+        {
+          "blank": "historians"
+        },
+        " had never seen."
+      ],
+      "choices": [
+        "history",
+        "cluster",
+        "clutter",
+        "spoil",
+        "soil",
+        "carved",
+        "shell",
+        "curved",
+        "historians"
+      ],
+      "phraseNote": "brush ... off ...（把⋯⋯從⋯⋯上刷除）是考古清理現場極自然的動詞搭配。",
+      "tip": "注意 historians 複數尾音 -z，以及 cluster（群）與 clutter（雜亂）的 t/st 差異。"
+    },
+    {
+      "id": "c20",
+      "text": "Standing before the restored bronze armor, students felt how patient scholarship can reveal the human stories behind ancient triumphs.",
+      "zh": "站在修復完成的青銅盔甲前，學生們體會到耐心的學術研究如何揭示古代榮耀背後的人性故事。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/c20.mp3",
+      "tokens": [
+        "Standing before the restored ",
+        {
+          "blank": "bronze"
+        },
+        " ",
+        {
+          "blank": "armor"
+        },
+        ", students felt how ",
+        {
+          "blank": "patient"
+        },
+        " scholarship can ",
+        {
+          "blank": "reveal"
+        },
+        " the human stories behind ancient ",
+        {
+          "blank": "triumphs"
+        },
+        "."
+      ],
+      "choices": [
+        "patient",
+        "trumpets",
+        "armor",
+        "bronze",
+        "review",
+        "triumphs",
+        "reveal",
+        "branch",
+        "patience"
+      ],
+      "phraseNote": "the human stories behind ...（⋯⋯背後的人性故事）點出考古不只是找寶物，更是理解人。",
+      "tip": "留意 triumphs 複數尾音 -s，以及 bronze 與 branch 的母音和字尾差異。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "trivial / reveal",
+      "sentence": "Far from being trivial trivia, a single charred grain of rice found in an ancient cooking pot can reveal what an entire empire ate during a drought.",
+      "sentenceZh": "一個古代陶鍋裡發現的一粒焦黑稻米絕非無足輕重的瑣事，它能揭示整個帝國在乾旱期間的飲食樣貌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m01.mp3",
+      "prompt": "說話者想透過這句話傳達什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "考古學家不應該浪費時間研究陶鍋裡的食物殘渣"
+        },
+        {
+          "key": "B",
+          "text": "古代帝國在乾旱時期完全仰賴進口稻米維生"
+        },
+        {
+          "key": "C",
+          "text": "看似微小的考古發現其實能提供關鍵的歷史資訊"
+        },
+        {
+          "key": "D",
+          "text": "只有大型皇室文物才具有還原帝國歷史的價值"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "開頭 Far from being trivial（絕非微不足道）直接否定「瑣碎」的看法，並強調一粒焦米能揭示整個帝國的飲食。",
+      "phraseNote": "Far from being ...（絕非⋯⋯）是強烈的語氣反轉句型，重點在後面的正面論述。",
+      "tip": "聽到 Far from being 時，立刻預期說話者要推翻某種刻板印象。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "brooch / affection",
+      "sentence": "Although the silver brooch had far less market value than the royal sword, it moved the historians most because it showed a father's quiet affection for his daughter.",
+      "sentenceZh": "雖然這枚銀胸針的市場價值遠不及皇家寶劍，但它最打動歷史學家，因為它展現了一位父親對女兒低調而深沉的愛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m02.mp3",
+      "prompt": "歷史學家最看重這枚銀胸針的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它承載了真摯動人的古代親情故事"
+        },
+        {
+          "key": "B",
+          "text": "它的銀質純度與拍賣價格高於皇家寶劍"
+        },
+        {
+          "key": "C",
+          "text": "它是由當時最著名的宮廷工匠親自打造"
+        },
+        {
+          "key": "D",
+          "text": "它被發現時完好無缺且從未經過任何修復"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Although 先讓步承認銀胸針市價不高，接著用 moved the historians most because... 點出情感價值才是關鍵。",
+      "phraseNote": "far less ... than ...（遠低於⋯⋯）；move someone（打動某人）。",
+      "tip": "在 Although 引導的句子中，真正的主張與原因通常出現在後半主句。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "armor / movable",
+      "sentence": "Many visitors assume ancient bronze armor was stiff and awkward, yet the overlapping movable plates actually allowed cavalry soldiers to turn effortlessly in battle.",
+      "sentenceZh": "許多訪客以為古代青銅盔甲笨重僵硬，但重疊的活動式甲片其實讓騎兵在作戰時能輕鬆轉身。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m03.mp3",
+      "prompt": "說話者藉這句話澄清了哪一項迷思？",
+      "options": [
+        {
+          "key": "A",
+          "text": "青銅盔甲主要是儀式用途，從未實際穿去打仗"
+        },
+        {
+          "key": "B",
+          "text": "古代騎兵因為盔甲太重，在戰場上幾乎無法移動"
+        },
+        {
+          "key": "C",
+          "text": "活動式甲片在近代博物館修復時才被額外加上"
+        },
+        {
+          "key": "D",
+          "text": "古代青銅盔甲的設計其實兼顧了防護與靈活度"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Many visitors assume... 引出常見誤解，yet... actually... 立刻翻轉，說明活動甲片讓士兵行動自如。",
+      "phraseNote": "assume（誤以為）；overlapping movable plates（重疊的活動式甲片）。",
+      "tip": "聽到 assume ... yet ... actually 時，答案必然落在後半句澄清的事實上。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "consent / offensive",
+      "sentence": "Even if a museum promises top climate control, displaying sacred burial items without the community's consent remains deeply offensive.",
+      "sentenceZh": "即使博物館保證提供最頂級的溫濕度控制，在未獲社群同意的情況下展出神聖陪葬品，依然是極度冒犯的行為。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m04.mp3",
+      "prompt": "說話者對展出神聖陪葬品的立場為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要博物館保存環境夠專業，就可以直接公開展示"
+        },
+        {
+          "key": "B",
+          "text": "尊重原屬社群的同意權比保存技術本身更不可忽視"
+        },
+        {
+          "key": "C",
+          "text": "所有神聖文物都應該永遠封存，不准任何人研究"
+        },
+        {
+          "key": "D",
+          "text": "當地社群之所以反對，是因為擔心展櫃溫度不夠穩定"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even if 讓步承認保存設備再好，仍強調 without consent remains deeply offensive，倫理與同意權才是核心。",
+      "phraseNote": "Even if（即使）；without consent（未經同意）。",
+      "tip": "Even if 帶出的條件通常不是說話者認同的理由，要抓緊主句的評價詞 offensive。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "complication / colonial",
+      "sentence": "Returning the colonial-era statues sounded simple on paper, until missing export certificates turned the handover into a three-year legal complication.",
+      "sentenceZh": "歸還殖民時期雕像在紙上談兵聽起來很簡單，直到遺失的出口證明讓這場移交演變成耗時三年的法律難題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m05.mp3",
+      "prompt": "這句話說明了文物歸還過程中面臨什麼情況？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雙方因為不願合作而在最後一刻取消歸還計畫"
+        },
+        {
+          "key": "B",
+          "text": "缺乏完整文件紀錄使實際歸還流程遠比預期複雜"
+        },
+        {
+          "key": "C",
+          "text": "這批雕像在運送途中不慎損毀，引發賠償官司"
+        },
+        {
+          "key": "D",
+          "text": "歸還程序只花了幾天便順利完成，過程毫無阻礙"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "sounded simple on paper 與 until... turned into a three-year legal complication 形成反差，點出文件缺失造成延宕。",
+      "phraseNote": "on paper（在紙面上／理論上）；legal complication（法律複雜難題）。",
+      "tip": "留意 sounded simple ... until ... 的時間與情境轉折，問題焦點在 missing export certificates。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "patient / triumph",
+      "sentence": "Movies make archaeology look like a sudden rush for treasure, whereas real fieldwork is a quiet triumph of patient brushing and careful note-taking.",
+      "sentenceZh": "電影把考古拍得像一場突如其來的尋寶衝刺，而真正的田野工作其實是耐心刷土與細心紀錄所累積的低調成就。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m06.mp3",
+      "prompt": "說話者如何比較電影中的考古與真實考古工作？",
+      "options": [
+        {
+          "key": "A",
+          "text": "真實的考古發掘比電影裡描繪的更加驚險刺激"
+        },
+        {
+          "key": "B",
+          "text": "電影忠實呈現了考古學家每天撰寫筆記的日常"
+        },
+        {
+          "key": "C",
+          "text": "現代考古學家已不再需要手動刷土與人工紀錄"
+        },
+        {
+          "key": "D",
+          "text": "真實考古仰賴的是細心與耐心，而非戲劇化的尋寶"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "whereas（然而）明確對比電影的 sudden rush for treasure 與真實田野的 patient brushing and careful note-taking。",
+      "phraseNote": "whereas（然而，用於對比兩件事物）；quiet triumph（低調而可貴的成就）。",
+      "tip": "聽到 whereas 時，把前後兩半拆開對照，說話者認同的是後半句的真實樣貌。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "continental / mixture",
+      "sentence": "Because the metal mixture matched copper mined two thousand miles away, researchers realized this quiet valley was once a busy hub of continental trade.",
+      "sentenceZh": "由於這批金屬合金的成分與兩千英里外開採的銅礦吻合，研究人員意識到這座寧靜山谷曾是繁榮的跨大陸貿易樞紐。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m07.mp3",
+      "prompt": "這項金屬成分分析讓研究人員得出什麼結論？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這個看似偏遠的山谷在古代曾與遠方地區有密切貿易往來"
+        },
+        {
+          "key": "B",
+          "text": "這座山谷擁有當時全大陸儲量最豐富的天然銅礦"
+        },
+        {
+          "key": "C",
+          "text": "當地居民完全不懂金屬冶煉技術，只能撿拾外來金屬"
+        },
+        {
+          "key": "D",
+          "text": "研究人員懷疑這些金屬文物其實是近代偽造的贗品"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Because 交代證據（銅礦來自兩千英里外），主句 realized 帶出推論：寧靜山谷曾是跨大陸貿易中心。",
+      "phraseNote": "a busy hub of（⋯⋯的繁榮樞紐）；match（與⋯⋯吻合）。",
+      "tip": "因果句中，realized 後面通常直接說出研究人員的新發現或結論。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "accord / temporarily",
+      "sentence": "Rather than fighting in court for decades, the two museums reached an accord to display the fragile crown temporarily in both capitals.",
+      "sentenceZh": "兩座博物館並未在法庭上纏訟數十年，而是達成協議，讓這頂脆弱的王冠在兩國首都輪流暫時展出。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m08.mp3",
+      "prompt": "兩座博物館最後採取了什麼方式處理王冠爭議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "委託國際法院裁決王冠的永久單一所有權"
+        },
+        {
+          "key": "B",
+          "text": "因為王冠太過脆弱，決定永久封存在倉庫裡"
+        },
+        {
+          "key": "C",
+          "text": "透過協議合作，安排王冠在兩地輪流短期展出"
+        },
+        {
+          "key": "D",
+          "text": "由原本持有的博物館出資買斷這頂王冠的產權"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Rather than 排除長期訴訟，reached an accord to display... temporarily in both capitals 說明採協商共享模式。",
+      "phraseNote": "Rather than（與其⋯⋯不如⋯⋯）；reach an accord（達成協議）。",
+      "tip": "聽到 Rather than 先把前面排除，專心聽後面真正採行的解決方案。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "alongside / faithful",
+      "sentence": "Finding the bodyguard buried alongside the prince with his own decorated sword suggests he was honored as a faithful partner, not merely a hired guard.",
+      "sentenceZh": "發現護衛帶著自己的裝飾寶劍合葬在王子身旁，顯示他被尊為忠誠的夥伴，而不僅僅是一名受雇的警衛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m09.mp3",
+      "prompt": "從這項墓葬發現中，考古學家推論出什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這位護衛在生前享有極高的信任與尊榮地位"
+        },
+        {
+          "key": "B",
+          "text": "這位護衛是因失職才被迫與王子一同下葬"
+        },
+        {
+          "key": "C",
+          "text": "當時所有受雇警衛都能獲贈鑲金的皇家寶劍"
+        },
+        {
+          "key": "D",
+          "text": "這座陵墓其實原本是為護衛家族單獨修建的"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "suggests 帶出考古推論，not merely a hired guard 更凸顯他身為忠誠夥伴的崇高地位。",
+      "phraseNote": "not merely（不僅僅是）；honored as（被尊崇為）。",
+      "tip": "考古聽力題常考 suggests / indicates 後面的合理推論，注意 not merely 的對比。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "soil / layer",
+      "sentence": "Once heavy machinery disturbs the soil layers at a site, historians permanently lose the timeline that tells them which civilization came first.",
+      "sentenceZh": "一旦重型機具破壞了遺址的地層，歷史學家就會永遠失去判斷哪個文明先出現的時間軸。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m10.mp3",
+      "prompt": "說話者強調保護遺址地層完整性的原因為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "重型機具會讓地下的青銅器物在幾天內完全生鏽"
+        },
+        {
+          "key": "B",
+          "text": "完整的土壤層能幫助工地更快完成現代建築施工"
+        },
+        {
+          "key": "C",
+          "text": "地層順序是判斷不同時期文明先後的關鍵依據"
+        },
+        {
+          "key": "D",
+          "text": "歷史學家只能靠化驗土壤成分來計算建築面積"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "句中明確指出地層一被破壞，就會永久失去判斷文明先後的 timeline（時間軸）。",
+      "phraseNote": "disturb the soil layers（擾動地層）；permanently lose（永久失去）。",
+      "tip": "留意 Once 引導的條件後果，抓住關鍵詞 timeline 與 which civilization came first。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "canvas / fragile",
+      "sentence": "Before we move that fragile canvas off the damp wall, could you do me a favor and double-check the protective frame?",
+      "sentenceZh": "在我們把那幅脆弱的油畫布從潮濕牆面移開之前，你能幫我一個忙，再次檢查保護框嗎？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m11.mp3",
+      "prompt": "說話者目前最希望對方先做哪件事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "立刻動手把潮濕牆面重新粉刷乾燥"
+        },
+        {
+          "key": "B",
+          "text": "在移動油畫前再次確認保護框是否妥當"
+        },
+        {
+          "key": "C",
+          "text": "直接把油畫布捲起來放進地下室倉庫"
+        },
+        {
+          "key": "D",
+          "text": "聯絡攝影師先替牆面拍攝高解析度照片"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Before we move... 先交代動作順序，接著用 could you do me a favor 請求對方先確認保護框。",
+      "phraseNote": "do someone a favor（幫某人一個忙）；double-check（再次確認）。",
+      "tip": "聽請求句時，注意 Before 帶出的先後順序，重點在 double-check 後面的受詞。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "applause / legacy",
+      "sentence": "The warmest applause at the opening ceremony did not go to the donors, but to the local students who spent two summers documenting their town's legacy.",
+      "sentenceZh": "開幕典禮上最熱烈的掌聲並不是獻給贊助者，而是獻給花費兩個暑假記錄家鄉文化遺產的當地學生。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m12.mp3",
+      "prompt": "開幕典禮上最受現場觀眾肯定的對象是誰？",
+      "options": [
+        {
+          "key": "A",
+          "text": "出資興建整座新展館的企業贊助者"
+        },
+        {
+          "key": "B",
+          "text": "遠從國外受邀前來演講的知名策展人"
+        },
+        {
+          "key": "C",
+          "text": "負責設計展場燈光與動線的建築師團隊"
+        },
+        {
+          "key": "D",
+          "text": "投入兩個暑假記錄在地歷史的當地學生"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "not ... but ...（不是⋯⋯而是⋯⋯）明確把焦點放在投入家鄉文史紀錄的當地學生身上。",
+      "phraseNote": "go to（獻給；歸功於）；document a legacy（記錄文化遺產）。",
+      "tip": "聽到 did not go to ... but to ... 時，直接鎖定 but to 後面的對象。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "tortoise / serve as",
+      "sentence": "To untrained eyes, the cracked tortoise shells looked like discarded scraps, yet they actually served as the kingdom's earliest written archive.",
+      "sentenceZh": "在未受訓練的人眼中，這些裂開的龜甲看似廢棄碎塊，但它們其實充當了王國最早的書面檔案庫。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m13.mp3",
+      "prompt": "這句話主要在說明這些龜甲具有什麼特性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它們因為裂痕太多，已經完全無法辨識上面的符號"
+        },
+        {
+          "key": "B",
+          "text": "它們原本是王宮廚房烹飪後隨手丟棄的廚餘"
+        },
+        {
+          "key": "C",
+          "text": "它們在出土前就已經被後人重新拼貼成藝術品"
+        },
+        {
+          "key": "D",
+          "text": "它們外表看似不起眼，實則為珍貴的早期文獻紀錄"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "To untrained eyes（在外行人眼中）與 yet they actually served as... 形成對比，凸顯龜甲的史料價值。",
+      "phraseNote": "discarded scraps（被丟棄的碎塊）；serve as（充當；作為）。",
+      "tip": "掌握外行看法與實際價值的轉折字 yet，答案就落在 earliest written archive。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "praise / purpose",
+      "sentence": "True archaeologists do not dig for personal praise; their purpose is to preserve fragile clues before time or construction erases them forever.",
+      "sentenceZh": "真正的考古學家挖掘並非為了個人讚譽；他們的目的是在時間或工程將脆弱線索永遠抹去之前加以保存。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m14.mp3",
+      "prompt": "說話者認為考古工作的核心目的為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "搶在媒體報導前發表驚人發現以贏得名聲"
+        },
+        {
+          "key": "B",
+          "text": "在歷史線索因時間或開發消失前搶救保存"
+        },
+        {
+          "key": "C",
+          "text": "阻止所有現代城市進行任何新的道路與建築工程"
+        },
+        {
+          "key": "D",
+          "text": "將所有出土器物轉售給私人收藏家以籌措經費"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "do not dig for personal praise 排除名利動機，分號後用 their purpose is to preserve... 明確定義使命。",
+      "phraseNote": "for personal praise（為了個人讚美）；erase forever（永遠抹去）。",
+      "tip": "注意否定句後的分號說明，their purpose is 後面直接給出核心答案。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "tremble / tomb",
+      "sentence": "When the narrow stone door finally slid open, even the most experienced director felt her knees tremble at the sight of the untouched tomb.",
+      "sentenceZh": "當狹窄的石門終於滑開時，就連經驗最豐富的主任看到這座未曾被擾動的陵墓，雙膝也忍不住發抖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m15.mp3",
+      "prompt": "主任當時的反應反映出什麼情緒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她因為現場通風不良而感到頭暈不適"
+        },
+        {
+          "key": "B",
+          "text": "她擔心石門隨時會倒塌而想立刻撤離現場"
+        },
+        {
+          "key": "C",
+          "text": "面對保存完好的重大發現，她深受震撼與激動"
+        },
+        {
+          "key": "D",
+          "text": "她對團隊花太長時間才打開石門感到相當不滿"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "even the most experienced director（就連經驗最豐富的主任）強化這一刻的罕見與震撼，tremble 表達深切敬畏與激動。",
+      "phraseNote": "at the sight of（一看到⋯⋯）；untouched tomb（未曾被盜掘或擾動的陵墓）。",
+      "tip": "結合情境 untouched tomb 與 even the most experienced，可知發抖是震撼而非生氣或生病。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "antique / source",
+      "sentence": "If an online seller cannot provide a clear source for an antique ring, responsible buyers should walk away no matter how tempting the price seems.",
+      "sentenceZh": "如果網路賣家無法為一枚古董戒指提供清楚來源，負責任的買家無論價格多誘人都應該果斷放棄。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m16.mp3",
+      "prompt": "說話者給古董買家的建議是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "遇到來源不明的古董，即使便宜也不要購買"
+        },
+        {
+          "key": "B",
+          "text": "只要價格足夠划算，可以先買下再慢慢查證來源"
+        },
+        {
+          "key": "C",
+          "text": "網路上販售的古董戒指幾乎全都是合法釋出的真品"
+        },
+        {
+          "key": "D",
+          "text": "買家應該主動替賣家補齊古董的歷史來源證明"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "should walk away（應該轉身離開／放棄購買）與 no matter how tempting 清楚傳達拒絕來路不明古董的原則。",
+      "phraseNote": "walk away（果斷放棄）；no matter how tempting（無論多麼誘人）。",
+      "tip": "聽到 should walk away 就知道說話者持明確的反對或勸退立場。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "cluster / settle",
+      "sentence": "The cluster of stone wells and grain pits convinced researchers that these travelers did not merely pass through—they settled here for generations.",
+      "sentenceZh": "這群石井與穀倉坑讓研究人員確信，這些旅人並非只是路過——他們在這裡世世代代定居下來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m17.mp3",
+      "prompt": "研究人員從石井與穀倉坑推斷出什麼事實？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這個地區因為長期缺水，並不適合人類居住"
+        },
+        {
+          "key": "B",
+          "text": "這批旅人只在收穫季節短暫停留幾天便離開"
+        },
+        {
+          "key": "C",
+          "text": "這群人曾在此地長期定居並發展出穩定聚落"
+        },
+        {
+          "key": "D",
+          "text": "石井與穀倉其實是後來軍隊駐紮時臨時挖設的"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "did not merely pass through（不只是路過）與破折號後的 settled here for generations 直接點明長期定居。",
+      "phraseNote": "pass through（路過）；for generations（世世代代）。",
+      "tip": "破折號後面常會補充最關鍵的結論，留意 settled here for generations。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "certificate / respect",
+      "sentence": "Simply printing a museum certificate does not earn public respect; institutions must also listen openly to the nations whose heritage they hold.",
+      "sentenceZh": "單單印製一張博物館證明書無法贏得公眾尊重；機構還必須敞開心胸傾聽這些文物的原屬國家。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m18.mp3",
+      "prompt": "說話者認為博物館該如何真正贏得公眾尊重？",
+      "options": [
+        {
+          "key": "A",
+          "text": "全面改用數位證明書取代傳統紙本文件"
+        },
+        {
+          "key": "B",
+          "text": "將所有外國文物免費贈送給參觀展覽的民眾"
+        },
+        {
+          "key": "C",
+          "text": "減少舉辦國際巡迴展覽以避免引發外界討論"
+        },
+        {
+          "key": "D",
+          "text": "除了書面文件外，更要誠懇傾聽文物原屬國的聲音"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Simply... does not... 指出光靠行政證明不夠，must also listen openly 強調真誠溝通與傾聽。",
+      "phraseNote": "earn public respect（贏得公眾尊重）；listen openly to（敞開心胸傾聽）。",
+      "tip": "注意 Simply ... does not ...; must also ... 的語氣遞進，重點在後半句的建議。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "memory / carved",
+      "sentence": "Even though the wooden palace vanished centuries ago, its carved stone steps still anchor the city's collective memory.",
+      "sentenceZh": "儘管這座木造宮殿在數百年前就已消失，它留下的石雕階梯依然牢牢維繫著這座城市的集體記憶。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/m19.mp3",
+      "prompt": "說話者想透過石雕階梯表達什麼意涵？",
+      "options": [
+        {
+          "key": "A",
+          "text": "殘存的歷史遺跡仍能讓市民與過往文化保持情感連結"
+        },
+        {
+          "key": "B",
+          "text": "木造宮殿是因為當年的設計瑕疵才在短時間內倒塌"
+        },
+        {
+          "key": "C",
+          "text": "市政府應該拆除殘破的石階，改建為現代化廣場"
+        },
+        {
+          "key": "D",
+          "text": "市民已經完全遺忘了這座宮殿原本所在的地理位置"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Even though 承認宮殿已逝，still anchor the city's collective memory 肯定遺跡對城市記憶的凝聚力。",
+      "phraseNote": "anchor（穩固；維繫）；collective memory（集體記憶）。",
+      "tip": "聽到 Even though ... still ...，留意動詞 anchor 所傳達的正面延續意涵。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "possibility / return",
+      "sentence": "Ten years ago, returning the royal helmet seemed impossible, yet today's joint workshop proves there is a real possibility of sharing heritage with dignity.",
+      "sentenceZh": "十年前，歸還這頂皇家頭盔看似不可能，但今天的聯合工作坊證明，以尊嚴共享文化遺產確實存在真實的可能性。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/m20.mp3",
+      "prompt": "說話者對未來文化遺產合作抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為歸還文物只會讓雙方博物館陷入更多對立"
+        },
+        {
+          "key": "B",
+          "text": "對各國以互相尊重的方式共享遺產感到樂觀有信心"
+        },
+        {
+          "key": "C",
+          "text": "覺得聯合工作坊流於形式，無法解決任何實際問題"
+        },
+        {
+          "key": "D",
+          "text": "懷疑這頂皇家頭盔在十年前就已經遺失在海外"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "對比十年前 seemed impossible 與今日 proves there is a real possibility... with dignity，展現正面樂觀的態度。",
+      "phraseNote": "joint workshop（聯合工作坊）；with dignity（有尊嚴地）。",
+      "tip": "抓住時間對比 Ten years ago ... yet today's ... proves，能迅速判斷說話者的正向立場。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did the excavation team finish clearing the soil around that bronze armor?",
+      "stemZh": "考古隊清完那副青銅盔甲周圍的泥土了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a bronze medal at the souvenir shop.",
+          "zh": "對啊，我在紀念品店買了一面銅牌。",
+          "audio": "sail-listening/audio/G2-L27/r01_a.mp3",
+          "trap": "同字陷阱：只抓到 bronze，卻轉到買紀念銅牌，未回應清理進度。"
+        },
+        {
+          "key": "B",
+          "text": "Almost—they're being extra careful because the shoulder plates are fragile.",
+          "zh": "快好了——他們特別小心，因為護肩甲片很脆弱。",
+          "audio": "sail-listening/audio/G2-L27/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the museum cafeteria closes right after lunch.",
+          "zh": "沒有，博物館餐廳午飯後馬上就關門了。",
+          "audio": "sail-listening/audio/G2-L27/r01_c.mp3",
+          "trap": "文意離題：完全沒回答考古清理的進度。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can park your car near the main gate.",
+          "zh": "沒問題，你可以把車停在大門附近。",
+          "audio": "sail-listening/audio/G2-L27/r01_d.mp3",
+          "trap": "答非所問：問的是發掘進度，不是停車位置。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "finish clearing the soil around that bronze armor ↔ Almost—being extra careful because the shoulder plates are fragile",
+      "explanation": "問句詢問青銅盔甲周圍的清土作業是否完成，(B) 回答「快好了」並說明因甲片脆弱而格外謹慎，最自然合理。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Could you do me a favor and check the humidity inside the antique display case?",
+      "stemZh": "你能幫我一個忙，檢查一下古董展櫃裡的濕度嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I really favor ancient pottery over oil paintings.",
+          "zh": "比起油畫，我真的比較偏好古代陶器。",
+          "audio": "sail-listening/audio/G2-L27/r02_a.mp3",
+          "trap": "同字陷阱：把 do me a favor（幫我忙）誤聯想到動詞 favor（偏好）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the antique shop on Main Street opens at ten.",
+          "zh": "是的，大街上的古董店十點開門。",
+          "audio": "sail-listening/audio/G2-L27/r02_b.mp3",
+          "trap": "關鍵字誤導：抓到 antique 卻聊起古董店營業時間。"
+        },
+        {
+          "key": "C",
+          "text": "No thanks, I already checked my suitcase at the airport.",
+          "zh": "不用謝，我已經在機場託運好行李箱了。",
+          "audio": "sail-listening/audio/G2-L27/r02_c.mp3",
+          "trap": "語境錯置：把 display case（展櫃）誤當成旅行箱。"
+        },
+        {
+          "key": "D",
+          "text": "Of course—I'll head over to Gallery Two right now.",
+          "zh": "當然沒問題——我現在就過去二號展廳。",
+          "audio": "sail-listening/audio/G2-L27/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Could you do me a favor and check the display case ↔ Of course—I'll head over to Gallery Two right now",
+      "explanation": "對方禮貌請求幫忙檢查展櫃濕度，(D) 爽快答應並表示立刻前往二號展廳查看，最符合真實對話。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why did the city museum postpone the opening of the royal tomb exhibition?",
+      "stemZh": "市立博物館為什麼延後皇家陵墓特展的開幕時間？",
+      "stemAudio": "sail-listening/audio/G2-L27/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "There was a legal complication with the export certificates from abroad.",
+          "zh": "國外的出口證明文件出現了法律上的複雜難題。",
+          "audio": "sail-listening/audio/G2-L27/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the tickets were completely free for high school students.",
+          "zh": "因為高中生入場門票完全免費。",
+          "audio": "sail-listening/audio/G2-L27/r03_b.mp3",
+          "trap": "邏輯不符：門票免費不會是延後開幕的原因。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the exhibition will run through the end of October.",
+          "zh": "是的，這場特展會一路展到十月底。",
+          "audio": "sail-listening/audio/G2-L27/r03_c.mp3",
+          "trap": "是非錯答：Why 問句不能用 Yes 回答，且未交代原因。"
+        },
+        {
+          "key": "D",
+          "text": "I opened the narrow wooden door as quietly as I could.",
+          "zh": "我盡可能輕聲地打開了那扇狹窄的木門。",
+          "audio": "sail-listening/audio/G2-L27/r03_d.mp3",
+          "trap": "同字陷阱：把 opening（開幕）誤聽或聯想成開門動作。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why postpone the opening of the exhibition ↔ legal complication with the export certificates",
+      "explanation": "問句詢問特展延後開幕的原因，(A) 具體指出國外出口證明出現法律難題，直接回應 Why 問句。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How do historians know this silver brooch belonged to someone of high rank?",
+      "stemZh": "歷史學家怎麼知道這枚銀胸針屬於位階崇高的人？",
+      "stemAudio": "sail-listening/audio/G2-L27/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They usually wear silver rings when giving public lectures.",
+          "zh": "他們公開演講時通常會戴銀戒指。",
+          "audio": "sail-listening/audio/G2-L27/r04_a.mp3",
+          "trap": "對象錯置：把配戴者誤說成歷史學家本人。"
+        },
+        {
+          "key": "B",
+          "text": "It takes about twenty minutes to walk to the history hall.",
+          "zh": "走到歷史館大概需要二十分鐘。",
+          "audio": "sail-listening/audio/G2-L27/r04_b.mp3",
+          "trap": "答非所問：問的是推論依據，卻回答步行時間。"
+        },
+        {
+          "key": "C",
+          "text": "Its carved royal seal and rare metal mixture were only used at court.",
+          "zh": "它上面雕刻的王室印記和稀有合金只在宮廷中使用。",
+          "audio": "sail-listening/audio/G2-L27/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I ranked that documentary as my favorite this semester.",
+          "zh": "對，我把那部紀錄片排為我這學期最愛的作品。",
+          "audio": "sail-listening/audio/G2-L27/r04_d.mp3",
+          "trap": "同字陷阱：把 high rank（高位階）誤轉成動詞 rank（排名）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How do historians know it belonged to high rank ↔ carved royal seal and rare metal mixture only used at court",
+      "explanation": "問句詢問歷史學家的判斷依據，(C) 以王室印記與宮廷專用稀有合金作為證據，回答精準有力。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Do you think the two countries will finally settle their dispute over the colonial artifacts?",
+      "stemZh": "你覺得兩國最後會解決殖民時期文物的爭議嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm still trying to settle into my new dorm room.",
+          "zh": "我還在努力適應我的新宿舍房間。",
+          "audio": "sail-listening/audio/G2-L27/r05_a.mp3",
+          "trap": "同字陷阱：把 settle a dispute（解決爭議）誤聯想到 settle into（安頓）。"
+        },
+        {
+          "key": "B",
+          "text": "It looks promising—both sides agreed to meet next week to draft an accord.",
+          "zh": "看起來頗有希望——雙方已同意下週會面起草協議。",
+          "audio": "sail-listening/audio/G2-L27/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the artifacts were discovered inside a dry desert cave.",
+          "zh": "不，這些文物是在乾燥的沙漠洞穴裡發現的。",
+          "audio": "sail-listening/audio/G2-L27/r05_c.mp3",
+          "trap": "答非所問：未回應爭議是否能解決，只說出土地點。"
+        },
+        {
+          "key": "D",
+          "text": "You can pay the entry fee with either cash or a student card.",
+          "zh": "你可以用現金或學生證支付入場費。",
+          "audio": "sail-listening/audio/G2-L27/r05_d.mp3",
+          "trap": "文意離題：與文物爭議毫無關聯。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "settle their dispute over the artifacts ↔ looks promising—agreed to meet next week to draft an accord",
+      "explanation": "對方詢問是否看好雙方解決文物爭議，(B) 回應「頗有希望」並補充雙方將起草協議，邏輯連貫。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Isn't that cracked tortoise shell too trivial to keep in the main collection?",
+      "stemZh": "那片裂開的龜甲不是太微不足道，不值得留在主館藏裡嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The zoo just built a larger pond for its giant tortoises.",
+          "zh": "動物園剛為巨型陸龜蓋了一座更大的池塘。",
+          "audio": "sail-listening/audio/G2-L27/r06_a.mp3",
+          "trap": "同字陷阱：抓到 tortoise 卻轉到動物園池塘。"
+        },
+        {
+          "key": "B",
+          "text": "I collect colorful seashells whenever I visit Kenting.",
+          "zh": "我每次去墾丁都會收集色彩繽紛的貝殼。",
+          "audio": "sail-listening/audio/G2-L27/r06_b.mp3",
+          "trap": "語境錯置：把考古龜甲當成海邊撿貝殼。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I'll crack open a window to let in some fresh air.",
+          "zh": "好啊，我把窗戶打開一條縫透透氣。",
+          "audio": "sail-listening/audio/G2-L27/r06_c.mp3",
+          "trap": "同字陷阱：把 cracked（裂開的）誤聯想到 crack open。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all—those faint carved symbols serve as our earliest tax record.",
+          "zh": "一點也不——那些微弱的刻字是我們最早的稅收紀錄。",
+          "audio": "sail-listening/audio/G2-L27/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "too trivial to keep ↔ Not at all—faint carved symbols serve as our earliest tax record",
+      "explanation": "問句帶有反問語氣質疑龜甲是否太瑣碎，(D) 用 Not at all 反駁並指出它是珍貴的早期稅收紀錄，回應極自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Why are the volunteers putting up a canvas shelter over the burial site?",
+      "stemZh": "志工們為什麼要在墓葬遺址上方搭起帆布遮棚？",
+      "stemAudio": "sail-listening/audio/G2-L27/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "A sudden afternoon storm could wash away the exposed soil layers.",
+          "zh": "突如其來的午後雷陣雨可能會沖毀裸露的地層。",
+          "audio": "sail-listening/audio/G2-L27/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "They plan to paint landscapes on the canvas after lunch.",
+          "zh": "他們打算午飯後在油畫布上畫風景畫。",
+          "audio": "sail-listening/audio/G2-L27/r07_b.mp3",
+          "trap": "同字陷阱：把 canvas shelter（帆布遮棚）誤當成畫畫用的油畫布。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I volunteered at the school library last Friday.",
+          "zh": "是的，我上週五在學校圖書館當志工。",
+          "audio": "sail-listening/audio/G2-L27/r07_c.mp3",
+          "trap": "是非錯答：Why 問句不能用 Yes 回答，且內容離題。"
+        },
+        {
+          "key": "D",
+          "text": "The website crashed right before I submitted my history report.",
+          "zh": "就在我交歷史報告前，網站突然當機了。",
+          "audio": "sail-listening/audio/G2-L27/r07_d.mp3",
+          "trap": "同字陷阱：把 burial site（墓葬遺址）誤聽成 website（網站）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why put up a canvas shelter over the site ↔ sudden afternoon storm could wash away exposed soil layers",
+      "explanation": "問句問搭設帆布遮棚的原因，(A) 說明為防止午後驟雨沖刷裸露地層，完全符合考古現場實況。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Should we include the sacred burial mask in next month's touring show?",
+      "stemZh": "我們下個月的巡迴展應該把那副神聖陪葬面具納入展品嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Don't forget to wear a mask if you catch a cold.",
+          "zh": "如果你感冒了別忘了戴口罩。",
+          "audio": "sail-listening/audio/G2-L27/r08_a.mp3",
+          "trap": "同字陷阱：把儀式面具誤當成日常防護口罩。"
+        },
+        {
+          "key": "B",
+          "text": "Next month's tour bus leaves from the south parking lot.",
+          "zh": "下個月的旅遊巴士從南側停車場出發。",
+          "audio": "sail-listening/audio/G2-L27/r08_b.mp3",
+          "trap": "語境錯置：把 touring show（巡迴展）聯想到遊覽車。"
+        },
+        {
+          "key": "C",
+          "text": "Not unless we receive written consent from the local elders first.",
+          "zh": "除非我們先取得當地長老的書面同意，否則不行。",
+          "audio": "sail-listening/audio/G2-L27/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I was scared when the lights suddenly went out in the hall.",
+          "zh": "大廳燈光突然熄滅時我嚇了一跳。",
+          "audio": "sail-listening/audio/G2-L27/r08_d.mp3",
+          "trap": "發音陷阱：把 sacred（神聖的）誤聽成 scared（害怕的）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Should we include the sacred burial mask ↔ Not unless we receive written consent from the local elders first",
+      "explanation": "對方詢問是否該展出神聖陪葬面具，(C) 以「除非先取得當地長老書面同意」設下倫理前提，最為恰當。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "What surprised you most when you toured the newly restored palace workshop?",
+      "stemZh": "你參觀剛修復完成的宮廷作坊時，最讓你驚訝的是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L27/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually shop for school supplies at the bookstore downtown.",
+          "zh": "我通常在市中心書店買文具用品。",
+          "audio": "sail-listening/audio/G2-L27/r09_a.mp3",
+          "trap": "同字陷阱：把 workshop（作坊）誤拆解成去商店購物。"
+        },
+        {
+          "key": "B",
+          "text": "How sophisticated the bronze tools were for such an early period.",
+          "zh": "在那麼早的時期，青銅工具竟然就已經如此精巧。",
+          "audio": "sail-listening/audio/G2-L27/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The tour guide spoke for exactly forty-five minutes.",
+          "zh": "導覽員整整講了四十五分鐘。",
+          "audio": "sail-listening/audio/G2-L27/r09_c.mp3",
+          "trap": "未切重點：只交代導覽時長，未說明最驚訝的事。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't restored the files on my laptop yet.",
+          "zh": "還沒，我還沒還原我筆電裡的檔案。",
+          "audio": "sail-listening/audio/G2-L27/r09_d.mp3",
+          "trap": "語境錯置：把 restored（修復文物）誤當成電腦檔案還原。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What surprised you most about the workshop ↔ How sophisticated the bronze tools were for such an early period",
+      "explanation": "問句問參觀宮廷作坊最令人驚訝之處，(B) 讚嘆早期青銅工具的精巧程度，切合主題與語氣。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "How long did it take the conservation team to piece together the shattered jar?",
+      "stemZh": "文物修復團隊花了多久時間才把那只碎裂的陶罐拼湊起來？",
+      "stemAudio": "sail-listening/audio/G2-L27/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It's about thirty centimeters tall and surprisingly light.",
+          "zh": "它大約三十公分高，而且出乎意料地輕。",
+          "audio": "sail-listening/audio/G2-L27/r10_a.mp3",
+          "trap": "答非所問：問的是花費時間（How long），不是高度尺寸。"
+        },
+        {
+          "key": "B",
+          "text": "They bought a jar of honey at the farmer's market.",
+          "zh": "他們在農夫市集買了一罐蜂蜜。",
+          "audio": "sail-listening/audio/G2-L27/r10_b.mp3",
+          "trap": "同字陷阱：把古代陶罐誤聯想到市集買的蜂蜜罐。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the team worked together peacefully all summer.",
+          "zh": "對，團隊整個夏天都和平共事。",
+          "audio": "sail-listening/audio/G2-L27/r10_c.mp3",
+          "trap": "是非錯答：How long 問句不可用 Yes 回答，且未給出時間長度。"
+        },
+        {
+          "key": "D",
+          "text": "Nearly four months, because dozens of tiny fragments were missing.",
+          "zh": "將近四個月，因為缺少了好幾十塊微小碎片。",
+          "audio": "sail-listening/audio/G2-L27/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How long did it take to piece together the jar ↔ Nearly four months, because dozens of tiny fragments were missing",
+      "explanation": "問句詢問拼湊陶罐所花時間，(D) 明確回答「將近四個月」並補充缺件原因，最完整貼切。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Did the archaeologists prove that the metal came from across the continent?",
+      "stemZh": "考古學家證實這批金屬是從大陸另一端運來的嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, chemical tests matched it to a mine over a thousand miles away.",
+          "zh": "是的，化學檢測顯示它與一千多英里外的一座礦場吻合。",
+          "audio": "sail-listening/audio/G2-L27/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I really need to improve my speaking score before June.",
+          "zh": "我真的得在六月前提升我的口說成績。",
+          "audio": "sail-listening/audio/G2-L27/r11_b.mp3",
+          "trap": "發音陷阱：把 prove（證實）誤聽成 improve（改善）。"
+        },
+        {
+          "key": "C",
+          "text": "No, the continental breakfast starts at seven in the lobby.",
+          "zh": "不，歐陸式早餐七點在大廳開始供應。",
+          "audio": "sail-listening/audio/G2-L27/r11_c.mp3",
+          "trap": "同字陷阱：把 continent 聯想到飯店的 continental breakfast。"
+        },
+        {
+          "key": "D",
+          "text": "The heavy metal concert sold out in less than ten minutes.",
+          "zh": "那場重金屬演唱會不到十分鐘就賣光了。",
+          "audio": "sail-listening/audio/G2-L27/r11_d.mp3",
+          "trap": "語境錯置：把考古金屬誤當成重金屬音樂。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Did they prove the metal came from across the continent ↔ Yes, chemical tests matched it to a mine over a thousand miles away",
+      "explanation": "問句詢問是否已證實金屬來自遠方，(A) 正面回應並提出化學檢測與礦場比對作為證據。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Who was buried alongside the young prince in that narrow stone chamber?",
+      "stemZh": "在那間狹窄石室裡，是誰被安葬在年輕王子身旁？",
+      "stemAudio": "sail-listening/audio/G2-L27/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The chamber concert will be held at the civic auditorium.",
+          "zh": "室內樂音樂會將在市民演藝廳舉行。",
+          "audio": "sail-listening/audio/G2-L27/r12_a.mp3",
+          "trap": "同字陷阱：把 stone chamber（石室）誤聯想到 chamber concert（室內樂）。"
+        },
+        {
+          "key": "B",
+          "text": "We walked alongside the river until the sun went down.",
+          "zh": "我們沿著河岸一直走到太陽下山。",
+          "audio": "sail-listening/audio/G2-L27/r12_b.mp3",
+          "trap": "重複字干擾：抓到 alongside 卻聊起河邊散步。"
+        },
+        {
+          "key": "C",
+          "text": "His faithful bodyguard, along with two bronze shields and a spear.",
+          "zh": "他忠誠的護衛，還陪葬了兩面青銅盾牌和一把長矛。",
+          "audio": "sail-listening/audio/G2-L27/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The narrow lane behind the school is closed for repairs.",
+          "zh": "學校後面的窄巷因為施工而封閉了。",
+          "audio": "sail-listening/audio/G2-L27/r12_d.mp3",
+          "trap": "文意離題：只重複 narrow，完全沒回答是誰合葬。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Who was buried alongside the young prince ↔ His faithful bodyguard, along with two bronze shields",
+      "explanation": "Who 問句詢問合葬對象，(C) 直接指出是「忠誠的護衛」並補充陪葬物品，完全符合題意。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why did the audience break into loud applause at the end of the ceremony?",
+      "stemZh": "典禮尾聲時，觀眾為什麼突然爆出熱烈掌聲？",
+      "stemAudio": "sail-listening/audio/G2-L27/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please pause the recording so I can copy down that date.",
+          "zh": "請暫停錄音，讓我把那個日期抄下來。",
+          "audio": "sail-listening/audio/G2-L27/r13_a.mp3",
+          "trap": "發音陷阱：把 applause（掌聲）誤聽成 pause（暫停）。"
+        },
+        {
+          "key": "B",
+          "text": "The foreign museum announced it would return the sacred crown for good.",
+          "zh": "外國博物館宣布將永久歸還那頂神聖王冠。",
+          "audio": "sail-listening/audio/G2-L27/r13_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The ceremony started right on time at nine o'clock sharp.",
+          "zh": "典禮在九點整準時開始。",
+          "audio": "sail-listening/audio/G2-L27/r13_c.mp3",
+          "trap": "答非所問：問的是鼓掌原因，不是開始時間。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the auditorium was completely full of history teachers.",
+          "zh": "是的，禮堂裡坐滿了歷史老師。",
+          "audio": "sail-listening/audio/G2-L27/r13_d.mp3",
+          "trap": "是非錯答：Why 問句不能用 Yes 回答，且未解釋原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why did the audience break into loud applause ↔ foreign museum announced it would return the sacred crown",
+      "explanation": "問句詢問觀眾熱烈鼓掌的原因，(B) 說明外國博物館宣布永久歸還神聖王冠，合情合理。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Are we allowed to take flash photos of the fragile silk banner?",
+      "stemZh": "我們可以對這幅脆弱的絲綢旗幟開閃光燈拍照嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, bright light can fade the ancient dyes—please turn your flash off.",
+          "zh": "不行，強光會讓古代染料褪色——請關掉閃光燈。",
+          "audio": "sail-listening/audio/G2-L27/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The banner over the school gate welcomes all new freshmen.",
+          "zh": "校門上的布條歡迎所有高一新生。",
+          "audio": "sail-listening/audio/G2-L27/r14_b.mp3",
+          "trap": "語境錯置：把古物絲綢旗幟當成校門歡迎布條。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I finished the homework in a flash before dinner.",
+          "zh": "對啊，我晚飯前轉眼間就寫完作業了。",
+          "audio": "sail-listening/audio/G2-L27/r14_c.mp3",
+          "trap": "同字陷阱：把 flash photos（閃光燈拍照）聯想到 in a flash（一瞬間）。"
+        },
+        {
+          "key": "D",
+          "text": "Silk scarves are on sale on the third floor today.",
+          "zh": "三樓今天絲巾正在特價。",
+          "audio": "sail-listening/audio/G2-L27/r14_d.mp3",
+          "trap": "文意離題：只抓到 silk，未回答能否拍照。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Are we allowed to take flash photos ↔ No, bright light can fade ancient dyes—turn your flash off",
+      "explanation": "問句詢問能否對脆弱絲旗開閃光燈拍照，(A) 明確婉拒並說明強光會使古代染料褪色，最符合博物館規範。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What makes this historian's new book different from earlier studies of the empire?",
+      "stemZh": "這位歷史學家的新書和早期關於該帝國的研究有什麼不同？",
+      "stemAudio": "sail-listening/audio/G2-L27/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You can borrow that book from the city library for two weeks.",
+          "zh": "你可以從市立圖書館借那本書兩週。",
+          "audio": "sail-listening/audio/G2-L27/r15_a.mp3",
+          "trap": "答非所問：問的是內容差異，不是借閱期限。"
+        },
+        {
+          "key": "B",
+          "text": "I booked two seats for the Friday afternoon lecture.",
+          "zh": "我預訂了週五下午演講的兩個座位。",
+          "audio": "sail-listening/audio/G2-L27/r15_b.mp3",
+          "trap": "同字陷阱：把名詞 book（書）誤轉成動詞 book（預訂）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, she has taught world history for nearly twenty years.",
+          "zh": "是的，她教世界史已經快二十年了。",
+          "audio": "sail-listening/audio/G2-L27/r15_c.mp3",
+          "trap": "是非錯答：What 問句不適合以 Yes 開頭，且未回應新書特色。"
+        },
+        {
+          "key": "D",
+          "text": "She focuses on ordinary workers' letters rather than just royal records.",
+          "zh": "她聚焦在一般工匠的書信，而不只是皇室官方紀錄。",
+          "audio": "sail-listening/audio/G2-L27/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What makes her new book different from earlier studies ↔ focuses on ordinary workers' letters rather than just royal records",
+      "explanation": "問句詢問新書與過往研究的不同處，(D) 點出她從一般工匠書信切入而非僅看皇室紀錄，精準切題。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Have the two museums reached an accord on how to share the ancient armor?",
+      "stemZh": "這兩座博物館就如何共享這副古代盔甲達成協議了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I forgot to plug the power cord into the wall outlet.",
+          "zh": "我忘了把電源線插進牆上的插座。",
+          "audio": "sail-listening/audio/G2-L27/r16_a.mp3",
+          "trap": "發音陷阱：把 accord（協議）誤聽成 cord（電線）。"
+        },
+        {
+          "key": "B",
+          "text": "According to the weather app, it will rain all weekend.",
+          "zh": "根據天氣應用程式，整個週末都會下雨。",
+          "audio": "sail-listening/audio/G2-L27/r16_b.mp3",
+          "trap": "同字陷阱：抓到 accord 聯想到 according to，卻聊起天氣。"
+        },
+        {
+          "key": "C",
+          "text": "Not quite yet, though both directors hope to sign the final draft this month.",
+          "zh": "還差一點，不過雙方館長希望這個月能簽署最終草案。",
+          "audio": "sail-listening/audio/G2-L27/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the armor weighs almost twenty-five kilograms.",
+          "zh": "是的，這副盔甲重達將近二十五公斤。",
+          "audio": "sail-listening/audio/G2-L27/r16_d.mp3",
+          "trap": "答非所問：未回答是否達成協議，只說盔甲重量。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Have they reached an accord ↔ Not quite yet, though both directors hope to sign the final draft this month",
+      "explanation": "問句詢問雙方是否已達成共享協議，(C) 回答「還差一點，但希望本月簽署定案」，語氣與資訊都很完整。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why did the construction crew stop digging near the old temple this morning?",
+      "stemZh": "施工團隊今天早上為什麼在舊廟附近停止挖掘？",
+      "stemAudio": "sail-listening/audio/G2-L27/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They hit a cluster of carved stones that might be an ancient burial.",
+          "zh": "他們挖到一群刻有花紋的石塊，可能是古代墓葬。",
+          "audio": "sail-listening/audio/G2-L27/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "My little brother loves digging holes at the beach.",
+          "zh": "我弟弟很喜歡在海邊挖洞。",
+          "audio": "sail-listening/audio/G2-L27/r17_b.mp3",
+          "trap": "語境錯置：把工地施工挖掘離題到海邊挖沙。"
+        },
+        {
+          "key": "C",
+          "text": "The temple bell rings every evening at six o'clock.",
+          "zh": "寺廟的鐘每天傍晚六點會響。",
+          "audio": "sail-listening/audio/G2-L27/r17_c.mp3",
+          "trap": "答非所問：只抓到 temple，未說明停工原因。"
+        },
+        {
+          "key": "D",
+          "text": "No, the morning train arrived five minutes early today.",
+          "zh": "不，早班火車今天提早了五分鐘進站。",
+          "audio": "sail-listening/audio/G2-L27/r17_d.mp3",
+          "trap": "文意離題：與施工停工完全無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why stop digging near the old temple ↔ hit a cluster of carved stones that might be an ancient burial",
+      "explanation": "問句問施工停工的原因，(A) 說明挖到疑似古墓的石雕群，符合文資保護法停工通報的常理。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Do you mind if I borrow your field notes from yesterday's lecture on ancient trade?",
+      "stemZh": "你介意我借一下你昨天古代貿易講座的課堂筆記嗎？",
+      "stemAudio": "sail-listening/audio/G2-L27/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I traded my old bicycle for a larger backpack.",
+          "zh": "對，我把舊腳踏車換成了一個更大的背包。",
+          "audio": "sail-listening/audio/G2-L27/r18_a.mp3",
+          "trap": "同字陷阱：把 ancient trade（古代貿易）誤轉成私下交換物品。"
+        },
+        {
+          "key": "B",
+          "text": "The lecture hall is right across from the science building.",
+          "zh": "演講廳就在科學館正對面。",
+          "audio": "sail-listening/audio/G2-L27/r18_b.mp3",
+          "trap": "答非所問：對方要借筆記，不是問演講廳位置。"
+        },
+        {
+          "key": "C",
+          "text": "I never mind taking the early bus to school.",
+          "zh": "我從來不介意搭早班公車上學。",
+          "audio": "sail-listening/audio/G2-L27/r18_c.mp3",
+          "trap": "文意離題：回應與借筆記毫無關係。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all—just make sure to return them before Friday's quiz.",
+          "zh": "一點也不介意——只要記得在週五小考前還我就好。",
+          "audio": "sail-listening/audio/G2-L27/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Do you mind if I borrow your notes ↔ Not at all—just return them before Friday's quiz",
+      "explanation": "面對 Do you mind if... 的借物請求，(D) 用 Not at all 表示不介意並叮嚀歸還時間，是最標準的禮貌回應。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "What do you think of the museum's decision to explain the colonial history beside each relic?",
+      "stemZh": "你對博物館決定在每件文物旁說明殖民時期歷史有什麼看法？",
+      "stemAudio": "sail-listening/audio/G2-L27/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I decided to major in chemistry after graduation.",
+          "zh": "我決定畢業後主修化學。",
+          "audio": "sail-listening/audio/G2-L27/r19_a.mp3",
+          "trap": "同字陷阱：抓到 decision 卻聊起個人主修選擇。"
+        },
+        {
+          "key": "B",
+          "text": "I really praise that move—it shows respect for the communities involved.",
+          "zh": "我非常讚賞這個做法——這展現了對相關社群的尊重。",
+          "audio": "sail-listening/audio/G2-L27/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Each ticket includes a free audio guide in three languages.",
+          "zh": "每張門票都附贈三種語言的免費語音導覽。",
+          "audio": "sail-listening/audio/G2-L27/r19_c.mp3",
+          "trap": "答非所問：未表達對該決定的看法，只說門票附贈服務。"
+        },
+        {
+          "key": "D",
+          "text": "The museum is located right beside the central subway station.",
+          "zh": "博物館就位在中央捷運站正旁邊。",
+          "audio": "sail-listening/audio/G2-L27/r19_d.mp3",
+          "trap": "重複字干擾：抓到 beside 卻介紹博物館地理位置。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What do you think of explaining colonial history beside each relic ↔ really praise that move—shows respect for the communities",
+      "explanation": "問句徵詢對博物館做法的看法，(B) 明確表達讚賞並說明理由（展現對社群的尊重），切合對話脈絡。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "When will the restored royal armor finally go on display to the public?",
+      "stemZh": "修復完成的皇家盔甲什麼時候終於要對公眾展出？",
+      "stemAudio": "sail-listening/audio/G2-L27/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The armor was found under three meters of damp soil.",
+          "zh": "這副盔甲是在三公尺深的潮濕土壤下發現的。",
+          "audio": "sail-listening/audio/G2-L27/r20_a.mp3",
+          "trap": "答非所問：問的是展出時間（When），不是出土地點。"
+        },
+        {
+          "key": "B",
+          "text": "I played the lead role in our school drama last winter.",
+          "zh": "我去年冬天在學校戲劇中擔任主角。",
+          "audio": "sail-listening/audio/G2-L27/r20_b.mp3",
+          "trap": "發音陷阱：把 on display（展出）誤聯想到 play（演戲）。"
+        },
+        {
+          "key": "C",
+          "text": "Starting next Saturday, right after the press preview wraps up.",
+          "zh": "從下週六開始，就在媒體預展結束之後。",
+          "audio": "sail-listening/audio/G2-L27/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the public library stays open until nine on weekdays.",
+          "zh": "是的，公立圖書館平日開到九點。",
+          "audio": "sail-listening/audio/G2-L27/r20_d.mp3",
+          "trap": "是非錯答：When 問句不可用 Yes 回答，且對象錯置為圖書館。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "When will the armor go on display ↔ Starting next Saturday, right after the press preview wraps up",
+      "explanation": "When 問句詢問公開展出時間，(C) 明確回答「下週六開始」並補充緊接在媒體預展之後，最自然準確。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Her hands began to tremble as she uncovered the bronze armor.",
+      "zh": "當她發掘出那副青銅盔甲時，雙手開始顫抖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd01.mp3",
+      "hint": "留意過去式不定詞結構與句尾描述文物的複合名詞。",
+      "phraseNote": "begin to tremble（開始顫抖）",
+      "tip": "began to 在口語中常弱讀連音，注意 uncovered 字尾 -d 的輕音。"
+    },
+    {
+      "id": "fd02",
+      "text": "Ancient artisans carved tiny cloud patterns onto the tortoise shell.",
+      "zh": "古代工匠在龜甲上雕刻了細小的雲紋圖案。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd02.mp3",
+      "hint": "注意句首複數主詞、過去式動詞，以及句尾的古代書寫載體。",
+      "phraseNote": "carve ... onto ...（將⋯⋯雕刻在⋯⋯上）",
+      "tip": "carved tiny 兩個子音相接時，carved 字尾的 d 音會變輕，需靠語境判斷過去式。"
+    },
+    {
+      "id": "fd03",
+      "text": "Even a trivial scratch can reveal how early tools were made.",
+      "zh": "即使是微不足道的刮痕，也能揭示早期工具的製作方式。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd03.mp3",
+      "hint": "留意讓步開頭、情態助動詞後面的動詞原形，以及被動語態。",
+      "phraseNote": "reveal how ... were made（揭示⋯⋯是如何製成的）",
+      "tip": "trivial scratch 中兩個 r 音節奏緊湊，注意 were made 過去式被動的連貫讀法。"
+    },
+    {
+      "id": "fd04",
+      "text": "A faithful bodyguard was buried alongside the young royal prince.",
+      "zh": "一位忠誠的護衛被合葬在這位年輕的皇家王子身旁。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd04.mp3",
+      "hint": "注意被動語態與表達「在⋯⋯身旁」的介系詞。",
+      "phraseNote": "be buried alongside（被合葬在⋯⋯身旁）",
+      "tip": "buried alongside 連音流暢，留意 bodyguard 的複合字拼寫。"
+    },
+    {
+      "id": "fd05",
+      "text": "The silver brooch carried a quiet message of lasting affection.",
+      "zh": "這枚銀質胸針承載著一份長久情感的低調訊息。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd05.mp3",
+      "hint": "留意句首的飾品名詞與句尾表達深情的抽象名詞。",
+      "phraseNote": "lasting affection（長久的情感）",
+      "tip": "carried a 連音唸起來像 carry-da，注意 brooch 的長母音發音。"
+    },
+    {
+      "id": "fd06",
+      "text": "Movable metal plates allowed soldiers to bend their arms freely.",
+      "zh": "活動式金屬甲片讓士兵能夠自如地彎曲手臂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd06.mp3",
+      "hint": "注意句首形容詞與 allow sb to V 的常用句型。",
+      "phraseNote": "allow someone to V（使某人能夠⋯⋯）",
+      "tip": "plates allowed 的 s 與 a 連音，留意 movable 去掉 e 加 -able 的拼法。"
+    },
+    {
+      "id": "fd07",
+      "text": "Foreign beads in the tomb proved early continental trade existed.",
+      "zh": "陵墓裡的外來珠飾證實了早期跨大陸貿易確實存在。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd07.mp3",
+      "hint": "留意 tomb 的靜音字母與表「跨大陸的」長形容詞。",
+      "phraseNote": "continental trade（跨大陸貿易）",
+      "tip": "tomb 字尾 b 不發音，proved early 的 d 與母音相連會聽得較清楚。"
+    },
+    {
+      "id": "fd08",
+      "text": "Careful teamwork turned a slow task into a scientific triumph.",
+      "zh": "細心的團隊合作將一項緩慢的工作化為科學成就。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd08.mp3",
+      "hint": "注意 turn A into B 的句型與句尾表勝利成就的名詞。",
+      "phraseNote": "turn ... into ...（將⋯⋯轉化為⋯⋯）",
+      "tip": "turned a 連音自然，留意 triumph 中 ph 發 f 音的拼法。"
+    },
+    {
+      "id": "fd09",
+      "text": "Missing export certificates created an unexpected legal complication.",
+      "zh": "遺失的出口證明書引發了意料之外的法律難題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd09.mp3",
+      "hint": "注意句首現在分詞當形容詞，以及句尾較長的抽象名詞。",
+      "phraseNote": "export certificate（出口證明書）",
+      "tip": "certificates 複數尾音 -s 不可漏聽，complication 重音落在倒數第二音節。"
+    },
+    {
+      "id": "fd10",
+      "text": "Displaying sacred burial objects without consent is deeply offensive.",
+      "zh": "未經同意就展出神聖的墓葬器物是極度冒犯的行為。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd10.mp3",
+      "hint": "留意動名詞當主詞、介系詞片語，以及句尾形容詞。",
+      "phraseNote": "without consent（未經同意）",
+      "tip": "sacred 與 scared 母音不同，deeply offensive 兩字間有輕微母音銜接。"
+    },
+    {
+      "id": "fd11",
+      "text": "Both nations signed an accord to settle the long dispute.",
+      "zh": "兩國簽署了一份協議以解決這起長期的爭議。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd11.mp3",
+      "hint": "注意句中表「協議」的名詞與表「解決」的動詞。",
+      "phraseNote": "sign an accord（簽署協議）；settle a dispute（解決爭議）",
+      "tip": "signed an accord 連音流暢，留意 nations 複數結尾。"
+    },
+    {
+      "id": "fd12",
+      "text": "Could you do me a favor and inspect the canvas tent?",
+      "zh": "你能幫我一個忙，檢查一下這座帆布帳篷嗎？",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd12.mp3",
+      "hint": "留意日常請求片語以及句尾的發掘現場設施名詞。",
+      "phraseNote": "do someone a favor（幫某人一個忙）",
+      "tip": "Could you 口語常連讀成 could-ja，inspect the 中 t 音較輕。"
+    },
+    {
+      "id": "fd13",
+      "text": "Broken clay jars often serve as clues to daily life.",
+      "zh": "破碎的陶罐常充當了解日常生活的線索。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd13.mp3",
+      "hint": "注意頻率副詞位置與「充當；作為」的動詞片語。",
+      "phraseNote": "serve as（作為；充當）",
+      "tip": "serve as 連音順暢，clues to daily life 注意 clues 複數尾音。"
+    },
+    {
+      "id": "fd14",
+      "text": "Warm applause filled the hall when the crown returned home.",
+      "zh": "當王冠物歸原主時，大廳裡響起了溫暖的掌聲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd14.mp3",
+      "hint": "留意句首不可數名詞與時間副詞子句中的過去式動詞。",
+      "phraseNote": "return home（歸還故土）",
+      "tip": "filled the 兩個齒音相連，returned 字尾 -d 輕讀但須寫出過去式。"
+    },
+    {
+      "id": "fd15",
+      "text": "Technicians must handle every fragile antique with extreme care.",
+      "zh": "技術人員必須以極度謹慎的態度處理每一件脆弱古董。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd15.mp3",
+      "hint": "注意情態助動詞後的動詞片語與句尾搭配副詞性片語。",
+      "phraseNote": "handle ... with care（小心處理⋯⋯）",
+      "tip": "fragile antique 連讀自然，留意 technicians 複數發音與拼字。"
+    },
+    {
+      "id": "fd16",
+      "text": "Each soil layer preserves a quiet chapter of human history.",
+      "zh": "每一層土壤都保存著人類歷史上一段靜謐的篇章。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd16.mp3",
+      "hint": "注意 Each 後接單數名詞，以及第三人稱單數動詞尾音。",
+      "phraseNote": "soil layer（土層）",
+      "tip": "preserves a 連音清楚呈現字尾 -s，別漏掉第三人稱單數變化。"
+    },
+    {
+      "id": "fd17",
+      "text": "Scholars pieced together the fallen empire from rare metal coins.",
+      "zh": "學者們透過稀有的金屬硬幣拼湊出這個覆滅帝國的面貌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd17.mp3",
+      "hint": "留意動詞片語過去式與表達材料來源的介系詞片語。",
+      "phraseNote": "piece together（拼湊出；還原）",
+      "tip": "pieced together 中 d 與 t 位置相近會合併發音，需依過去式語境拼寫。"
+    },
+    {
+      "id": "fd18",
+      "text": "The stone monument was built in honor of beloved heroes.",
+      "zh": "這座石造紀念碑是為了向摯愛的英雄致敬而建。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd18.mp3",
+      "hint": "注意被動語態與表達「為紀念⋯⋯」的介系詞片語。",
+      "phraseNote": "in honor of（為紀念⋯⋯；向⋯⋯致敬）",
+      "tip": "honor 字首 h 不發音，與前面的 in 連音唸起來像 in-onor。"
+    },
+    {
+      "id": "fd19",
+      "text": "Responsible museums respect the memory and legacy of local tribes.",
+      "zh": "負責任的博物館會尊重當地部落的記憶與文化遺產。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L27/fd19.mp3",
+      "hint": "留意句首複數主詞與句尾並列的兩個文化抽象名詞。",
+      "phraseNote": "memory and legacy（記憶與遺產）",
+      "tip": "museums 與 tribes 的複數字尾 -z 要聽清楚，respect the 連讀快速。"
+    },
+    {
+      "id": "fd20",
+      "text": "Well-built stone arches can easily stand the test of time.",
+      "zh": "建造精良的石拱門能夠輕鬆經得起時間的考驗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L27/fd20.mp3",
+      "hint": "注意複合形容詞與句尾常見的慣用語。",
+      "phraseNote": "stand the test of time（經得起時間的考驗）",
+      "tip": "test of time 中的 of 常弱讀成輕聲，arches 複數發音有明顯音節。"
+    }
+  ]
+}

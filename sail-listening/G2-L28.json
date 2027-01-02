@@ -1,0 +1,3093 @@
+{
+  "id": "G2-L28",
+  "num": 28,
+  "label": "第 28 回：相關不等於因果：看懂統計報告與科學驗證的關鍵思維",
+  "enTitle": "Correlation vs. Causation: Thinking Like a Data Scientist",
+  "relatedReading": "對應高二閱讀第 28 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "assert",
+      "type": "word",
+      "pos": "v.",
+      "zh": "聲稱；主張；堅持",
+      "colloc": "assert a claim（主張一項論點）",
+      "ex": "The viral post asserted that drinking cold water causes memory loss.",
+      "exZh": "這篇爆紅貼文聲稱喝冷水會導致記憶力衰退。",
+      "audioW": "sail-listening/audio/G2-L28/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "abrupt",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；唐突的",
+      "colloc": "an abrupt drop（突然的驟降）",
+      "ex": "An abrupt drop in test scores surprised the entire math department.",
+      "exZh": "考試成績突然驟降讓整個數學科感到十分驚訝。",
+      "audioW": "sail-listening/audio/G2-L28/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "apt",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有傾向的；恰當的",
+      "colloc": "an apt comparison（恰當的比喻）",
+      "ex": "Tired students are apt to misread tricky questions on statistics quizzes.",
+      "exZh": "疲憊的學生很容易誤讀統計小考中刁鑽的題目。",
+      "audioW": "sail-listening/audio/G2-L28/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "upward",
+      "type": "word",
+      "pos": "adj./adv.",
+      "zh": "向上的；上升的",
+      "colloc": "an upward trend（上升趨勢）",
+      "ex": "The line chart clearly shows an upward trend in summer ice cream sales.",
+      "exZh": "折線圖清楚顯示夏季冰淇淋銷量呈現上升趨勢。",
+      "audioW": "sail-listening/audio/G2-L28/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "pattern",
+      "type": "word",
+      "pos": "n.",
+      "zh": "模式；規律",
+      "colloc": "spot a pattern（發現規律）",
+      "ex": "Data analysts look for a clear pattern before proposing any theory.",
+      "exZh": "資料分析師在提出任何理論前，會先尋找明確的規律。",
+      "audioW": "sail-listening/audio/G2-L28/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "vital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "至關重要的；不可或缺的",
+      "colloc": "a vital skill（至關重要的技能）",
+      "ex": "Checking the sample size is a vital step when reading survey results.",
+      "exZh": "閱讀調查結果時，檢查樣本數是至關重要的一步。",
+      "audioW": "sail-listening/audio/G2-L28/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "separate",
+      "type": "word",
+      "pos": "v./adj.",
+      "zh": "區分；分開；各自的",
+      "colloc": "separate fact from fiction（區分事實與虛構）",
+      "ex": "Good scientists know how to separate coincidence from true cause and effect.",
+      "exZh": "優秀的科學家懂得如何區分巧合與真正的因果關係。",
+      "audioW": "sail-listening/audio/G2-L28/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "correlation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "相關性；關聯",
+      "colloc": "a strong correlation（高度相關性）",
+      "ex": "Researchers found a strong correlation between sleep hours and morning alertness.",
+      "exZh": "研究人員發現睡眠時數與早晨警覺度之間存在高度相關性。",
+      "audioW": "sail-listening/audio/G2-L28/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "prove",
+      "type": "word",
+      "pos": "v.",
+      "zh": "證明；證實",
+      "colloc": "prove a link（證實關聯）",
+      "ex": "One small survey cannot prove that video games lower classroom focus.",
+      "exZh": "單靠一份小型調查無法證明電玩會降低課堂專注力。",
+      "audioW": "sail-listening/audio/G2-L28/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "sample",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "樣本；抽樣",
+      "colloc": "a random sample（隨機樣本）",
+      "ex": "A larger random sample makes the poll results far more reliable.",
+      "exZh": "較大的隨機樣本會讓民調結果可靠許多。",
+      "audioW": "sail-listening/audio/G2-L28/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "astonishment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "驚訝；驚嘆",
+      "colloc": "to our astonishment（令我們驚訝的是）",
+      "ex": "To the students' astonishment, both charts rose together purely by chance.",
+      "exZh": "令學生驚訝的是，兩張圖表的數據純粹是碰巧一起上升。",
+      "audioW": "sail-listening/audio/G2-L28/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "administrator",
+      "type": "word",
+      "pos": "n.",
+      "zh": "管理者；行政人員",
+      "colloc": "a school administrator（學校行政人員）",
+      "ex": "The school administrator reviewed attendance records before changing morning bells.",
+      "exZh": "學校行政人員在調整早自習鐘聲前，先檢視了出勤紀錄。",
+      "audioW": "sail-listening/audio/G2-L28/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "suppose",
+      "type": "word",
+      "pos": "v.",
+      "zh": "假設；推測；認為",
+      "colloc": "suppose a hidden factor（假設有個隱藏因素）",
+      "ex": "Suppose two events happen together every July; could heat explain both?",
+      "exZh": "假設兩件事每年七月同時發生，會不會是高溫解釋了兩者？",
+      "audioW": "sail-listening/audio/G2-L28/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "adolescent",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "青少年；青春期的",
+      "colloc": "adolescent sleep habits（青少年的睡眠習慣）",
+      "ex": "Adolescent brains naturally shift toward staying awake later at night.",
+      "exZh": "青少年的大腦自然會傾向於晚上較晚才入睡。",
+      "audioW": "sail-listening/audio/G2-L28/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "minimal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極少的；最低限度的",
+      "colloc": "minimal impact（極小的影響）",
+      "ex": "Changing the font color had minimal impact on how accurately readers scored.",
+      "exZh": "改變字體顏色對讀者答題準確率的影響微乎其微。",
+      "audioW": "sail-listening/audio/G2-L28/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "assumption",
+      "type": "word",
+      "pos": "n.",
+      "zh": "假設；假定",
+      "colloc": "challenge an assumption（質疑一項假設）",
+      "ex": "Before sharing that headline, we should question every hidden assumption behind it.",
+      "exZh": "在轉發那個標題前，我們應該質疑背後每一個隱藏的假設。",
+      "audioW": "sail-listening/audio/G2-L28/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "condemn",
+      "type": "word",
+      "pos": "v.",
+      "zh": "譴責；嚴厲批評",
+      "colloc": "condemn misleading ads（譴責誤導性廣告）",
+      "ex": "Consumer groups condemned the company for publishing misleading health charts.",
+      "exZh": "消費者團體譴責該公司發布誤導人的健康圖表。",
+      "audioW": "sail-listening/audio/G2-L28/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "primary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "主要的；首要的",
+      "colloc": "the primary cause（主要原因）",
+      "ex": "Lack of sleep, not phone size, was the primary cause of fatigue.",
+      "exZh": "睡眠不足才是疲勞的主要原因，而不是手機螢幕大小。",
+      "audioW": "sail-listening/audio/G2-L28/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "expertise",
+      "type": "word",
+      "pos": "n.",
+      "zh": "專業知識；專長",
+      "colloc": "scientific expertise（科學專業知識）",
+      "ex": "Evaluating medical trials requires both statistical training and clinical expertise.",
+      "exZh": "評估醫學試驗同時需要統計訓練與臨床專業知識。",
+      "audioW": "sail-listening/audio/G2-L28/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "collective",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "集體的；共同的",
+      "colloc": "a collective effort（共同努力）",
+      "ex": "Fact-checking viral reports takes a collective effort from teachers and students.",
+      "exZh": "查核爆紅報導需要師生共同努力。",
+      "audioW": "sail-listening/audio/G2-L28/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "systematic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有系統的；系統性的",
+      "colloc": "a systematic review（系統性回顧）",
+      "ex": "The lab ran a systematic test by changing only one condition each week.",
+      "exZh": "實驗室每週只改變一個條件，進行了有系統的測試。",
+      "audioW": "sail-listening/audio/G2-L28/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "spot",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "發現；察覺；地點",
+      "colloc": "spot a flaw（發現漏洞）",
+      "ex": "Careful readers can quickly spot a missing axis label on a graph.",
+      "exZh": "細心的讀者很快就能發現圖表上漏掉的座標軸標示。",
+      "audioW": "sail-listening/audio/G2-L28/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "contradiction",
+      "type": "word",
+      "pos": "n.",
+      "zh": "矛盾；不一致",
+      "colloc": "a direct contradiction（直接矛盾）",
+      "ex": "She noticed a clear contradiction between the headline and the actual table.",
+      "exZh": "她注意到標題與實際數據表格之間存在明顯矛盾。",
+      "audioW": "sail-listening/audio/G2-L28/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "identify",
+      "type": "word",
+      "pos": "v.",
+      "zh": "辨識；確認；找出",
+      "colloc": "identify a hidden variable（找出隱藏變數）",
+      "ex": "Our first goal is to identify any outside factor affecting the experiment.",
+      "exZh": "我們的首要目標是找出任何影響實驗的外部因素。",
+      "audioW": "sail-listening/audio/G2-L28/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "variable",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "變數；可變的",
+      "colloc": "a confounding variable（干擾變數）",
+      "ex": "Weather turned out to be the hidden variable linking both summer trends.",
+      "exZh": "天氣最後被證實是連結這兩項夏季趨勢的隱藏變數。",
+      "audioW": "sail-listening/audio/G2-L28/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "tension",
+      "type": "word",
+      "pos": "n.",
+      "zh": "緊張；張力",
+      "colloc": "create tension（造成緊張氣氛）",
+      "ex": "Rushing to blame students created unnecessary tension during the town hall.",
+      "exZh": "急著指責學生在座談會上造成了不必要的緊張氣氛。",
+      "audioW": "sail-listening/audio/G2-L28/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "biological",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "生物的；生理的",
+      "colloc": "a biological clock（生理時鐘）",
+      "ex": "A teen's biological clock shifts naturally during the high school years.",
+      "exZh": "青少年的生理時鐘在高中階段會自然往後推移。",
+      "audioW": "sail-listening/audio/G2-L28/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "shift",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "轉變；移動；改變",
+      "colloc": "a gradual shift（漸進的轉變）",
+      "ex": "We saw a noticeable shift in attitude once everyone saw the raw data.",
+      "exZh": "當大家看到原始數據後，態度出現了明顯的轉變。",
+      "audioW": "sail-listening/audio/G2-L28/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "corporation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "企業；大型公司",
+      "colloc": "a major corporation（大型企業）",
+      "ex": "A major beverage corporation funded the study praising sugary energy drinks.",
+      "exZh": "一家大型飲料企業資助了這項讚揚含糖能量飲料的研究。",
+      "audioW": "sail-listening/audio/G2-L28/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "consent",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "同意；允許",
+      "colloc": "written consent（書面同意）",
+      "ex": "Researchers must obtain written consent before recording any participant's data.",
+      "exZh": "研究人員在記錄任何受試者的資料前，必須取得書面同意。",
+      "audioW": "sail-listening/audio/G2-L28/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "cling",
+      "type": "word",
+      "pos": "v.",
+      "zh": "緊抓；固守；依附",
+      "colloc": "cling to an old belief（固守舊觀念）",
+      "ex": "Even after seeing clear proof, some people still cling to catchy myths.",
+      "exZh": "即使看到明確證據，有些人依然固守朗朗上口的迷思。",
+      "audioW": "sail-listening/audio/G2-L28/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "misleading",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "誤導人的；令人產生錯覺的",
+      "colloc": "a misleading graph（誤導人的圖表）",
+      "ex": "Cutting off the bottom of a bar chart creates a misleading visual effect.",
+      "exZh": "截斷長條圖的底部會造成誤導人的視覺效果。",
+      "audioW": "sail-listening/audio/G2-L28/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "autonomy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "自主權；自治",
+      "colloc": "student autonomy（學生自主權）",
+      "ex": "Giving teens more autonomy over study schedules improved their weekly consistency.",
+      "exZh": "給予青少年更多學習時間表的自主權，提升了他們每週的穩定度。",
+      "audioW": "sail-listening/audio/G2-L28/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "assess",
+      "type": "word",
+      "pos": "v.",
+      "zh": "評估；評定",
+      "colloc": "assess the evidence（評估證據）",
+      "ex": "Let's assess the quality of the evidence before voting on the policy.",
+      "exZh": "在對這項政策投票前，我們先評估證據的品質。",
+      "audioW": "sail-listening/audio/G2-L28/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "component",
+      "type": "word",
+      "pos": "n.",
+      "zh": "組成部分；關鍵要素",
+      "colloc": "a core component（核心要素）",
+      "ex": "A control group is an essential component of any reliable clinical trial.",
+      "exZh": "對照組是任何可靠臨床試驗不可或缺的核心要素。",
+      "audioW": "sail-listening/audio/G2-L28/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "jump to conclusions",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "驟下結論；草率斷定",
+      "colloc": "don't jump to conclusions（別驟下結論）",
+      "ex": "Don't jump to conclusions just because two lines rise on one chart.",
+      "exZh": "不要只因為一張圖上有兩條線同時上升就驟下結論。",
+      "audioW": "sail-listening/audio/G2-L28/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "rule out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "排除……的可能性",
+      "colloc": "rule out other causes（排除其他原因）",
+      "ex": "Scientists run extra tests to rule out coincidence and measurement error.",
+      "exZh": "科學家會進行額外測試，以排除巧合與測量誤差。",
+      "audioW": "sail-listening/audio/G2-L28/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "account for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "解釋……的原因；佔（比例）",
+      "colloc": "account for the difference（解釋差異的原因）",
+      "ex": "Family income might account for the gap in after-school tutoring hours.",
+      "exZh": "家庭收入或許能解釋課後補習時數的差距。",
+      "audioW": "sail-listening/audio/G2-L28/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "point out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "指出；點明",
+      "colloc": "point out a flaw（指出漏洞）",
+      "ex": "Our math teacher pointed out that the survey only asked twelve people.",
+      "exZh": "我們數學老師指出，那份調查只問了十二個人。",
+      "audioW": "sail-listening/audio/G2-L28/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "back up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "佐證；支持（論點）",
+      "colloc": "back up a claim（佐證一項論點）",
+      "ex": "You need solid numbers to back up such a bold scientific claim.",
+      "exZh": "你需要紮實的數據來佐證如此大膽的科學主張。",
+      "audioW": "sail-listening/audio/G2-L28/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "cling to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "固守；緊抓不放",
+      "colloc": "cling to a stereotype（固守刻板印象）",
+      "ex": "It is hard not to cling to beliefs that confirm what we expect.",
+      "exZh": "要不固守符合我們預期的觀念其實並不容易。",
+      "audioW": "sail-listening/audio/G2-L28/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "be apt to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "傾向於；容易……",
+      "colloc": "be apt to overlook（容易忽略）",
+      "ex": "Busy readers are apt to share dramatic headlines without checking the source.",
+      "exZh": "忙碌的讀者很容易在未查證來源的情況下就轉發聳動標題。",
+      "audioW": "sail-listening/audio/G2-L28/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "stem from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "源自於；起因於",
+      "colloc": "stem from a misunderstanding（源自於誤解）",
+      "ex": "Many online arguments stem from confusing correlation with true causation.",
+      "exZh": "許多網路爭論都源自於把相關性誤當成真正的因果關係。",
+      "audioW": "sail-listening/audio/G2-L28/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "shed light on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "闡明；使……更清楚",
+      "colloc": "shed light on a pattern（闡明一項規律）",
+      "ex": "The new study sheds light on why late-night cramming hurts test scores.",
+      "exZh": "這項新研究闡明了為何熬夜臨時抱佛腳會影響考試成績。",
+      "audioW": "sail-listening/audio/G2-L28/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "take into account",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "將……納入考量",
+      "colloc": "take variables into account（將變數納入考量）",
+      "ex": "A fair report must take age, diet, and daily exercise into account.",
+      "exZh": "一份公正的報告必須把年齡、飲食與日常運動都納入考量。",
+      "audioW": "sail-listening/audio/G2-L28/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "tell apart",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "區分；分辨",
+      "colloc": "tell correlation and causation apart（區分相關與因果）",
+      "ex": "Learning to tell real proof and coincidence apart protects you from scams.",
+      "exZh": "學會區分真正的證據與巧合，能保護你免於受騙。",
+      "audioW": "sail-listening/audio/G2-L28/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "on the surface",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "表面上；乍看之下",
+      "colloc": "convincing on the surface（表面上很有說服力）",
+      "ex": "On the surface, the chart looks convincing, yet the numbers are incomplete.",
+      "exZh": "乍看之下這張圖很有說服力，但其實數據並不完整。",
+      "audioW": "sail-listening/audio/G2-L28/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "put to the test",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "加以檢驗；進行測試",
+      "colloc": "put a theory to the test（檢驗一項理論）",
+      "ex": "Our science club put the viral study tip to the test last month.",
+      "exZh": "我們科學社上個月對那個爆紅的讀書秘訣進行了實測。",
+      "audioW": "sail-listening/audio/G2-L28/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "by chance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "偶然地；碰巧",
+      "colloc": "happen by chance（碰巧發生）",
+      "ex": "Two unrelated numbers can easily move in the same direction by chance.",
+      "exZh": "兩個毫無關聯的數字很容易碰巧朝同一個方向變動。",
+      "audioW": "sail-listening/audio/G2-L28/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "in the long run",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從長遠來看；長遠而言",
+      "colloc": "pay off in the long run（長遠來看會有回報）",
+      "ex": "Questioning weak statistics saves time and money in the long run.",
+      "exZh": "質疑薄弱的統計數據，從長遠來看既省時又省錢。",
+      "audioW": "sail-listening/audio/G2-L28/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L28/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although two upward trends appear together, a strong correlation never automatically proves causation.",
+      "zh": "雖然兩條上升趨勢同時出現，高度相關性絕不會自動證明因果關係。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c01.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " two ",
+        {
+          "blank": "upward"
+        },
+        " trends appear together, a strong ",
+        {
+          "blank": "correlation"
+        },
+        " never ",
+        {
+          "blank": "automatically"
+        },
+        " ",
+        {
+          "blank": "proves"
+        },
+        " causation."
+      ],
+      "choices": [
+        "provides",
+        "upward",
+        "downward",
+        "proves",
+        "Though",
+        "automatically",
+        "correlation",
+        "Although",
+        "collection"
+      ],
+      "phraseNote": "correlation vs. causation（相關性與因果關係）是本單元最核心的對比概念。",
+      "tip": "留意 correlation 與 collection 的字中音差異，以及 proves 的第三人稱單數尾音 -s。"
+    },
+    {
+      "id": "c02",
+      "text": "Before sharing dramatic headlines online, readers should assess the sample size and source.",
+      "zh": "在網路上分享聳動標題前，讀者應該先評估樣本大小與消息來源。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Before"
+        },
+        " sharing ",
+        {
+          "blank": "dramatic"
+        },
+        " headlines online, ",
+        {
+          "blank": "readers"
+        },
+        " should ",
+        {
+          "blank": "assess"
+        },
+        " the ",
+        {
+          "blank": "sample"
+        },
+        " size and source."
+      ],
+      "choices": [
+        "leaders",
+        "assess",
+        "dynamic",
+        "readers",
+        "Before",
+        "dramatic",
+        "access",
+        "sample",
+        "Behind"
+      ],
+      "phraseNote": "assess the sample size（評估樣本大小）是判讀統計報告的第一步。",
+      "tip": "區分 assess（評估）與 access（存取）的發音，以及 readers 與 leaders 的開頭子音。"
+    },
+    {
+      "id": "c03",
+      "text": "The school administrator pointed out a hidden variable that completely changed our conclusion.",
+      "zh": "學校行政人員指出了一個隱藏變數，徹底改變了我們的結論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c03.mp3",
+      "tokens": [
+        "The school ",
+        {
+          "blank": "administrator"
+        },
+        " ",
+        {
+          "blank": "pointed"
+        },
+        " out a ",
+        {
+          "blank": "hidden"
+        },
+        " ",
+        {
+          "blank": "variable"
+        },
+        " that completely changed our ",
+        {
+          "blank": "conclusion"
+        },
+        "."
+      ],
+      "choices": [
+        "hidden",
+        "valuable",
+        "variable",
+        "administration",
+        "administrator",
+        "sudden",
+        "painted",
+        "pointed",
+        "conclusion"
+      ],
+      "phraseNote": "point out（指出）與 hidden variable（隱藏變數）常一起出現在數據討論中。",
+      "tip": "注意 administrator 結尾的 -or（指人）別與 administration 混淆，pointed 的 -ed 唸 /ɪd/。"
+    },
+    {
+      "id": "c04",
+      "text": "We should not jump to conclusions when an abrupt shift appears in one week.",
+      "zh": "當單一週內出現突然轉變時，我們不應該驟下結論。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c04.mp3",
+      "tokens": [
+        "We should not ",
+        {
+          "blank": "jump"
+        },
+        " to ",
+        {
+          "blank": "conclusions"
+        },
+        " when an ",
+        {
+          "blank": "abrupt"
+        },
+        " ",
+        {
+          "blank": "shift"
+        },
+        " ",
+        {
+          "blank": "appears"
+        },
+        " in one week."
+      ],
+      "choices": [
+        "corrupt",
+        "bump",
+        "shift",
+        "confusions",
+        "shaft",
+        "conclusions",
+        "jump",
+        "abrupt",
+        "appears"
+      ],
+      "phraseNote": "jump to conclusions（驟下結論）；an abrupt shift（突然的轉變）。",
+      "tip": "聽辨 abrupt 與 corrupt 的字首音，以及 conclusions 複數尾音 -s。"
+    },
+    {
+      "id": "c05",
+      "text": "Careful researchers run systematic trials to separate real effects from random chance alone.",
+      "zh": "謹慎的研究人員會進行有系統的試驗，以區分真實效果與純粹的隨機巧合。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c05.mp3",
+      "tokens": [
+        {
+          "blank": "Careful"
+        },
+        " researchers run ",
+        {
+          "blank": "systematic"
+        },
+        " trials to ",
+        {
+          "blank": "separate"
+        },
+        " real ",
+        {
+          "blank": "effects"
+        },
+        " from random ",
+        {
+          "blank": "chance"
+        },
+        " alone."
+      ],
+      "choices": [
+        "systematic",
+        "Careful",
+        "chance",
+        "affects",
+        "celebrate",
+        "effects",
+        "sympathetic",
+        "Cheerful",
+        "separate"
+      ],
+      "phraseNote": "separate A from B（將 A 與 B 區分開來）；random chance（隨機巧合）。",
+      "tip": "區分 effects（名詞：效果）與 affects（動詞：影響），以及 systematic 的重音在第三音節。"
+    },
+    {
+      "id": "c06",
+      "text": "Many viral posts assert bold claims without offering minimal evidence to back them up.",
+      "zh": "許多爆紅貼文主張大膽論點，卻連最起碼的佐證證據都沒提供。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c06.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "viral"
+        },
+        " posts ",
+        {
+          "blank": "assert"
+        },
+        " ",
+        {
+          "blank": "bold"
+        },
+        " claims without offering ",
+        {
+          "blank": "minimal"
+        },
+        " ",
+        {
+          "blank": "evidence"
+        },
+        " to back them up."
+      ],
+      "choices": [
+        "assert",
+        "insert",
+        "minimal",
+        "cold",
+        "vital",
+        "evidence",
+        "bold",
+        "manual",
+        "viral"
+      ],
+      "phraseNote": "back something up（佐證、支持某論點）；assert a bold claim（提出大膽主張）。",
+      "tip": "留意 viral（爆紅的）與 vital（至關重要的）只差一個子音，assert 與 insert 字首不同。"
+    },
+    {
+      "id": "c07",
+      "text": "To our astonishment, the misleading bar chart cut off half the vertical scale.",
+      "zh": "令我們驚訝的是，這張誤導人的長條圖把縱軸刻度裁掉了一半。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c07.mp3",
+      "tokens": [
+        "To our ",
+        {
+          "blank": "astonishment"
+        },
+        ", the ",
+        {
+          "blank": "misleading"
+        },
+        " bar ",
+        {
+          "blank": "chart"
+        },
+        " cut off ",
+        {
+          "blank": "half"
+        },
+        " the ",
+        {
+          "blank": "vertical"
+        },
+        " scale."
+      ],
+      "choices": [
+        "half",
+        "misleading",
+        "part",
+        "chart",
+        "vertical",
+        "misreading",
+        "punishment",
+        "astonishment",
+        "virtual"
+      ],
+      "phraseNote": "to one's astonishment（令某人驚訝的是）；a misleading chart（誤導人的圖表）。",
+      "tip": "注意 misleading 與 misreading 的 /l/、/r/ 辨音，以及 vertical 與 virtual 的差異。"
+    },
+    {
+      "id": "c08",
+      "text": "An adolescent biological clock naturally shifts later, which accounts for sleepy morning classes.",
+      "zh": "青少年的生理時鐘會自然往後移，這解釋了為何早上的課堂總是昏昏欲睡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c08.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "adolescent"
+        },
+        " ",
+        {
+          "blank": "biological"
+        },
+        " clock ",
+        {
+          "blank": "naturally"
+        },
+        " ",
+        {
+          "blank": "shifts"
+        },
+        " later, which ",
+        {
+          "blank": "accounts"
+        },
+        " for sleepy morning classes."
+      ],
+      "choices": [
+        "shifts",
+        "lifts",
+        "biological",
+        "accounts",
+        "logical",
+        "adjacent",
+        "actually",
+        "adolescent",
+        "naturally"
+      ],
+      "phraseNote": "account for（解釋……的原因）；biological clock（生理時鐘）。",
+      "tip": "留意 shifts 與 accounts 皆為第三人稱單數現在式，字尾 -s 要聽清楚。"
+    },
+    {
+      "id": "c09",
+      "text": "Consumer groups condemned the major corporation for hiding unfavorable data from the public.",
+      "zh": "消費者團體譴責這家大型企業向大眾隱瞞不利的數據。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c09.mp3",
+      "tokens": [
+        {
+          "blank": "Consumer"
+        },
+        " groups ",
+        {
+          "blank": "condemned"
+        },
+        " the major ",
+        {
+          "blank": "corporation"
+        },
+        " for ",
+        {
+          "blank": "hiding"
+        },
+        " ",
+        {
+          "blank": "unfavorable"
+        },
+        " data from the public."
+      ],
+      "choices": [
+        "corporation",
+        "Consumer",
+        "cooperation",
+        "riding",
+        "hiding",
+        "Customer",
+        "confirmed",
+        "unfavorable",
+        "condemned"
+      ],
+      "phraseNote": "condemn A for B（因 B 而譴責 A）；unfavorable data（不利的數據）。",
+      "tip": "注意 condemned 中的 n 不發音，且 corporation（企業）與 cooperation（合作）音節數不同。"
+    },
+    {
+      "id": "c10",
+      "text": "If you spot a direct contradiction in the report, check the original survey method.",
+      "zh": "如果你在報告中發現直接矛盾，就去檢查原始的調查方法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c10.mp3",
+      "tokens": [
+        "If you ",
+        {
+          "blank": "spot"
+        },
+        " a ",
+        {
+          "blank": "direct"
+        },
+        " ",
+        {
+          "blank": "contradiction"
+        },
+        " in the report, check the ",
+        {
+          "blank": "original"
+        },
+        " survey ",
+        {
+          "blank": "method"
+        },
+        "."
+      ],
+      "choices": [
+        "contribution",
+        "regional",
+        "direct",
+        "original",
+        "stop",
+        "method",
+        "spot",
+        "contradiction",
+        "correct"
+      ],
+      "phraseNote": "spot a contradiction（發現矛盾）；survey method（調查方法）。",
+      "tip": "辨識 contradiction（矛盾）與 contribution（貢獻）的字中音，以及 spot 與 stop 的子音順序。"
+    },
+    {
+      "id": "c11",
+      "text": "Busy readers are apt to overlook small footnotes that list every study limitation.",
+      "zh": "忙碌的讀者很容易忽略列出各項研究限制的小字註腳。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c11.mp3",
+      "tokens": [
+        {
+          "blank": "Busy"
+        },
+        " readers are ",
+        {
+          "blank": "apt"
+        },
+        " to ",
+        {
+          "blank": "overlook"
+        },
+        " small ",
+        {
+          "blank": "footnotes"
+        },
+        " that list every study ",
+        {
+          "blank": "limitation"
+        },
+        "."
+      ],
+      "choices": [
+        "limitation",
+        "overcome",
+        "overlook",
+        "footnotes",
+        "notebooks",
+        "act",
+        "apt",
+        "Dizzy",
+        "Busy"
+      ],
+      "phraseNote": "be apt to V（容易……、傾向於……）；overlook（忽略）。",
+      "tip": "注意 apt 的 /p/ 爆破音與 act 的 /k/ 不同，overlook 與 overcome 字尾音節不同。"
+    },
+    {
+      "id": "c12",
+      "text": "Developing critical reading skills is a vital component of modern scientific literacy today.",
+      "zh": "培養批判性閱讀技巧是當代科學素養中至關重要的核心要素。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c12.mp3",
+      "tokens": [
+        "Developing ",
+        {
+          "blank": "critical"
+        },
+        " reading ",
+        {
+          "blank": "skills"
+        },
+        " is a ",
+        {
+          "blank": "vital"
+        },
+        " ",
+        {
+          "blank": "component"
+        },
+        " of modern scientific ",
+        {
+          "blank": "literacy"
+        },
+        " today."
+      ],
+      "choices": [
+        "literacy",
+        "final",
+        "vital",
+        "critical",
+        "clinical",
+        "scales",
+        "component",
+        "opponent",
+        "skills"
+      ],
+      "phraseNote": "a vital component of（……至關重要的組成部分）；scientific literacy（科學素養）。",
+      "tip": "區分 component（組成部分）與 opponent（對手），以及 critical 與 clinical 的字首音。"
+    },
+    {
+      "id": "c13",
+      "text": "Researchers must collect written consent before recording any personal health details from volunteers.",
+      "zh": "研究人員在記錄志願者的任何個人健康細節前，必須先取得書面同意。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c13.mp3",
+      "tokens": [
+        "Researchers must ",
+        {
+          "blank": "collect"
+        },
+        " ",
+        {
+          "blank": "written"
+        },
+        " ",
+        {
+          "blank": "consent"
+        },
+        " before ",
+        {
+          "blank": "recording"
+        },
+        " any personal health details from ",
+        {
+          "blank": "volunteers"
+        },
+        "."
+      ],
+      "choices": [
+        "collect",
+        "correct",
+        "consent",
+        "content",
+        "volunteers",
+        "recording",
+        "hidden",
+        "reporting",
+        "written"
+      ],
+      "phraseNote": "written consent（書面同意）是科學研究倫理的必備程序。",
+      "tip": "留意 consent（同意）重音在第二音節，與 content（內容）發音及重音位置不同。"
+    },
+    {
+      "id": "c14",
+      "text": "Even when clear facts appear, people still cling to assumptions that feel comfortable.",
+      "zh": "即使明確的事實擺在眼前，人們依然會固守讓自己安心的假設。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c14.mp3",
+      "tokens": [
+        "Even when ",
+        {
+          "blank": "clear"
+        },
+        " facts ",
+        {
+          "blank": "appear"
+        },
+        ", people still ",
+        {
+          "blank": "cling"
+        },
+        " to ",
+        {
+          "blank": "assumptions"
+        },
+        " that feel ",
+        {
+          "blank": "comfortable"
+        },
+        "."
+      ],
+      "choices": [
+        "appeal",
+        "clean",
+        "assumptions",
+        "appear",
+        "clear",
+        "cling",
+        "comfortable",
+        "bring",
+        "consumptions"
+      ],
+      "phraseNote": "cling to（固守、緊抓不放）；assumptions（假設）。",
+      "tip": "注意 cling 與 bring 的字首輔音群，以及 assumptions 的複數尾音 -s。"
+    },
+    {
+      "id": "c15",
+      "text": "Giving high schoolers greater autonomy over study schedules can reduce daily academic tension.",
+      "zh": "給予高中生更多學習時間表的自主權，可以減輕日常的學業緊繃感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c15.mp3",
+      "tokens": [
+        "Giving high schoolers ",
+        {
+          "blank": "greater"
+        },
+        " ",
+        {
+          "blank": "autonomy"
+        },
+        " over study ",
+        {
+          "blank": "schedules"
+        },
+        " can ",
+        {
+          "blank": "reduce"
+        },
+        " daily academic ",
+        {
+          "blank": "tension"
+        },
+        "."
+      ],
+      "choices": [
+        "tension",
+        "autonomy",
+        "later",
+        "mention",
+        "reduce",
+        "schedules",
+        "standards",
+        "greater",
+        "economy"
+      ],
+      "phraseNote": "autonomy over（對……的自主權）；reduce tension（減輕緊張感）。",
+      "tip": "聽辨 autonomy（自主權）與 economy（經濟）的字首母音，以及 tension 與 mention。"
+    },
+    {
+      "id": "c16",
+      "text": "Our teacher asked us to identify the primary factor behind the sudden attendance drop.",
+      "zh": "老師要我們找出造成出勤率突然下降的主要因素。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c16.mp3",
+      "tokens": [
+        "Our teacher ",
+        {
+          "blank": "asked"
+        },
+        " us to ",
+        {
+          "blank": "identify"
+        },
+        " the ",
+        {
+          "blank": "primary"
+        },
+        " ",
+        {
+          "blank": "factor"
+        },
+        " behind the sudden ",
+        {
+          "blank": "attendance"
+        },
+        " drop."
+      ],
+      "choices": [
+        "asked",
+        "attendance",
+        "acted",
+        "attention",
+        "identify",
+        "justify",
+        "primary",
+        "factor",
+        "privacy"
+      ],
+      "phraseNote": "primary factor（主要因素）；attendance drop（出勤率下降）。",
+      "tip": "留意 primary 與 privacy 的字中音差異，以及 attendance 與 attention 的字尾音。"
+    },
+    {
+      "id": "c17",
+      "text": "You need real statistical expertise to tell meaningful patterns apart from pure noise.",
+      "zh": "你需要真正的統計專業知識，才能把有意義的規律與純粹的雜訊區分開來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c17.mp3",
+      "tokens": [
+        "You need real ",
+        {
+          "blank": "statistical"
+        },
+        " ",
+        {
+          "blank": "expertise"
+        },
+        " to tell ",
+        {
+          "blank": "meaningful"
+        },
+        " ",
+        {
+          "blank": "patterns"
+        },
+        " apart from pure ",
+        {
+          "blank": "noise"
+        },
+        "."
+      ],
+      "choices": [
+        "noise",
+        "patterns",
+        "statistical",
+        "expertise",
+        "meaningful",
+        "peaceful",
+        "exercise",
+        "practical",
+        "voice"
+      ],
+      "phraseNote": "tell A apart from B（把 A 與 B 區分開來）；statistical expertise（統計專長）。",
+      "tip": "注意 expertise 重音在最後音節 /ˌekspɜːrˈtiːz/，別和 exercise 混淆。"
+    },
+    {
+      "id": "c18",
+      "text": "On the surface, the survey looks impressive, yet it failed to rule out bias.",
+      "zh": "表面上這份調查看起來很亮眼，但它卻沒能排除偏差。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c18.mp3",
+      "tokens": [
+        "On the ",
+        {
+          "blank": "surface"
+        },
+        ", the ",
+        {
+          "blank": "survey"
+        },
+        " looks ",
+        {
+          "blank": "impressive"
+        },
+        ", yet it ",
+        {
+          "blank": "failed"
+        },
+        " to rule out ",
+        {
+          "blank": "bias"
+        },
+        "."
+      ],
+      "choices": [
+        "survive",
+        "impressive",
+        "bias",
+        "expensive",
+        "surface",
+        "failed",
+        "service",
+        "basis",
+        "survey"
+      ],
+      "phraseNote": "on the surface（表面上）；rule out bias（排除偏差）。",
+      "tip": "區分 surface（表面）與 service（服務），以及 bias（偏差）與 basis（基礎）。"
+    },
+    {
+      "id": "c19",
+      "text": "A collective fact-checking effort helps students shed light on confusing medical news stories.",
+      "zh": "集體的事實查核行動能幫助學生釐清令人困惑的醫療新聞報導。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/c19.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "collective"
+        },
+        " fact-checking ",
+        {
+          "blank": "effort"
+        },
+        " helps students ",
+        {
+          "blank": "shed"
+        },
+        " light on ",
+        {
+          "blank": "confusing"
+        },
+        " medical news ",
+        {
+          "blank": "stories"
+        },
+        "."
+      ],
+      "choices": [
+        "selective",
+        "shut",
+        "effect",
+        "collective",
+        "effort",
+        "refusing",
+        "shed",
+        "stories",
+        "confusing"
+      ],
+      "phraseNote": "shed light on（闡明、釐清）；a collective effort（共同努力）。",
+      "tip": "留意 collective（集體的）與 selective（選擇性的）的字首子音，以及 shed 與 shut。"
+    },
+    {
+      "id": "c20",
+      "text": "In the long run, putting every catchy claim to the test builds sharper judgment.",
+      "zh": "從長遠來看，把每個朗朗上口的主張都加以檢驗，能培養更敏銳的判斷力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/c20.mp3",
+      "tokens": [
+        "In the ",
+        {
+          "blank": "long"
+        },
+        " run, ",
+        {
+          "blank": "putting"
+        },
+        " every ",
+        {
+          "blank": "catchy"
+        },
+        " claim to the test ",
+        {
+          "blank": "builds"
+        },
+        " sharper ",
+        {
+          "blank": "judgment"
+        },
+        "."
+      ],
+      "choices": [
+        "wrong",
+        "bills",
+        "builds",
+        "judgment",
+        "putting",
+        "long",
+        "patchy",
+        "cutting",
+        "catchy"
+      ],
+      "phraseNote": "in the long run（從長遠來看）；put ... to the test（加以檢驗）。",
+      "tip": "注意 builds 的尾音 /dz/ 與 bills 不同，以及 catchy（朗朗上口的）的字首音。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "correlation / prove",
+      "sentence": "Sure, ice cream sales and sunburn cases climb together every August, yet nobody in their right mind would claim that eating vanilla cones scorches your skin.",
+      "sentenceZh": "沒錯，冰淇淋銷量與曬傷病例每年八月都會一起攀升，但沒有一個頭腦清楚的人會宣稱吃香草甜筒會把皮膚曬傷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m01.mp3",
+      "prompt": "說話者舉冰淇淋與曬傷的例子，主要是為了說明什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "兩件事同時上升只代表相關，並不代表其中一方導致了另一方"
+        },
+        {
+          "key": "B",
+          "text": "八月高溫會讓冰淇淋迅速融化，因此消費者較常在室內購買"
+        },
+        {
+          "key": "C",
+          "text": "多吃冷飲能降低體溫，進而減少夏季戶外活動時曬傷的機率"
+        },
+        {
+          "key": "D",
+          "text": "統計報告中的夏季數據通常有誤，完全不值得做為參考依據"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "說話者用明顯荒謬的因果推論（吃冰淇淋導致曬傷）來反諷，點出「高度相關不等於因果關係」。",
+      "phraseNote": "in one's right mind（頭腦清楚的）；climb together（同步攀升）。",
+      "tip": "聽到 Sure, ... yet nobody would claim ... 時，要抓出說話者真正想反駁的邏輯謬誤。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "sample / misleading",
+      "sentence": "The headline boasts that ninety percent of users loved the app, but a quick look at the footnote reveals they only interviewed ten people at the company picnic.",
+      "sentenceZh": "標題吹噓有九成使用者喜愛這款應用程式，但快速看一眼註腳就會發現，他們只在公司野餐上訪問了十個人。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m02.mp3",
+      "prompt": "說話者對這份調查報告的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讚賞該公司願意在輕鬆的野餐場合收集真實的使用者意見"
+        },
+        {
+          "key": "B",
+          "text": "質疑其樣本數過小且具偏頗性，認為九成滿意度極具誤導性"
+        },
+        {
+          "key": "C",
+          "text": "建議團隊下次把註腳字體放大，好讓讀者更快看到好消息"
+        },
+        {
+          "key": "D",
+          "text": "認為九成滿意度已經夠高，不需要再花時間擴大訪問對象"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "boasts（吹噓）與 only interviewed ten people at the company picnic 顯示樣本既小又全是自己人，說話者明顯在批判報告誤導。",
+      "phraseNote": "a quick look at（快速看一眼）；footnote（註腳）。",
+      "tip": "注意 but 後面的細節：樣本只有十人且地點在公司野餐，這就是推翻標題可信度的關鍵。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "variable / account for",
+      "sentence": "Before we credit fancy headphones for higher math scores, we should check whether students who can afford them also happen to have private tutors at home.",
+      "sentenceZh": "在我們把數學高分歸功於昂貴耳機之前，應該先查查買得起那些耳機的學生，是不是剛好家裡也請了家教。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m03.mp3",
+      "prompt": "說話者這句話的言外之意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "戴上隔音良好的高級耳機確實能讓學生在考場上更專心作答"
+        },
+        {
+          "key": "B",
+          "text": "學校應該統一發放耳機，才能縮短學生之間的數學成績落差"
+        },
+        {
+          "key": "C",
+          "text": "家庭經濟條件與家教資源可能才是背後真正影響成績的隱藏變數"
+        },
+        {
+          "key": "D",
+          "text": "請家教的費用比買耳機還高，因此多數家長寧願選擇購買耳機"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Before we credit A for B, we should check whether ... 帶出干擾變數（家庭財力與家教），提醒大家別把功勞歸錯對象。",
+      "phraseNote": "credit A for B（把 B 歸功於 A）；happen to（碰巧）。",
+      "tip": "聽到 Before we credit ... 就預期說話者要提出另一個更合理的解釋因素。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "adolescent / biological",
+      "sentence": "Instead of condemning teenagers as lazy for struggling at seven in the morning, administrators ought to look at what biological research says about adolescent sleep cycles.",
+      "sentenceZh": "行政人員不該因為青少年早上七點起不來就譴責他們懶惰，反而應該看看生物學研究對青春期睡眠週期怎麼說。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m04.mp3",
+      "prompt": "說話者對學校行政人員提出了什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應該加強早自習點名制度，幫助青少年養成早睡早起的習慣"
+        },
+        {
+          "key": "B",
+          "text": "應該減少生物課的作業量，以免學生為了查資料而熬夜太晚"
+        },
+        {
+          "key": "C",
+          "text": "應該讓青少年自己決定何時考試，完全取消上午的課程安排"
+        },
+        {
+          "key": "D",
+          "text": "應以青春期生理時鐘的科學證據取代指責，重新檢視作息問題"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Instead of condemning ... ought to look at ... 表達說話者反對道德指責，主張用科學研究來理解青少年生理變化。",
+      "phraseNote": "Instead of（與其……不如）；ought to（應該）。",
+      "tip": "抓準 Instead of A, ... ought to B 的結構，B 才是說話者真正支持的做法。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "corporation / assess",
+      "sentence": "I am not saying the nutrition study is automatically false, only that readers deserve to know a major soda corporation paid for the entire project.",
+      "sentenceZh": "我不是說這份營養研究就自動是假的，只是讀者有權知道，整個計畫是由一家大型汽水企業出資贊助的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m05.mp3",
+      "prompt": "說話者這段話主要想表達什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "研究資金來源可能影響客觀性，資訊透明有助讀者審慎評估"
+        },
+        {
+          "key": "B",
+          "text": "凡是企業贊助的營養研究都屬於造假，應全面禁止對外發布"
+        },
+        {
+          "key": "C",
+          "text": "大型汽水企業願意投入營養研究，展現了高度的社會責任感"
+        },
+        {
+          "key": "D",
+          "text": "一般讀者缺乏專業知識，根本沒必要知道研究的經費由誰提供"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "not saying ... automatically false, only that ... 呈現理性平衡的批判立場：不直接判死刑，但強調揭露利益衝突的重要性。",
+      "phraseNote": "deserve to know（有權知道）；pay for（出資支付）。",
+      "tip": "留意 I am not saying ..., only that ... 這種保留語氣，選項中過於極端的說法通常不是答案。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "misleading / spot",
+      "sentence": "Look closely at the left side of that bar graph—by starting the numbers at ninety-five instead of zero, a tiny two-percent rise suddenly looks like a giant leap.",
+      "sentenceZh": "仔細看那張長條圖的左側——把數字從九十五而不是零開始畫，原本微小的百分之二成長突然看起來像巨大的飛躍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m06.mp3",
+      "prompt": "說話者指出這張長條圖有什麼問題？",
+      "options": [
+        {
+          "key": "A",
+          "text": "圖表上的百分比計算錯誤，把兩成誤植成了百分之二"
+        },
+        {
+          "key": "B",
+          "text": "縱軸未從零開始，透過視覺誇大手法讓微幅成長顯得驚人"
+        },
+        {
+          "key": "C",
+          "text": "長條圖的顏色過於鮮豔，導致讀者無法看清左側的數字"
+        },
+        {
+          "key": "D",
+          "text": "這張圖漏掉了最後一年的數據，無法看出真正的長期趨勢"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "starting the numbers at ninety-five instead of zero 是經典的截斷座標軸手法，會把微小差異（tiny two-percent rise）放大成 giant leap。",
+      "phraseNote": "look closely at（仔細看）；a giant leap（巨大的飛躍）。",
+      "tip": "抓住對比關鍵詞：tiny two-percent rise 對照 giant leap，即可推知圖表在視覺上誇大效果。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "rule out / systematic",
+      "sentence": "Changing both your study playlist and your bedtime in the same week makes it impossible to tell which habit actually raised your quiz score.",
+      "sentenceZh": "在同一週裡同時改變你的讀書歌單和就寢時間，會讓你根本無法分辨究竟是哪個習慣真正提高了小考成績。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m07.mp3",
+      "prompt": "說話者想藉此提醒對方什麼科學驗證原則？",
+      "options": [
+        {
+          "key": "A",
+          "text": "聽音樂讀書一定會分散注意力，因此不該在考前更換歌單"
+        },
+        {
+          "key": "B",
+          "text": "只要小考成績有進步，就不需要花時間追問背後的原因"
+        },
+        {
+          "key": "C",
+          "text": "進行測試時應一次只改變單一變數，才能確認真正的因果"
+        },
+        {
+          "key": "D",
+          "text": "提早就寢比換歌單有效得多，應該直接固定每天十點睡覺"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "同時改兩個條件（both ... and ...）就無法判斷是誰起作用（impossible to tell which），這正是控制變因的核心概念。",
+      "phraseNote": "make it impossible to（使……變得不可能）。",
+      "tip": "聽到 both A and B in the same week ... impossible to tell which，核心在於變數重疊無法歸因。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "cling to / assumption",
+      "sentence": "Even when three separate labs failed to repeat the result, some commenters still clung to the original post simply because it matched what they already believed.",
+      "sentenceZh": "即使三個獨立實驗室都無法重現那個結果，有些留言者依然緊抓原始貼文不放，只因為它符合他們原本就相信的看法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m08.mp3",
+      "prompt": "說話者對這些留言者的行為有何觀察？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他們仔細比對了三家實驗室的流程，發現了技術上的重大失誤"
+        },
+        {
+          "key": "B",
+          "text": "他們願意等待更多獨立研究出爐，展現了審慎求證的態度"
+        },
+        {
+          "key": "C",
+          "text": "他們根本沒看過原始貼文，只是跟風轉發熱門留言的內容"
+        },
+        {
+          "key": "D",
+          "text": "他們受限於既有成見，面對反證時仍拒絕修正原本的假設"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even when three separate labs failed ... still clung to ... because it matched what they already believed 點出確認偏誤（固守成見）。",
+      "phraseNote": "repeat the result（重現結果）；cling to（固守、緊抓不放）。",
+      "tip": "注意 simply because it matched what they already believed，這說明他們相信的不是證據，而是自己的偏見。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "by chance / pattern",
+      "sentence": "If you compare enough random lists of numbers, sooner or later two completely unrelated curves will line up beautifully just by pure chance.",
+      "sentenceZh": "如果你拿夠多組隨機數字清單來比對，遲早會有兩條毫無關聯的曲線純粹碰巧完美重疊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m09.mp3",
+      "prompt": "說話者想強調統計分析中的哪種現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "大量比對數據時，毫無關聯的變數也可能因巧合呈現相似走勢"
+        },
+        {
+          "key": "B",
+          "text": "只要兩條曲線重疊得夠整齊，就能確定背後一定有科學關聯"
+        },
+        {
+          "key": "C",
+          "text": "隨機數字清單沒有任何分析價值，研究人員不該浪費時間收集"
+        },
+        {
+          "key": "D",
+          "text": "電腦繪圖軟體經常把不同清單的曲線畫在一起，造成格式錯誤"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "sooner or later ... completely unrelated curves will line up ... by pure chance 說明「偽相關」往往源自大量資料比對下的隨機巧合。",
+      "phraseNote": "sooner or later（遲早）；line up（對齊、吻合）。",
+      "tip": "抓準 completely unrelated 與 pure chance 兩個詞，就能排除認為有關聯的錯誤選項。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "contradiction / spot",
+      "sentence": "The opening paragraph claims teen stress dropped sharply last year, yet the chart on page four actually shows anxiety visits climbing every single quarter.",
+      "sentenceZh": "開頭段落宣稱青少年壓力去年大幅下降，但第四頁的圖表實際上顯示焦慮就診人次每一季都在攀升。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m10.mp3",
+      "prompt": "說話者在閱讀這份報告時發現了什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "青少年壓力去年確實大幅下降，證明學校輔導措施非常成功"
+        },
+        {
+          "key": "B",
+          "text": "報告文字敘述與第四頁的實際圖表數據之間存在明顯矛盾"
+        },
+        {
+          "key": "C",
+          "text": "第四頁的圖表只記錄了第一季的數字，資料並不夠完整"
+        },
+        {
+          "key": "D",
+          "text": "焦慮就診人次上升是因為醫院擴編門診，與壓力毫無關係"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "dropped sharply（大幅下降）與 climbing every single quarter（每季攀升）完全相反，說話者點出報告前後自相矛盾。",
+      "phraseNote": "every single quarter（每一季）；dropped sharply（大幅下降）。",
+      "tip": "聽到 claims ... yet ... actually shows ... 時，立刻比對前後兩邊的趨勢方向是否相反。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "component / prove",
+      "sentence": "Without a control group that receives no extra coaching, we have no way of knowing whether students improved because of the workshop or simply from normal practice.",
+      "sentenceZh": "如果沒有一組不接受額外輔導的對照組，我們就無從得知學生進步是因為工作坊，還是單純靠平常練習。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m11.mp3",
+      "prompt": "說話者為何認為這項工作坊的成效尚未獲得證實？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為參加工作坊的學生人數太少，無法算出平均進步幅度"
+        },
+        {
+          "key": "B",
+          "text": "因為工作坊的講師沒有統計背景，設計的測驗題目太簡單"
+        },
+        {
+          "key": "C",
+          "text": "因為缺乏對照組，無法排除學生原本就會自然進步的可能"
+        },
+        {
+          "key": "D",
+          "text": "因為學生平常練習的時間不夠多，導致工作坊效果打折扣"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Without a control group ... no way of knowing whether ... or simply from ... 強調對照組是驗證因果的必要元素。",
+      "phraseNote": "control group（對照組）；have no way of knowing（無從得知）。",
+      "tip": "注意 Without ... we have no way of knowing，點出缺少的關鍵就是對照組。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "autonomy / tension",
+      "sentence": "Once the teacher let students design their own weekly reading goals, classroom tension faded and homework completion rose faster than anyone had predicted.",
+      "sentenceZh": "老師一讓學生自行設計每週閱讀目標後，課堂上的緊繃氣氛就消散了，作業完成率也比大家預期的提升得更快。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m12.mp3",
+      "prompt": "關於這位老師的新做法，說話者傳達了什麼結果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "學生自己訂的閱讀目標過於寬鬆，導致整體閱讀量大幅縮水"
+        },
+        {
+          "key": "B",
+          "text": "雖然課堂氣氛變得輕鬆，但作業完成率卻遲遲沒有明顯起色"
+        },
+        {
+          "key": "C",
+          "text": "大家早就預測到這個做法會成功，只是行政程序拖延了進度"
+        },
+        {
+          "key": "D",
+          "text": "賦予學生規劃自主權，反而同時改善了氣氛與作業完成表現"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "tension faded（緊繃消散）且 completion rose faster than predicted（完成率超乎預期上升），呈現正面且雙贏的效果。",
+      "phraseNote": "fade（逐漸消散）；completion（完成率）。",
+      "tip": "留意兩個並列結果：tension faded 與 homework completion rose，對應雙重正面影響。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "consent / systematic",
+      "sentence": "We cannot just download classmates' chat logs for our sociology project—proper research requires clear explanation and written consent from every participant first.",
+      "sentenceZh": "我們不能為了社會學專題就直接下載同學的聊天紀錄——正當的研究必須先向每位參與者清楚說明並取得書面同意。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m13.mp3",
+      "prompt": "說話者反對這個提案的主要理由是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "未經說明與書面同意就蒐集個人資料，違反正當的研究倫理"
+        },
+        {
+          "key": "B",
+          "text": "同學的聊天紀錄字數太多，下載後會耗費過多時間整理分析"
+        },
+        {
+          "key": "C",
+          "text": "社會學專題只能使用政府公開統計，不允許採用校園對話"
+        },
+        {
+          "key": "D",
+          "text": "下載聊天紀錄容易讓電腦中毒，應該改用手寫問卷較安全"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "proper research requires clear explanation and written consent 明確指出研究倫理與知情同意的必要性。",
+      "phraseNote": "chat logs（聊天紀錄）；written consent（書面同意）。",
+      "tip": "抓住 proper research requires 後面的條件，就是說話者堅持的底線。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "be apt to / back up",
+      "sentence": "People are far more apt to believe a colorful infographic than a plain paragraph, even when the graphic doesn't cite a single real study.",
+      "sentenceZh": "人們遠比相信純文字段落更容易相信色彩繽紛的資訊圖表，即使那張圖表連一篇真正的研究都沒引用。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m14.mp3",
+      "prompt": "說話者對大眾閱讀資訊圖表的習慣有何憂慮？",
+      "options": [
+        {
+          "key": "A",
+          "text": "現代人讀不懂純文字段落，因此報章雜誌應該全面改用圖表"
+        },
+        {
+          "key": "B",
+          "text": "精美視覺包裝容易讓人放下戒心，忽略內容其實缺乏實證來源"
+        },
+        {
+          "key": "C",
+          "text": "資訊圖表引用的研究通常過於艱深，反而會造成讀者的困擾"
+        },
+        {
+          "key": "D",
+          "text": "色彩太豐富的圖表印刷成本高昂，不利於學校推廣科學教育"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "far more apt to believe ... even when ... doesn't cite a single real study 警告大家別被精美圖表迷惑而忘了查證出處。",
+      "phraseNote": "infographic（資訊圖表）；cite a study（引用研究）。",
+      "tip": "even when 引導的讓步子句揭露了核心問題：沒有任何真實研究佐證。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "abrupt / suppose",
+      "sentence": "That abrupt dip in library visits looks alarming on the graph, until you remember the building was closed for roof repairs during the entire third week.",
+      "sentenceZh": "圖表上圖書館造訪人次那道突然的驟降看起來很嚇人，直到你想起第三週整週都在修屋頂而閉館。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m15.mp3",
+      "prompt": "說話者如何解釋圖表上的數據驟降？",
+      "options": [
+        {
+          "key": "A",
+          "text": "學生對紙本書籍的興趣正在快速流失，急需舉辦閱讀推廣活動"
+        },
+        {
+          "key": "B",
+          "text": "圖書館的入口感應器在第三週發生故障，漏算了許多進館人數"
+        },
+        {
+          "key": "C",
+          "text": "數據下滑只是因為施工閉館，並不是學生閱讀習慣突然惡化"
+        },
+        {
+          "key": "D",
+          "text": "屋頂維修工程延誤太久，造成學生對學校行政產生強烈不滿"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "looks alarming ..., until you remember ... 解除警報：驟降的真正原因是閉館修繕，而非異常危機。",
+      "phraseNote": "alarming（令人擔憂的）；roof repairs（屋頂修繕）。",
+      "tip": "聽到 looks alarming ..., until ... 時，until 後面通常會揭曉真正單純的幕後原因。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "expertise / collective",
+      "sentence": "You don't need a doctoral degree in statistics to spot a shaky headline—asking who paid for the survey and how many people answered already catches half the traps.",
+      "sentenceZh": "你不需要擁有統計學博士學位才能識破站不住腳的標題——光是問是誰出錢調查、有多少人作答，就已經能抓出一半的陷阱。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m16.mp3",
+      "prompt": "說話者想藉此鼓勵聽眾什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高中生應該提早修讀大學統計學位，否則無法看懂日常新聞"
+        },
+        {
+          "key": "B",
+          "text": "只要新聞標題看起來夠專業，一般讀者就應該信任專家的結論"
+        },
+        {
+          "key": "C",
+          "text": "統計陷阱過於複雜，一般民眾就算提出問題也抓不出破綻"
+        },
+        {
+          "key": "D",
+          "text": "掌握幾個基本的查證提問，人人都能識破多數有問題的統計標題"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "You don't need a doctoral degree ... asking ... already catches half the traps 強調媒體識讀的門檻並不高，基本提問就很有用。",
+      "phraseNote": "shaky（站不住腳的）；catch a trap（識破陷阱）。",
+      "tip": "留意 You don't need ... already catches ... 的語氣，這是在賦能並降低讀者的心理門檻。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "stem from / primary",
+      "sentence": "Most of the confusion over that viral coffee report stems from readers skipping the body text, where the authors clearly warn that the findings are preliminary.",
+      "sentenceZh": "大家對那篇爆紅咖啡報導的困惑，多半源自讀者跳過了內文，而作者其實在內文清楚警告這只是初步發現。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m17.mp3",
+      "prompt": "根據說話者的說法，大眾為何會誤解這篇咖啡報導？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讀者只看標題而略過內文，沒注意到作者對初步結果的保留警告"
+        },
+        {
+          "key": "B",
+          "text": "研究作者刻意在內文隱藏數據，企圖讓咖啡看起來比實際更健康"
+        },
+        {
+          "key": "C",
+          "text": "這篇報導翻譯成中文時出現嚴重錯誤，扭曲了研究團隊的原意"
+        },
+        {
+          "key": "D",
+          "text": "咖啡研究本身設計草率，連作者都承認實驗結果完全不可採信"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "stem from readers skipping the body text 直接指出誤解主因是「沒讀內文」，而非作者造假。",
+      "phraseNote": "stem from（源自於）；preliminary（初步的）。",
+      "tip": "聽清楚 stems from 後面的動作：readers skipping the body text，即可選出正確答案。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "on the surface / put to the test",
+      "sentence": "On the surface, the new memory tea sounded promising, yet once our biology club put it to the test with blind quizzes, the tea drinkers scored no higher than the water group.",
+      "sentenceZh": "表面上這款新型記憶茶聽起來很有前景，但我們生物社用盲測小考一檢驗後，喝茶組的分數並沒有比喝水組高。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m18.mp3",
+      "prompt": "生物社的盲測結果證明了什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "喝水組因為事先知道測驗題目，所以表現才和喝茶組一樣好"
+        },
+        {
+          "key": "B",
+          "text": "這款記憶茶在實際盲測中並未展現優於白開水的記憶提升效果"
+        },
+        {
+          "key": "C",
+          "text": "記憶茶需要連續飲用一個月才有效，單次小考無法測出實力"
+        },
+        {
+          "key": "D",
+          "text": "生物社的盲測流程有瑕疵，導致喝茶組的成績被低估了"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "scored no higher than the water group（分數沒有高於喝水組）直接否定廣告宣稱的神奇效果。",
+      "phraseNote": "blind quiz（盲測小考）；no higher than（不高於）。",
+      "tip": "注意 On the surface ... yet once ... 的轉折結構，真正的結論在後半句的比較結果。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "take into account / minimal",
+      "sentence": "Once the city took total population into account, the scary gap in bike accidents between the two districts shrank to a minimal difference.",
+      "sentenceZh": "一旦市政府把總人口數納入考量，兩個行政區之間原本嚇人的單車事故差距就縮小成微乎其微的差別。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/m19.mp3",
+      "prompt": "這句話說明了比較兩地統計數字時應注意什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "單車事故較多的區域應該立刻全面禁止民眾騎乘腳踏車"
+        },
+        {
+          "key": "B",
+          "text": "市政府為了美化治安數據，刻意把兩區的事故差距縮小了"
+        },
+        {
+          "key": "C",
+          "text": "比較總量前應先考量人口基數，否則容易對差距產生過度解讀"
+        },
+        {
+          "key": "D",
+          "text": "這兩個行政區的道路設計完全相同，因此事故率本來就一樣"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "took total population into account ... shrank to a minimal difference 說明看比率而非只看總數的重要性。",
+      "phraseNote": "take ... into account（納入考量）；shrink to（縮小至）。",
+      "tip": "抓住 scary gap 與 minimal difference 的強烈反差，關鍵轉折就是納入了總人口數。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "in the long run / vital",
+      "sentence": "Pausing thirty seconds to verify a chart may feel slow in a fast-moving group chat, yet building that habit protects you from bad decisions in the long run.",
+      "sentenceZh": "在訊息飛快流動的群組裡停下來花三十秒查證圖表或許顯得慢半拍，但從長遠來看，養成這個習慣能保護你免於做出錯誤決定。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/m20.mp3",
+      "prompt": "說話者最想傳達的核心理念是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在節奏快速的群組聊天室裡，搶先轉發最新圖表才不會落伍"
+        },
+        {
+          "key": "B",
+          "text": "花三十秒查證圖表根本不夠，最好等一週後再回覆群組訊息"
+        },
+        {
+          "key": "C",
+          "text": "群組裡的圖表大多是惡意造假，應該直接關閉所有群組通知"
+        },
+        {
+          "key": "D",
+          "text": "短暫停下來查證看似耗時，長期而言卻是避免誤判的寶貴習慣"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "may feel slow ..., yet ... protects you ... in the long run 先承認短期代價，再強調長遠效益。",
+      "phraseNote": "verify（查證）；in the long run（從長遠來看）。",
+      "tip": "留意 may feel ..., yet ... 的讓步轉折句型，重點永遠在 yet 之後的長期價值。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you see that post claiming chocolate eaters win more Nobel Prizes?",
+      "stemZh": "你有看到那篇宣稱愛吃巧克力的人比較容易得諾貝爾獎的貼文嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I ate a chocolate bar during lunch break.",
+          "zh": "對啊，我午休時吃了一條巧克力。",
+          "audio": "sail-listening/audio/G2-L28/r01_a.mp3",
+          "trap": "文意離題：只抓到 chocolate 一詞，未回應貼文內容。"
+        },
+        {
+          "key": "B",
+          "text": "Yeah, it's a classic case of correlation being mistaken for causation.",
+          "zh": "有啊，那就是典型的把相關性誤當成因果關係。",
+          "audio": "sail-listening/audio/G2-L28/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the prize ceremony is held in December every year.",
+          "zh": "沒有，頒獎典禮每年十二月舉行。",
+          "audio": "sail-listening/audio/G2-L28/r01_c.mp3",
+          "trap": "答非所問：只聯想到 Nobel Prizes 的頒獎時間。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can post the flyer on the hallway board.",
+          "zh": "沒問題，你可以把傳單貼在走廊布告欄。",
+          "audio": "sail-listening/audio/G2-L28/r01_d.mp3",
+          "trap": "同字陷阱：將動詞 post（貼文）誤作張貼傳單。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "claiming chocolate eaters win more Nobel Prizes ↔ classic case of correlation being mistaken for causation",
+      "explanation": "對方提到一篇將吃巧克力與得獎連結的爆紅貼文，(B) 直接點出這是「把相關當因果」的經典案例，回應最自然貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "How big was the sample size in that online sleep survey?",
+      "stemZh": "那份網路睡眠調查的樣本數有多大？",
+      "stemAudio": "sail-listening/audio/G2-L28/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only twenty-five students, so we shouldn't treat it as solid proof.",
+          "zh": "只有二十五位學生，所以我們不該把它當成確鑿證據。",
+          "audio": "sail-listening/audio/G2-L28/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Medium size fits me better than large.",
+          "zh": "中號比大號更適合我。",
+          "audio": "sail-listening/audio/G2-L28/r02_b.mp3",
+          "trap": "同字陷阱：把 sample size（樣本數）誤聽成衣服尺碼 size。"
+        },
+        {
+          "key": "C",
+          "text": "I usually sleep about seven hours on weekdays.",
+          "zh": "我平日通常睡七個小時左右。",
+          "audio": "sail-listening/audio/G2-L28/r02_c.mp3",
+          "trap": "答非所問：對方問的是調查樣本數，不是問你睡幾小時。"
+        },
+        {
+          "key": "D",
+          "text": "The free sample at the bakery tasted amazing.",
+          "zh": "麵包店的免費試吃品超級好吃。",
+          "audio": "sail-listening/audio/G2-L28/r02_d.mp3",
+          "trap": "一詞多義陷阱：把 sample（統計樣本）當成試吃樣品。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How big was the sample size ↔ Only twenty-five students",
+      "explanation": "問句詢問調查的樣本數規模，(A) 回答具體人數「只有二十五人」並順勢評析其可信度，最符合語境。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why did the math teacher ask us to check the chart's vertical axis first?",
+      "stemZh": "數學老師為什麼要我們先檢查圖表的縱軸？",
+      "stemAudio": "sail-listening/audio/G2-L28/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because our math homework is due before Friday afternoon.",
+          "zh": "因為我們的數學作業星期五下午前要交。",
+          "audio": "sail-listening/audio/G2-L28/r03_a.mp3",
+          "trap": "答非所問：未回應檢查縱軸的原因。"
+        },
+        {
+          "key": "B",
+          "text": "She checked her watch twice during the third period.",
+          "zh": "她第三節課看了兩次手錶。",
+          "audio": "sail-listening/audio/G2-L28/r03_b.mp3",
+          "trap": "同字陷阱：重複 check 一字但文意完全無關。"
+        },
+        {
+          "key": "C",
+          "text": "Because cutting off the bottom scale can make tiny changes look huge.",
+          "zh": "因為截斷底部刻度會讓微小的變化看起來很巨大。",
+          "audio": "sail-listening/audio/G2-L28/r03_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I already charted our route to the science museum.",
+          "zh": "我已經規劃好去科學博物館的路線了。",
+          "audio": "sail-listening/audio/G2-L28/r03_d.mp3",
+          "trap": "同字陷阱：把名詞 chart（圖表）誤聯想到規劃路線。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "check the chart's vertical axis first ↔ cutting off the bottom scale can make tiny changes look huge",
+      "explanation": "問句詢問為何要先看縱軸，(C) 解釋截斷刻度會造成視覺誇大的誤導效果，精準回應問題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Could weather be a hidden variable behind both ice cream sales and pool visits?",
+      "stemZh": "天氣會不會是同時影響冰淇淋銷量與泳池造訪人次的隱藏變數？",
+      "stemAudio": "sail-listening/audio/G2-L28/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I hid the spare key under the welcome mat.",
+          "zh": "我把備用鑰匙藏在門墊下面了。",
+          "audio": "sail-listening/audio/G2-L28/r04_a.mp3",
+          "trap": "同字陷阱：把 hidden（隱藏的）誤聯想到藏鑰匙。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the pool closes early on rainy Mondays.",
+          "zh": "對啊，泳池在雨天的星期一會提早關閉。",
+          "audio": "sail-listening/audio/G2-L28/r04_b.mp3",
+          "trap": "部分離題：只回答泳池營業時間，未回應是否為隱藏變數。"
+        },
+        {
+          "key": "C",
+          "text": "The ice cream shop sells twelve flavors every summer.",
+          "zh": "那家冰淇淋店每年夏天都會賣十二種口味。",
+          "audio": "sail-listening/audio/G2-L28/r04_c.mp3",
+          "trap": "文意離題：只抓到 ice cream sales 的關鍵字。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely—hot afternoons naturally drive people to buy cold treats and go swimming.",
+          "zh": "當然——炎熱的下午自然會讓人想買冰品又想去游泳。",
+          "audio": "sail-listening/audio/G2-L28/r04_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "hidden variable behind both ↔ hot afternoons naturally drive people to ... and ...",
+      "explanation": "問句詢問天氣是否為共同的隱藏變數，(D) 肯定回答並說明高溫如何同時推動兩種行為，邏輯完整。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Should we jump to conclusions before checking the original research paper?",
+      "stemZh": "我們應該在還沒查過原始研究論文前就驟下結論嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No way—let's read the methods section first so we don't misquote anything.",
+          "zh": "絕對不行——我們先讀研究方法那一段，免得引用錯誤。",
+          "audio": "sail-listening/audio/G2-L28/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Sure, I can jump much higher after warm-up drills.",
+          "zh": "沒問題，熱身操之後我可以跳得高很多。",
+          "audio": "sail-listening/audio/G2-L28/r05_b.mp3",
+          "trap": "字面陷阱：把片語 jump to conclusions 誤當成實際跳躍。"
+        },
+        {
+          "key": "C",
+          "text": "I left the blank paper on the printer tray.",
+          "zh": "我把空白紙留在印表機紙匣上了。",
+          "audio": "sail-listening/audio/G2-L28/r05_c.mp3",
+          "trap": "同字陷阱：將 research paper（論文）誤作空白紙張。"
+        },
+        {
+          "key": "D",
+          "text": "The movie had a really surprising conclusion.",
+          "zh": "那部電影的結局真的出人意料。",
+          "audio": "sail-listening/audio/G2-L28/r05_d.mp3",
+          "trap": "同字陷阱：重複 conclusion 但轉移到電影結局。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "before checking the original research paper ↔ read the methods section first",
+      "explanation": "問句反問是否該先驟下結論，(A) 明確否定並建議先閱讀研究方法章節，最合乎科學態度。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "What do you think accounts for the sudden jump in library checkouts this month?",
+      "stemZh": "你覺得這個月圖書館借閱量突然暴增的原因是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L28/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I opened a new savings account at the bank yesterday.",
+          "zh": "我昨天在銀行開了一個新的儲蓄帳戶。",
+          "audio": "sail-listening/audio/G2-L28/r06_a.mp3",
+          "trap": "同字陷阱：把片語 account for（解釋原因）誤聽成銀行帳戶。"
+        },
+        {
+          "key": "B",
+          "text": "You need to check out of the hotel before eleven.",
+          "zh": "你十一點前必須辦理飯店退房。",
+          "audio": "sail-listening/audio/G2-L28/r06_b.mp3",
+          "trap": "同字陷阱：把圖書借閱 checkouts 誤當成飯店退房。"
+        },
+        {
+          "key": "C",
+          "text": "Midterms are next week, so everyone is rushing to borrow review guides.",
+          "zh": "下週就要期中考了，所以大家都在搶借複習參考書。",
+          "audio": "sail-listening/audio/G2-L28/r06_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The library is right across from the main gym.",
+          "zh": "圖書館就在主體育館正對面。",
+          "audio": "sail-listening/audio/G2-L28/r06_d.mp3",
+          "trap": "答非所問：回答地點而非借閱量暴增的原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "accounts for the sudden jump in library checkouts ↔ Midterms are next week, so everyone is rushing to borrow",
+      "explanation": "問句詢問借閱量暴增的原因（account for），(C) 提出「下週期中考，大家搶借參考書」作為合理解釋，最貼切。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Did the school administrator consent to our class running an anonymous sleep poll?",
+      "stemZh": "學校行政人員同意我們班進行匿名睡眠調查了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I felt completely content with my science grade.",
+          "zh": "對啊，我對自己的自然科成績完全滿意。",
+          "audio": "sail-listening/audio/G2-L28/r07_a.mp3",
+          "trap": "音近陷阱：將 consent（同意）誤聽成 content（滿意的）。"
+        },
+        {
+          "key": "B",
+          "text": "She did, as long as we don't collect any student names.",
+          "zh": "她同意了，只要我們不蒐集任何學生姓名就行。",
+          "audio": "sail-listening/audio/G2-L28/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The swimming pool is open until eight tonight.",
+          "zh": "游泳池今晚開放到八點。",
+          "audio": "sail-listening/audio/G2-L28/r07_c.mp3",
+          "trap": "音近陷阱：將 poll（民調）誤聽成 pool（泳池）。"
+        },
+        {
+          "key": "D",
+          "text": "He ran three laps around the track before breakfast.",
+          "zh": "他早餐前繞著操場跑了三圈。",
+          "audio": "sail-listening/audio/G2-L28/r07_d.mp3",
+          "trap": "同字陷阱：把 run a poll（進行調查）誤當成跑步。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "consent to ... anonymous sleep poll ↔ She did, as long as we don't collect any student names",
+      "explanation": "問句詢問行政人員是否同意匿名調查，(B) 回答同意並呼應「匿名（不蒐集姓名）」的條件，完全吻合。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why did consumer groups condemn that new energy drink commercial?",
+      "stemZh": "消費者團體為什麼譴責那支新的能量飲料廣告？",
+      "stemAudio": "sail-listening/audio/G2-L28/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the drink comes in three bright fruit flavors.",
+          "zh": "因為那款飲料推出三種鮮豔的水果口味。",
+          "audio": "sail-listening/audio/G2-L28/r08_a.mp3",
+          "trap": "答非所問：口味多寡不會引發消費者團體譴責。"
+        },
+        {
+          "key": "B",
+          "text": "I usually drink warm tea instead of iced coffee.",
+          "zh": "我平常喝熱茶不喝冰咖啡。",
+          "audio": "sail-listening/audio/G2-L28/r08_b.mp3",
+          "trap": "文意離題：只談個人飲品習慣。"
+        },
+        {
+          "key": "C",
+          "text": "The commercial was filmed near the harbor last spring.",
+          "zh": "那支廣告是去年春天在港口附近拍的。",
+          "audio": "sail-listening/audio/G2-L28/r08_c.mp3",
+          "trap": "答非所問：回答拍攝地點而非被譴責的原因。"
+        },
+        {
+          "key": "D",
+          "text": "Because it claimed to boost exam scores without any real clinical evidence.",
+          "zh": "因為它宣稱能提升考試成績，卻沒有任何真正的臨床證據。",
+          "audio": "sail-listening/audio/G2-L28/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "condemn that new energy drink commercial ↔ claimed to boost exam scores without any real clinical evidence",
+      "explanation": "問句詢問廣告遭譴責的原因，(D) 點出廣告缺乏臨床證據卻誇大宣稱能提分，是最合理的理由。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Can we rule out measurement error before presenting these lab numbers?",
+      "stemZh": "在報告這些實驗室數據前，我們能先排除測量誤差嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good idea—let's recalibrate the scale and repeat the trial twice.",
+          "zh": "好主意——我們先重新校準磅秤，再把試驗重做兩次。",
+          "audio": "sail-listening/audio/G2-L28/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, our teacher laid out strict rules for the gym.",
+          "zh": "對啊，老師訂了很嚴格的體育館規定。",
+          "audio": "sail-listening/audio/G2-L28/r09_b.mp3",
+          "trap": "同字陷阱：把片語 rule out（排除）誤當成規定 rules。"
+        },
+        {
+          "key": "C",
+          "text": "I bought a new plastic ruler for geometry class.",
+          "zh": "我為幾何課買了一把新的塑膠尺。",
+          "audio": "sail-listening/audio/G2-L28/r09_c.mp3",
+          "trap": "音近陷阱：把 rule out 聯想到 ruler（尺）。"
+        },
+        {
+          "key": "D",
+          "text": "The presentation starts right after the morning assembly.",
+          "zh": "報告在早會結束後馬上開始。",
+          "audio": "sail-listening/audio/G2-L28/r09_d.mp3",
+          "trap": "答非所問：只回答報告時間，未回應是否排除誤差。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "rule out measurement error ↔ recalibrate the scale and repeat the trial",
+      "explanation": "問句提議先排除測量誤差，(A) 贊同並提出重新校準儀器與重複試驗的具體做法，最恰當。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Did you spot any contradiction between the article's headline and its data table?",
+      "stemZh": "你有發現文章標題和數據表格之間有任何矛盾嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we found a sunny spot near the park bench.",
+          "zh": "有啊，我們在公園長椅旁找到一個有陽光的好位子。",
+          "audio": "sail-listening/audio/G2-L28/r10_a.mp3",
+          "trap": "一詞多義陷阱：把動詞 spot（發現）誤當成名詞地點。"
+        },
+        {
+          "key": "B",
+          "text": "Please wipe the dining table before serving dinner.",
+          "zh": "上晚餐前請先把餐桌擦乾淨。",
+          "audio": "sail-listening/audio/G2-L28/r10_b.mp3",
+          "trap": "同字陷阱：把 data table（數據表）誤作餐桌。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, the headline says prices fell, but the table shows a steady rise.",
+          "zh": "有啊，標題說價格下跌，但表格卻顯示價格穩定上漲。",
+          "audio": "sail-listening/audio/G2-L28/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "She signed a two-year contract with the design studio.",
+          "zh": "她和設計工作室簽了兩年合約。",
+          "audio": "sail-listening/audio/G2-L28/r10_d.mp3",
+          "trap": "音近陷阱：將 contradiction（矛盾）誤聽成 contract（合約）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "spot any contradiction between headline and data table ↔ headline says prices fell, but the table shows a steady rise",
+      "explanation": "問句詢問是否發現標題與表格的矛盾，(C) 具體指出標題說跌、表格說漲的相反情形，最精準。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "How can we put this viral study technique to the test in our own class?",
+      "stemZh": "我們要如何在自己班上檢驗這個爆紅的讀書技巧？",
+      "stemAudio": "sail-listening/audio/G2-L28/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The midterm test covers chapters four through seven.",
+          "zh": "期中考範圍涵蓋第四章到第七章。",
+          "audio": "sail-listening/audio/G2-L28/r11_a.mp3",
+          "trap": "同字陷阱：把片語 put to the test（檢驗）誤當成期中考試。"
+        },
+        {
+          "key": "B",
+          "text": "We could split into two groups and compare quiz results after two weeks.",
+          "zh": "我們可以分成兩組，兩週後比較小考成績。",
+          "audio": "sail-listening/audio/G2-L28/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "That video went viral because the cat looked hilarious.",
+          "zh": "那支影片會爆紅是因為那隻貓看起來超好笑。",
+          "audio": "sail-listening/audio/G2-L28/r11_c.mp3",
+          "trap": "文意離題：只抓到 viral 一詞而偏離實驗設計。"
+        },
+        {
+          "key": "D",
+          "text": "I put my notebook inside the top locker.",
+          "zh": "我把筆記本放進最上層的置物櫃了。",
+          "audio": "sail-listening/audio/G2-L28/r11_d.mp3",
+          "trap": "同字陷阱：誤把 put 聯想到放置物品。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "put ... to the test ↔ split into two groups and compare quiz results",
+      "explanation": "問句詢問如何實測讀書技巧，(B) 提出分組對照並比較成績的實驗方法，完全符合科學驗證精神。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Who actually funded that report praising late-night snacking?",
+      "stemZh": "那份讚揚吃宵夜的報告究竟是誰出資的？",
+      "stemAudio": "sail-listening/audio/G2-L28/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I had a quick snack right after basketball practice.",
+          "zh": "我籃球練習完馬上吃了點小點心。",
+          "audio": "sail-listening/audio/G2-L28/r12_a.mp3",
+          "trap": "答非所問：談論自己吃點心而非報告贊助者。"
+        },
+        {
+          "key": "B",
+          "text": "The charity fund raised enough money for new desks.",
+          "zh": "慈善基金募到了足夠買新課桌椅的錢。",
+          "audio": "sail-listening/audio/G2-L28/r12_b.mp3",
+          "trap": "同字陷阱：重複 fund 但與該報告無關。"
+        },
+        {
+          "key": "C",
+          "text": "Our coach praised the team for staying calm under pressure.",
+          "zh": "教練稱讚全隊在壓力下保持冷靜。",
+          "audio": "sail-listening/audio/G2-L28/r12_c.mp3",
+          "trap": "同字陷阱：重複 praise 但離題。"
+        },
+        {
+          "key": "D",
+          "text": "A major snack food corporation, which makes me question its neutrality.",
+          "zh": "一家大型零食企業，這讓我對它的中立性打上問號。",
+          "audio": "sail-listening/audio/G2-L28/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Who actually funded that report ↔ A major snack food corporation",
+      "explanation": "問句詢問報告的出資者，(D) 直接回答「一家大型零食企業」並合理質疑其中立性，最自然。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Do you think giving teens more autonomy over study hours really reduces tension?",
+      "stemZh": "你覺得給青少年更多讀書時間的自主權，真的能減輕緊繃感嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, when students help plan their own schedule, they feel less stressed.",
+          "zh": "會啊，當學生參與規劃自己的時間表時，壓力確實會比較小。",
+          "audio": "sail-listening/audio/G2-L28/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The local economy grew faster than expected last year.",
+          "zh": "當地經濟去年成長得比預期快。",
+          "audio": "sail-listening/audio/G2-L28/r13_b.mp3",
+          "trap": "音近陷阱：將 autonomy（自主權）誤聽成 economy（經濟）。"
+        },
+        {
+          "key": "C",
+          "text": "I paid close attention during the chemistry demonstration.",
+          "zh": "我在化學示範實驗時非常專心。",
+          "audio": "sail-listening/audio/G2-L28/r13_c.mp3",
+          "trap": "音近陷阱：將 tension（緊繃）誤聽成 attention（注意力）。"
+        },
+        {
+          "key": "D",
+          "text": "Our study room closes at nine on weekdays.",
+          "zh": "我們的自習室平日九點關門。",
+          "audio": "sail-listening/audio/G2-L28/r13_d.mp3",
+          "trap": "答非所問：未回應自主權是否能減輕壓力。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "autonomy over study hours reduces tension ↔ plan their own schedule, feel less stressed",
+      "explanation": "問句詢問自主權是否能降低緊張感，(A) 肯定回答並用「參與規劃」與「壓力較小」換句話說，非常貼切。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Why do people still cling to health myths even after doctors disprove them?",
+      "stemZh": "為什麼即使醫生已經闢謠了，人們還是會固守健康迷思？",
+      "stemAudio": "sail-listening/audio/G2-L28/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We read Greek myths in literature class last semester.",
+          "zh": "我們上學期在文學課讀了希臘神話。",
+          "audio": "sail-listening/audio/G2-L28/r14_a.mp3",
+          "trap": "一詞多義陷阱：把 health myths（健康迷思）誤作神話故事。"
+        },
+        {
+          "key": "B",
+          "text": "The clinic opens at eight-thirty every Tuesday morning.",
+          "zh": "診所每週二早上八點半開門。",
+          "audio": "sail-listening/audio/G2-L28/r14_b.mp3",
+          "trap": "答非所問：只聯想到醫生與診所。"
+        },
+        {
+          "key": "C",
+          "text": "Because simple stories feel comforting, and admitting we were wrong is hard.",
+          "zh": "因為簡單的故事讓人安心，而且承認自己錯了並不容易。",
+          "audio": "sail-listening/audio/G2-L28/r14_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Please clean the lab counter before leaving.",
+          "zh": "離開前請把實驗室檯面擦乾淨。",
+          "audio": "sail-listening/audio/G2-L28/r14_d.mp3",
+          "trap": "音近陷阱：將 cling（緊抓）誤聽成 clean（清潔）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "cling to health myths even after doctors disprove them ↔ simple stories feel comforting, and admitting we were wrong is hard",
+      "explanation": "問句詢問人們為何不願放棄已被推翻的迷思，(C) 從心理層面解釋原因，回應深入自然。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What's the primary reason our survey results differed from last year's?",
+      "stemZh": "我們今年的調查結果和去年不同，最主要的原因是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L28/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My younger sister starts primary school this September.",
+          "zh": "我妹妹今年九月要上小學了。",
+          "audio": "sail-listening/audio/G2-L28/r15_a.mp3",
+          "trap": "一詞多義陷阱：把 primary（主要的）誤作小學 primary school。"
+        },
+        {
+          "key": "B",
+          "text": "This time we included evening-class students, who have very different schedules.",
+          "zh": "這次我們納入了夜間部學生，他們的作息非常不同。",
+          "audio": "sail-listening/audio/G2-L28/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I saved the survey file in the shared folder.",
+          "zh": "我把調查檔案存在共用資料夾裡了。",
+          "audio": "sail-listening/audio/G2-L28/r15_c.mp3",
+          "trap": "答非所問：回答存檔位置而非結果差異的主因。"
+        },
+        {
+          "key": "D",
+          "text": "Last year's festival was canceled due to heavy rain.",
+          "zh": "去年的園遊會因為大雨取消了。",
+          "audio": "sail-listening/audio/G2-L28/r15_d.mp3",
+          "trap": "文意離題：只抓到 last year 一詞。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "primary reason our survey results differed ↔ included evening-class students, who have very different schedules",
+      "explanation": "問句詢問調查結果出現差異的主因，(B) 指出樣本納入了作息不同的夜間部學生，解釋合理。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Could you shed some light on why this chart shows an abrupt drop in April?",
+      "stemZh": "你能幫我釐清一下，為什麼這張圖在四月出現突然的驟降嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, I'll turn on the ceiling light right away.",
+          "zh": "沒問題，我馬上把天花板的燈打開。",
+          "audio": "sail-listening/audio/G2-L28/r16_a.mp3",
+          "trap": "字面陷阱：把片語 shed light on（闡明）誤當成開燈。"
+        },
+        {
+          "key": "B",
+          "text": "My umbrella broke during that heavy April shower.",
+          "zh": "我的雨傘在四月那場大雨中壞掉了。",
+          "audio": "sail-listening/audio/G2-L28/r16_b.mp3",
+          "trap": "文意離題：只抓到 April 一詞。"
+        },
+        {
+          "key": "C",
+          "text": "Be careful not to drop your glass water bottle.",
+          "zh": "小心別把你的玻璃水壺摔破了。",
+          "audio": "sail-listening/audio/G2-L28/r16_c.mp3",
+          "trap": "同字陷阱：把名詞 drop（驟降）誤當成動詞掉落。"
+        },
+        {
+          "key": "D",
+          "text": "Of course—the school was on spring break for ten days, so fewer lunches were sold.",
+          "zh": "當然——學校放了十天春假，所以賣出的午餐自然變少了。",
+          "audio": "sail-listening/audio/G2-L28/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "shed some light on why ... abrupt drop in April ↔ school was on spring break for ten days",
+      "explanation": "問句請對方解釋四月數據驟降的原因，(D) 清楚指出是因為放春假導致銷量下降，完全切題。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Did the journalist back up her dramatic claim with any peer-reviewed studies?",
+      "stemZh": "那位記者有用任何經過同儕審查的研究來佐證她驚人的主張嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not a single one—she only quoted three anonymous social media comments.",
+          "zh": "一篇也沒有——她只引用了三則匿名的社群媒體留言。",
+          "audio": "sail-listening/audio/G2-L28/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Please back up your car a few inches from the gate.",
+          "zh": "請把你的車從大門口往後倒幾英吋。",
+          "audio": "sail-listening/audio/G2-L28/r17_b.mp3",
+          "trap": "同字陷阱：把 back up（佐證）誤當成倒車。"
+        },
+        {
+          "key": "C",
+          "text": "I reviewed my vocabulary flashcards on the bus.",
+          "zh": "我在公車上複習了單字閃卡。",
+          "audio": "sail-listening/audio/G2-L28/r17_c.mp3",
+          "trap": "同字陷阱：只抓到 review 一詞。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, my back feels much better after stretching.",
+          "zh": "對啊，伸展之後我的背舒服多了。",
+          "audio": "sail-listening/audio/G2-L28/r17_d.mp3",
+          "trap": "同字陷阱：把 back up 誤當成背部疼痛。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "back up her dramatic claim with any peer-reviewed studies ↔ Not a single one—only quoted three anonymous comments",
+      "explanation": "問句詢問記者是否有學術研究佐證，(A) 回答「一篇也沒有」並點出她只引用匿名留言，直接回應核心。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "How do you tell a reliable medical study apart from a misleading ad?",
+      "stemZh": "你怎麼把可靠的醫學研究和誤導人的廣告區分開來？",
+      "stemAudio": "sail-listening/audio/G2-L28/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'll tell my cousin about the clinic tomorrow.",
+          "zh": "我明天會把那家診所的事告訴表哥。",
+          "audio": "sail-listening/audio/G2-L28/r18_a.mp3",
+          "trap": "同字陷阱：把片語 tell apart（區分）誤當成告訴別人。"
+        },
+        {
+          "key": "B",
+          "text": "The two desks are placed two meters apart.",
+          "zh": "那兩張書桌相距兩公尺擺放。",
+          "audio": "sail-listening/audio/G2-L28/r18_b.mp3",
+          "trap": "同字陷阱：只抓到 apart 的空間距離意思。"
+        },
+        {
+          "key": "C",
+          "text": "I check whether it uses a control group and lists who paid for it.",
+          "zh": "我會檢查它有沒有用對照組，以及有沒有列出出資單位。",
+          "audio": "sail-listening/audio/G2-L28/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The store runs a huge holiday sale every winter.",
+          "zh": "那家店每年冬天都會舉辦大型節慶特賣。",
+          "audio": "sail-listening/audio/G2-L28/r18_d.mp3",
+          "trap": "文意離題：只聯想到廣告特賣。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "tell a reliable medical study apart from a misleading ad ↔ check whether it uses a control group and lists who paid",
+      "explanation": "問句請教如何區分可靠研究與誤導廣告，(C) 提供「檢查對照組與出資方」的具體判別標準，最實用準確。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Did you take travel time into account when comparing those two study groups?",
+      "stemZh": "你在比較那兩個讀書小組時，有把通勤時間納入考量嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I love traveling by train during winter vacation.",
+          "zh": "對啊，我很喜歡寒假搭火車旅遊。",
+          "audio": "sail-listening/audio/G2-L28/r19_a.mp3",
+          "trap": "同字陷阱：把 travel time（通勤時間）誤作寒假旅遊。"
+        },
+        {
+          "key": "B",
+          "text": "Good catch—students with long commutes definitely have less energy at night.",
+          "zh": "問得好——通勤時間長的學生晚上精力確實比較少。",
+          "audio": "sail-listening/audio/G2-L28/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "We counted forty-two chairs in the lecture hall.",
+          "zh": "我們在演講廳數了四十二張椅子。",
+          "audio": "sail-listening/audio/G2-L28/r19_c.mp3",
+          "trap": "音近陷阱：將 account 誤聯想到數椅子 count。"
+        },
+        {
+          "key": "D",
+          "text": "Both groups met in room 302 after school.",
+          "zh": "兩組放學後都在 302 教室集合。",
+          "audio": "sail-listening/audio/G2-L28/r19_d.mp3",
+          "trap": "答非所問：只說集合地點，未回應是否納入通勤因素。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "take travel time into account ↔ Good catch—students with long commutes definitely have less energy",
+      "explanation": "問句提醒是否考量通勤時間這個干擾因素，(B) 肯定這個提醒並指出長途通勤對精力的影響，回應非常自然。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Does checking every statistic really pay off in the long run?",
+      "stemZh": "每項統計數字都去查證，從長遠來看真的划算嗎？",
+      "stemAudio": "sail-listening/audio/G2-L28/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I ran five kilometers along the river yesterday.",
+          "zh": "我昨天沿著河岸跑了五公里。",
+          "audio": "sail-listening/audio/G2-L28/r20_a.mp3",
+          "trap": "字面陷阱：把片語 in the long run（長遠來看）誤當成長跑。"
+        },
+        {
+          "key": "B",
+          "text": "You can pay for the ticket with your student card.",
+          "zh": "你可以用學生證付車票錢。",
+          "audio": "sail-listening/audio/G2-L28/r20_b.mp3",
+          "trap": "同字陷阱：把 pay off（有回報）誤當成付款。"
+        },
+        {
+          "key": "C",
+          "text": "My calculator ran out of battery during the quiz.",
+          "zh": "我的計算機在小考時沒電了。",
+          "audio": "sail-listening/audio/G2-L28/r20_c.mp3",
+          "trap": "文意離題：只聯想到計算與統計。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely—it keeps you from wasting money on fake trends and false promises.",
+          "zh": "當然——它能避免你把錢浪費在假趨勢和不實承諾上。",
+          "audio": "sail-listening/audio/G2-L28/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "pay off in the long run ↔ keeps you from wasting money on fake trends and false promises",
+      "explanation": "問句詢問養成查證習慣長遠來看是否有回報，(D) 肯定回答並指出能避免受騙浪費金錢，精準回應。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "A strong correlation between two trends never proves direct causation.",
+      "zh": "兩項趨勢之間的高度相關性絕不能證明直接的因果關係。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd01.mp3",
+      "hint": "注意句首的統計核心名詞，以及句尾兩個以 -tion 結尾的抽象名詞。",
+      "phraseNote": "correlation vs. causation（相關與因果）",
+      "tip": "proves 結尾的 /z/ 音要聽清，別漏寫第三人稱單數 -s。"
+    },
+    {
+      "id": "fd02",
+      "text": "Always check the sample size before trusting any bold headline.",
+      "zh": "在相信任何大膽的標題之前，務必先檢查樣本大小。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd02.mp3",
+      "hint": "注意祈使句開頭的頻率副詞，以及 before 後接動名詞的結構。",
+      "phraseNote": "sample size（樣本大小）",
+      "tip": "check the 與 trusting any 的連音流暢，留意 bold 的字尾 -d。"
+    },
+    {
+      "id": "fd03",
+      "text": "Hidden variables often account for surprising patterns in daily data.",
+      "zh": "隱藏變數經常解釋了日常數據中令人驚訝的規律。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd03.mp3",
+      "hint": "注意複數主詞、表示「解釋原因」的兩字動詞片語，以及複數名詞。",
+      "phraseNote": "account for（解釋……的原因）",
+      "tip": "account for 連讀時 t 常弱化，留意 variables 與 patterns 的複數 -s。"
+    },
+    {
+      "id": "fd04",
+      "text": "Readers should never jump to conclusions from a single chart.",
+      "zh": "讀者絕不應該只看一張圖表就驟下結論。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd04.mp3",
+      "hint": "注意包含四個字的慣用片語，以及句尾表示「單一」的形容詞。",
+      "phraseNote": "jump to conclusions（驟下結論）",
+      "tip": "conclusions 結尾有複數 -s，single 與 chart 之間發音清晰分明。"
+    },
+    {
+      "id": "fd05",
+      "text": "An abrupt drop in attendance surprised every school administrator today.",
+      "zh": "今天出勤率突然驟降，讓每位學校行政人員都大感驚訝。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd05.mp3",
+      "hint": "注意母音開頭的形容詞前用 An，以及表「行政人員」的單字拼法。",
+      "phraseNote": "an abrupt drop（突然驟降）",
+      "tip": "An abrupt 連讀成 /æn əˈbrʌpt/，surprised 的過去式 -d 音較輕要留意。"
+    },
+    {
+      "id": "fd06",
+      "text": "Careful scientists run systematic tests to rule out pure chance.",
+      "zh": "謹慎的科學家會進行有系統的測試，以排除純粹的巧合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd06.mp3",
+      "hint": "注意形容測試方法的形容詞，以及表示「排除」的兩字片語。",
+      "phraseNote": "rule out（排除……的可能性）",
+      "tip": "rule out 連音聽起來像 /ruːlaʊt/，留意 scientists 與 tests 的複數 -s。"
+    },
+    {
+      "id": "fd07",
+      "text": "The misleading bar graph made a minimal rise look huge.",
+      "zh": "這張誤導人的長條圖讓微小的上升看起來很龐大。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd07.mp3",
+      "hint": "注意開頭形容圖表的分詞形容詞，以及使役動詞 made 的句型。",
+      "phraseNote": "a minimal rise（微小的上升）",
+      "tip": "misleading 的 /l/ 音別誤拼成 r，look huge 之間母音轉換快速。"
+    },
+    {
+      "id": "fd08",
+      "text": "Adolescent sleep cycles naturally shift later during high school years.",
+      "zh": "青少年的睡眠週期在高中時期會自然往後推移。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd08.mp3",
+      "hint": "注意句首表「青春期的」形容詞，以及副詞修飾動詞 shift 的位置。",
+      "phraseNote": "sleep cycles（睡眠週期）",
+      "tip": "naturally 中間音節在口語中常略讀，留意 cycles 與 years 的複數 -s。"
+    },
+    {
+      "id": "fd09",
+      "text": "Consumer groups condemned the corporation for hiding unfavorable test results.",
+      "zh": "消費者團體譴責該企業隱瞞不利的測試結果。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd09.mp3",
+      "hint": "注意過去式動詞 condemned 的拼法，以及 for 後接動名詞的用法。",
+      "phraseNote": "condemn A for B（因 B 而譴責 A）",
+      "tip": "condemned 結尾的 n 不發音，只唸 /kənˈdemd/，別漏掉字尾 -ed。"
+    },
+    {
+      "id": "fd10",
+      "text": "She quickly spotted a direct contradiction inside the annual report.",
+      "zh": "她很快就在年度報告裡發現了一處直接的矛盾。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd10.mp3",
+      "hint": "注意 spotted 的雙寫 t 過去式，以及五音節的「矛盾」名詞。",
+      "phraseNote": "spot a contradiction（發現矛盾）",
+      "tip": "spotted a 連讀時 t 變成閃音 /d/，留意 contradiction 的拼字。"
+    },
+    {
+      "id": "fd11",
+      "text": "Busy readers are apt to overlook small footnotes on charts.",
+      "zh": "忙碌的讀者很容易忽略圖表上的小字註腳。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd11.mp3",
+      "hint": "注意表示「容易、傾向於」的三字片語，以及「註腳」的複合字。",
+      "phraseNote": "be apt to V（容易……；傾向於……）",
+      "tip": "apt to 連讀時第一個 t 會省略爆破，footnotes 與 charts 皆為複數。"
+    },
+    {
+      "id": "fd12",
+      "text": "Written consent is a vital component of ethical human research.",
+      "zh": "書面同意是合乎倫理的人體研究中至關重要的組成部分。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd12.mp3",
+      "hint": "注意句首的「書面同意」搭配詞，以及「核心要素」的名詞。",
+      "phraseNote": "written consent（書面同意）",
+      "tip": "vital component 重音清晰，留意 written 雙寫 t 與 ethical 的 th 咬舌音。"
+    },
+    {
+      "id": "fd13",
+      "text": "Many people still cling to comforting assumptions despite clear evidence.",
+      "zh": "儘管證據明確，許多人依然固守讓人安心的假設。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd13.mp3",
+      "hint": "注意表示「固守」的兩字片語，以及表示「儘管」的介系詞。",
+      "phraseNote": "cling to（固守；緊抓不放）",
+      "tip": "despite 後面直接接名詞片語 clear evidence，不加 of。"
+    },
+    {
+      "id": "fd14",
+      "text": "Greater student autonomy often reduces daily tension in busy classrooms.",
+      "zh": "較高的學生自主權通常能減輕忙碌課堂中的日常緊繃感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd14.mp3",
+      "hint": "注意表「自主權」與「緊張感」的抽象名詞，以及單數動詞變化。",
+      "phraseNote": "student autonomy（學生自主權）",
+      "tip": "reduces 結尾唸 /ɪz/，classrooms 結尾記得加複數 -s。"
+    },
+    {
+      "id": "fd15",
+      "text": "Solid statistical expertise helps us separate real signals from noise.",
+      "zh": "紮實的統計專業知識能幫助我們將真實訊號與雜訊分開。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd15.mp3",
+      "hint": "注意「專業知識」的拼法，以及 separate A from B 的固定結構。",
+      "phraseNote": "separate A from B（將 A 與 B 分開）",
+      "tip": "expertise 重音在最後音節，signals 的複數 -s 與 from 連讀流暢。"
+    },
+    {
+      "id": "fd16",
+      "text": "On the surface, that viral health claim sounded remarkably convincing.",
+      "zh": "表面上，那個爆紅的健康主張聽起來相當有說服力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd16.mp3",
+      "hint": "注意句首的三字介系詞片語，以及修飾 convincing 的副詞。",
+      "phraseNote": "on the surface（表面上；乍看之下）",
+      "tip": "sounded 結尾唸 /ɪd/，remarkably 的重音在第二音節。"
+    },
+    {
+      "id": "fd17",
+      "text": "Our science club put the popular memory tip to the test.",
+      "zh": "我們科學社對那個熱門的記憶秘訣進行了實測。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd17.mp3",
+      "hint": "注意「加以檢驗」的動詞片語，其中 put 的過去式與原形同形。",
+      "phraseNote": "put ... to the test（對……進行檢驗）",
+      "tip": "put the 連讀很快，留意 memory tip 與 to the test 的節奏。"
+    },
+    {
+      "id": "fd18",
+      "text": "You must back up bold assertions with reliable clinical evidence.",
+      "zh": "你必須用可靠的臨床證據來佐證大膽的主張。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd18.mp3",
+      "hint": "注意表示「佐證」的片語動詞，以及 assert 的名詞複數形。",
+      "phraseNote": "back up（佐證；支持）",
+      "tip": "back up 連音像 /bækʌp/，assertions 的複數 -s 要聽清楚。"
+    },
+    {
+      "id": "fd19",
+      "text": "Fair reports always take population size into account before comparing.",
+      "zh": "公正的報告在比較之前，總是會把人口規模納入考量。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L28/fd19.mp3",
+      "hint": "注意「將……納入考量」的四字片語，以及 before 後的動名詞。",
+      "phraseNote": "take ... into account（將……納入考量）",
+      "tip": "into account 連音流暢，留意 reports 的複數 -s 與 comparing 的拼法。"
+    },
+    {
+      "id": "fd20",
+      "text": "Questioning weak statistics protects your judgment in the long run.",
+      "zh": "質疑薄弱的統計數據，從長遠來看能保護你的判斷力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L28/fd20.mp3",
+      "hint": "注意動名詞當主詞配單數動詞 protects，以及句尾四字片語。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "statistics 的兩個 t 與字尾 -s 都要完整拼出，judgment 不加 e。"
+    }
+  ]
+}
