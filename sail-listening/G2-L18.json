@@ -1,0 +1,3098 @@
+{
+  "id": "G2-L18",
+  "num": 18,
+  "label": "第 18 回：從傳統木陀螺到戰鬥陀螺：跨世代玩具的物理魅力",
+  "enTitle": "Spinning Through Time: The Engineering Behind Battling Tops",
+  "relatedReading": "對應高二閱讀第 18 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "mainstream",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "主流的；主流",
+      "colloc": "enter the mainstream（進入主流）",
+      "ex": "Battling tops entered the mainstream after several viral tournament clips.",
+      "exZh": "在幾支爆紅的比賽影片之後，戰鬥陀螺進入了主流視野。",
+      "audioW": "sail-listening/audio/G2-L18/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "spin",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "旋轉；自轉",
+      "colloc": "spin at high speed（高速旋轉）",
+      "ex": "A well-balanced wooden top can spin smoothly for over a minute.",
+      "exZh": "一顆平衡良好的木陀螺可以順暢旋轉超過一分鐘。",
+      "audioW": "sail-listening/audio/G2-L18/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "beloved",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "深受喜愛的；摯愛的",
+      "colloc": "a beloved childhood toy（深受喜愛的童年玩具）",
+      "ex": "Traditional spinning tops remain a beloved toy across several generations.",
+      "exZh": "傳統陀螺至今仍是橫跨好幾個世代、深受喜愛的玩具。",
+      "audioW": "sail-listening/audio/G2-L18/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "pastime",
+      "type": "word",
+      "pos": "n.",
+      "zh": "消遣；娛樂活動",
+      "colloc": "a popular pastime（熱門的消遣）",
+      "ex": "Launching tops in the temple courtyard was my grandfather's favorite pastime.",
+      "exZh": "在廟埕打陀螺是我祖父最喜歡的消遣活動。",
+      "audioW": "sail-listening/audio/G2-L18/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "evolution",
+      "type": "word",
+      "pos": "n.",
+      "zh": "演變；進化；發展",
+      "colloc": "the evolution of toys（玩具的演變）",
+      "ex": "The museum exhibit traces the evolution of simple tops into high-tech gear.",
+      "exZh": "這場博物館特展追溯了簡單陀螺演變成高科技裝備的歷程。",
+      "audioW": "sail-listening/audio/G2-L18/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "metal",
+      "type": "word",
+      "pos": "n.",
+      "zh": "金屬；金屬材料",
+      "colloc": "a heavy metal ring（厚重的金屬環）",
+      "ex": "Adding a metal ring around the edge increases stability during collisions.",
+      "exZh": "在邊緣加上金屬環能在碰撞時提升穩定度。",
+      "audioW": "sail-listening/audio/G2-L18/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "predecessor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "前身；前一代",
+      "colloc": "its wooden predecessor（它的木製前身）",
+      "ex": "Today's battling top spins much faster than its hand-carved wooden predecessor.",
+      "exZh": "現今的戰鬥陀螺比手工雕刻的木製前身轉得快上許多。",
+      "audioW": "sail-listening/audio/G2-L18/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "defeat",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "擊敗；打敗；挫敗",
+      "colloc": "defeat a strong opponent（擊敗強敵）",
+      "ex": "She adjusted her launch angle to defeat the defending club champion.",
+      "exZh": "她調整了發射角度，成功擊敗衛冕的社團冠軍。",
+      "audioW": "sail-listening/audio/G2-L18/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "emphasis",
+      "type": "word",
+      "pos": "n.",
+      "zh": "強調；重視；重點",
+      "colloc": "put emphasis on balance（重視平衡）",
+      "ex": "Modern toy designers place greater emphasis on weight distribution and safety.",
+      "exZh": "現代玩具設計師更加重視配重分布與安全性。",
+      "audioW": "sail-listening/audio/G2-L18/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "customizable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可客製化的；可自訂的",
+      "colloc": "customizable parts（可客製化的零件）",
+      "ex": "Young players love customizable tops because every piece changes battle performance.",
+      "exZh": "年輕玩家熱愛可客製化的陀螺，因為每個零件都會改變對戰表現。",
+      "audioW": "sail-listening/audio/G2-L18/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "spark",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "引發；激發；火花",
+      "colloc": "spark a heated debate（引發熱烈討論）",
+      "ex": "Watching two metal tops collide can spark real curiosity about physics.",
+      "exZh": "觀看兩顆金屬陀螺碰撞能激發對物理學的真正好奇心。",
+      "audioW": "sail-listening/audio/G2-L18/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "newcomer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "新手；初學者",
+      "colloc": "welcome a newcomer（歡迎新手）",
+      "ex": "Experienced club members gladly lend spare launchers to every newcomer.",
+      "exZh": "資深社團成員很樂意把備用發射器借給每一位新手。",
+      "audioW": "sail-listening/audio/G2-L18/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "uneven",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不平坦的；不均勻的",
+      "colloc": "an uneven surface（不平坦的表面）",
+      "ex": "An uneven stadium floor can make even an expensive top wobble.",
+      "exZh": "不平坦的戰鬥盤地面連昂貴的陀螺都會因此晃動。",
+      "audioW": "sail-listening/audio/G2-L18/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "halt",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "停止；中斷；暫停",
+      "colloc": "come to a sudden halt（突然停下）",
+      "ex": "Severe friction caused the damaged plastic top to come to a halt.",
+      "exZh": "劇烈摩擦讓這顆受損的塑膠陀螺停了下來。",
+      "audioW": "sail-listening/audio/G2-L18/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "revival",
+      "type": "word",
+      "pos": "n.",
+      "zh": "復興；再度流行",
+      "colloc": "a surprising revival（令人驚訝的復興）",
+      "ex": "Social media challenges fueled a sudden revival of classic spinning games.",
+      "exZh": "社群媒體挑戰賽帶動了經典陀螺遊戲的突然復興。",
+      "audioW": "sail-listening/audio/G2-L18/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "unexpectedly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "出乎意料地；意外地",
+      "colloc": "win unexpectedly（出乎意料地獲勝）",
+      "ex": "The lightweight top unexpectedly knocked its heavier rival out of the ring.",
+      "exZh": "這顆輕量級陀螺出乎意料地把較重的對手撞出場外。",
+      "audioW": "sail-listening/audio/G2-L18/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "influencer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "網紅；意見領袖",
+      "colloc": "a popular online influencer（熱門網路意見領袖）",
+      "ex": "A science influencer filmed slow-motion top battles to explain angular momentum.",
+      "exZh": "一位科普網紅拍攝慢動作陀螺對戰來解說角動量。",
+      "audioW": "sail-listening/audio/G2-L18/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "motion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "運動；動作",
+      "colloc": "in slow motion（以慢動作）",
+      "ex": "Filming the match in slow motion revealed why the blade lost balance.",
+      "exZh": "以慢動作拍攝比賽揭示了這片軸心為何失去平衡。",
+      "audioW": "sail-listening/audio/G2-L18/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "reignite",
+      "type": "word",
+      "pos": "v.",
+      "zh": "重新點燃；再次激起",
+      "colloc": "reignite childhood passion（重新點燃童年熱情）",
+      "ex": "Finding his old metal top in a drawer reignited Leo's passion.",
+      "exZh": "在抽屜裡找到舊金屬陀螺重新點燃了里歐的熱情。",
+      "audioW": "sail-listening/audio/G2-L18/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "nostalgia",
+      "type": "word",
+      "pos": "n.",
+      "zh": "懷舊；念舊之情",
+      "colloc": "a wave of nostalgia（一股懷舊情緒）",
+      "ex": "Many adults buy classic battling tops out of pure childhood nostalgia.",
+      "exZh": "許多成年人出於單純的童年懷舊情懷而購買經典戰鬥陀螺。",
+      "audioW": "sail-listening/audio/G2-L18/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "attachment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "依戀；深厚感情；配件",
+      "colloc": "an emotional attachment（情感依戀）",
+      "ex": "Collectors often form a strong emotional attachment to their first winning top.",
+      "exZh": "收藏家往往會對自己第一顆贏得比賽的陀螺產生深厚情感依戀。",
+      "audioW": "sail-listening/audio/G2-L18/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "dedicated",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "全心投入的；專注的",
+      "colloc": "a dedicated player（全心投入的玩家）",
+      "ex": "Dedicated hobbyists spend weekends testing different tips on smooth arenas.",
+      "exZh": "全心投入的愛好者會花整個週末在光滑場地上測試不同底盤。",
+      "audioW": "sail-listening/audio/G2-L18/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "gloomy",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "陰鬱的；令人沮喪的",
+      "colloc": "a gloomy rainy afternoon（陰鬱的雨天午後）",
+      "ex": "Indoor top tournaments brightened up an otherwise gloomy rainy Saturday.",
+      "exZh": "室內陀螺錦標賽點亮了原本陰鬱潮濕的星期六。",
+      "audioW": "sail-listening/audio/G2-L18/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "boredom",
+      "type": "word",
+      "pos": "n.",
+      "zh": "無聊；厭倦",
+      "colloc": "escape from boredom（擺脫無聊）",
+      "ex": "Designing custom weight combinations offered teens a creative escape from boredom.",
+      "exZh": "設計客製化配重組合為青少年提供了一種擺脫無聊的創意方式。",
+      "audioW": "sail-listening/audio/G2-L18/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "loneliness",
+      "type": "word",
+      "pos": "n.",
+      "zh": "孤獨；寂寞",
+      "colloc": "overcome loneliness（克服孤獨）",
+      "ex": "Joining the weekend hobby club helped the transfer student overcome loneliness.",
+      "exZh": "參加週末同好社團幫助這位轉學生克服了孤獨感。",
+      "audioW": "sail-listening/audio/G2-L18/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "reconnect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "重新聯繫；再度連結",
+      "colloc": "reconnect with old friends（與老朋友重新聯繫）",
+      "ex": "A local retro toy fair helped former classmates reconnect after graduation.",
+      "exZh": "一場在地復古玩具展讓昔日同窗在畢業後重新聯繫上。",
+      "audioW": "sail-listening/audio/G2-L18/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "ridiculous",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "荒謬的；可笑的",
+      "colloc": "a ridiculous price（荒謬的價格）",
+      "ex": "Paying triple the retail value for a plastic launcher seems ridiculous.",
+      "exZh": "花三倍原價買一個塑膠發射器看起來實在太荒謬了。",
+      "audioW": "sail-listening/audio/G2-L18/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "bond",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "羈絆；緊密連結",
+      "colloc": "a lasting bond（長久的羈絆）",
+      "ex": "Friendly matches after school built a lasting bond between the brothers.",
+      "exZh": "放學後的友誼賽在兄弟倆之間建立了長久的羈絆。",
+      "audioW": "sail-listening/audio/G2-L18/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "membership",
+      "type": "word",
+      "pos": "n.",
+      "zh": "會員資格；會籍",
+      "colloc": "club membership（社團會員資格）",
+      "ex": "Free club membership encouraged middle schoolers to attend Saturday practice sessions.",
+      "exZh": "免費社團會員資格鼓勵國中生前來參加週六練習場次。",
+      "audioW": "sail-listening/audio/G2-L18/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "boom",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "榮景；急速興起",
+      "colloc": "a sudden sales boom（突然的銷售熱潮）",
+      "ex": "The sudden boom in battling tops left neighborhood toy shelves empty.",
+      "exZh": "戰鬥陀螺的突然熱潮讓社區玩具店的貨架銷售一空。",
+      "audioW": "sail-listening/audio/G2-L18/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "marketplace",
+      "type": "word",
+      "pos": "n.",
+      "zh": "市場；交易平台",
+      "colloc": "an online marketplace（線上交易平台）",
+      "ex": "Rare metal parts now appear daily on every major online marketplace.",
+      "exZh": "稀有的金屬零件如今每天都會出現在各大線上交易平台上。",
+      "audioW": "sail-listening/audio/G2-L18/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "scalper",
+      "type": "word",
+      "pos": "n.",
+      "zh": "黃牛；高價轉售商",
+      "colloc": "a greedy scalper（貪心的黃牛）",
+      "ex": "Parents complained that scalpers resold limited-edition sets at unfair prices.",
+      "exZh": "家長抱怨黃牛以不合理的高價轉售限量套組。",
+      "audioW": "sail-listening/audio/G2-L18/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "pathetic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可悲的；差勁的",
+      "colloc": "a pathetic excuse（差勁的藉口）",
+      "ex": "Blaming the stadium for every single loss sounded like a pathetic excuse.",
+      "exZh": "每次輸掉比賽都怪罪戰鬥盤聽起來真是個差勁的藉口。",
+      "audioW": "sail-listening/audio/G2-L18/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "counterfeit",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "仿冒的；偽造的；贗品",
+      "colloc": "counterfeit products（仿冒品）",
+      "ex": "Cheap counterfeit tops often break apart dangerously during high-speed impacts.",
+      "exZh": "廉價的仿冒陀螺在高速撞擊時常會危險地碎裂。",
+      "audioW": "sail-listening/audio/G2-L18/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "fine-tune",
+      "type": "word",
+      "pos": "v.",
+      "zh": "微調；精細調整",
+      "colloc": "fine-tune the balance（微調平衡）",
+      "ex": "Before the finals, Maya stayed late to fine-tune her launch technique.",
+      "exZh": "決賽前，瑪雅留到很晚以微調她的發射技巧。",
+      "audioW": "sail-listening/audio/G2-L18/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "bring to a halt",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "使……停擺；使……中止",
+      "colloc": "bring production to a halt（使生產停擺）",
+      "ex": "A broken gear inside the launcher brought the practice match to a halt.",
+      "exZh": "發射器裡斷裂的齒輪讓這場練習賽被迫中斷。",
+      "audioW": "sail-listening/audio/G2-L18/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "leave behind",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "把……拋諸腦後；留在過去",
+      "colloc": "leave old hobbies behind（把舊嗜好留在過去）",
+      "ex": "Growing up does not mean we have to leave playful curiosity behind.",
+      "exZh": "長大並不代表我們必須把愛玩的好奇心拋諸腦後。",
+      "audioW": "sail-listening/audio/G2-L18/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "show off",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "炫耀；展示",
+      "colloc": "show off a rare collection（展示稀有收藏）",
+      "ex": "Students gathered around the table to show off their customized tops.",
+      "exZh": "學生們圍在桌旁展示自己客製化的陀螺。",
+      "audioW": "sail-listening/audio/G2-L18/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "buy up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "搶購一空；全部買下",
+      "colloc": "buy up limited stock（將限量庫存搶購一空）",
+      "ex": "Greedy resellers tried to buy up every starter pack on release morning.",
+      "exZh": "貪心的轉售商試圖在發售當天早上把所有新手組搶購一空。",
+      "audioW": "sail-listening/audio/G2-L18/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "rise to the challenge",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "迎難而上；迎接挑戰",
+      "colloc": "rise to the challenge bravely（勇敢迎接挑戰）",
+      "ex": "Even after two early defeats, the newcomer rose to the challenge calmly.",
+      "exZh": "即使開局連輸兩場，這位新手仍冷靜地迎接挑戰。",
+      "audioW": "sail-listening/audio/G2-L18/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "stand the test of time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "經得起時間考驗",
+      "colloc": "toys that stand the test of time（經得起時間考驗的玩具）",
+      "ex": "Simple physics toys stand the test of time far better than passing fads.",
+      "exZh": "簡單的物理玩具比曇花一現的潮流更能經得起時間考驗。",
+      "audioW": "sail-listening/audio/G2-L18/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "place emphasis on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "重視……；將重點放在……",
+      "colloc": "place emphasis on fair play（重視公平競賽）",
+      "ex": "Our school club places emphasis on sportsmanship rather than expensive gear.",
+      "exZh": "我們學校社團重視運動家精神，而非昂貴的裝備。",
+      "audioW": "sail-listening/audio/G2-L18/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "spark interest in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "激起對……的興趣",
+      "colloc": "spark interest in physics（激起對物理的興趣）",
+      "ex": "Hands-on spinning experiments can spark interest in mechanics among teenagers.",
+      "exZh": "動手操作旋轉實驗能在青少年之間激起對力學的興趣。",
+      "audioW": "sail-listening/audio/G2-L18/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "make a comeback",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "捲土重來；東山再起",
+      "colloc": "make a huge comeback（強勢捲土重來）",
+      "ex": "Retro spinning tops have made a huge comeback among college students recently.",
+      "exZh": "復古陀螺最近在大學生之間強勢捲土重來。",
+      "audioW": "sail-listening/audio/G2-L18/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "flood the market",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "充斥市場；大量湧入市場",
+      "colloc": "flood the market with fakes（讓假貨充斥市場）",
+      "ex": "Unlicensed factories began to flood the market with fragile plastic copies.",
+      "exZh": "無照工廠開始讓脆弱的塑膠仿冒品充斥市場。",
+      "audioW": "sail-listening/audio/G2-L18/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "catch on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "流行起來；蔚為風潮",
+      "colloc": "catch on quickly（迅速流行起來）",
+      "ex": "Weekend rooftop top battles caught on quickly across the entire district.",
+      "exZh": "週末頂樓陀螺對戰迅速在整個地區流行起來。",
+      "audioW": "sail-listening/audio/G2-L18/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "keep in mind",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "牢記在心；記住",
+      "colloc": "keep safety in mind（將安全牢記在心）",
+      "ex": "Always keep safety in mind when testing heavy metal blades indoors.",
+      "exZh": "在室內測試厚重金屬軸刃時，務必將安全牢記在心。",
+      "audioW": "sail-listening/audio/G2-L18/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take pride in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "以……為傲",
+      "colloc": "take pride in craftsmanship（以工藝為傲）",
+      "ex": "Local woodworkers still take pride in carving balanced tops by hand.",
+      "exZh": "當地木工師傅至今仍以手工雕刻平衡陀螺為傲。",
+      "audioW": "sail-listening/audio/G2-L18/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "on the rise",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "正在上升；日益增加",
+      "colloc": "prices on the rise（價格日益上漲）",
+      "ex": "Interest in hands-on analog games is clearly on the rise this year.",
+      "exZh": "今年大家對動手玩實體遊戲的興趣明顯日益增加。",
+      "audioW": "sail-listening/audio/G2-L18/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "go viral",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在網路上爆紅；迅速瘋傳",
+      "colloc": "go viral overnight（一夜之間爆紅）",
+      "ex": "His thirty-second trick-shot video went viral on social media overnight.",
+      "exZh": "他那支三十秒的花式發射影片一夜之間在社群媒體上爆紅。",
+      "audioW": "sail-listening/audio/G2-L18/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L18/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Traditional wooden tops were once a beloved pastime long before metal battling versions entered the mainstream marketplace.",
+      "zh": "早在金屬戰鬥版本進入主流市場之前，傳統木陀螺曾是深受喜愛的消遣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c01.mp3",
+      "tokens": [
+        "Traditional wooden tops were once a ",
+        {
+          "blank": "beloved"
+        },
+        " ",
+        {
+          "blank": "pastime"
+        },
+        " long before ",
+        {
+          "blank": "metal"
+        },
+        " battling versions entered the ",
+        {
+          "blank": "mainstream"
+        },
+        " ",
+        {
+          "blank": "marketplace"
+        },
+        "."
+      ],
+      "choices": [
+        "mental",
+        "market",
+        "belief",
+        "passing",
+        "mainstream",
+        "metal",
+        "beloved",
+        "marketplace",
+        "pastime"
+      ],
+      "phraseNote": "beloved pastime（深受喜愛的消遣）；enter the mainstream（進入主流）。",
+      "tip": "注意 beloved 尾音 /ɪd/ 獨立成音節，mainstream 的重音在第一音節。"
+    },
+    {
+      "id": "c02",
+      "text": "To defeat a heavier predecessor, engineers placed strong emphasis on customizable parts and smooth motion.",
+      "zh": "為了擊敗較重的前一代產品，工程師高度重視可客製化零件與流暢運動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c02.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "defeat"
+        },
+        " a heavier ",
+        {
+          "blank": "predecessor"
+        },
+        ", engineers placed strong ",
+        {
+          "blank": "emphasis"
+        },
+        " on ",
+        {
+          "blank": "customizable"
+        },
+        " parts and smooth ",
+        {
+          "blank": "motion"
+        },
+        "."
+      ],
+      "choices": [
+        "predecessor",
+        "defeat",
+        "defect",
+        "emphasis",
+        "empathy",
+        "motion",
+        "customizable",
+        "professor",
+        "emotion"
+      ],
+      "phraseNote": "place emphasis on（重視……）是高二極高頻搭配，customizable 來自 customize。",
+      "tip": "defeat 與 defect、motion 與 emotion 聽起來很像，要靠前後文與母音長短分辨。"
+    },
+    {
+      "id": "c03",
+      "text": "An uneven floor can unexpectedly bring a high-speed spin to a sudden halt.",
+      "zh": "不平坦的地面可能會出乎意料地讓高速旋轉突然停擺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c03.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "uneven"
+        },
+        " floor can ",
+        {
+          "blank": "unexpectedly"
+        },
+        " ",
+        {
+          "blank": "bring"
+        },
+        " a high-speed ",
+        {
+          "blank": "spin"
+        },
+        " to a sudden ",
+        {
+          "blank": "halt"
+        },
+        "."
+      ],
+      "choices": [
+        "unexpectedly",
+        "bring",
+        "uneven",
+        "spin",
+        "unwillingly",
+        "split",
+        "even",
+        "halt",
+        "half"
+      ],
+      "phraseNote": "bring ... to a halt（使……停擺、中止）是本課核心動詞片語。",
+      "tip": "uneven 開頭的 un- 輕讀易漏聽，halt 尾音 /t/ 在句尾較輕要留意。"
+    },
+    {
+      "id": "c04",
+      "text": "After a science influencer filmed battles in slow motion, her clip went viral and sparked a revival.",
+      "zh": "一位科普網紅以慢動作拍攝對戰後，她的影片爆紅並帶起一股復興熱潮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c04.mp3",
+      "tokens": [
+        "After a science ",
+        {
+          "blank": "influencer"
+        },
+        " filmed battles in slow ",
+        {
+          "blank": "motion"
+        },
+        ", her clip ",
+        {
+          "blank": "went"
+        },
+        " ",
+        {
+          "blank": "viral"
+        },
+        " and sparked a ",
+        {
+          "blank": "revival"
+        },
+        "."
+      ],
+      "choices": [
+        "influencer",
+        "went",
+        "viral",
+        "sent",
+        "motion",
+        "arrival",
+        "vital",
+        "influence",
+        "revival"
+      ],
+      "phraseNote": "go viral（爆紅）；spark a revival（帶起復興熱潮）。",
+      "tip": "went viral 連讀時 t 音常被吞掉，revival（復興）別和 arrival（到達）混淆。"
+    },
+    {
+      "id": "c05",
+      "text": "Pure nostalgia helped reignite a strong attachment among adults who had left old toys behind.",
+      "zh": "單純的懷舊之情在早已將舊玩具拋諸腦後的成人之間，重新點燃了深厚依戀。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c05.mp3",
+      "tokens": [
+        "Pure ",
+        {
+          "blank": "nostalgia"
+        },
+        " helped ",
+        {
+          "blank": "reignite"
+        },
+        " a strong ",
+        {
+          "blank": "attachment"
+        },
+        " among adults who had ",
+        {
+          "blank": "left"
+        },
+        " old toys ",
+        {
+          "blank": "behind"
+        },
+        "."
+      ],
+      "choices": [
+        "attention",
+        "attachment",
+        "nostalgia",
+        "reignite",
+        "beside",
+        "lift",
+        "behind",
+        "left",
+        "reunite"
+      ],
+      "phraseNote": "leave ... behind（將……留在過去、拋諸腦後）；emotional attachment（情感依戀）。",
+      "tip": "reignite 重音在 -nite，attachment 結尾 -ment 輕讀，別聽成 attention。"
+    },
+    {
+      "id": "c06",
+      "text": "During a gloomy winter break, dedicated players escaped boredom and loneliness by forming a bond.",
+      "zh": "在陰鬱的寒假期間，全心投入的玩家藉由建立羈絆來擺脫無聊與孤獨。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c06.mp3",
+      "tokens": [
+        "During a ",
+        {
+          "blank": "gloomy"
+        },
+        " winter break, ",
+        {
+          "blank": "dedicated"
+        },
+        " players escaped ",
+        {
+          "blank": "boredom"
+        },
+        " and ",
+        {
+          "blank": "loneliness"
+        },
+        " by forming a ",
+        {
+          "blank": "bond"
+        },
+        "."
+      ],
+      "choices": [
+        "glowing",
+        "loneliness",
+        "border",
+        "gloomy",
+        "delicate",
+        "pond",
+        "boredom",
+        "bond",
+        "dedicated"
+      ],
+      "phraseNote": "escape boredom and loneliness（擺脫無聊與孤獨）；form a bond（建立羈絆）。",
+      "tip": "gloomy 與 glowing、dedicated 與 delicate 音形接近，留意字中子音差異。"
+    },
+    {
+      "id": "c07",
+      "text": "Free club membership allowed every newcomer to reconnect with friends and show off new launches.",
+      "zh": "免費社團會籍讓每位新手都能與朋友重新聯繫，並展示全新的發射技巧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c07.mp3",
+      "tokens": [
+        "Free club ",
+        {
+          "blank": "membership"
+        },
+        " allowed every ",
+        {
+          "blank": "newcomer"
+        },
+        " to ",
+        {
+          "blank": "reconnect"
+        },
+        " with friends and ",
+        {
+          "blank": "show"
+        },
+        " ",
+        {
+          "blank": "off"
+        },
+        " new launches."
+      ],
+      "choices": [
+        "off",
+        "show",
+        "recommend",
+        "newborn",
+        "membership",
+        "newcomer",
+        "member",
+        "reconnect",
+        "slow"
+      ],
+      "phraseNote": "show off（展示、炫耀）；reconnect with（與……重新聯繫）。",
+      "tip": "show off 連讀時中間會帶出輕微 /w/ 過渡音，聽起來像 /ʃoʊwɔf/。"
+    },
+    {
+      "id": "c08",
+      "text": "Because the sudden boom drove demand up, scalpers tried to buy up every ridiculous collector box.",
+      "zh": "由於這波突然的熱潮推升需求，黃牛試圖將每一盒天價收藏箱搶購一空。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c08.mp3",
+      "tokens": [
+        "Because the sudden ",
+        {
+          "blank": "boom"
+        },
+        " drove demand up, ",
+        {
+          "blank": "scalpers"
+        },
+        " tried to ",
+        {
+          "blank": "buy"
+        },
+        " ",
+        {
+          "blank": "up"
+        },
+        " every ",
+        {
+          "blank": "ridiculous"
+        },
+        " collector box."
+      ],
+      "choices": [
+        "by",
+        "up",
+        "sculptors",
+        "ridiculous",
+        "buy",
+        "scalpers",
+        "broom",
+        "religious",
+        "boom"
+      ],
+      "phraseNote": "buy up（搶購一空、全部收購）；scalper（黃牛）。",
+      "tip": "buy up 連讀接近 /baɪjʌp/，scalpers（黃牛）別聽成 sculptors（雕塑家）。"
+    },
+    {
+      "id": "c09",
+      "text": "When counterfeit sets began to flood the marketplace, parents demanded stricter rules to protect kids.",
+      "zh": "當仿冒套組開始充斥市場時，家長要求更嚴格的規範來保護孩子。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c09.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "counterfeit"
+        },
+        " sets began to ",
+        {
+          "blank": "flood"
+        },
+        " the ",
+        {
+          "blank": "marketplace"
+        },
+        ", parents demanded stricter ",
+        {
+          "blank": "rules"
+        },
+        " to ",
+        {
+          "blank": "protect"
+        },
+        " kids."
+      ],
+      "choices": [
+        "counterfeit",
+        "rolls",
+        "rules",
+        "counter",
+        "blood",
+        "marketplace",
+        "project",
+        "flood",
+        "protect"
+      ],
+      "phraseNote": "flood the market/marketplace（充斥市場）；counterfeit（仿冒的）。",
+      "tip": "counterfeit 尾音 -feit 讀成 /fɪt/ 而非 /feɪt/，flood 母音為 /ʌ/。"
+    },
+    {
+      "id": "c10",
+      "text": "Instead of making pathetic excuses, Maya rose to the challenge and fine-tuned her launch angle.",
+      "zh": "瑪雅沒有找差勁的藉口，而是迎難而上並微調了她的發射角度。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c10.mp3",
+      "tokens": [
+        "Instead of making ",
+        {
+          "blank": "pathetic"
+        },
+        " excuses, Maya ",
+        {
+          "blank": "rose"
+        },
+        " to the ",
+        {
+          "blank": "challenge"
+        },
+        " and ",
+        {
+          "blank": "fine-tuned"
+        },
+        " her ",
+        {
+          "blank": "launch"
+        },
+        " angle."
+      ],
+      "choices": [
+        "change",
+        "fine-tuned",
+        "challenge",
+        "launch",
+        "athletic",
+        "raised",
+        "lunch",
+        "pathetic",
+        "rose"
+      ],
+      "phraseNote": "rise to the challenge（迎難而上）；fine-tune（微調）。",
+      "tip": "launch /lɔnʧ/（發射）與 lunch /lʌnʧ/（午餐）母音不同，pathetic 別聽成 athletic。"
+    },
+    {
+      "id": "c11",
+      "text": "Simple toys that spark interest in real physics often stand the test of time.",
+      "zh": "能激起對真實物理興趣的簡單玩具，往往能經得起時間考驗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c11.mp3",
+      "tokens": [
+        "Simple toys that ",
+        {
+          "blank": "spark"
+        },
+        " ",
+        {
+          "blank": "interest"
+        },
+        " in real physics often ",
+        {
+          "blank": "stand"
+        },
+        " the ",
+        {
+          "blank": "test"
+        },
+        " of ",
+        {
+          "blank": "time"
+        },
+        "."
+      ],
+      "choices": [
+        "interest",
+        "stand",
+        "test",
+        "spark",
+        "time",
+        "stayed",
+        "rest",
+        "park",
+        "tone"
+      ],
+      "phraseNote": "spark interest in（激起對……的興趣）；stand the test of time（經得起時間考驗）。",
+      "tip": "stand the test of time 語速快時 of 弱讀成 /ə/，建議整組當固定語塊記憶。"
+    },
+    {
+      "id": "c12",
+      "text": "Although evolution changed the materials, local craftsmen still take pride in carving balanced tops.",
+      "zh": "雖然演變改變了材質，當地工匠至今仍以雕刻平衡陀螺為傲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c12.mp3",
+      "tokens": [
+        "Although ",
+        {
+          "blank": "evolution"
+        },
+        " changed the ",
+        {
+          "blank": "materials"
+        },
+        ", local craftsmen still ",
+        {
+          "blank": "take"
+        },
+        " ",
+        {
+          "blank": "pride"
+        },
+        " in carving ",
+        {
+          "blank": "balanced"
+        },
+        " tops."
+      ],
+      "choices": [
+        "balanced",
+        "evolution",
+        "materials",
+        "talk",
+        "take",
+        "pride",
+        "bright",
+        "revolution",
+        "banned"
+      ],
+      "phraseNote": "take pride in（以……為傲）；evolution（演變）與 revolution（革命）常作誘答。",
+      "tip": "take pride in 連讀時 pride 的 /d/ 會接到 in 上，聽起來像 /praɪdɪn/。"
+    },
+    {
+      "id": "c13",
+      "text": "Weekend matches caught on quickly once teens realized they could trade parts and repair worn tips.",
+      "zh": "一旦青少年發現可以交換零件並修理磨損的底盤，週末對戰便迅速流行起來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c13.mp3",
+      "tokens": [
+        "Weekend matches ",
+        {
+          "blank": "caught"
+        },
+        " ",
+        {
+          "blank": "on"
+        },
+        " quickly once teens realized they could ",
+        {
+          "blank": "trade"
+        },
+        " parts and ",
+        {
+          "blank": "repair"
+        },
+        " worn ",
+        {
+          "blank": "tips"
+        },
+        "."
+      ],
+      "choices": [
+        "trade",
+        "caught",
+        "repair",
+        "tips",
+        "tapes",
+        "cut",
+        "on",
+        "train",
+        "repeat"
+      ],
+      "phraseNote": "catch on（流行起來）；trade parts（交換零件）。",
+      "tip": "caught on 連讀時 t 變閃音 /kɔɾɑn/，注意 repair（修理）與 repeat（重複）的尾音。"
+    },
+    {
+      "id": "c14",
+      "text": "Please keep safety in mind because high speed collisions can send sharp metal pieces flying.",
+      "zh": "請將安全牢記在心，因為高速碰撞可能會讓鋒利的金屬碎片飛出去。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c14.mp3",
+      "tokens": [
+        "Please ",
+        {
+          "blank": "keep"
+        },
+        " safety in ",
+        {
+          "blank": "mind"
+        },
+        " because high ",
+        {
+          "blank": "speed"
+        },
+        " collisions can send sharp ",
+        {
+          "blank": "metal"
+        },
+        " pieces ",
+        {
+          "blank": "flying"
+        },
+        "."
+      ],
+      "choices": [
+        "flying",
+        "speech",
+        "keep",
+        "speed",
+        "mind",
+        "frying",
+        "medal",
+        "mean",
+        "metal"
+      ],
+      "phraseNote": "keep ... in mind（將……牢記在心）；high speed collisions（高速碰撞）。",
+      "tip": "metal（金屬）與 medal（獎牌）在美式英語幾乎同音，必須依上下文判斷。"
+    },
+    {
+      "id": "c15",
+      "text": "Classic analog games are making a comeback as families seek screen-free pastimes that prove rewarding.",
+      "zh": "隨著家庭尋找既能遠離螢幕又證明有收穫的消遣，經典實體遊戲正強勢捲土重來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c15.mp3",
+      "tokens": [
+        "Classic analog games are ",
+        {
+          "blank": "making"
+        },
+        " a ",
+        {
+          "blank": "comeback"
+        },
+        " as families seek screen-free ",
+        {
+          "blank": "pastimes"
+        },
+        " that ",
+        {
+          "blank": "prove"
+        },
+        " ",
+        {
+          "blank": "rewarding"
+        },
+        "."
+      ],
+      "choices": [
+        "recording",
+        "taking",
+        "improve",
+        "prove",
+        "feedback",
+        "comeback",
+        "rewarding",
+        "pastimes",
+        "making"
+      ],
+      "phraseNote": "make a comeback（捲土重來）；screen-free pastimes（無螢幕消遣）。",
+      "tip": "comeback 重音在第一音節，prove（證明）與 improve（改善）要注意開頭音節。"
+    },
+    {
+      "id": "c16",
+      "text": "Because demand is on the rise, honest shops limit purchases to keep scalpers under pressure.",
+      "zh": "因為需求日益增加，誠實的店家限制購買數量以讓黃牛承受壓力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c16.mp3",
+      "tokens": [
+        "Because demand is ",
+        {
+          "blank": "on"
+        },
+        " the ",
+        {
+          "blank": "rise"
+        },
+        ", honest shops limit ",
+        {
+          "blank": "purchases"
+        },
+        " to keep ",
+        {
+          "blank": "scalpers"
+        },
+        " under ",
+        {
+          "blank": "pressure"
+        },
+        "."
+      ],
+      "choices": [
+        "raise",
+        "rise",
+        "scalpers",
+        "on",
+        "pleasure",
+        "in",
+        "purposes",
+        "purchases",
+        "pressure"
+      ],
+      "phraseNote": "on the rise（正在上升、日益增加）；under pressure（承受壓力）。",
+      "tip": "rise（上升）與 raise（舉起、調高）母音不同，pressure 與 pleasure 也要分清。"
+    },
+    {
+      "id": "c17",
+      "text": "A patient coach teaches newcomers how slight weight shifts affect spin stability and stamina.",
+      "zh": "有耐心的教練會教導新手，微小的配重變化如何影響旋轉穩定度與持久力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c17.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "patient"
+        },
+        " coach teaches ",
+        {
+          "blank": "newcomers"
+        },
+        " how slight weight shifts ",
+        {
+          "blank": "affect"
+        },
+        " ",
+        {
+          "blank": "spin"
+        },
+        " stability and ",
+        {
+          "blank": "stamina"
+        },
+        "."
+      ],
+      "choices": [
+        "effect",
+        "newcomers",
+        "parent",
+        "spin",
+        "patient",
+        "affect",
+        "stamina",
+        "skin",
+        "camera"
+      ],
+      "phraseNote": "patient（有耐心的；病人）；affect（動詞，影響）與 effect（名詞，效果）。",
+      "tip": "affect 在口語中開頭母音輕讀成 /ə/，要靠助動詞與句法判斷是動詞還是名詞。"
+    },
+    {
+      "id": "c18",
+      "text": "We witnessed a minority of collectors paying ridiculous sums rather than waiting for official restocks.",
+      "zh": "我們目睹少數收藏家寧願支付荒謬的高價，也不願等待官方補貨。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c18.mp3",
+      "tokens": [
+        "We ",
+        {
+          "blank": "witnessed"
+        },
+        " a ",
+        {
+          "blank": "minority"
+        },
+        " of collectors paying ",
+        {
+          "blank": "ridiculous"
+        },
+        " sums rather than ",
+        {
+          "blank": "waiting"
+        },
+        " for official ",
+        {
+          "blank": "restocks"
+        },
+        "."
+      ],
+      "choices": [
+        "waiting",
+        "whispered",
+        "witnessed",
+        "returns",
+        "minority",
+        "willing",
+        "restocks",
+        "majority",
+        "ridiculous"
+      ],
+      "phraseNote": "rather than（而不是）；a minority of（少數的……）。",
+      "tip": "minority（少數）與 majority（多數）是聽力高頻反義誘答，重音都在第二音節。"
+    },
+    {
+      "id": "c19",
+      "text": "The secret to defeating taller opponents lies in lowering center gravity and maintaining steady speed.",
+      "zh": "擊敗較高對手的秘訣在於降低重心並維持穩定的速度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/c19.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "secret"
+        },
+        " to ",
+        {
+          "blank": "defeating"
+        },
+        " taller opponents lies in lowering ",
+        {
+          "blank": "center"
+        },
+        " gravity and ",
+        {
+          "blank": "maintaining"
+        },
+        " steady ",
+        {
+          "blank": "speed"
+        },
+        "."
+      ],
+      "choices": [
+        "repeating",
+        "secret",
+        "defeating",
+        "sacred",
+        "speech",
+        "speed",
+        "center",
+        "maintaining",
+        "century"
+      ],
+      "phraseNote": "the secret to + V-ing（做……的秘訣）；center gravity（重心）。",
+      "tip": "secret /ˈsikrɪt/ 與 sacred /ˈseɪkrɪd/ 第一音節母音不同，仔細辨別 /i/ 與 /eɪ/。"
+    },
+    {
+      "id": "c20",
+      "text": "Our club places emphasis on friendly memories rather than showing off expensive limited gear.",
+      "zh": "我們社團重視友善的回憶，而不是炫耀昂貴的限量裝備。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/c20.mp3",
+      "tokens": [
+        "Our club ",
+        {
+          "blank": "places"
+        },
+        " ",
+        {
+          "blank": "emphasis"
+        },
+        " on friendly ",
+        {
+          "blank": "memories"
+        },
+        " rather than ",
+        {
+          "blank": "showing"
+        },
+        " ",
+        {
+          "blank": "off"
+        },
+        " expensive limited gear."
+      ],
+      "choices": [
+        "places",
+        "off",
+        "members",
+        "emphasis",
+        "out",
+        "slowing",
+        "pleases",
+        "showing",
+        "memories"
+      ],
+      "phraseNote": "place emphasis on（重視……）；rather than（而不是）。",
+      "tip": "places emphasis 兩個 s 音相接要聽出複數與名詞搭配，show off 注意介系詞 off。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "evolution",
+      "sentence": "Modern battling tops may look worlds apart from carved wooden ones, yet both rely on the exact same laws of balance and spin.",
+      "sentenceZh": "現代戰鬥陀螺外觀或許和木雕陀螺天差地遠，但兩者仰賴的其實是完全相同的平衡與旋轉物理法則。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m01.mp3",
+      "prompt": "關於傳統木陀螺與現代戰鬥陀螺，說話者的主要看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "現代戰鬥陀螺在構造上已完全取代了傳統物理原理"
+        },
+        {
+          "key": "B",
+          "text": "傳統木陀螺因為外型簡陋，在平衡表現上遠不如現代產品"
+        },
+        {
+          "key": "C",
+          "text": "兩者雖然外觀差異甚大，但背後運用的核心物理原理一致"
+        },
+        {
+          "key": "D",
+          "text": "只有學習過進階物理的人才能真正體會戰鬥陀螺的樂趣"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "may look worlds apart ..., yet both rely on the exact same laws 用讓步轉折強調「外表雖變、原理不變」。",
+      "phraseNote": "worlds apart（天差地遠）；rely on（仰賴）。",
+      "tip": "聽到 may ... yet ... 結構時，重點幾乎都在 yet 後面的核心論點。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "customizable",
+      "sentence": "Spending a fortune on rare metal parts won't guarantee victory if you never practice your launch timing and wrist angle.",
+      "sentenceZh": "如果你從不練習發射時機與手腕角度，就算花大錢買稀有金屬零件也無法保證獲勝。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m02.mp3",
+      "prompt": "說話者對購買高價客製化零件抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "務實，認為操作技巧的練習比單純砸錢買裝備更關鍵"
+        },
+        {
+          "key": "B",
+          "text": "贊成，認為只要集齊金屬零件就能在比賽中穩操勝券"
+        },
+        {
+          "key": "C",
+          "text": "悲觀，認為不論怎麼練習都贏不了擁有稀有零件的對手"
+        },
+        {
+          "key": "D",
+          "text": "冷漠，認為陀螺比賽全憑運氣，裝備和技巧都不重要"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "won't guarantee victory if you never practice 明確反駁「裝備決定一切」的迷思，強調練習的重要性。",
+      "phraseNote": "spend a fortune on（在……上花大錢）；guarantee victory（保證獲勝）。",
+      "tip": "注意否定條件句 won't ... if you never ...，它點出說話者真正重視的條件。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "revival",
+      "sentence": "Honestly, I thought battling tops had faded away years ago, so seeing teenagers pack our community center for a tournament blew me away.",
+      "sentenceZh": "老實說，我原本以為戰鬥陀螺多年前就退流行了，所以看到青少年擠滿社區中心參加比賽真的讓我大吃一驚。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m03.mp3",
+      "prompt": "說話者看到社區中心擠滿參賽青少年時，內心有什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不滿，認為比賽佔用了社區居民原本的活動空間"
+        },
+        {
+          "key": "B",
+          "text": "擔憂，認為青少年過度沉迷懷舊玩具會影響課業"
+        },
+        {
+          "key": "C",
+          "text": "懷疑，認為這場比賽只是廠商刻意炒作的短暫現象"
+        },
+        {
+          "key": "D",
+          "text": "驚喜，完全沒料到這款以為早已退燒的玩具能再度風行"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "thought ... had faded away, so seeing ... blew me away 表達出乎意料的驚訝與讚嘆。",
+      "phraseNote": "fade away（逐漸消逝）；blow someone away（讓某人大吃一驚）。",
+      "tip": "blew me away 是口語高頻慣用語，表示「令人震撼、驚豔」，不是負面情緒。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "scalper",
+      "sentence": "It's frustrating when scalpers buy up every limited starter pack in minutes, leaving ordinary kids staring at empty store shelves.",
+      "sentenceZh": "看到黃牛在幾分鐘內就把限量新手組搶購一空，讓一般孩子只能盯著空蕩蕩的貨架，實在令人沮喪。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m04.mp3",
+      "prompt": "說話者對黃牛搶購限量陀螺的行為表達了什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "理解，認為熱門商品本來就該由出價最高者取得"
+        },
+        {
+          "key": "B",
+          "text": "反感，認為這種囤貨行為剝奪了一般孩子正常購買的機會"
+        },
+        {
+          "key": "C",
+          "text": "佩服，認為黃牛比一般家長更懂得掌握市場發售時機"
+        },
+        {
+          "key": "D",
+          "text": "寬容，認為只要商店多進貨就能徹底消除轉售現象"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "It's frustrating when ... leaving ordinary kids staring at empty shelves 強烈批判黃牛造成的不公。",
+      "phraseNote": "buy up（搶購一空）；stare at empty shelves（盯著空貨架）。",
+      "tip": "句首的情緒形容詞 frustrating 直接定調了說話者的負面立場。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "counterfeit",
+      "sentence": "Sure, counterfeit blades cost half as much online, but once a cheap ring cracks mid-spin, the safety risk just isn't worth the savings.",
+      "sentenceZh": "沒錯，網路上的仿冒軸刃只要一半價錢，但一旦廉價金屬環在高速旋轉中裂開，省下那點錢根本不值得冒安全風險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m05.mp3",
+      "prompt": "說話者為什麼不建議購買廉價的仿冒陀螺？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為材質低劣容易在旋轉時破裂，潛藏嚴重安全疑慮"
+        },
+        {
+          "key": "B",
+          "text": "因為網路購物流程繁瑣，而且運送時間通常過長"
+        },
+        {
+          "key": "C",
+          "text": "因為仿冒品的外觀設計不夠美觀，無法在比賽中亮相"
+        },
+        {
+          "key": "D",
+          "text": "因為正版與仿冒品的價格差距其實微乎其微"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Sure, ... but ... isn't worth the savings 先承認價格便宜，再用 but 轉折點出安全風險遠大於省下的錢。",
+      "phraseNote": "cost half as much（價格只有一半）；not worth the savings（不值得省這筆錢）。",
+      "tip": "聽到 Sure, ... but ... 時，說話者真正的結論在 but 後面。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "nostalgia",
+      "sentence": "When my dad picked up my launcher and showed me a wrist flick from his childhood, the generation gap between us vanished instantly.",
+      "sentenceZh": "當我爸爸拿起我的發射器，示範他童年時的手腕甩動技巧，我們之間的代溝瞬間就消失了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m06.mp3",
+      "prompt": "這句話最能說明傳統與現代陀螺之間的哪一種價值？",
+      "options": [
+        {
+          "key": "A",
+          "text": "長輩在操作現代發射器時通常需要年輕人從旁指導"
+        },
+        {
+          "key": "B",
+          "text": "舊時代的手腕技巧在現代競技規則中已經派不上用場"
+        },
+        {
+          "key": "C",
+          "text": "共同的玩具體驗能拉近親子距離並消弭世代隔閡"
+        },
+        {
+          "key": "D",
+          "text": "只有透過正式比賽才能讓父子之間建立共同話題"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "the generation gap between us vanished instantly 直接點出跨世代玩具促進親子交流的價值。",
+      "phraseNote": "generation gap（代溝）；vanish instantly（瞬間消失）。",
+      "tip": "注意動詞 vanish（消失），這是說話者正面肯定玩具連結跨世代關係的關鍵字。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "loneliness",
+      "sentence": "What kept me coming back to the hobby club wasn't winning trophies—it was finally having a weekend space where nobody felt left out.",
+      "sentenceZh": "讓我一直回到這個同好社團的原因不是贏得獎盃，而是終於有一個週末空間，在那裡沒有人會覺得被冷落。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m07.mp3",
+      "prompt": "根據這句話，說話者持續參加社團最主要的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "希望透過每週密集練習拿到全國錦標賽的冠軍獎盃"
+        },
+        {
+          "key": "B",
+          "text": "珍惜社團帶來的歸屬感與包容氛圍，而非單純追求勝負"
+        },
+        {
+          "key": "C",
+          "text": "因為週末沒有其他課外活動可以打發時間"
+        },
+        {
+          "key": "D",
+          "text": "想要向其他社員展示自己收藏的稀有零件"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "wasn't A—it was B 句型明確排除「獎盃」，強調「不被冷落的歸屬感」。",
+      "phraseNote": "keep someone coming back（讓某人一再回來）；feel left out（覺得被冷落）。",
+      "tip": "留意破折號前後的對比 wasn't winning trophies—it was ...，重點在後面。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "influencer",
+      "sentence": "While viral clips brought millions of curious viewers to the sport, a few influencers exaggerate tricks that barely work in real matches.",
+      "sentenceZh": "雖然爆紅影片為這項運動帶來數百萬好奇觀眾，但少數網紅誇大了在真實比賽中幾乎行不通的花招。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m08.mp3",
+      "prompt": "說話者對網路意見領袖推廣陀螺影片的評價為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "全面否定，認為網路影片扭曲了這項運動的原始精神"
+        },
+        {
+          "key": "B",
+          "text": "完全讚賞，認為網紅示範的技巧都是比賽致勝關鍵"
+        },
+        {
+          "key": "C",
+          "text": "毫不在意，認為觀眾本來就不會把網路影片當真"
+        },
+        {
+          "key": "D",
+          "text": "褒貶兼具，肯定其推廣效益但也批評部分內容過於誇大"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "While A, B 句型呈現平衡觀點：一方面肯定引流，另一方面指出部分誇大失真。",
+      "phraseNote": "exaggerate tricks（誇大花招）；barely work（幾乎行不通）。",
+      "tip": "聽到句首 While 表示「雖然」，通常代表說話者同時看到正反兩面。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "uneven",
+      "sentence": "Before you blame your launcher for that early defeat, check whether the arena table is sitting on an uneven tile.",
+      "sentenceZh": "在你把那場早早落敗的比賽怪罪到發射器頭上之前，先檢查戰鬥盤桌子是不是放在不平整的地磚上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m09.mp3",
+      "prompt": "說話者這句話的言下之意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "發射器品質不良是造成這次輸球的唯一原因"
+        },
+        {
+          "key": "B",
+          "text": "先別急著怪裝備，場地不平很可能是導致落敗的真正因素"
+        },
+        {
+          "key": "C",
+          "text": "這場比賽應該立刻重賽，因為裁判沒有檢查桌面"
+        },
+        {
+          "key": "D",
+          "text": "新手在熟悉場地之前不應該使用高階發射器"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Before you blame A, check whether B 暗示對方可能誤判了失敗原因，應先排查環境因素。",
+      "phraseNote": "blame A for B（因 B 而怪罪 A）；uneven tile（不平整的地磚）。",
+      "tip": "Before you blame ... 是常見的委婉提醒，暗示「問題可能不在那裡」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "fine-tune",
+      "sentence": "Anyone can pull a ripcord hard, yet only players who patiently fine-tune their grip and angle stay competitive past the first round.",
+      "sentenceZh": "每個人都能用力拉發射條，但只有耐心微調握法與角度的玩家才能在第一輪過後仍具競爭力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m10.mp3",
+      "prompt": "說話者認為在比賽中走得更遠的關鍵是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要發射力道夠大，就能在第一輪迅速擊倒所有對手"
+        },
+        {
+          "key": "B",
+          "text": "賽前抽籤的運氣遠比個人操作細節更能決定名次"
+        },
+        {
+          "key": "C",
+          "text": "第一輪通常最難打，熬過去之後就不需要再做調整"
+        },
+        {
+          "key": "D",
+          "text": "比起單純蠻力，耐心微調握法與發射角度才是致勝關鍵"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Anyone can A, yet only players who B 對比「蠻力」與「細緻微調」，凸顯技術細節的價值。",
+      "phraseNote": "fine-tune（微調）；stay competitive（保持競爭力）。",
+      "tip": "聽到 only players who ... 時，這通常是題目詢問「關鍵因素」的直接答案。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "spark",
+      "sentence": "Our physics teacher never expected a hallway top battle to spark more thoughtful questions about friction than an entire textbook chapter.",
+      "sentenceZh": "我們的物理老師從沒料到，一場走廊上的陀螺對戰竟比整章課本還更能激發關於摩擦力的深入提問。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m11.mp3",
+      "prompt": "說話者想藉這件事說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "貼近生活的動手體驗有時比純粹閱讀課本更能激發學習熱情"
+        },
+        {
+          "key": "B",
+          "text": "物理老師打算取消課本教學，改以陀螺比賽取代考試"
+        },
+        {
+          "key": "C",
+          "text": "學生在走廊玩陀螺已經嚴重干擾到正常的物理課進度"
+        },
+        {
+          "key": "D",
+          "text": "課本中關於摩擦力的章節內容太過簡單，無法引起興趣"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "never expected A to spark more thoughtful questions than B 肯定生活實作對科學學習的啟發力。",
+      "phraseNote": "spark thoughtful questions（激發深入提問）；friction（摩擦力）。",
+      "tip": "注意比較級 more ... than an entire textbook chapter，這是讚美實作學習效果的線索。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "ridiculous",
+      "sentence": "Paying four times the retail price for a shiny box you're too afraid to even open strikes me as a bit ridiculous.",
+      "sentenceZh": "花四倍原價買一個連拆封都捨不得的亮面盒子，在我看來實在有點荒謬。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m12.mp3",
+      "prompt": "說話者對高價囤積不拆封玩具的做法有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這是非常聰明的長期投資方式"
+        },
+        {
+          "key": "B",
+          "text": "認為玩具本來就該保持全新未拆封才最有價值"
+        },
+        {
+          "key": "C",
+          "text": "認為花大錢卻不敢拿出來玩本末倒置、相當可笑"
+        },
+        {
+          "key": "D",
+          "text": "認為廠商應該全面取消亮面包裝以降低售價"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "strikes me as a bit ridiculous 委婉而明確地批評「只花大錢收藏卻不玩」的心態。",
+      "phraseNote": "strike someone as ...（給某人……的印象）；retail price（零售價）。",
+      "tip": "strike me as + adj. 是高二聽力常見的主觀評價表達，相當於「在我看來……」。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "bring to a halt",
+      "sentence": "A single cracked gear didn't just bring our practice match to a halt—it reminded everyone why regular inspection matters.",
+      "sentenceZh": "一顆裂掉的齒輪不只讓我們的練習賽被迫中斷，更提醒了大家定期檢查裝備有多重要。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m13.mp3",
+      "prompt": "關於那次練習賽中斷的插曲，說話者抱持什麼想法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得整場練習完全浪費時間，應該提早解散"
+        },
+        {
+          "key": "B",
+          "text": "認為齒輪損壞純屬偶發意外，事前根本無法預防"
+        },
+        {
+          "key": "C",
+          "text": "打算立刻全面更換社團裡所有新買的練習器材"
+        },
+        {
+          "key": "D",
+          "text": "把它當成一次寶貴提醒，凸顯賽前定期檢修的必要性"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "didn't just A—it reminded everyone why B 將意外轉化為正面教訓，強調定期檢查。",
+      "phraseNote": "bring ... to a halt（使……停擺）；regular inspection（定期檢查）。",
+      "tip": "didn't just ... 後面常接更深一層的意義或教訓，是推測立場的關鍵處。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "newcomer",
+      "sentence": "If experienced members laugh at newcomers for launching crookedly, our club won't survive another semester.",
+      "sentenceZh": "如果資深社員因為新手發射歪斜就嘲笑他們，我們社團根本撐不過下個學期。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m14.mp3",
+      "prompt": "說話者這句話主要在呼籲什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "資深社員應該友善包容新手，社團才能長久經營"
+        },
+        {
+          "key": "B",
+          "text": "新手在加入社團前應該先自行練習到能筆直發射"
+        },
+        {
+          "key": "C",
+          "text": "社團因為經費不足，下學期可能面臨解散危機"
+        },
+        {
+          "key": "D",
+          "text": "發射歪斜的新手應該先從旁觀摩，不要急著上場"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "If ... laugh at newcomers ..., our club won't survive 以假設後果警告排擠新手的危害，呼籲建立友善環境。",
+      "phraseNote": "launch crookedly（發射歪斜）；survive another semester（撐過下個學期）。",
+      "tip": "這種「如果做負面行為就會導致嚴重後果」的條件句，本質上是在呼籲反向的正面作為。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "pathetic",
+      "sentence": "Calling someone's handmade wooden top pathetic just because it lacks flashy stickers completely misses the point of craftsmanship.",
+      "sentenceZh": "只因為別人手工做的木陀螺沒有炫目貼紙就說它差勁，根本完全搞錯了工藝的重點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m15.mp3",
+      "prompt": "說話者這句話想維護的是什麼價值？",
+      "options": [
+        {
+          "key": "A",
+          "text": "炫目貼紙對提升陀螺旋轉速度的重要性"
+        },
+        {
+          "key": "B",
+          "text": "量產塑膠陀螺比手工木陀螺更適合新手"
+        },
+        {
+          "key": "C",
+          "text": "手工工藝本身的用心與價值，不該只憑華麗外表評斷"
+        },
+        {
+          "key": "D",
+          "text": "每個參賽者都應該統一使用沒有貼紙的素面陀螺"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "completely misses the point of craftsmanship 直接批評以貌取物，肯定手工藝的內在價值。",
+      "phraseNote": "miss the point of（搞錯……的重點）；craftsmanship（工藝）。",
+      "tip": "miss the point 是聽力高頻片語，用來反駁對方過於膚淺或偏頗的標準。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "stand the test of time",
+      "sentence": "Trendy phone apps come and go every month, whereas a well-made spinning top has stood the test of time for centuries.",
+      "sentenceZh": "流行的手機應用程式每個月都在更替，但一顆精良的陀螺卻已經經得起數百年的時間考驗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m16.mp3",
+      "prompt": "說話者將手機應用程式與陀螺做比較，是為了強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "手機應用程式的開發成本遠高於實體玩具"
+        },
+        {
+          "key": "B",
+          "text": "比起短暫的數位潮流，經典實體玩具具有持久不衰的魅力"
+        },
+        {
+          "key": "C",
+          "text": "現代年輕人已經完全不再下載流行的手機遊戲"
+        },
+        {
+          "key": "D",
+          "text": "只有歷史超過數百年的古董玩具才值得收藏"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "come and go every month, whereas ... has stood the test of time 用強烈對比凸顯實體經典的長青價值。",
+      "phraseNote": "come and go（來來去去、曇花一現）；stand the test of time（經得起時間考驗）。",
+      "tip": "聽到轉折連接詞 whereas（然而）時，前後兩件事物會呈現明顯對比。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "boom",
+      "sentence": "While this sudden sales boom excites local toy shops, smart owners know they shouldn't overorder once the hype cools down.",
+      "sentenceZh": "雖然這波突然的銷售熱潮讓在地玩具店很興奮，但聰明的老闆知道熱度退去後不該過度進貨。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m17.mp3",
+      "prompt": "關於這波玩具銷售熱潮，說話者給店家什麼樣的提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "享受熱潮之餘仍要謹慎控管庫存，以免退燒後滯銷"
+        },
+        {
+          "key": "B",
+          "text": "趁著現在買氣最旺，應該盡可能大量囤貨以賺取暴利"
+        },
+        {
+          "key": "C",
+          "text": "在地玩具店完全比不上大型線上平台，應該儘早轉型"
+        },
+        {
+          "key": "D",
+          "text": "這波熱潮只是假象，目前其實根本沒有帶動實際買氣"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "While ... excites ..., smart owners know they shouldn't overorder 提醒業者保持理性、避免庫存風險。",
+      "phraseNote": "sales boom（銷售熱潮）；cool down（降溫、退燒）。",
+      "tip": "注意 shouldn't overorder（不該過度訂貨），這是說話者最核心的務實建議。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "place emphasis on",
+      "sentence": "I love how this tournament places emphasis on creative combinations instead of banning every part that isn't brand-new.",
+      "sentenceZh": "我很喜歡這場比賽重視創意零件組合，而不是把所有非最新款的零件一律禁止。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m18.mp3",
+      "prompt": "說話者為什麼欣賞這場比賽的賽制？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為比賽只允許選手使用最新發售的限量零件"
+        },
+        {
+          "key": "B",
+          "text": "因為比賽完全沒有任何零件規格與安全限制"
+        },
+        {
+          "key": "C",
+          "text": "因為主辦單位免費提供每位選手全新的比賽零件"
+        },
+        {
+          "key": "D",
+          "text": "因為賽制鼓勵多元創意搭配，讓舊零件也能發揮實力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "places emphasis on creative combinations instead of banning ... 讚許賽制包容舊零件並鼓勵創意。",
+      "phraseNote": "place emphasis on（重視……）；instead of（而不是）。",
+      "tip": "留意 I love how ... 與 instead of 的對比，即可精準抓到說話者讚賞的特色。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "gloomy",
+      "sentence": "You'd be surprised how quickly a ten-minute hallway match can lift everyone's spirits on a gloomy exam week.",
+      "sentenceZh": "你會很驚訝，在陰鬱的段考週裡，一場短短十分鐘的走廊對戰能多快提振大家的精神。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/m19.mp3",
+      "prompt": "說話者對段考週課間玩短暫陀螺對戰的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為段考週玩十分鐘就會讓大家完全無心讀書"
+        },
+        {
+          "key": "B",
+          "text": "肯定短暫的趣味互動能有效舒緩考試週的沉悶壓力"
+        },
+        {
+          "key": "C",
+          "text": "認為走廊空間太狹窄，不適合在段考週舉辦任何活動"
+        },
+        {
+          "key": "D",
+          "text": "覺得只有考完試之後才值得花時間和同學互動"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "how quickly ... can lift everyone's spirits 正面肯定短暫放鬆對情緒的提振效果。",
+      "phraseNote": "lift someone's spirits（提振某人的精神）；exam week（段考週）。",
+      "tip": "lift everyone's spirits 意指「讓大家振奮起來」，是明顯的正向評價片語。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "reconnect",
+      "sentence": "Tracking down a classic top from primary school didn't just complete my shelf—it gave me a reason to reconnect with three old friends.",
+      "sentenceZh": "找到國小時期的經典陀螺不只是補齊了我的收藏架，更給了我一個與三位老朋友重新聯繫的契機。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/m20.mp3",
+      "prompt": "說話者認為找到那顆舊陀螺最大的額外收穫是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓自己的收藏架看起來比其他收藏家更完整"
+        },
+        {
+          "key": "B",
+          "text": "終於能在網路拍賣平台上以高價轉賣獲利"
+        },
+        {
+          "key": "C",
+          "text": "藉此契機與許久未聯絡的老朋友重新牽上線"
+        },
+        {
+          "key": "D",
+          "text": "想起國小時期在比賽中輸給朋友的不甘回憶"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "didn't just A—it gave me a reason to reconnect with three old friends 強調物品背後的人際連結價值。",
+      "phraseNote": "track down（尋獲、找到）；reconnect with（與……重新聯繫）。",
+      "tip": "破折號後的內容才是說話者真正想強調的深層收穫。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did your team finish customizing the metal top for Friday's club match?",
+      "stemZh": "你們那組把週五社團比賽要用的金屬陀螺客製化好了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we met the top student in the library yesterday.",
+          "zh": "對啊，我們昨天在圖書館遇到第一名的學生。",
+          "audio": "sail-listening/audio/G2-L18/r01_a.mp3",
+          "trap": "同字陷阱：把 top（陀螺）誤解成 top student（頂尖學生）。"
+        },
+        {
+          "key": "B",
+          "text": "Almost—we just need to fine-tune the weight ring tonight.",
+          "zh": "快好了——我們今晚只需要再微調一下配重環。",
+          "audio": "sail-listening/audio/G2-L18/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, Friday's math quiz was postponed until next Tuesday.",
+          "zh": "沒有，週五的數學小考延到下週二了。",
+          "audio": "sail-listening/audio/G2-L18/r01_c.mp3",
+          "trap": "音近與離題：把 match（比賽）誤聽成 math（數學）。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can lend you my metal ruler during geometry class.",
+          "zh": "沒問題，幾何課時我可以借你我的金屬尺。",
+          "audio": "sail-listening/audio/G2-L18/r01_d.mp3",
+          "trap": "詞彙聯想：只抓到 metal，卻完全沒回應陀螺客製化進度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "finish customizing the metal top ↔ Almost—just need to fine-tune the weight ring",
+      "explanation": "問句詢問金屬陀螺是否已客製化完成，(B) 回答「快好了，今晚再微調配重環」最自然貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did your top wobble and come to a halt after only ten seconds?",
+      "stemZh": "你的陀螺怎麼轉不到十秒就晃動停下來了？",
+      "stemAudio": "sail-listening/audio/G2-L18/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'll definitely walk to the hall before the bell rings.",
+          "zh": "我一定會在上課鐘響前走到禮堂。",
+          "audio": "sail-listening/audio/G2-L18/r02_a.mp3",
+          "trap": "音近陷阱：把 halt（停止）誤聽成 hall（禮堂）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, ten dollars is a fair price for that launcher.",
+          "zh": "對啊，那個發射器賣十塊錢很公道。",
+          "audio": "sail-listening/audio/G2-L18/r02_b.mp3",
+          "trap": "數字干擾：把 ten seconds（十秒）誤聽成價錢 ten dollars。"
+        },
+        {
+          "key": "C",
+          "text": "Thanks, I'm glad you liked the color of the stadium.",
+          "zh": "謝了，很高興你喜歡這個戰鬥盤的顏色。",
+          "audio": "sail-listening/audio/G2-L18/r02_c.mp3",
+          "trap": "答非所問：沒解釋陀螺為何提早停下。"
+        },
+        {
+          "key": "D",
+          "text": "I think the plastic tip got scratched on that uneven floor.",
+          "zh": "我想是塑膠底盤在那個不平坦的地板上刮傷了。",
+          "audio": "sail-listening/audio/G2-L18/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "wobble and come to a halt ↔ plastic tip got scratched on that uneven floor",
+      "explanation": "對方詢問陀螺提早晃動停下的原因，(D) 推測是底盤在不平地面受損，完全切合因果邏輯。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Would you mind showing a newcomer how to lock the blade onto the launcher?",
+      "stemZh": "你介意教一位新手怎麼把軸刃卡上發射器嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not at all—tell them to bring it over right now.",
+          "zh": "一點也不介意——叫他們現在就拿過來吧。",
+          "audio": "sail-listening/audio/G2-L18/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I locked the classroom door before leaving at five.",
+          "zh": "對啊，我五點離開前把教室門鎖上了。",
+          "audio": "sail-listening/audio/G2-L18/r03_b.mp3",
+          "trap": "同字陷阱：把 lock the blade（卡上軸刃）誤聯想成鎖門。"
+        },
+        {
+          "key": "C",
+          "text": "No, the new bookstore opens across the street next month.",
+          "zh": "沒有，那家新書店下個月才會在對街開幕。",
+          "audio": "sail-listening/audio/G2-L18/r03_c.mp3",
+          "trap": "音近離題：抓到 new 就離題講新書店，未回應請求。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer playing basketball after school.",
+          "zh": "其實我放學後比較喜歡打籃球。",
+          "audio": "sail-listening/audio/G2-L18/r03_d.mp3",
+          "trap": "答非所問：未正面回應是否願意幫忙指導新手。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Would you mind showing a newcomer...? ↔ Not at all—tell them to bring it over",
+      "explanation": "面對 Would you mind...? 的禮貌請求，(A) 用 Not at all（一點也不介意）爽快答應，最符合英語口語習慣。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "I can't believe scalpers bought up every single starter pack before noon!",
+      "stemZh": "我真不敢相信黃牛在中午前就把所有新手組搶購一空了！",
+      "stemAudio": "sail-listening/audio/G2-L18/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Don't worry, I'll pack my lunch before noon tomorrow.",
+          "zh": "別擔心，我明天中午前會把午餐打包好。",
+          "audio": "sail-listening/audio/G2-L18/r04_a.mp3",
+          "trap": "同字陷阱：把 starter pack（新手組）誤聽成 pack lunch。"
+        },
+        {
+          "key": "B",
+          "text": "Great! Let's start the science project right after class.",
+          "zh": "太棒了！我們下課後立刻開始做科學專題吧。",
+          "audio": "sail-listening/audio/G2-L18/r04_b.mp3",
+          "trap": "答非所問：完全無視對方對黃牛搶貨的抱怨。"
+        },
+        {
+          "key": "C",
+          "text": "I know—let's wait for the official restock instead of overpaying.",
+          "zh": "我知道——我們等官方補貨吧，別多花冤枉錢。",
+          "audio": "sail-listening/audio/G2-L18/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the sculpture exhibition stays open until six o'clock.",
+          "zh": "對啊，那個雕塑展開放到六點。",
+          "audio": "sail-listening/audio/G2-L18/r04_d.mp3",
+          "trap": "音近陷阱：把 scalpers（黃牛）誤聽成 sculpture（雕塑）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "scalpers bought up every starter pack ↔ wait for official restock instead of overpaying",
+      "explanation": "對方抱怨黃牛搶光商品，(C) 表示認同並建議等待官方補貨、避免買貴，回應最合情理。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Are you sure those bargain metal rings online aren't counterfeit?",
+      "stemZh": "你確定網路上那些特價金屬環不是仿冒品嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, please leave the receipt right on the front counter.",
+          "zh": "好的，請把收據直接留在前檯櫃檯上。",
+          "audio": "sail-listening/audio/G2-L18/r05_a.mp3",
+          "trap": "音近陷阱：把 counterfeit（仿冒的）聽成 counter（櫃檯）。"
+        },
+        {
+          "key": "B",
+          "text": "No, my phone didn't ring once during the entire movie.",
+          "zh": "沒有，整場電影期間我的手機一次都沒響。",
+          "audio": "sail-listening/audio/G2-L18/r05_b.mp3",
+          "trap": "同字陷阱：把 metal rings（金屬環）誤聽成手機響鈴 ring。"
+        },
+        {
+          "key": "C",
+          "text": "I think the online registration closes this Friday night.",
+          "zh": "我想線上報名這週五晚上截止。",
+          "audio": "sail-listening/audio/G2-L18/r05_c.mp3",
+          "trap": "答非所問：只抓到 online，沒回應真偽疑慮。"
+        },
+        {
+          "key": "D",
+          "text": "Good point—I'd better check the seller's reviews before ordering.",
+          "zh": "有道理——我下單前最好先查一下賣家評價。",
+          "audio": "sail-listening/audio/G2-L18/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "sure those aren't counterfeit? ↔ Good point—check the seller's reviews before ordering",
+      "explanation": "對方提醒網購特價品可能是仿冒貨，(D) 接受提醒並決定先查評價，最自然合理。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "How did a thirty-second top battle video go viral so fast?",
+      "stemZh": "一支三十秒的陀螺對戰影片怎麼會這麼快就爆紅？",
+      "stemAudio": "sail-listening/audio/G2-L18/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Make sure you wash your hands to avoid catching a virus.",
+          "zh": "記得要洗手以免感染病毒喔。",
+          "audio": "sail-listening/audio/G2-L18/r06_a.mp3",
+          "trap": "詞根陷阱：把 go viral（爆紅）誤聯想成 virus（病毒）。"
+        },
+        {
+          "key": "B",
+          "text": "The slow-motion spark at the end made everyone share it.",
+          "zh": "結尾那個慢動作火花讓每個人都忍不住轉發。",
+          "audio": "sail-listening/audio/G2-L18/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I think the thirty-second seat is closer to the window.",
+          "zh": "我覺得三十二號座位比較靠窗。",
+          "audio": "sail-listening/audio/G2-L18/r06_c.mp3",
+          "trap": "詞義混淆：把 thirty-second（三十秒的）誤聽成第三十二號。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I finished editing my history slides before dinner.",
+          "zh": "對啊，我晚餐前就把歷史簡報編輯完了。",
+          "audio": "sail-listening/audio/G2-L18/r06_d.mp3",
+          "trap": "答非所問：沒解釋影片爆紅的原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "go viral so fast ↔ slow-motion spark made everyone share it",
+      "explanation": "問句詢問影片迅速爆紅的原因，(B) 指出結尾慢動作火花吸引大家瘋狂分享，切中要點。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Do you still keep the wooden top your grandfather carved for you?",
+      "stemZh": "你還留著你爺爺幫你雕刻的那顆木陀螺嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, he usually parks his car near the back gate.",
+          "zh": "沒有，他通常把車停在後門附近。",
+          "audio": "sail-listening/audio/G2-L18/r07_a.mp3",
+          "trap": "音近陷阱：把 carved（雕刻）誤聽成 car（車子）。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, we can walk through the woods after lunch.",
+          "zh": "當然，我們午餐後可以去樹林散步。",
+          "audio": "sail-listening/audio/G2-L18/r07_b.mp3",
+          "trap": "詞彙聯想：把 wooden（木製的）聯想到 woods（樹林）。"
+        },
+        {
+          "key": "C",
+          "text": "Of course—it sits right on my desk as a favorite keepsake.",
+          "zh": "當然留著——它就擺在我書桌上，是我最珍愛的紀念品。",
+          "audio": "sail-listening/audio/G2-L18/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I'm going to visit my grandparents next Sunday.",
+          "zh": "對啊，我下週日要去拜訪祖父母。",
+          "audio": "sail-listening/audio/G2-L18/r07_d.mp3",
+          "trap": "答非所問：未回答是否仍保留那顆木陀螺。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "still keep the wooden top? ↔ Of course—sits right on my desk as a keepsake",
+      "explanation": "對方詢問是否仍保存爺爺刻的木陀螺，(C) 肯定回答並說明放在書桌上珍藏，最貼切。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "What sparked your interest in studying rotational physics?",
+      "stemZh": "是什麼激起你對研究旋轉物理的興趣的？",
+      "stemAudio": "sail-listening/audio/G2-L18/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Honestly, trying to make my battling top spin longer than my brother's.",
+          "zh": "老實說，是為了讓我自己的戰鬥陀螺轉得比我哥的還久。",
+          "audio": "sail-listening/audio/G2-L18/r08_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "We parked our bicycles behind the physics building this morning.",
+          "zh": "我們今天早上把腳踏車停在物理館後面。",
+          "audio": "sail-listening/audio/G2-L18/r08_b.mp3",
+          "trap": "音近陷阱：把 sparked（激發）誤聽成 parked（停車）。"
+        },
+        {
+          "key": "C",
+          "text": "The interest rate at that bank went up last month.",
+          "zh": "那家銀行的利率上個月調升了。",
+          "audio": "sail-listening/audio/G2-L18/r08_c.mp3",
+          "trap": "同字陷阱：把 interest（興趣）誤解成銀行利息 interest rate。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, our physics midterm covers chapters three through five.",
+          "zh": "對啊，我們的物理期中考範圍是第三到第五章。",
+          "audio": "sail-listening/audio/G2-L18/r08_d.mp3",
+          "trap": "答非所問：未說明最初產生興趣的契機。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "sparked your interest in rotational physics ↔ trying to make my top spin longer",
+      "explanation": "對方詢問對旋轉物理產生興趣的契機，(A) 回答是為了讓陀螺轉得比哥哥久，既自然又切題。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Should we place more emphasis on beginner workshops this semester?",
+      "stemZh": "這學期我們是不是該更重視新手工作坊？",
+      "stemAudio": "sail-listening/audio/G2-L18/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—helping newcomers build confidence will grow our club.",
+          "zh": "絕對該這麼做——幫新手建立信心能讓社團更茁壯。",
+          "audio": "sail-listening/audio/G2-L18/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the empty classroom is on the third floor.",
+          "zh": "不是，空教室在三樓。",
+          "audio": "sail-listening/audio/G2-L18/r09_b.mp3",
+          "trap": "音近陷阱：把 emphasis（重視）誤聽成 empty（空的）。"
+        },
+        {
+          "key": "C",
+          "text": "I placed the toolbox right beside the workshop door.",
+          "zh": "我把工具箱放在工作室門旁邊了。",
+          "audio": "sail-listening/audio/G2-L18/r09_c.mp3",
+          "trap": "同字陷阱：把 place emphasis（重視）誤聽成放置東西 place。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, final exams start in the last week of June.",
+          "zh": "對啊，期末考在六月最後一週開始。",
+          "audio": "sail-listening/audio/G2-L18/r09_d.mp3",
+          "trap": "答非所問：只抓到 semester 就離題講期末考。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "place more emphasis on beginner workshops? ↔ Definitely—helping newcomers will grow our club",
+      "explanation": "問句徵詢是否該更重視新手工作坊，(A) 強烈贊成並說明對社團發展的好處，最合理。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Didn't you feel discouraged after losing two matches in a row?",
+      "stemZh": "你連輸兩場比賽之後，難道不會覺得氣餒嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we sat in the second row during the concert.",
+          "zh": "對啊，演唱會時我們坐在第二排。",
+          "audio": "sail-listening/audio/G2-L18/r10_a.mp3",
+          "trap": "同字陷阱：把 in a row（連續）誤聽成座位排數 row。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already found the keys I lost yesterday.",
+          "zh": "不會，我昨天弄丟的鑰匙已經找到了。",
+          "audio": "sail-listening/audio/G2-L18/r10_b.mp3",
+          "trap": "詞義混淆：把 losing matches（輸掉比賽）誤聯想成弄丟鑰匙。"
+        },
+        {
+          "key": "C",
+          "text": "A little at first, but I rose to the challenge and won the third.",
+          "zh": "一開始有點，但我迎難而上，贏下了第三場。",
+          "audio": "sail-listening/audio/G2-L18/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can match the jacket with those dark jeans.",
+          "zh": "當然，我可以把這件外套配那條深色牛仔褲。",
+          "audio": "sail-listening/audio/G2-L18/r10_d.mp3",
+          "trap": "同字陷阱：把 matches（比賽）誤解成衣服搭配 match。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "feel discouraged after losing two matches? ↔ A little at first, but rose to the challenge",
+      "explanation": "對方關心連輸兩場是否感到氣餒，(C) 坦承起初有點沮喪但隨後振作反勝，回應最真實自然。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Is club membership expensive for high school students?",
+      "stemZh": "高中生加入這個社團的會費會很貴嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I remember seeing him at the train station.",
+          "zh": "對啊，我記得在火車站看過他。",
+          "audio": "sail-listening/audio/G2-L18/r11_a.mp3",
+          "trap": "音近陷阱：把 membership（會員資格）誤聽成 remember（記得）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the ship leaves the harbor early tomorrow morning.",
+          "zh": "不會，那艘船明天一大早就離開港口了。",
+          "audio": "sail-listening/audio/G2-L18/r11_b.mp3",
+          "trap": "拆字陷阱：把 membership 尾端的 ship 誤當成船隻。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, my high school is only ten minutes from here.",
+          "zh": "其實我們高中離這裡只要十分鐘。",
+          "audio": "sail-listening/audio/G2-L18/r11_c.mp3",
+          "trap": "答非所問：沒回應會費是否昂貴。"
+        },
+        {
+          "key": "D",
+          "text": "Not really—it's free as long as you help tidy up the arenas.",
+          "zh": "不會喔——只要幫忙整理場地就是免費的。",
+          "audio": "sail-listening/audio/G2-L18/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "membership expensive? ↔ Not really—it's free as long as you help tidy up",
+      "explanation": "問句詢問社團會費是否昂貴，(D) 回答「不會，幫忙整理場地就免費」最精準切題。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why is Kevin bringing his entire collector case to school today?",
+      "stemZh": "凱文今天幹嘛把他整箱收藏盒都帶來學校？",
+      "stemAudio": "sail-listening/audio/G2-L18/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "In case it rains, I packed an extra umbrella.",
+          "zh": "以防下雨，我多帶了一把雨傘。",
+          "audio": "sail-listening/audio/G2-L18/r12_a.mp3",
+          "trap": "同字陷阱：把 collector case（收藏盒）誤聽成片語 in case。"
+        },
+        {
+          "key": "B",
+          "text": "He probably wants to show off the rare blade he just traded for.",
+          "zh": "他大概是想炫耀他剛換到的那片稀有軸刃吧。",
+          "audio": "sail-listening/audio/G2-L18/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, Kevin collected all the homework before homeroom.",
+          "zh": "對啊，凱文在早自習前把作業都收齊了。",
+          "audio": "sail-listening/audio/G2-L18/r12_c.mp3",
+          "trap": "詞彙聯想：把 collector（收藏家）誤聯想成收作業。"
+        },
+        {
+          "key": "D",
+          "text": "No, the school bus arrived five minutes early today.",
+          "zh": "沒有，校車今天提早五分鐘到了。",
+          "audio": "sail-listening/audio/G2-L18/r12_d.mp3",
+          "trap": "答非所問：與凱文帶收藏盒的原因無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "bringing his entire collector case ↔ wants to show off the rare blade",
+      "explanation": "對方好奇凱文帶整箱收藏盒來學校的動機，(B) 推測他是想炫耀剛換到的稀有零件，十分合理。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Do you think this battling-top boom will last through next year?",
+      "stemZh": "你覺得這波戰鬥陀螺熱潮會一路延續到明年嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I heard a loud boom from the construction site.",
+          "zh": "對啊，我聽到工地傳來一聲巨響。",
+          "audio": "sail-listening/audio/G2-L18/r13_a.mp3",
+          "trap": "一詞多義陷阱：把 boom（繁榮、熱潮）誤解成爆炸巨響。"
+        },
+        {
+          "key": "B",
+          "text": "No, I was the last person to leave the classroom.",
+          "zh": "不是，我是最後一個離開教室的人。",
+          "audio": "sail-listening/audio/G2-L18/r13_b.mp3",
+          "trap": "同字陷阱：把動詞 last（持續）誤聽成形容詞 last（最後的）。"
+        },
+        {
+          "key": "C",
+          "text": "It might cool down a bit, but dedicated clubs will keep it alive.",
+          "zh": "熱度可能會稍微退一點，但全心投入的社團會讓它延續下去。",
+          "audio": "sail-listening/audio/G2-L18/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's book the room for next Tuesday afternoon.",
+          "zh": "沒問題，我們預訂下週二下午的房間吧。",
+          "audio": "sail-listening/audio/G2-L18/r13_d.mp3",
+          "trap": "音近陷阱：把 boom 聽成 room，完全離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "will this boom last? ↔ might cool down, but dedicated clubs will keep it alive",
+      "explanation": "問句詢問熱潮能否延續到明年，(C) 給出務實預測：熱度會稍降但核心社團會維繫下去。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "What's the best way to keep our wooden tops from cracking in dry weather?",
+      "stemZh": "在乾燥天氣裡，防止木陀螺裂開的最好方法是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L18/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rubbing a thin coat of natural oil on them works wonders.",
+          "zh": "在表面抹一層薄薄的天然護木油效果超好。",
+          "audio": "sail-listening/audio/G2-L18/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the weather forecast predicts sunny skies all weekend.",
+          "zh": "對啊，氣象預報說整個週末都是晴天。",
+          "audio": "sail-listening/audio/G2-L18/r14_b.mp3",
+          "trap": "答非所問：只抓到 weather，未回答保養方法。"
+        },
+        {
+          "key": "C",
+          "text": "I accidentally cracked my phone screen on the stairs.",
+          "zh": "我在樓梯上不小心摔裂了手機螢幕。",
+          "audio": "sail-listening/audio/G2-L18/r14_c.mp3",
+          "trap": "同字陷阱：把 cracking（木頭龜裂）聯想到摔裂手機。"
+        },
+        {
+          "key": "D",
+          "text": "No, the dry cleaner closes at seven on weekdays.",
+          "zh": "沒有，乾洗店平日七點關門。",
+          "audio": "sail-listening/audio/G2-L18/r14_d.mp3",
+          "trap": "同字陷阱：把 dry weather（乾燥天氣）誤聯想成乾洗店。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "keep wooden tops from cracking ↔ rubbing a thin coat of natural oil works wonders",
+      "explanation": "對方請教防止木陀螺乾裂的保養法，(A) 建議塗薄層天然油並說明效果極佳，完全切題。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How did you manage to reconnect with your old elementary school teammates?",
+      "stemZh": "你是怎麼和國小時期的老隊友重新聯繫上的？",
+      "stemAudio": "sail-listening/audio/G2-L18/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the Wi-Fi connection in the lab is much faster now.",
+          "zh": "對啊，實驗室的無線網路連線現在快多了。",
+          "audio": "sail-listening/audio/G2-L18/r15_a.mp3",
+          "trap": "詞根陷阱：把 reconnect（重新聯繫人）誤聽成網路連線。"
+        },
+        {
+          "key": "B",
+          "text": "We ran into each other at a retro toy swap downtown.",
+          "zh": "我們在市區一場復古玩具交換市集巧遇的。",
+          "audio": "sail-listening/audio/G2-L18/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, my elementary school is being renovated this summer.",
+          "zh": "其實我的國小今年暑假正在整修。",
+          "audio": "sail-listening/audio/G2-L18/r15_c.mp3",
+          "trap": "答非所問：未說明如何與老隊友重新聯絡上。"
+        },
+        {
+          "key": "D",
+          "text": "No, the team manager already sent out the practice schedule.",
+          "zh": "沒有，球隊經理已經寄出練習時間表了。",
+          "audio": "sail-listening/audio/G2-L18/r15_d.mp3",
+          "trap": "音近與詞彙干擾：抓到 manage 與 team，卻未回答問題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "manage to reconnect with old teammates ↔ ran into each other at a retro toy swap",
+      "explanation": "問句詢問與國小隊友重新聯繫的經過，(B) 說明在復古玩具交換市集巧遇，自然貼切。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Isn't it a little gloomy to stay indoors on a Saturday afternoon?",
+      "stemZh": "週六下午待在室內，不會覺得有點陰鬱悶悶的嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the glue dried much faster than I expected.",
+          "zh": "對啊，這膠水乾得比我預期快多了。",
+          "audio": "sail-listening/audio/G2-L18/r16_a.mp3",
+          "trap": "音近陷阱：把 gloomy（陰鬱的）誤聽成 glue（膠水）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the indoor swimming pool is closed for repairs.",
+          "zh": "不會，室內游泳池正在維修暫停開放。",
+          "audio": "sail-listening/audio/G2-L18/r16_b.mp3",
+          "trap": "詞彙聯想：只抓到 indoors，離題講游泳池。"
+        },
+        {
+          "key": "C",
+          "text": "I usually finish my Saturday chores before breakfast.",
+          "zh": "我通常早餐前就把週六家事做完了。",
+          "audio": "sail-listening/audio/G2-L18/r16_c.mp3",
+          "trap": "答非所問：沒回應待在室內是否陰鬱。"
+        },
+        {
+          "key": "D",
+          "text": "Not when we're hosting a lively tournament in the living room!",
+          "zh": "當我們在客廳舉辦熱鬧的陀螺比賽時，一點也不會喔！",
+          "audio": "sail-listening/audio/G2-L18/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "gloomy to stay indoors? ↔ Not when we're hosting a lively tournament!",
+      "explanation": "對方覺得週六待在室內有點沉悶，(D) 用客廳正舉辦熱鬧比賽來反駁，語氣生動自然。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Could you help me repair this jammed launcher before the semifinals?",
+      "stemZh": "準決賽開始前，你能幫我修好這個卡住的發射器嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, strawberry jam tastes better on warm toast.",
+          "zh": "不用，草莓果醬抹在熱吐司上比較好吃。",
+          "audio": "sail-listening/audio/G2-L18/r17_a.mp3",
+          "trap": "同字陷阱：把 jammed（卡住的）誤解成果醬 jam。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I bought a new pair of running shoes yesterday.",
+          "zh": "對啊，我昨天買了一雙新的慢跑鞋。",
+          "audio": "sail-listening/audio/G2-L18/r17_b.mp3",
+          "trap": "音近陷阱：把 repair（修理）誤聽成 pair（一雙）。"
+        },
+        {
+          "key": "C",
+          "text": "The final exam results will be posted next Monday.",
+          "zh": "期末考成績下週一才會公布。",
+          "audio": "sail-listening/audio/G2-L18/r17_c.mp3",
+          "trap": "詞彙干擾：把 semifinals（準決賽）誤聯想成期末考。"
+        },
+        {
+          "key": "D",
+          "text": "Hand it over—I brought a tiny screwdriver just in case.",
+          "zh": "拿來吧——我剛好帶了一支小螺絲起子以備不時之需。",
+          "audio": "sail-listening/audio/G2-L18/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "help me repair this jammed launcher ↔ Hand it over—brought a tiny screwdriver",
+      "explanation": "對方請求幫忙修理卡住的發射器，(D) 爽快接手並表示剛好帶了小螺絲起子，最合邏輯。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Why did the referee bring the match to a sudden halt?",
+      "stemZh": "裁判剛剛為什麼突然把比賽喊停？",
+      "stemAudio": "sail-listening/audio/G2-L18/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the reference book was missing from the library.",
+          "zh": "因為圖書館裡那本參考書不見了。",
+          "audio": "sail-listening/audio/G2-L18/r18_a.mp3",
+          "trap": "音近陷阱：把 referee（裁判）誤聽成 reference（參考）。"
+        },
+        {
+          "key": "B",
+          "text": "A loose screw flew off one of the blades and hit the wall.",
+          "zh": "其中一片軸刃飛出一顆鬆脫的螺絲，打到了牆壁。",
+          "audio": "sail-listening/audio/G2-L18/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, we need to bring our own water bottles tomorrow.",
+          "zh": "對啊，我們明天要自己帶水壺。",
+          "audio": "sail-listening/audio/G2-L18/r18_c.mp3",
+          "trap": "同字陷阱：抓到 bring 就離題講帶水壺。"
+        },
+        {
+          "key": "D",
+          "text": "No, the stadium seats nearly five hundred spectators.",
+          "zh": "不是，那個體育場能容納將近五百名觀眾。",
+          "audio": "sail-listening/audio/G2-L18/r18_d.mp3",
+          "trap": "答非所問：沒解釋裁判喊停的原因。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "bring the match to a sudden halt ↔ a loose screw flew off and hit the wall",
+      "explanation": "問句詢問裁判突然中斷比賽的原因，(B) 說明有鬆脫螺絲飛出造成安全疑慮，最合乎情境。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "What makes handmade wooden tops stand the test of time?",
+      "stemZh": "是什麼讓手工木陀螺能經得起時間的考驗？",
+      "stemAudio": "sail-listening/audio/G2-L18/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Their simple balance and durable craft never really go out of style.",
+          "zh": "它們純粹的平衡感與耐用的工藝永遠不會真正退流行。",
+          "audio": "sail-listening/audio/G2-L18/r19_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "We have a timed vocabulary test right after lunch.",
+          "zh": "我們午餐後有一場限時單字測驗。",
+          "audio": "sail-listening/audio/G2-L18/r19_b.mp3",
+          "trap": "同字陷阱：把 stand the test of time 拆開誤聽成限時測驗。"
+        },
+        {
+          "key": "C",
+          "text": "Please stand behind the yellow line until the train stops.",
+          "zh": "列車停妥前請站在黃線後方。",
+          "audio": "sail-listening/audio/G2-L18/r19_c.mp3",
+          "trap": "同字陷阱：把 stand（經得起）誤解成站立。"
+        },
+        {
+          "key": "D",
+          "text": "I handed in my woodworking assignment two days early.",
+          "zh": "我提早兩天交了木工課作業。",
+          "audio": "sail-listening/audio/G2-L18/r19_d.mp3",
+          "trap": "音近與詞彙聯想：把 handmade 聯想到 hand in。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "stand the test of time ↔ simple balance and durable craft never go out of style",
+      "explanation": "問句探討手工木陀螺長青的原因，(A) 歸功於純粹的平衡與耐用工藝，回應精準。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Do you think buying customized parts is worth the extra cost?",
+      "stemZh": "你覺得花額外費用買客製化零件值得嗎？",
+      "stemAudio": "sail-listening/audio/G2-L18/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the customer waited politely by the checkout line.",
+          "zh": "對啊，那位顧客在結帳隊伍旁有禮貌地等待。",
+          "audio": "sail-listening/audio/G2-L18/r20_a.mp3",
+          "trap": "詞根陷阱：把 customized（客製化的）誤聽成 customer（顧客）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the weather along the coast gets windy in October.",
+          "zh": "不會，沿海地區十月天氣會變得很強風。",
+          "audio": "sail-listening/audio/G2-L18/r20_b.mp3",
+          "trap": "音近陷阱：把 cost（費用）誤聽成 coast（海岸）。"
+        },
+        {
+          "key": "C",
+          "text": "Only if you already master the basics and know what you need.",
+          "zh": "只有在你已經掌握基本功而且清楚自己需求的時候才值得。",
+          "audio": "sail-listening/audio/G2-L18/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can take part in the rehearsal this afternoon.",
+          "zh": "沒問題，我今天下午可以參加彩排。",
+          "audio": "sail-listening/audio/G2-L18/r20_d.mp3",
+          "trap": "同字陷阱：把 parts（零件）誤聯想成片語 take part in。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "worth the extra cost? ↔ Only if you master the basics and know what you need",
+      "explanation": "問句詢問花錢買客製化零件是否划算，(C) 給出理性條件「先掌握基本功並了解需求才值得」，最貼切。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Traditional wooden tops remain a beloved pastime across several generations.",
+      "zh": "傳統木陀螺至今仍是橫跨好幾個世代、深受喜愛的消遣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd01.mp3",
+      "hint": "留意形容詞「深受喜愛的」以及表示「橫跨多個世代」的介系詞片語。",
+      "phraseNote": "beloved pastime（深受喜愛的消遣）",
+      "tip": "beloved 尾音 /ɪd/ 讀成獨立音節，generations 結尾的複數 /z/ 要聽清楚。"
+    },
+    {
+      "id": "fd02",
+      "text": "Modern battling tops evolved rapidly from their hand-carved wooden predecessors.",
+      "zh": "現代戰鬥陀螺從手工雕刻的木製前身迅速演變而來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd02.mp3",
+      "hint": "注意「演變」的過去式動詞，以及複數名詞「前身」的拼法。",
+      "phraseNote": "wooden predecessors（木製前身）",
+      "tip": "evolved 過去式 /d/ 與 rapidly 連讀輕化，predecessors 重音在第一音節。"
+    },
+    {
+      "id": "fd03",
+      "text": "Toy designers now place greater emphasis on customizable metal parts.",
+      "zh": "玩具設計師如今更加重視可客製化的金屬零件。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd03.mp3",
+      "hint": "句中包含「重視……」的固定動詞搭配，以及兩個修飾名詞的形容詞。",
+      "phraseNote": "place emphasis on（重視……）",
+      "tip": "emphasis on 連讀流暢，metal 的 /t/ 在美式口語常唸成輕彈音。"
+    },
+    {
+      "id": "fd04",
+      "text": "An uneven arena floor can bring a fast spin to a halt.",
+      "zh": "不平坦的戰鬥盤地面可能會讓高速旋轉停下來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd04.mp3",
+      "hint": "注意句首冠詞與「不平坦的」拼法，句尾是「使……停擺」片語。",
+      "phraseNote": "bring ... to a halt（使……停擺）",
+      "tip": "uneven 開頭母音配冠詞 an，to a halt 連讀快速要整組辨認。"
+    },
+    {
+      "id": "fd05",
+      "text": "Slow-motion battle clips helped spark a surprising revival online.",
+      "zh": "慢動作對戰影片在網路上幫忙激起了一波令人驚訝的復興熱潮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd05.mp3",
+      "hint": "句首為複合形容詞，注意「激起」與「復興」兩個核心字彙。",
+      "phraseNote": "spark a revival（激起復興熱潮）",
+      "tip": "helped spark 兩個子音群相連時 /t/ 幾乎省略，revival 別拼成 arrival。"
+    },
+    {
+      "id": "fd06",
+      "text": "A science influencer explained angular motion using two spinning tops.",
+      "zh": "一位科普網紅用兩顆旋轉中的陀螺解說角運動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd06.mp3",
+      "hint": "注意「網紅」的拼法，以及句尾現在分詞修飾名詞的用法。",
+      "phraseNote": "science influencer（科普網紅）",
+      "tip": "explained 尾音 /d/ 接到 angular 上形成連讀，spinning 記得雙寫 n。"
+    },
+    {
+      "id": "fd07",
+      "text": "Pure childhood nostalgia can reignite an adult's attachment to classic toys.",
+      "zh": "單純的童年懷舊情懷能重新點燃成人對經典玩具的情感依戀。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd07.mp3",
+      "hint": "留意「懷舊」、「重新點燃」與所有格名詞後的「依戀」。",
+      "phraseNote": "reignite an attachment（重新點燃依戀）",
+      "tip": "reignite 重音在第二音節 -nite，adult's 所有格要聽出 /s/ 音。"
+    },
+    {
+      "id": "fd08",
+      "text": "Friendly weekend tournaments helped newcomers overcome boredom and loneliness.",
+      "zh": "友善的週末錦標賽幫助新手克服無聊與孤獨。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd08.mp3",
+      "hint": "注意複數名詞「新手」以及兩個並列抽象名詞（無聊、孤獨）。",
+      "phraseNote": "overcome boredom and loneliness（克服無聊與孤獨）",
+      "tip": "tournaments 複數 /s/ 清晰，loneliness 結尾 -ness 輕讀別漏拼。"
+    },
+    {
+      "id": "fd09",
+      "text": "Free club membership encouraged shy students to reconnect with classmates.",
+      "zh": "免費社團會籍鼓勵害羞的學生與同學重新聯繫。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd09.mp3",
+      "hint": "留意 encourage sb. to V 句型，以及「會籍」和「重新聯繫」。",
+      "phraseNote": "reconnect with（與……重新聯繫）",
+      "tip": "encouraged 過去式結尾讀 /ʤd/，with classmates 連讀自然。"
+    },
+    {
+      "id": "fd10",
+      "text": "Greedy scalpers tried to buy up every limited starter pack.",
+      "zh": "貪心的黃牛試圖將每一盒限量新手組搶購一空。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd10.mp3",
+      "hint": "注意「黃牛」的複數形，以及表示「搶購一空」的動詞片語。",
+      "phraseNote": "buy up（搶購一空）",
+      "tip": "tried to 連讀時 d 音弱化，buy up 中間會有自然滑音。"
+    },
+    {
+      "id": "fd11",
+      "text": "Cheap counterfeit blades often crack dangerously during high-speed collisions.",
+      "zh": "廉價的仿冒軸刃在高速碰撞期間常常危險地破裂。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd11.mp3",
+      "hint": "注意「仿冒的」拼法與修飾動詞的副詞，句尾為複數名詞。",
+      "phraseNote": "counterfeit blades（仿冒軸刃）",
+      "tip": "counterfeit 結尾讀 /fɪt/，collisions 結尾 /ʒənz/ 要聽出複數音。"
+    },
+    {
+      "id": "fd12",
+      "text": "Maya rose to the challenge and fine-tuned her launch angle.",
+      "zh": "瑪雅迎難而上，並微調了她的發射角度。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd12.mp3",
+      "hint": "包含兩個過去式動詞：「迎接挑戰」與有連字號的「微調」。",
+      "phraseNote": "rise to the challenge（迎難而上）；fine-tune（微調）",
+      "tip": "rose 是 rise 的過去式，fine-tuned 尾音 /d/ 輕化接到 her 上。"
+    },
+    {
+      "id": "fd13",
+      "text": "Simple physics toys stand the test of time far better than fads.",
+      "zh": "簡單的物理玩具比曇花一現的潮流更能經得起時間考驗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd13.mp3",
+      "hint": "句中包含「經得起時間考驗」慣用語，以及比較級結構。",
+      "phraseNote": "stand the test of time（經得起時間考驗）",
+      "tip": "test of 連讀時 of 弱讀成 /ə/，fads（短暫潮流）結尾為複數 /z/。"
+    },
+    {
+      "id": "fd14",
+      "text": "Local craftsmen still take pride in carving balanced tops by hand.",
+      "zh": "當地工匠至今仍以手工雕刻平衡陀螺為傲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd14.mp3",
+      "hint": "注意「以……為傲」後接動名詞，以及句尾「手工」片語。",
+      "phraseNote": "take pride in（以……為傲）；by hand（手工）",
+      "tip": "pride in 連讀成 /praɪdɪn/，balanced 尾音 /t/ 與 tops 連讀易合併。"
+    },
+    {
+      "id": "fd15",
+      "text": "Unlicensed factories began to flood the marketplace with fragile copies.",
+      "zh": "無照工廠開始讓脆弱的仿製品充斥市場。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd15.mp3",
+      "hint": "留意「充斥市場」的動詞搭配，以及「脆弱的」形容詞。",
+      "phraseNote": "flood the marketplace（充斥市場）",
+      "tip": "flood 母音讀 /ʌ/，copies 來自 copy 去 y 加 ies，注意複數音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Always keep safety in mind when testing heavy metal blades indoors.",
+      "zh": "在室內測試厚重金屬軸刃時，務必將安全牢記在心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd16.mp3",
+      "hint": "句首為祈使句搭配「牢記在心」片語，句尾是「在室內」副詞。",
+      "phraseNote": "keep ... in mind（將……牢記在心）",
+      "tip": "keep safety 連讀自然，indoors 結尾有 s 要聽仔細。"
+    },
+    {
+      "id": "fd17",
+      "text": "Retro spinning games have made a huge comeback among college students.",
+      "zh": "復古陀螺遊戲在大學生之間已經強勢捲土重來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd17.mp3",
+      "hint": "使用現在完成式搭配「捲土重來」片語，注意冠詞與修飾詞。",
+      "phraseNote": "make a comeback（捲土重來）",
+      "tip": "have made 連讀快速，comeback 為單一複合名詞不空格。"
+    },
+    {
+      "id": "fd18",
+      "text": "Students gathered around the stadium to show off their customized tops.",
+      "zh": "學生們圍在戰鬥盤周圍，展示他們客製化的陀螺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd18.mp3",
+      "hint": "注意「聚集」的過去式與表示「展示、炫耀」的動詞片語。",
+      "phraseNote": "show off（展示；炫耀）",
+      "tip": "gathered around 連讀時 d 音接到 around，customized 尾音 /d/ 輕讀。"
+    },
+    {
+      "id": "fd19",
+      "text": "Paying ridiculous prices for sealed boxes seems completely pointless to me.",
+      "zh": "花荒謬的高價買未拆封的盒子，對我來說似乎完全沒意義。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L18/fd19.mp3",
+      "hint": "動名詞片語當主詞配單數動詞 seems，注意「荒謬的」拼法。",
+      "phraseNote": "ridiculous prices（荒謬的價格）",
+      "tip": "ridiculous 重音在第二音節 -dic-，sealed boxes 複數尾音 /ɪz/ 要聽清。"
+    },
+    {
+      "id": "fd20",
+      "text": "Growing up does not mean leaving playful curiosity behind forever.",
+      "zh": "長大並不代表要永遠把愛玩的好奇心拋諸腦後。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L18/fd20.mp3",
+      "hint": "動名詞片語當主詞，mean 後接動名詞「把……拋諸腦後」。",
+      "phraseNote": "leave ... behind（把……拋諸腦後）",
+      "tip": "does not mean 語氣清楚，curiosity（好奇心）重音在 -os-。"
+    }
+  ]
+}

@@ -1,0 +1,3093 @@
+{
+  "id": "G2-L14",
+  "num": 14,
+  "label": "第 14 回：手寫筆記為什麼更有效？文具設計與大腦記憶力",
+  "enTitle": "Pen Over Keyboard: How Stationery and Handwriting Boost Memory",
+  "relatedReading": "對應高二閱讀第 14 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "stationery",
+      "type": "word",
+      "pos": "n.",
+      "zh": "文具；信紙",
+      "colloc": "a stationery store（文具店）",
+      "ex": "Many students visit the stationery shop before a new semester begins.",
+      "exZh": "許多學生會在新學期開始前去逛文具店。",
+      "audioW": "sail-listening/audio/G2-L14/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "handwriting",
+      "type": "word",
+      "pos": "n.",
+      "zh": "筆跡；手寫",
+      "colloc": "neat handwriting（工整的筆跡）",
+      "ex": "Slowing down slightly makes your handwriting much easier to review later.",
+      "exZh": "稍微放慢速度會讓你的筆跡之後更容易複習。",
+      "audioW": "sail-listening/audio/G2-L14/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "comprehension",
+      "type": "word",
+      "pos": "n.",
+      "zh": "理解；理解力",
+      "colloc": "reading comprehension（閱讀理解）",
+      "ex": "Taking notes by hand often leads to stronger reading comprehension.",
+      "exZh": "手寫筆記往往能帶來更強的閱讀理解力。",
+      "audioW": "sail-listening/audio/G2-L14/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "cognitive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "認知的",
+      "colloc": "cognitive effort（認知投入）",
+      "ex": "Summarizing a lecture requires deeper cognitive effort than copying slides.",
+      "exZh": "整理課堂摘要比直接抄投影片需要更深層的認知投入。",
+      "audioW": "sail-listening/audio/G2-L14/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "grasp",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "理解；領會；抓住",
+      "colloc": "grasp a concept（理解概念）",
+      "ex": "Drawing a quick diagram helped me grasp the difficult physics concept.",
+      "exZh": "畫一張簡易圖表幫助我理解了那個艱深的物理概念。",
+      "audioW": "sail-listening/audio/G2-L14/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "summarize",
+      "type": "word",
+      "pos": "v.",
+      "zh": "總結；概括；摘要",
+      "colloc": "summarize key points（摘要重點）",
+      "ex": "Our history teacher asked us to summarize each chapter in five lines.",
+      "exZh": "歷史老師要求我們用五行字摘要每一個章節。",
+      "audioW": "sail-listening/audio/G2-L14/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "sketch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "勾勒；畫草圖；素描",
+      "colloc": "sketch a mind map（畫心智圖草圖）",
+      "ex": "She likes to sketch small arrows and charts beside her biology notes.",
+      "exZh": "她喜歡在生物筆記旁邊畫小箭頭和圖表草圖。",
+      "audioW": "sail-listening/audio/G2-L14/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "highlighter",
+      "type": "word",
+      "pos": "n.",
+      "zh": "螢光筆",
+      "colloc": "a pastel highlighter（柔和色螢光筆）",
+      "ex": "Using one soft highlighter keeps important dates clear without hurting your eyes.",
+      "exZh": "只用一支柔和色螢光筆能讓重要日期清楚又不會刺眼。",
+      "audioW": "sail-listening/audio/G2-L14/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "selectively",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "有選擇性地",
+      "colloc": "mark text selectively（有選擇性地畫重點）",
+      "ex": "Experienced learners highlight selectively instead of coloring every single sentence.",
+      "exZh": "有經驗的學習者會選擇性地畫重點，而不是把每一句都塗滿顏色。",
+      "audioW": "sail-listening/audio/G2-L14/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "critical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "關鍵的；批判性的",
+      "colloc": "critical information（關鍵資訊）",
+      "ex": "Focus on critical arguments first when time is tight during a lecture.",
+      "exZh": "聽講時間緊迫時，先把注意力放在關鍵論點上。",
+      "audioW": "sail-listening/audio/G2-L14/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "reminder",
+      "type": "word",
+      "pos": "n.",
+      "zh": "提醒物；備忘；提示",
+      "colloc": "a visual reminder（視覺提醒）",
+      "ex": "A sticky note on the desk serves as a helpful reminder.",
+      "exZh": "貼在書桌上的便利貼能當作實用的提醒物。",
+      "audioW": "sail-listening/audio/G2-L14/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "thoughtful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "深思熟慮的；體貼的",
+      "colloc": "thoughtful design（巧思設計）",
+      "ex": "Thoughtful notebook layouts guide students to organize ideas more smoothly.",
+      "exZh": "經過巧思設計的筆記本版面能引導學生更順暢地整理想法。",
+      "audioW": "sail-listening/audio/G2-L14/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "pupil",
+      "type": "word",
+      "pos": "n.",
+      "zh": "學生；學童",
+      "colloc": "a high school pupil（高中生）",
+      "ex": "Every pupil in the workshop tested two different note-taking methods.",
+      "exZh": "工作坊裡的每位學生都測試了兩種不同的記筆記方法。",
+      "audioW": "sail-listening/audio/G2-L14/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "prefer",
+      "type": "word",
+      "pos": "v.",
+      "zh": "較喜歡；偏愛",
+      "colloc": "prefer paper to screens（比起螢幕更愛紙本）",
+      "ex": "Quite a few seniors prefer writing outlines on paper before typing essays.",
+      "exZh": "不少高年級學生喜歡先在紙上寫大綱，再開始打作文。",
+      "audioW": "sail-listening/audio/G2-L14/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "switch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "轉換；切換；開關",
+      "colloc": "switch to paper notes（改用紙本筆記）",
+      "ex": "After failing to focus on his tablet, Leo switched back to notebooks.",
+      "exZh": "在平板上無法專心後，里歐又改回使用紙本筆記本。",
+      "audioW": "sail-listening/audio/G2-L14/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "sort",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "分類；整理；種類",
+      "colloc": "sort ideas by topic（依主題分類想法）",
+      "ex": "Colored index tabs make it simple to sort formulas by chapter.",
+      "exZh": "彩色索引標籤讓依章節分類公式變得非常簡單。",
+      "audioW": "sail-listening/audio/G2-L14/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "relation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "關聯；聯繫；關係",
+      "colloc": "the relation between ideas（想法之間的關聯）",
+      "ex": "Connecting boxes with arrows shows the relation between cause and effect.",
+      "exZh": "用箭頭連接方框能清楚呈現因果之間的關聯。",
+      "audioW": "sail-listening/audio/G2-L14/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "comprehend",
+      "type": "word",
+      "pos": "v.",
+      "zh": "理解；領悟",
+      "colloc": "fully comprehend（徹底理解）",
+      "ex": "Copying words blindly does not mean you truly comprehend the lesson.",
+      "exZh": "盲目抄寫文字並不代表你真正理解了課程內容。",
+      "audioW": "sail-listening/audio/G2-L14/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "code",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "編碼；標記；代碼",
+      "colloc": "code notes by color（用顏色標記筆記）",
+      "ex": "She codes vocabulary in blue and grammar rules in green ink.",
+      "exZh": "她用藍筆標記單字，用綠筆標記文法規則。",
+      "audioW": "sail-listening/audio/G2-L14/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "faithful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "忠實的；如實的",
+      "colloc": "a faithful record（如實的紀錄）",
+      "ex": "Typing fast produces a faithful transcript, yet it rarely builds memory.",
+      "exZh": "快速打字能產出如實的逐字稿，但很少能建立記憶。",
+      "audioW": "sail-listening/audio/G2-L14/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "review",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "複習；回顧；檢視",
+      "colloc": "review class notes（複習課堂筆記）",
+      "ex": "Ten minutes of review every evening prevents last-minute exam panic.",
+      "exZh": "每天晚上複習十分鐘能避免考前臨時抱佛腳的慌張。",
+      "audioW": "sail-listening/audio/G2-L14/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "bizarre",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "奇異的；古怪的",
+      "colloc": "a bizarre rule（古怪的規定）",
+      "ex": "Using ten neon colors on one page creates a bizarre visual mess.",
+      "exZh": "在同一頁使用十種螢光色會造成古怪又雜亂的視覺效果。",
+      "audioW": "sail-listening/audio/G2-L14/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "strict",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴格的；嚴謹的",
+      "colloc": "follow a strict format（遵守嚴格格式）",
+      "ex": "You do not need a strict template to keep tidy study notes.",
+      "exZh": "你不需要遵守死板的格式也能做出整齊的讀書筆記。",
+      "audioW": "sail-listening/audio/G2-L14/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "compliance",
+      "type": "word",
+      "pos": "n.",
+      "zh": "遵守；服從",
+      "colloc": "blind compliance（盲目遵從）",
+      "ex": "Real learning depends on curiosity rather than strict compliance with rules.",
+      "exZh": "真正的學習仰賴好奇心，而不是一味嚴格遵從規定。",
+      "audioW": "sail-listening/audio/G2-L14/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "compensate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "補償；彌補",
+      "colloc": "compensate for slow speed（彌補速度較慢）",
+      "ex": "Smart abbreviations help handwritten notes compensate for slower writing speed.",
+      "exZh": "聰明的縮寫能讓手寫筆記彌補書寫速度較慢的缺點。",
+      "audioW": "sail-listening/audio/G2-L14/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "blindly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "盲目地；不加思索地",
+      "colloc": "copy blindly（盲目抄寫）",
+      "ex": "Students who type blindly often forget the lecture by the next morning.",
+      "exZh": "盲目打字記錄的學生隔天早上常常就把課堂內容忘光了。",
+      "audioW": "sail-listening/audio/G2-L14/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "comparable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可比較的；相當的",
+      "colloc": "comparable results（相當的結果）",
+      "ex": "Tablet styluses can offer memory benefits comparable to traditional ink pens.",
+      "exZh": "平板觸控筆能帶來與傳統墨水筆相當的記憶效果。",
+      "audioW": "sail-listening/audio/G2-L14/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "standard",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "標準；水準；常規的",
+      "colloc": "a standard notebook（標準筆記本）",
+      "ex": "A standard grid notebook works well for both math graphs and essays.",
+      "exZh": "一本標準的方格筆記本對數學圖表和作文都很實用。",
+      "audioW": "sail-listening/audio/G2-L14/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "reject",
+      "type": "word",
+      "pos": "v.",
+      "zh": "拒絕；排斥；否決",
+      "colloc": "reject digital tools（排斥數位工具）",
+      "ex": "Good study habits do not require us to reject laptops completely.",
+      "exZh": "良好的讀書習慣並不要求我們完全排斥筆電。",
+      "audioW": "sail-listening/audio/G2-L14/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "reserve",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "保留；預留；預訂",
+      "colloc": "reserve space for summaries（預留空間寫摘要）",
+      "ex": "Always reserve the bottom margin for a two-sentence chapter summary.",
+      "exZh": "務必把頁面底部留白，用來寫兩句話的章節摘要。",
+      "audioW": "sail-listening/audio/G2-L14/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "certainty",
+      "type": "word",
+      "pos": "n.",
+      "zh": "確定性；確信",
+      "colloc": "with certainty（確信地）",
+      "ex": "No single study tool guarantees top grades with complete certainty.",
+      "exZh": "沒有任何單一學習工具能百分之百保證拿高分。",
+      "audioW": "sail-listening/audio/G2-L14/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "storage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "儲存；存放空間",
+      "colloc": "cloud storage（雲端儲存）",
+      "ex": "Digital files offer convenient cloud storage and instant keyword search.",
+      "exZh": "數位檔案提供方便的雲端儲存與即時關鍵字搜尋功能。",
+      "audioW": "sail-listening/audio/G2-L14/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "pleasant",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "愉快的；舒適的",
+      "colloc": "a pleasant writing feel（舒適的書寫手感）",
+      "ex": "Smooth paper and a comfortable grip create a pleasant writing experience.",
+      "exZh": "滑順的紙張加上好握的筆桿能帶來愉快的書寫體驗。",
+      "audioW": "sail-listening/audio/G2-L14/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "routine",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "日常慣例；例行公事",
+      "colloc": "a daily study routine（每日讀書慣例）",
+      "ex": "Turning review into a calm evening routine reduces test anxiety.",
+      "exZh": "把複習變成平靜的夜間慣例能減輕考試焦慮。",
+      "audioW": "sail-listening/audio/G2-L14/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "bound",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "必定的；一定會……的",
+      "colloc": "be bound to improve（必定會進步）",
+      "ex": "When you rewrite ideas clearly, your recall is bound to improve.",
+      "exZh": "當你把想法清楚重寫時，你的記憶回想能力必定會進步。",
+      "audioW": "sail-listening/audio/G2-L14/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "jot down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "匆匆記下；草草寫下",
+      "colloc": "jot down key phrases（匆匆記下關鍵片語）",
+      "ex": "Keep a small notepad nearby to jot down sudden ideas during reading.",
+      "exZh": "在手邊放一本小便條紙，好在閱讀時匆匆記下突發靈感。",
+      "audioW": "sail-listening/audio/G2-L14/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "pop out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "顯眼跳出；一目了然",
+      "colloc": "make headings pop out（讓標題顯眼跳出）",
+      "ex": "Soft pastel borders help key dates pop out on a crowded page.",
+      "exZh": "柔和的粉彩邊框能讓重要日期在滿滿一頁中顯眼跳出。",
+      "audioW": "sail-listening/audio/G2-L14/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "at a glance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一眼看出；看一眼就明白",
+      "colloc": "spot errors at a glance（一眼看出錯誤）",
+      "ex": "Well-spaced headings let you review an entire unit at a glance.",
+      "exZh": "間距得宜的標題能讓你看一眼就掌握整個單元的重點。",
+      "audioW": "sail-listening/audio/G2-L14/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "get stuck on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "卡在……；陷入瓶頸",
+      "colloc": "get stuck on one detail（卡在某個細節）",
+      "ex": "Do not get stuck on neat spelling while the teacher is speaking.",
+      "exZh": "老師還在講課時，別卡在要把字寫得工整這件事上。",
+      "audioW": "sail-listening/audio/G2-L14/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "depend on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "仰賴……；取決於……",
+      "colloc": "depend on your learning goal（取決於學習目標）",
+      "ex": "Choosing paper or a laptop should depend on the task ahead.",
+      "exZh": "選擇紙本還是筆電應該取決於眼前的學習任務。",
+      "audioW": "sail-listening/audio/G2-L14/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "in one's own words",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "用自己的話說",
+      "colloc": "explain in your own words（用自己的話解釋）",
+      "ex": "Rewriting definitions in your own words strengthens long-term memory.",
+      "exZh": "用自己的話改寫定義能強化長期記憶。",
+      "audioW": "sail-listening/audio/G2-L14/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "sink in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "被充分理解；銘記於心",
+      "colloc": "let the lesson sink in（讓課程內容被吸收）",
+      "ex": "Pausing to sketch a quick example helps complex theories sink in.",
+      "exZh": "停下來畫個簡短例子能幫助複雜的理論真正被理解吸收。",
+      "audioW": "sail-listening/audio/G2-L14/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "go over",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "複習；仔細檢查",
+      "colloc": "go over highlighted terms（複習畫線的術語）",
+      "ex": "We stayed in the library to go over our chemistry notes together.",
+      "exZh": "我們留在圖書館一起仔細複習化學筆記。",
+      "audioW": "sail-listening/audio/G2-L14/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "make sense of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "理解；弄懂",
+      "colloc": "make sense of messy notes（弄懂凌亂的筆記）",
+      "ex": "It took twenty minutes to make sense of my hurried biology notes.",
+      "exZh": "我花了二十分鐘才弄懂自己匆忙寫下的生物筆記。",
+      "audioW": "sail-listening/audio/G2-L14/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "keep track of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "掌握；記錄……的進度",
+      "colloc": "keep track of deadlines（掌握截止日期）",
+      "ex": "A weekly planner helps busy students keep track of project deadlines.",
+      "exZh": "週計畫本能幫助忙碌的學生掌握各項報告的截止日期。",
+      "audioW": "sail-listening/audio/G2-L14/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "take in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "吸收；理解（資訊）",
+      "colloc": "take in new material（吸收新教材）",
+      "ex": "When a speaker talks quickly, writing short cues helps you take in more.",
+      "exZh": "講者語速很快時，寫下簡短提示詞有助於你吸收更多資訊。",
+      "audioW": "sail-listening/audio/G2-L14/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "brush up on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "溫習；重溫（舊知）",
+      "colloc": "brush up on grammar rules（溫習文法規則）",
+      "ex": "Before the mock test, I brushed up on last term's history timelines.",
+      "exZh": "模擬考前，我重溫了上學期的歷史時間軸。",
+      "audioW": "sail-listening/audio/G2-L14/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "stick with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "堅持；持續使用",
+      "colloc": "stick with one system（持續使用一套系統）",
+      "ex": "Pick a simple note layout you enjoy and stick with it all term.",
+      "exZh": "挑選一個你喜歡的簡單筆記版面，並整學期持續使用。",
+      "audioW": "sail-listening/audio/G2-L14/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "rather than",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；與其……不如",
+      "colloc": "summarize rather than copy（摘要而不是照抄）",
+      "ex": "Focus on main arguments rather than recording every single word spoken.",
+      "exZh": "把重點放在主要論點，而不是逐字記錄說出的每一個字。",
+      "audioW": "sail-listening/audio/G2-L14/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "serve as",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "充當；作為……之用",
+      "colloc": "serve as a quick guide（充當快速指南）",
+      "ex": "The index page at the front serves as a map for exam review.",
+      "exZh": "最前面的目錄頁能充當考前複習的地圖。",
+      "audioW": "sail-listening/audio/G2-L14/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L14/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Research shows that taking notes by handwriting strengthens cognitive comprehension far better than typing blindly.",
+      "zh": "研究顯示，手寫筆記對認知理解力的強化效果遠勝於盲目打字。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c01.mp3",
+      "tokens": [
+        "Research shows that taking notes by ",
+        {
+          "blank": "handwriting"
+        },
+        " strengthens ",
+        {
+          "blank": "cognitive"
+        },
+        " ",
+        {
+          "blank": "comprehension"
+        },
+        " far better than ",
+        {
+          "blank": "typing"
+        },
+        " ",
+        {
+          "blank": "blindly"
+        },
+        "."
+      ],
+      "choices": [
+        "blindly",
+        "cognitive",
+        "comparison",
+        "handwriting",
+        "handwritten",
+        "brightly",
+        "typing",
+        "comprehension",
+        "cognition"
+      ],
+      "phraseNote": "take notes by handwriting（手寫筆記）與 typing blindly（盲目打字）形成鮮明對比。",
+      "tip": "注意 comprehension 字尾的 -sion 讀作 /ʃən/，以及 blindly 裡 d 常弱化輕唸，別誤聽成 brightly。"
+    },
+    {
+      "id": "c02",
+      "text": "Because writing with a pen is slower, pupils must summarize critical arguments in their own words.",
+      "zh": "因為用筆書寫速度較慢，學生必須用自己的話摘要關鍵論點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c02.mp3",
+      "tokens": [
+        "Because writing with a pen is slower, ",
+        {
+          "blank": "pupils"
+        },
+        " must ",
+        {
+          "blank": "summarize"
+        },
+        " ",
+        {
+          "blank": "critical"
+        },
+        " ",
+        {
+          "blank": "arguments"
+        },
+        " in their own ",
+        {
+          "blank": "words"
+        },
+        "."
+      ],
+      "choices": [
+        "critical",
+        "peoples",
+        "summarize",
+        "summary",
+        "arguments",
+        "pupils",
+        "worlds",
+        "clinical",
+        "words"
+      ],
+      "phraseNote": "in one's own words（用自己的話說）是學測與高二寫作高頻片語。",
+      "tip": "留意 pupils 複數尾音 -s 與 critical 的 /kr/ 連音，別和 clinical 混淆。"
+    },
+    {
+      "id": "c03",
+      "text": "Whenever a lecture moves quickly, I jot down brief cues and sketch simple diagrams beside them.",
+      "zh": "每當講課速度加快時，我會匆匆記下簡短提示詞，並在旁邊畫簡易圖表。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c03.mp3",
+      "tokens": [
+        "Whenever a ",
+        {
+          "blank": "lecture"
+        },
+        " moves quickly, I ",
+        {
+          "blank": "jot"
+        },
+        " down ",
+        {
+          "blank": "brief"
+        },
+        " cues and ",
+        {
+          "blank": "sketch"
+        },
+        " simple ",
+        {
+          "blank": "diagrams"
+        },
+        " beside them."
+      ],
+      "choices": [
+        "jog",
+        "scratch",
+        "letter",
+        "sketch",
+        "belief",
+        "brief",
+        "lecture",
+        "diagrams",
+        "jot"
+      ],
+      "phraseNote": "jot down（匆匆記下）常搭配 cues、notes 或 key points 使用。",
+      "tip": "jot down 連讀時 t 會不完全爆破，只聽出停頓；別把 sketch 聽成 scratch。"
+    },
+    {
+      "id": "c04",
+      "text": "Using a soft pastel highlighter selectively helps important exam dates pop out on crowded pages.",
+      "zh": "有選擇性地使用柔和粉彩螢光筆，能讓重要考試日期在滿滿的頁面上顯眼跳出。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c04.mp3",
+      "tokens": [
+        "Using a soft ",
+        {
+          "blank": "pastel"
+        },
+        " ",
+        {
+          "blank": "highlighter"
+        },
+        " ",
+        {
+          "blank": "selectively"
+        },
+        " helps important exam dates ",
+        {
+          "blank": "pop"
+        },
+        " out on ",
+        {
+          "blank": "crowded"
+        },
+        " pages."
+      ],
+      "choices": [
+        "pop",
+        "pastel",
+        "lighter",
+        "crowded",
+        "drop",
+        "postal",
+        "selectively",
+        "highlighter",
+        "collectively"
+      ],
+      "phraseNote": "pop out（顯眼跳出）搭配 selectively（有選擇性地）點出畫重點的技巧。",
+      "tip": "selectively 重音在第二音節 /səˈlektɪvli/，與 collectively 只差開頭子音，要仔細辨別。"
+    },
+    {
+      "id": "c05",
+      "text": "Thoughtful stationery layouts let busy learners sort complex ideas and grasp their logical relation quickly.",
+      "zh": "巧思設計的文具版面能讓忙碌的學習者分類複雜想法，並迅速理解它們的邏輯關聯。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c05.mp3",
+      "tokens": [
+        {
+          "blank": "Thoughtful"
+        },
+        " ",
+        {
+          "blank": "stationery"
+        },
+        " layouts let busy learners ",
+        {
+          "blank": "sort"
+        },
+        " complex ideas and ",
+        {
+          "blank": "grasp"
+        },
+        " their logical ",
+        {
+          "blank": "relation"
+        },
+        " quickly."
+      ],
+      "choices": [
+        "sort",
+        "Thankful",
+        "stationary",
+        "Thoughtful",
+        "stationery",
+        "short",
+        "grasp",
+        "gasp",
+        "relation"
+      ],
+      "phraseNote": "stationery（文具）與 stationary（靜止的）同音異義，須靠語境判斷。",
+      "tip": "注意 grasp 裡的 /r/ 音，別聽成 gasp（喘氣）；sort 與 short 也要靠上下文區分。"
+    },
+    {
+      "id": "c06",
+      "text": "Many seniors still prefer paper notebooks, yet they never completely reject digital cloud storage either.",
+      "zh": "許多高年級學生仍偏愛紙本筆記本，但他們也從未完全排斥數位雲端儲存。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c06.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "seniors"
+        },
+        " still ",
+        {
+          "blank": "prefer"
+        },
+        " paper ",
+        {
+          "blank": "notebooks"
+        },
+        ", yet they never completely ",
+        {
+          "blank": "reject"
+        },
+        " digital cloud ",
+        {
+          "blank": "storage"
+        },
+        " either."
+      ],
+      "choices": [
+        "notebooks",
+        "refer",
+        "prefer",
+        "textbooks",
+        "reject",
+        "project",
+        "seniors",
+        "storage",
+        "serious"
+      ],
+      "phraseNote": "prefer A（偏愛某物）與 reject B（排斥某物）構成平衡的立場表達。",
+      "tip": "prefer 重音在第二音節，別誤聽成 refer；reject 當動詞時重音也在第二音節 /rɪˈdʒekt/。"
+    },
+    {
+      "id": "c07",
+      "text": "Smart abbreviations can easily compensate for slower speed when you record a fast-paced science class.",
+      "zh": "當你記錄節奏緊湊的自然課時，聰明的縮寫能輕鬆彌補較慢的書寫速度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c07.mp3",
+      "tokens": [
+        "Smart ",
+        {
+          "blank": "abbreviations"
+        },
+        " can easily ",
+        {
+          "blank": "compensate"
+        },
+        " for ",
+        {
+          "blank": "slower"
+        },
+        " speed when you ",
+        {
+          "blank": "record"
+        },
+        " a fast-paced ",
+        {
+          "blank": "science"
+        },
+        " class."
+      ],
+      "choices": [
+        "lower",
+        "record",
+        "recall",
+        "observations",
+        "slower",
+        "abbreviations",
+        "science",
+        "compensate",
+        "complete"
+      ],
+      "phraseNote": "compensate for（彌補……）是高二常考的動詞片語搭配。",
+      "tip": "record 當動詞時重音在第二音節 /rɪˈkɔːrd/，與名詞重音在第一音節不同。"
+    },
+    {
+      "id": "c08",
+      "text": "If you reserve the bottom margin for summaries, you can review an entire chapter at a glance.",
+      "zh": "如果你把頁面底部留白用來寫摘要，就能一眼複習完一整章。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c08.mp3",
+      "tokens": [
+        "If you ",
+        {
+          "blank": "reserve"
+        },
+        " the bottom ",
+        {
+          "blank": "margin"
+        },
+        " for ",
+        {
+          "blank": "summaries"
+        },
+        ", you can ",
+        {
+          "blank": "review"
+        },
+        " an entire chapter at a ",
+        {
+          "blank": "glance"
+        },
+        "."
+      ],
+      "choices": [
+        "reverse",
+        "reserve",
+        "chance",
+        "memories",
+        "market",
+        "summaries",
+        "margin",
+        "glance",
+        "review"
+      ],
+      "phraseNote": "at a glance（一眼看出）搭配 reserve... for...（為……預留）。",
+      "tip": "reserve（預留）與 reverse（反轉）發音接近，聽清 /zɜːrv/ 與 /vɜːrs/ 的順序。"
+    },
+    {
+      "id": "c09",
+      "text": "Typing a faithful transcript feels productive, but deep learning depends on how actively you comprehend concepts.",
+      "zh": "打出如實的逐字稿感覺很有效率，但深度學習取決於你多主動地理解概念。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c09.mp3",
+      "tokens": [
+        "Typing a ",
+        {
+          "blank": "faithful"
+        },
+        " ",
+        {
+          "blank": "transcript"
+        },
+        " feels ",
+        {
+          "blank": "productive"
+        },
+        ", but deep learning ",
+        {
+          "blank": "depends"
+        },
+        " on how actively you ",
+        {
+          "blank": "comprehend"
+        },
+        " concepts."
+      ],
+      "choices": [
+        "fearful",
+        "comprehend",
+        "defends",
+        "transfer",
+        "protective",
+        "transcript",
+        "productive",
+        "faithful",
+        "depends"
+      ],
+      "phraseNote": "depend on（取決於……）後常接 how 或 what 引導的名詞子句。",
+      "tip": "productive（有效率的）與 protective（保護的）只差中間子音 /d/ 和 /t/，須留意語境。"
+    },
+    {
+      "id": "c10",
+      "text": "Color coding vocabulary by topic serves as a visual reminder whenever you brush up on lessons.",
+      "zh": "依主題用顏色標記單字，能在你溫習課程時充當視覺提醒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c10.mp3",
+      "tokens": [
+        "Color ",
+        {
+          "blank": "coding"
+        },
+        " vocabulary by ",
+        {
+          "blank": "topic"
+        },
+        " ",
+        {
+          "blank": "serves"
+        },
+        " as a visual ",
+        {
+          "blank": "reminder"
+        },
+        " whenever you ",
+        {
+          "blank": "brush"
+        },
+        " up on lessons."
+      ],
+      "choices": [
+        "serves",
+        "remainder",
+        "coding",
+        "coating",
+        "reminder",
+        "topic",
+        "saves",
+        "brush",
+        "typical"
+      ],
+      "phraseNote": "serve as（充當）與 brush up on（溫習舊知）都是實用搭配。",
+      "tip": "reminder（提醒物）與 remainder（剩餘物）發音相似，注意第二音節是 /maɪn/ 而非 /meɪn/。"
+    },
+    {
+      "id": "c11",
+      "text": "Rather than getting stuck on neat handwriting, capture the main structure before the speaker moves on.",
+      "zh": "與其卡在字跡工不工整，不如在講者切換主題前先抓住主要架構。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c11.mp3",
+      "tokens": [
+        {
+          "blank": "Rather"
+        },
+        " than getting ",
+        {
+          "blank": "stuck"
+        },
+        " on ",
+        {
+          "blank": "neat"
+        },
+        " handwriting, ",
+        {
+          "blank": "capture"
+        },
+        " the main ",
+        {
+          "blank": "structure"
+        },
+        " before the speaker moves on."
+      ],
+      "choices": [
+        "stuck",
+        "capture",
+        "neat",
+        "near",
+        "structure",
+        "Whether",
+        "Rather",
+        "chapter",
+        "struck"
+      ],
+      "phraseNote": "rather than（與其……不如）搭配 get stuck on（卡在……）。",
+      "tip": "stuck（卡住）和 struck（擊中）只差一個 /r/ 音；capture 與 chapter 也要仔細區分。"
+    },
+    {
+      "id": "c12",
+      "text": "A smooth pen and thick paper create a pleasant writing routine that students gladly stick with.",
+      "zh": "滑順的筆與厚實的紙能營造愉快的書寫慣例，讓學生樂意持續使用。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c12.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "smooth"
+        },
+        " pen and ",
+        {
+          "blank": "thick"
+        },
+        " paper create a ",
+        {
+          "blank": "pleasant"
+        },
+        " writing ",
+        {
+          "blank": "routine"
+        },
+        " that students gladly ",
+        {
+          "blank": "stick"
+        },
+        " with."
+      ],
+      "choices": [
+        "smart",
+        "routine",
+        "stick",
+        "thick",
+        "thin",
+        "pleasant",
+        "route",
+        "smooth",
+        "present"
+      ],
+      "phraseNote": "stick with（堅持使用）常用於習慣、計畫或學習工具。",
+      "tip": "pleasant 重音在第一音節 /ˈplezənt/，與 present（禮物/呈現）發音接近，靠文意分辨。"
+    },
+    {
+      "id": "c13",
+      "text": "Switching from tablets back to grid notebooks helped Maya make sense of confusing chemistry formulas.",
+      "zh": "從平板改回方格筆記本幫助瑪雅弄懂了令人困惑的化學公式。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Switching"
+        },
+        " from ",
+        {
+          "blank": "tablets"
+        },
+        " back to ",
+        {
+          "blank": "grid"
+        },
+        " notebooks helped Maya make ",
+        {
+          "blank": "sense"
+        },
+        " of confusing chemistry ",
+        {
+          "blank": "formulas"
+        },
+        "."
+      ],
+      "choices": [
+        "tables",
+        "grid",
+        "Switching",
+        "since",
+        "formulas",
+        "tablets",
+        "sense",
+        "great",
+        "Stretching"
+      ],
+      "phraseNote": "switch from A to B（從 A 轉換到 B）與 make sense of（弄懂）。",
+      "tip": "sense /sens/ 與 since /sɪns/ 母音不同，搭配 make 一定是 make sense of。"
+    },
+    {
+      "id": "c14",
+      "text": "Studies show that writing with a tablet stylus produces comparable memory gains to traditional ink pens.",
+      "zh": "研究顯示，使用平板觸控筆書寫所帶來的記憶成效與傳統墨水筆相當。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c14.mp3",
+      "tokens": [
+        "Studies show that ",
+        {
+          "blank": "writing"
+        },
+        " with a tablet ",
+        {
+          "blank": "stylus"
+        },
+        " produces ",
+        {
+          "blank": "comparable"
+        },
+        " memory ",
+        {
+          "blank": "gains"
+        },
+        " to ",
+        {
+          "blank": "traditional"
+        },
+        " ink pens."
+      ],
+      "choices": [
+        "traditional",
+        "comparable",
+        "gains",
+        "stylus",
+        "reading",
+        "games",
+        "writing",
+        "styles",
+        "comfortable"
+      ],
+      "phraseNote": "comparable to（與……相當/可比擬）是學術與新聞聽力高頻搭配。",
+      "tip": "comparable 重音在第一音節 /ˈkɑːmpərəbəl/，別和 comfortable 混淆。"
+    },
+    {
+      "id": "c15",
+      "text": "Strict compliance with a bizarre notebook template rarely helps complex ideas sink in before exams.",
+      "zh": "嚴格遵從古怪的筆記模板，很少能幫助複雜想法在考前真正被吸收。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c15.mp3",
+      "tokens": [
+        {
+          "blank": "Strict"
+        },
+        " ",
+        {
+          "blank": "compliance"
+        },
+        " with a ",
+        {
+          "blank": "bizarre"
+        },
+        " notebook ",
+        {
+          "blank": "template"
+        },
+        " rarely helps complex ideas ",
+        {
+          "blank": "sink"
+        },
+        " in before exams."
+      ],
+      "choices": [
+        "temple",
+        "compliance",
+        "appliance",
+        "Direct",
+        "Strict",
+        "busy",
+        "bizarre",
+        "template",
+        "sink"
+      ],
+      "phraseNote": "compliance with（遵守……）與 sink in（被充分理解吸收）。",
+      "tip": "compliance（遵守）與 appliance（家電）押韻，注意開頭 /kəm/ 音。"
+    },
+    {
+      "id": "c16",
+      "text": "Although no tool promises top scores with certainty, steady evening review is bound to pay off.",
+      "zh": "雖然沒有任何工具能百分之百保證高分，但穩定的夜間複習必定會有回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c16.mp3",
+      "tokens": [
+        "Although no tool ",
+        {
+          "blank": "promises"
+        },
+        " top ",
+        {
+          "blank": "scores"
+        },
+        " with ",
+        {
+          "blank": "certainty"
+        },
+        ", ",
+        {
+          "blank": "steady"
+        },
+        " evening review is ",
+        {
+          "blank": "bound"
+        },
+        " to pay off."
+      ],
+      "choices": [
+        "scores",
+        "certainly",
+        "bound",
+        "study",
+        "practices",
+        "stores",
+        "promises",
+        "certainty",
+        "steady"
+      ],
+      "phraseNote": "with certainty（確信地）與 be bound to（必定會……）。",
+      "tip": "certainty（名詞）結尾是 /ti/，certainly（副詞）結尾是 /li/，留意詞性與尾音。"
+    },
+    {
+      "id": "c17",
+      "text": "When we went over our biology notes together, I realized how much information I failed to take in.",
+      "zh": "當我們一起複習生物筆記時，我才發現自己漏吸收了多少資訊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c17.mp3",
+      "tokens": [
+        "When we ",
+        {
+          "blank": "went"
+        },
+        " over our ",
+        {
+          "blank": "biology"
+        },
+        " notes together, I ",
+        {
+          "blank": "realized"
+        },
+        " how much information I ",
+        {
+          "blank": "failed"
+        },
+        " to ",
+        {
+          "blank": "take"
+        },
+        " in."
+      ],
+      "choices": [
+        "released",
+        "take",
+        "filled",
+        "biography",
+        "realized",
+        "sent",
+        "went",
+        "biology",
+        "failed"
+      ],
+      "phraseNote": "go over（複習）與 take in（吸收資訊）在課堂情境極為常見。",
+      "tip": "realized（領悟）與 released（釋放）字形音感相近，留意 /ˈriːəlaɪzd/ 的三音節。"
+    },
+    {
+      "id": "c18",
+      "text": "A weekly planner makes it effortless to keep track of essays, quizzes, and group project deadlines.",
+      "zh": "週計畫本讓掌握作文、小考與小組報告的截止日期變得毫不費力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c18.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "weekly"
+        },
+        " planner makes it ",
+        {
+          "blank": "effortless"
+        },
+        " to keep ",
+        {
+          "blank": "track"
+        },
+        " of essays, ",
+        {
+          "blank": "quizzes"
+        },
+        ", and group project ",
+        {
+          "blank": "deadlines"
+        },
+        "."
+      ],
+      "choices": [
+        "deadlines",
+        "weakly",
+        "effortless",
+        "trick",
+        "quizzes",
+        "weekly",
+        "choices",
+        "track",
+        "endless"
+      ],
+      "phraseNote": "keep track of（掌握/追蹤進度）是高頻生活與學業片語。",
+      "tip": "weekly（每週的）與 weakly（虛弱地）完全同音，靠後方的 planner 判斷。"
+    },
+    {
+      "id": "c19",
+      "text": "Standard lined paper works well for essays, whereas dotted pages offer greater freedom for sketching charts.",
+      "zh": "標準橫線紙適合寫作文，而點陣頁則為畫圖表提供更大的自由度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Standard"
+        },
+        " ",
+        {
+          "blank": "lined"
+        },
+        " paper works well for essays, ",
+        {
+          "blank": "whereas"
+        },
+        " dotted pages offer greater ",
+        {
+          "blank": "freedom"
+        },
+        " for ",
+        {
+          "blank": "sketching"
+        },
+        " charts."
+      ],
+      "choices": [
+        "whereas",
+        "wherever",
+        "linked",
+        "Standard",
+        "Standing",
+        "sketching",
+        "freedom",
+        "freeway",
+        "lined"
+      ],
+      "phraseNote": "whereas（然而/反之）用來對比兩種筆記紙張的特性。",
+      "tip": "lined（有橫線的）與 linked（連結的）尾音不同，留意 /laɪnd/ 的鼻音。"
+    },
+    {
+      "id": "c20",
+      "text": "By combining handwritten study outlines with searchable digital backups, students enjoy the strengths of both worlds.",
+      "zh": "將手寫讀書大綱與可搜尋的數位備份結合，學生就能兼具兩者的優勢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/c20.mp3",
+      "tokens": [
+        "By ",
+        {
+          "blank": "combining"
+        },
+        " handwritten study ",
+        {
+          "blank": "outlines"
+        },
+        " with ",
+        {
+          "blank": "searchable"
+        },
+        " digital ",
+        {
+          "blank": "backups"
+        },
+        ", students enjoy the ",
+        {
+          "blank": "strengths"
+        },
+        " of both worlds."
+      ],
+      "choices": [
+        "packups",
+        "outlines",
+        "searchable",
+        "combining",
+        "suitable",
+        "comparing",
+        "backups",
+        "strengths",
+        "online"
+      ],
+      "phraseNote": "combine A with B（將 A 與 B 結合）呈現折衷且務實的學習策略。",
+      "tip": "strengths 結尾有 /ŋθs/ 複子音，聽音時常略輕，要搭配 both worlds 確認複數。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "handwriting / comprehension",
+      "sentence": "Although typing lets students capture nearly every word a teacher says, handwritten notes usually lead to stronger comprehension because your brain has to filter ideas first.",
+      "sentenceZh": "雖然打字能讓學生記下老師說的幾乎每一個字，但手寫筆記通常會帶來更強的理解力，因為大腦必須先過濾想法。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m01.mp3",
+      "prompt": "說話者認為手寫筆記較有助於理解的主要原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "手寫速度比打字更快，能記錄更多課堂細節"
+        },
+        {
+          "key": "B",
+          "text": "老師講課時通常會特別放慢速度配合手寫學生"
+        },
+        {
+          "key": "C",
+          "text": "手寫過程迫使大腦先篩選並處理資訊，而非照單全收"
+        },
+        {
+          "key": "D",
+          "text": "使用電腦打字容易造成螢幕反光，影響學生視力"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "句中用 Although 讓步承認打字記得多，轉折後點出核心立場：手寫需要大腦先過濾（filter）想法，因此更能深化理解。",
+      "phraseNote": "capture nearly every word（記下幾乎每個字）vs. filter ideas first（先過濾想法）",
+      "tip": "聽到 Although 開頭的長句，重心一定放在後半句的主子句與 because 引導的原因。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "selectively / highlighter",
+      "sentence": "Painting half the textbook bright yellow may look colorful, yet highlighting selectively with one soft pastel tone makes key arguments pop out much faster during review.",
+      "sentenceZh": "把半本課本塗成亮黃色或許看起來很繽紛，但用一種柔和粉彩色有選擇性地畫重點，會讓關鍵論點在複習時更快跳出來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m02.mp3",
+      "prompt": "關於使用螢光筆畫重點，說話者持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "節制且有選擇地標記，比大面積塗滿亮色更能幫助複習"
+        },
+        {
+          "key": "B",
+          "text": "整頁塗滿亮黃色能讓課本更美觀，也能提振讀書精神"
+        },
+        {
+          "key": "C",
+          "text": "考前複習時應該完全避免使用任何顏色的螢光筆"
+        },
+        {
+          "key": "D",
+          "text": "柔和粉彩色的墨水容易淡掉，只適合用來標記標題"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "yet 轉折後明確建議「有選擇地標記（highlighting selectively）」搭配柔和色調，反對大面積塗滿。",
+      "phraseNote": "highlight selectively（有選擇性地畫重點）；pop out（顯眼跳出）",
+      "tip": "留意轉折詞 yet 後面的句子，這才是說話者真正推薦的做法。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "reject / storage",
+      "sentence": "Praising paper notebooks doesn't mean we should reject laptops altogether; digital files are still unbeatable when you need cloud storage and instant keyword search.",
+      "sentenceZh": "稱讚紙本筆記本並不代表我們該完全排斥筆電；當你需要雲端儲存與即時關鍵字搜尋時，數位檔案仍然無可取代。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m03.mp3",
+      "prompt": "說話者對紙本筆記與數位工具的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "建議學生全面捨棄紙本筆記，改用雲端管理資料"
+        },
+        {
+          "key": "B",
+          "text": "認為筆電只會讓人分心，課堂上應該全面禁止使用"
+        },
+        {
+          "key": "C",
+          "text": "覺得數位檔案容易遺失，不如紙本筆記本安全可靠"
+        },
+        {
+          "key": "D",
+          "text": "肯定紙本的優點，但也認同數位工具在儲存與搜尋上的長處"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "doesn't mean we should reject... altogether 表示「不代表要完全排斥」，分號後肯定數位工具的優勢，展現平衡觀點。",
+      "phraseNote": "reject... altogether（完全排斥……）；cloud storage（雲端儲存）",
+      "tip": "聽到 doesn't mean（不代表）時，要預期說話者接下來會提出折衷或平衡的立場。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "get stuck on / routine",
+      "sentence": "I used to spend half an hour redrawing crooked arrows until my notes looked magazine-worthy, only to realize I hadn't memorized a single biology term.",
+      "sentenceZh": "我過去常花半小時重畫歪掉的箭頭，直到筆記看起來像雜誌一樣精美，結果卻發現自己一個生物術語也沒記住。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m04.mp3",
+      "prompt": "說話者分享這段經驗是想提醒聽眾什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "畫出整齊的箭頭與插圖是背好生物術語的必備條件"
+        },
+        {
+          "key": "B",
+          "text": "過度執著於筆記外觀精美，反而可能忽略真正的吸收與記憶"
+        },
+        {
+          "key": "C",
+          "text": "每天花半小時重抄筆記就能輕鬆應付生物考試"
+        },
+        {
+          "key": "D",
+          "text": "參考雜誌版面來做筆記能大幅縮短課後複習時間"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "only to realize（結果卻發現……）帶出反諷與反思，指出過度追求美觀（magazine-worthy）卻本末倒置。",
+      "phraseNote": "only to realize（結果卻發現）；memorize a term（記住術語）",
+      "tip": "注意 only to + 原形動詞常表達「出乎意料或令人遺憾的結果」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "comparable / stylus",
+      "sentence": "If carrying five heavy notebooks hurts your shoulders, switching to a tablet with a stylus can deliver cognitive benefits surprisingly comparable to writing on paper.",
+      "sentenceZh": "如果背五本厚重筆記本會讓肩膀痠痛，改用搭配觸控筆的平板所帶來的認知效益，其實與紙上書寫驚人地相當。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m05.mp3",
+      "prompt": "說話者對使用平板搭配觸控筆做筆記的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然比較輕便，但記憶效果遠不如傳統紙本筆記"
+        },
+        {
+          "key": "B",
+          "text": "只適合美術課畫草圖，不適合用來記錄一般學科"
+        },
+        {
+          "key": "C",
+          "text": "既能減輕書包負擔，又能保有與紙上書寫相近的學習效果"
+        },
+        {
+          "key": "D",
+          "text": "價格太過昂貴，不值得高中生為了減輕重量而購買"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "comparable to（與……相當）是關鍵評價詞，說明平板配觸控筆能兼顧輕便與手寫的認知優勢。",
+      "phraseNote": "comparable to（與……相當）；cognitive benefits（認知效益）",
+      "tip": "抓住形容詞 comparable（相當的），就能判斷說話者持正面肯定的態度。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "blindly / faithful",
+      "sentence": "A faithful word-for-word transcript might calm your nerves during a rapid lecture, yet it rarely forces your mind to process how one idea connects to the next.",
+      "sentenceZh": "如實的逐字稿或許能在快節奏的講課中安撫你的焦慮，但它很少迫使你的大腦去思考想法之間如何連結。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m06.mp3",
+      "prompt": "關於逐字記錄講課內容，說話者的立場為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然當下能帶來安心感，但對建立深層理解幫助有限"
+        },
+        {
+          "key": "B",
+          "text": "是應付語速過快的老師時最有效且最推薦的學習策略"
+        },
+        {
+          "key": "C",
+          "text": "只要課後多念幾遍逐字稿，自然就能理清所有概念關聯"
+        },
+        {
+          "key": "D",
+          "text": "會讓學生在課堂上變得更緊張，無法專心聽講"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "calm your nerves（安撫焦慮）是表面好處，yet it rarely... 點出真正缺陷：缺乏思考概念連結的過程。",
+      "phraseNote": "word-for-word transcript（逐字稿）；calm one's nerves（安撫緊張情緒）",
+      "tip": "聽到 might... yet rarely... 的句型，就能鎖定「雖有小好處但本質不足」的批判立場。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "strict / compliance",
+      "sentence": "Don't feel pressured to copy every fancy layout you see online; strict compliance with someone else's system matters far less than finding a style you'll actually review.",
+      "sentenceZh": "別覺得有壓力要去模仿網路上看到的每種花俏版面；嚴格遵從別人的系統遠不如找到一種你真的會拿來複習的風格重要。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m07.mp3",
+      "prompt": "說話者最希望聽眾採納哪項建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "盡量照著網路熱門範本練習，才能養成整齊的筆記習慣"
+        },
+        {
+          "key": "B",
+          "text": "每學期都應該更換新的筆記系統，以保持讀書的新鮮感"
+        },
+        {
+          "key": "C",
+          "text": "筆記排版越花俏複雜，考前複習的意願就越高"
+        },
+        {
+          "key": "D",
+          "text": "不必盲從他人的格式，適合自己且能實際複習才最關鍵"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "matters far less than（遠不如……重要）清楚比較兩者輕重，強調實用與願意複習才是重點。",
+      "phraseNote": "strict compliance with（嚴格遵從）；matter far less than（遠不如……重要）",
+      "tip": "比較級結構 A matters far less than B，說話者支持的永遠是 B。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "reserve / at a glance",
+      "sentence": "Leaving the bottom fifth of every page blank feels wasteful at first, but reserving that space for a two-line summary lets you grasp the whole lesson at a glance.",
+      "sentenceZh": "把每一頁最底下的五分之一留白一開始感覺很浪費，但預留那個空間寫兩行摘要，能讓你一眼掌握整堂課的重點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m08.mp3",
+      "prompt": "說話者為什麼推薦在筆記頁面底部留白？",
+      "options": [
+        {
+          "key": "A",
+          "text": "可以減少紙張油墨滲透，讓背面書寫時更乾淨"
+        },
+        {
+          "key": "B",
+          "text": "雖然看似浪費版面，卻能用來寫精簡摘要以利快速回顧"
+        },
+        {
+          "key": "C",
+          "text": "老師批改筆記時才有足夠空間寫評語和打分數"
+        },
+        {
+          "key": "D",
+          "text": "能讓筆記本更快寫完，增加學習的成就感"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "feels wasteful at first 是讓步，but 後說明預留空間寫摘要能讓人一眼掌握整課重點。",
+      "phraseNote": "reserve space for（預留空間給……）；at a glance（一眼看出）",
+      "tip": "注意 at first... but... 結構，說話者透過先承認疑慮再反駁來加強說服力。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "compensate / jot down",
+      "sentence": "You don't need to write full sentences to keep up; developing a handful of personal symbols easily compensates for the slower pace of a pen.",
+      "sentenceZh": "你不需要寫出完整句子才能跟上進度；建立幾個個人專用符號就能輕鬆彌補手寫較慢的速度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m09.mp3",
+      "prompt": "說話者想解決學習者的什麼困擾？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心手寫速度太慢而跟不上老師講課節奏的問題"
+        },
+        {
+          "key": "B",
+          "text": "不知道該如何寫出文法完全正確的英文長句"
+        },
+        {
+          "key": "C",
+          "text": "買不到書寫滑順、出墨穩定的筆記用筆"
+        },
+        {
+          "key": "D",
+          "text": "課堂上容易忘記自己畫過的符號代表什麼意思"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "keep up（跟上進度）與 compensates for the slower pace（彌補較慢速度）直接回應「手寫太慢怕跟不上」的擔憂。",
+      "phraseNote": "keep up（跟上進度）；compensate for（彌補）",
+      "tip": "聽到 don't need to... easily compensates for...，可判斷這是在提出化解瓶頸的實用技巧。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "pleasant / routine",
+      "sentence": "It may sound trivial, yet choosing a pen with a comfortable grip and paper that doesn't bleed makes sitting down to study a much more pleasant routine.",
+      "sentenceZh": "這聽起來或許微不足道，但挑選一支好握的筆和不透墨的紙，能讓坐下來讀書變成愉快得多的日常習慣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m10.mp3",
+      "prompt": "說話者對挑選文具的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "文具只是身外之物，對學習動機完全沒有影響"
+        },
+        {
+          "key": "B",
+          "text": "應該花大錢購買最頂級的進口文具才能考出好成績"
+        },
+        {
+          "key": "C",
+          "text": "看似細微的書寫手感細節，其實能提升讀書的愉悅感與意願"
+        },
+        {
+          "key": "D",
+          "text": "只要紙張夠厚不透墨，筆桿舒不舒服並不重要"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "may sound trivial, yet... 表示「看似小事，實則重要」，強調舒適的文具能改善讀書體驗。",
+      "phraseNote": "sound trivial（聽起來微不足道）；bleed（墨水暈開／透背）",
+      "tip": "注意 trivial（瑣碎的）後接 yet，通常代表說話者其實很重視這件事。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "bizarre / code",
+      "sentence": "Color coding works wonders when you stick to two or three clear meanings, whereas using eight different hues turns your notebook into a bizarre rainbow puzzle.",
+      "sentenceZh": "當你只固定使用兩三種明確意義的顏色標記時效果絕佳，反之用上八種不同色彩會讓筆記本變成古怪的彩虹謎題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m11.mp3",
+      "prompt": "說話者對「用顏色標記筆記」提出什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "顏色越多越能刺激大腦視覺記憶，建議至少準備八種筆"
+        },
+        {
+          "key": "B",
+          "text": "完全不要使用彩色筆，全部用黑筆書寫最容易專心"
+        },
+        {
+          "key": "C",
+          "text": "每個章節都應該重新設定一套全新的顏色規則"
+        },
+        {
+          "key": "D",
+          "text": "顏色種類應該精簡明確，過度繽紛反而會造成視覺混亂"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "work wonders（效果絕佳）搭配 two or three clear meanings，whereas 後用 bizarre rainbow puzzle 批評過度用色。",
+      "phraseNote": "work wonders（產生奇效）；turn A into B（把 A 變成 B）",
+      "tip": "whereas 用來強烈對比兩種做法，後半句的 bizarre（古怪的）帶有明顯負面評價。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "sketch / relation",
+      "sentence": "Whenever history dates start blurring together in my head, sketching a quick timeline helps me see the cause-and-effect relation far better than rereading paragraphs.",
+      "sentenceZh": "每當歷史年代在我腦中開始混成一團時，快速畫一條時間軸比反覆重讀段落更能幫我看清因果關聯。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m12.mp3",
+      "prompt": "當歷史事件容易混淆時，說話者認為哪種做法最有效？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把課本段落大聲朗讀好幾遍直到完全背起來"
+        },
+        {
+          "key": "B",
+          "text": "透過繪製簡易時間軸來釐清事件間的因果關係"
+        },
+        {
+          "key": "C",
+          "text": "把所有歷史年代做成抽認卡，隨機抽考自己"
+        },
+        {
+          "key": "D",
+          "text": "跳過容易搞混的年代，直接看章節最後的練習題"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "far better than rereading paragraphs 直接指出「畫時間軸」優於「反覆重讀文字」。",
+      "phraseNote": "blur together（混成一團）；cause-and-effect relation（因果關聯）",
+      "tip": "聽到 A helps me... far better than B，直接鎖定 A 為說話者推崇的方法。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "certainty / bound",
+      "sentence": "No single notebook brand can promise an A with certainty, but reviewing your own summarized pages for ten minutes each night is bound to strengthen recall.",
+      "sentenceZh": "沒有任何單一筆記本品牌能保證拿高分，但每晚花十分鐘複習自己整理的摘要頁，必定能強化記憶回想。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m13.mp3",
+      "prompt": "說話者認為要真正提升記憶力，關鍵在於什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "持續且規律地複習自己親手整理過的筆記內容"
+        },
+        {
+          "key": "B",
+          "text": "挑選市面上口碑最好、最受歡迎的筆記本品牌"
+        },
+        {
+          "key": "C",
+          "text": "考前熬夜一口氣把所有課本從頭到尾讀完"
+        },
+        {
+          "key": "D",
+          "text": "把同學的高分筆記影印下來反覆背誦"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "否定「靠品牌保證高分」，用 but 轉折點出核心：每晚十分鐘複習自己整理的摘要（bound to strengthen recall）。",
+      "phraseNote": "with certainty（確定地）；be bound to（必定會）",
+      "tip": "be bound to 表示極高把握的推論，常是說話者最核心的結論所在。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "switch / depend on",
+      "sentence": "Some classmates think I'm inconsistent for using paper in literature and a laptop in computer lab, yet your tool should always depend on the nature of the subject.",
+      "sentenceZh": "有些同學覺得我文學課用紙本、電腦課用筆電很反覆，但你的工具本來就該取決於科目的性質。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m14.mp3",
+      "prompt": "說話者如何回應同學對自己學習習慣的質疑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "承認自己確實三心二意，打算之後全部改用筆電"
+        },
+        {
+          "key": "B",
+          "text": "認為所有科目都應該統一用紙本筆記最公平有效"
+        },
+        {
+          "key": "C",
+          "text": "主張依不同學科的特性彈性選擇工具才是合理做法"
+        },
+        {
+          "key": "D",
+          "text": "表示自己只是因為忘了帶筆記本才偶爾使用筆電"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "用 yet 反駁「反覆（inconsistent）」的指控，主張工具選擇應視學科性質（nature of the subject）彈性調整。",
+      "phraseNote": "depend on（取決於）；the nature of the subject（科目的性質）",
+      "tip": "注意 Some people think... yet... 是英文聽力中非常典型的「反駁他人看法、提出自身主張」架構。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "in one's own words / sink in",
+      "sentence": "If you can close your notebook and explain a tough physics principle in your own words, that's the clearest sign the material has genuinely sunk in.",
+      "sentenceZh": "如果你能闔上筆記本，用自己的話解釋一個艱深的物理原理，那就是教材真正被吸收理解的最明確跡象。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m15.mp3",
+      "prompt": "說話者用什麼標準來判斷自己是否真正學會了新知識？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能不能在規定時間內把課本定義一字不漏地默寫出來"
+        },
+        {
+          "key": "B",
+          "text": "筆記本上是否已經用三種顏色畫滿了重點與補充"
+        },
+        {
+          "key": "C",
+          "text": "聽老師講解時有沒有頻頻點頭覺得聽起來很合理"
+        },
+        {
+          "key": "D",
+          "text": "不看筆記時能否用自己的話清楚把原理講出來"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "close your notebook and explain... in your own words 被稱為 clearest sign（最明確的跡象），代表真正吸收（sunk in）。",
+      "phraseNote": "in one's own words（用自己的話）；sink in（真正被理解吸收）",
+      "tip": "聽到 clearest sign（最明確的跡象）就能知道這是說話者定義「真正學會」的判準。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "go over / take in",
+      "sentence": "I used to wait until the night before midterms to go over six weeks of notes, and my brain simply couldn't take in that much material at once.",
+      "sentenceZh": "我以前總是拖到期中考前一晚才去複習六週的筆記，結果大腦根本無法一次吸收那麼多內容。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m16.mp3",
+      "prompt": "說話者對自己過去的複習方式有什麼體悟？",
+      "options": [
+        {
+          "key": "A",
+          "text": "考前一晚臨時抱佛腳最能激發大腦的短期記憶潛能"
+        },
+        {
+          "key": "B",
+          "text": "把好幾週的份量囤積到考前一次複習，會超出大腦負荷"
+        },
+        {
+          "key": "C",
+          "text": "只要筆記寫得夠詳細，考前只看一晚就綽綽有餘"
+        },
+        {
+          "key": "D",
+          "text": "六週的課程內容本來就太多，不該安排在同一次期中考"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "used to（過去常常）搭配 couldn't take in that much material at once（無法一次吸收那麼多），清楚反省拖延複習的弊端。",
+      "phraseNote": "go over（複習）；take in（吸收資訊）",
+      "tip": "聽到 I used to... 往往暗示說話者已經發現過去做法有問題並有所改變。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "sort / keep track of",
+      "sentence": "Before I started sorting handouts into labeled folders by unit, I wasted ten minutes every night just trying to keep track of missing worksheets.",
+      "sentenceZh": "在我開始依單元把講義分類放進貼有標籤的資料夾之前，我每天晚上光是找不見的學習單就浪費十分鐘。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m17.mp3",
+      "prompt": "說話者強調分類整理講義帶來了什麼好處？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能讓老師在抽查資料夾時給予較高的平時成績"
+        },
+        {
+          "key": "B",
+          "text": "可以減少影印講義的紙張浪費，達到環保效果"
+        },
+        {
+          "key": "C",
+          "text": "省下每天翻找遺失學習單的寶貴時間"
+        },
+        {
+          "key": "D",
+          "text": "讓書包變得更輕，不用再帶厚重的課本到校"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Before I started..., I wasted ten minutes... 透過前後對比，凸顯分類歸檔省下了原本浪費的找資料時間。",
+      "phraseNote": "sort A into B（把 A 分類放進 B）；keep track of（掌握去向）",
+      "tip": "Before I started doing X, I wasted... 這種反推句型，正是在強調 X 帶來的正面效益。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "thoughtful / standard",
+      "sentence": "Even a plain standard grid notebook outperforms an expensive designer planner if its quiet dots gently guide your eyes without crowding the page.",
+      "sentenceZh": "只要淡淡的格線能溫柔引導視線而不讓頁面顯得擁擠，就連一本樸素的標準方格本也能勝過昂貴的設計師手帳。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m18.mp3",
+      "prompt": "關於挑選筆記本，說話者的核心觀點為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "實用且不干擾視線的版面設計，比昂貴的品牌更重要"
+        },
+        {
+          "key": "B",
+          "text": "昂貴的設計師手帳紙質較差，不適合用來寫課堂筆記"
+        },
+        {
+          "key": "C",
+          "text": "完全空白沒有格線的紙張比方格紙更容易整理重點"
+        },
+        {
+          "key": "D",
+          "text": "格線顏色越深越明顯，越能幫助學生對齊字跡"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "outperforms（勝過）搭配 quiet dots gently guide your eyes，強調簡約實用的設計價值勝過高價名牌。",
+      "phraseNote": "outperform（表現勝過）；crowd the page（讓頁面擁擠）",
+      "tip": "注意動詞 outperform（勝過），它直接揭示說話者偏好的選項。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "brush up on / serve as",
+      "sentence": "Instead of rereading an entire textbook before finals, I let my one-page chapter maps serve as a quick guide to brush up on weak spots.",
+      "sentenceZh": "期末考前我不會把整本課本重讀一遍，而是讓自己做的一頁式章節地圖充當快速指南，專門溫習弱點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/m19.mp3",
+      "prompt": "說話者在期末考前採取什麼樣的複習策略？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從第一頁開始把整本課本一字不漏地重新讀過"
+        },
+        {
+          "key": "B",
+          "text": "只背誦章節地圖上的標題，完全不看細節內容"
+        },
+        {
+          "key": "C",
+          "text": "請同學幫忙整理重點，自己專注練習考古題"
+        },
+        {
+          "key": "D",
+          "text": "利用精簡的章節地圖快速鎖定並加強自己較弱的部分"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Instead of... 排除整本重讀，後半句點出用一頁式章節地圖精準溫習弱點（weak spots）。",
+      "phraseNote": "serve as（充當）；brush up on（溫習）",
+      "tip": "Instead of A, I do B 句型中，A 是被排除的選項，B 才是說話者的實際做法。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "stick with / rather than",
+      "sentence": "Experimenting with note styles is fun in September, yet by mid-semester you're better off sticking with one clear format rather than reinventing your layout every week.",
+      "sentenceZh": "九月開學時嘗試各種筆記風格很有趣，但到了學期中，你最好持續使用一種清楚的格式，而不是每週都重新發明版面。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/m20.mp3",
+      "prompt": "到了學期中，說話者給學生的建議是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "每週都應該嘗試新的排版，找出最完美的筆記法"
+        },
+        {
+          "key": "B",
+          "text": "固定使用一套清楚的格式，避免頻繁更換浪費精力"
+        },
+        {
+          "key": "C",
+          "text": "九月開學時就該立刻決定格式，完全不要做任何嘗試"
+        },
+        {
+          "key": "D",
+          "text": "到了學期中就不必再做筆記，直接專心寫題目即可"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "you're better off + V-ing（你最好……）是明確建議句型，rather than 排除每週一直換版面。",
+      "phraseNote": "be better off doing（最好還是做……）；stick with（堅持使用）",
+      "tip": "聽到 you're better off... 就是聽力中的「強烈建議訊號」，後方常是正確答案。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you switch back to paper notebooks for history class this semester?",
+      "stemZh": "你這學期歷史課又改回用紙本筆記本了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I forgot to flip the light switch before leaving.",
+          "zh": "對啊，我離開前忘了關電燈開關。",
+          "audio": "sail-listening/audio/G2-L14/r01_a.mp3",
+          "trap": "一字多義陷阱：把 switch（轉換）誤聽成電燈開關。"
+        },
+        {
+          "key": "B",
+          "text": "Yeah, writing timelines by hand helps the dates stick much better.",
+          "zh": "對啊，手寫時間軸讓年代好記多了。",
+          "audio": "sail-listening/audio/G2-L14/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the history museum is closed on Mondays.",
+          "zh": "沒有，歷史博物館星期一休館。",
+          "audio": "sail-listening/audio/G2-L14/r01_c.mp3",
+          "trap": "主題聯想陷阱：只抓到 history 就離題談博物館。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my laptop charger after lunch.",
+          "zh": "沒問題，你午餐後可以借我的筆電充電器。",
+          "audio": "sail-listening/audio/G2-L14/r01_d.mp3",
+          "trap": "答非所問：對方問是否改用紙本筆記，而非借充電器。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "switch back to paper notebooks ↔ writing timelines by hand helps the dates stick",
+      "explanation": "對方詢問這學期歷史課是否改回用紙本筆記，(B) 正面回應並說明「手寫時間軸讓年代更好記」，最自然貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "How do you manage to keep up when Professor Lin speaks so fast?",
+      "stemZh": "林教授講話那麼快，你怎麼有辦法跟得上抄筆記？",
+      "stemAudio": "sail-listening/audio/G2-L14/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually keep my stationery in the top drawer.",
+          "zh": "我通常把文具放在最上面的抽屜裡。",
+          "audio": "sail-listening/audio/G2-L14/r02_a.mp3",
+          "trap": "同字陷阱：把 keep up（跟上）誤接成 keep（存放）。"
+        },
+        {
+          "key": "B",
+          "text": "He spoke at the school assembly last Friday morning.",
+          "zh": "他上週五早上在朝會上致詞。",
+          "audio": "sail-listening/audio/G2-L14/r02_b.mp3",
+          "trap": "答非所問：沒有回答如何跟上講課速度的方法。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I think the fast train arrives around nine.",
+          "zh": "對啊，我想快車大概九點會到。",
+          "audio": "sail-listening/audio/G2-L14/r02_c.mp3",
+          "trap": "單字聯想陷阱：抓到 fast 就離題講火車。"
+        },
+        {
+          "key": "D",
+          "text": "I just jot down key phrases and fill in details after class.",
+          "zh": "我就先匆匆記下關鍵片語，下課後再補齊細節。",
+          "audio": "sail-listening/audio/G2-L14/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "keep up when speaking fast ↔ jot down key phrases and fill in details after class",
+      "explanation": "問句詢問老師語速很快時如何跟上筆記進度，(D) 分享「先記下關鍵片語、課後再補細節」的實用方法，最合邏輯。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why did you buy pastel highlighters instead of the bright neon ones?",
+      "stemZh": "你怎麼買粉彩色的螢光筆，而不是亮晶晶的螢光色？",
+      "stemAudio": "sail-listening/audio/G2-L14/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Softer colors are easier on my eyes during late-night review.",
+          "zh": "柔和的顏色在熬夜複習時對眼睛比較舒服。",
+          "audio": "sail-listening/audio/G2-L14/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the pasta at the school cafeteria was sold out.",
+          "zh": "因為學校餐廳的義大利麵賣完了。",
+          "audio": "sail-listening/audio/G2-L14/r03_b.mp3",
+          "trap": "音近陷阱：把 pastel（粉彩的）聽成 pasta（義大利麵）！"
+        },
+        {
+          "key": "C",
+          "text": "I placed them right beside the library entrance.",
+          "zh": "我把它們放在圖書館入口旁邊了。",
+          "audio": "sail-listening/audio/G2-L14/r03_c.mp3",
+          "trap": "答非所問：問購買原因（Why），卻回答放置地點。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished highlighting chapter four yet.",
+          "zh": "還沒，我還沒畫完第四章的重點。",
+          "audio": "sail-listening/audio/G2-L14/r03_d.mp3",
+          "trap": "問句類型不符：Why 問句不能用 No 回答。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "buy pastel highlighters instead of neon ones ↔ Softer colors are easier on my eyes",
+      "explanation": "對方問為何選粉彩螢光筆而非亮螢光色，(A) 說明「柔和色調深夜複習較不刺眼」，精準回應原因。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Could you help me make sense of this messy chemistry diagram?",
+      "stemZh": "你可以幫我弄懂這張凌亂的化學圖表嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "That perfume has a really pleasant scent.",
+          "zh": "那瓶香水有股很宜人的香味。",
+          "audio": "sail-listening/audio/G2-L14/r04_a.mp3",
+          "trap": "音近陷阱：把 sense（理解）誤聽成 scent（香味）。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, I'll clean up the mess in the kitchen right now.",
+          "zh": "好啊，我馬上把廚房弄亂的地方清乾淨。",
+          "audio": "sail-listening/audio/G2-L14/r04_b.mp3",
+          "trap": "單字誤解：把 messy diagram 聯想到清理廚房。"
+        },
+        {
+          "key": "C",
+          "text": "Of course—let's redraw the arrows step by step on a clean sheet.",
+          "zh": "當然可以——我們拿張乾淨的紙一步步重畫箭頭吧。",
+          "audio": "sail-listening/audio/G2-L14/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No thanks, I already passed my chemistry quiz yesterday.",
+          "zh": "不用謝，我昨天已經通過化學小考了。",
+          "audio": "sail-listening/audio/G2-L14/r04_d.mp3",
+          "trap": "答非所問：對方是請求協助，不是向你道謝或提議幫忙。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "help me make sense of this messy diagram ↔ let's redraw the arrows step by step",
+      "explanation": "對方請求幫忙弄懂凌亂的化學圖表，(C) 爽快答應並提議在乾淨的紙上逐步重畫，最自然。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Do you mind if I borrow your grid notebook to copy today's biology sketch?",
+      "stemZh": "你介意我借你的方格筆記本抄一下今天的生物草圖嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I really enjoyed the biology field trip.",
+          "zh": "對啊，我真的很喜歡那次生物校外教學。",
+          "audio": "sail-listening/audio/G2-L14/r05_a.mp3",
+          "trap": "文意離題：未回應借筆記本的請求。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all—just return it before our study group tomorrow.",
+          "zh": "一點也不介意——明天讀書會前還我就好。",
+          "audio": "sail-listening/audio/G2-L14/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I'm sorry, I don't know how to fix the power grid.",
+          "zh": "抱歉，我不知道怎麼修理電網。",
+          "audio": "sail-listening/audio/G2-L14/r05_c.mp3",
+          "trap": "一字多義陷阱：把 grid notebook（方格本）誤解成 power grid（電網）。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's stretch our arms before the next period.",
+          "zh": "好啊，我們下一節課前先伸展一下手臂吧。",
+          "audio": "sail-listening/audio/G2-L14/r05_d.mp3",
+          "trap": "音近陷阱：把 sketch（草圖）誤聽成 stretch（伸展）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Do you mind if I borrow...? ↔ Not at all—just return it before tomorrow",
+      "explanation": "面對 Do you mind if...（你介意……嗎？），答應對方應回答 Not at all（完全不介意），(B) 並自然交代歸還時間。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "I keep getting stuck on the same grammar rule every time I review.",
+      "stemZh": "我每次複習都會卡在同一個文法規則上。",
+      "stemAudio": "sail-listening/audio/G2-L14/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Try rewriting two example sentences in your own words.",
+          "zh": "試著用自己的話改寫兩個例句看看。",
+          "audio": "sail-listening/audio/G2-L14/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "You should buy stronger glue so the label sticks better.",
+          "zh": "你應該買黏性強一點的膠水，標籤才黏得牢。",
+          "audio": "sail-listening/audio/G2-L14/r06_b.mp3",
+          "trap": "同字陷阱：把 get stuck on（卡住）誤聯想到膠水黏貼。"
+        },
+        {
+          "key": "C",
+          "text": "Great, I'm glad the rule finally makes total sense to you.",
+          "zh": "太好了，很高興你終於完全弄懂那個規則了。",
+          "audio": "sail-listening/audio/G2-L14/r06_c.mp3",
+          "trap": "立場相反：對方說一直卡關，並非已經弄懂。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the library closes at nine on weekdays.",
+          "zh": "沒錯，圖書館平日九點關門。",
+          "audio": "sail-listening/audio/G2-L14/r06_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "keep getting stuck on a grammar rule ↔ Try rewriting examples in your own words",
+      "explanation": "對方抱怨複習時一直卡在同一個文法規則，(A) 提出「用自己的話改寫例句」的具體解方，最符合對話邏輯。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "How come you leave the bottom of every notebook page completely blank?",
+      "stemZh": "你怎麼把筆記本每一頁最底下都留白啊？",
+      "stemAudio": "sail-listening/audio/G2-L14/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I opened a new bank account near the station.",
+          "zh": "我在車站附近開了一個新的銀行帳戶。",
+          "audio": "sail-listening/audio/G2-L14/r07_a.mp3",
+          "trap": "音近陷阱：把 blank（空白）誤聽成 bank（銀行）。"
+        },
+        {
+          "key": "B",
+          "text": "No, I haven't bought a new notebook this month.",
+          "zh": "沒有，我這個月還沒買新筆記本。",
+          "audio": "sail-listening/audio/G2-L14/r07_b.mp3",
+          "trap": "問句類型不符：How come（為什麼）不適合用 No 回答。"
+        },
+        {
+          "key": "C",
+          "text": "Because the bottom shelf is too dusty for my books.",
+          "zh": "因為最底下的書架灰塵太多，不適合放書。",
+          "audio": "sail-listening/audio/G2-L14/r07_c.mp3",
+          "trap": "同字聯想：抓到 bottom 就離題講書架。"
+        },
+        {
+          "key": "D",
+          "text": "I reserve that space for a short summary after class.",
+          "zh": "我把那個空間預留起來，下課後寫簡短摘要。",
+          "audio": "sail-listening/audio/G2-L14/r07_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "leave the bottom blank ↔ reserve that space for a short summary",
+      "explanation": "How come 詢問「為什麼每頁底部都留白」，(D) 解釋「預留空間寫課後摘要」，完全切題。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Are you still using that new stationery shop's fountain pen for your essays?",
+      "stemZh": "你寫作文還在使用那家新文具店買的鋼筆嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the water fountain outside the gym is working again.",
+          "zh": "對啊，體育館外面的飲水機又修好了。",
+          "audio": "sail-listening/audio/G2-L14/r08_a.mp3",
+          "trap": "一字多義陷阱：把 fountain pen（鋼筆）誤解成 water fountain（飲水機）。"
+        },
+        {
+          "key": "B",
+          "text": "No, I prefer staying stationary during long bus rides.",
+          "zh": "不，搭長途公車時我喜歡待在原地不動。",
+          "audio": "sail-listening/audio/G2-L14/r08_b.mp3",
+          "trap": "同音陷阱：把 stationery（文具）誤聽成 stationary（靜止的）。"
+        },
+        {
+          "key": "C",
+          "text": "I actually switched to a smooth gel pen because it dries faster.",
+          "zh": "我其實換成滑順的中性筆了，因為它乾得比較快。",
+          "audio": "sail-listening/audio/G2-L14/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can hand in my essay by Friday afternoon.",
+          "zh": "沒問題，我週五下午前可以交出作文。",
+          "audio": "sail-listening/audio/G2-L14/r08_d.mp3",
+          "trap": "答非所問：問是否仍在使用那支筆，不是問交作業時間。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "still using that fountain pen ↔ switched to a smooth gel pen because it dries faster",
+      "explanation": "對方詢問是否還用那支鋼筆寫作文，(C) 回覆「其實已經換成乾得更快的中性筆」，自然又合理。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Do you really think typing notes on a laptop hurts reading comprehension?",
+      "stemZh": "你真的覺得用筆電打字記筆記會影響閱讀理解力嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my wrist hurts whenever I play basketball.",
+          "zh": "對啊，我每次打籃球手腕都會痛。",
+          "audio": "sail-listening/audio/G2-L14/r09_a.mp3",
+          "trap": "同字陷阱：把 hurts（損害）誤解成身體疼痛。"
+        },
+        {
+          "key": "B",
+          "text": "Only if you type blindly instead of summarizing key ideas.",
+          "zh": "只有在你盲目打字、沒有摘要重點的時候才會。",
+          "audio": "sail-listening/audio/G2-L14/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the reading contest won't start until next month.",
+          "zh": "不，閱讀比賽要下個月才開始。",
+          "audio": "sail-listening/audio/G2-L14/r09_c.mp3",
+          "trap": "音近與主題偏離：把 comprehension 聯想到 contest。"
+        },
+        {
+          "key": "D",
+          "text": "I bought this laptop on sale last summer.",
+          "zh": "我去年夏天特價時買了這台筆電。",
+          "audio": "sail-listening/audio/G2-L14/r09_d.mp3",
+          "trap": "答非所問：未回應是否影響理解力的看法。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "typing hurts comprehension ↔ Only if you type blindly instead of summarizing",
+      "explanation": "對方詢問筆電打字是否真的有害理解力，(B) 提出精準的條件式看法：「只有盲目打字、不整理重點時才會」，展現高二思辨深度。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Would you like to go over our geography notes together before tomorrow's quiz?",
+      "stemZh": "明天小考前，你要不要一起複習地理筆記？",
+      "stemAudio": "sail-listening/audio/G2-L14/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sounds great—comparing summaries will help us spot anything we missed.",
+          "zh": "聽起來很棒——對照彼此的摘要能幫我們發現漏掉的地方。",
+          "audio": "sail-listening/audio/G2-L14/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I don't think we should go over the speed limit.",
+          "zh": "不，我覺得我們不該超速。",
+          "audio": "sail-listening/audio/G2-L14/r10_b.mp3",
+          "trap": "片語誤解：把 go over（複習）誤解成「超過速限」。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I already went to the geography classroom this morning.",
+          "zh": "對啊，我今天早上已經去過地理教室了。",
+          "audio": "sail-listening/audio/G2-L14/r10_c.mp3",
+          "trap": "答非所問：未回應共同複習的邀約。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer taking the bus rather than walking.",
+          "zh": "其實我比較喜歡搭公車而不是走路。",
+          "audio": "sail-listening/audio/G2-L14/r10_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "go over notes together ↔ comparing summaries will help us spot what we missed",
+      "explanation": "對方邀約考前一起複習地理筆記，(A) 欣然答應並說明互相對照摘要的好處，最自然得體。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why is your notebook color-coded in three different shades of ink?",
+      "stemZh": "你的筆記本為什麼用三種不同顏色的墨水來標記？",
+      "stemAudio": "sail-listening/audio/G2-L14/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the computer code refused to run properly.",
+          "zh": "因為電腦程式碼一直跑不動。",
+          "audio": "sail-listening/audio/G2-L14/r11_a.mp3",
+          "trap": "一字多義陷阱：把 color-coded（顏色標記）誤解成程式代碼。"
+        },
+        {
+          "key": "B",
+          "text": "I wore a thick coat since the classroom was freezing.",
+          "zh": "我穿了厚外套，因為教室冷得要命。",
+          "audio": "sail-listening/audio/G2-L14/r11_b.mp3",
+          "trap": "音近陷阱：把 code 聽成 coat（外套）。"
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't buy any ink refills at the bookstore.",
+          "zh": "沒有，我沒在書店買任何墨水補充包。",
+          "audio": "sail-listening/audio/G2-L14/r11_c.mp3",
+          "trap": "問句類型不符：Why 問句不適合用 No 回答。"
+        },
+        {
+          "key": "D",
+          "text": "Blue is for definitions, green for examples, and red for exam traps.",
+          "zh": "藍色是定義、綠色是例子，紅色則是考試陷阱。",
+          "audio": "sail-listening/audio/G2-L14/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why color-coded in three shades ↔ Blue for definitions, green for examples, red for traps",
+      "explanation": "對方好奇為何用三種墨水做顏色分類，(D) 清楚說明每種顏色的對應意義，直接解答疑惑。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "How do you keep track of all your project deadlines without getting overwhelmed?",
+      "stemZh": "你怎麼掌握這麼多報告的截止日期又不會感到喘不過氣？",
+      "stemAudio": "sail-listening/audio/G2-L14/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually run four laps on the school track after class.",
+          "zh": "我通常下課後會在學校操場跑道跑四圈。",
+          "audio": "sail-listening/audio/G2-L14/r12_a.mp3",
+          "trap": "同字陷阱：把 keep track of（掌握）誤解成操場跑道 track。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, our science project won second place last year.",
+          "zh": "對啊，我們的科展作品去年拿到第二名。",
+          "audio": "sail-listening/audio/G2-L14/r12_b.mp3",
+          "trap": "答非所問：沒回答如何管理截止日期。"
+        },
+        {
+          "key": "C",
+          "text": "I write every due date on a weekly desk planner so nothing pops up unexpectedly.",
+          "zh": "我把每個截止日都寫在桌上的週計畫本裡，才不會突然冒出來。",
+          "audio": "sail-listening/audio/G2-L14/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Because the teacher extended the deadline until Monday.",
+          "zh": "因為老師把截止日延到星期一了。",
+          "audio": "sail-listening/audio/G2-L14/r12_d.mp3",
+          "trap": "問句類型不符：問的是方法（How），而非單一事件的原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "keep track of deadlines ↔ write every due date on a weekly desk planner",
+      "explanation": "問句詢問如何掌握各項報告期限，(C) 回答「寫在桌上週計畫本避免突發遺漏」，切中要點。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Should I stick with my simple outline format or try that fancy chart template online?",
+      "stemZh": "我該繼續用原本簡單的條列大綱格式，還是試試網路上那個花俏的圖表範本？",
+      "stemAudio": "sail-listening/audio/G2-L14/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, please stick the poster firmly onto the bulletin board.",
+          "zh": "好的，請把海報牢牢貼在佈告欄上。",
+          "audio": "sail-listening/audio/G2-L14/r13_a.mp3",
+          "trap": "同字陷阱：把 stick with（持續使用）誤聽成「黏貼」。"
+        },
+        {
+          "key": "B",
+          "text": "If your current format helps you review smoothly, I'd stick with it.",
+          "zh": "如果目前的格式能讓你順利複習，我會建議繼續用下去。",
+          "audio": "sail-listening/audio/G2-L14/r13_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the online store doesn't deliver templates on weekends.",
+          "zh": "不，那家網路商店週末不送貨。",
+          "audio": "sail-listening/audio/G2-L14/r13_c.mp3",
+          "trap": "文意離題：把 online template 聯想到網購配送。"
+        },
+        {
+          "key": "D",
+          "text": "I forgot to bring my umbrella even though it looked cloudy.",
+          "zh": "雖然看起來陰陰的，我還是忘了帶傘。",
+          "audio": "sail-listening/audio/G2-L14/r13_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "stick with simple format or try fancy template ↔ If it helps you review, stick with it",
+      "explanation": "對方在兩種筆記格式間猶豫並徵詢意見，(B) 給予務實建議「若現行格式有助複習就繼續用」，最自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Did the new note-taking routine actually improve your midterm scores?",
+      "stemZh": "新的筆記習慣真的有讓你的期中考成績進步嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—I could recall key concepts much faster during the exam.",
+          "zh": "當然有——考試時我能更快回想起關鍵概念。",
+          "audio": "sail-listening/audio/G2-L14/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, our soccer team scored two goals in the second half.",
+          "zh": "對啊，我們足球隊下半場進了兩球。",
+          "audio": "sail-listening/audio/G2-L14/r14_b.mp3",
+          "trap": "一字多義陷阱：把 midterm scores（期中考分數）誤解成球賽進球得分。"
+        },
+        {
+          "key": "C",
+          "text": "No, I took a different bus route to school today.",
+          "zh": "沒有，我今天搭了另一條公車路線來學校。",
+          "audio": "sail-listening/audio/G2-L14/r14_c.mp3",
+          "trap": "音近陷阱：把 routine（日常習慣）誤聽成 route（路線）。"
+        },
+        {
+          "key": "D",
+          "text": "I'm planning to buy a new binder after school.",
+          "zh": "我打算放學後去買一個新活頁夾。",
+          "audio": "sail-listening/audio/G2-L14/r14_d.mp3",
+          "trap": "答非所問：沒回答成績是否進步。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "improve midterm scores ↔ Definitely—recall key concepts much faster during the exam",
+      "explanation": "問句詢問新筆記習慣是否真的提升期中成績，(A) 肯定回答並具體說明「考場上回想概念快多了」。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Isn't it annoying when ink bleeds through thin notebook paper?",
+      "stemZh": "墨水透到薄筆記紙背面是不是很煩人？",
+      "stemAudio": "sail-listening/audio/G2-L14/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You should put a bandage on your finger if it's still bleeding.",
+          "zh": "如果手指還在流血，你應該貼個OK繃。",
+          "audio": "sail-listening/audio/G2-L14/r15_a.mp3",
+          "trap": "一字多義陷阱：把 ink bleeds（墨水透紙）誤解成流血。"
+        },
+        {
+          "key": "B",
+          "text": "No, I don't think the notebook is thick enough to hold.",
+          "zh": "不，我覺得這本筆記本沒厚到拿不動。",
+          "audio": "sail-listening/audio/G2-L14/r15_b.mp3",
+          "trap": "邏輯反了：對方說的是紙太薄（thin）會透墨。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I already threw away the old newspapers.",
+          "zh": "對啊，我已經把舊報紙丟掉了。",
+          "audio": "sail-listening/audio/G2-L14/r15_c.mp3",
+          "trap": "音近陷阱：把 through（穿透）誤聽成 threw（丟棄）。"
+        },
+        {
+          "key": "D",
+          "text": "Totally—that's why I always check the paper weight before buying one.",
+          "zh": "完全同意——所以我買之前一定會先看紙張磅數。",
+          "audio": "sail-listening/audio/G2-L14/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "annoying when ink bleeds through thin paper ↔ Totally—check paper weight before buying",
+      "explanation": "對方抱怨紙張太薄會透墨很煩人，(D) 表達強烈共鳴並分享「買前會確認紙張磅數」，最符合日常口語。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Have you brushed up on last term's physics formulas for the placement test?",
+      "stemZh": "你為了能力測驗重溫上學期的物理公式了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I always brush my teeth right after breakfast.",
+          "zh": "對啊，我早餐後一定會立刻刷牙。",
+          "audio": "sail-listening/audio/G2-L14/r16_a.mp3",
+          "trap": "片語誤解：把 brush up on（溫習）誤解成 brush teeth（刷牙）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the dentist is booked until next Thursday.",
+          "zh": "沒有，牙醫預約已經排到下週四了。",
+          "audio": "sail-listening/audio/G2-L14/r16_b.mp3",
+          "trap": "聯想陷阱：延續 brush 聯想到看牙醫。"
+        },
+        {
+          "key": "C",
+          "text": "Mostly—I summarized the trickiest ones on an index card last night.",
+          "zh": "差不多了——我昨晚把最棘手的公式摘要在一張索引卡上了。",
+          "audio": "sail-listening/audio/G2-L14/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can place the test papers on the front desk.",
+          "zh": "沒問題，你可以把考卷放在講台上。",
+          "audio": "sail-listening/audio/G2-L14/r16_d.mp3",
+          "trap": "單字聯想：抓到 placement test 的 place 就離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "brushed up on physics formulas ↔ Mostly—summarized the trickiest ones on an index card",
+      "explanation": "問句問是否已經溫習完上學期的物理公式，(C) 回覆「差不多了」並補充昨晚整理了索引卡，最自然貼切。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Can you really tell what each chapter is about just from that one-page map?",
+      "stemZh": "你光看那張一頁式地圖，真的就能知道每個章節在講什麼嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the subway map shows all five transfer stations clearly.",
+          "zh": "對啊，捷運地圖把五個轉乘站都標得很清楚。",
+          "audio": "sail-listening/audio/G2-L14/r17_a.mp3",
+          "trap": "一字多義陷阱：把章節心智地圖誤解成捷運地圖。"
+        },
+        {
+          "key": "B",
+          "text": "Pretty much—it serves as a quick visual reminder of the big picture.",
+          "zh": "八九不離十——它充當整體架構的快速視覺提醒。",
+          "audio": "sail-listening/audio/G2-L14/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't read the last chapter of that novel yet.",
+          "zh": "還沒，我還沒讀完那本小說的最後一章。",
+          "audio": "sail-listening/audio/G2-L14/r17_c.mp3",
+          "trap": "文意離題：把課業章節地圖離題講成小說。"
+        },
+        {
+          "key": "D",
+          "text": "I paid twenty dollars for that textbook last autumn.",
+          "zh": "我去年秋天花了二十美元買那本課本。",
+          "audio": "sail-listening/audio/G2-L14/r17_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "tell what each chapter is about from one-page map ↔ serves as a quick visual reminder",
+      "explanation": "對方好奇一頁式章節地圖是否真能一眼掌握內容，(B) 回答「差不多，它能當作整體架構的快速視覺提醒」，最合邏輯。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "I'm thinking of switching to a tablet with a stylus so my backpack feels lighter.",
+      "stemZh": "我在考慮改用配觸控筆的平板，這樣書包背起來比較輕。",
+      "stemAudio": "sail-listening/audio/G2-L14/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good call—writing with a stylus gives memory benefits comparable to paper.",
+          "zh": "好主意——用觸控筆書寫帶來的記憶效果跟紙本相當。",
+          "audio": "sail-listening/audio/G2-L14/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "You should take two tablets with warm water after dinner.",
+          "zh": "你應該晚餐後配溫開水吃兩顆藥錠。",
+          "audio": "sail-listening/audio/G2-L14/r18_b.mp3",
+          "trap": "一字多義陷阱：把 tablet（平板電腦）誤解成藥錠。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the lighter on the table is completely out of fuel.",
+          "zh": "對啊，桌上的打火機完全沒油了。",
+          "audio": "sail-listening/audio/G2-L14/r18_c.mp3",
+          "trap": "一字多義陷阱：把 lighter（更輕的）誤聽成打火機。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't switch seats with anyone this morning.",
+          "zh": "沒有，我今天早上沒有跟任何人換座位。",
+          "audio": "sail-listening/audio/G2-L14/r18_d.mp3",
+          "trap": "答非所問：沒回應改用平板的想法。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "switching to a tablet with a stylus ↔ writing with a stylus gives memory benefits comparable to paper",
+      "explanation": "對方表示想改用平板配觸控筆來減輕書包重量，(A) 贊同並補充「觸控筆手寫的記憶效果與紙本相當」，既自然又呼應單元核心。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "What's the best way to make sure a tough biology concept truly sinks in?",
+      "stemZh": "要確保一個艱深的生物概念真正被吸收理解，最好的方法是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L14/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Make sure you turn off the faucet so the sink doesn't overflow.",
+          "zh": "記得關緊水龍頭，免得水槽滿出來。",
+          "audio": "sail-listening/audio/G2-L14/r19_a.mp3",
+          "trap": "一字多義陷阱：把 sink in（被理解吸收）誤解成水槽 sink。"
+        },
+        {
+          "key": "B",
+          "text": "Biology class has been moved to Room 304 this week.",
+          "zh": "生物課這週改到 304 教室上課。",
+          "audio": "sail-listening/audio/G2-L14/r19_b.mp3",
+          "trap": "答非所問：沒回答學習方法。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I think the biology lab is way too crowded.",
+          "zh": "對啊，我覺得生物實驗室太擠了。",
+          "audio": "sail-listening/audio/G2-L14/r19_c.mp3",
+          "trap": "問句類型不符：What 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "Try sketching the process from memory and explaining it out loud.",
+          "zh": "試著憑記憶把流程畫出來，然後大聲講解一遍。",
+          "audio": "sail-listening/audio/G2-L14/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "make sure a tough concept sinks in ↔ sketching from memory and explaining it out loud",
+      "explanation": "問句請教如何讓艱深生物概念真正被吸收，(D) 建議「憑記憶畫流程並口頭講解」，是極具說服力的學習建議。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Do you keep digital backups of your handwritten notebooks just in case?",
+      "stemZh": "你會幫手寫筆記本留一份數位備份以防萬一嗎？",
+      "stemAudio": "sail-listening/audio/G2-L14/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, please back up the car slowly into the parking space.",
+          "zh": "好的，請把車慢慢倒進停車格裡。",
+          "audio": "sail-listening/audio/G2-L14/r20_a.mp3",
+          "trap": "片語誤解：把 digital backups（數位備份）誤解成倒車 back up。"
+        },
+        {
+          "key": "B",
+          "text": "No, I left my pencil case inside my locker.",
+          "zh": "沒有，我把鉛筆盒忘在置物櫃裡了。",
+          "audio": "sail-listening/audio/G2-L14/r20_b.mp3",
+          "trap": "同字聯想：抓到 just in case 的 case 就離題講鉛筆盒。"
+        },
+        {
+          "key": "C",
+          "text": "Always—I scan key review pages into cloud storage every Sunday.",
+          "zh": "一定會——我每個星期天都會把重點複習頁掃描到雲端儲存。",
+          "audio": "sail-listening/audio/G2-L14/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can keep the extra notebook if you need it.",
+          "zh": "沒問題，如果你需要，那本多出來的筆記本可以留著用。",
+          "audio": "sail-listening/audio/G2-L14/r20_d.mp3",
+          "trap": "答非所問：問是否做數位備份，不是問能否拿走多餘筆記本。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "keep digital backups ↔ scan key review pages into cloud storage every Sunday",
+      "explanation": "對方詢問是否會幫手寫筆記做數位備份，(C) 回答「一定會，每週日都會掃描重點頁存上雲端」，自然呼應數位與紙本整合的主題。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Writing notes by hand builds stronger reading comprehension than typing blindly.",
+      "zh": "手寫筆記比盲目打字更能建立扎實的閱讀理解力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd01.mp3",
+      "hint": "注意句首的動名詞片語、比較級結構，以及句尾修飾打字的副詞。",
+      "phraseNote": "by hand（手寫）；type blindly（盲目打字）",
+      "tip": "hand builds 連讀時 d 常輕化；comprehension 重音在第三音節 /ˌkɑːmprɪˈhenʃən/。"
+    },
+    {
+      "id": "fd02",
+      "text": "Pupils remember lectures better when they summarize ideas in their own words.",
+      "zh": "學生用自己的話摘要想法時，會把課堂內容記得更牢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd02.mp3",
+      "hint": "留意複數主詞、時間副詞子句，以及句尾四個字的高頻片語。",
+      "phraseNote": "in one's own words（用自己的話說）",
+      "tip": "summarize ideas 連音流暢，留意 summarize 結尾的 /z/ 與 ideas 複數 -s。"
+    },
+    {
+      "id": "fd03",
+      "text": "Thoughtful stationery design makes daily study routines feel calm and pleasant.",
+      "zh": "巧思的文具設計能讓日常讀書慣例感覺平靜又愉快。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd03.mp3",
+      "hint": "注意文具的正確拼法（-ery），以及句尾兩個並列的形容詞。",
+      "phraseNote": "study routines（讀書慣例）",
+      "tip": "stationery 結尾是 -ery（文具），別拼成 stationary（靜止的）。"
+    },
+    {
+      "id": "fd04",
+      "text": "Selectively using one soft highlighter helps critical dates pop out immediately.",
+      "zh": "有選擇性地使用一支柔和螢光筆，能讓關鍵日期立刻顯眼跳出。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd04.mp3",
+      "hint": "注意句首副詞的拼法、三單動詞變化，以及句尾的動詞片語。",
+      "phraseNote": "pop out（顯眼跳出）",
+      "tip": "pop out 連讀聽起來像 /pɑːpaʊt/，注意 Selectively 開頭的 /sə/ 輕音節。"
+    },
+    {
+      "id": "fd05",
+      "text": "Quickly jot down key cues rather than copying every spoken sentence.",
+      "zh": "快速匆匆記下關鍵提示詞，而不是把說出的每一句都照抄。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd05.mp3",
+      "hint": "注意祈使句結構、兩字動詞片語，以及表「而不是」的對比片語。",
+      "phraseNote": "jot down（匆匆記下）；rather than（而不是）",
+      "tip": "jot down 連音時第一個子音 t 停頓不爆破；rather than 後接動名詞 copying。"
+    },
+    {
+      "id": "fd06",
+      "text": "Sketching simple arrows shows the logical relation between cause and effect.",
+      "zh": "畫出簡單的箭頭能呈現原因與結果之間的邏輯關聯。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd06.mp3",
+      "hint": "注意句首動名詞、三單動詞，以及「因果」的常見英文搭配。",
+      "phraseNote": "cause and effect（因果關係）",
+      "tip": "arrows 複數尾音發 /z/，between cause and effect 的 and 常弱化為 /ən/。"
+    },
+    {
+      "id": "fd07",
+      "text": "Always reserve the bottom margin to review main points at a glance.",
+      "zh": "務必預留頁面底部邊界，以便一眼就能複習主要重點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd07.mp3",
+      "hint": "留意動詞「預留」的拼法，以及句尾三個字的固定片語。",
+      "phraseNote": "reserve... to（預留……用來）；at a glance（一眼看出）",
+      "tip": "at a glance 連讀很快，常聽成 /ædəˈɡlæns/，要當作整體片語來聽寫。"
+    },
+    {
+      "id": "fd08",
+      "text": "Do not get stuck on neat handwriting while the teacher is speaking.",
+      "zh": "老師還在講課時，別卡在要把筆跡寫得很工整這件事上。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd08.mp3",
+      "hint": "注意否定祈使句、三字片語，以及現在進行式的時間子句。",
+      "phraseNote": "get stuck on（卡在……）",
+      "tip": "stuck on 連讀成 /stʌkɑːn/；neat handwriting 留意 neat 結尾的 t 輕唸。"
+    },
+    {
+      "id": "fd09",
+      "text": "Personal symbols can easily compensate for the slower speed of writing.",
+      "zh": "個人符號能輕鬆彌補書寫速度較慢的缺點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd09.mp3",
+      "hint": "注意「彌補」的動詞搭配介系詞，以及「較慢的」比較級拼法。",
+      "phraseNote": "compensate for（彌補……）",
+      "tip": "compensate 重音在第一音節 /ˈkɑːmpənseɪt/，後方的 for 常弱化為 /fər/。"
+    },
+    {
+      "id": "fd10",
+      "text": "A faithful transcript rarely guarantees that you truly comprehend the lesson.",
+      "zh": "一份如實的逐字稿很少能保證你真正理解了課程內容。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd10.mp3",
+      "hint": "留意形容詞「如實的」、頻率副詞與三單動詞的字尾 -s。",
+      "phraseNote": "a faithful transcript（如實的逐字稿）",
+      "tip": "guarantees 拼法較長（g-u-a-r-a-n-t-e-e-s），注意第三人稱單數結尾 -s。"
+    },
+    {
+      "id": "fd11",
+      "text": "Good learners never reject digital cloud storage or instant keyword search.",
+      "zh": "優秀的學習者從不排斥數位雲端儲存或即時關鍵字搜尋。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd11.mp3",
+      "hint": "注意否定副詞、動詞「排斥」，以及句尾兩組並列的名詞片語。",
+      "phraseNote": "cloud storage（雲端儲存）；keyword search（關鍵字搜尋）",
+      "tip": "reject 當動詞重音在第二音節 /rɪˈdʒekt/；storage 結尾發 /ɪdʒ/。"
+    },
+    {
+      "id": "fd12",
+      "text": "Writing with a tablet stylus offers memory gains comparable to paper.",
+      "zh": "使用平板觸控筆書寫能帶來與紙本相當的記憶成效。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd12.mp3",
+      "hint": "注意觸控筆的英文拼法，以及表示「與……相當」的形容詞片語。",
+      "phraseNote": "comparable to（與……相當）",
+      "tip": "stylus 重音在第一音節 /ˈstaɪləs/；gains 複數尾音 -s 不可漏掉。"
+    },
+    {
+      "id": "fd13",
+      "text": "Strict compliance with a bizarre template rarely helps complex theories sink in.",
+      "zh": "嚴格遵從古怪的模板很少能幫助複雜理論被充分吸收。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd13.mp3",
+      "hint": "注意「遵守」的名詞拼法、「古怪的」形容詞，以及句尾兩字片語。",
+      "phraseNote": "compliance with（遵守）；sink in（被吸收理解）",
+      "tip": "bizarre 重音在第二音節 /bɪˈzɑːr/；sink in 連讀成 /sɪŋkɪn/。"
+    },
+    {
+      "id": "fd14",
+      "text": "Color coding vocabulary by topic serves as a helpful visual reminder.",
+      "zh": "依主題用顏色標記單字能充當實用的視覺提醒物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd14.mp3",
+      "hint": "注意「充當」的動詞片語（三單），以及「提醒物」的拼法。",
+      "phraseNote": "serve as（充當）；visual reminder（視覺提醒物）",
+      "tip": "serves as 連讀時 /z/ 音滑入 as，留意 reminder 中間是 -mind-。"
+    },
+    {
+      "id": "fd15",
+      "text": "Switching back to grid notebooks helped me make sense of chemistry.",
+      "zh": "改回使用方格筆記本幫助我弄懂了化學。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd15.mp3",
+      "hint": "留意句首動名詞片語、過去式動詞，以及三字片語「弄懂」。",
+      "phraseNote": "switch back to（改回使用）；make sense of（弄懂）",
+      "tip": "helped me 的 d 常被吞音；sense of 連讀成 /sensəv/。"
+    },
+    {
+      "id": "fd16",
+      "text": "No notebook promises top scores with certainty without steady daily review.",
+      "zh": "沒有任何筆記本能在缺乏穩定日常複習的情況下，確切保證高分。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd16.mp3",
+      "hint": "注意三單動詞「保證」、名詞「確定性」，以及兩個介系詞片語。",
+      "phraseNote": "with certainty（確定地）",
+      "tip": "promises 尾音發 /ɪz/，certainty 結尾是 -ty（名詞），別寫成 certainly。"
+    },
+    {
+      "id": "fd17",
+      "text": "Let us go over our biology notes together before the morning quiz.",
+      "zh": "我們在早上的小考前一起複習生物筆記吧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd17.mp3",
+      "hint": "注意提議句型、表示「複習」的兩字片語，以及時間介系詞片語。",
+      "phraseNote": "go over（複習）",
+      "tip": "go over 連讀時中間有微弱的 /w/ 滑音；quiz 拼法是 q-u-i-z。"
+    },
+    {
+      "id": "fd18",
+      "text": "A weekly planner helps busy students keep track of every project deadline.",
+      "zh": "週計畫本能幫助忙碌的學生掌握每一個報告截止日期。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd18.mp3",
+      "hint": "注意「每週的」拼法、三字片語「掌握」，以及「截止日期」。",
+      "phraseNote": "keep track of（掌握進度）",
+      "tip": "weekly 與 weakly 同音，搭配 planner 必為 weekly；track of 連讀成 /trækəv/。"
+    },
+    {
+      "id": "fd19",
+      "text": "Before finals, I brushed up on tough formulas using short index cards.",
+      "zh": "期末考前，我利用簡短的索引卡溫習艱深的公式。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L14/fd19.mp3",
+      "hint": "注意過去式動詞片語「溫習」、形容詞「艱深的」，以及「索引卡」。",
+      "phraseNote": "brush up on（溫習舊知）",
+      "tip": "brushed up on 連音流暢，brushed 的 -ed 發 /t/，與 up 連成 /brʌʃtʌp/。"
+    },
+    {
+      "id": "fd20",
+      "text": "Your choice of study tools should always depend on the subject ahead.",
+      "zh": "你對學習工具的選擇應該始終取決於眼前的科目。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L14/fd20.mp3",
+      "hint": "注意主詞片語、情態助動詞，以及表示「取決於」的動詞片語。",
+      "phraseNote": "depend on（取決於）",
+      "tip": "depend on 連讀成 /dɪˈpendɑːn/；ahead 重音在第二音節 /əˈhed/。"
+    }
+  ]
+}

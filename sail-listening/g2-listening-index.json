@@ -1,5 +1,5 @@
 {
-  "version": "20270102-g2-listen-u12",
+  "version": "20270102-g2-listen-u18",
   "grade": "g2",
   "title": "115-1第三次段考範圍聽力",
   "subtitle": "全程戴耳機練聽力｜每回 50 個單字＋片語跟讀 → 4 大聽力關卡各 20 題（進度自動存檔，隨時切換）",
@@ -266,6 +266,138 @@
         "activate"
       ],
       "dataUrl": "sail-listening/G2-L12.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L13",
+      "num": 13,
+      "label": "第 13 回：不只是彈牙：臺灣「QQ」口感背後的飲食美學",
+      "enTitle": "The Science and Culture of Taiwan's Beloved 'Q' Texture",
+      "relatedReading": "對應高二閱讀第 13 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "compliment / puzzle",
+        "barely / translate",
+        "dissolve / resistance",
+        "exterior / interior",
+        "crumble / break apart",
+        "contrast / heighten",
+        "rhythm / chew",
+        "substitute / faithful",
+        "elevate / culinary",
+        "resemble / break down"
+      ],
+      "dataUrl": "sail-listening/G2-L13.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L14",
+      "num": 14,
+      "label": "第 14 回：手寫筆記為什麼更有效？文具設計與大腦記憶力",
+      "enTitle": "Pen Over Keyboard: How Stationery and Handwriting Boost Memory",
+      "relatedReading": "對應高二閱讀第 14 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "handwriting / comprehension",
+        "selectively / highlighter",
+        "reject / storage",
+        "get stuck on / routine",
+        "comparable / stylus",
+        "blindly / faithful",
+        "strict / compliance",
+        "reserve / at a glance",
+        "compensate / jot down",
+        "pleasant / routine"
+      ],
+      "dataUrl": "sail-listening/G2-L14.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L15",
+      "num": 15,
+      "label": "第 15 回：地圖上的「幽靈街道」：製圖師的防盜版秘密武器",
+      "enTitle": "Trap Streets: How Mapmakers Catch Copyright Thieves",
+      "relatedReading": "對應高二閱讀第 15 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "nonexistent / deliberately",
+        "painstaking / extensive",
+        "blindly / infringement",
+        "stand out / slip into",
+        "safety / come under fire",
+        "amusing / inquiry",
+        "multiple / intentional",
+        "satellite / transform",
+        "shortcut / intellectual property",
+        "partner with / outdated"
+      ],
+      "dataUrl": "sail-listening/G2-L15.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L16",
+      "num": 16,
+      "label": "第 16 回：海盜真的獨眼嗎？眼罩背後的暗視覺科學假說",
+      "enTitle": "Why Did Pirates Wear Eye Patches? History Meets Vision Science",
+      "relatedReading": "對應高二閱讀第 16 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "stereotypical / confirm",
+        "in the first place / tale",
+        "conceal / ordinary",
+        "adjust to / sudden",
+        "pigment / exposed",
+        "switch over to / below deck",
+        "gain an edge / close combat",
+        "plausible / back up",
+        "combat / depth",
+        "hold true / detect"
+      ],
+      "dataUrl": "sail-listening/G2-L16.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L17",
+      "num": 17,
+      "label": "第 17 回：抽出一塊積木的物理學：疊疊樂裡的平衡與風險",
+      "enTitle": "The Physics of Jenga: Balance, Pressure, and Calculated Risk",
+      "relatedReading": "對應高二閱讀第 17 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "imperfection / playable",
+        "persuasive / debut",
+        "random / cautious",
+        "uneven / pressure",
+        "accessible / popularity",
+        "shift / kick in",
+        "tense / uneasy",
+        "mirror / cautious",
+        "wobble / surface",
+        "induct / influential"
+      ],
+      "dataUrl": "sail-listening/G2-L17.json",
+      "ready": true
+    },
+    {
+      "id": "G2-L18",
+      "num": 18,
+      "label": "第 18 回：從傳統木陀螺到戰鬥陀螺：跨世代玩具的物理魅力",
+      "enTitle": "Spinning Through Time: The Engineering Behind Battling Tops",
+      "relatedReading": "對應高二閱讀第 18 篇",
+      "estimatedMin": 15,
+      "targetWords": [
+        "evolution",
+        "customizable",
+        "revival",
+        "scalper",
+        "counterfeit",
+        "nostalgia",
+        "loneliness",
+        "influencer",
+        "uneven",
+        "fine-tune"
+      ],
+      "dataUrl": "sail-listening/G2-L18.json",
       "ready": true
     }
   ]

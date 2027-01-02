@@ -1,0 +1,3096 @@
+{
+  "id": "G2-L15",
+  "num": 15,
+  "label": "第 15 回：地圖上的「幽靈街道」：製圖師的防盜版秘密武器",
+  "enTitle": "Trap Streets: How Mapmakers Catch Copyright Thieves",
+  "relatedReading": "對應高二閱讀第 15 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "mathematical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "數學的；精確的",
+      "colloc": "mathematical accuracy（數學般的精確度）",
+      "ex": "Creating a reliable road map requires careful mathematical calculation.",
+      "exZh": "繪製一份可靠的道路地圖需要謹慎的數學計算。",
+      "audioW": "sail-listening/audio/G2-L15/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "precision",
+      "type": "word",
+      "pos": "n.",
+      "zh": "精確；準確度",
+      "colloc": "with remarkable precision（以驚人的精確度）",
+      "ex": "Modern GPS devices track our location with impressive precision.",
+      "exZh": "現代 GPS 裝置能以驚人的精確度追蹤我們的位置。",
+      "audioW": "sail-listening/audio/G2-L15/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "artistic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "藝術的；富有美感的",
+      "colloc": "an artistic touch（藝術巧思）",
+      "ex": "Early mapmakers combined scientific data with strong artistic skill.",
+      "exZh": "早期的製圖師將科學數據與深厚的藝術技巧結合在一起。",
+      "audioW": "sail-listening/audio/G2-L15/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "satellite",
+      "type": "word",
+      "pos": "n.",
+      "zh": "衛星；人造衛星",
+      "colloc": "satellite imagery（衛星影像）",
+      "ex": "Engineers rely on satellite images to update coastal maps yearly.",
+      "exZh": "工程師仰賴衛星影像每年更新海岸地圖。",
+      "audioW": "sail-listening/audio/G2-L15/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "extensive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "廣泛的；大規模的",
+      "colloc": "extensive field research（大規模的實地調查）",
+      "ex": "The publisher completed extensive surveys before printing the city atlas.",
+      "exZh": "出版商在印製城市地圖集前完成了大規模的實地勘查。",
+      "audioW": "sail-listening/audio/G2-L15/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "painstaking",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "費盡心力的；極其細心的",
+      "colloc": "painstaking effort（費盡心力的付出）",
+      "ex": "Restoring the centuries-old map took months of painstaking work.",
+      "exZh": "修復這張數百年前的地圖花了好幾個月極其細心的工作。",
+      "audioW": "sail-listening/audio/G2-L15/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "measurement",
+      "type": "word",
+      "pos": "n.",
+      "zh": "測量；尺寸",
+      "colloc": "accurate measurement（準確的測量）",
+      "ex": "Even a small measurement error can mislead drivers on mountain roads.",
+      "exZh": "即使是很小的測量誤差，也可能誤導行駛在山路上的駕駛。",
+      "audioW": "sail-listening/audio/G2-L15/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "observation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "觀察；觀測",
+      "colloc": "direct observation（直接觀測）",
+      "ex": "Before drones existed, mapmaking depended heavily on direct observation.",
+      "exZh": "在無人機出現之前，製圖高度仰賴實地的直接觀測。",
+      "audioW": "sail-listening/audio/G2-L15/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "transform",
+      "type": "word",
+      "pos": "v.",
+      "zh": "改變；轉變",
+      "colloc": "transform raw data（將原始資料轉化）",
+      "ex": "Digital tools have transformed how travelers plan long road trips.",
+      "exZh": "數位工具徹底改變了旅客規劃長途公路旅行的方式。",
+      "audioW": "sail-listening/audio/G2-L15/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "region",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地區；區域",
+      "colloc": "a remote region（偏遠地區）",
+      "ex": "New hiking trails were recently mapped across the northern mountain region.",
+      "exZh": "北部山區最近繪製了好幾條新的健行步道地圖。",
+      "audioW": "sail-listening/audio/G2-L15/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "landscape",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地貌；景觀；風景",
+      "colloc": "urban landscape（都市景觀）",
+      "ex": "Rapid construction can reshape a city's landscape within five years.",
+      "exZh": "快速的建設工程能在五年內重塑一座城市的景觀。",
+      "audioW": "sail-listening/audio/G2-L15/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "tuck",
+      "type": "word",
+      "pos": "v.",
+      "zh": "藏放；塞進",
+      "colloc": "tuck a clue away（把線索藏起來）",
+      "ex": "The designer tucked a tiny signature into the corner of the poster.",
+      "exZh": "設計師把一個極小的簽名藏在海報的角落裡。",
+      "audioW": "sail-listening/audio/G2-L15/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "nonexistent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不存在的；虛構的",
+      "colloc": "a nonexistent alley（不存在的小巷）",
+      "ex": "Several confused tourists searched for a nonexistent street near the station.",
+      "exZh": "幾位困惑的遊客在車站附近尋找一條根本不存在的街道。",
+      "audioW": "sail-listening/audio/G2-L15/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "deliberately",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "故意地；刻意地",
+      "colloc": "deliberately insert（刻意插入）",
+      "ex": "The editor deliberately left a fake entry to catch rival publishers.",
+      "exZh": "編輯刻意留下一個假條目，好揪出抄襲的競爭出版商。",
+      "audioW": "sail-listening/audio/G2-L15/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "trap",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "陷阱；圈套；設局困住",
+      "colloc": "fall into a trap（落入陷阱）",
+      "ex": "Rival companies quickly fell into the clever copyright trap.",
+      "exZh": "競爭公司很快就落入了這個巧妙的版權陷阱。",
+      "audioW": "sail-listening/audio/G2-L15/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "imaginary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "虛構的；想像中的",
+      "colloc": "an imaginary town（虛構的小鎮）",
+      "ex": "The map showed an imaginary town where only empty farmland stood.",
+      "exZh": "地圖上標示著一座虛構小鎮，但那裡其實只有空曠的農田。",
+      "audioW": "sail-listening/audio/G2-L15/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "fictional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "虛構的；小說中的",
+      "colloc": "a fictional landmark（虛構的地標）",
+      "ex": "Readers were surprised to learn that the cozy harbor was fictional.",
+      "exZh": "讀者得知那個溫馨的港口其實是虛構的時候感到很驚訝。",
+      "audioW": "sail-listening/audio/G2-L15/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "crossroads",
+      "type": "word",
+      "pos": "n.",
+      "zh": "十字路口；關鍵轉折點",
+      "colloc": "at a busy crossroads（在繁忙的十字路口）",
+      "ex": "Turn left at the second crossroads to reach the history museum.",
+      "exZh": "在第二個十字路口左轉就能抵達歷史博物館。",
+      "audioW": "sail-listening/audio/G2-L15/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "ingenious",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "巧妙的；極具創意的",
+      "colloc": "an ingenious strategy（巧妙的策略）",
+      "ex": "Adding invisible watermarks was an ingenious way to protect digital artwork.",
+      "exZh": "加入隱形浮水印是保護數位作品的巧妙方法。",
+      "audioW": "sail-listening/audio/G2-L15/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "vital",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "至關重要的；不可或缺的",
+      "colloc": "play a vital role（扮演關鍵角色）",
+      "ex": "Clear legal rules are vital for supporting independent creators.",
+      "exZh": "明確的法律規範對於支持獨立創作者至關重要。",
+      "audioW": "sail-listening/audio/G2-L15/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "purpose",
+      "type": "word",
+      "pos": "n.",
+      "zh": "目的；用途",
+      "colloc": "for a practical purpose（出於實際用途）",
+      "ex": "Those tiny fake lanes were drawn for a serious legal purpose.",
+      "exZh": "那些微小的假巷弄是為了嚴肅的法律目的而繪製的。",
+      "audioW": "sail-listening/audio/G2-L15/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "intellectual",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "智力的；知識的；知識分子",
+      "colloc": "intellectual effort（腦力付出）",
+      "ex": "Original designs represent years of creative and intellectual work.",
+      "exZh": "原創設計代表著多年來充滿創意與腦力的心血。",
+      "audioW": "sail-listening/audio/G2-L15/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "copyright",
+      "type": "word",
+      "pos": "n.",
+      "zh": "版權；著作權",
+      "colloc": "copyright protection（著作權保護）",
+      "ex": "Every printed map in that series carries strict copyright protection.",
+      "exZh": "該系列的每一張紙本地圖都受到嚴格的著作權保護。",
+      "audioW": "sail-listening/audio/G2-L15/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "slip",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "悄悄塞入；溜走；失誤",
+      "colloc": "slip a fake name in（悄悄塞進假地名）",
+      "ex": "The illustrator slipped a tiny joke into the margin of the chart.",
+      "exZh": "插畫師在地圖邊緣悄悄塞進了一個小玩笑。",
+      "audioW": "sail-listening/audio/G2-L15/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "phantom",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "幽靈般的；虛構的；幻影",
+      "colloc": "a phantom settlement（幽靈聚落）",
+      "ex": "Drivers laughed when they realized the phantom village never existed.",
+      "exZh": "駕駛們發現那個幽靈村莊從未存在過時不禁笑了出來。",
+      "audioW": "sail-listening/audio/G2-L15/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "landmark",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地標；里程碑",
+      "colloc": "a famous landmark（著名地標）",
+      "ex": "The old clock tower serves as a helpful landmark for visitors.",
+      "exZh": "那座老鐘樓對遊客而言是一個很實用的地標。",
+      "audioW": "sail-listening/audio/G2-L15/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "shortcut",
+      "type": "word",
+      "pos": "n.",
+      "zh": "捷徑；省事的方法",
+      "colloc": "an unfair shortcut（不公平的捷徑）",
+      "ex": "Copying another studio's research is a dishonest shortcut to profit.",
+      "exZh": "抄襲別家工作室的研究是為了獲利而走的不誠實捷徑。",
+      "audioW": "sail-listening/audio/G2-L15/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "multiple",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "多重的；多個的",
+      "colloc": "multiple errors（多處錯誤）",
+      "ex": "The court found multiple identical mistakes in the rival company's atlas.",
+      "exZh": "法院在競爭公司的地圖集中發現了多處完全相同的錯誤。",
+      "audioW": "sail-listening/audio/G2-L15/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "blindly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "盲目地；不加思索地",
+      "colloc": "copy blindly（盲目照抄）",
+      "ex": "The dishonest publisher blindly copied every street without checking facts.",
+      "exZh": "那家不誠實的出版商未經查證就盲目照抄每一條街道。",
+      "audioW": "sail-listening/audio/G2-L15/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "intentional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "故意的；有意的",
+      "colloc": "an intentional mistake（刻意的錯誤）",
+      "ex": "The judge confirmed that the tiny misspelling was an intentional marker.",
+      "exZh": "法官確認那個微小的拼字錯誤其實是刻意留下的記號。",
+      "audioW": "sail-listening/audio/G2-L15/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "fabrication",
+      "type": "word",
+      "pos": "n.",
+      "zh": "捏造；虛構的事物",
+      "colloc": "pure fabrication（純屬捏造）",
+      "ex": "Once the fake town appeared on rival maps, the fabrication worked.",
+      "exZh": "一旦假小鎮出現在競爭對手的地圖上，這個捏造標記就奏效了。",
+      "audioW": "sail-listening/audio/G2-L15/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "unauthorized",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "未經授權的；擅自的",
+      "colloc": "unauthorized reproduction（未經授權的複製）",
+      "ex": "The company filed a lawsuit over the unauthorized use of its maps.",
+      "exZh": "該公司針對未經授權使用其地圖的行為提起了訴訟。",
+      "audioW": "sail-listening/audio/G2-L15/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "infringement",
+      "type": "word",
+      "pos": "n.",
+      "zh": "侵害；侵犯（權利或版權）",
+      "colloc": "prove infringement（證明侵權行為）",
+      "ex": "Matching fake streets provided clear proof of copyright infringement.",
+      "exZh": "完全吻合的假街道為侵犯版權提供了明確證據。",
+      "audioW": "sail-listening/audio/G2-L15/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "inquiry",
+      "type": "word",
+      "pos": "n.",
+      "zh": "詢問；調查",
+      "colloc": "receive an inquiry（收到詢問）",
+      "ex": "The mapping office received dozens of inquiries about the mystery town.",
+      "exZh": "製圖辦公室收到了數十封關於這座神祕小鎮的詢問。",
+      "audioW": "sail-listening/audio/G2-L15/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "stretch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "延伸；伸展；一段路程",
+      "colloc": "a quiet stretch of road（一段安靜的道路）",
+      "ex": "The coastal highway stretches for miles past small fishing villages.",
+      "exZh": "這條濱海公路延伸數英里，經過好幾個小漁村。",
+      "audioW": "sail-listening/audio/G2-L15/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "to scale",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "按比例",
+      "colloc": "drawn to scale（按比例繪製）",
+      "ex": "Every park and avenue on the city chart is drawn to scale.",
+      "exZh": "這張城市地圖上的每一座公園與大道都是按比例繪製的。",
+      "audioW": "sail-listening/audio/G2-L15/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "be tucked away in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "隱身於……之中；藏在……角落",
+      "colloc": "be tucked away in a corner（藏在角落裡）",
+      "ex": "A tiny fictional lane was tucked away in the crowded downtown grid.",
+      "exZh": "一條極小的虛構巷弄藏在擁擠的市中心街道網格中。",
+      "audioW": "sail-listening/audio/G2-L15/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "intellectual property",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "智慧財產權",
+      "colloc": "protect intellectual property（保護智慧財產權）",
+      "ex": "Strong laws help software teams defend their intellectual property worldwide.",
+      "exZh": "健全的法律能幫助軟體團隊在全球捍衛自己的智慧財產權。",
+      "audioW": "sail-listening/audio/G2-L15/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "lie with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "（責任、義務等）在於……",
+      "colloc": "the responsibility lies with（責任在於……）",
+      "ex": "Ultimately, the duty to verify map data lies with each publisher.",
+      "exZh": "歸根究柢，核實地圖資料的責任在於各家出版商自己。",
+      "audioW": "sail-listening/audio/G2-L15/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "trap street",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "陷阱街道；幽靈街道",
+      "colloc": "spot a trap street（發現陷阱街道）",
+      "ex": "A trap street looks completely ordinary until someone tries to drive there.",
+      "exZh": "陷阱街道看起來再普通不過，直到有人真的想開車過去。",
+      "audioW": "sail-listening/audio/G2-L15/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "serve a vital purpose",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "發揮關鍵作用；達成重要目的",
+      "colloc": "serve a vital legal purpose（發揮關鍵的法律作用）",
+      "ex": "Though tiny, these fake details serve a vital purpose in court.",
+      "exZh": "這些虛構細節雖然微小，在法庭上卻發揮了關鍵作用。",
+      "audioW": "sail-listening/audio/G2-L15/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "slip into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "悄悄放入；不知不覺混入",
+      "colloc": "slip a clue into a map（把線索悄悄放進地圖）",
+      "ex": "Mapmakers sometimes slip an imaginary pond into a rural neighborhood.",
+      "exZh": "製圖師有時會在鄉村社區的地圖裡悄悄放入一個虛構池塘。",
+      "audioW": "sail-listening/audio/G2-L15/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "in plain sight",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在眾目睽睽之下；顯而易見地",
+      "colloc": "hide in plain sight（藏在眾目睽睽之下）",
+      "ex": "The clever watermark stayed hidden in plain sight for over ten years.",
+      "exZh": "這個巧妙的浮水印在眾目睽睽之下隱藏了十多年。",
+      "audioW": "sail-listening/audio/G2-L15/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "copyright infringement",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "侵犯版權；盜版侵權",
+      "colloc": "a case of copyright infringement（一宗侵犯版權的案件）",
+      "ex": "Reprinting a rival's street guide counts as serious copyright infringement.",
+      "exZh": "翻印競爭對手的街道指南構成嚴重的侵犯版權行為。",
+      "audioW": "sail-listening/audio/G2-L15/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "take a shortcut",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "抄捷徑；圖省事",
+      "colloc": "take an illegal shortcut（走違法捷徑）",
+      "ex": "Publishers who take a shortcut by copying maps risk heavy fines.",
+      "exZh": "靠抄襲地圖來圖省事的出版商會面臨高額罰款的風險。",
+      "audioW": "sail-listening/audio/G2-L15/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "stick to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "堅持；遵守",
+      "colloc": "stick to reliable routes（堅持走可靠路線）",
+      "ex": "Emergency drivers must stick to verified roads rather than outdated charts.",
+      "exZh": "救護車駕駛必須堅持行駛經核實的道路，而非過時的地圖。",
+      "audioW": "sail-listening/audio/G2-L15/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "partner with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……合作",
+      "colloc": "partner with local agencies（與當地機構合作）",
+      "ex": "Digital map apps now partner with city governments to report road closures.",
+      "exZh": "數位地圖應用程式現在會與市政府合作通報封路資訊。",
+      "audioW": "sail-listening/audio/G2-L15/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "come under fire",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "遭到嚴厲批評；備受砲轟",
+      "colloc": "come under fire for mistakes（因錯誤遭到批評）",
+      "ex": "The navigation app came under fire after sending drivers onto closed paths.",
+      "exZh": "這款導航程式因把駕駛導向封閉道路而遭到嚴厲批評。",
+      "audioW": "sail-listening/audio/G2-L15/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "bring to light",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "揭露；使真相大白",
+      "colloc": "bring the theft to light（揭露盜版行為）",
+      "ex": "A curious traveler accidentally brought the decades-old map trick to light.",
+      "exZh": "一位好奇的旅客無意間讓這個流傳數十年的地圖巧思曝光。",
+      "audioW": "sail-listening/audio/G2-L15/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "stand out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "顯眼；突出",
+      "colloc": "stand out on the page（在頁面上顯得突出）",
+      "ex": "A good trap street should blend in naturally rather than stand out.",
+      "exZh": "一條高明的陷阱街道應該自然融入其中，而不是顯得格格不入。",
+      "audioW": "sail-listening/audio/G2-L15/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L15/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Modern mapmaking blends mathematical precision with artistic design to help travelers navigate unfamiliar regions.",
+      "zh": "現代製圖結合了數學精確度與藝術設計，幫助旅客在陌生區域導航。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c01.mp3",
+      "tokens": [
+        "Modern mapmaking blends ",
+        {
+          "blank": "mathematical"
+        },
+        " ",
+        {
+          "blank": "precision"
+        },
+        " with ",
+        {
+          "blank": "artistic"
+        },
+        " design to help travelers ",
+        {
+          "blank": "navigate"
+        },
+        " unfamiliar ",
+        {
+          "blank": "regions"
+        },
+        "."
+      ],
+      "choices": [
+        "precision",
+        "mathematical",
+        "artist",
+        "navigate",
+        "precise",
+        "regions",
+        "religions",
+        "artistic",
+        "mathematics"
+      ],
+      "phraseNote": "blend A with B（將 A 與 B 融合）；mathematical precision（數學般的精確度）。",
+      "tip": "留意 precision 的重音在第二音節，別和形容詞 precise 搞混；regions 字尾的 -s 要聽清楚。"
+    },
+    {
+      "id": "c02",
+      "text": "Before satellite cameras existed, cartographers spent years doing painstaking measurements and direct field observations.",
+      "zh": "在衛星相機出現之前，製圖師花費數年進行費盡心力的測量與直接實地觀測。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c02.mp3",
+      "tokens": [
+        "Before ",
+        {
+          "blank": "satellite"
+        },
+        " cameras existed, ",
+        {
+          "blank": "cartographers"
+        },
+        " spent years doing ",
+        {
+          "blank": "painstaking"
+        },
+        " ",
+        {
+          "blank": "measurements"
+        },
+        " and direct field ",
+        {
+          "blank": "observations"
+        },
+        "."
+      ],
+      "choices": [
+        "measure",
+        "painstaking",
+        "satellites",
+        "observing",
+        "cartographers",
+        "measurements",
+        "satellite",
+        "observations",
+        "painful"
+      ],
+      "phraseNote": "painstaking measurements（極其細心的測量）；direct observation（直接觀測）。",
+      "tip": "measurements 與 observations 都是複數名詞，注意字尾 -s 的輕氣音，別漏掉。"
+    },
+    {
+      "id": "c03",
+      "text": "To protect their intellectual property, publishers sometimes deliberately tuck a nonexistent alley into crowded city maps.",
+      "zh": "為了保護智慧財產權，出版商有時會刻意在擁擠的城市地圖裡藏進一條不存在的小巷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c03.mp3",
+      "tokens": [
+        "To protect their ",
+        {
+          "blank": "intellectual"
+        },
+        " ",
+        {
+          "blank": "property"
+        },
+        ", publishers sometimes ",
+        {
+          "blank": "deliberately"
+        },
+        " tuck a ",
+        {
+          "blank": "nonexistent"
+        },
+        " alley into ",
+        {
+          "blank": "crowded"
+        },
+        " city maps."
+      ],
+      "choices": [
+        "intelligent",
+        "properly",
+        "intellectual",
+        "nonexistent",
+        "existent",
+        "property",
+        "delicate",
+        "deliberately",
+        "crowded"
+      ],
+      "phraseNote": "intellectual property（智慧財產權）；tuck ... into（把……悄悄藏進）。",
+      "tip": "deliberately 音節較長，重音在第二音節 -lib-；nonexistent 字首 non- 要仔細辨識。"
+    },
+    {
+      "id": "c04",
+      "text": "Although a trap street looks completely ordinary, it actually serves a vital legal purpose in court.",
+      "zh": "雖然陷阱街道看起來再普通不過，它在法庭上其實發揮了至關重要的法律作用。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c04.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " a trap street looks completely ",
+        {
+          "blank": "ordinary"
+        },
+        ", it actually ",
+        {
+          "blank": "serves"
+        },
+        " a ",
+        {
+          "blank": "vital"
+        },
+        " legal ",
+        {
+          "blank": "purpose"
+        },
+        " in court."
+      ],
+      "choices": [
+        "ordinary",
+        "Although",
+        "purpose",
+        "orderly",
+        "serves",
+        "vital",
+        "Though",
+        "visual",
+        "served"
+      ],
+      "phraseNote": "serve a vital purpose（發揮關鍵作用）；Although 引導讓步轉折。",
+      "tip": "serves 結尾有第三人稱單數 -s，和後面的 a 連讀時會聽起來像 serv-za。"
+    },
+    {
+      "id": "c05",
+      "text": "If a rival company blindly copies every fictional landmark, the original publisher can prove copyright infringement.",
+      "zh": "如果競爭公司盲目照抄每一個虛構地標，原出版商就能證明對方侵犯版權。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c05.mp3",
+      "tokens": [
+        "If a ",
+        {
+          "blank": "rival"
+        },
+        " company ",
+        {
+          "blank": "blindly"
+        },
+        " copies every ",
+        {
+          "blank": "fictional"
+        },
+        " ",
+        {
+          "blank": "landmark"
+        },
+        ", the original publisher can prove copyright ",
+        {
+          "blank": "infringement"
+        },
+        "."
+      ],
+      "choices": [
+        "landmark",
+        "functional",
+        "arrival",
+        "blankly",
+        "infringement",
+        "blindly",
+        "fictional",
+        "landlord",
+        "rival"
+      ],
+      "phraseNote": "copyright infringement（侵犯版權）；blindly copy（盲目照抄）。",
+      "tip": "別把 rival（競爭對手）和 arrival（抵達）混淆，也留意 fictional 與 functional 的母音差異。"
+    },
+    {
+      "id": "c06",
+      "text": "An imaginary crossroads tucked away near the river once helped investigators expose unauthorized map printing.",
+      "zh": "一個藏在河邊的虛構十字路口，曾幫助調查人員揭露未經授權的地圖翻印行為。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c06.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "imaginary"
+        },
+        " ",
+        {
+          "blank": "crossroads"
+        },
+        " ",
+        {
+          "blank": "tucked"
+        },
+        " away near the river once helped investigators ",
+        {
+          "blank": "expose"
+        },
+        " ",
+        {
+          "blank": "unauthorized"
+        },
+        " map printing."
+      ],
+      "choices": [
+        "expose",
+        "crossroads",
+        "crossing",
+        "touched",
+        "authorized",
+        "tucked",
+        "unauthorized",
+        "imaginative",
+        "imaginary"
+      ],
+      "phraseNote": "be tucked away（隱身在角落）；unauthorized（未經授權的）。",
+      "tip": "tucked 結尾的 -ed 發 /t/ 音，與 away 連讀時像 tuck-taway；unauthorized 注意否定字首 un-。"
+    },
+    {
+      "id": "c07",
+      "text": "Mapmakers use this ingenious strategy because proving theft is difficult when everyone maps the same landscape.",
+      "zh": "製圖師採用這項巧妙策略，因為當大家描繪同一片地貌時，要證明抄襲其實相當困難。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c07.mp3",
+      "tokens": [
+        "Mapmakers use this ",
+        {
+          "blank": "ingenious"
+        },
+        " ",
+        {
+          "blank": "strategy"
+        },
+        " because ",
+        {
+          "blank": "proving"
+        },
+        " theft is ",
+        {
+          "blank": "difficult"
+        },
+        " when everyone maps the same ",
+        {
+          "blank": "landscape"
+        },
+        "."
+      ],
+      "choices": [
+        "difficult",
+        "ingenious",
+        "landslide",
+        "landscape",
+        "tragedy",
+        "proving",
+        "generous",
+        "improving",
+        "strategy"
+      ],
+      "phraseNote": "ingenious strategy（巧妙策略）；proving theft（證明盜版／竊取）。",
+      "tip": "ingenious（巧妙的）重音在第二音節，別誤聽成 generous（慷慨的）。"
+    },
+    {
+      "id": "c08",
+      "text": "A tiny phantom town appeared in plain sight on multiple road atlases for nearly twenty years.",
+      "zh": "一座微小的幽靈小鎮在眾目睽睽之下，出現在多本公路地圖集裡將近二十年。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c08.mp3",
+      "tokens": [
+        "A tiny ",
+        {
+          "blank": "phantom"
+        },
+        " town appeared in ",
+        {
+          "blank": "plain"
+        },
+        " sight on ",
+        {
+          "blank": "multiple"
+        },
+        " road ",
+        {
+          "blank": "atlases"
+        },
+        " for ",
+        {
+          "blank": "nearly"
+        },
+        " twenty years."
+      ],
+      "choices": [
+        "multiple",
+        "merely",
+        "fantasy",
+        "phantom",
+        "nearly",
+        "atlases",
+        "multiply",
+        "plain",
+        "plane"
+      ],
+      "phraseNote": "in plain sight（在眾目睽睽之下）；multiple（多個的）。",
+      "tip": "plain 與 plane 同音，要靠前後文 sight 判斷拼法；multiple 與動詞 multiply 字尾發音不同。"
+    },
+    {
+      "id": "c09",
+      "text": "Publishers who take a dishonest shortcut by stealing research often fall straight into a clever trap.",
+      "zh": "靠竊取研究成果來走不誠實捷徑的出版商，往往會直接落入巧妙的陷阱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c09.mp3",
+      "tokens": [
+        "Publishers who take a ",
+        {
+          "blank": "dishonest"
+        },
+        " ",
+        {
+          "blank": "shortcut"
+        },
+        " by ",
+        {
+          "blank": "stealing"
+        },
+        " research often fall ",
+        {
+          "blank": "straight"
+        },
+        " into a ",
+        {
+          "blank": "clever"
+        },
+        " trap."
+      ],
+      "choices": [
+        "shortcut",
+        "honest",
+        "stealing",
+        "straight",
+        "shortage",
+        "clever",
+        "strict",
+        "dishonest",
+        "dealing"
+      ],
+      "phraseNote": "take a shortcut（抄捷徑）；fall into a trap（落入陷阱）。",
+      "tip": "shortcut（捷徑）與 shortage（短缺）字尾不同；straight 的 gh 不發音，別和 strict 搞混。"
+    },
+    {
+      "id": "c10",
+      "text": "When curious travelers drove toward the nonexistent village, they found nothing except an empty stretch of farmland.",
+      "zh": "當好奇的旅客開車前往那座不存在的村莊時，除了空曠的一段農田外什麼也沒找到。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c10.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "curious"
+        },
+        " travelers drove ",
+        {
+          "blank": "toward"
+        },
+        " the ",
+        {
+          "blank": "nonexistent"
+        },
+        " village, they found nothing except an ",
+        {
+          "blank": "empty"
+        },
+        " ",
+        {
+          "blank": "stretch"
+        },
+        " of farmland."
+      ],
+      "choices": [
+        "forward",
+        "stretch",
+        "serious",
+        "nonexistent",
+        "curious",
+        "scratch",
+        "persistent",
+        "toward",
+        "empty"
+      ],
+      "phraseNote": "a stretch of farmland（一片／一段農田）；drive toward（朝……開去）。",
+      "tip": "toward 與 forward 音近，留意開頭子音；stretch 結尾的 /tʃ/ 與 of 連讀時要仔細分辨。"
+    },
+    {
+      "id": "c11",
+      "text": "The mapping office started receiving amusing inquiries from visitors who wanted to photograph the fictional harbor.",
+      "zh": "製圖辦公室開始收到來自遊客的有趣詢問，他們都想拍攝那個虛構的港口。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c11.mp3",
+      "tokens": [
+        "The mapping office started ",
+        {
+          "blank": "receiving"
+        },
+        " ",
+        {
+          "blank": "amusing"
+        },
+        " ",
+        {
+          "blank": "inquiries"
+        },
+        " from visitors who wanted to ",
+        {
+          "blank": "photograph"
+        },
+        " the ",
+        {
+          "blank": "fictional"
+        },
+        " harbor."
+      ],
+      "choices": [
+        "photograph",
+        "paragraph",
+        "injuries",
+        "amusing",
+        "receiving",
+        "amazing",
+        "fictional",
+        "inquiries",
+        "deceiving"
+      ],
+      "phraseNote": "receive inquiries（收到詢問）；amusing（令人發笑的、有趣的）。",
+      "tip": "amusing（有趣的）和 amazing（驚人的）母音不同；inquiries 別誤聽成 injuries（傷勢）。"
+    },
+    {
+      "id": "c12",
+      "text": "Although every major highway was drawn to scale, one tiny lane near the station was pure fabrication.",
+      "zh": "雖然每條主要公路都按比例繪製，車站附近卻有一條極小的巷弄純屬捏造。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c12.mp3",
+      "tokens": [
+        "Although every ",
+        {
+          "blank": "major"
+        },
+        " ",
+        {
+          "blank": "highway"
+        },
+        " was drawn to ",
+        {
+          "blank": "scale"
+        },
+        ", one tiny lane near the ",
+        {
+          "blank": "station"
+        },
+        " was pure ",
+        {
+          "blank": "fabrication"
+        },
+        "."
+      ],
+      "choices": [
+        "celebration",
+        "skill",
+        "scale",
+        "station",
+        "hallway",
+        "fabrication",
+        "highway",
+        "major",
+        "mayor"
+      ],
+      "phraseNote": "be drawn to scale（按比例繪製）；pure fabrication（純屬捏造）。",
+      "tip": "major（主要的）與 mayor（市長）發音相近，靠名詞 highway 判斷語意；scale 別聽成 skill。"
+    },
+    {
+      "id": "c13",
+      "text": "Judges agreed that repeating three intentional misspellings could never happen by pure accident.",
+      "zh": "法官一致認為，重複出現三處刻意的拼字錯誤絕不可能是純屬巧合。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c13.mp3",
+      "tokens": [
+        "Judges ",
+        {
+          "blank": "agreed"
+        },
+        " that ",
+        {
+          "blank": "repeating"
+        },
+        " three ",
+        {
+          "blank": "intentional"
+        },
+        " ",
+        {
+          "blank": "misspellings"
+        },
+        " could never happen by pure ",
+        {
+          "blank": "accident"
+        },
+        "."
+      ],
+      "choices": [
+        "accident",
+        "international",
+        "intentional",
+        "agreed",
+        "repeating",
+        "argued",
+        "incident",
+        "reporting",
+        "misspellings"
+      ],
+      "phraseNote": "by pure accident（純屬意外／巧合）；intentional（刻意的）。",
+      "tip": "intentional（刻意的）和 international（國際的）差在中間的 -na-，聽力考試常考辨音。"
+    },
+    {
+      "id": "c14",
+      "text": "Even though digital technology has transformed navigation, many map companies still stick to secret copyright markers.",
+      "zh": "儘管數位科技已經改變了導航方式，許多地圖公司仍堅持使用祕密版權記號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c14.mp3",
+      "tokens": [
+        "Even though ",
+        {
+          "blank": "digital"
+        },
+        " technology has ",
+        {
+          "blank": "transformed"
+        },
+        " ",
+        {
+          "blank": "navigation"
+        },
+        ", many map companies still ",
+        {
+          "blank": "stick"
+        },
+        " to secret copyright ",
+        {
+          "blank": "markers"
+        },
+        "."
+      ],
+      "choices": [
+        "digital",
+        "vacation",
+        "transferred",
+        "markers",
+        "transformed",
+        "stick",
+        "navigation",
+        "detail",
+        "stuck"
+      ],
+      "phraseNote": "stick to（堅持）；transform navigation（改變導航方式）。",
+      "tip": "transformed（轉變）與 transferred（轉移）字尾發音不同，注意 -form- 的母音。"
+    },
+    {
+      "id": "c15",
+      "text": "Several navigation apps came under fire when outdated trap streets misled emergency vehicles during heavy traffic.",
+      "zh": "當過時的陷阱街道在車流壅塞時誤導了救護車輛，好幾款導航程式遭到嚴厲批評。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c15.mp3",
+      "tokens": [
+        "Several ",
+        {
+          "blank": "navigation"
+        },
+        " apps came ",
+        {
+          "blank": "under"
+        },
+        " fire when ",
+        {
+          "blank": "outdated"
+        },
+        " trap streets ",
+        {
+          "blank": "misled"
+        },
+        " ",
+        {
+          "blank": "emergency"
+        },
+        " vehicles during heavy traffic."
+      ],
+      "choices": [
+        "outdated",
+        "updated",
+        "misplaced",
+        "aviation",
+        "navigation",
+        "misled",
+        "over",
+        "emergency",
+        "under"
+      ],
+      "phraseNote": "come under fire（遭到嚴厲批評）；outdated（過時的）。",
+      "tip": "outdated（過時的）與 updated（更新的）意思相反，字首 out- 與 up- 要聽清楚。"
+    },
+    {
+      "id": "c16",
+      "text": "To prioritize driver safety, modern mapping teams removed confusing phantom paths from busy urban areas.",
+      "zh": "為了將駕駛安全擺在第一位，現代製圖團隊從繁忙的都會區移除了容易造成混淆的幽靈小路。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c16.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "prioritize"
+        },
+        " driver ",
+        {
+          "blank": "safety"
+        },
+        ", modern mapping teams ",
+        {
+          "blank": "removed"
+        },
+        " ",
+        {
+          "blank": "confusing"
+        },
+        " phantom paths from busy ",
+        {
+          "blank": "urban"
+        },
+        " areas."
+      ],
+      "choices": [
+        "private",
+        "moved",
+        "safety",
+        "removed",
+        "urban",
+        "refusing",
+        "prioritize",
+        "safely",
+        "confusing"
+      ],
+      "phraseNote": "prioritize safety（將安全擺在首位）；phantom paths（幽靈小路）。",
+      "tip": "confusing（令人困惑的）與 refusing（拒絕的）字首不同；removed 注意 re- 與 -d 尾音。"
+    },
+    {
+      "id": "c17",
+      "text": "Instead of inventing fake highways, developers now partner with local governments to track real road changes.",
+      "zh": "開發者不再憑空捏造假公路，而是改與地方政府合作，追蹤真實的道路變動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c17.mp3",
+      "tokens": [
+        "Instead of ",
+        {
+          "blank": "inventing"
+        },
+        " fake highways, ",
+        {
+          "blank": "developers"
+        },
+        " now ",
+        {
+          "blank": "partner"
+        },
+        " with local ",
+        {
+          "blank": "governments"
+        },
+        " to track real road ",
+        {
+          "blank": "changes"
+        },
+        "."
+      ],
+      "choices": [
+        "partly",
+        "governments",
+        "inviting",
+        "chances",
+        "inventing",
+        "changes",
+        "partner",
+        "delivers",
+        "developers"
+      ],
+      "phraseNote": "partner with（與……合作）；instead of + V-ing（而非……）。",
+      "tip": "inventing（發明／捏造）與 inviting（邀請）只差一個音節，changes 與 chances 也常被混淆。"
+    },
+    {
+      "id": "c18",
+      "text": "A curious blogger eventually brought the hidden trap street to light after comparing old paper charts.",
+      "zh": "一位好奇的部落客在比對舊紙本地圖後，最終讓這條隱藏的陷阱街道曝光。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c18.mp3",
+      "tokens": [
+        "A curious ",
+        {
+          "blank": "blogger"
+        },
+        " ",
+        {
+          "blank": "eventually"
+        },
+        " brought the ",
+        {
+          "blank": "hidden"
+        },
+        " trap street to light after ",
+        {
+          "blank": "comparing"
+        },
+        " old paper ",
+        {
+          "blank": "charts"
+        },
+        "."
+      ],
+      "choices": [
+        "hidden",
+        "hiding",
+        "blogger",
+        "actually",
+        "blocker",
+        "eventually",
+        "charts",
+        "comparing",
+        "competing"
+      ],
+      "phraseNote": "bring ... to light（揭露；使真相大白）；paper charts（紙本地圖）。",
+      "tip": "comparing（比較）與 competing（競爭）母音不同；charts 注意開頭 /tʃ/ 與結尾 -ts。"
+    },
+    {
+      "id": "c19",
+      "text": "Because a trap street must not stand out, cartographers usually slip it into quiet residential corners.",
+      "zh": "由於陷阱街道不能太過顯眼，製圖師通常會將它悄悄放入安靜的住宅區角落。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/c19.mp3",
+      "tokens": [
+        "Because a trap street must not ",
+        {
+          "blank": "stand"
+        },
+        " out, ",
+        {
+          "blank": "cartographers"
+        },
+        " usually ",
+        {
+          "blank": "slip"
+        },
+        " it into ",
+        {
+          "blank": "quiet"
+        },
+        " ",
+        {
+          "blank": "residential"
+        },
+        " corners."
+      ],
+      "choices": [
+        "photographers",
+        "quiet",
+        "slip",
+        "stand",
+        "cartographers",
+        "quite",
+        "stay",
+        "residential",
+        "sleep"
+      ],
+      "phraseNote": "stand out（顯眼）；slip ... into（悄悄放入）。",
+      "tip": "quiet（安靜的）有兩個音節，別和 quite（相當）搞混；slip 短母音 /ɪ/，別聽成 sleep。"
+    },
+    {
+      "id": "c20",
+      "text": "Ultimately, the responsibility to respect original creators lies with every company that publishes geographic data.",
+      "zh": "歸根究柢，尊重原創者的責任在於每一家發布地理資料的公司。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Ultimately"
+        },
+        ", the ",
+        {
+          "blank": "responsibility"
+        },
+        " to ",
+        {
+          "blank": "respect"
+        },
+        " original creators ",
+        {
+          "blank": "lies"
+        },
+        " with every company that publishes ",
+        {
+          "blank": "geographic"
+        },
+        " data."
+      ],
+      "choices": [
+        "Ultimately",
+        "graphic",
+        "possibility",
+        "lies",
+        "expect",
+        "respect",
+        "responsibility",
+        "Immediately",
+        "geographic"
+      ],
+      "phraseNote": "lie with（責任在於……）；respect original creators（尊重原創者）。",
+      "tip": "responsibility 與 possibility 押韻，靠字首 re- 辨認；respect 與 expect 也要區分開頭子音。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "nonexistent / deliberately",
+      "sentence": "You might assume a nonexistent lane on a printed map is just a careless typo, yet publishers often insert it deliberately to catch copycats.",
+      "sentenceZh": "你可能會以為紙本地圖上一條不存在的小巷只是粗心的印刷錯誤，但出版商往往是刻意加入來揪出抄襲者的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m01.mp3",
+      "prompt": "說話者想藉這句話打破聽眾的哪一種誤解？",
+      "options": [
+        {
+          "key": "A",
+          "text": "紙本地圖早已全面數位化，不再可能出現任何印刷錯誤"
+        },
+        {
+          "key": "B",
+          "text": "出版商為了節省校對成本，經常放任地圖上出現錯誤地名"
+        },
+        {
+          "key": "C",
+          "text": "地圖上多出來的假街道看似疏失，其實很可能是刻意設計的防盜機制"
+        },
+        {
+          "key": "D",
+          "text": "抄襲者通常會主動修正原版地圖裡的錯字，以避免引起懷疑"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "You might assume... yet...（你可能會以為……然而……）是標準的「先提常見誤解、再做澄清」結構。",
+      "phraseNote": "insert deliberately（刻意加入）；catch copycats（揪出抄襲者）。",
+      "tip": "聽到 You might assume 先警覺這只是鋪陳，真正立場落在轉折詞 yet 之後。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "painstaking / extensive",
+      "sentence": "Since mapping a whole region takes years of painstaking field surveys, it is completely understandable that cartographers guard their work so fiercely.",
+      "sentenceZh": "由於繪製整個地區的地圖需要多年費盡心力的實地勘查，製圖師如此嚴密捍衛自己的成果完全可以理解。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m02.mp3",
+      "prompt": "說話者對製圖師嚴密保護版權的做法抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "表示理解與支持，認為投入龐大心血的作品理應受到嚴密保護"
+        },
+        {
+          "key": "B",
+          "text": "批評製圖師過度小題大作，應該大方與同行共享實地調查資料"
+        },
+        {
+          "key": "C",
+          "text": "懷疑實地勘查的準確度，主張全面改用衛星影像取代人力測量"
+        },
+        {
+          "key": "D",
+          "text": "感到無奈，認為地圖出版商永遠無法阻止競爭對手的抄襲行為"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "completely understandable（完全可以理解）加上前面強調 years of painstaking field surveys，明顯表達認同與支持。",
+      "phraseNote": "guard ... fiercely（嚴密捍衛）；painstaking field surveys（費盡心力的實地勘查）。",
+      "tip": "注意評價詞 completely understandable，這類語氣詞直接揭示說話者立場。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "blindly / infringement",
+      "sentence": "Had the rival studio conducted its own street checks instead of copying blindly, it would never have printed our fictional alleyway.",
+      "sentenceZh": "要是那家競爭工作室自己做過街道勘查，而不是盲目照抄，就絕不會印出我們虛構的小巷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m03.mp3",
+      "prompt": "說話者這句話的言外之意是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "競爭工作室其實派人實地查核過，只是剛好誤認了巷弄名稱"
+        },
+        {
+          "key": "B",
+          "text": "原本地圖上的虛構小巷後來真的被地方政府興建出來了"
+        },
+        {
+          "key": "C",
+          "text": "兩家工作室事先合作共享資料，才導致地圖出現相同內容"
+        },
+        {
+          "key": "D",
+          "text": "對方印出這條虛構小巷，正足以證明他們根本沒做調查就直接抄襲"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Had ... conducted ... instead of copying blindly, it would never have... 用與過去事實相反的假設語氣，反推對方確實盲目抄襲。",
+      "phraseNote": "conduct street checks（進行街道勘查）；copy blindly（盲目照抄）。",
+      "tip": "聽到 Had + 主詞 + 過去分詞的倒裝假設句，要立刻反應「事實剛好相反」。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "stand out / slip into",
+      "sentence": "A trap street fails the moment it stands out; it has to look dull enough that even an experienced editor slips past it without a second glance.",
+      "sentenceZh": "一條陷阱街道只要顯得突兀就失敗了；它必須看起來夠平凡，連經驗豐富的編輯都會一眼帶過而不起疑心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m04.mp3",
+      "prompt": "根據說話者，一條成功的「陷阱街道」最關鍵的條件是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "必須位於市中心最繁忙的十字路口，方便法院人員前去勘驗"
+        },
+        {
+          "key": "B",
+          "text": "外觀設計要自然低調，讓抄襲者難以察覺它其實是虛構的"
+        },
+        {
+          "key": "C",
+          "text": "命名應該充滿創意與趣味，好讓眼尖的讀者一眼就能認出來"
+        },
+        {
+          "key": "D",
+          "text": "必須比周遭真實道路更寬敞，才能在縮小比例的地圖上看得清"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "fails the moment it stands out（一顯眼就失敗）與 look dull enough（看起來夠平凡）點出「低調融入」是核心條件。",
+      "phraseNote": "the moment（一……就……）；without a second glance（看都不多看一眼）。",
+      "tip": "留意否定評價 fails 與補充說明的分號後內容，兩者合起來就是完整標準。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "safety / come under fire",
+      "sentence": "While I admire how clever phantom roads are legally, putting fake turns on live GPS apps crosses the line once driver safety is at risk.",
+      "sentenceZh": "雖然我很佩服幽靈道路在法律上的巧思，但一旦危及駕駛安全，在即時導航程式裡放入假轉彎就太過火了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m05.mp3",
+      "prompt": "說話者對即時導航程式放入「幽靈道路」的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這已經越界，保護版權不該以犧牲用路人安全為代價"
+        },
+        {
+          "key": "B",
+          "text": "覺得即時導航程式比紙本地圖更需要加入大量假轉彎來防盜"
+        },
+        {
+          "key": "C",
+          "text": "主張駕駛人應該完全信任導航指示，不需自行判斷路況"
+        },
+        {
+          "key": "D",
+          "text": "相信幽靈道路能有效減少市區車潮，反而提升了行車安全"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "While I admire... crosses the line once...（雖然我佩服……但一旦……就越界了），重點在後半句的反對立場。",
+      "phraseNote": "cross the line（越界、太過火）；be at risk（處於危險之中）。",
+      "tip": "聽到 While 讓步子句時，別被前面的正面詞 admire 誤導，真正態度在後半句。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "amusing / inquiry",
+      "sentence": "When curious drivers kept calling about a phantom town that had supposedly vanished, the mapmaker could hardly keep a straight face.",
+      "sentenceZh": "當好奇的駕駛不斷打電話詢問一座據說消失的幽靈小鎮時，製圖師簡直快忍不住笑出來了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m06.mp3",
+      "prompt": "製圖師面對駕駛們的詢問時，心情最可能是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "十分緊張，擔心自己的製圖失誤會引發嚴重的法律訴訟"
+        },
+        {
+          "key": "B",
+          "text": "感到不耐煩，決定立刻公開承認小鎮是被洪水沖毀的"
+        },
+        {
+          "key": "C",
+          "text": "覺得既好笑又逗趣，因為這個虛構地名竟意外引起大家認真追問"
+        },
+        {
+          "key": "D",
+          "text": "非常憤怒，懷疑是競爭對手故意派人打電話來騷擾辦公室"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "could hardly keep a straight face（幾乎繃不住臉、快笑出來）生動表達覺得荒謬又好笑的心情。",
+      "phraseNote": "keep a straight face（板著臉、忍住不笑）；supposedly（據說、表面上）。",
+      "tip": "掌握慣用語 keep a straight face 的意思，就能迅速鎖定說話者的幽默語氣。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "multiple / intentional",
+      "sentence": "One shared spelling error might be brushed off as coincidence, but five identical nonexistent lanes leave no room for doubt.",
+      "sentenceZh": "一處相同的拼字錯誤或許能當作巧合帶過，但五條一模一樣的不存在巷弄就沒有任何懷疑空間了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m07.mp3",
+      "prompt": "說話者想強調什麼論點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "拼字錯誤在地圖出版業十分常見，法院不應過度追究細節"
+        },
+        {
+          "key": "B",
+          "text": "只要地圖上有超過五條小巷，就代表該區域的測量完全失準"
+        },
+        {
+          "key": "C",
+          "text": "出版商只需修改拼字錯誤，就能合法使用競爭對手的地圖資料"
+        },
+        {
+          "key": "D",
+          "text": "重複出現多處完全相同的虛構細節，足以構成鐵證如山的抄襲證據"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "might be brushed off... but... leave no room for doubt（或許能帶過……但……毫無疑問）強調多重證據的決定性。",
+      "phraseNote": "brush off（輕描淡寫地打發掉）；leave no room for doubt（不留懷疑空間）。",
+      "tip": "對比詞 One... but five... 凸顯數量累積後的證據力，重點在 but 之後。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "satellite / transform",
+      "sentence": "Even though satellite imagery has transformed how quickly maps are updated, human cartographers still make judgment calls that software cannot.",
+      "sentenceZh": "儘管衛星影像已經徹底改變了地圖更新的速度，人類製圖師仍會做出軟體無法取代的專業判斷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m08.mp3",
+      "prompt": "說話者對衛星影像與人類製圖師的關係抱持什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "衛星影像的精確度遠不如過去的人工測量，應該減少使用"
+        },
+        {
+          "key": "B",
+          "text": "衛星科技雖加快更新速度，但人類製圖師的判斷力依然無可取代"
+        },
+        {
+          "key": "C",
+          "text": "由於軟體技術日新月異，人類製圖師在未來幾年內將完全失業"
+        },
+        {
+          "key": "D",
+          "text": "地圖更新速度其實並不重要，讀者只在乎紙本地圖的藝術價值"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Even though 承認衛星影像的速度優勢，主句則強調人類的 judgment calls（專業判斷）仍是軟體無法取代的。",
+      "phraseNote": "make judgment calls（做出判斷）；cannot（無法做到）。",
+      "tip": "Even though 後面通常是配角資訊，主句才是說話者真正要捍衛的核心觀點。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "shortcut / intellectual property",
+      "sentence": "Cutting corners by lifting someone else's map might save money this season, yet one copyright lawsuit can wipe out a small publisher overnight.",
+      "sentenceZh": "靠盜用別人的地圖來偷工減料或許這季能省下成本，但一場版權官司就可能讓小型出版商一夕之間倒閉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m09.mp3",
+      "prompt": "說話者藉這句話提出什麼警告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "靠抄襲省成本得不償失，一旦吃上版權官司可能面臨毀滅性後果"
+        },
+        {
+          "key": "B",
+          "text": "小型出版商因為資金有限，法律通常會對他們的抄襲行為網開一面"
+        },
+        {
+          "key": "C",
+          "text": "只要避開旺季發行地圖，出版商就能大幅降低遭到提告的風險"
+        },
+        {
+          "key": "D",
+          "text": "打版權官司的費用過高，大型出版商通常不願對小公司採取行動"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "might save money... yet... can wipe out... overnight（或許省錢……但可能一夕摧毀）點出短視近利的嚴重風險。",
+      "phraseNote": "cut corners（偷工減料）；wipe out（徹底摧毀、消滅）。",
+      "tip": "注意片語 cut corners 與 wipe out 的強烈對比，語氣帶有明確的警示意圖。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "partner with / outdated",
+      "sentence": "Instead of hiding fake roads that might frustrate users, many navigation platforms now prefer partnering with city agencies to verify every closure.",
+      "sentenceZh": "許多導航平台現在不再隱藏可能讓使用者懊惱的假道路，而是寧願與市政機構合作來核實每一項封路資訊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m10.mp3",
+      "prompt": "這句話說明導航平台出現了什麼趨勢？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了增加地圖趣味性，平台開始與市政府合作設計更多虛構地標"
+        },
+        {
+          "key": "B",
+          "text": "平台決定停止更新封路資訊，改由使用者自行回報即時路況"
+        },
+        {
+          "key": "C",
+          "text": "平台逐漸捨棄可能誤導用戶的假道路，轉而透過官方合作確保資訊正確"
+        },
+        {
+          "key": "D",
+          "text": "市政機構反對導航平台公開道路資料，導致雙方合作全面中斷"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Instead of A, ... now prefer B 清楚呈現「從舊做法（藏假路）轉向新做法（與官方合作核實）」的趨勢。",
+      "phraseNote": "frustrate users（讓使用者懊惱）；verify every closure（核實每項封路）。",
+      "tip": "聽到 Instead of 要立刻標記被捨棄的選項，答案通常對應後面 prefer 的內容。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "lie with / unauthorized",
+      "sentence": "Blaming a freelance illustrator misses the point; the legal duty to avoid unauthorized copying always lies with the publishing house itself.",
+      "sentenceZh": "怪罪自由接案插畫師根本劃錯重點；避免未經授權抄襲的法律責任始終在於出版社本身。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m11.mp3",
+      "prompt": "說話者認為這起抄襲事件的責任歸屬為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自由接案插畫師收了高額酬勞，應該獨自承擔全部法律賠償"
+        },
+        {
+          "key": "B",
+          "text": "既然雙方事前沒有簽訂合約，這起事件根本不構成侵權問題"
+        },
+        {
+          "key": "C",
+          "text": "讀者沒有主動檢舉盜版地圖，因此也要負起一部分道德責任"
+        },
+        {
+          "key": "D",
+          "text": "出版社不該把過錯推給外包人員，自己必須承擔把關版權的法律責任"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "misses the point（沒抓到重點）否定推卸責任的做法，接著用 lies with the publishing house 明確指出責任歸屬。",
+      "phraseNote": "miss the point（劃錯重點）；lie with（責任在於……）。",
+      "tip": "聽到 misses the point 就能確定說話者反對前半句的做法，重點在分號之後。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "to scale / artistic",
+      "sentence": "Early hand-drawn charts were rarely accurate to scale, yet collectors still treasure them for the artistic stories they tell about past worlds.",
+      "sentenceZh": "早期手繪地圖很少能精確按比例繪製，但收藏家仍因它們展現過往世界的藝術故事而視若珍寶。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m12.mp3",
+      "prompt": "根據說話者，收藏家珍視早期手繪地圖的主要原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為它們的比例尺比現代衛星地圖更加精準，極具導航價值"
+        },
+        {
+          "key": "B",
+          "text": "即使比例不夠精確，它們仍蘊含獨特的藝術美感與歷史故事"
+        },
+        {
+          "key": "C",
+          "text": "因為早期地圖上藏有大量幽靈街道，可供法律學者研究版權史"
+        },
+        {
+          "key": "D",
+          "text": "由於當時印刷技術發達，這些地圖的保存狀況比現代紙本更佳"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "rarely accurate to scale（很少按比例精確）與 yet collectors still treasure them for the artistic stories（卻因藝術故事而珍視）形成轉折。",
+      "phraseNote": "treasure（珍視）；be accurate to scale（按比例精確）。",
+      "tip": "yet 後面帶出真正受歡迎的理由，別被前半句的 rarely accurate 誤導。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "bring to light / fabrication",
+      "sentence": "Had a local historian not compared two editions side by side, that clever fabrication might have stayed buried in the archives forever.",
+      "sentenceZh": "要不是一位當地歷史學家把兩個版本並列比對，那個巧妙的捏造標記恐怕會永遠塵封在檔案室裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m13.mp3",
+      "prompt": "說話者想藉這句話表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "那個虛構標記藏得極為隱密，全靠歷史學家細心比對才得以曝光"
+        },
+        {
+          "key": "B",
+          "text": "當地歷史學家因為不小心弄混兩個版本，才誤以為地圖有造假"
+        },
+        {
+          "key": "C",
+          "text": "檔案室裡保存的地圖大多已經毀損，根本無法進行任何版本比對"
+        },
+        {
+          "key": "D",
+          "text": "出版社早已主動召開記者會，向大眾坦承地圖裡藏有虛構地名"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Had ... not compared ... might have stayed buried forever 強調標記之隱密，以及比對工作讓真相曝光的關鍵性。",
+      "phraseNote": "side by side（並列）；stay buried in the archives（塵封在檔案室中）。",
+      "tip": "這又是 Had ... not ... 的倒裝假設句，代表「幸好有做這件事，才沒有被永遠埋沒」。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "in plain sight / phantom",
+      "sentence": "What fascinates me most is not that mapmakers invented phantom towns, but that millions of commuters looked right at them in plain sight for decades.",
+      "sentenceZh": "最令我著迷的不是製圖師發明了幽靈小鎮，而是數百萬通勤族幾十年來就這樣在眼前看著它們卻渾然不覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m14.mp3",
+      "prompt": "說話者覺得這件事最引人入勝的地方是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "製圖師能用極低成本在偏遠地區蓋出真實的通勤小鎮"
+        },
+        {
+          "key": "B",
+          "text": "通勤族經常刻意繞道去拜訪地圖上標示的幽靈景點"
+        },
+        {
+          "key": "C",
+          "text": "那些虛構地名明明大剌剌印在地圖上，卻讓無數人看了一輩子都沒察覺"
+        },
+        {
+          "key": "D",
+          "text": "現代通勤族因為太依賴語音導航，已經完全看不懂紙本地圖了"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "not that A, but that B（不是 A，而是 B）直接把焦點鎖定在「數百萬人看在眼裡卻沒發現」。",
+      "phraseNote": "in plain sight（在眾目睽睽之下）；look right at（直視著）。",
+      "tip": "聽到 not that ... but that ... 句型時，直接把注意力集中在 but that 之後。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "stick to / measurement",
+      "sentence": "Even when deadlines feel tight, field surveyors have to stick to careful measurements rather than guessing where a mountain path bends.",
+      "sentenceZh": "就算截稿期限迫在眉睫，實地勘測員仍必須堅持仔細測量，而不是靠猜測去畫山路的彎道。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m15.mp3",
+      "prompt": "說話者強調實地勘測員應該遵守什麼原則？",
+      "options": [
+        {
+          "key": "A",
+          "text": "遇到趕稿時可以先用估計值畫出山路，事後再慢慢派人補測"
+        },
+        {
+          "key": "B",
+          "text": "山區步道變化太快，勘測員其實不必浪費時間進行精確測量"
+        },
+        {
+          "key": "C",
+          "text": "為了減輕勘測員壓力，出版商應該全面取消地圖的發行期限"
+        },
+        {
+          "key": "D",
+          "text": "無論時間多緊迫，都絕不能為了趕工而犧牲測量的精確度"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "have to stick to careful measurements rather than guessing 明確主張「寧可謹慎測量，絕不馬虎猜測」。",
+      "phraseNote": "feel tight（時間緊迫）；rather than（而非……）。",
+      "tip": "留意語氣詞 have to（必須）與 rather than（而非），兩者劃出清晰的取捨界線。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "tuck / copyright",
+      "sentence": "Tucking a fictional cul-de-sac into a suburban map costs the cartographer almost nothing, yet it can save the company millions in copyright disputes.",
+      "sentenceZh": "在郊區地圖裡藏進一條虛構的死巷幾乎不花製圖師任何成本，卻能在版權糾紛中替公司省下數百萬元。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m16.mp3",
+      "prompt": "說話者想凸顯這種防盜做法的哪一項優勢？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能讓郊區居民享有更安靜的生活環境，減少外地車輛誤入"
+        },
+        {
+          "key": "B",
+          "text": "投入的成本極低，卻能帶來極高的法律保障與經濟效益"
+        },
+        {
+          "key": "C",
+          "text": "能幫助法院縮短審理時間，讓所有版權官司在一天內結案"
+        },
+        {
+          "key": "D",
+          "text": "只要加入一條死巷，地圖的售價就能立刻提高數百萬元"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "costs ... almost nothing（幾乎零成本）對比 save the company millions（省下數百萬元），凸顯極高的性價比。",
+      "phraseNote": "cul-de-sac（死巷、無尾巷）；copyright disputes（版權糾紛）。",
+      "tip": "注意金額與成本的對比：almost nothing vs. millions，這正是說話者稱讚的重點。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "observation / precision",
+      "sentence": "You can have the fanciest satellite lens on earth, but without patient ground observation, tiny one-way signs will still slip through the cracks.",
+      "sentenceZh": "就算你擁有全世界最高級的衛星鏡頭，如果少了耐心的地面實地觀察，微小的單行道標誌還是會成為漏網之魚。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m17.mp3",
+      "prompt": "說話者這句話的主旨是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "再先進的衛星設備也有盲點，仍須搭配細心的地面實地觀察才能周全"
+        },
+        {
+          "key": "B",
+          "text": "單行道標誌太過微小，根本沒有必要標示在一般城市地圖上"
+        },
+        {
+          "key": "C",
+          "text": "只要升級衛星鏡頭的解析度，就能完全省去地面人員的巡查工作"
+        },
+        {
+          "key": "D",
+          "text": "地面實地觀察的效率太低，容易讓重要道路資訊出現大量遺漏"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "You can have..., but without... will still slip through the cracks 強調地面觀察對補足細節的必要性。",
+      "phraseNote": "slip through the cracks（成為漏網之魚、被遺漏）；ground observation（地面實地觀察）。",
+      "tip": "聽到 but without 就能抓到必要條件，片語 slip through the cracks 表示「被疏漏」。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "ingenious / serve a vital purpose",
+      "sentence": "Calling trap streets silly pranks misses how seriously publishers relied on them to defend years of expensive fieldwork.",
+      "sentenceZh": "把陷阱街道當成無聊的惡作劇，就忽略了出版商當年多麼認真地仰賴它們來捍衛多年昂貴的實地勘查成果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m18.mp3",
+      "prompt": "說話者反對人們怎麼看待「陷阱街道」？",
+      "options": [
+        {
+          "key": "A",
+          "text": "反對大家將陷阱街道視為重要的版權證據，認為它早該被廢除"
+        },
+        {
+          "key": "B",
+          "text": "反對出版商花費大筆資金進行實地勘查，建議改用公開資料"
+        },
+        {
+          "key": "C",
+          "text": "反對把陷阱街道輕描淡寫成無聊惡作劇，而忽略其嚴肅的防盜功能"
+        },
+        {
+          "key": "D",
+          "text": "反對讀者在地圖上尋找隱藏彩蛋，認為這樣會分散閱讀注意力"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Calling ... silly pranks misses how seriously ...（把它叫成無聊惡作劇就忽略了……）明確反駁輕視的看法。",
+      "phraseNote": "silly pranks（無聊的惡作劇）；defend fieldwork（捍衛實地調查成果）。",
+      "tip": "留意動詞 misses（忽略了、沒看到），它用來指出某種說法的盲點。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "transform / landmark",
+      "sentence": "Because new bridges and subway exits transform the urban landscape every few months, any printed street guide starts aging the day it leaves the press.",
+      "sentenceZh": "由於新橋樑與捷運出口每隔幾個月就改變都市景觀，任何紙本街道指南一離開印刷廠就開始過時了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/m19.mp3",
+      "prompt": "說話者想藉這句話說明紙本地圖的哪一項限制？",
+      "options": [
+        {
+          "key": "A",
+          "text": "紙本地圖的印刷品質逐年下降，剛出廠就容易出現褪色與破損"
+        },
+        {
+          "key": "B",
+          "text": "紙本地圖通常只會標示舊橋樑，刻意忽略新完工的捷運出口"
+        },
+        {
+          "key": "C",
+          "text": "都市建設的腳步太過緩慢，導致紙本地圖多年來都不必改版"
+        },
+        {
+          "key": "D",
+          "text": "城市地貌變動極快，使紙本地圖一印好就面臨資訊過時的宿命"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "starts aging the day it leaves the press（一離開印刷廠就開始過時）生動點出紙本地圖更新趕不上城市變化的限制。",
+      "phraseNote": "leave the press（剛印好出廠）；age（變舊、過時）。",
+      "tip": "Because 交代原因（城市變化快），主句的 starts aging 則是說話者想強調的結果。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "respect / intellectual",
+      "sentence": "Whether you are sharing a street map, a photograph, or a song, respecting original work is what keeps creative communities alive.",
+      "sentenceZh": "無論你分享的是街道地圖、照片還是歌曲，尊重原創作品正是讓創意社群生生不息的關鍵。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/m20.mp3",
+      "prompt": "說話者最後想傳達的核心理念是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "街道地圖與音樂屬於不同領域，應該各自訂定完全不同的版權標準"
+        },
+        {
+          "key": "B",
+          "text": "尊重原創者的心血不僅限於地圖業，更是維繫整個創意生態的根本"
+        },
+        {
+          "key": "C",
+          "text": "數位時代分享作品相當便利，創作者不該過度計較他人轉載"
+        },
+        {
+          "key": "D",
+          "text": "唯有全面禁止在網路上分享照片與歌曲，才能徹底杜絕侵權行為"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Whether A, B, or C... is what keeps creative communities alive 將地圖版權延伸到所有創作領域，強調尊重原創的價值。",
+      "phraseNote": "keep ... alive（使……維持生機、生生不息）；original work（原創作品）。",
+      "tip": "Whether... or... 把主題擴大到普遍原則，主句 is what keeps... 就是最終結論。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Why would a map publisher deliberately put a fake street on its own city guide?",
+      "stemZh": "地圖出版商為什麼要刻意在自家的城市指南上放一條假街道？",
+      "stemAudio": "sail-listening/audio/G2-L15/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the printing press ran out of ink on that page.",
+          "zh": "因為那頁印刷機剛好沒墨水了。",
+          "audio": "sail-listening/audio/G2-L15/r01_a.mp3",
+          "trap": "語意不合：刻意畫上假街道與沒墨水完全相反。"
+        },
+        {
+          "key": "B",
+          "text": "It acts as a hidden trap to prove if rival companies copy their map.",
+          "zh": "它就像一個隱藏陷阱，用來證明競爭公司有沒有抄襲他們的地圖。",
+          "audio": "sail-listening/audio/G2-L15/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, that street leads straight to the downtown library.",
+          "zh": "對啊，那條街直通市中心圖書館。",
+          "audio": "sail-listening/audio/G2-L15/r01_c.mp3",
+          "trap": "答非所問：原句是 Why 問句，且已明說是 fake street。"
+        },
+        {
+          "key": "D",
+          "text": "I usually buy a new guidebook before every summer trip.",
+          "zh": "我通常每次暑假旅行前都會買一本新旅遊書。",
+          "audio": "sail-listening/audio/G2-L15/r01_d.mp3",
+          "trap": "文意離題：只抓到 guide 一字就轉去談個人購物習慣。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "deliberately put a fake street ↔ acts as a hidden trap to prove if rival companies copy",
+      "explanation": "問句詢問出版商刻意加入假街道的原因，(B) 直接解釋這是用來抓競爭對手抄襲的隱藏陷阱，最貼切。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Did you notice this old road atlas has a town that doesn't show up on my phone's GPS?",
+      "stemZh": "你有注意到這本舊公路地圖集裡有個小鎮，在我手機的 GPS 上完全找不到嗎？",
+      "stemAudio": "sail-listening/audio/G2-L15/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Really? It might be one of those phantom towns mapmakers used for copyright protection.",
+          "zh": "真的嗎？那可能是製圖師用來保護版權的幽靈小鎮之一喔。",
+          "audio": "sail-listening/audio/G2-L15/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No thanks, I already charged my phone before we left.",
+          "zh": "不用了謝謝，我們出發前我就充好電了。",
+          "audio": "sail-listening/audio/G2-L15/r02_b.mp3",
+          "trap": "答非所問：對方提手機 GPS 是為了比對地圖，不是要借充電器。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, the bus to the next town leaves every twenty minutes.",
+          "zh": "沒問題，開往隔壁小鎮的公車每二十分鐘一班。",
+          "audio": "sail-listening/audio/G2-L15/r02_c.mp3",
+          "trap": "語意離題：把找不到的小鎮誤當成要搭公車去的地方。"
+        },
+        {
+          "key": "D",
+          "text": "I forgot to bring my umbrella, so let's stay indoors.",
+          "zh": "我忘了帶傘，所以我們還是待在室內吧。",
+          "audio": "sail-listening/audio/G2-L15/r02_d.mp3",
+          "trap": "完全無關：未回應地圖集與 GPS 差異的話題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "a town that doesn't show up on GPS ↔ one of those phantom towns for copyright protection",
+      "explanation": "對方驚訝舊地圖上有 GPS 找不到的城鎮，(A) 順勢推測那可能是防盜版的幽靈小鎮，回應最自然。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "How did the publisher prove the rival company had stolen its street data?",
+      "stemZh": "那家出版商是怎麼證明競爭公司偷了他們的街道資料的？",
+      "stemAudio": "sail-listening/audio/G2-L15/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They plan to open a new bookstore near the crossroads.",
+          "zh": "他們打算在十字路口附近開一家新書店。",
+          "audio": "sail-listening/audio/G2-L15/r03_a.mp3",
+          "trap": "文意離題：與「如何證明抄襲」毫無關聯。"
+        },
+        {
+          "key": "B",
+          "text": "The rival company offered a twenty percent discount on atlases.",
+          "zh": "那家競爭公司把地圖集打八折出售。",
+          "audio": "sail-listening/audio/G2-L15/r03_b.mp3",
+          "trap": "答非所問：提到促銷折扣，未回答舉證方式。"
+        },
+        {
+          "key": "C",
+          "text": "It took almost three hours to drive across the bridge.",
+          "zh": "開車過那座橋幾乎花了三個小時。",
+          "audio": "sail-listening/audio/G2-L15/r03_c.mp3",
+          "trap": "語意不合：只聯想到街道開車，未回應提問核心。"
+        },
+        {
+          "key": "D",
+          "text": "They pointed out three identical fictional alleys that only existed on their original chart.",
+          "zh": "他們指出三條一模一樣的虛構巷弄，那些原本只存在於自家原版地圖上。",
+          "audio": "sail-listening/audio/G2-L15/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "prove the rival company had stolen data ↔ pointed out three identical fictional alleys",
+      "explanation": "How 問句詢問舉證的方法，(D) 具體說明靠三條完全相同的虛構巷弄抓包，精準回答問題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Aren't trap streets risky if emergency drivers rely on digital navigation apps?",
+      "stemZh": "如果救護車駕駛仰賴數位導航程式，陷阱街道不會很危險嗎？",
+      "stemAudio": "sail-listening/audio/G2-L15/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I downloaded a great music app last weekend.",
+          "zh": "對啊，我上週末下載了一款很棒的音樂程式。",
+          "audio": "sail-listening/audio/G2-L15/r04_a.mp3",
+          "trap": "同字陷阱：只抓到 app 一字就偏離導航安全話題。"
+        },
+        {
+          "key": "B",
+          "text": "No, paper maps are usually folded neatly in the glove box.",
+          "zh": "不會，紙本地圖通常都整齊折好放在手套箱裡。",
+          "audio": "sail-listening/audio/G2-L15/r04_b.mp3",
+          "trap": "答非所問：未回應數位導航與行車安全的疑慮。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—that's why modern platforms avoid fake roads and use digital watermarks instead.",
+          "zh": "絕對會——這就是為什麼現代平台避開假道路，改用數位浮水印。",
+          "audio": "sail-listening/audio/G2-L15/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The hospital is only two blocks past the traffic light.",
+          "zh": "醫院就在紅綠燈過去兩個街口處。",
+          "audio": "sail-listening/audio/G2-L15/r04_d.mp3",
+          "trap": "語意離題：誤把 emergency 當成問路去醫院。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "risky if emergency drivers rely on apps ↔ modern platforms avoid fake roads and use digital watermarks",
+      "explanation": "對方擔心陷阱街道影響救護車導航安全，(C) 表示認同並補充現代平台已改用數位浮水印，邏輯連貫。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Is this neighborhood map drawn to scale, or is it just a rough tourist sketch?",
+      "stemZh": "這張社區地圖是按比例繪製的，還是只是給遊客看的簡略手繪圖？",
+      "stemAudio": "sail-listening/audio/G2-L15/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It's just a rough sketch, so the walking distances might look shorter than they really are.",
+          "zh": "那只是簡略手繪圖，所以步行距離看起來可能會比實際上短。",
+          "audio": "sail-listening/audio/G2-L15/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I weighed my suitcase on the scale at the airport.",
+          "zh": "我在機場用磅秤量了行李箱的重量。",
+          "audio": "sail-listening/audio/G2-L15/r05_b.mp3",
+          "trap": "一字多義陷阱：把 to scale（按比例）誤解成磅秤 scale。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the neighborhood park closes at nine every night.",
+          "zh": "對，社區公園每晚九點關門。",
+          "audio": "sail-listening/audio/G2-L15/r05_c.mp3",
+          "trap": "答非所問：這是一個二選一問句，不能用 Yes 回答無關資訊。"
+        },
+        {
+          "key": "D",
+          "text": "I sketched a portrait of my dog in art class yesterday.",
+          "zh": "我昨天在美術課畫了一張我家狗狗的素描。",
+          "audio": "sail-listening/audio/G2-L15/r05_d.mp3",
+          "trap": "同字陷阱：抓到 sketch 一字卻談完全無關的美術課。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "drawn to scale or a rough sketch ↔ just a rough sketch, distances might look shorter",
+      "explanation": "二選一問句詢問地圖是否按比例繪製，(A) 明確回答是簡略手繪圖並提醒距離可能失真，最合理。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Who does the legal responsibility lie with if an atlas includes unauthorized copied pages?",
+      "stemZh": "如果一本圖集收錄了未經授權的抄襲頁面，法律責任在誰身上？",
+      "stemAudio": "sail-listening/audio/G2-L15/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You can leave the atlas lying on the coffee table.",
+          "zh": "你可以把地圖集放在咖啡桌上。",
+          "audio": "sail-listening/audio/G2-L15/r06_a.mp3",
+          "trap": "同字陷阱：把 lie with（責任在於）誤聽成躺著／放著 lie on。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I read about two hundred pages before bedtime.",
+          "zh": "對，我睡前讀了大約兩百頁。",
+          "audio": "sail-listening/audio/G2-L15/r06_b.mp3",
+          "trap": "答非所問：Who 問句不能用 Yes 回答。"
+        },
+        {
+          "key": "C",
+          "text": "The library doesn't allow visitors to photocopy rare books.",
+          "zh": "圖書館不允許訪客影印珍本書籍。",
+          "audio": "sail-listening/audio/G2-L15/r06_c.mp3",
+          "trap": "語意離題：討論圖書館規定，未回答責任歸屬。"
+        },
+        {
+          "key": "D",
+          "text": "Ultimately, it lies with the publisher that approved and printed the book.",
+          "zh": "歸根究柢，責任在於核准並印製這本書的出版商。",
+          "audio": "sail-listening/audio/G2-L15/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Who does the legal responsibility lie with ↔ lies with the publisher",
+      "explanation": "問句詢問法律責任歸屬，(D) 直接以 lies with the publisher 回答「在出版商身上」，呼應精準。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "How long did it take your geography club to finish measuring the hiking trails?",
+      "stemZh": "你們地理社花了多久才測量完那些健行步道？",
+      "stemAudio": "sail-listening/audio/G2-L15/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The trail stretches about six kilometers along the ridge.",
+          "zh": "那條步道沿著稜線延伸大約六公里。",
+          "audio": "sail-listening/audio/G2-L15/r07_a.mp3",
+          "trap": "混淆問詞：把 How long（花多久時間）誤聽成問距離長度。"
+        },
+        {
+          "key": "B",
+          "text": "Almost three weekends of painstaking fieldwork, but the final chart looks great.",
+          "zh": "花了將近三個週末費盡心力的實地勘查，不過最後的地圖很棒。",
+          "audio": "sail-listening/audio/G2-L15/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, we packed plenty of water and trail snacks.",
+          "zh": "對，我們帶了充足的水和健行點心。",
+          "audio": "sail-listening/audio/G2-L15/r07_c.mp3",
+          "trap": "答非所問：How long 問句不該用 Yes 回答。"
+        },
+        {
+          "key": "D",
+          "text": "My geography teacher assigned a short quiz for Friday.",
+          "zh": "我的地理老師派了星期五的小考。",
+          "audio": "sail-listening/audio/G2-L15/r07_d.mp3",
+          "trap": "文意離題：只抓到 geography 就轉移到考試。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How long did it take to finish measuring ↔ Almost three weekends of painstaking fieldwork",
+      "explanation": "問句問花費的時間（How long did it take），(B) 回答「將近三個週末」並補充成果，完全吻合。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Don't you think satellite photos have made human cartographers completely unnecessary?",
+      "stemZh": "你不覺得衛星照片已經讓人類製圖師變得完全沒有必要了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L15/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, let's take a group photo in front of the statue.",
+          "zh": "好啊，我們在雕像前面拍張合照吧。",
+          "audio": "sail-listening/audio/G2-L15/r08_a.mp3",
+          "trap": "同字陷阱：把 satellite photos 誤聯想到拍團體照。"
+        },
+        {
+          "key": "B",
+          "text": "The museum exhibition on space satellites opens next Tuesday.",
+          "zh": "關於太空衛星的博物館展覽下週二開幕。",
+          "audio": "sail-listening/audio/G2-L15/r08_b.mp3",
+          "trap": "文意離題：未針對「人類製圖師是否仍有必要」表態。"
+        },
+        {
+          "key": "C",
+          "text": "Not really—satellites capture shapes, but humans still verify local street names and rules.",
+          "zh": "其實不會——衛星拍得到形狀，但還是需要人類核實當地路名與交通規則。",
+          "audio": "sail-listening/audio/G2-L15/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I lost my camera lens during our mountain hike.",
+          "zh": "對啊，我在山中健行時弄丟了相機鏡頭。",
+          "audio": "sail-listening/audio/G2-L15/r08_d.mp3",
+          "trap": "完全無關：內容偏離討論主題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "made human cartographers unnecessary ↔ Not really—humans still verify street names and rules",
+      "explanation": "對方提出「人類製圖師是否已無必要」的觀點，(C) 委婉反駁並舉出具體理由，符合高二聽力討論語境。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Have you ever tried taking a shortcut that turned out to be a dead end?",
+      "stemZh": "你有沒有曾經試著抄捷徑，結果發現是條死路？",
+      "stemAudio": "sail-listening/audio/G2-L15/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Once in an old town—I trusted an outdated map and ended up facing a brick wall.",
+          "zh": "在一個老城區有過一次——我太相信過時的地圖，結果撞見一面磚牆。",
+          "audio": "sail-listening/audio/G2-L15/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, my haircut only took twenty minutes at the salon.",
+          "zh": "沒有，我在髮廊剪頭髮只花了二十分鐘。",
+          "audio": "sail-listening/audio/G2-L15/r09_b.mp3",
+          "trap": "近音陷阱：把 shortcut（捷徑）誤聽成 haircut（剪髮）。"
+        },
+        {
+          "key": "C",
+          "text": "I usually end my workday right at five thirty.",
+          "zh": "我通常五點半準時結束工作。",
+          "audio": "sail-listening/audio/G2-L15/r09_c.mp3",
+          "trap": "同字陷阱：只抓到 end 一字，與死路無關。"
+        },
+        {
+          "key": "D",
+          "text": "The movie had such a surprising ending that everyone gasped.",
+          "zh": "那部電影結局太出人意料，大家都倒抽一口氣。",
+          "audio": "sail-listening/audio/G2-L15/r09_d.mp3",
+          "trap": "文意離題：把 dead end（死路）聯想到電影結局。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "taking a shortcut that turned out to be a dead end ↔ trusted an outdated map and ended up facing a brick wall",
+      "explanation": "問句詢問抄捷徑卻走進死路的經驗，(A) 分享看過時地圖撞見磚牆的親身經歷，非常自然。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "What brought that decades-old phantom village on the county map to light?",
+      "stemZh": "是什麼原因讓縣地圖上那座存在數十年的幽靈村莊曝光的？",
+      "stemAudio": "sail-listening/audio/G2-L15/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please turn on the porch light before it gets completely dark.",
+          "zh": "天完全黑之前請把門廊的燈打開。",
+          "audio": "sail-listening/audio/G2-L15/r10_a.mp3",
+          "trap": "同字陷阱：把 bring to light（揭露）字面誤解成開燈。"
+        },
+        {
+          "key": "B",
+          "text": "The village festival attracts thousands of tourists every autumn.",
+          "zh": "那個村莊的慶典每年秋天吸引數千名遊客。",
+          "audio": "sail-listening/audio/G2-L15/r10_b.mp3",
+          "trap": "語意矛盾：原句說是 phantom village（虛構幽靈村莊）。"
+        },
+        {
+          "key": "C",
+          "text": "It's quite light, so you can easily carry it in one hand.",
+          "zh": "它蠻輕的，所以你單手就能輕鬆拿著。",
+          "audio": "sail-listening/audio/G2-L15/r10_c.mp3",
+          "trap": "一字多義陷阱：把 light 誤當成「輕的」。"
+        },
+        {
+          "key": "D",
+          "text": "A curious travel writer drove there to take photos and found nothing but empty fields.",
+          "zh": "一位好奇的旅遊作家開車去拍照，結果只看到空曠的田野。",
+          "audio": "sail-listening/audio/G2-L15/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What brought that phantom village to light ↔ travel writer drove there and found nothing but empty fields",
+      "explanation": "問句用 bring ... to light 問真相如何曝光，(D) 說明有旅遊作家實地探訪揭穿真相，回答精準。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Would you recommend sticking to the main highway instead of those narrow coastal lanes?",
+      "stemZh": "你會建議乖乖走主要公路，而不是那些狹窄的濱海小巷嗎？",
+      "stemAudio": "sail-listening/audio/G2-L15/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I bought a pack of sticky notes for my study desk.",
+          "zh": "我買了一包便利貼放在書桌上。",
+          "audio": "sail-listening/audio/G2-L15/r11_a.mp3",
+          "trap": "近音陷阱：把 sticking to（堅持）誤聯想到 sticky notes（便利貼）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, especially at night when those smaller lanes aren't well lit.",
+          "zh": "會的，尤其是晚上那些小巷照明不足的時候。",
+          "audio": "sail-listening/audio/G2-L15/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The hotel is right across from the sandy beach.",
+          "zh": "飯店就在沙灘正對面。",
+          "audio": "sail-listening/audio/G2-L15/r11_c.mp3",
+          "trap": "答非所問：沒有針對行車路線給予建議。"
+        },
+        {
+          "key": "D",
+          "text": "No, I already mailed the postcard to my cousin.",
+          "zh": "不用了，我已經把明信片寄給我表弟了。",
+          "audio": "sail-listening/audio/G2-L15/r11_d.mp3",
+          "trap": "完全無關：未回應路線建議的詢問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "recommend sticking to the main highway ↔ Yes, especially at night when smaller lanes aren't well lit",
+      "explanation": "對方詢問是否建議走主要公路，(B) 給予肯定建議並說明夜間照明考量，自然又貼切。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why did the navigation startup come under fire from local residents last month?",
+      "stemZh": "那家導航新創公司上個月為什麼遭到當地居民嚴厲批評？",
+      "stemAudio": "sail-listening/audio/G2-L15/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thankfully, firefighters put out the kitchen fire within ten minutes.",
+          "zh": "幸好消防員在十分鐘內撲滅了廚房火勢。",
+          "audio": "sail-listening/audio/G2-L15/r12_a.mp3",
+          "trap": "同字陷阱：把 come under fire（遭到批評）字面誤解成火災。"
+        },
+        {
+          "key": "B",
+          "text": "The startup moved into a brighter office near the train station.",
+          "zh": "這家新創公司搬到火車站附近一間更明亮的辦公室。",
+          "audio": "sail-listening/audio/G2-L15/r12_b.mp3",
+          "trap": "文意離題：只重複 startup，未說明遭批評原因。"
+        },
+        {
+          "key": "C",
+          "text": "Its app kept directing heavy rush-hour traffic onto tiny residential streets.",
+          "zh": "因為它的程式不斷把尖峰時段的大量車流導進狹小的住宅街道。",
+          "audio": "sail-listening/audio/G2-L15/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Local residents held a weekend market in the town square.",
+          "zh": "當地居民在鎮上廣場舉辦了週末市集。",
+          "audio": "sail-listening/audio/G2-L15/r12_d.mp3",
+          "trap": "答非所問：與遭批評的原因無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "come under fire from local residents ↔ directing heavy traffic onto tiny residential streets",
+      "explanation": "come under fire 意為「遭到砲轟批評」，(C) 指出導航把尖峰車流導進住宅小巷惹怒居民，完全切題。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Where did the designer tuck the tiny copyright marker on this poster?",
+      "stemZh": "設計師把這個海報上極小的版權記號藏在哪裡了？",
+      "stemAudio": "sail-listening/audio/G2-L15/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Look closely at the bottom-left border—it's hidden right inside the leafy pattern.",
+          "zh": "仔細看左下角邊框——它就藏在葉子花紋裡面。",
+          "audio": "sail-listening/audio/G2-L15/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Please tuck your shirt in before the school assembly starts.",
+          "zh": "全校朝會開始前請把你的襯衫紮進去。",
+          "audio": "sail-listening/audio/G2-L15/r13_b.mp3",
+          "trap": "同字陷阱：只抓到 tuck 一字就談紮衣服。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I bought two colorful markers at the stationery shop.",
+          "zh": "對，我在文具店買了兩支彩色麥克筆。",
+          "audio": "sail-listening/audio/G2-L15/r13_c.mp3",
+          "trap": "一字多義陷阱：把 copyright marker（版權記號）誤當成麥克筆。"
+        },
+        {
+          "key": "D",
+          "text": "The poster contest winners will be announced this Friday.",
+          "zh": "海報比賽的得獎名單這週五會公布。",
+          "audio": "sail-listening/audio/G2-L15/r13_d.mp3",
+          "trap": "答非所問：Where 問句應回答位置。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Where did the designer tuck the marker ↔ Look closely at the bottom-left border, hidden inside the pattern",
+      "explanation": "Where 問句詢問記號藏在哪裡，(A) 具體指出在左下角邊框的花紋裡，回應準確。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Do you think the spelling mistake on that map was an accident or intentional?",
+      "stemZh": "你覺得那張地圖上的拼字錯誤是不小心的還是故意的？",
+      "stemAudio": "sail-listening/audio/G2-L15/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fortunately, no one was injured in the minor traffic accident.",
+          "zh": "幸好這起輕微車禍沒有人受傷。",
+          "audio": "sail-listening/audio/G2-L15/r14_a.mp3",
+          "trap": "一字多義陷阱：把 accident（意外失誤）誤當成車禍。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I always double-check my spelling before handing in an essay.",
+          "zh": "對，我交作文前都會再三檢查拼字。",
+          "audio": "sail-listening/audio/G2-L15/r14_b.mp3",
+          "trap": "答非所問：二選一問句不該用 Yes 回答無關習慣。"
+        },
+        {
+          "key": "C",
+          "text": "The printing shop is closed on Sunday afternoons.",
+          "zh": "那家印刷店星期日下午公休。",
+          "audio": "sail-listening/audio/G2-L15/r14_c.mp3",
+          "trap": "完全無關：未回應錯誤是否為故意。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely intentional—it's spelled backwards to spell the cartographer's own last name.",
+          "zh": "絕對是故意的——它倒過來拼正好是製圖師本人的姓氏。",
+          "audio": "sail-listening/audio/G2-L15/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "an accident or intentional ↔ Definitely intentional—spelled backwards to spell the last name",
+      "explanation": "二選一問句詢問錯誤是有意或無意，(D) 明確回答是故意的並舉出有趣的佐證，最恰當。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How are digital mapping teams keeping their road data accurate these days?",
+      "stemZh": "數位製圖團隊現在都是怎麼維持道路資料準確度的？",
+      "stemAudio": "sail-listening/audio/G2-L15/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They kept the old paper atlases locked inside a wooden cabinet.",
+          "zh": "他們把舊紙本地圖集鎖在木頭櫃子裡。",
+          "audio": "sail-listening/audio/G2-L15/r15_a.mp3",
+          "trap": "文意離題：談保存舊地圖，未回應現代更新方式。"
+        },
+        {
+          "key": "B",
+          "text": "They combine satellite updates with live reports from local drivers and city partners.",
+          "zh": "他們將衛星更新與當地駕駛及市政合作夥伴的即時回報結合起來。",
+          "audio": "sail-listening/audio/G2-L15/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I usually arrive at school ten minutes early every morning.",
+          "zh": "我每天早上通常會提早十分鐘到校。",
+          "audio": "sail-listening/audio/G2-L15/r15_c.mp3",
+          "trap": "完全無關：與地圖資料維護無關。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the highway repairs will begin sometime next month.",
+          "zh": "對，公路維修下個月某個時候會開始。",
+          "audio": "sail-listening/audio/G2-L15/r15_d.mp3",
+          "trap": "答非所問：How 問句不能用 Yes 回答。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How are teams keeping road data accurate ↔ combine satellite updates with live reports and city partners",
+      "explanation": "How 問句詢問維持資料準確的方法，(B) 說明結合衛星、駕駛即時回報與市政合作，切合主題。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Did the mapping office receive many inquiries after the newspaper ran that story?",
+      "stemZh": "報紙刊登那篇報導之後，製圖辦公室有收到很多詢問嗎？",
+      "stemAudio": "sail-listening/audio/G2-L15/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I ran five laps around the school track before breakfast.",
+          "zh": "我早餐前繞著學校操場跑了五圈。",
+          "audio": "sail-listening/audio/G2-L15/r16_a.mp3",
+          "trap": "一字多義陷阱：把 ran that story（刊登報導）誤聽成跑步。"
+        },
+        {
+          "key": "B",
+          "text": "No, the office building is on the fourth floor.",
+          "zh": "沒有，辦公室大樓在四樓。",
+          "audio": "sail-listening/audio/G2-L15/r16_b.mp3",
+          "trap": "答非所問：提供樓層位置而非詢問數量。"
+        },
+        {
+          "key": "C",
+          "text": "Dozens—readers kept calling to ask whether the mystery street really existed.",
+          "zh": "好幾十通——讀者不斷打來問那條神祕街道是不是真的存在。",
+          "audio": "sail-listening/audio/G2-L15/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I prefer reading online news rather than printed newspapers.",
+          "zh": "我比較喜歡看網路新聞而不是紙本報紙。",
+          "audio": "sail-listening/audio/G2-L15/r16_d.mp3",
+          "trap": "文意離題：只抓到 newspaper 就轉去談閱讀偏好。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "receive many inquiries ↔ Dozens—readers kept calling to ask",
+      "explanation": "問句詢問是否收到許多詢問，(C) 回答「好幾十通」並補充詢問內容，呼應自然。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why did the company refuse to remove the fictional town even after people noticed it?",
+      "stemZh": "為什麼大家已經發現那座虛構小鎮了，公司卻還是拒絕將它移除？",
+      "stemAudio": "sail-listening/audio/G2-L15/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because a rival map had just copied it, and they needed it as courtroom evidence.",
+          "zh": "因為有競爭地圖剛抄了它，他們需要留著當法庭證據。",
+          "audio": "sail-listening/audio/G2-L15/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "They moved to a bigger house near the riverside park.",
+          "zh": "他們搬到河濱公園附近一棟更大的房子了。",
+          "audio": "sail-listening/audio/G2-L15/r17_b.mp3",
+          "trap": "近音陷阱：把 remove（移除）誤聽成 move（搬家）。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can remove your jacket if the room feels too warm.",
+          "zh": "當然，如果房間太熱你可以脫掉外套。",
+          "audio": "sail-listening/audio/G2-L15/r17_c.mp3",
+          "trap": "語意離題：把 remove 誤聯想到脫外套。"
+        },
+        {
+          "key": "D",
+          "text": "The town hall was built more than eighty years ago.",
+          "zh": "市政廳建於八十多年前。",
+          "audio": "sail-listening/audio/G2-L15/r17_d.mp3",
+          "trap": "語意矛盾：原句已說明是 fictional town（虛構小鎮）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "refuse to remove the fictional town ↔ rival map copied it, needed it as courtroom evidence",
+      "explanation": "Why 問句詢問拒絕移除假地名的原因，(A) 解釋是為了保留法庭舉證證據，邏輯清楚。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Can you tell which landmark on this old chart is the real clock tower?",
+      "stemZh": "你看得出來這張舊地圖上哪一個地標才是真正的鐘樓嗎？",
+      "stemAudio": "sail-listening/audio/G2-L15/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I set my alarm clock for six thirty tomorrow morning.",
+          "zh": "我把明天早上的鬧鐘設在六點半。",
+          "audio": "sail-listening/audio/G2-L15/r18_a.mp3",
+          "trap": "同字陷阱：只抓到 clock 就談設鬧鐘。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the chart shows our monthly sales rose by ten percent.",
+          "zh": "對，圖表顯示我們月營收成長了百分之十。",
+          "audio": "sail-listening/audio/G2-L15/r18_b.mp3",
+          "trap": "一字多義陷阱：把 chart（地圖）誤當成商業圖表。"
+        },
+        {
+          "key": "C",
+          "text": "No, I don't think the tower elevator is working today.",
+          "zh": "不，我覺得鐘樓電梯今天應該沒運作。",
+          "audio": "sail-listening/audio/G2-L15/r18_c.mp3",
+          "trap": "答非所問：對方問的是地圖上的哪個標記。"
+        },
+        {
+          "key": "D",
+          "text": "It should be that small square symbol right beside the main crossroads.",
+          "zh": "應該是主要十字路口旁邊那個小小的正方形符號。",
+          "audio": "sail-listening/audio/G2-L15/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "which landmark is the real clock tower ↔ that small square symbol right beside the crossroads",
+      "explanation": "問句請求辨認地圖上的鐘樓地標，(D) 指出具體位置與符號形狀，最符合情境。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Should we partner with the local history museum for our mapmaking project?",
+      "stemZh": "我們的製圖專題要不要跟當地的歷史博物館合作？",
+      "stemAudio": "sail-listening/audio/G2-L15/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My tennis partner hurt his ankle during practice yesterday.",
+          "zh": "我的網球搭檔昨天練習時扭傷腳踝了。",
+          "audio": "sail-listening/audio/G2-L15/r19_a.mp3",
+          "trap": "同字陷阱：把動詞 partner with（合作）誤聯想到網球搭檔。"
+        },
+        {
+          "key": "B",
+          "text": "Great idea—they have an extensive collection of hand-drawn city maps we can study.",
+          "zh": "好主意——他們收藏了大量手繪城市地圖可供我們研究。",
+          "audio": "sail-listening/audio/G2-L15/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The history museum is closed every Monday for cleaning.",
+          "zh": "歷史博物館每週一休館清潔。",
+          "audio": "sail-listening/audio/G2-L15/r19_c.mp3",
+          "trap": "未正面回應：雖相關但沒回答是否贊成合作。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I finished my science project before dinner last night.",
+          "zh": "對，我昨晚晚餐前就做完自然科專題了。",
+          "audio": "sail-listening/audio/G2-L15/r19_d.mp3",
+          "trap": "答非所問：談論別科專題，未回應合作提議。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Should we partner with the museum ↔ Great idea—they have an extensive collection of maps",
+      "explanation": "對方提議與博物館合作做專題，(B) 贊同並指出博物館有豐富地圖館藏的優勢，最為自然。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What did you find most surprising about the article on trap streets?",
+      "stemZh": "關於那篇講陷阱街道的文章，你覺得最令人驚訝的是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L15/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I threw a surprise birthday party for my older sister.",
+          "zh": "我幫姊姊辦了一場驚喜生日派對。",
+          "audio": "sail-listening/audio/G2-L15/r20_a.mp3",
+          "trap": "同字陷阱：把 surprising（令人驚訝的）聯想到驚喜派對。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the article was only two pages long.",
+          "zh": "對，那篇文章只有兩頁長。",
+          "audio": "sail-listening/audio/G2-L15/r20_b.mp3",
+          "trap": "答非所問：What 問句不應以 Yes 開頭。"
+        },
+        {
+          "key": "C",
+          "text": "I had no idea one imaginary village actually stayed on maps for over thirty years.",
+          "zh": "我完全不知道竟然有一座虛構村莊在地圖上留了三十多年。",
+          "audio": "sail-listening/audio/G2-L15/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The street outside our school is being repaved this weekend.",
+          "zh": "我們學校外面的街道這週末正在重鋪柏油。",
+          "audio": "sail-listening/audio/G2-L15/r20_d.mp3",
+          "trap": "文意離題：只抓到 street 就談學校外面的馬路。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "most surprising about the article ↔ had no idea one imaginary village stayed on maps for over thirty years",
+      "explanation": "問句詢問讀完文章後最驚訝的部分，(C) 以 I had no idea... 分享印象最深的細節，回應完美。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Modern mapmaking requires both mathematical precision and artistic skill.",
+      "zh": "現代製圖同時需要數學精確度與藝術技巧。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd01.mp3",
+      "hint": "注意句中 both A and B 的平行結構與兩個核心形容詞。",
+      "phraseNote": "mathematical precision（數學精確度）",
+      "tip": "留意 requires 結尾的 -s，以及 precision 與 artistic 的重音位置。"
+    },
+    {
+      "id": "fd02",
+      "text": "Cartographers spent years conducting painstaking measurements across the region.",
+      "zh": "製圖師花費數年在整個地區進行費盡心力的測量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd02.mp3",
+      "hint": "留意過去式動詞 spent 後面接著動名詞，以及複數名詞字尾。",
+      "phraseNote": "spend + 時間 + V-ing（花費時間做某事）",
+      "tip": "measurements 的複數 -s 要聽清楚，across the 連讀時 th 音較輕。"
+    },
+    {
+      "id": "fd03",
+      "text": "Publishers sometimes deliberately slip a nonexistent lane into printed maps.",
+      "zh": "出版商有時會刻意在紙本地圖裡悄悄放入一條不存在的小巷。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd03.mp3",
+      "hint": "注意頻率副詞與方式副詞的位置，以及否定字首形容詞。",
+      "phraseNote": "slip ... into（把……悄悄放入）",
+      "tip": "slip a 連讀像 sli-pa；nonexistent 注意 non- 與字尾 -t。"
+    },
+    {
+      "id": "fd04",
+      "text": "A tiny trap street can serve a vital legal purpose.",
+      "zh": "一條微小的陷阱街道能發揮至關重要的法律作用。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd04.mp3",
+      "hint": "由簡單主詞搭配助動詞 can 與常用搭配片語組成。",
+      "phraseNote": "serve a vital purpose（發揮關鍵作用）",
+      "tip": "trap street 連在一起時第一個 t 會輕化，serve a 連讀流暢。"
+    },
+    {
+      "id": "fd05",
+      "text": "Blindly copying a rival's chart often leads to copyright infringement.",
+      "zh": "盲目抄襲競爭對手的地圖往往會導致侵犯版權。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd05.mp3",
+      "hint": "句首是動名詞片語當主詞，注意所有格與動詞單數變化。",
+      "phraseNote": "lead to（導致）；copyright infringement（侵犯版權）",
+      "tip": "rival's 的所有格 -s 與 leads 結尾的 -s 都容易被忽略，要仔細聽。"
+    },
+    {
+      "id": "fd06",
+      "text": "An imaginary crossroads was tucked away near the northern river.",
+      "zh": "一個虛構的十字路口藏在北邊的河流附近。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd06.mp3",
+      "hint": "注意被動語態片語與方位形容詞的拼法。",
+      "phraseNote": "be tucked away（隱身在角落）",
+      "tip": "crossroads 本身就是單複數同形帶 -s；tucked away 連讀時 d 發 /t/ 音。"
+    },
+    {
+      "id": "fd07",
+      "text": "The phantom town remained hidden in plain sight for decades.",
+      "zh": "這座幽靈小鎮在眾目睽睽之下隱藏了數十年。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd07.mp3",
+      "hint": "包含一個常見英文慣用語與時間長度的複數名詞。",
+      "phraseNote": "in plain sight（在眾目睽睽之下）",
+      "tip": "remained 結尾的 -d 與 hidden 連讀較輕，decades 字尾有複數 -s。"
+    },
+    {
+      "id": "fd08",
+      "text": "Multiple identical fabrications gave the judge clear proof of theft.",
+      "zh": "多處完全相同的捏造標記為法官提供了明確的竊盜證據。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd08.mp3",
+      "hint": "句首有兩個連續形容詞修飾複數名詞，動詞為過去式。",
+      "phraseNote": "proof of theft（盜版／竊取的證據）",
+      "tip": "fabrications 複數 -s 與 proof of 連讀時 f 與母音相連要分辨清楚。"
+    },
+    {
+      "id": "fd09",
+      "text": "Dishonest publishers who take shortcuts often face expensive copyright lawsuits.",
+      "zh": "抄捷徑的不誠實出版商往往會面臨昂貴的版權官司。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd09.mp3",
+      "hint": "句中含關係子句 who take shortcuts，注意名詞的複數變化。",
+      "phraseNote": "take shortcuts（抄捷徑）",
+      "tip": "shortcuts 與 lawsuits 都是複數，face expensive 連讀時字尾 ce 與 e 相連。"
+    },
+    {
+      "id": "fd10",
+      "text": "Every major boulevard on the city guide is drawn to scale.",
+      "zh": "這份城市指南上的每條主要大道都是按比例繪製的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd10.mp3",
+      "hint": "注意 Every 後面接單數名詞與單數動詞，句尾有固定片語。",
+      "phraseNote": "be drawn to scale（按比例繪製）",
+      "tip": "boulevard 拼法較特殊，is drawn 的過去分詞別誤聽成 draw。"
+    },
+    {
+      "id": "fd11",
+      "text": "Curious travelers sent dozens of inquiries about the fictional harbor.",
+      "zh": "好奇的旅客寄出了數十封關於那個虛構港口的詢問。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd11.mp3",
+      "hint": "注意數量片語 dozens of 與複數名詞 inquiries 的拼法。",
+      "phraseNote": "dozens of（數十個）",
+      "tip": "inquiries 複數拼法為 -ies，別和 injuries 搞混。"
+    },
+    {
+      "id": "fd12",
+      "text": "Satellite imagery has completely transformed how we update modern maps.",
+      "zh": "衛星影像已經徹底改變了我們更新現代地圖的方式。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd12.mp3",
+      "hint": "使用現在完成式搭配副詞 completely，後半句為名詞子句。",
+      "phraseNote": "satellite imagery（衛星影像）",
+      "tip": "has completely 的 has 唸得較輕，transformed 結尾的 -d 要注意。"
+    },
+    {
+      "id": "fd13",
+      "text": "The navigation app came under fire for misleading emergency drivers.",
+      "zh": "這款導航程式因誤導救護車駕駛而遭到嚴厲批評。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd13.mp3",
+      "hint": "注意固定片語的過去式變化，以及介系詞 for 後面接動名詞。",
+      "phraseNote": "come under fire（遭到嚴厲批評）",
+      "tip": "came under 連讀像 ca-munder；misleading 注意字首 mis-。"
+    },
+    {
+      "id": "fd14",
+      "text": "Digital teams now partner with city agencies to verify closures.",
+      "zh": "數位團隊現在會與市政機構合作來核實封路資訊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd14.mp3",
+      "hint": "注意動詞片語 partner with 與不定詞表示目的。",
+      "phraseNote": "partner with（與……合作）",
+      "tip": "agencies 與 closures 都是複數名詞，留意字尾 /z/ 的發音。"
+    },
+    {
+      "id": "fd15",
+      "text": "A careful blogger finally brought the secret trap street to light.",
+      "zh": "一位細心的部落客終於讓這條祕密陷阱街道曝光。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd15.mp3",
+      "hint": "使用過去式片語 brought ... to light，注意中間受詞位置。",
+      "phraseNote": "bring ... to light（揭露；使真相大白）",
+      "tip": "brought 尾音 /t/ 與 the 相連較輕，trap street 注意兩個字分開拼。"
+    },
+    {
+      "id": "fd16",
+      "text": "Good trap streets blend in naturally instead of standing out.",
+      "zh": "高明的陷阱街道會自然融入其中，而不是顯得格格不入。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd16.mp3",
+      "hint": "句中對比兩個動詞片語：blend in 與 stand out。",
+      "phraseNote": "blend in（融入）；stand out（顯眼）",
+      "tip": "blend in 連讀成 blen-din，instead of 唸快時像 in-ste-dov。"
+    },
+    {
+      "id": "fd17",
+      "text": "Emergency vehicles must stick to verified routes for driver safety.",
+      "zh": "救護車輛為了駕駛安全必須堅持行駛經過核實的路線。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd17.mp3",
+      "hint": "注意助動詞 must 後面接動詞片語，以及過去分詞修飾名詞。",
+      "phraseNote": "stick to（堅持）",
+      "tip": "verified routes 都是複數與過去分詞，留意 routes 結尾的 -s。"
+    },
+    {
+      "id": "fd18",
+      "text": "Unauthorized copying violates the intellectual property of original mapmakers.",
+      "zh": "未經授權的複製侵害了原創製圖師的智慧財產權。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd18.mp3",
+      "hint": "動名詞片語當主詞，注意動詞第三人稱單數與專有名詞片語。",
+      "phraseNote": "intellectual property（智慧財產權）",
+      "tip": "Unauthorized 字首 un- 與 violates 字尾 -s 是聽寫關鍵。"
+    },
+    {
+      "id": "fd19",
+      "text": "Ultimately, the duty to verify data lies with each publisher.",
+      "zh": "歸根究柢，核實資料的義務在於每一家出版商。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L15/fd19.mp3",
+      "hint": "句首有轉折副詞，搭配核心片語 lies with。",
+      "phraseNote": "lie with（責任在於……）",
+      "tip": "Ultimately 注意雙 l 與字尾 -ly；lies with 單數動詞別漏掉 -s。"
+    },
+    {
+      "id": "fd20",
+      "text": "Respecting original creators helps keep our entire creative community alive.",
+      "zh": "尊重原創者有助於讓整個創意社群保持生機。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L15/fd20.mp3",
+      "hint": "句首動名詞片語當主詞，搭配 helps keep ... alive 結構。",
+      "phraseNote": "keep ... alive（使……保持生機）",
+      "tip": "helps 結尾的 -s 與 keep 連讀較輕，注意 community 的重音在第二音節。"
+    }
+  ]
+}

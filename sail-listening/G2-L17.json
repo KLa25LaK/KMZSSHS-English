@@ -1,0 +1,3098 @@
+{
+  "id": "G2-L17",
+  "num": 17,
+  "label": "第 17 回：抽出一塊積木的物理學：疊疊樂裡的平衡與風險",
+  "enTitle": "The Physics of Jenga: Balance, Pressure, and Calculated Risk",
+  "relatedReading": "對應高二閱讀第 17 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "gathering",
+      "type": "word",
+      "pos": "n.",
+      "zh": "聚會；集會",
+      "colloc": "a weekend gathering（週末聚會）",
+      "ex": "We always bring a wooden block game to our family gathering.",
+      "exZh": "我們參加家庭聚會時總是會帶一組木頭積木遊戲。",
+      "audioW": "sail-listening/audio/G2-L17/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "stack",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "一疊；堆疊",
+      "colloc": "stack wooden blocks（堆疊木頭積木）",
+      "ex": "Carefully stack three blocks on each row before starting the match.",
+      "exZh": "比賽開始前，請在每一層小心地疊上三塊積木。",
+      "audioW": "sail-listening/audio/G2-L17/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "tense",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "緊張的；緊繃的",
+      "colloc": "a tense silence（緊繃的沉默）",
+      "ex": "The room fell into a tense silence as she touched the bottom block.",
+      "exZh": "當她碰觸最底層的積木時，房間陷入一陣緊繃的沉默。",
+      "audioW": "sail-listening/audio/G2-L17/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "stage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "階段；時期；舞台",
+      "colloc": "the final stage（最後階段）",
+      "ex": "At this stage of the game, every single move carries huge risk.",
+      "exZh": "在遊戲的這個階段，每一步行動都伴隨著巨大風險。",
+      "audioW": "sail-listening/audio/G2-L17/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "layer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "層；層次",
+      "colloc": "the upper layer（上層）",
+      "ex": "Removing two blocks from the same layer makes the tower unstable.",
+      "exZh": "從同一層抽走兩塊積木會讓這座木塔變得不穩。",
+      "audioW": "sail-listening/audio/G2-L17/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "debut",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "首次亮相；初次登場",
+      "colloc": "an impressive debut（令人印象深刻的初次亮相）",
+      "ex": "The classic tabletop game made its public debut at a London trade fair.",
+      "exZh": "這款經典桌遊在倫敦一場商展上首度公開亮相。",
+      "audioW": "sail-listening/audio/G2-L17/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "persuasive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有說服力的",
+      "colloc": "a persuasive pitch（有說服力的推銷）",
+      "ex": "Her persuasive demonstration convinced the store buyer to order five hundred sets.",
+      "exZh": "她極具說服力的示範說服了商店採購訂購五百組。",
+      "audioW": "sail-listening/audio/G2-L17/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "owner",
+      "type": "word",
+      "pos": "n.",
+      "zh": "物主；老闆；擁有者",
+      "colloc": "a shop owner（店主）",
+      "ex": "The local toy shop owner displayed a towering stack near the entrance.",
+      "exZh": "當地玩具店老闆在入口處展示了一座高聳的積木塔。",
+      "audioW": "sail-listening/audio/G2-L17/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "popularity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "受歡迎程度；流行",
+      "colloc": "growing popularity（日益增長的人氣）",
+      "ex": "Simple rules and quick rounds explain the game's lasting popularity worldwide.",
+      "exZh": "簡單的規則加上緊湊的回合，解釋了這款遊戲在全球歷久不衰的人氣。",
+      "audioW": "sail-listening/audio/G2-L17/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "accessible",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "容易上手的；易取得的",
+      "colloc": "accessible to all ages（各年齡層都能上手）",
+      "ex": "Because no reading is required, the game remains accessible to young children.",
+      "exZh": "因為不需要閱讀文字，這款遊戲對年幼的孩子來說依然很好上手。",
+      "audioW": "sail-listening/audio/G2-L17/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "tabletop",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "桌遊的；桌上的；桌面",
+      "colloc": "a tabletop classic（經典桌遊）",
+      "ex": "Tabletop games encourage face-to-face laughter much better than phone apps.",
+      "exZh": "桌遊比手機應用程式更能激發面對面的歡笑。",
+      "audioW": "sail-listening/audio/G2-L17/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "household",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "家庭；家喻戶曉的",
+      "colloc": "every household（家家戶戶）",
+      "ex": "Within a decade, the wooden tower had found a spot in almost every household.",
+      "exZh": "短短十年內，這座木頭高塔幾乎進駐了家家戶戶。",
+      "audioW": "sail-listening/audio/G2-L17/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "induct",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使正式入選；接納",
+      "colloc": "induct into the hall of fame（正式納入名人堂）",
+      "ex": "Organizers voted to induct the timeless block game into the National Toy Hall of Fame.",
+      "exZh": "主辦單位投票決定將這款歷久彌新的積木遊戲正式納入國家玩具名人堂。",
+      "audioW": "sail-listening/audio/G2-L17/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "influential",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有影響力的",
+      "colloc": "an influential designer（具影響力的設計師）",
+      "ex": "Critics praised it as one of the most influential party games ever created.",
+      "exZh": "評論家讚譽它是有史以來最具影響力的派對遊戲之一。",
+      "audioW": "sail-listening/audio/G2-L17/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "tumble",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "倒塌；滾落；翻滾",
+      "colloc": "tumble down suddenly（突然倒塌滾落）",
+      "ex": "One careless nudge made the entire wooden tower tumble across the floor.",
+      "exZh": "一次不小心的輕推就讓整座木塔嘩啦啦地倒塌在地板上。",
+      "audioW": "sail-listening/audio/G2-L17/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "random",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "隨機的；任意的",
+      "colloc": "at random（隨機地）",
+      "ex": "Experienced players never pull a piece at random without testing it first.",
+      "exZh": "經驗老到的玩家絕不會在沒先測試的情況下隨機抽一塊積木。",
+      "audioW": "sail-listening/audio/G2-L17/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "plain",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "樸素的；普通的；清楚的",
+      "colloc": "plain wooden blocks（樸素的木塊）",
+      "ex": "Although the plain wooden pieces look identical, each one behaves differently.",
+      "exZh": "雖然這些樸素的木塊看起來一模一樣，但每一塊的受力表現都不同。",
+      "audioW": "sail-listening/audio/G2-L17/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "press",
+      "type": "word",
+      "pos": "v.",
+      "zh": "按壓；擠壓",
+      "colloc": "press gently（輕輕按壓）",
+      "ex": "Press each side gently with one finger to feel which block slides easily.",
+      "exZh": "用一根手指輕輕按壓每一側，感覺哪一塊積木容易滑動。",
+      "audioW": "sail-listening/audio/G2-L17/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "surface",
+      "type": "word",
+      "pos": "n.",
+      "zh": "表面；外觀",
+      "colloc": "a smooth surface（光滑的表面）",
+      "ex": "Always set up the tower on a flat, sturdy surface before playing.",
+      "exZh": "開始玩之前，務必把木塔架設在平坦且穩固的表面上。",
+      "audioW": "sail-listening/audio/G2-L17/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "barely",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "幾乎不；勉強地",
+      "colloc": "barely move（幾乎紋風不動）",
+      "ex": "The center piece barely moved when I tapped it, so I left it alone.",
+      "exZh": "我輕敲中間那塊時它幾乎紋風不動，所以我決定不去動它。",
+      "audioW": "sail-listening/audio/G2-L17/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "noticeable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "顯而易見的；引人注目的",
+      "colloc": "a noticeable lean（明顯的傾斜）",
+      "ex": "After twelve rounds, there was a noticeable lean toward the left side.",
+      "exZh": "經過十二個回合後，木塔出現了明顯向左傾斜的現象。",
+      "audioW": "sail-listening/audio/G2-L17/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "variation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "差異；變化；變體",
+      "colloc": "slight variation（些微差異）",
+      "ex": "Tiny variations in wood weight create hidden gaps inside the stack.",
+      "exZh": "木頭重量的細微差異會在積木堆裡製造出看不見的縫隙。",
+      "audioW": "sail-listening/audio/G2-L17/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "imperfection",
+      "type": "word",
+      "pos": "n.",
+      "zh": "瑕疵；不完美；缺陷",
+      "colloc": "manufacturing imperfections（製造上的微小瑕疵）",
+      "ex": "Surprisingly, small imperfections in each block are what make the game playable.",
+      "exZh": "令人驚訝的是，每塊積木上微小的不完美反而正是這款遊戲能玩下去的關鍵。",
+      "audioW": "sail-listening/audio/G2-L17/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "uneven",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不均勻的；不平整的",
+      "colloc": "uneven weight distribution（不均勻的重量分佈）",
+      "ex": "Uneven pressure across a row leaves one block carrying almost no load.",
+      "exZh": "同一排承受的不均勻壓力會讓其中一塊積木幾乎不用負擔重量。",
+      "audioW": "sail-listening/audio/G2-L17/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "spread",
+      "type": "word",
+      "pos": "v.",
+      "zh": "分散；擴散；蔓延",
+      "colloc": "spread the load（分散負重）",
+      "ex": "Wide pillars help spread heavy roof weight evenly across the foundation.",
+      "exZh": "寬大的柱子有助於將沉重的屋頂重量均勻分散到地基上。",
+      "audioW": "sail-listening/audio/G2-L17/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "cautious",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "謹慎的；小心的",
+      "colloc": "a cautious approach（謹慎的做法）",
+      "ex": "A cautious player tests several rows before committing to a risky pull.",
+      "exZh": "謹慎的玩家會在決定冒險抽牌前，先測試好幾層的鬆緊度。",
+      "audioW": "sail-listening/audio/G2-L17/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "support",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "支撐；支持",
+      "colloc": "support the weight（支撐重量）",
+      "ex": "Only two narrow blocks were left to support the entire upper half.",
+      "exZh": "只剩下兩塊窄小的木塊在支撐整個上半部的重量。",
+      "audioW": "sail-listening/audio/G2-L17/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "construct",
+      "type": "word",
+      "pos": "v.",
+      "zh": "建造；構築",
+      "colloc": "construct a stable frame（建造穩固的架構）",
+      "ex": "Engineers study similar balance principles when they construct tall bridges.",
+      "exZh": "工程師在建造高聳橋梁時，也會研究類似的平衡原理。",
+      "audioW": "sail-listening/audio/G2-L17/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "progress",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "進展；進步；推進",
+      "colloc": "as the game progresses（隨著遊戲推進）",
+      "ex": "As the match progresses, the tower grows taller and much harder to balance.",
+      "exZh": "隨著比賽推進，木塔越疊越高，也越來越難維持平衡。",
+      "audioW": "sail-listening/audio/G2-L17/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "shift",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "轉移；移動；轉變",
+      "colloc": "shift the center of gravity（轉移重心）",
+      "ex": "Placing a block slightly off-center can shift the whole tower's balance.",
+      "exZh": "把積木放得稍微偏離中心，就可能轉移整座木塔的平衡點。",
+      "audioW": "sail-listening/audio/G2-L17/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "wobble",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "搖晃；不穩地擺動",
+      "colloc": "begin to wobble（開始搖晃）",
+      "ex": "Everyone gasped when the top rows began to wobble in the breeze.",
+      "exZh": "當最上面幾層在微風中開始搖晃時，每個人都倒抽了一口氣。",
+      "audioW": "sail-listening/audio/G2-L17/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "nervous",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "緊張的；不安的",
+      "colloc": "a nervous laugh（緊張的笑聲）",
+      "ex": "My hands started shaking from nervous excitement during the championship round.",
+      "exZh": "在冠軍賽回合中，我的雙手因為緊張又興奮而開始發抖。",
+      "audioW": "sail-listening/audio/G2-L17/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "mirror",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "反映；映照；鏡子",
+      "colloc": "mirror real-life choices（反映現實生活中的抉擇）",
+      "ex": "Managing risk in a block tower can mirror tough decisions in daily life.",
+      "exZh": "在積木塔中控管風險的過程，其實映照了日常生活裡的艱難抉擇。",
+      "audioW": "sail-listening/audio/G2-L17/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "uneasy",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不安的；心神不寧的",
+      "colloc": "feel uneasy about（對……感到不安）",
+      "ex": "Even spectators felt uneasy watching him slide out a corner piece.",
+      "exZh": "連旁觀者看著他抽出角落那塊積木時，也都感到心神不寧。",
+      "audioW": "sail-listening/audio/G2-L17/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；受力；壓迫",
+      "colloc": "under heavy pressure（承受沉重壓力）",
+      "ex": "Blocks stuck under heavy pressure refuse to budge when you push them.",
+      "exZh": "承受沉重壓力的積木在你推它的時候會完全紋絲不動。",
+      "audioW": "sail-listening/audio/G2-L17/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "derive from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "源於……；來自於……",
+      "colloc": "derive from a Swahili verb（源於一個斯瓦希里語動詞）",
+      "ex": "The name Jenga derives from a Swahili word meaning to build.",
+      "exZh": "Jenga 這個名稱源自於斯瓦希里語中意為「建造」的字詞。",
+      "audioW": "sail-listening/audio/G2-L17/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "as simple as it gets",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "再簡單不過",
+      "colloc": "rules as simple as it gets（再簡單不過的規則）",
+      "ex": "Pull one block and place it on top—the rule is as simple as it gets.",
+      "exZh": "抽出一塊積木再疊到最上面——這條規則真是再簡單不過了。",
+      "audioW": "sail-listening/audio/G2-L17/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "fall apart",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "崩塌；散開；解體",
+      "colloc": "fall apart in seconds（瞬間崩塌）",
+      "ex": "Without a solid middle column, the whole structure will quickly fall apart.",
+      "exZh": "要是沒有穩固的中央支柱，整座結構很快就會崩塌解體。",
+      "audioW": "sail-listening/audio/G2-L17/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "make one's debut",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "首次亮相；初次登場",
+      "colloc": "make its international debut（首次登上國際舞台）",
+      "ex": "The wooden stacking game made its international debut in the early nineteen eighties.",
+      "exZh": "這款木頭疊疊樂遊戲於一九八零年代初期首度登上國際舞台。",
+      "audioW": "sail-listening/audio/G2-L17/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "take off",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "突然走紅；迅速成功；起飛",
+      "colloc": "sales really take off（銷量迅速起飛）",
+      "ex": "Once television hosts played it live, sales of the game truly took off.",
+      "exZh": "自從電視節目主持人在現場玩過之後，這款遊戲的銷量就真正起飛了。",
+      "audioW": "sail-listening/audio/G2-L17/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "gain popularity",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "受到歡迎；人氣上升",
+      "colloc": "rapidly gain popularity（迅速受到歡迎）",
+      "ex": "Board game cafes helped classic wooden puzzles gain popularity among teenagers.",
+      "exZh": "桌遊咖啡館讓經典的木製益智遊戲在青少年之間人氣大增。",
+      "audioW": "sail-listening/audio/G2-L17/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "a household name",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "家喻戶曉的名字／品牌",
+      "colloc": "become a household name（成為家喻戶曉的品牌）",
+      "ex": "Clever marketing turned a handmade family pastime into a household name.",
+      "exZh": "巧妙的行銷把一項手工家庭消遣變成了家喻戶曉的知名品牌。",
+      "audioW": "sail-listening/audio/G2-L17/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "be inducted into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "正式入選……",
+      "colloc": "be inducted into the Hall of Fame（正式入選名人堂）",
+      "ex": "Only games with lasting cultural impact are inducted into the museum's collection.",
+      "exZh": "只有具備深遠文化影響力的遊戲才會被正式納入該博物館的館藏。",
+      "audioW": "sail-listening/audio/G2-L17/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "make progress",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "取得進展；推進",
+      "colloc": "make steady progress（穩步推進）",
+      "ex": "Our physics club made steady progress testing friction on different wood surfaces.",
+      "exZh": "我們物理社在測試不同木頭表面的摩擦力方面取得了穩定進展。",
+      "audioW": "sail-listening/audio/G2-L17/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "kick in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "開始發揮作用；開始見效",
+      "colloc": "gravity kicks in（重力開始發威）",
+      "ex": "Once the tower leans past a critical angle, gravity immediately kicks in.",
+      "exZh": "一旦木塔傾斜超過臨界角度，重力就會立刻發威。",
+      "audioW": "sail-listening/audio/G2-L17/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "come to an end",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "結束；告終",
+      "colloc": "come to a dramatic end（戲劇性地畫下句點）",
+      "ex": "The twenty-minute standoff finally came to an end with a loud crash.",
+      "exZh": "這場長達二十分鐘的僵持最後在一聲巨響中畫下句點。",
+      "audioW": "sail-listening/audio/G2-L17/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "as far as something goes",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "就某事而言；在一定程度上",
+      "colloc": "as far as physics goes（就物理學而言）",
+      "ex": "As far as strategy goes, leaving a loose block for your rival rarely helps.",
+      "exZh": "就策略而言，留一塊鬆動的積木給對手很少對自己有利。",
+      "audioW": "sail-listening/audio/G2-L17/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "seek advice",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "尋求建議；請教意見",
+      "colloc": "seek advice from an expert（向專家請教建議）",
+      "ex": "Before building our model bridge, we sought advice from our physics teacher.",
+      "exZh": "在動手製作模型橋之前，我們先向物理老師請教了建議。",
+      "audioW": "sail-listening/audio/G2-L17/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "draw inspiration from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從……中獲得靈感",
+      "colloc": "draw inspiration from childhood games（從童年遊戲中獲得靈感）",
+      "ex": "Architects sometimes draw inspiration from simple stacking toys to test balance.",
+      "exZh": "建築師有時會從簡單的堆疊玩具中獲得靈感，用來測試結構平衡。",
+      "audioW": "sail-listening/audio/G2-L17/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "come around",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "輪到；再度到來",
+      "colloc": "when your turn comes around（當輪到你的回合時）",
+      "ex": "By the time my turn came around again, the tower looked impossibly tall.",
+      "exZh": "等再次輪到我的回合時，那座木塔已經高得不可思議了。",
+      "audioW": "sail-listening/audio/G2-L17/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L17/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although those plain wooden blocks look identical, tiny imperfections actually make the game possible.",
+      "zh": "雖然那些樸素的木頭積木看起來一模一樣，但微小的瑕疵反而讓這款遊戲得以進行。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c01.mp3",
+      "tokens": [
+        "Although those ",
+        {
+          "blank": "plain"
+        },
+        " ",
+        {
+          "blank": "wooden"
+        },
+        " blocks look ",
+        {
+          "blank": "identical"
+        },
+        ", tiny ",
+        {
+          "blank": "imperfections"
+        },
+        " actually make the game ",
+        {
+          "blank": "possible"
+        },
+        "."
+      ],
+      "choices": [
+        "plain",
+        "imperfections",
+        "identically",
+        "wooden",
+        "identical",
+        "perfection",
+        "plane",
+        "impossible",
+        "possible"
+      ],
+      "phraseNote": "identical（完全相同的）與 imperfections（瑕疵）形成對比，帶出疊疊樂的核心物理秘密。",
+      "tip": "留意 plain 與 plane 同音異義，以及 imperfections 的複數 -s 尾音。"
+    },
+    {
+      "id": "c02",
+      "text": "Because weight spreads unevenly across each layer, some blocks carry almost no pressure at all.",
+      "zh": "由於重量在每一層分佈不均，有些積木幾乎完全不需要承受壓力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c02.mp3",
+      "tokens": [
+        "Because ",
+        {
+          "blank": "weight"
+        },
+        " ",
+        {
+          "blank": "spreads"
+        },
+        " ",
+        {
+          "blank": "unevenly"
+        },
+        " across each ",
+        {
+          "blank": "layer"
+        },
+        ", some blocks carry almost no ",
+        {
+          "blank": "pressure"
+        },
+        " at all."
+      ],
+      "choices": [
+        "pressure",
+        "wait",
+        "layers",
+        "weight",
+        "evenly",
+        "pleasure",
+        "layer",
+        "spreads",
+        "unevenly"
+      ],
+      "phraseNote": "spread unevenly（不均勻地分散）；carry pressure（承受壓力）。",
+      "tip": "注意 spreads 的第三人稱單數 -s，以及 pressure 與 pleasure 的子音差異。"
+    },
+    {
+      "id": "c03",
+      "text": "Before pulling a piece at random, cautious players gently press several sides to test friction.",
+      "zh": "在隨機抽出一塊積木之前，謹慎的玩家會輕輕按壓好幾個側面來測試摩擦力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c03.mp3",
+      "tokens": [
+        "Before pulling a piece at ",
+        {
+          "blank": "random"
+        },
+        ", ",
+        {
+          "blank": "cautious"
+        },
+        " players ",
+        {
+          "blank": "gently"
+        },
+        " ",
+        {
+          "blank": "press"
+        },
+        " several sides to test ",
+        {
+          "blank": "friction"
+        },
+        "."
+      ],
+      "choices": [
+        "cautious",
+        "pressed",
+        "friction",
+        "fiction",
+        "caution",
+        "random",
+        "press",
+        "gently",
+        "gentle"
+      ],
+      "phraseNote": "at random（隨機地）；test friction（測試摩擦力）。",
+      "tip": "分辨 cautious（形容詞）與 caution（名詞），以及 friction（摩擦）與 fiction（小說）。"
+    },
+    {
+      "id": "c04",
+      "text": "Once a wooden tower develops a noticeable lean, even a nervous breath feels dangerously loud.",
+      "zh": "一旦木頭高塔出現明顯的傾斜，就連緊張的呼吸聲都顯得格外危險大聲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c04.mp3",
+      "tokens": [
+        "Once a ",
+        {
+          "blank": "wooden"
+        },
+        " tower ",
+        {
+          "blank": "develops"
+        },
+        " a ",
+        {
+          "blank": "noticeable"
+        },
+        " lean, even a ",
+        {
+          "blank": "nervous"
+        },
+        " breath feels ",
+        {
+          "blank": "dangerously"
+        },
+        " loud."
+      ],
+      "choices": [
+        "nervously",
+        "develops",
+        "dangerous",
+        "notice",
+        "developed",
+        "wooden",
+        "nervous",
+        "noticeable",
+        "dangerously"
+      ],
+      "phraseNote": "develop a noticeable lean（出現明顯的傾斜）。",
+      "tip": "留意 develops 結尾的 -s 與 dangerously 的副詞尾音 -ly。"
+    },
+    {
+      "id": "c05",
+      "text": "After the game made its international debut, strong word of mouth helped sales quickly take off.",
+      "zh": "在這款遊戲登上國際舞台首次亮相後，良好的口碑讓銷量迅速起飛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c05.mp3",
+      "tokens": [
+        "After the game made its ",
+        {
+          "blank": "international"
+        },
+        " ",
+        {
+          "blank": "debut"
+        },
+        ", strong word of ",
+        {
+          "blank": "mouth"
+        },
+        " helped ",
+        {
+          "blank": "sales"
+        },
+        " quickly ",
+        {
+          "blank": "take"
+        },
+        " off."
+      ],
+      "choices": [
+        "sells",
+        "mouth",
+        "sales",
+        "take",
+        "took",
+        "nationally",
+        "debut",
+        "international",
+        "debate"
+      ],
+      "phraseNote": "make one's debut（首次亮相）；word of mouth（口碑）；take off（迅速走紅／起飛）。",
+      "tip": "debut 結尾的 t 不發音（讀作 /deɪˈbjuː/），別與 debate 混淆。"
+    },
+    {
+      "id": "c06",
+      "text": "Thanks to persuasive demonstrations at toy fairs, the tabletop classic soon became a household name.",
+      "zh": "多虧在玩具展上極具說服力的示範，這款經典桌遊很快便成了家喻戶曉的名字。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c06.mp3",
+      "tokens": [
+        "Thanks to ",
+        {
+          "blank": "persuasive"
+        },
+        " ",
+        {
+          "blank": "demonstrations"
+        },
+        " at toy fairs, the ",
+        {
+          "blank": "tabletop"
+        },
+        " ",
+        {
+          "blank": "classic"
+        },
+        " soon became a ",
+        {
+          "blank": "household"
+        },
+        " name."
+      ],
+      "choices": [
+        "classic",
+        "persuasive",
+        "households",
+        "household",
+        "demonstrations",
+        "demonstration",
+        "persuade",
+        "classical",
+        "tabletop"
+      ],
+      "phraseNote": "a household name（家喻戶曉的名字）；thanks to（多虧）。",
+      "tip": "注意 demonstrations 的複數尾音 -s，以及 classic 與 classical 的語意與發音差異。"
+    },
+    {
+      "id": "c07",
+      "text": "Because the basic rules remain accessible to everyone, the game gained popularity across every generation.",
+      "zh": "由於基本規則讓每個人都能輕鬆上手，這款遊戲在各個世代之間都大受歡迎。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c07.mp3",
+      "tokens": [
+        "Because the ",
+        {
+          "blank": "basic"
+        },
+        " rules remain ",
+        {
+          "blank": "accessible"
+        },
+        " to everyone, the game ",
+        {
+          "blank": "gained"
+        },
+        " ",
+        {
+          "blank": "popularity"
+        },
+        " across every ",
+        {
+          "blank": "generation"
+        },
+        "."
+      ],
+      "choices": [
+        "access",
+        "basic",
+        "popular",
+        "gain",
+        "accessible",
+        "generation",
+        "generations",
+        "popularity",
+        "gained"
+      ],
+      "phraseNote": "accessible to everyone（每個人都能輕鬆上手）；gain popularity（受到歡迎）。",
+      "tip": "留意 gained 過去式的 -d 連音，以及 popularity 與 popular 的詞性重音變化。"
+    },
+    {
+      "id": "c08",
+      "text": "When the center of gravity shifts too far outward, gravity kicks in and everything tumbles.",
+      "zh": "當重心往外偏移太多時，重力便開始發威，整座塔就會嘩啦啦地倒塌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c08.mp3",
+      "tokens": [
+        "When the ",
+        {
+          "blank": "center"
+        },
+        " of ",
+        {
+          "blank": "gravity"
+        },
+        " ",
+        {
+          "blank": "shifts"
+        },
+        " too far outward, gravity ",
+        {
+          "blank": "kicks"
+        },
+        " in and everything ",
+        {
+          "blank": "tumbles"
+        },
+        "."
+      ],
+      "choices": [
+        "kicks",
+        "grateful",
+        "shift",
+        "tumbles",
+        "kick",
+        "gravity",
+        "center",
+        "tumble",
+        "shifts"
+      ],
+      "phraseNote": "center of gravity（重心）；kick in（開始發揮作用）。",
+      "tip": "連聽三個第三人稱單數動詞 shifts、kicks、tumbles，務必聽清楚字尾 -s。"
+    },
+    {
+      "id": "c09",
+      "text": "As the match progresses into the final stage, removing a single supporting block becomes terrifying.",
+      "zh": "隨著比賽推進到最後階段，抽出任何一塊支撐積木都變得令人膽戰心驚。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c09.mp3",
+      "tokens": [
+        "As the match ",
+        {
+          "blank": "progresses"
+        },
+        " into the ",
+        {
+          "blank": "final"
+        },
+        " ",
+        {
+          "blank": "stage"
+        },
+        ", removing a single ",
+        {
+          "blank": "supporting"
+        },
+        " block becomes ",
+        {
+          "blank": "terrifying"
+        },
+        "."
+      ],
+      "choices": [
+        "stage",
+        "final",
+        "support",
+        "finally",
+        "supporting",
+        "terrified",
+        "progresses",
+        "terrifying",
+        "progress"
+      ],
+      "phraseNote": "progress into the final stage（推進到最後階段）。",
+      "tip": "分辨 terrifying（令人害怕的，修飾事物）與 terrified（感到害怕的，修飾人）。"
+    },
+    {
+      "id": "c10",
+      "text": "A barely noticeable variation in thickness can decide whether a block slides out or stays stuck.",
+      "zh": "厚度上幾乎察覺不到的細微差異，就足以決定一塊積木是滑得出來還是卡死不動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c10.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "barely"
+        },
+        " ",
+        {
+          "blank": "noticeable"
+        },
+        " ",
+        {
+          "blank": "variation"
+        },
+        " in ",
+        {
+          "blank": "thickness"
+        },
+        " can decide whether a block ",
+        {
+          "blank": "slides"
+        },
+        " out or stays stuck."
+      ],
+      "choices": [
+        "thick",
+        "slide",
+        "thickness",
+        "variation",
+        "various",
+        "slides",
+        "noticeable",
+        "barely",
+        "bare"
+      ],
+      "phraseNote": "barely noticeable（幾乎察覺不到）；stay stuck（卡住不動）。",
+      "tip": "留意 barely 與 bare 的副詞結尾，以及 slides 的第三人稱單數 -s。"
+    },
+    {
+      "id": "c11",
+      "text": "Even though the wooden stack looked solid, one clumsy bump made the whole structure fall apart.",
+      "zh": "儘管這疊木塊看起來很穩固，一次笨拙的碰撞還是讓整座結構瞬間崩塌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c11.mp3",
+      "tokens": [
+        "Even though the ",
+        {
+          "blank": "wooden"
+        },
+        " ",
+        {
+          "blank": "stack"
+        },
+        " looked ",
+        {
+          "blank": "solid"
+        },
+        ", one ",
+        {
+          "blank": "clumsy"
+        },
+        " bump made the whole structure fall ",
+        {
+          "blank": "apart"
+        },
+        "."
+      ],
+      "choices": [
+        "apart",
+        "solid",
+        "structure",
+        "stack",
+        "solidly",
+        "clumsy",
+        "wooden",
+        "a part",
+        "stuck"
+      ],
+      "phraseNote": "fall apart（崩塌、解體），注意 apart 是單字，與 a part 不同。",
+      "tip": "分辨 stack（堆疊）與 stuck（卡住）的母音 /æ/ 與 /ʌ/。"
+    },
+    {
+      "id": "c12",
+      "text": "The museum voted to induct this influential tabletop game into its permanent collection last autumn.",
+      "zh": "這座博物館去年秋天投票決定將這款深具影響力的桌遊正式納入永久館藏。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c12.mp3",
+      "tokens": [
+        "The museum ",
+        {
+          "blank": "voted"
+        },
+        " to ",
+        {
+          "blank": "induct"
+        },
+        " this ",
+        {
+          "blank": "influential"
+        },
+        " tabletop game into its ",
+        {
+          "blank": "permanent"
+        },
+        " collection last ",
+        {
+          "blank": "autumn"
+        },
+        "."
+      ],
+      "choices": [
+        "vote",
+        "permanent",
+        "induct",
+        "influential",
+        "permanently",
+        "influence",
+        "conduct",
+        "voted",
+        "autumn"
+      ],
+      "phraseNote": "be inducted into / induct ... into（正式納入……）。",
+      "tip": "留意 induct 與 conduct 的字首差異，以及 influential 的四音節重音位置。"
+    },
+    {
+      "id": "c13",
+      "text": "Many young architects draw inspiration from simple stacking games when they construct lightweight bridge models.",
+      "zh": "許多年輕建築師在建造輕量化橋梁模型時，會從簡單的堆疊遊戲中獲得靈感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c13.mp3",
+      "tokens": [
+        "Many young ",
+        {
+          "blank": "architects"
+        },
+        " draw ",
+        {
+          "blank": "inspiration"
+        },
+        " from ",
+        {
+          "blank": "simple"
+        },
+        " stacking games when they ",
+        {
+          "blank": "construct"
+        },
+        " ",
+        {
+          "blank": "lightweight"
+        },
+        " bridge models."
+      ],
+      "choices": [
+        "construction",
+        "lightweight",
+        "simply",
+        "architects",
+        "architect",
+        "simple",
+        "construct",
+        "inspire",
+        "inspiration"
+      ],
+      "phraseNote": "draw inspiration from（從……獲得靈感）。",
+      "tip": "注意 architects 複數的 -ts 尾音，以及 construct（動詞）與 construction（名詞）。"
+    },
+    {
+      "id": "c14",
+      "text": "When the top layers began to wobble, an uneasy silence swept across the entire weekend gathering.",
+      "zh": "當最上面幾層開始搖晃時，一股不安的沉默瞬間席捲了整個週末聚會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c14.mp3",
+      "tokens": [
+        "When the top ",
+        {
+          "blank": "layers"
+        },
+        " began to ",
+        {
+          "blank": "wobble"
+        },
+        ", an ",
+        {
+          "blank": "uneasy"
+        },
+        " silence ",
+        {
+          "blank": "swept"
+        },
+        " across the entire weekend ",
+        {
+          "blank": "gathering"
+        },
+        "."
+      ],
+      "choices": [
+        "uneasy",
+        "easily",
+        "layers",
+        "sweep",
+        "gathering",
+        "gathered",
+        "swept",
+        "layer",
+        "wobble"
+      ],
+      "phraseNote": "an uneasy silence（不安的沉默）；sweep across（席捲）。",
+      "tip": "留意 swept 是 sweep 的過去式，結尾的 t 與 across 會產生連音。"
+    },
+    {
+      "id": "c15",
+      "text": "By the time my turn came around again, only one narrow piece supported the seventh row.",
+      "zh": "等再次輪到我的回合時，第七層只剩下唯一一塊窄木塊在苦苦支撐。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c15.mp3",
+      "tokens": [
+        "By the time my ",
+        {
+          "blank": "turn"
+        },
+        " came ",
+        {
+          "blank": "around"
+        },
+        " again, only one ",
+        {
+          "blank": "narrow"
+        },
+        " piece ",
+        {
+          "blank": "supported"
+        },
+        " the ",
+        {
+          "blank": "seventh"
+        },
+        " row."
+      ],
+      "choices": [
+        "seventh",
+        "turn",
+        "narrowly",
+        "seven",
+        "supported",
+        "round",
+        "around",
+        "support",
+        "narrow"
+      ],
+      "phraseNote": "by the time（到……的時候）；come around（輪到、再次到來）。",
+      "tip": "注意 supported 過去式的 /ɪd/ 音節，以及 seventh 結尾的 th 咬舌音。"
+    },
+    {
+      "id": "c16",
+      "text": "As far as strategy goes, leaving a tense rival with fewer loose blocks always pays off.",
+      "zh": "就策略而言，留給緊張的對手越少鬆動的積木，往往越能獲得回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c16.mp3",
+      "tokens": [
+        "As far as ",
+        {
+          "blank": "strategy"
+        },
+        " goes, ",
+        {
+          "blank": "leaving"
+        },
+        " a ",
+        {
+          "blank": "tense"
+        },
+        " rival with ",
+        {
+          "blank": "fewer"
+        },
+        " ",
+        {
+          "blank": "loose"
+        },
+        " blocks always pays off."
+      ],
+      "choices": [
+        "less",
+        "loose",
+        "lose",
+        "fewer",
+        "strategic",
+        "leaving",
+        "strategy",
+        "living",
+        "tense"
+      ],
+      "phraseNote": "as far as ... goes（就……而言）；pay off（獲得回報）。",
+      "tip": "分辨 loose（鬆動的，/luːs/）與 lose（輸掉，/luːz/），以及 leaving 與 living。"
+    },
+    {
+      "id": "c17",
+      "text": "Before choosing a risky corner piece, beginners often seek advice from more experienced tabletop owners.",
+      "zh": "在挑選冒險的角落積木之前，新手經常會向更有經驗的桌遊玩家請教建議。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c17.mp3",
+      "tokens": [
+        "Before choosing a ",
+        {
+          "blank": "risky"
+        },
+        " corner piece, ",
+        {
+          "blank": "beginners"
+        },
+        " often ",
+        {
+          "blank": "seek"
+        },
+        " advice from more ",
+        {
+          "blank": "experienced"
+        },
+        " tabletop ",
+        {
+          "blank": "owners"
+        },
+        "."
+      ],
+      "choices": [
+        "seek",
+        "beginners",
+        "risky",
+        "risk",
+        "experience",
+        "owner",
+        "owners",
+        "sick",
+        "experienced"
+      ],
+      "phraseNote": "seek advice from（向……尋求建議）。",
+      "tip": "注意 seek（/iː/ 長母音）與 sick（/ɪ/ 短母音）的發音區別。"
+    },
+    {
+      "id": "c18",
+      "text": "The long standoff finally came to an end when a sudden cough shook the uneven table.",
+      "zh": "這場漫長的僵持終於在某人突然一聲咳嗽震動了不平的桌面時宣告結束。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c18.mp3",
+      "tokens": [
+        "The long ",
+        {
+          "blank": "standoff"
+        },
+        " ",
+        {
+          "blank": "finally"
+        },
+        " came to an end when a ",
+        {
+          "blank": "sudden"
+        },
+        " cough ",
+        {
+          "blank": "shook"
+        },
+        " the ",
+        {
+          "blank": "uneven"
+        },
+        " table."
+      ],
+      "choices": [
+        "sudden",
+        "final",
+        "shake",
+        "suddenly",
+        "even",
+        "finally",
+        "uneven",
+        "shook",
+        "standoff"
+      ],
+      "phraseNote": "come to an end（結束、告終）。",
+      "tip": "留意 shook 是 shake 的過去式，以及 uneven 的否定字首 un-。"
+    },
+    {
+      "id": "c19",
+      "text": "The game's catchy name derives from a Swahili verb that encourages players to keep building upward.",
+      "zh": "這款遊戲朗朗上口的名稱源自一個斯瓦希里語動詞，鼓勵玩家不斷往上建造。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/c19.mp3",
+      "tokens": [
+        "The game's ",
+        {
+          "blank": "catchy"
+        },
+        " name ",
+        {
+          "blank": "derives"
+        },
+        " from a Swahili ",
+        {
+          "blank": "verb"
+        },
+        " that ",
+        {
+          "blank": "encourages"
+        },
+        " players to keep building ",
+        {
+          "blank": "upward"
+        },
+        "."
+      ],
+      "choices": [
+        "encourage",
+        "derives",
+        "derive",
+        "encourages",
+        "upward",
+        "verb",
+        "upwards",
+        "catch",
+        "catchy"
+      ],
+      "phraseNote": "derive from（源自於……）；encourage sb to V（鼓勵某人做……）。",
+      "tip": "留意 derives 與 encourages 兩個第三人稱單數的字尾發音。"
+    },
+    {
+      "id": "c20",
+      "text": "In many ways, balancing calculated risk inside a wooden tower mirrors the tough decisions of adulthood.",
+      "zh": "在許多方面，在木頭高塔裡權衡經過計算的風險，正映照了成年後的艱難抉擇。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/c20.mp3",
+      "tokens": [
+        "In many ways, ",
+        {
+          "blank": "balancing"
+        },
+        " ",
+        {
+          "blank": "calculated"
+        },
+        " risk inside a wooden tower ",
+        {
+          "blank": "mirrors"
+        },
+        " the ",
+        {
+          "blank": "tough"
+        },
+        " decisions of ",
+        {
+          "blank": "adulthood"
+        },
+        "."
+      ],
+      "choices": [
+        "mirror",
+        "mirrors",
+        "tough",
+        "adulthood",
+        "though",
+        "balance",
+        "calculate",
+        "calculated",
+        "balancing"
+      ],
+      "phraseNote": "calculated risk（經過審慎評估的風險）；mirror（反映、映照）。",
+      "tip": "分辨 tough（艱難的，/tʌf/）與 though（雖然，/ðoʊ/），以及 mirrors 的 -s 尾音。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "imperfection / playable",
+      "sentence": "People assume a well-made block game requires identical pieces, yet if every block were truly identical, none of them could slide out without bringing the whole tower down.",
+      "sentenceZh": "人們以為製作精良的積木遊戲需要完全相同的木塊，但要是每塊木頭真的毫無差異，沒有任何一塊能在不弄倒整座塔的情況下抽出來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m01.mp3",
+      "prompt": "說話者想藉這句話點出什麼核心觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "製造商應該提升品管標準，讓每一塊積木尺寸完全一致"
+        },
+        {
+          "key": "B",
+          "text": "品質較差的木頭比較容易滑動，因此比精工木頭更適合當教材"
+        },
+        {
+          "key": "C",
+          "text": "積木之間微小的不完美，其實才是這款遊戲能夠順利進行的關鍵"
+        },
+        {
+          "key": "D",
+          "text": "只要玩家技巧夠熟練，即使每塊木頭完全相同也能輕鬆抽出來"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "yet 引出與一般人直覺（assume）相反的物理真相：如果完全一致，每塊受力相等就都抽不動。",
+      "phraseNote": "bring ... down（使倒塌）；assume（以為、假設，常帶出後面要反駁的迷思）。",
+      "tip": "聽到 People assume ... yet ... 時，真正的重點一定在 yet 之後的轉折。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "persuasive / debut",
+      "sentence": "At first, big toy retailers brushed off the plain wooden blocks as too dull, until the inventor set up a live tower in the aisle and drew a cheering crowd.",
+      "sentenceZh": "起初大型玩具零售商對這些樸素的木塊不屑一顧，覺得太無聊了，直到發明者在走道現場架起木塔並吸引一群歡呼的圍觀群眾。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m02.mp3",
+      "prompt": "根據這句話，是什麼改變了大型零售商的態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "發明者在現場實際展示玩法並引發群眾熱烈反應"
+        },
+        {
+          "key": "B",
+          "text": "發明者重新幫樸素的木塊塗上鮮豔色彩以吸引兒童"
+        },
+        {
+          "key": "C",
+          "text": "玩具零售商主動在走道舉辦限時降價促銷活動"
+        },
+        {
+          "key": "D",
+          "text": "電視台記者剛好經過走道並免費幫她拍攝廣告"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "brush off 表示「不理會、輕視」，until 帶出真正扭轉局勢的關鍵事件：現場示範吸引人潮。",
+      "phraseNote": "brush off（不屑一顧、敷衍打發）；draw a crowd（吸引人群）。",
+      "tip": "留意 until 引導的轉折點，前半句的否定態度會被後半句徹底翻轉。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "random / cautious",
+      "sentence": "Pulling a block just because it sits near the bottom is a rookie mistake; seasoned players gently tap several rows first to locate a loose piece.",
+      "sentenceZh": "只因為某塊積木靠近底部就硬抽是新手常犯的錯；老練的玩家會先輕敲好幾層，找出真正鬆動的那一塊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m03.mp3",
+      "prompt": "說話者認為老練玩家與新手最大的差別是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "老練玩家總是優先挑選最底層的積木來增加難度"
+        },
+        {
+          "key": "B",
+          "text": "新手習慣用雙手同時抽兩塊積木，違反了基本規則"
+        },
+        {
+          "key": "C",
+          "text": "老練玩家從來不碰靠近底部的積木，只抽最上層"
+        },
+        {
+          "key": "D",
+          "text": "老練玩家會先輕敲測試各層鬆緊，而不是盲目挑選位置"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "分號前後對比了 rookie mistake（新手錯誤）與 seasoned players（老練玩家）的做法。",
+      "phraseNote": "rookie mistake（新手常犯的錯）；seasoned player（經驗豐富的玩家）。",
+      "tip": "聽到 seasoned 別誤以為是「調味的」，在人物前指「經驗老到的」。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "uneven / pressure",
+      "sentence": "Even though three blocks sit side by side in a row, they rarely share the load equally; often one bears nearly all the pressure while its neighbor barely carries anything.",
+      "sentenceZh": "雖然三塊積木並排在同一層，但它們很少平均分擔重量；通常其中一塊承受了幾乎所有壓力，旁邊那塊卻幾乎沒有負重。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m04.mp3",
+      "prompt": "關於同一層的三塊積木，說話者想強調什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "中間那塊積木永遠承受整座木塔最沉重的壓力"
+        },
+        {
+          "key": "B",
+          "text": "同一層的積木受力極不均勻，有些幾乎沒承重"
+        },
+        {
+          "key": "C",
+          "text": "只要三塊積木並排整齊，重量就會自然平均分散"
+        },
+        {
+          "key": "D",
+          "text": "旁邊沒有負重的積木應該立刻從底部移除才安全"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "rarely share the load equally 明確否定平均分擔，後半句進一步說明受力懸殊的現象。",
+      "phraseNote": "side by side（並排）；bear the pressure（承受壓力）。",
+      "tip": "注意 rarely（很少）這類隱性否定副詞，它會把句意轉為否定。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "accessible / popularity",
+      "sentence": "Unlike complex board games that require an hour of reading rulebooks, you can explain this wooden tower in ten seconds and invite grandparents and kids to play right away.",
+      "sentenceZh": "不像那些需要花一小時研讀規則書的複雜桌遊，這座木塔只要十秒就能講完規則，立刻就能邀請祖父母和小孩一起玩。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m05.mp3",
+      "prompt": "說話者藉這句話稱讚這款遊戲的哪一項優勢？",
+      "options": [
+        {
+          "key": "A",
+          "text": "規則極為簡單直覺，各年齡層都能立刻上手同樂"
+        },
+        {
+          "key": "B",
+          "text": "規則書印有大字體說明，特別適合年長者閱讀"
+        },
+        {
+          "key": "C",
+          "text": "每一局遊戲時間大約只有十秒，節奏非常緊湊"
+        },
+        {
+          "key": "D",
+          "text": "它比其他複雜桌遊更能訓練孩童的長篇閱讀能力"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Unlike 帶出與複雜桌遊的對比，凸顯「十秒講完、老少咸宜」的平易近人特質。",
+      "phraseNote": "rulebook（規則書）；right away（立刻、馬上）。",
+      "tip": "聽到 Unlike 開頭時，要注意它是在用反面例子襯托主角的優點。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "shift / kick in",
+      "sentence": "The tower does not collapse merely because it grows tall; it tumbles the moment its center of gravity shifts beyond the edge of its narrow base.",
+      "sentenceZh": "木塔並不是單純因為疊得太高才倒塌；真正讓它垮掉的瞬間，是重心偏移超出了窄小底座的邊緣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m06.mp3",
+      "prompt": "根據這句話，木塔倒塌的真正物理原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "木塔超過十八層之後，底部的木塊會因壓力碎裂"
+        },
+        {
+          "key": "B",
+          "text": "玩家放回最上層的積木重量比原本底層的重"
+        },
+        {
+          "key": "C",
+          "text": "木塔越疊越高時，空氣阻力會從側面把它吹倒"
+        },
+        {
+          "key": "D",
+          "text": "整座塔的重心偏移到超出底座支撐邊緣之外"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "not merely because ... 排除「單純因為太高」的誤解，後面 the moment 點出真正主因：重心移出底座邊緣。",
+      "phraseNote": "not merely because（不單純是因為）；the moment（一……就……）。",
+      "tip": "注意 not merely ... 結構，考題常把被否定的說法做成誘答選項。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "tense / uneasy",
+      "sentence": "It is funny how a pile of harmless wooden sticks can make a room full of confident adults hold their breath as if they were defusing a bomb.",
+      "sentenceZh": "有趣的是，一堆無害的小木條竟然能讓滿屋子自信滿滿的成年人屏住呼吸，彷彿正在拆除炸彈一樣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m07.mp3",
+      "prompt": "說話者使用「拆除炸彈」的比喻想傳達什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這款遊戲的木頭材質若處理不當，其實隱藏安全風險"
+        },
+        {
+          "key": "B",
+          "text": "成年人普遍比小孩子缺乏耐心，容易在遊戲中發脾氣"
+        },
+        {
+          "key": "C",
+          "text": "明明只是簡單的木頭玩具，卻能營造出極度緊繃的臨場感"
+        },
+        {
+          "key": "D",
+          "text": "玩家必須在嚴格倒數計時內抽完積木，否則就會立刻出局"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "harmless wooden sticks（無害木條）與 defusing a bomb（拆炸彈）形成幽默反差，強調遊戲帶來的強烈緊張感。",
+      "phraseNote": "hold one's breath（屏住呼吸）；as if（彷彿、好像）。",
+      "tip": "聽到 It is funny how ... 常是說話者用輕鬆口吻點出某種有趣的對比現象。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "mirror / cautious",
+      "sentence": "Some players play it overly safe and miss every bold opportunity, while others push their luck one turn too far—just like the choices we face outside the game.",
+      "sentenceZh": "有些玩家打得過度保守而錯失每個大膽的機會，另一些人則是多賭了一回合而玩火自焚——就像我們在遊戲之外面臨的抉擇一樣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m08.mp3",
+      "prompt": "說話者想透過這兩種玩家風格表達什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在疊疊樂裡採取保守策略的人最後通常會贏得比賽"
+        },
+        {
+          "key": "B",
+          "text": "遊戲中拿捏保守與冒險的兩難，正反映出真實人生的選擇"
+        },
+        {
+          "key": "C",
+          "text": "過度自信的玩家比保守的玩家更容易在現實生活中成功"
+        },
+        {
+          "key": "D",
+          "text": "玩桌遊時應該把現實生活的煩惱完全拋在腦後"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "破折號後的 just like the choices we face outside the game 是關鍵，把遊戲裡的風險拿捏類比到現實人生。",
+      "phraseNote": "play it safe（採取保守做法）；push one's luck（得寸進尺、過度冒險）。",
+      "tip": "破折號（—）後常接說話者的核心總結或延伸寓意，聽力時要特別留神。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "wobble / surface",
+      "sentence": "Before blaming your shaky hands for the wobble, check whether one leg of the coffee table is resting on the edge of the rug.",
+      "sentenceZh": "在責怪自己手抖害木塔搖晃之前，先檢查一下茶几的其中一隻腳是不是壓在地毯邊緣上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m09.mp3",
+      "prompt": "說話者對木塔搖晃提出什麼建議或推測？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把手肘靠在茶几邊緣上能有效減少手部發抖"
+        },
+        {
+          "key": "B",
+          "text": "把木塔直接疊在柔軟的地毯上會比茶几上更穩固"
+        },
+        {
+          "key": "C",
+          "text": "緊張手抖是導致木塔搖晃的最主要原因，需要多練習"
+        },
+        {
+          "key": "D",
+          "text": "木塔不穩可能其實是桌子本身擺得不平，而非玩家手抖"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Before blaming A, check whether B 是典型的委婉糾正句型，暗示真正原因可能是 B（桌子不平）。",
+      "phraseNote": "blame A for B（因為 B 責怪 A）；rest on（靠在、壓在……上）。",
+      "tip": "留意 Before blaming ... 這類開頭，說話者通常想幫你指出另一個被忽略的原因。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "induct / influential",
+      "sentence": "Being inducted into the National Toy Hall of Fame is not just about high sales; judges look for classics that have shaped how generations play together.",
+      "sentenceZh": "獲選進入國家玩具名人堂不只是看高銷量而已；評審看重的是那些能塑造跨世代共同遊玩方式的經典作品。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m10.mp3",
+      "prompt": "根據說話者的說法，入選國家玩具名人堂的關鍵標準是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "具備長遠文化影響力，能改變不同世代一起玩樂的方式"
+        },
+        {
+          "key": "B",
+          "text": "在上市第一年內就必須創下全球最高銷售紀錄"
+        },
+        {
+          "key": "C",
+          "text": "必須由博物館評審團親自參與設計與改良"
+        },
+        {
+          "key": "D",
+          "text": "只收錄完全不需要電池或電子零件的木製玩具"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "not just about A; judges look for B 強調重點不在高銷量，而在於深遠的跨世代影響力。",
+      "phraseNote": "be inducted into（正式入選）；shape how ...（塑造……的方式）。",
+      "tip": "聽到 not just about 時，立刻準備抓取後半句真正強調的核心標準。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "take off / household",
+      "sentence": "The inventor spent years selling handmade sets out of her own car trunk before a major game company finally saw their potential and helped the brand take off.",
+      "sentenceZh": "這位發明者曾花了好幾年從自己汽車後車廂販售手工製作的積木組，直到一家大型遊戲公司終於看見其潛力並助這個品牌一飛沖天。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m11.mp3",
+      "prompt": "這句話主要想傳達發明者創業過程中的什麼特質或經歷？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她一開始就獲得大型遊戲公司的資金贊助而迅速致富"
+        },
+        {
+          "key": "B",
+          "text": "她在品牌走紅前歷經了多年親自奔走推銷的艱辛起步"
+        },
+        {
+          "key": "C",
+          "text": "她因為不滿大公司的品質控管，堅持永遠只做手工木塊"
+        },
+        {
+          "key": "D",
+          "text": "她在汽車展場舉辦抽獎活動才意外讓積木組爆紅"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "spent years selling ... out of her own car trunk 描繪了早年草根辛苦打拚的過程，與後來的 take off 形成對比。",
+      "phraseNote": "out of one's car trunk（直接從汽車後車廂兜售）；see the potential（看見潛力）。",
+      "tip": "注意 spent years 與 finally 構成的時間跨度，凸顯成功前漫長的堅持。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "barely / press",
+      "sentence": "If a block barely budges when you give it a light tap, stop forcing it—pushing harder will only drag the neighboring pieces right along with it.",
+      "sentenceZh": "如果一塊積木在你輕敲時幾乎紋風不動，就別再硬推了——推得更用力只會把旁邊相鄰的積木一起拖出來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m12.mp3",
+      "prompt": "說話者針對卡住的積木給出什麼警告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應該改用兩根手指從另一側猛推，才能克服靜摩擦力"
+        },
+        {
+          "key": "B",
+          "text": "只要持續輕敲同一個位置幾次，木塊就會慢慢變鬆"
+        },
+        {
+          "key": "C",
+          "text": "遇到幾乎推不動的積木就該立刻放棄，硬推會連帶拉動鄰近木塊"
+        },
+        {
+          "key": "D",
+          "text": "卡住的積木代表該層沒有承重，可以放心直接抽出來"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "barely budges 表示「幾乎不動」，stop forcing it 與 only drag ... along with it 明確警告硬推的後果。",
+      "phraseNote": "barely budge（幾乎紋絲不動）；drag ... along with（連帶拖動……）。",
+      "tip": "聽到 stop forcing it 這類祈使句，就是說話者最直接的操作建議或警告。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "progress / stage",
+      "sentence": "Early rounds feel almost effortless, yet as the tower climbs higher and gaps multiply, every single turn turns into a careful negotiation with gravity.",
+      "sentenceZh": "前期回合感覺幾乎毫不費力，但隨著木塔越疊越高、空隙越來越多，每一個回合都變成與重力之間小心翼翼的談判。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m13.mp3",
+      "prompt": "說話者如何形容遊戲從前期到後期的變化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從一開始的輕鬆無壓力，逐漸演變成每一步都得戰戰兢兢"
+        },
+        {
+          "key": "B",
+          "text": "前期最容易不小心弄倒木塔，到了後期反而會越來越穩"
+        },
+        {
+          "key": "C",
+          "text": "只要撐過前面三個回合，玩家就可以開始加快抽積木的速度"
+        },
+        {
+          "key": "D",
+          "text": "空隙變多後，玩家更容易找到完全沒有受力的鬆動積木"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Early rounds feel almost effortless 與 yet 之後的 careful negotiation with gravity 呈現強烈對比。",
+      "phraseNote": "almost effortless（幾乎毫不費力）；negotiation with gravity（與重力的談判／拉鋸）。",
+      "tip": "留意 yet 連接的前後反差：前半段輕鬆，後半段難度與張力大幅升高。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "construct / support",
+      "sentence": "Leaving only the center block in a row can still support the weight above, whereas leaving a single block on the far edge invites an instant collapse.",
+      "sentenceZh": "同一層只留下正中央那塊積木依然能撐住上方重量，相反地，若只在最外側留下一塊積木，馬上就會招致崩塌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m14.mp3",
+      "prompt": "根據這句話，同一層只剩一塊積木時，哪種情況比較安全？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把最左邊或最右邊的木塊留下來，好讓重心偏向一側"
+        },
+        {
+          "key": "B",
+          "text": "無論留下哪一塊都一樣危險，整座木塔都會立刻倒塌"
+        },
+        {
+          "key": "C",
+          "text": "留下位於正中央的那一塊，因為它仍能支撐上方重量"
+        },
+        {
+          "key": "D",
+          "text": "把中間的木塊抽出來後，立刻塞回同一層的最外側"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "whereas（相反地）對比了兩種單柱支撐的位置：正中央（can still support）與最邊緣（invites an instant collapse）。",
+      "phraseNote": "whereas（然而、相反地）；invite a collapse（招致崩塌）。",
+      "tip": "聽到 whereas 要立刻在腦中畫出左右對照，切勿把兩邊的結果張冠李戴。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "derive from / tabletop",
+      "sentence": "Many fans assume the name Jenga is just a made-up word, when in fact it derives from a Swahili verb meaning to build, reflecting the creator's childhood in East Africa.",
+      "sentenceZh": "許多粉絲以為 Jenga 只是個隨口編造的字，但事實上它源自一個意為「建造」的斯瓦希里語動詞，反映了創作者在東非的童年。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m15.mp3",
+      "prompt": "說話者想藉這句話澄清關於 Jenga 名稱的哪件事？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這個名字是創作者為了申請專利而隨機拼湊的縮寫"
+        },
+        {
+          "key": "B",
+          "text": "這個字在斯瓦希里語中原本的意思是「倒塌與重來」"
+        },
+        {
+          "key": "C",
+          "text": "這款遊戲最初是在歐洲流行後才傳到東非改名的"
+        },
+        {
+          "key": "D",
+          "text": "它並非自創詞彙，而是源於創作者童年所接觸的東非語言"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "assume ... is just a made-up word 是誤解，when in fact 帶出真實字源與創作者的成長背景。",
+      "phraseNote": "made-up word（編造的詞）；when in fact（但事實上）。",
+      "tip": "when in fact 是聽力常見的「打臉迷思」信號詞，答案多半緊跟在它後面。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "as far as / seek advice",
+      "sentence": "As far as winning goes, watching how your opponent stacks the top row matters just as much as choosing which block to pull from below.",
+      "sentenceZh": "就贏得比賽而言，觀察對手怎麼在最上層擺放積木，其實和挑選要從底下抽哪一塊一樣重要。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m16.mp3",
+      "prompt": "說話者想提醒玩家不要忽略哪一個致勝關鍵？",
+      "options": [
+        {
+          "key": "A",
+          "text": "挑選底部積木時一定要先請教旁觀者的意見"
+        },
+        {
+          "key": "B",
+          "text": "留意對手擺放頂層積木的方式，其重要性不亞於抽積木"
+        },
+        {
+          "key": "C",
+          "text": "把抽出的積木故意放歪能讓對手在下一回合立刻犯錯"
+        },
+        {
+          "key": "D",
+          "text": "抽積木的速度比擺放積木的位置更能決定勝負"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "matters just as much as（和……一樣重要）點出許多玩家忽略的面向：觀察對手如何堆疊頂層。",
+      "phraseNote": "as far as ... goes（就……而言）；matter just as much as（和……同等重要）。",
+      "tip": "聽到 just as much as 表示前後兩件事同等重要，不要只選單一面向的選項。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "draw inspiration from / construct",
+      "sentence": "Our physics teacher did not just bring the wooden tower for fun; she drew inspiration from the game to show how friction and torque operate in real bridges.",
+      "sentenceZh": "我們物理老師把木頭高塔帶來教室不只是為了好玩；她從這款遊戲中獲得靈感，用來示範摩擦力與力矩在真實橋梁中如何運作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m17.mp3",
+      "prompt": "物理老師把疊疊樂帶進教室的真正目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "趁段考結束後的空堂讓全班分組舉辦桌遊競賽"
+        },
+        {
+          "key": "B",
+          "text": "證明玩具木頭的承重能力比建築用鋼筋還要理想"
+        },
+        {
+          "key": "C",
+          "text": "藉由遊戲的實體結構來講解真實橋梁背後的物理原理"
+        },
+        {
+          "key": "D",
+          "text": "要求學生課後自行設計一套全新的益智積木規則"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "did not just ... for fun 否定純娛樂目的，後半句說明她是藉遊戲來示範摩擦力與力矩的實際運作。",
+      "phraseNote": "not just for fun（不只是為了好玩）；torque（力矩）。",
+      "tip": "聽到 did not just ... 結構時，重點一定是後面補充的真正意圖。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "come to an end / gathering",
+      "sentence": "Even when the tower finally crashes and the round comes to an end, nobody seems upset—half the joy is the burst of laughter as blocks scatter everywhere.",
+      "sentenceZh": "即使木塔最後終於轟然倒塌、這回合宣告結束，也沒有人看起來生氣——有一半的樂趣正來自積木散落滿地時爆發的那陣大笑。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m18.mp3",
+      "prompt": "說話者認為大家在木塔倒塌時的反應說明了什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "輸掉回合的人通常會因為覺得丟臉而提早離開聚會"
+        },
+        {
+          "key": "B",
+          "text": "玩家其實更喜歡重新排整齊木塔的過程，而不是抽積木"
+        },
+        {
+          "key": "C",
+          "text": "大家會為了爭論最後是誰弄倒木塔而發生激烈爭執"
+        },
+        {
+          "key": "D",
+          "text": "木塔垮掉帶來的歡笑本身就是這款聚會遊戲的魅力所在"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "nobody seems upset 與 half the joy is the burst of laughter 強調倒塌並不會掃興，反而是樂趣核心。",
+      "phraseNote": "come to an end（結束）；a burst of laughter（一陣爆笑）。",
+      "tip": "留意 Even when ... nobody seems upset 的語氣，說話者持正面輕鬆的態度。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "variation / spread",
+      "sentence": "You might think heavier wooden blocks always sit at the bottom, yet because players stack them randomly between games, slight weight variations end up scattered throughout the tower.",
+      "sentenceZh": "你可能會以為比較重的木塊總是排在最底層，但因為玩家在每局之間都是隨機堆疊，些微的重量差異最後會散佈在整座木塔各處。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/m19.mp3",
+      "prompt": "為什麼整座木塔各層都會出現些微的重量差異？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為玩家每次重新開局前都是隨機把木塊疊起來的"
+        },
+        {
+          "key": "B",
+          "text": "因為工廠會刻意把最重的木塊染成深色方便辨識"
+        },
+        {
+          "key": "C",
+          "text": "因為底層木塊長期受壓後會變得比上層更輕薄"
+        },
+        {
+          "key": "D",
+          "text": "因為玩家在比賽中會偷偷把較重的木塊藏到最頂層"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "You might think ... yet because ... 釐清了迷思：重木塊並非集中在底部，而是因隨機重排而散佈各處。",
+      "phraseNote": "end up + V-ing/p.p.（最後結果變成……）；scattered throughout（散佈在整個……）。",
+      "tip": "聽到 You might think ... yet ... 時，答案一定呼應 yet 後面的真實原因。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "come around / nervous",
+      "sentence": "I used to dread watching the tower sway whenever my turn came around, until I realized that staying calm and breathing steadily actually keeps my fingers much steadier.",
+      "sentenceZh": "我以前只要輪到我的回合、看著木塔搖晃就覺得心驚膽戰，直到我發現保持冷靜並穩定呼吸真的能讓手指穩上許多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/m20.mp3",
+      "prompt": "說話者從自己的經驗中領悟到什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要把動作加快在三秒內抽完，就不會感覺到緊張"
+        },
+        {
+          "key": "B",
+          "text": "調整呼吸並保持冷靜，能有效減少手抖、讓操作更穩定"
+        },
+        {
+          "key": "C",
+          "text": "輪到自己時閉上眼睛憑手感摸索，比盯著木塔看更容易成功"
+        },
+        {
+          "key": "D",
+          "text": "越常玩這款遊戲，木塔就越不容易在自己的回合搖晃"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "used to dread（過去總是害怕）對比 until I realized（直到領悟），重點在於冷靜呼吸帶來的穩定效果。",
+      "phraseNote": "used to dread（過去總是害怕）；come around（輪到）。",
+      "tip": "留意 used to ... until I realized ... 的轉變句型，後段就是說話者的新體悟。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Should I pull this corner block from the bottom row, or does it look too risky?",
+      "stemZh": "我該抽最底層這塊角落積木，還是它看起來太冒險了？",
+      "stemAudio": "sail-listening/audio/G2-L17/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the corner bakery closes at eight tonight.",
+          "zh": "不，轉角那家麵包店今晚八點關門。",
+          "audio": "sail-listening/audio/G2-L17/r01_a.mp3",
+          "trap": "同字陷阱：把 corner block 誤聯想到街角麵包店。"
+        },
+        {
+          "key": "B",
+          "text": "I'd tap it gently first—if it feels tight, try a middle piece instead.",
+          "zh": "我會先輕敲測試看看——如果覺得很緊，就改試中間那塊。",
+          "audio": "sail-listening/audio/G2-L17/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I already pulled the curtains before the meeting.",
+          "zh": "對，我在開會前就把窗簾拉上了。",
+          "audio": "sail-listening/audio/G2-L17/r01_c.mp3",
+          "trap": "詞彙聯想陷阱：聽到 pull 就錯接到拉窗簾。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can sit in the back row with the other guests.",
+          "zh": "當然，你可以和其他賓客一起坐後排。",
+          "audio": "sail-listening/audio/G2-L17/r01_d.mp3",
+          "trap": "同字陷阱：把 bottom row 誤套到座位排數。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "pull this corner block or too risky ↔ tap it gently first—if tight, try a middle piece",
+      "explanation": "對方詢問抽底層角落積木會不會太冒險，(B) 建議先輕敲測試鬆緊、太緊就換抽中間那塊，回應最貼切實用。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why didn't the tower tumble when Maya pulled that middle piece out?",
+      "stemZh": "Maya 把中間那塊積木抽出來時，木塔怎麼沒有倒塌？",
+      "stemAudio": "sail-listening/audio/G2-L17/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She bought a new tumbler for her iced coffee yesterday.",
+          "zh": "她昨天幫自己的冰咖啡買了一個新隨行杯。",
+          "audio": "sail-listening/audio/G2-L17/r02_a.mp3",
+          "trap": "近音陷阱：把 tumble（倒塌）誤聽為 tumbler（隨行杯）。"
+        },
+        {
+          "key": "B",
+          "text": "Because the museum tour ended half an hour early.",
+          "zh": "因為博物館導覽提早半小時結束了。",
+          "audio": "sail-listening/audio/G2-L17/r02_b.mp3",
+          "trap": "文意離題：完全未回應木塔未倒的原因。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, Maya prefers sitting in the middle of the classroom.",
+          "zh": "對啊，Maya 比較喜歡坐在教室中間。",
+          "audio": "sail-listening/audio/G2-L17/r02_c.mp3",
+          "trap": "同字陷阱：抓到 middle 就離題聊座位。"
+        },
+        {
+          "key": "D",
+          "text": "Because the two side blocks were already carrying all the weight on that layer.",
+          "zh": "因為那一層左右兩側的木塊早就撐住所有重量了。",
+          "audio": "sail-listening/audio/G2-L17/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why didn't the tower tumble ↔ the two side blocks were carrying all the weight",
+      "explanation": "問句詢問為何抽走中間木塊卻沒倒，(D) 從受力分佈解釋兩側木塊早已承擔重量，合乎邏輯與情境。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Do you know where the name Jenga actually derives from?",
+      "stemZh": "你知道 Jenga 這個名稱其實是從哪裡來的嗎？",
+      "stemAudio": "sail-listening/audio/G2-L17/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yeah, it comes from a Swahili word that means to build.",
+          "zh": "知道啊，它源自一個意為「建造」的斯瓦希里語字詞。",
+          "audio": "sail-listening/audio/G2-L17/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I usually drive past that toy shop on my way home.",
+          "zh": "我回家路上通常會開車經過那家玩具店。",
+          "audio": "sail-listening/audio/G2-L17/r03_b.mp3",
+          "trap": "近音陷阱：把 derive（源自）誤聽為 drive（開車）。"
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't written my name on the sign-up sheet yet.",
+          "zh": "還沒，我還沒在報名表上寫我的名字。",
+          "audio": "sail-listening/audio/G2-L17/r03_c.mp3",
+          "trap": "同字陷阱：聽到 name 就離題聊報名表。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, we can arrive at the gathering around six thirty.",
+          "zh": "沒問題，我們大概六點半就能抵達聚會現場。",
+          "audio": "sail-listening/audio/G2-L17/r03_d.mp3",
+          "trap": "近音陷阱：把 derive 誤聽為 arrive。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "where the name derives from ↔ comes from a Swahili word meaning to build",
+      "explanation": "問句詢問名稱來源，(A) 直接以 comes from 換句話說回應字源，是最自然的答案。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Do we have enough flat space on this table for the wooden stack?",
+      "stemZh": "這張桌子上還有足夠的平坦空間可以放這座積木塔嗎？",
+      "stemAudio": "sail-listening/audio/G2-L17/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my apartment is on the fourth floor of that flat.",
+          "zh": "不是，我的公寓在那棟大樓的四樓。",
+          "audio": "sail-listening/audio/G2-L17/r04_a.mp3",
+          "trap": "一詞多義陷阱：把 flat（平坦的）誤解為英式公寓。"
+        },
+        {
+          "key": "B",
+          "text": "I'm sorry, I got stuck in heavy traffic near the bridge.",
+          "zh": "抱歉，我在橋附近塞在車陣裡動彈不得。",
+          "audio": "sail-listening/audio/G2-L17/r04_b.mp3",
+          "trap": "近音陷阱：把 stack（堆疊）誤聽為 stuck（卡住）。"
+        },
+        {
+          "key": "C",
+          "text": "Let's clear these mugs first—the placemat makes the surface too uneven.",
+          "zh": "我們先把這些馬克杯收走吧——餐墊讓桌面太不平了。",
+          "audio": "sail-listening/audio/G2-L17/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I already booked a table for six at the noodle shop.",
+          "zh": "對，我已經在麵店訂好六人桌了。",
+          "audio": "sail-listening/audio/G2-L17/r04_d.mp3",
+          "trap": "語境錯置：把桌遊桌面誤解為餐廳訂位。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "enough flat space on this table ↔ clear these mugs first—surface too uneven",
+      "explanation": "對方詢問桌面是否有足夠平坦的空間架設木塔，(C) 提議先清空杯子並指出餐墊會造成表面不平，完全切題。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "How did such a plain wooden game manage to become a household name?",
+      "stemZh": "這麼樸素的木頭遊戲當初怎麼有辦法變得家喻戶曉？",
+      "stemAudio": "sail-listening/audio/G2-L17/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The plane landed twenty minutes ahead of schedule.",
+          "zh": "飛機比預定時間提早二十分鐘降落了。",
+          "audio": "sail-listening/audio/G2-L17/r05_a.mp3",
+          "trap": "同音陷阱：把 plain（樸素的）誤聽為 plane（飛機）。"
+        },
+        {
+          "key": "B",
+          "text": "We usually split the household chores every Sunday morning.",
+          "zh": "我們通常每個週日早上會平分家務。",
+          "audio": "sail-listening/audio/G2-L17/r05_b.mp3",
+          "trap": "同字陷阱：把 household name 誤聯想到 household chores。"
+        },
+        {
+          "key": "C",
+          "text": "No, the wood shop doesn't sell paintbrushes anymore.",
+          "zh": "沒有，那家木工行已經不再賣油漆刷了。",
+          "audio": "sail-listening/audio/G2-L17/r05_c.mp3",
+          "trap": "文意離題：無關遊戲走紅的原因。"
+        },
+        {
+          "key": "D",
+          "text": "Live demos at toy fairs were so persuasive that sales quickly took off.",
+          "zh": "玩具展上的現場示範太有說服力了，銷量很快就一飛沖天。",
+          "audio": "sail-listening/audio/G2-L17/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How did it become a household name ↔ Live demos were persuasive, sales took off",
+      "explanation": "問句詢問樸素木頭遊戲走紅的原因，(D) 指出現場示範極具說服力帶動銷量起飛，正確回應 How 問句。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Hold on—did the top three layers just wobble a little bit?",
+      "stemZh": "等一下——最上面那三層剛剛是不是稍微晃了一下？",
+      "stemAudio": "sail-listening/audio/G2-L17/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They sure did! Don't bump the table leg while you move.",
+          "zh": "真的晃了！你移動的時候千萬別撞到桌腳。",
+          "audio": "sail-listening/audio/G2-L17/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I wear three layers whenever it gets chilly outside.",
+          "zh": "對啊，外面變冷的時候我都會穿三層衣服。",
+          "audio": "sail-listening/audio/G2-L17/r06_b.mp3",
+          "trap": "一詞多義陷阱：把積木的 layer 誤解為穿衣服的層數。"
+        },
+        {
+          "key": "C",
+          "text": "No thanks, I already held the elevator door for everyone.",
+          "zh": "不用謝，我已經幫大家按住電梯門了。",
+          "audio": "sail-listening/audio/G2-L17/r06_c.mp3",
+          "trap": "同字陷阱：把 Hold on（等一下）誤解為按住門。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can bubble-wrap the glasses before we pack them.",
+          "zh": "好啊，裝箱前我可以先把玻璃杯用氣泡紙包起來。",
+          "audio": "sail-listening/audio/G2-L17/r06_d.mp3",
+          "trap": "近音陷阱：把 wobble（搖晃）誤聽為 bubble。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "did the top layers wobble ↔ They sure did! Don't bump the table leg",
+      "explanation": "對方驚呼頂層似乎晃動了，(A) 立刻附和並提醒別撞到桌腳，情境銜接最自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Would you like to join our tabletop game club's weekend gathering?",
+      "stemZh": "你想來參加我們桌遊社的週末聚會嗎？",
+      "stemAudio": "sail-listening/audio/G2-L17/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I gathered all the fallen leaves in the backyard already.",
+          "zh": "我已經把後院所有落葉都掃成一堆了。",
+          "audio": "sail-listening/audio/G2-L17/r07_a.mp3",
+          "trap": "同字根陷阱：把 gathering（聚會）誤當成收集落葉。"
+        },
+        {
+          "key": "B",
+          "text": "Count me in—I've been eager to try out your new strategy games.",
+          "zh": "算我一份——我一直很想試玩你們的新策略遊戲。",
+          "audio": "sail-listening/audio/G2-L17/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sorry, the club sandwich doesn't come with french fries.",
+          "zh": "抱歉，這份總匯三明治沒有附薯條。",
+          "audio": "sail-listening/audio/G2-L17/r07_c.mp3",
+          "trap": "同字陷阱：把 club（社團）誤聯想到總匯三明治。"
+        },
+        {
+          "key": "D",
+          "text": "No, I left my laptop charger in the physics lab.",
+          "zh": "沒有，我把筆電充電器忘在物理實驗室了。",
+          "audio": "sail-listening/audio/G2-L17/r07_d.mp3",
+          "trap": "近音陷阱：把 tabletop 誤聽為 laptop。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "join our weekend gathering ↔ Count me in—eager to try new strategy games",
+      "explanation": "問句是邀請參加桌遊社週末聚會，(B) 用 Count me in 爽快答應並表達期待，最符合口語應對。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why are you tapping every single row instead of just grabbing one piece?",
+      "stemZh": "你幹嘛每一層都要輕敲，不直接抓一塊抽出來就好？",
+      "stemAudio": "sail-listening/audio/G2-L17/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the kitchen tap has been leaking since Tuesday.",
+          "zh": "因為廚房水龍頭從星期二就一直在漏水。",
+          "audio": "sail-listening/audio/G2-L17/r08_a.mp3",
+          "trap": "一詞多義陷阱：把動詞 tap（輕敲）誤解為名詞水龍頭。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I grabbed a quick sandwich before physics class.",
+          "zh": "對啊，我在物理課前匆忙抓了一個三明治吃。",
+          "audio": "sail-listening/audio/G2-L17/r08_b.mp3",
+          "trap": "同字陷阱：抓到 grab 就離題聊吃東西。"
+        },
+        {
+          "key": "C",
+          "text": "I'm checking for uneven pressure so I can spot the loosest block.",
+          "zh": "我在測試哪裡受力不均，這樣才能找出最鬆的那一塊。",
+          "audio": "sail-listening/audio/G2-L17/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't tape any posters onto the hallway wall.",
+          "zh": "沒有，我沒有把任何海報貼在走廊牆上。",
+          "audio": "sail-listening/audio/G2-L17/r08_d.mp3",
+          "trap": "近音陷阱：把 tapping 誤聽為 taping（黏貼）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why are you tapping every row ↔ checking for uneven pressure to spot the loosest block",
+      "explanation": "對方詢問為何逐層輕敲，(C) 解釋是要測試受力不均並找出最鬆動的積木，精準回答原因。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Is this game accessible enough for my eight-year-old cousin to play with us?",
+      "stemZh": "這款遊戲夠好上手嗎？我八歲的表弟可以跟我們一起玩嗎？",
+      "stemAudio": "sail-listening/audio/G2-L17/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Absolutely—the rules are as simple as it gets, so he'll pick it up right away.",
+          "zh": "當然可以——規則再簡單不過了，他馬上就能學會。",
+          "audio": "sail-listening/audio/G2-L17/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the library basement is only accessible to staff members.",
+          "zh": "不行，圖書館地下室只開放給工作人員進入。",
+          "audio": "sail-listening/audio/G2-L17/r09_b.mp3",
+          "trap": "語境錯置：把 accessible 誤用在門禁權限而非遊戲難度。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, my cousin just turned eighteen last Saturday.",
+          "zh": "對啊，我表哥上週六剛滿十八歲。",
+          "audio": "sail-listening/audio/G2-L17/r09_c.mp3",
+          "trap": "近音數字陷阱：把 eight 誤聽或錯接為 eighteen。"
+        },
+        {
+          "key": "D",
+          "text": "I think the toy store carries plenty of phone accessories.",
+          "zh": "我覺得那家玩具店賣很多手機配件。",
+          "audio": "sail-listening/audio/G2-L17/r09_d.mp3",
+          "trap": "近音陷阱：把 accessible 誤聽為 accessories（配件）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "accessible enough for eight-year-old ↔ rules are as simple as it gets, pick it up right away",
+      "explanation": "問句關心八歲孩童能否輕鬆上手，(A) 肯定規則極簡、馬上就能學會，最切合題意。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "How come the wooden blocks don't all slide with the exact same smoothness?",
+      "stemZh": "怎麼這些木頭積木滑出來的順暢度都不太一樣？",
+      "stemAudio": "sail-listening/audio/G2-L17/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The playground slide gets really hot in July.",
+          "zh": "操場的溜滑梯在七月會變得很燙。",
+          "audio": "sail-listening/audio/G2-L17/r10_a.mp3",
+          "trap": "一詞多義陷阱：把動詞 slide（滑動）誤解為溜滑梯。"
+        },
+        {
+          "key": "B",
+          "text": "No, I prefer drinking a mango smoothie after gym class.",
+          "zh": "不了，我體育課後比較喜歡喝芒果冰沙。",
+          "audio": "sail-listening/audio/G2-L17/r10_b.mp3",
+          "trap": "近音陷阱：把 smoothness 誤聽為 smoothie（冰沙）。"
+        },
+        {
+          "key": "C",
+          "text": "Because the carpenter painted every block a different color.",
+          "zh": "因為木匠把每一塊積木都漆成了不同的顏色。",
+          "audio": "sail-listening/audio/G2-L17/r10_c.mp3",
+          "trap": "內容不符：疊疊樂積木是樸素原木，且顏色非摩擦力主因。"
+        },
+        {
+          "key": "D",
+          "text": "Tiny variations in wood weight and thickness create different amounts of friction.",
+          "zh": "木頭重量與厚度的細微差異會產生不同大小的摩擦力。",
+          "audio": "sail-listening/audio/G2-L17/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "don't slide with the same smoothness ↔ Tiny variations create different friction",
+      "explanation": "問句詢問為何各積木滑動順暢度不同，(D) 點出重量與厚度的細微差異會造成不同摩擦力，科學又自然。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "You look a little uneasy—is it your turn coming around next?",
+      "stemZh": "你看起來有點心神不寧——下一個是不是快輪到你了？",
+      "stemAudio": "sail-listening/audio/G2-L17/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Actually, the math homework was much easier than I expected.",
+          "zh": "其實這次數學作業比我預期簡單多了。",
+          "audio": "sail-listening/audio/G2-L17/r11_a.mp3",
+          "trap": "近音陷阱：把 uneasy（不安的）誤聽為 easy（簡單的）。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I turned around at the traffic light because I missed the exit.",
+          "zh": "對，我錯過交流道所以在紅綠燈那裡掉頭了。",
+          "audio": "sail-listening/audio/G2-L17/r11_b.mp3",
+          "trap": "片語混淆：把 come around（輪到）誤聽為 turn around（掉頭）。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, and the tower is already leaning noticeably to the right.",
+          "zh": "是啊，而且這座木塔已經明顯向右傾斜了。",
+          "audio": "sail-listening/audio/G2-L17/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No thanks, I already had a look around the new gym.",
+          "zh": "不用了，我已經去新體育館四周逛過一圈了。",
+          "audio": "sail-listening/audio/G2-L17/r11_d.mp3",
+          "trap": "片語混淆：抓到 around 就離題聊參觀體育館。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "look uneasy—your turn coming around ↔ Yeah, tower is already leaning noticeably",
+      "explanation": "對方看出你很不安並問是不是快輪到你，(C) 承認並補充木塔已經明顯右傾，完全呼應緊張情境。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Did our physics club make any progress on the wooden bridge experiment?",
+      "stemZh": "我們物理社的木橋實驗有取得什麼進展嗎？",
+      "stemAudio": "sail-listening/audio/G2-L17/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the concert program starts promptly at seven.",
+          "zh": "有啊，音樂會節目七點整準時開始。",
+          "audio": "sail-listening/audio/G2-L17/r12_a.mp3",
+          "trap": "近音陷阱：把 progress（進展）誤聽為 program（節目）。"
+        },
+        {
+          "key": "B",
+          "text": "We did—testing how load spreads across narrow supports really clarified things.",
+          "zh": "有喔——測試負重怎麼分散在窄支撐點上真的讓概念清楚多了。",
+          "audio": "sail-listening/audio/G2-L17/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the bridge downtown is closed for road repairs this week.",
+          "zh": "沒有，市區那座橋這週因為修路封閉了。",
+          "audio": "sail-listening/audio/G2-L17/r12_c.mp3",
+          "trap": "語境錯置：把物理實驗模型橋誤解為市區道路橋梁。"
+        },
+        {
+          "key": "D",
+          "text": "I'm sure the weather will improve by Friday afternoon.",
+          "zh": "我相信星期五下午前天氣就會好轉。",
+          "audio": "sail-listening/audio/G2-L17/r12_d.mp3",
+          "trap": "文意離題：答非所問，未回應實驗進度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "make any progress on the experiment ↔ We did—testing how load spreads clarified things",
+      "explanation": "問句詢問物理社實驗進度，(B) 肯定回答並具體說明測試負重分散的收穫，最貼切。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Wait—didn't this classic block game get inducted into a museum hall of fame?",
+      "stemZh": "等等——這款經典積木遊戲是不是曾經正式入選某個博物館的名人堂？",
+      "stemAudio": "sail-listening/audio/G2-L17/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the orchestra conductor bowed to the audience twice.",
+          "zh": "對，管弦樂團指揮向觀眾鞠躬了兩次。",
+          "audio": "sail-listening/audio/G2-L17/r13_a.mp3",
+          "trap": "近音陷阱：把 induct（入選）誤聽為 conduct / conductor（指揮）。"
+        },
+        {
+          "key": "B",
+          "text": "No, I'm not familiar with that famous actor's latest movie.",
+          "zh": "不，我對那位知名演員的新電影不太熟。",
+          "audio": "sail-listening/audio/G2-L17/r13_b.mp3",
+          "trap": "同字根陷阱：把 hall of fame 誤聯想到電影明星。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, we can walk down the main hall toward the cafeteria.",
+          "zh": "好啊，我們可以沿著大廳走廊往餐廳走。",
+          "audio": "sail-listening/audio/G2-L17/r13_c.mp3",
+          "trap": "同字陷阱：把 hall of fame 誤解為走廊大廳。"
+        },
+        {
+          "key": "D",
+          "text": "That's right—judges honored it for being such an influential tabletop classic.",
+          "zh": "沒錯——評審肯定它是極具影響力的經典桌遊。",
+          "audio": "sail-listening/audio/G2-L17/r13_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "get inducted into a hall of fame ↔ That's right—judges honored it as influential classic",
+      "explanation": "問句確認這款遊戲是否入選名人堂，(D) 給予肯定並補充獲選原因，對答流暢自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Should we seek advice from Mr. Lin before building our model tower?",
+      "stemZh": "我們在動手做模型塔之前，要不要先向林老師請教一下建議？",
+      "stemAudio": "sail-listening/audio/G2-L17/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good call—he can show us how to keep the center of gravity stable.",
+          "zh": "好主意——他可以教我們怎麼讓重心保持穩定。",
+          "audio": "sail-listening/audio/G2-L17/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I think Mr. Lin called in sick with a mild fever today.",
+          "zh": "不，我覺得林老師今天因為輕微發燒請病假了。",
+          "audio": "sail-listening/audio/G2-L17/r14_b.mp3",
+          "trap": "近音陷阱：把 seek（尋求）誤聽為 sick（生病）。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, this electronic device needs to be charged overnight.",
+          "zh": "對，這個電子裝置需要整晚充電。",
+          "audio": "sail-listening/audio/G2-L17/r14_c.mp3",
+          "trap": "近音陷阱：把 advice（建議）誤聽為 device（裝置）。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll lock the classroom door before we leave.",
+          "zh": "沒問題，我們離開前我會把教室門鎖好。",
+          "audio": "sail-listening/audio/G2-L17/r14_d.mp3",
+          "trap": "文意離題：與請教老師建議無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "seek advice before building our model tower ↔ Good call—show us how to keep gravity stable",
+      "explanation": "對方提議動工前先請教林老師，(A) 贊同並說明老師能指導重心穩定技巧，最符合情境。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What finally brought that twenty-minute standoff to an end?",
+      "stemZh": "最後到底是什麼讓那場長達二十分鐘的僵持畫下句點？",
+      "stemAudio": "sail-listening/audio/G2-L17/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please stand off to the side so the photographer can get a clear shot.",
+          "zh": "請站到旁邊一點，讓攝影師拍得清楚。",
+          "audio": "sail-listening/audio/G2-L17/r15_a.mp3",
+          "trap": "拆字陷阱：把 standoff（僵持）誤解為 stand off to the side。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the movie ended right before nine o'clock.",
+          "zh": "對啊，電影剛好在九點前結束。",
+          "audio": "sail-listening/audio/G2-L17/r15_b.mp3",
+          "trap": "答非所問：問句是 What（什麼原因），不是問幾點結束。"
+        },
+        {
+          "key": "C",
+          "text": "Kevin placed his block slightly off-center, and gravity kicked in right away.",
+          "zh": "Kevin 把積木放得稍微偏離中心，重力馬上就發威了。",
+          "audio": "sail-listening/audio/G2-L17/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished reading the final chapter yet.",
+          "zh": "還沒，我還沒看完最後一章。",
+          "audio": "sail-listening/audio/G2-L17/r15_d.mp3",
+          "trap": "同字陷阱：把 come to an end 離題聯想到書的結局。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What brought the standoff to an end ↔ placed block off-center, gravity kicked in",
+      "explanation": "問句詢問僵持局面如何結束，(C) 描述最後失誤放偏重心導致倒塌，精準回答 What 問句。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why did the toy shop owner put a giant wooden tower right by the front window?",
+      "stemZh": "玩具店老闆幹嘛在店門口櫥窗旁擺一座巨大的木頭高塔？",
+      "stemAudio": "sail-listening/audio/G2-L17/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because he just cleaned the window glass with newspaper.",
+          "zh": "因為他剛用報紙把櫥窗玻璃擦乾淨。",
+          "audio": "sail-listening/audio/G2-L17/r16_a.mp3",
+          "trap": "文意離題：未解釋擺放木塔的目的。"
+        },
+        {
+          "key": "B",
+          "text": "It catches shoppers' eyes and shows how tense the game gets.",
+          "zh": "這樣很吸引顧客目光，也能展示這款遊戲有多緊張刺激。",
+          "audio": "sail-listening/audio/G2-L17/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the former owner sold the bakery two years ago.",
+          "zh": "不是，前老闆兩年前就把麵包店賣掉了。",
+          "audio": "sail-listening/audio/G2-L17/r16_c.mp3",
+          "trap": "同字陷阱：把玩具店 owner 錯接到麵包店前老闆。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I bought a wooden photo frame for my sister's birthday.",
+          "zh": "對啊，我幫妹妹生日買了一個木製相框。",
+          "audio": "sail-listening/audio/G2-L17/r16_d.mp3",
+          "trap": "文意離題：抓到 wooden 就聊不相干的相框。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why put a giant tower by the window ↔ catches shoppers' eyes, shows how tense it gets",
+      "explanation": "問句詢問店主在櫥窗展示巨型木塔的原因，(B) 說明能吸引目光並展現遊戲張力，最合理。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "I'm too nervous to touch this piece—my fingers won't stop shaking!",
+      "stemZh": "我緊張到不敢碰這塊積木——我的手指一直抖個不停！",
+      "stemAudio": "sail-listening/audio/G2-L17/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Take a slow breath first; there's no timer, so you don't need to rush.",
+          "zh": "先慢慢深呼吸吧；又沒有計時器，你不用急著抽。",
+          "audio": "sail-listening/audio/G2-L17/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I'd love a chocolate milkshake after lunch.",
+          "zh": "好啊，午餐後我想喝一杯巧克力奶昔。",
+          "audio": "sail-listening/audio/G2-L17/r17_b.mp3",
+          "trap": "同字根陷阱：把 shaking（發抖）誤聯想到 milkshake。"
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't touch the thermostat in the living room.",
+          "zh": "沒有，我沒有去碰客廳的溫控開關。",
+          "audio": "sail-listening/audio/G2-L17/r17_c.mp3",
+          "trap": "同字陷阱：抓到 touch 就離題否認。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my notes for the nervous system quiz.",
+          "zh": "當然，你可以借我的神經系統小考筆記。",
+          "audio": "sail-listening/audio/G2-L17/r17_d.mp3",
+          "trap": "同字陷阱：把緊張的 nervous 誤聯想到神經系統。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "too nervous—fingers won't stop shaking ↔ Take a slow breath; no timer, don't rush",
+      "explanation": "對方緊張到手抖不敢出手，(A) 安撫他先深呼吸且提醒沒有限時不必急，最溫暖自然。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Where did the architect say she drew inspiration for that staggered apartment building?",
+      "stemZh": "那位建築師說她那棟錯落堆疊的公寓大樓是從哪裡獲得靈感的？",
+      "stemAudio": "sail-listening/audio/G2-L17/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She drew a quick map on the back of a receipt.",
+          "zh": "她在收據背面隨手畫了一張簡圖。",
+          "audio": "sail-listening/audio/G2-L17/r18_a.mp3",
+          "trap": "一詞多義陷阱：把 draw inspiration（獲得靈感）誤解為畫地圖。"
+        },
+        {
+          "key": "B",
+          "text": "No, the apartment rent went up slightly this semester.",
+          "zh": "沒有，這學期公寓房租稍微漲了一點。",
+          "audio": "sail-listening/audio/G2-L17/r18_b.mp3",
+          "trap": "同字陷阱：抓到 apartment 就離題聊房租。"
+        },
+        {
+          "key": "C",
+          "text": "Believe it or not, she studied how stacked wooden blocks balance under pressure.",
+          "zh": "信不信由你，她研究了堆疊的木塊在壓力下如何維持平衡。",
+          "audio": "sail-listening/audio/G2-L17/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, her graduation speech was truly inspiring to all of us.",
+          "zh": "對啊，她的畢業演說真的鼓舞了我們所有人。",
+          "audio": "sail-listening/audio/G2-L17/r18_d.mp3",
+          "trap": "同字根陷阱：把 inspiration 離題接到畢業演說。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Where did she draw inspiration ↔ studied how stacked wooden blocks balance",
+      "explanation": "問句詢問建築靈感來源，(C) 說明她從堆疊木塊的平衡原理中取材，完美呼應單元主題。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Isn't it unfair if someone blows on the tower during my turn?",
+      "stemZh": "如果輪到我的時候有人對著木塔吹氣，那樣不是很不公平嗎？",
+      "stemAudio": "sail-listening/audio/G2-L17/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the county fair opens next Friday with fireworks.",
+          "zh": "對啊，郡博覽會下週五開幕還會放煙火。",
+          "audio": "sail-listening/audio/G2-L17/r19_a.mp3",
+          "trap": "近音陷阱：把 unfair（不公平的）誤聽為 fair（博覽會）。"
+        },
+        {
+          "key": "B",
+          "text": "No, the wind usually blows from the east in winter.",
+          "zh": "不會，冬天風通常都是從東邊吹過來的。",
+          "audio": "sail-listening/audio/G2-L17/r19_b.mp3",
+          "trap": "同字陷阱：抓到 blow 就離題聊季節風向。"
+        },
+        {
+          "key": "C",
+          "text": "I think the train fare increased by ten dollars this year.",
+          "zh": "我覺得今年火車票價漲了十塊錢。",
+          "audio": "sail-listening/audio/G2-L17/r19_c.mp3",
+          "trap": "同音陷阱：把 fair / unfair 誤聽為 fare（票價）。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely—the rules forbid anyone from distracting the active player.",
+          "zh": "當然不公平——規則禁止任何人干擾正在行動的玩家。",
+          "audio": "sail-listening/audio/G2-L17/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Isn't it unfair if someone blows on the tower ↔ Definitely—rules forbid distracting player",
+      "explanation": "對方抱怨輪到自己時被人吹氣干擾很不公平，(D) 表達贊同並指出規則禁止干擾，回應最精準。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "As far as strategy goes, is it smarter to leave a loose block or a tight one for the next player?",
+      "stemZh": "就策略而言，留一塊鬆動的積木還是緊繃的積木給下一位玩家比較聰明？",
+      "stemAudio": "sail-listening/audio/G2-L17/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I lost my locker key somewhere near the gym.",
+          "zh": "對啊，我在體育館附近把置物櫃鑰匙弄丟了。",
+          "audio": "sail-listening/audio/G2-L17/r20_a.mp3",
+          "trap": "近音陷阱：把 loose（鬆動的）誤聽為 lose / lost（遺失）。"
+        },
+        {
+          "key": "B",
+          "text": "Tight ones for sure—the fewer easy options they have, the better your chances.",
+          "zh": "當然是留緊的——他們容易抽的選擇越少，你的勝算就越大。",
+          "audio": "sail-listening/audio/G2-L17/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, these running shoes feel a little too tight around the toes.",
+          "zh": "不，這雙跑鞋腳趾那邊穿起來有點太緊了。",
+          "audio": "sail-listening/audio/G2-L17/r20_c.mp3",
+          "trap": "語境錯置：把積木緊繃（tight）誤用到鞋子太緊。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can leave the spare charger on your desk tonight.",
+          "zh": "沒問題，我今晚可以把備用充電器留在你桌上。",
+          "audio": "sail-listening/audio/G2-L17/r20_d.mp3",
+          "trap": "同字陷阱：抓到 leave 就離題聊留充電器。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "smarter to leave a loose or tight block ↔ Tight ones—fewer easy options, better chances",
+      "explanation": "問句是二選一的策略請教，(B) 明確選擇留緊的並說明「減少對手輕鬆選項就能提高勝算」，最切題。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Tiny imperfections in plain wooden blocks make the game playable.",
+      "zh": "樸素木頭積木上的微小瑕疵讓這款遊戲得以進行。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd01.mp3",
+      "hint": "注意句首的複數名詞、形容木塊的形容詞，以及句尾的形容詞。",
+      "phraseNote": "plain wooden blocks（樸素的木塊）",
+      "tip": "imperfections 的複數 -s 與 in 連音流暢，留意 playable 的重音在第一音節。"
+    },
+    {
+      "id": "fd02",
+      "text": "Weight rarely spreads evenly across every layer of the tower.",
+      "zh": "重量很少會均勻分佈在木塔的每一層。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd02.mp3",
+      "hint": "留意否定意味的頻率副詞、第三人稱單數動詞與介系詞片語。",
+      "phraseNote": "spread evenly across（均勻分佈在……）",
+      "tip": "spreads evenly 連讀時 -s 音與母音 e 相連，聽起來像 spread-zevenly。"
+    },
+    {
+      "id": "fd03",
+      "text": "Cautious players gently press each side before pulling a piece.",
+      "zh": "謹慎的玩家在抽出一塊積木前會先輕輕按壓每一側。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd03.mp3",
+      "hint": "注意句首修飾玩家的形容詞、副詞修飾動詞，以及 before 後的動名詞。",
+      "phraseNote": "press gently（輕輕按壓）",
+      "tip": "留意 cautious 與 players 複數尾音，以及 pulling 的 -ing 鼻音。"
+    },
+    {
+      "id": "fd04",
+      "text": "A tense silence swept across the gathering when it wobbled.",
+      "zh": "當木塔搖晃時，一股緊繃的沉默席捲了整場聚會。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd04.mp3",
+      "hint": "注意過去式動詞片語 swept across 與句尾的不規則或規則過去式。",
+      "phraseNote": "sweep across（席捲）；tense silence（緊繃的沉默）",
+      "tip": "swept across 連音緊密，wobbled 結尾的 -ed 讀作濁音 /d/。"
+    },
+    {
+      "id": "fd05",
+      "text": "The wooden tabletop game made its debut at a fair.",
+      "zh": "這款木製桌遊在一場展會上首度亮相。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd05.mp3",
+      "hint": "留意修飾遊戲的兩個形容詞與「首次亮相」的固定片語。",
+      "phraseNote": "make one's debut（首次亮相）",
+      "tip": "debut 結尾的 t 不發音，讀作 /deɪˈbjuː/，別聽成 debate。"
+    },
+    {
+      "id": "fd06",
+      "text": "Persuasive live demos helped sales take off within one year.",
+      "zh": "有說服力的現場示範讓銷量在一年內迅速起飛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd06.mp3",
+      "hint": "注意句首形容詞、複數名詞 demos，以及「迅速起飛」的動詞片語。",
+      "phraseNote": "take off（迅速走紅、起飛）",
+      "tip": "helped 結尾的 -ed 讀作清音 /t/，與後方 sales 快速銜接。"
+    },
+    {
+      "id": "fd07",
+      "text": "Simple rules helped the classic stack become a household name.",
+      "zh": "簡單的規則讓這座經典積木塔成為家喻戶曉的品牌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd07.mp3",
+      "hint": "留意句尾「家喻戶曉的名字」固定搭配與幫助某事達成的句型。",
+      "phraseNote": "a household name（家喻戶曉的名字）",
+      "tip": "classic stack 兩個 c/k 與 st 音相接，聽寫時別漏掉 stack 的字尾 k。"
+    },
+    {
+      "id": "fd08",
+      "text": "Museums inducted the influential game into their permanent toy collection.",
+      "zh": "博物館將這款具影響力的遊戲正式納入永久玩具館藏。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd08.mp3",
+      "hint": "注意動詞過去式 inducted 與介系詞 into 的搭配。",
+      "phraseNote": "induct ... into（使正式入選……）",
+      "tip": "inducted 的 -ed 多唸一個 /ɪd/ 音節，influential 重音落在第三音節。"
+    },
+    {
+      "id": "fd09",
+      "text": "Once gravity kicks in, the whole structure can fall apart.",
+      "zh": "一旦重力開始發威，整座結構就可能瞬間崩塌。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd09.mp3",
+      "hint": "注意兩個高頻動詞片語：開始發揮作用與崩塌解體。",
+      "phraseNote": "kick in（開始發威）；fall apart（崩塌解體）",
+      "tip": "kicks in 連音聽起來像 kick-sin，fall apart 則連讀成 fal-lapart。"
+    },
+    {
+      "id": "fd10",
+      "text": "One careless nudge made the uneven tower tumble very quickly.",
+      "zh": "一次粗心的輕推就讓這座不穩的高塔迅速倒塌。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd10.mp3",
+      "hint": "留意使役動詞 made 後面接原形動詞 tumble。",
+      "phraseNote": "uneven tower（不平整／不穩的高塔）",
+      "tip": "留意 uneven 的否定字首 un- 與 tumble 的字尾 /bəl/。"
+    },
+    {
+      "id": "fd11",
+      "text": "Never pull a block at random during the final stage.",
+      "zh": "在最後階段千萬不要隨機抽出一塊積木。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd11.mp3",
+      "hint": "注意祈使句開頭的否定副詞與「隨機地」介系詞片語。",
+      "phraseNote": "at random（隨機地）；the final stage（最後階段）",
+      "tip": "at random 的 t 常弱化為閃音或停頓，stage 結尾為 /dʒ/ 音。"
+    },
+    {
+      "id": "fd12",
+      "text": "A barely noticeable lean signals that pressure is shifting outward.",
+      "zh": "幾乎難以察覺的傾斜正預示著壓力正在向外轉移。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd12.mp3",
+      "hint": "留意副詞修飾形容詞 barely noticeable 與現在進行式動詞。",
+      "phraseNote": "barely noticeable（幾乎難以察覺）",
+      "tip": "signals 結尾的 -s 與 that 銜接，shifting 的 -ing 要完整拼出。"
+    },
+    {
+      "id": "fd13",
+      "text": "Only two narrow pieces remained to support the upper rows.",
+      "zh": "只剩下兩塊窄小的積木仍在支撐上面的幾層。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd13.mp3",
+      "hint": "注意過去式動詞 remained 與不定詞 to support 的用法。",
+      "phraseNote": "support the upper rows（支撐上層）",
+      "tip": "remained 結尾的 -d 與 to 連讀時會略為弱化，需靠時態語意判斷。"
+    },
+    {
+      "id": "fd14",
+      "text": "Architects sometimes draw inspiration from toys when they construct bridges.",
+      "zh": "建築師建造橋梁時，有時會從玩具中獲得靈感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd14.mp3",
+      "hint": "注意「從……獲得靈感」的片語與動詞 construct。",
+      "phraseNote": "draw inspiration from（從……獲得靈感）",
+      "tip": "architects 與 bridges 都是複數名詞，聽寫時別漏掉字尾 -s。"
+    },
+    {
+      "id": "fd15",
+      "text": "The long standoff finally came to an end with laughter.",
+      "zh": "這場漫長的僵持最後在一片笑聲中畫下句點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd15.mp3",
+      "hint": "留意「畫下句點」的過去式片語與句尾名詞 laughter。",
+      "phraseNote": "come to an end（結束、告終）",
+      "tip": "came to an end 連讀快速，laughter 的 gh 發 /f/ 音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Her nervous hands grew steadier once she stopped feeling uneasy.",
+      "zh": "一旦她不再感到不安，她緊張的雙手就變得更穩了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd16.mp3",
+      "hint": "注意比較級形容詞 steadier 與 stopped 後接動名詞。",
+      "phraseNote": "feel uneasy（感到不安）",
+      "tip": "grew 是 grow 的過去式，stopped 的 -ed 讀作清音 /t/。"
+    },
+    {
+      "id": "fd17",
+      "text": "The catchy name derives from a verb meaning to build.",
+      "zh": "這個朗朗上口的名稱源自一個意為建造的動詞。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd17.mp3",
+      "hint": "注意第三人稱單數動詞片語 derives from 與分詞片語。",
+      "phraseNote": "derive from（源自於……）",
+      "tip": "derives from 連讀時 v 與 s 的濁音會與 f 快速銜接。"
+    },
+    {
+      "id": "fd18",
+      "text": "Smart beginners seek advice before attempting a very risky move.",
+      "zh": "聰明的新手在嘗試極具風險的一步前會先請教建議。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd18.mp3",
+      "hint": "留意動詞片語 seek advice 與 before 後接動名詞。",
+      "phraseNote": "seek advice（尋求建議）",
+      "tip": "seek 是長母音 /iː/，別聽成 sick；attempting 重音在第二音節。"
+    },
+    {
+      "id": "fd19",
+      "text": "By the time my turn came around, everyone looked anxious.",
+      "zh": "等輪到我的回合時，每個人看起來都很焦慮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L17/fd19.mp3",
+      "hint": "注意時間連接詞片語 By the time 與動詞片語 came around。",
+      "phraseNote": "come around（輪到、再次到來）",
+      "tip": "came around 連讀為 ca-maround，looked 結尾的 -ed 讀清音 /t/。"
+    },
+    {
+      "id": "fd20",
+      "text": "Balancing calculated risk in a stack mirrors real personal choices.",
+      "zh": "在積木堆中權衡經過計算的風險，正映照了真實的個人抉擇。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L17/fd20.mp3",
+      "hint": "注意動名詞主詞配第三人稱單數動詞 mirrors。",
+      "phraseNote": "calculated risk（經過評估的風險）",
+      "tip": "calculated 的 -ed 讀 /ɪd/，mirrors 與 choices 都別漏掉字尾 -s。"
+    }
+  ]
+}

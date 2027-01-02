@@ -1,0 +1,3095 @@
+{
+  "id": "G2-L16",
+  "num": 16,
+  "label": "第 16 回：海盜真的獨眼嗎？眼罩背後的暗視覺科學假說",
+  "enTitle": "Why Did Pirates Wear Eye Patches? History Meets Vision Science",
+  "relatedReading": "對應高二閱讀第 16 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "stereotypical",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "刻板印象的；千篇一律的",
+      "colloc": "a stereotypical pirate（刻板印象中的海盜）",
+      "ex": "Movies often show a stereotypical pirate holding a sword and treasure map.",
+      "exZh": "電影常呈現拿著劍與藏寶圖的刻板海盜形象。",
+      "audioW": "sail-listening/audio/G2-L16/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "thief",
+      "type": "word",
+      "pos": "n.",
+      "zh": "小偷；竊賊",
+      "colloc": "a clever sea thief（狡猾的海上竊賊）",
+      "ex": "The museum guard caught the thief trying to steal an antique compass.",
+      "exZh": "博物館警衛逮到了企圖偷走古董羅盤的竊賊。",
+      "audioW": "sail-listening/audio/G2-L16/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "tale",
+      "type": "word",
+      "pos": "n.",
+      "zh": "故事；傳說",
+      "colloc": "an adventure tale（冒險傳說）",
+      "ex": "Old sailors loved telling dramatic tales about sunken ships and storms.",
+      "exZh": "老水手很喜歡講述關於沉船與暴風雨的戲劇性傳說。",
+      "audioW": "sail-listening/audio/G2-L16/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "peg",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "木釘；木製義肢；固定",
+      "colloc": "a wooden peg leg（木製義肢）",
+      "ex": "The captain tapped his wooden peg against the floor to quiet the crew.",
+      "exZh": "船長用木製義肢敲了敲地板，好讓船員安靜下來。",
+      "audioW": "sail-listening/audio/G2-L16/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "identifiable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可辨識的；一眼可認出的",
+      "colloc": "an easily identifiable feature（容易辨識的特徵）",
+      "ex": "The black eye patch became the most identifiable detail of his costume.",
+      "exZh": "那塊黑色眼罩成了他裝扮中最容易辨識的細節。",
+      "audioW": "sail-listening/audio/G2-L16/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "patch",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "眼罩；補丁；修補",
+      "colloc": "wear a dark patch（戴著深色眼罩）",
+      "ex": "My little brother wore a soft patch over his injured left eye.",
+      "exZh": "我弟弟在受傷的左眼上戴了一塊柔軟的眼罩。",
+      "audioW": "sail-listening/audio/G2-L16/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "straightforward",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "直接的；簡單明瞭的",
+      "colloc": "a straightforward explanation（簡單明瞭的解釋）",
+      "ex": "The doctor gave a straightforward answer about how the retina reacts.",
+      "exZh": "醫師針對視網膜如何反應給出了簡單明瞭的回答。",
+      "audioW": "sail-listening/audio/G2-L16/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "conceal",
+      "type": "word",
+      "pos": "v.",
+      "zh": "隱藏；遮掩",
+      "colloc": "conceal a scar（遮掩傷疤）",
+      "ex": "People assumed the dark cloth was only meant to conceal a missing eye.",
+      "exZh": "人們以為那塊深色布料只是用來遮掩失去的眼睛。",
+      "audioW": "sail-listening/audio/G2-L16/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "cannon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大砲；火砲",
+      "colloc": "heavy iron cannons（沉重的鐵製大砲）",
+      "ex": "Smoke from the deck cannons made it hard for sailors to see clearly.",
+      "exZh": "甲板大砲冒出的濃煙讓水手很難看清楚周圍。",
+      "audioW": "sail-listening/audio/G2-L16/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "historian",
+      "type": "word",
+      "pos": "n.",
+      "zh": "歷史學家",
+      "colloc": "a naval historian（海事歷史學家）",
+      "ex": "The naval historian spent five years examining seventeenth-century ship logs.",
+      "exZh": "這位海事歷史學家花了五年檢視十七世紀的航海日誌。",
+      "audioW": "sail-listening/audio/G2-L16/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "spot",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "發現；認出；地點",
+      "colloc": "spot a distant ship（發現遠方的船隻）",
+      "ex": "With strong binoculars, the lookout could spot enemy sails miles away.",
+      "exZh": "憑藉高倍望遠鏡，瞭望員能從幾英里外發現敵船的風帆。",
+      "audioW": "sail-listening/audio/G2-L16/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "record",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "紀錄；檔案；記載",
+      "colloc": "historical records（歷史紀錄）",
+      "ex": "No reliable historical record proves that most pirates wore eye patches.",
+      "exZh": "沒有任何可靠的歷史紀錄證明大多數海盜都戴眼罩。",
+      "audioW": "sail-listening/audio/G2-L16/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "confirm",
+      "type": "word",
+      "pos": "v.",
+      "zh": "證實；確認",
+      "colloc": "confirm a theory（證實一項理論）",
+      "ex": "Recent lab tests helped confirm how fast human eyes adjust to darkness.",
+      "exZh": "近期的實驗室測試協助證實了人眼適應黑暗的速度。",
+      "audioW": "sail-listening/audio/G2-L16/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "ordinary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "普通的；平常的",
+      "colloc": "ordinary sailors（普通水手）",
+      "ex": "Ordinary sailors faced the same harsh storms and injuries as pirates did.",
+      "exZh": "普通水手與海盜一樣，都得面對嚴酷的暴風雨和傷痛。",
+      "audioW": "sail-listening/audio/G2-L16/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "sailor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "水手；海員",
+      "colloc": "an experienced sailor（經驗豐富的水手）",
+      "ex": "Every experienced sailor knew how to tie strong knots in the dark.",
+      "exZh": "每位經驗豐富的水手都懂得如何在黑暗中打牢靠的繩結。",
+      "audioW": "sail-listening/audio/G2-L16/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "speculate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "推測；揣測",
+      "colloc": "speculate about the reason（推測原因）",
+      "ex": "Scholars still speculate about why the eye-patch image became so famous.",
+      "exZh": "學者至今仍在推測，為何眼罩形象會變得如此廣為人知。",
+      "audioW": "sail-listening/audio/G2-L16/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "recognizable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "容易認出的；可辨認的",
+      "colloc": "a recognizable silhouette（容易辨認的輪廓）",
+      "ex": "Her voice remained immediately recognizable even over a noisy phone line.",
+      "exZh": "即使在吵雜的電話線路中，她的聲音依然一眼就能辨認出來。",
+      "audioW": "sail-listening/audio/G2-L16/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "loot",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "掠奪；搶劫；戰利品",
+      "colloc": "loot a merchant ship（掠奪商船）",
+      "ex": "Raiders boarded the merchant vessel hoping to loot silk and silver coins.",
+      "exZh": "襲擊者登上商船，企圖掠奪絲綢與銀幣。",
+      "audioW": "sail-listening/audio/G2-L16/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "deck",
+      "type": "word",
+      "pos": "n.",
+      "zh": "甲板",
+      "colloc": "climb onto the upper deck（爬上上層甲板）",
+      "ex": "Bright tropical sunlight reflected fiercely off the wet wooden deck.",
+      "exZh": "刺眼的熱帶陽光在潮濕的木頭甲板上強烈反射。",
+      "audioW": "sail-listening/audio/G2-L16/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "vision",
+      "type": "word",
+      "pos": "n.",
+      "zh": "視力；視覺；視野",
+      "colloc": "sharp night vision（敏銳的夜視力）",
+      "ex": "Dim red lighting inside the cabin protects pilots' night vision.",
+      "exZh": "駕駛艙裡微弱的紅光能保護飛行員的夜視能力。",
+      "audioW": "sail-listening/audio/G2-L16/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "adjust",
+      "type": "word",
+      "pos": "v.",
+      "zh": "適應；調整",
+      "colloc": "adjust to dim light（適應微弱光線）",
+      "ex": "It takes several minutes for your eyes to adjust after entering a theater.",
+      "exZh": "走進電影院後，你的眼睛需要好幾分鐘才能適應黑暗。",
+      "audioW": "sail-listening/audio/G2-L16/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden shift in brightness（亮度的突然轉變）",
+      "ex": "A sudden flash of headlights briefly blinded drivers along the dark road.",
+      "exZh": "突如其來的車頭燈強光讓暗路上的駕駛短暫目眩。",
+      "audioW": "sail-listening/audio/G2-L16/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "exposed",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "暴露的；無遮蔽的",
+      "colloc": "exposed to bright sun（暴露在烈日下）",
+      "ex": "Skin left exposed to noon sunlight can burn within twenty minutes.",
+      "exZh": "暴露在正午陽光下的皮膚可能在二十分鐘內曬傷。",
+      "audioW": "sail-listening/audio/G2-L16/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "daylight",
+      "type": "word",
+      "pos": "n.",
+      "zh": "日光；白晝",
+      "colloc": "harsh midday daylight（刺眼的正午日光）",
+      "ex": "After hours in the dark cave, even cloudy daylight felt overwhelmingly bright.",
+      "exZh": "在漆黑洞穴待了數小時後，連陰天的日光都讓人覺得刺眼無比。",
+      "audioW": "sail-listening/audio/G2-L16/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "pigment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "色素；顏料",
+      "colloc": "light-sensitive pigment（感光色素）",
+      "ex": "Special pigments inside retinal cells break down quickly in bright sunlight.",
+      "exZh": "視網膜細胞裡的特殊色素在強光下會迅速分解。",
+      "audioW": "sail-listening/audio/G2-L16/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "sensitive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "敏感的；靈敏的",
+      "colloc": "highly sensitive to light（對光高度敏感）",
+      "ex": "Rod cells in the human eye are extremely sensitive to dim shadows.",
+      "exZh": "人眼中的視桿細胞對微弱光影極度敏感。",
+      "audioW": "sail-listening/audio/G2-L16/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "faint",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "微弱的；模糊的",
+      "colloc": "faint candlelight（微弱的燭光）",
+      "ex": "Once my eyes adapted, I could read the map by faint moonlight.",
+      "exZh": "等眼睛適應後，我就能藉著微弱月光看懂地圖。",
+      "audioW": "sail-listening/audio/G2-L16/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "switch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "轉換；切換；開關",
+      "colloc": "switch the patch over（把眼罩換到另一眼）",
+      "ex": "By switching the patch to his other eye, he could see instantly downstairs.",
+      "exZh": "只要把眼罩換到另一隻眼，他下到船艙就能立刻看清。",
+      "audioW": "sail-listening/audio/G2-L16/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "adapt",
+      "type": "word",
+      "pos": "v.",
+      "zh": "適應；調整",
+      "colloc": "adapt quickly to darkness（快速適應黑暗）",
+      "ex": "Nocturnal animals have larger pupils that help them adapt to pitch-black forests.",
+      "exZh": "夜行性動物有較大的瞳孔，幫助牠們適應漆黑的森林。",
+      "audioW": "sail-listening/audio/G2-L16/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "detect",
+      "type": "word",
+      "pos": "v.",
+      "zh": "偵測；察覺",
+      "colloc": "detect faint movement（察覺微弱動靜）",
+      "ex": "Fully dark-adapted eyes can detect a single candle flame far away.",
+      "exZh": "完全適應黑暗的眼睛能察覺遠方一根蠟燭的微光。",
+      "audioW": "sail-listening/audio/G2-L16/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "combat",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "戰鬥；搏鬥；對抗",
+      "colloc": "hand-to-hand combat（徒手搏鬥）",
+      "ex": "Clear depth perception is crucial during fast hand-to-hand combat.",
+      "exZh": "在快速的徒手搏鬥中，清晰的深度知覺至關重要。",
+      "audioW": "sail-listening/audio/G2-L16/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "defeat",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "擊敗；打敗；挫敗",
+      "colloc": "defeat a rival crew（擊敗敵對船員）",
+      "ex": "Quick reactions in the dim cargo hold helped the sailors defeat intruders.",
+      "exZh": "在昏暗貨艙裡的迅速反應幫助水手擊敗了入侵者。",
+      "audioW": "sail-listening/audio/G2-L16/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "plausible",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "看似合理的；可信的",
+      "colloc": "a plausible hypothesis（合理的假說）",
+      "ex": "The night-vision theory sounds plausible, even without direct written proof.",
+      "exZh": "即使沒有直接的書面證據，暗視覺理論聽起來依然合情合理。",
+      "audioW": "sail-listening/audio/G2-L16/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "expose",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使暴露；揭露",
+      "colloc": "expose one eye to light（讓一隻眼接觸光線）",
+      "ex": "Checking a bright phone screen at midnight exposes your eyes to glare.",
+      "exZh": "半夜滑明亮的手機螢幕會讓眼睛暴露在強光下。",
+      "audioW": "sail-listening/audio/G2-L16/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "wink",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "眨眼；使眼色",
+      "colloc": "keep one eye shut like a wink（像眨眼般閉上一隻眼）",
+      "ex": "She gave me a playful wink before revealing the secret behind the trick.",
+      "exZh": "她在揭曉魔術背後的祕密前，調皮地向我眨了眨眼。",
+      "audioW": "sail-listening/audio/G2-L16/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "eye patch",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "眼罩",
+      "colloc": "wear an eye patch（戴眼罩）",
+      "ex": "The science teacher used an eye patch to demonstrate dark adaptation.",
+      "exZh": "自然老師用一塊眼罩來示範暗適應現象。",
+      "audioW": "sail-listening/audio/G2-L16/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "in the first place",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "起初；一開始；根本上",
+      "colloc": "why it happened in the first place（起初為何會發生）",
+      "ex": "We need to ask whether pirates wore eye patches in the first place.",
+      "exZh": "我們得先問問，海盜一開始到底有沒有戴眼罩。",
+      "audioW": "sail-listening/audio/G2-L16/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "make sense",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "有道理；說得通",
+      "colloc": "make scientific sense（在科學上說得通）",
+      "ex": "Covering one eye makes sense if you move frequently between bright and dark rooms.",
+      "exZh": "如果你頻繁在明亮與陰暗房間之間移動，遮住一隻眼就說得通。",
+      "audioW": "sail-listening/audio/G2-L16/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "below deck",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在甲板下；在船艙裡",
+      "colloc": "rush below deck（衝進甲板下的船艙）",
+      "ex": "Without electric lamps, the storage area below deck stayed nearly pitch-black.",
+      "exZh": "在沒有電燈的年代，甲板下的儲藏區幾乎漆黑一片。",
+      "audioW": "sail-listening/audio/G2-L16/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "adjust to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "適應；習慣於",
+      "colloc": "adjust to low light（適應低光源）",
+      "ex": "It took nearly twenty minutes for our eyes to adjust to the dark observatory.",
+      "exZh": "我們的眼睛花了將近二十分鐘才適應昏暗的天文台。",
+      "audioW": "sail-listening/audio/G2-L16/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "night vision",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "夜視能力；暗視覺",
+      "colloc": "preserve night vision（保留夜視能力）",
+      "ex": "Stargazers avoid white flashlights because bright beams ruin their night vision.",
+      "exZh": "觀星者會避開白光手電筒，因為強光會破壞他們的夜視能力。",
+      "audioW": "sail-listening/audio/G2-L16/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "at first glance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "乍看之下；第一眼",
+      "colloc": "seem obvious at first glance（乍看之下顯而易見）",
+      "ex": "At first glance, the pirate legend looks like pure Hollywood invention.",
+      "exZh": "乍看之下，這則海盜傳說像是純粹的好萊塢杜撰。",
+      "audioW": "sail-listening/audio/G2-L16/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "close combat",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "近身搏鬥；近戰",
+      "colloc": "fight in close combat（進行近身搏鬥）",
+      "ex": "Losing depth perception from wearing a patch could be risky in close combat.",
+      "exZh": "戴眼罩導致失去立體深度感，在近身搏鬥中可能很危險。",
+      "audioW": "sail-listening/audio/G2-L16/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "be exposed to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "暴露於；接觸到",
+      "colloc": "be exposed to harsh glare（暴露於刺眼強光）",
+      "ex": "When your pupils are exposed to sudden brightness, they shrink immediately.",
+      "exZh": "當瞳孔突然暴露在強光下，它們會立刻縮小。",
+      "audioW": "sail-listening/audio/G2-L16/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "switch over to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "切換到；轉移到",
+      "colloc": "switch over to the dark-adapted eye（切換到已適應黑暗的眼睛）",
+      "ex": "Once downstairs, the sailor could switch over to his covered eye right away.",
+      "exZh": "一下到船艙，水手就能立刻切換使用原本遮住的那隻眼睛。",
+      "audioW": "sail-listening/audio/G2-L16/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "rule out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "排除……的可能性",
+      "colloc": "rule out an explanation（排除某種解釋）",
+      "ex": "Lack of written diaries does not completely rule out the vision theory.",
+      "exZh": "缺乏書面日記並不能完全排除暗視覺理論的可能性。",
+      "audioW": "sail-listening/audio/G2-L16/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "back up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "佐證；支持",
+      "colloc": "back up a claim with evidence（以證據佐證主張）",
+      "ex": "Historians always look for primary documents to back up popular claims.",
+      "exZh": "歷史學家總是尋找第一手文獻來佐證流傳甚廣的說法。",
+      "audioW": "sail-listening/audio/G2-L16/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "hold true",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "成立；適用",
+      "colloc": "hold true in real life（在現實生活中成立）",
+      "ex": "A neat lab experiment shows the optical principle really does hold true.",
+      "exZh": "一項俐落的實驗室測試顯示，這項光學原理確實成立。",
+      "audioW": "sail-listening/audio/G2-L16/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "shed light on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "闡明；使……明朗",
+      "colloc": "shed light on an old mystery（釐清古老謎團）",
+      "ex": "Modern biology can shed light on practical tricks used centuries ago.",
+      "exZh": "現代生物學能為數百年前的實用技巧帶來新的解釋。",
+      "audioW": "sail-listening/audio/G2-L16/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "gain an edge",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "取得優勢；佔上風",
+      "colloc": "gain a tactical edge（取得戰術優勢）",
+      "ex": "Seeing clearly in a dark cabin would help fighters gain an edge.",
+      "exZh": "在漆黑船艙裡看得清楚，能幫助作戰人員佔據上風。",
+      "audioW": "sail-listening/audio/G2-L16/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L16/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "The stereotypical image of a pirate usually includes a wooden peg and a black eye patch.",
+      "zh": "海盜的刻板形象通常包含一隻木製義肢和一塊黑色眼罩。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c01.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "stereotypical"
+        },
+        " ",
+        {
+          "blank": "image"
+        },
+        " of a pirate usually includes a ",
+        {
+          "blank": "wooden"
+        },
+        " ",
+        {
+          "blank": "peg"
+        },
+        " and a black eye ",
+        {
+          "blank": "patch"
+        },
+        "."
+      ],
+      "choices": [
+        "batch",
+        "stereotypical",
+        "typical",
+        "peg",
+        "beg",
+        "imagine",
+        "wooden",
+        "image",
+        "patch"
+      ],
+      "phraseNote": "stereotypical image（刻板印象）；wooden peg（木製義肢）；eye patch（眼罩）。",
+      "tip": "peg（木釘）與 beg（乞求）只差字首清濁音，patch 也常和 batch（一批）混淆。"
+    },
+    {
+      "id": "c02",
+      "text": "At first glance, covering one eye seems like a straightforward way to conceal an old battle injury.",
+      "zh": "乍看之下，遮住一隻眼睛似乎是掩蓋舊日戰傷的直接方法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c02.mp3",
+      "tokens": [
+        "At first ",
+        {
+          "blank": "glance"
+        },
+        ", ",
+        {
+          "blank": "covering"
+        },
+        " one eye seems like a ",
+        {
+          "blank": "straightforward"
+        },
+        " way to ",
+        {
+          "blank": "conceal"
+        },
+        " an old battle ",
+        {
+          "blank": "injury"
+        },
+        "."
+      ],
+      "choices": [
+        "straightforward",
+        "recovering",
+        "inquiry",
+        "cancel",
+        "covering",
+        "glance",
+        "conceal",
+        "glaze",
+        "injury"
+      ],
+      "phraseNote": "at first glance（乍看之下）；conceal an injury（掩蓋傷勢）。",
+      "tip": "conceal（隱藏）重音在第二音節 /kənˈsil/，別和重音在第一音節的 cancel（取消）搞混。"
+    },
+    {
+      "id": "c03",
+      "text": "However, naval historians have found no written records confirming that pirates wore patches more than ordinary sailors.",
+      "zh": "然而，海事歷史學家並未找到書面紀錄，能證實海盜比普通水手更常戴眼罩。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c03.mp3",
+      "tokens": [
+        "However, naval ",
+        {
+          "blank": "historians"
+        },
+        " have found no written ",
+        {
+          "blank": "records"
+        },
+        " ",
+        {
+          "blank": "confirming"
+        },
+        " that pirates wore patches more than ",
+        {
+          "blank": "ordinary"
+        },
+        " ",
+        {
+          "blank": "sailors"
+        },
+        "."
+      ],
+      "choices": [
+        "sailors",
+        "orderly",
+        "history",
+        "conforming",
+        "recorders",
+        "confirming",
+        "records",
+        "ordinary",
+        "historians"
+      ],
+      "phraseNote": "written records（書面紀錄）；confirm + that 子句（證實……）。",
+      "tip": "confirming（證實）與 conforming（順從）只差一個母音，聽重音後的 /fɜrm/ 與 /fɔrm/。"
+    },
+    {
+      "id": "c04",
+      "text": "Instead of relying on movies, scholars check museum archives to back up claims about life at sea.",
+      "zh": "學者不依賴電影，而是查閱博物館檔案來佐證關於海上生活的說法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c04.mp3",
+      "tokens": [
+        "Instead of ",
+        {
+          "blank": "relying"
+        },
+        " on movies, ",
+        {
+          "blank": "scholars"
+        },
+        " check museum ",
+        {
+          "blank": "archives"
+        },
+        " to back up ",
+        {
+          "blank": "claims"
+        },
+        " about life at ",
+        {
+          "blank": "sea"
+        },
+        "."
+      ],
+      "choices": [
+        "arrives",
+        "sea",
+        "schoolers",
+        "replying",
+        "claims",
+        "clams",
+        "relying",
+        "archives",
+        "scholars"
+      ],
+      "phraseNote": "instead of（而不是）；back up claims（佐證主張）。",
+      "tip": "relying（依賴）與 replying（回覆）只差一個 /p/ 音，claims 與 clams 則差在長雙母音 /eɪ/。"
+    },
+    {
+      "id": "c05",
+      "text": "Some vision scientists speculate that pirates used patches to adapt faster when rushing below deck.",
+      "zh": "部分視覺科學家推測，海盜戴眼罩是為了在衝進甲板下時能更快適應黑暗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c05.mp3",
+      "tokens": [
+        "Some ",
+        {
+          "blank": "vision"
+        },
+        " scientists ",
+        {
+          "blank": "speculate"
+        },
+        " that pirates used patches to ",
+        {
+          "blank": "adapt"
+        },
+        " faster when ",
+        {
+          "blank": "rushing"
+        },
+        " below ",
+        {
+          "blank": "deck"
+        },
+        "."
+      ],
+      "choices": [
+        "vision",
+        "spectacle",
+        "adopt",
+        "speculate",
+        "version",
+        "deck",
+        "brushing",
+        "adapt",
+        "rushing"
+      ],
+      "phraseNote": "speculate that...（推測……）；rush below deck（衝進船艙）。",
+      "tip": "adapt（適應 /əˈdæpt/）與 adopt（採納 /əˈdɑpt/）是高頻易混音，注意中間母音。"
+    },
+    {
+      "id": "c06",
+      "text": "On a sunny afternoon, harsh daylight reflects off the ocean and floods a sailor's exposed eyes.",
+      "zh": "在晴朗的午後，刺眼的日光從海面反射，大量湧入水手暴露在外的雙眼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c06.mp3",
+      "tokens": [
+        "On a sunny afternoon, ",
+        {
+          "blank": "harsh"
+        },
+        " ",
+        {
+          "blank": "daylight"
+        },
+        " ",
+        {
+          "blank": "reflects"
+        },
+        " off the ocean and ",
+        {
+          "blank": "floods"
+        },
+        " a sailor's ",
+        {
+          "blank": "exposed"
+        },
+        " eyes."
+      ],
+      "choices": [
+        "reflects",
+        "floods",
+        "daylight",
+        "exploded",
+        "harsh",
+        "delight",
+        "hash",
+        "exposed",
+        "rejects"
+      ],
+      "phraseNote": "harsh daylight（刺眼的日光）；exposed eyes（無遮蔽的雙眼）。",
+      "tip": "daylight（日光）與 delight（喜悅）首音節不同，exposed（暴露的）別誤聽成 exploded（爆炸的）。"
+    },
+    {
+      "id": "c07",
+      "text": "Stepping from bright sunshine into a dark cargo room causes a sudden drop in clear visibility.",
+      "zh": "從明亮陽光走進漆黑貨艙，會導致清晰能見度突然驟降。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c07.mp3",
+      "tokens": [
+        {
+          "blank": "Stepping"
+        },
+        " from bright ",
+        {
+          "blank": "sunshine"
+        },
+        " into a dark ",
+        {
+          "blank": "cargo"
+        },
+        " room causes a ",
+        {
+          "blank": "sudden"
+        },
+        " drop in clear ",
+        {
+          "blank": "visibility"
+        },
+        "."
+      ],
+      "choices": [
+        "sullen",
+        "Stopping",
+        "Stepping",
+        "cartoon",
+        "sudden",
+        "sunshine",
+        "cargo",
+        "shadow",
+        "visibility"
+      ],
+      "phraseNote": "a sudden drop in...（……的突然下降）；cargo room（貨艙）。",
+      "tip": "Stepping（跨步）與 Stopping（停止）只差母音 /ɛ/ 與 /ɑ/，sudden 要聽清 /d/ 音。"
+    },
+    {
+      "id": "c08",
+      "text": "Inside the retina, special light-sensitive pigments allow human eyes to detect even faint candlelight.",
+      "zh": "在視網膜內部，特殊的感光色素讓人眼能偵測到微弱的燭光。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c08.mp3",
+      "tokens": [
+        "Inside the ",
+        {
+          "blank": "retina"
+        },
+        ", special light-sensitive ",
+        {
+          "blank": "pigments"
+        },
+        " allow human eyes to ",
+        {
+          "blank": "detect"
+        },
+        " even ",
+        {
+          "blank": "faint"
+        },
+        " ",
+        {
+          "blank": "candlelight"
+        },
+        "."
+      ],
+      "choices": [
+        "paint",
+        "candlelight",
+        "detect",
+        "protect",
+        "faint",
+        "retina",
+        "routine",
+        "fragments",
+        "pigments"
+      ],
+      "phraseNote": "light-sensitive pigments（感光色素）；detect faint light（偵測微弱光線）。",
+      "tip": "faint（微弱的）與 paint（油漆）只差字首輔音，detect 與 protect 則差在開頭音節。"
+    },
+    {
+      "id": "c09",
+      "text": "Because bright light breaks down these delicate pigments, full dark adaptation can take over twenty minutes.",
+      "zh": "由於強光會分解這些精細色素，完全的暗適應可能需要超過二十分鐘。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c09.mp3",
+      "tokens": [
+        "Because bright light ",
+        {
+          "blank": "breaks"
+        },
+        " down these ",
+        {
+          "blank": "delicate"
+        },
+        " pigments, full dark ",
+        {
+          "blank": "adaptation"
+        },
+        " can ",
+        {
+          "blank": "take"
+        },
+        " over twenty ",
+        {
+          "blank": "minutes"
+        },
+        "."
+      ],
+      "choices": [
+        "brakes",
+        "tape",
+        "minutes",
+        "breaks",
+        "adaptation",
+        "adoption",
+        "dedicate",
+        "delicate",
+        "take"
+      ],
+      "phraseNote": "break down（分解）；dark adaptation（暗適應）。",
+      "tip": "delicate（精細的）與 dedicate（奉獻）拼法發音接近，聽中間的 /l/ 與 /d/ 區分。"
+    },
+    {
+      "id": "c10",
+      "text": "By keeping one eye shielded under a dark patch, a fighter could switch over to instant night vision.",
+      "zh": "只要讓一隻眼睛在深色眼罩下保持遮蔽，作戰人員就能立刻切換到夜視狀態。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c10.mp3",
+      "tokens": [
+        "By keeping one eye ",
+        {
+          "blank": "shielded"
+        },
+        " under a dark patch, a ",
+        {
+          "blank": "fighter"
+        },
+        " could ",
+        {
+          "blank": "switch"
+        },
+        " over to ",
+        {
+          "blank": "instant"
+        },
+        " ",
+        {
+          "blank": "night"
+        },
+        " vision."
+      ],
+      "choices": [
+        "lighter",
+        "night",
+        "shielded",
+        "fighter",
+        "distant",
+        "instant",
+        "sheltered",
+        "switch",
+        "stitch"
+      ],
+      "phraseNote": "keep ... shielded（保持遮蔽）；switch over to（切換到……）。",
+      "tip": "switch（切換）與 stitch（縫合）只差 /w/ 和 /t/，instant（立即的）注意別聽成 distant（遙遠的）。"
+    },
+    {
+      "id": "c11",
+      "text": "Seeing clearly inside a dim cabin would help raiders gain an edge during tense close combat.",
+      "zh": "在昏暗船艙中看得清楚，能幫助襲擊者在緊張的近身搏鬥中佔得上風。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c11.mp3",
+      "tokens": [
+        "Seeing ",
+        {
+          "blank": "clearly"
+        },
+        " inside a dim ",
+        {
+          "blank": "cabin"
+        },
+        " would help ",
+        {
+          "blank": "raiders"
+        },
+        " gain an ",
+        {
+          "blank": "edge"
+        },
+        " during tense close ",
+        {
+          "blank": "combat"
+        },
+        "."
+      ],
+      "choices": [
+        "combat",
+        "caption",
+        "raiders",
+        "hedge",
+        "edge",
+        "cabin",
+        "readers",
+        "clearly",
+        "nearly"
+      ],
+      "phraseNote": "gain an edge（取得優勢）；close combat（近身搏鬥）。",
+      "tip": "raiders（襲擊者）發 /ˈreɪdərz/，別誤聽成 readers（讀者 /ˈridərz/）。"
+    },
+    {
+      "id": "c12",
+      "text": "That optical trick sounds plausible, so television science shows actually tested the idea inside dark obstacle courses.",
+      "zh": "這項光學技巧聽起來合情合理，因此電視科學節目真的在黑暗障礙賽道裡實測了這個想法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c12.mp3",
+      "tokens": [
+        "That ",
+        {
+          "blank": "optical"
+        },
+        " trick sounds ",
+        {
+          "blank": "plausible"
+        },
+        ", so television science shows actually ",
+        {
+          "blank": "tested"
+        },
+        " the idea inside ",
+        {
+          "blank": "dark"
+        },
+        " obstacle ",
+        {
+          "blank": "courses"
+        },
+        "."
+      ],
+      "choices": [
+        "courses",
+        "optional",
+        "optical",
+        "dark",
+        "tasted",
+        "causes",
+        "tested",
+        "possible",
+        "plausible"
+      ],
+      "phraseNote": "sound plausible（聽起來合理）；obstacle course（障礙賽道）。",
+      "tip": "optical（光學的）與 optional（選修的）容易混淆，courses（賽道）與 causes（原因）在美式發音差在 /r/。"
+    },
+    {
+      "id": "c13",
+      "text": "Participants who wore a patch beforehand completed the shadowy maze much faster than those without one.",
+      "zh": "事前戴上眼罩的受試者完成陰暗迷宮的速度，遠比沒戴眼罩的人快得多。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Participants"
+        },
+        " who wore a patch ",
+        {
+          "blank": "beforehand"
+        },
+        " completed the ",
+        {
+          "blank": "shadowy"
+        },
+        " ",
+        {
+          "blank": "maze"
+        },
+        " much ",
+        {
+          "blank": "faster"
+        },
+        " than those without one."
+      ],
+      "choices": [
+        "beforehand",
+        "shallow",
+        "shadowy",
+        "maze",
+        "Participants",
+        "behind",
+        "faster",
+        "Patients",
+        "maize"
+      ],
+      "phraseNote": "beforehand（事先）；shadowy maze（陰暗迷宮）。",
+      "tip": "shadowy（陰暗的）與 shallow（淺的）容易誤聽，注意中間的 /d/ 音。"
+    },
+    {
+      "id": "c14",
+      "text": "Still, skeptics point out that covering one eye weakens depth judgment when climbing ropes or swinging swords.",
+      "zh": "不過，懷疑論者指出，遮住一隻眼在爬繩索或揮劍時會削弱距離深度判斷。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c14.mp3",
+      "tokens": [
+        "Still, ",
+        {
+          "blank": "skeptics"
+        },
+        " point out that covering one eye ",
+        {
+          "blank": "weakens"
+        },
+        " ",
+        {
+          "blank": "depth"
+        },
+        " judgment when ",
+        {
+          "blank": "climbing"
+        },
+        " ropes or swinging ",
+        {
+          "blank": "swords"
+        },
+        "."
+      ],
+      "choices": [
+        "septics",
+        "climbing",
+        "awakens",
+        "weakens",
+        "depth",
+        "deaf",
+        "words",
+        "swords",
+        "skeptics"
+      ],
+      "phraseNote": "point out（指出）；depth judgment（深度判斷）。",
+      "tip": "swords（劍）中的 w 不發音，唸作 /sɔrdz/，不要聽成 words（話語）。"
+    },
+    {
+      "id": "c15",
+      "text": "No captain would risk losing his footing on a slippery wooden deck unless the benefit truly mattered.",
+      "zh": "除非好處真的舉足輕重，否則沒有船長會冒著在濕滑木甲板上失足的風險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c15.mp3",
+      "tokens": [
+        "No captain would ",
+        {
+          "blank": "risk"
+        },
+        " losing his ",
+        {
+          "blank": "footing"
+        },
+        " on a ",
+        {
+          "blank": "slippery"
+        },
+        " wooden deck unless the ",
+        {
+          "blank": "benefit"
+        },
+        " truly ",
+        {
+          "blank": "mattered"
+        },
+        "."
+      ],
+      "choices": [
+        "mattered",
+        "wrist",
+        "floating",
+        "muttered",
+        "benefit",
+        "sleepy",
+        "slippery",
+        "footing",
+        "risk"
+      ],
+      "phraseNote": "lose one's footing（失足滑倒）；unless（除非）。",
+      "tip": "mattered（重要）與 muttered（嘟囔）差在母音 /æ/ 與 /ʌ/，risk 與 wrist 差在字尾音。"
+    },
+    {
+      "id": "c16",
+      "text": "Even if pirates never used this method, modern pilots still protect their night vision before evening flights.",
+      "zh": "即使海盜從未用過這個方法，現代飛行員在夜間飛行前依然會保護自己的夜視力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c16.mp3",
+      "tokens": [
+        "Even if pirates never used this ",
+        {
+          "blank": "method"
+        },
+        ", modern ",
+        {
+          "blank": "pilots"
+        },
+        " still ",
+        {
+          "blank": "protect"
+        },
+        " their night vision before ",
+        {
+          "blank": "evening"
+        },
+        " ",
+        {
+          "blank": "flights"
+        },
+        "."
+      ],
+      "choices": [
+        "evening",
+        "flights",
+        "method",
+        "pilots",
+        "frights",
+        "metal",
+        "project",
+        "pirates",
+        "protect"
+      ],
+      "phraseNote": "even if（即使）；protect one's night vision（保護夜視力）。",
+      "tip": "pilots（飛行員）與 pirates（海盜）只差 /l/ 與 /r/，flights 與 frights 同樣考驗 l/r 辨音！"
+    },
+    {
+      "id": "c17",
+      "text": "You can test the same science at home by shutting one eye tightly before turning on a bathroom lamp.",
+      "zh": "你在家也能實測同樣的科學原理：開浴室燈前先緊閉一隻眼睛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c17.mp3",
+      "tokens": [
+        "You can ",
+        {
+          "blank": "test"
+        },
+        " the same ",
+        {
+          "blank": "science"
+        },
+        " at home by ",
+        {
+          "blank": "shutting"
+        },
+        " one eye ",
+        {
+          "blank": "tightly"
+        },
+        " before turning on a bathroom ",
+        {
+          "blank": "lamp"
+        },
+        "."
+      ],
+      "choices": [
+        "shouting",
+        "shutting",
+        "lamp",
+        "science",
+        "silence",
+        "text",
+        "test",
+        "tightly",
+        "lightly"
+      ],
+      "phraseNote": "shut one eye tightly（緊閉一隻眼）；turn on（打開電燈）。",
+      "tip": "shutting（關閉）與 shouting（大喊）差在母音 /ʌ/ 與 /aʊ/，tightly 與 lightly 差在字首。"
+    },
+    {
+      "id": "c18",
+      "text": "When you switch off the bulb again, the rested eye immediately spots furniture across the dim hallway.",
+      "zh": "當你再次關掉燈泡，休息過的那隻眼睛會立刻認出昏暗走廊對面的家具。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c18.mp3",
+      "tokens": [
+        "When you switch off the ",
+        {
+          "blank": "bulb"
+        },
+        " again, the ",
+        {
+          "blank": "rested"
+        },
+        " eye ",
+        {
+          "blank": "immediately"
+        },
+        " ",
+        {
+          "blank": "spots"
+        },
+        " furniture across the dim ",
+        {
+          "blank": "hallway"
+        },
+        "."
+      ],
+      "choices": [
+        "moderately",
+        "bulb",
+        "hallway",
+        "belt",
+        "rested",
+        "immediately",
+        "sports",
+        "rusted",
+        "spots"
+      ],
+      "phraseNote": "switch off（關掉開關）；spot（發現、辨認出）。",
+      "tip": "spots（發現）與 sports（運動）在美式發音中差在捲舌音 /r/，rested 別聽成 rusted（生鏽的）。"
+    },
+    {
+      "id": "c19",
+      "text": "Classic adventure tales helped create recognizable characters that remain unforgettable centuries after the golden age of piracy.",
+      "zh": "經典冒險故事塑造出極具辨識度的角色，在海盜黃金時代結束數百年後仍令人難忘。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Classic"
+        },
+        " adventure ",
+        {
+          "blank": "tales"
+        },
+        " helped create ",
+        {
+          "blank": "recognizable"
+        },
+        " characters that remain ",
+        {
+          "blank": "unforgettable"
+        },
+        " ",
+        {
+          "blank": "centuries"
+        },
+        " after the golden age of piracy."
+      ],
+      "choices": [
+        "reasonable",
+        "comfortable",
+        "Classic",
+        "tales",
+        "centuries",
+        "recognizable",
+        "tails",
+        "Plastic",
+        "unforgettable"
+      ],
+      "phraseNote": "adventure tales（冒險故事）；golden age（黃金時代）。",
+      "tip": "Classic（經典的）與 Plastic（塑膠的）字首音不同，recognizable 與 reasonable 則差在中間音節。"
+    },
+    {
+      "id": "c20",
+      "text": "In the end, biology sheds light on how the trick works, while history reminds us not to confuse legend with fact.",
+      "zh": "歸根究柢，生物學闡明了這招的原理，而歷史提醒我們別把傳說與事實混為一談。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/c20.mp3",
+      "tokens": [
+        "In the end, ",
+        {
+          "blank": "biology"
+        },
+        " ",
+        {
+          "blank": "sheds"
+        },
+        " light on how the trick ",
+        {
+          "blank": "works"
+        },
+        ", while history ",
+        {
+          "blank": "reminds"
+        },
+        " us not to ",
+        {
+          "blank": "confuse"
+        },
+        " legend with fact."
+      ],
+      "choices": [
+        "biology",
+        "reminds",
+        "walks",
+        "sheds",
+        "shells",
+        "confuse",
+        "biography",
+        "remains",
+        "works"
+      ],
+      "phraseNote": "shed light on（闡明）；confuse A with B（把 A 與 B 混為一談）。",
+      "tip": "biology（生物學）與 biography（傳記）常在聽力中互為干擾選項，reminds 也要區分 remains。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "stereotypical / confirm",
+      "sentence": "Although everyone pictures pirates wearing black eye patches, maritime historians have found almost no solid records confirming that habit.",
+      "sentenceZh": "雖然大家都想像海盜戴著黑色眼罩，但海事歷史學家幾乎沒找到任何確鑿紀錄能證實這個習慣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m01.mp3",
+      "prompt": "說話者對「海盜普遍戴眼罩」這個印象抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "歷史文獻已經充分證實海盜比一般水手更常戴眼罩"
+        },
+        {
+          "key": "B",
+          "text": "這個廣為流傳的形象其實缺乏可靠的歷史紀錄佐證"
+        },
+        {
+          "key": "C",
+          "text": "海事歷史學家不願研究任何與海盜服裝有關的資料"
+        },
+        {
+          "key": "D",
+          "text": "只有少數電影導演知道海盜眼罩背後的真實用途"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Although 引導普遍印象，主句用 almost no solid records confirming 轉折，點出缺乏歷史證據。",
+      "phraseNote": "solid records（確鑿紀錄）；confirm（證實）",
+      "tip": "聽到 Although 句型時，說話者的真正立場一定落在逗號後的主句。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "in the first place / tale",
+      "sentence": "Before we invent clever scientific reasons for pirate eye patches, we ought to ask whether real pirates wore them in the first place.",
+      "sentenceZh": "在替海盜眼罩發明巧妙的科學解釋之前，我們應該先問問真實海盜一開始到底有沒有戴。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m02.mp3",
+      "prompt": "說話者認為討論海盜眼罩時，最先應該釐清什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "哪一部經典冒險小說最早把海盜描繪成戴眼罩的模樣"
+        },
+        {
+          "key": "B",
+          "text": "眼罩使用的布料是否能夠有效阻擋熱帶海洋的陽光"
+        },
+        {
+          "key": "C",
+          "text": "現代科學家是否具備測試十七世紀航海裝備的能力"
+        },
+        {
+          "key": "D",
+          "text": "歷史上的真實海盜起初是否真的有配戴眼罩的習慣"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Before we..., we ought to ask whether... in the first place 強調應先確認前提是否成立。",
+      "phraseNote": "in the first place（一開始；起初）；ought to（應該）",
+      "tip": "in the first place 常出現在反思前提的句子中，代表「最根本的問題」。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "conceal / ordinary",
+      "sentence": "Some sailors certainly wore patches to conceal battle wounds, yet pirates weren't any more likely to lose an eye than ordinary navy crewmen.",
+      "sentenceZh": "有些水手確實會戴眼罩來遮掩戰傷，但海盜失去一隻眼睛的機率並不比普通海軍船員高。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m03.mp3",
+      "prompt": "說話者想透過這句話說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因傷戴眼罩並非海盜獨有的現象，普通水手也同樣常見"
+        },
+        {
+          "key": "B",
+          "text": "普通海軍船員因為裝備精良，幾乎不會在海戰中受傷"
+        },
+        {
+          "key": "C",
+          "text": "海盜戴眼罩純粹是為了嚇阻敵人，與眼部受傷完全無關"
+        },
+        {
+          "key": "D",
+          "text": "當時的醫療技術已經能完全治癒大砲造成的眼部傷害"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "weren't any more likely ... than（並不比……更有可能），否定「海盜特別容易獨眼」的刻板想法。",
+      "phraseNote": "conceal wounds（遮掩傷口）；ordinary navy crewmen（普通海軍船員）",
+      "tip": "注意否定比較句 not any more ... than，用來拉平兩者的機率。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "adjust to / sudden",
+      "sentence": "Walking straight from bright deck sunlight into a windowless cargo hold leaves you virtually blind until your eyes slowly adjust to the gloom.",
+      "sentenceZh": "從明亮的甲板陽光直接走進無窗的貨艙，會讓你幾乎看不見，直到雙眼慢慢適應昏暗為止。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m04.mp3",
+      "prompt": "這句話主要描述哪一種生理現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "長期在海上曝曬陽光會導致水手永久喪失視力"
+        },
+        {
+          "key": "B",
+          "text": "無窗貨艙因為空氣不流通，容易讓人產生頭暈目眩"
+        },
+        {
+          "key": "C",
+          "text": "從強光驟然進入暗處時，眼睛需要時間適應才能看清"
+        },
+        {
+          "key": "D",
+          "text": "只要多練習幾次，人類就能在一秒內完全適應漆黑環境"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "leaves you virtually blind until your eyes slowly adjust 明確指出強光轉暗處需要適應時間。",
+      "phraseNote": "virtually blind（幾乎看不見）；adjust to the gloom（適應昏暗）",
+      "tip": "聽到 until 連接時間條件時，留意後半段描述的「必須等待的過程」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "pigment / exposed",
+      "sentence": "Once your eyes are exposed to harsh noon glare, light-sensitive pigments break down rapidly and need twenty minutes or more to rebuild.",
+      "sentenceZh": "一旦雙眼暴露在刺眼的正午強光下，感光色素就會迅速分解，並需要二十分鐘以上才能重新生成。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m05.mp3",
+      "prompt": "根據說話者，為什麼眼睛從亮處進暗處無法立刻看清？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為正午高溫會讓眼球表面水分快速蒸發"
+        },
+        {
+          "key": "B",
+          "text": "因為強光分解了感光色素，而色素需要較長時間恢復"
+        },
+        {
+          "key": "C",
+          "text": "因為瞳孔在陽光下放大過度，需要二十分鐘才能縮小"
+        },
+        {
+          "key": "D",
+          "text": "因為人眼天生缺乏在室內微弱光線下辨物的細胞"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "break down rapidly（迅速分解）與 need twenty minutes or more to rebuild（需二十分鐘以上重建）直接給出原因。",
+      "phraseNote": "be exposed to（暴露於）；light-sensitive pigments（感光色素）",
+      "tip": "因果關係常藏在 Once...（一旦……）引導的科學描述句中。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "switch over to / below deck",
+      "sentence": "Keeping one eye covered on deck meant a sailor could simply lift the patch and switch over to dark-adapted vision the moment he rushed downstairs.",
+      "sentenceZh": "在甲板上讓一隻眼保持遮蓋，意味著水手一衝進船艙就能掀開眼罩，立刻切換到已適應黑暗的視力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m06.mp3",
+      "prompt": "說話者正在解釋眼罩假說的哪一個核心好處？",
+      "options": [
+        {
+          "key": "A",
+          "text": "進入昏暗船艙的瞬間就能馬上看得清楚，不必等待眼睛適應"
+        },
+        {
+          "key": "B",
+          "text": "在甲板上巡邏時可以輪流讓兩隻眼睛休息以消除疲勞"
+        },
+        {
+          "key": "C",
+          "text": "掀開眼罩的動作能夠分散敵方水手在甲板上的注意力"
+        },
+        {
+          "key": "D",
+          "text": "透過遮蓋單眼可以讓水手在烈日下看得比平時更遠"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "switch over to dark-adapted vision the moment he rushed downstairs 強調「零等待、即時夜視」。",
+      "phraseNote": "switch over to（切換到）；the moment（一……就……）",
+      "tip": "the moment 引導時間子句相當於 as soon as，凸顯動作的即時性。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "gain an edge / close combat",
+      "sentence": "In a pitch-black cabin where every second counted, being able to spot an opponent immediately could easily help a fighter gain an edge.",
+      "sentenceZh": "在分秒必爭的漆黑船艙裡，能立刻發現對手顯然能幫作戰人員佔據上風。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m07.mp3",
+      "prompt": "說話者對這項夜視技巧在船艙作戰中的價值有何看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "船艙空間狹小，看清對手與否對勝負影響不大"
+        },
+        {
+          "key": "B",
+          "text": "作戰人員在黑暗中應該依靠聽覺而非視覺行動"
+        },
+        {
+          "key": "C",
+          "text": "只有受過長期訓練的船長才能在漆黑中辨識敵人"
+        },
+        {
+          "key": "D",
+          "text": "在緊急的暗處交鋒中，提早看清對手能帶來關鍵優勢"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "where every second counted（分秒必爭）與 gain an edge（取得優勢）凸顯即時視覺的戰術價值。",
+      "phraseNote": "spot an opponent（發現對手）；gain an edge（佔上風）",
+      "tip": "聽到 every second counted 表示情況極為緊迫，優勢來自「速度」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "plausible / back up",
+      "sentence": "The night-vision hypothesis sounds remarkably plausible on paper, yet without a single diary entry to back it up, historians remain cautious.",
+      "sentenceZh": "暗視覺假說在紙上談兵聽起來非常合理，但由於連一篇日記都無法佐證，歷史學家仍持保留態度。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m08.mp3",
+      "prompt": "歷史學家對暗視覺假說的態度是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為它在科學原理上漏洞百出，完全不值得討論"
+        },
+        {
+          "key": "B",
+          "text": "已經把它列為海盜戴眼罩的唯一官方歷史定論"
+        },
+        {
+          "key": "C",
+          "text": "承認它聽起來有道理，但因缺乏文獻證據而不敢輕下定論"
+        },
+        {
+          "key": "D",
+          "text": "打算靠改寫古老航海日記來補足欠缺的歷史細節"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "sounds remarkably plausible（聽來很合理）與 yet ... remain cautious（卻仍保持謹慎）形成平衡對比。",
+      "phraseNote": "on paper（理論上；紙面上）；back up（佐證）",
+      "tip": "yet 後方的態度字眼 cautious（謹慎的）是判斷說話者立場的核心關鍵。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "combat / depth",
+      "sentence": "What bothers me about the eye-patch theory is that covering one eye ruins depth perception, which seems awfully risky during sword fights.",
+      "sentenceZh": "眼罩理論讓我存疑的地方在於，遮住一隻眼會破壞立體深度感，這在刀劍格鬥時顯得非常危險。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m09.mp3",
+      "prompt": "說話者為什麼對眼罩理論感到懷疑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "單眼視覺會削弱距離與深度判斷，在戰鬥中反而有風險"
+        },
+        {
+          "key": "B",
+          "text": "眼罩的繩子在激烈揮劍時很容易斷裂並遮住另一隻眼"
+        },
+        {
+          "key": "C",
+          "text": "在陽光充足的甲板上根本不需要任何立體深度判斷"
+        },
+        {
+          "key": "D",
+          "text": "海盜主要使用遠程大砲作戰，很少進行刀劍近戰"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "What bothers me is that...（讓我困擾／存疑的是……）直接指出「破壞深度知覺」這項致命缺點。",
+      "phraseNote": "depth perception（深度知覺）；awfully risky（非常危險）",
+      "tip": "What bothers me about... 是高頻口語批評句型，後面緊接核心反對理由。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "hold true / detect",
+      "sentence": "Even if real pirates never relied on this trick, controlled lab experiments prove the underlying vision science genuinely holds true.",
+      "sentenceZh": "即使真實海盜從未靠過這招，受控的實驗室測試依然證明背後的視覺科學確實成立。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m10.mp3",
+      "prompt": "說話者想強調這項實驗結果的什麼意義？",
+      "options": [
+        {
+          "key": "A",
+          "text": "實驗室測試終於證明十七世紀的海盜確實普遍戴眼罩"
+        },
+        {
+          "key": "B",
+          "text": "如果沒有歷史日記配合，科學實驗就完全失去參考價值"
+        },
+        {
+          "key": "C",
+          "text": "實驗證明人類的視網膜無法同時讓左右眼處於不同狀態"
+        },
+        {
+          "key": "D",
+          "text": "無論海盜是否真的用過，單眼暗適應的光學原理本身是成立的"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even if...（即使……）讓步，主句 prove ... genuinely holds true（證明確實成立）區分「歷史真實」與「科學成立」。",
+      "phraseNote": "controlled lab experiments（受控實驗）；hold true（成立）",
+      "tip": "區分「歷史上是否發生」與「科學上是否可行」是這類科普題的常見考點。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "rule out / speculate",
+      "sentence": "Not finding eye patches in old ship logs doesn't automatically rule out the practice, since everyday habits rarely make it into formal reports.",
+      "sentenceZh": "在古老航海日誌中沒看到眼罩，並不代表就能自動排除這種做法，因為日常小習慣很少被寫進正式報告。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m11.mp3",
+      "prompt": "說話者對「文獻中找不到紀錄」這件事有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "正式報告一定會詳細記載每位水手的穿戴習慣"
+        },
+        {
+          "key": "B",
+          "text": "既然日誌沒提到，就可以百分之百斷定海盜沒戴過眼罩"
+        },
+        {
+          "key": "C",
+          "text": "沒有文字記載不足以完全推翻這個假說，因為日常習慣常被略過"
+        },
+        {
+          "key": "D",
+          "text": "古代水手普遍不識字，所以根本不可能留下任何航海日誌"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "doesn't automatically rule out（不會自動排除）搭配 since everyday habits rarely make it into formal reports 說明原因。",
+      "phraseNote": "rule out（排除可能性）；make it into（被收錄進）",
+      "tip": "注意雙重否定語氣：Not finding ... doesn't rule out ... = 仍有可能存在。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "sensitive / faint",
+      "sentence": "Night pilots and astronomers often keep cabin lights dim and red because red wavelengths disturb light-sensitive rod cells far less than white light.",
+      "sentenceZh": "夜間飛行員與天文學家常讓艙內維持微弱紅光，因為紅光波長對感光視桿細胞的干擾遠低於白光。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m12.mp3",
+      "prompt": "為什麼夜間飛行員和天文學家偏好微弱的紅光？",
+      "options": [
+        {
+          "key": "A",
+          "text": "紅光能讓儀表板上的數字在白天也看得更加清晰"
+        },
+        {
+          "key": "B",
+          "text": "相較於白光，紅光較不會破壞眼睛在暗處的感光能力"
+        },
+        {
+          "key": "C",
+          "text": "紅光燈泡耗電量極低，適合長時間的跨洋飛行使用"
+        },
+        {
+          "key": "D",
+          "text": "白光會讓飛行員產生錯覺，誤判跑道的實際寬度"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "disturb light-sensitive rod cells far less than white light（對視桿細胞干擾遠小於白光）點明原因。",
+      "phraseNote": "dim and red（微弱且呈紅色）；far less than（遠少於）",
+      "tip": "聽到 far less than 時，立刻抓出比較雙方（紅光 vs. 白光）的差異。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "expose / wink",
+      "sentence": "If you get up for water at midnight, keeping one eye shut while turning on the kitchen light saves you from stumbling back in the dark.",
+      "sentenceZh": "如果你半夜起床喝水，開廚房燈時閉上一隻眼，就能避免關燈後摸黑走回去時跌跌撞撞。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m13.mp3",
+      "prompt": "說話者提供了一個什麼樣的生活小建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "半夜起床喝水時千萬不要開燈，以免吵醒同住的家人"
+        },
+        {
+          "key": "B",
+          "text": "晚上睡覺前應該在走廊點亮全屋的白光大燈以防跌倒"
+        },
+        {
+          "key": "C",
+          "text": "半夜喝完水後應該在廚房原地站著等待二十分鐘再回房"
+        },
+        {
+          "key": "D",
+          "text": "開燈時先閉上一隻眼，關燈後就能立刻用那隻眼看清暗路"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "keeping one eye shut ... saves you from stumbling back in the dark 把暗適應原理應用到日常情境。",
+      "phraseNote": "save sb. from V-ing（使某人免於……）；stumble（跌跌撞撞）",
+      "tip": "save you from... 表示「讓你免於遭遇某種麻煩」，後面常接具體好處。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "recognizable / tale",
+      "sentence": "Robert Louis Stevenson's famous adventure novels probably did far more to create the recognizable pirate look than actual seventeenth-century outlaws ever did.",
+      "sentenceZh": "史蒂文森著名的冒險小說，在塑造辨識度極高的海盜造型上，貢獻恐怕遠勝過十七世紀的真實海盜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m14.mp3",
+      "prompt": "說話者認為大眾熟知的海盜形象主要來自哪裡？",
+      "options": [
+        {
+          "key": "A",
+          "text": "流傳甚廣的經典冒險文學作品，而非真實的歷史海盜"
+        },
+        {
+          "key": "B",
+          "text": "十七世紀海盜為了建立品牌形象而刻意統一的服裝"
+        },
+        {
+          "key": "C",
+          "text": "英國皇家海軍為了方便通緝而繪製的寫實海報"
+        },
+        {
+          "key": "D",
+          "text": "現代博物館依據海底打撈出的衣物所做的精準復原"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "did far more to create ... than actual outlaws ever did 明確把海盜形象歸功於文學創作。",
+      "phraseNote": "recognizable look（具辨識度的造型）；outlaw（亡命之徒）",
+      "tip": "did far more ... than ... 是強烈的對比結構，強調前者的影響力遠大於後者。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "make sense / adapt",
+      "sentence": "I used to laugh at the pirate eye-patch rumor, yet after reading how retinal cells adapt independently, the idea suddenly makes a lot more sense.",
+      "sentenceZh": "我以前常嘲笑海盜眼罩的傳聞，但讀完視網膜細胞如何各自獨立適應後，這個想法突然變得合理多了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m15.mp3",
+      "prompt": "說話者對海盜眼罩說法的態度有了什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從深信不疑變成徹底懷疑其科學根據"
+        },
+        {
+          "key": "B",
+          "text": "認為它雖然有趣，但和生物學原理完全無關"
+        },
+        {
+          "key": "C",
+          "text": "原本覺得荒謬，了解視覺機制後覺得相當說得通"
+        },
+        {
+          "key": "D",
+          "text": "決定親自戴上一整週的眼罩來改寫歷史教科書"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "I used to laugh at...（過去常嘲笑）轉折為 suddenly makes a lot more sense（突然說得通多了）。",
+      "phraseNote": "used to（過去常常）；adapt independently（獨立適應）",
+      "tip": "聽到 I used to..., yet after... 屬於典型的「態度轉變」題，答案要對應轉折後的新看法。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "shed light on / straightforward",
+      "sentence": "What makes this topic so engaging in class is that a straightforward pop-culture myth ends up shedding light on real human biology.",
+      "sentenceZh": "這個主題在課堂上之所以如此迷人，是因為一個簡單的流行文化迷思，最後竟能闡明真實的人體生物學。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m16.mp3",
+      "prompt": "說話者為什麼覺得這個主題很適合在課堂上討論？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為它能讓學生輕鬆背完所有十七世紀的航海歷史年份"
+        },
+        {
+          "key": "B",
+          "text": "因為從大眾熟知的迷思切入，正好能帶出真實的生物學知識"
+        },
+        {
+          "key": "C",
+          "text": "因為流行文化中的傳說大多比生物課本的內容更加準確"
+        },
+        {
+          "key": "D",
+          "text": "因為這堂課不需要任何實驗器材就能完成所有測驗"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "a straightforward pop-culture myth ends up shedding light on real human biology 點出「借迷思講科學」的教學魅力。",
+      "phraseNote": "end up V-ing（最後竟然……）；shed light on（闡明）",
+      "tip": "What makes X so engaging is that... 直接揭示說話者欣賞某事物的主因。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "spot / faint",
+      "sentence": "When you step into a dark movie theater after the trailers start, glancing down at your bright phone screen actually resets your eyes and makes empty seats harder to spot.",
+      "sentenceZh": "當你在預告片開始後走進漆黑電影院，低頭看明亮手機螢幕其實會重置眼睛的暗適應，讓空座位更難找。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m17.mp3",
+      "prompt": "說話者在提醒觀眾進電影院時應該避免什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在暗處看明亮的手機螢幕，否則會破壞眼睛適應黑暗的進度"
+        },
+        {
+          "key": "B",
+          "text": "在預告片還沒播完之前就提早走進放映廳尋找座位"
+        },
+        {
+          "key": "C",
+          "text": "選擇坐在距離銀幕太近的前排，以免被畫面強光刺傷"
+        },
+        {
+          "key": "D",
+          "text": "進場前忘記先在明亮的大廳裡讓雙眼充分休息"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "glancing down at your bright phone screen resets your eyes and makes empty seats harder to spot 清楚點出反效果。",
+      "phraseNote": "reset one's eyes（重置眼睛暗適應）；spot empty seats（找到空位）",
+      "tip": "動詞 reset（重置）與 harder to spot（更難發現）傳達出「弄巧成拙」的語氣。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "defeat / loot",
+      "sentence": "History buffs often forget that real pirates preferred quick surrender over bloody fighting, because a damaged ship meant less loot and fewer survivors.",
+      "sentenceZh": "歷史迷常忘記，真實海盜其實寧願對方迅速投降也不想浴血交戰，因為船隻受損代表戰利品更少、生還者也更少。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m18.mp3",
+      "prompt": "根據說話者，真實海盜在劫船時通常偏好哪種做法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不計代價發射大砲擊沉商船，以展現強大威懾力"
+        },
+        {
+          "key": "B",
+          "text": "故意選在午夜漆黑時展開長時間的船艙肉搏戰"
+        },
+        {
+          "key": "C",
+          "text": "盡量逼迫對方直接投降，避免激戰造成船貨與人員損失"
+        },
+        {
+          "key": "D",
+          "text": "只搶奪容易攜帶的糧食，完全不在乎船上的金銀貨物"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "preferred quick surrender over bloody fighting（寧可快速投降也不願血戰）明確說明海盜的務實心態。",
+      "phraseNote": "prefer A over B（偏好 A 勝過 B）；history buff（歷史迷）",
+      "tip": "聽到 prefer A over B 時，A 才是說話者強調的真實偏好。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "confirm / record",
+      "sentence": "Just because a theory goes viral on social media doesn't mean scientists have confirmed it as historical fact.",
+      "sentenceZh": "一個理論在社群媒體上爆紅，並不代表科學家已經證實它是歷史事實。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/m19.mp3",
+      "prompt": "說話者藉這句話想傳達什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "科學家應該多利用社群媒體來宣傳最新歷史發現"
+        },
+        {
+          "key": "B",
+          "text": "網路上流傳的科普短片全都沒有任何科學價值"
+        },
+        {
+          "key": "C",
+          "text": "歷史事實往往比社群媒體上的傳言更難引起大眾興趣"
+        },
+        {
+          "key": "D",
+          "text": "說法在網路上廣為流傳，並不等於已經獲得證實"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Just because A doesn't mean B（不能只因為 A 就代表 B）是典型的破除迷思句型。",
+      "phraseNote": "go viral（爆紅；瘋傳）；confirm as fact（證實為事實）",
+      "tip": "聽到 Just because ... doesn't mean ... 句型時，核心訊息一定是「兩者不能畫上等號」。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "plausible / vision",
+      "sentence": "Good critical thinking means appreciating how clever a hypothesis is while still asking what concrete evidence separates it from a fun story.",
+      "sentenceZh": "良好的批判性思考，是指在欣賞一個假說多麼巧妙的同時，依然會追問有什麼具體證據能將它與有趣故事區分開來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/m20.mp3",
+      "prompt": "說話者認為「良好的批判性思考」應該包含哪種態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要假說聽起來夠聰明，就可以直接當作定論接受"
+        },
+        {
+          "key": "B",
+          "text": "既能欣賞假說的巧思，也會查驗背後是否有具體證據支持"
+        },
+        {
+          "key": "C",
+          "text": "凡是聽起來像有趣故事的說法，都應該立刻全盤否定"
+        },
+        {
+          "key": "D",
+          "text": "把所有時間都花在背誦歷史年代，避免提出任何推測"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "appreciating ... while still asking what concrete evidence ... 展現兼具開放與嚴謹的思辨態度。",
+      "phraseNote": "critical thinking（批判性思考）；concrete evidence（具體證據）",
+      "tip": "while still 連接兩個並存的態度，選答案時必須同時涵蓋「欣賞巧思」與「查驗證據」。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did historians actually find solid proof that most pirates wore eye patches?",
+      "stemZh": "歷史學家真的找到確鑿證據，證明大多數海盜都戴眼罩嗎？",
+      "stemAudio": "sail-listening/audio/G2-L16/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the patches were sewn onto their summer jackets.",
+          "zh": "有啊，那些補丁都縫在他們的夏季外套上。",
+          "audio": "sail-listening/audio/G2-L16/r01_a.mp3",
+          "trap": "一字多義陷阱：把 eye patch（眼罩）誤解成衣服上的補丁（patch）。"
+        },
+        {
+          "key": "B",
+          "text": "I packed two extra pairs of sunglasses for the beach trip.",
+          "zh": "我為海灘旅行多帶了兩副太陽眼鏡。",
+          "audio": "sail-listening/audio/G2-L16/r01_b.mp3",
+          "trap": "答非所問：沒回答歷史證據問題。"
+        },
+        {
+          "key": "C",
+          "text": "Not really—old ship records barely mention eye patches at all.",
+          "zh": "其實沒有——古老的航海紀錄幾乎完全沒提到眼罩。",
+          "audio": "sail-listening/audio/G2-L16/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the museum roof was repaired last Tuesday afternoon.",
+          "zh": "沒有，博物館屋頂上週二下午就修好了。",
+          "audio": "sail-listening/audio/G2-L16/r01_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "find solid proof ↔ old ship records barely mention",
+      "explanation": "問句詢問歷史學家是否找到海盜戴眼罩的確鑿證據，(C) 以「古老航海紀錄幾乎未曾提及」直接否定，最合邏輯。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why does it take so long to see clearly after walking into a dark movie theater?",
+      "stemZh": "為什麼走進漆黑的電影院後，要花這麼久才看得清楚？",
+      "stemAudio": "sail-listening/audio/G2-L16/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Your light-sensitive pigments need time to rebuild after bright daylight.",
+          "zh": "強光之後，你的感光色素需要時間重新生成。",
+          "audio": "sail-listening/audio/G2-L16/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the theater seats are usually painted dark purple.",
+          "zh": "因為電影院的座椅通常都漆成深紫色。",
+          "audio": "sail-listening/audio/G2-L16/r02_b.mp3",
+          "trap": "答非所問：座椅顏色不是眼睛無法立刻看清的原因。"
+        },
+        {
+          "key": "C",
+          "text": "I prefer watching action tales on a smaller laptop screen.",
+          "zh": "我比較喜歡用較小的筆電螢幕看動作故事。",
+          "audio": "sail-listening/audio/G2-L16/r02_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the movie tickets sold out twenty minutes ago.",
+          "zh": "其實電影票二十分鐘前就賣光了。",
+          "audio": "sail-listening/audio/G2-L16/r02_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "take so long to see clearly in the dark ↔ light-sensitive pigments need time to rebuild",
+      "explanation": "問句詢問進暗處視線適應緩慢的原因，(A) 精準點出「感光色素在強光後需時間重建」，為正確科學解釋。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "How could covering one eye on deck possibly help a sailor below deck?",
+      "stemZh": "在甲板上遮住一隻眼，怎麼可能幫到下到船艙裡的水手？",
+      "stemAudio": "sail-listening/audio/G2-L16/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He could rest his feet while climbing the wooden ladder.",
+          "zh": "他爬木梯時可以順便讓雙腳休息一下。",
+          "audio": "sail-listening/audio/G2-L16/r03_a.mp3",
+          "trap": "答非所問：遮眼與休息雙腳無關。"
+        },
+        {
+          "key": "B",
+          "text": "The dark cloth kept seawater from splashing onto his map.",
+          "zh": "深色布料可以防止海水潑到他的地圖上。",
+          "audio": "sail-listening/audio/G2-L16/r03_b.mp3",
+          "trap": "邏輯不合：眼罩是用來遮眼，不是蓋地圖。"
+        },
+        {
+          "key": "C",
+          "text": "Most decks were painted white to reflect winter moonlight.",
+          "zh": "大多數甲板都漆成白色來反射冬季月光。",
+          "audio": "sail-listening/audio/G2-L16/r03_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "That covered eye stayed dark-adapted, so he could see right away downstairs.",
+          "zh": "那隻遮住的眼睛維持在暗適應狀態，所以他一下船艙就能立刻看清。",
+          "audio": "sail-listening/audio/G2-L16/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "covering one eye on deck help below deck ↔ covered eye stayed dark-adapted, see right away downstairs",
+      "explanation": "問句問單眼遮蔽的幫助，(D) 清楚解釋「被遮住的眼保持暗適應，下船艙立刻能看清」，完全切題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Wait—doesn't wearing an eye patch make it harder to judge distances in a fight?",
+      "stemZh": "等等——戴著眼罩不會讓人在打鬥時更難判斷距離嗎？",
+      "stemAudio": "sail-listening/audio/G2-L16/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the judge announced the final score before noon.",
+          "zh": "對啊，裁判中午前就公布了最後分數。",
+          "audio": "sail-listening/audio/G2-L16/r04_a.mp3",
+          "trap": "一字多義陷阱：把動詞 judge（判斷）聽成名詞 judge（裁判／法官）！"
+        },
+        {
+          "key": "B",
+          "text": "Good point! Losing depth perception is a major reason skeptics doubt the theory.",
+          "zh": "問得好！失去深度知覺正是懷疑論者質疑這項理論的主因。",
+          "audio": "sail-listening/audio/G2-L16/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the distance between the two harbors is thirty miles.",
+          "zh": "不會，兩座港口之間的距離是三十英里。",
+          "audio": "sail-listening/audio/G2-L16/r04_c.mp3",
+          "trap": "同字陷阱：看到 distance 就回答兩地距離。"
+        },
+        {
+          "key": "D",
+          "text": "I always fight with my brother over the TV remote.",
+          "zh": "我總是為了電視遙控器跟我弟吵架。",
+          "audio": "sail-listening/audio/G2-L16/r04_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "harder to judge distances ↔ losing depth perception",
+      "explanation": "對方質疑戴眼罩會影響距離判斷，(B) 肯定提問並以「失去深度知覺」回應，呼應懷疑論者的觀點。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Should I turn on my bright phone flashlight to find my seat in the dark auditorium?",
+      "stemZh": "我應該打開很亮的手機手電筒，好在漆黑禮堂裡找座位嗎？",
+      "stemAudio": "sail-listening/audio/G2-L16/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Better not—bright glare will ruin your night vision and bother everyone.",
+          "zh": "最好不要——刺眼強光會破壞你的夜視力，還會打擾大家。",
+          "audio": "sail-listening/audio/G2-L16/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Sure, I'll confirm our flight reservation as soon as we land.",
+          "zh": "好啊，我們一降落我就去確認班機訂位。",
+          "audio": "sail-listening/audio/G2-L16/r05_b.mp3",
+          "trap": "音近陷阱：把 flashlight（手電筒）聯想到 flight（班機）。"
+        },
+        {
+          "key": "C",
+          "text": "The auditorium was built by a famous southern architect.",
+          "zh": "這座禮堂是一位著名的南方建築師蓋的。",
+          "audio": "sail-listening/audio/G2-L16/r05_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I left my phone charger on the kitchen table.",
+          "zh": "對啊，我把手機充電器忘在廚房餐桌上了。",
+          "audio": "sail-listening/audio/G2-L16/r05_d.mp3",
+          "trap": "同字陷阱：聽到 phone 就聊充電器。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "turn on bright phone flashlight ↔ bright glare will ruin your night vision",
+      "explanation": "對方詢問在暗處開強光手電筒是否妥當，(A) 勸阻並點出「破壞夜視力又干擾他人」，最貼近情境。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why do astronomers use dim red lamps instead of white flashlights at night?",
+      "stemZh": "為什麼天文學家晚上用微弱的紅燈，而不用白光手電筒？",
+      "stemAudio": "sail-listening/audio/G2-L16/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because red tents are much easier to spot from the highway.",
+          "zh": "因為紅色帳篷從高速公路上比較容易被發現。",
+          "audio": "sail-listening/audio/G2-L16/r06_a.mp3",
+          "trap": "答非所問：題目問的是紅燈而非紅帳篷。"
+        },
+        {
+          "key": "B",
+          "text": "They prefer reading comic books before the stars come out.",
+          "zh": "他們喜歡在星星出現前看漫畫書。",
+          "audio": "sail-listening/audio/G2-L16/r06_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Red light barely disturbs the eye's night vision, so faint stars stay visible.",
+          "zh": "紅光幾乎不會干擾眼睛的夜視力，因此微弱的星星依然看得見。",
+          "audio": "sail-listening/audio/G2-L16/r06_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "White batteries usually run out twice as fast in cold weather.",
+          "zh": "白色電池在冷天通常會快兩倍沒電。",
+          "audio": "sail-listening/audio/G2-L16/r06_d.mp3",
+          "trap": "邏輯荒謬且離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "use dim red lamps instead of white ↔ barely disturbs night vision, faint stars stay visible",
+      "explanation": "問句問天文學家使用微弱紅燈的原因，(C) 正確說明紅光不干擾暗視覺，能看清微弱星光。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "You mean our two eyes can actually adjust to light and darkness separately?",
+      "stemZh": "你的意思是，我們的兩隻眼睛真的可以各自獨立適應亮與暗？",
+      "stemAudio": "sail-listening/audio/G2-L16/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, you should buy a separate ticket for the museum tour.",
+          "zh": "不，你應該為博物館導覽另外買一張票。",
+          "audio": "sail-listening/audio/G2-L16/r07_a.mp3",
+          "trap": "同字陷阱：抓到 separately 就聯想到 separate ticket。"
+        },
+        {
+          "key": "B",
+          "text": "Exactly! Covering one eye won't stop the other from reacting to sunlight.",
+          "zh": "沒錯！遮住一隻眼並不會阻止另一隻眼對陽光產生反應。",
+          "audio": "sail-listening/audio/G2-L16/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I adjusted the strap on my backpack before hiking up the hill.",
+          "zh": "我上山健行前調整了後背包的背帶。",
+          "audio": "sail-listening/audio/G2-L16/r07_c.mp3",
+          "trap": "一字多義陷阱：把 adjust（眼睛適應）換成調整背帶。"
+        },
+        {
+          "key": "D",
+          "text": "My glasses broke right before the chemistry quiz yesterday.",
+          "zh": "我的眼鏡昨天在化學小考前剛好摔斷了。",
+          "audio": "sail-listening/audio/G2-L16/r07_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "adjust separately ↔ covering one eye won't stop the other from reacting",
+      "explanation": "對方驚訝確認雙眼能否各自獨立適應光暗，(B) 給予肯定並補充具體運作方式，最自然。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How can I test this dark-adaptation trick myself at home tonight?",
+      "stemZh": "我今晚在家要怎麼自己實測這個暗適應技巧？",
+      "stemAudio": "sail-listening/audio/G2-L16/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Just memorize all fifty words before tomorrow's history test.",
+          "zh": "只要在明天歷史考試前背完那五十個單字就好。",
+          "audio": "sail-listening/audio/G2-L16/r08_a.mp3",
+          "trap": "同字陷阱：把動詞 test（實測）誤解成學校考試（test）。"
+        },
+        {
+          "key": "B",
+          "text": "Try painting your bedroom ceiling bright yellow this weekend.",
+          "zh": "試著這個週末把臥室天花板漆成亮黃色。",
+          "audio": "sail-listening/audio/G2-L16/r08_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "I already returned the pirate novel to the school library.",
+          "zh": "我已經把那本海盜小說還給學校圖書館了。",
+          "audio": "sail-listening/audio/G2-L16/r08_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Keep one eye tightly shut while the bathroom light is on, then turn it off.",
+          "zh": "開著浴室燈時緊閉一隻眼，接著再把燈關掉看看。",
+          "audio": "sail-listening/audio/G2-L16/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "test dark-adaptation trick at home ↔ keep one eye shut while light is on, then turn it off",
+      "explanation": "對方詢問在家實測的方法，(D) 給出具體且安全的單眼閉眼測試步驟，完全符合題意。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Do you think the pirate eye-patch story is pure myth or real science?",
+      "stemZh": "你覺得海盜眼罩的故事純粹是神話，還是真正的科學？",
+      "stemAudio": "sail-listening/audio/G2-L16/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm pretty sure the science fair starts at nine thirty sharp.",
+          "zh": "我很確定科展九點半整準時開始。",
+          "audio": "sail-listening/audio/G2-L16/r09_a.mp3",
+          "trap": "同字陷阱：聽到 science 就回答科展時間。"
+        },
+        {
+          "key": "B",
+          "text": "A bit of both—the vision science holds true, even though history can't confirm pirates used it.",
+          "zh": "兩者都有一點——視覺科學確實成立，儘管歷史無法證實海盜用過。",
+          "audio": "sail-listening/audio/G2-L16/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Neither, because I never watch scary movies after midnight.",
+          "zh": "都不是，因為我午夜過後從不看恐怖片。",
+          "audio": "sail-listening/audio/G2-L16/r09_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I bought a pure cotton shirt at the night market.",
+          "zh": "對啊，我在夜市買了一件純棉襯衫。",
+          "audio": "sail-listening/audio/G2-L16/r09_d.mp3",
+          "trap": "同字陷阱：抓到 pure 就聯想到 pure cotton。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "pure myth or real science ↔ vision science holds true, history can't confirm",
+      "explanation": "對方問這是神話還是科學，(B) 精準區分「科學原理成立」與「歷史尚未證實」，展現高二思辨深度。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Where did the stereotypical image of a pirate with a peg leg and parrot come from?",
+      "stemZh": "拿著木製義肢、肩膀站著鸚鵡的刻板海盜形象到底是哪來的？",
+      "stemAudio": "sail-listening/audio/G2-L16/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mostly from classic adventure novels and movies rather than real ship logs.",
+          "zh": "主要來自經典冒險小說和電影，而非真實的航海日誌。",
+          "audio": "sail-listening/audio/G2-L16/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "My uncle adopted a noisy green parrot from an animal shelter.",
+          "zh": "我叔叔從動物收容所領養了一隻吵鬧的綠鸚鵡。",
+          "audio": "sail-listening/audio/G2-L16/r10_b.mp3",
+          "trap": "同字陷阱：聽到 parrot 就聊領養鸚鵡。"
+        },
+        {
+          "key": "C",
+          "text": "We hung our wet raincoats on the wooden pegs by the door.",
+          "zh": "我們把濕雨衣掛在門邊的木頭掛鉤上。",
+          "audio": "sail-listening/audio/G2-L16/r10_c.mp3",
+          "trap": "一字多義陷阱：把 peg leg 誤解成掛衣木釘（peg）。"
+        },
+        {
+          "key": "D",
+          "text": "The stereo in the classroom stopped working during English listening.",
+          "zh": "教室的音響在英文聽力課時突然壞了。",
+          "audio": "sail-listening/audio/G2-L16/r10_d.mp3",
+          "trap": "音近陷阱：把 stereotypical（刻板的）聽成 stereo（音響）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "where did the stereotypical image come from ↔ mostly from classic adventure novels and movies",
+      "explanation": "問句追問刻板海盜形象的來源，(A) 明確指出源於經典小說與電影而非真實史料，正確無誤。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why did your eyes sting when we stepped out of the dark subway station?",
+      "stemZh": "我們走出漆黑的捷運站時，你的眼睛怎麼會覺得刺痛？",
+      "stemAudio": "sail-listening/audio/G2-L16/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The next subway train leaves platform two in four minutes.",
+          "zh": "下一班捷運四分鐘後會從第二月台發車。",
+          "audio": "sail-listening/audio/G2-L16/r11_a.mp3",
+          "trap": "同字陷阱：聽到 subway 就回答班次時間。"
+        },
+        {
+          "key": "B",
+          "text": "I forgot to bring my umbrella even though it looks cloudy.",
+          "zh": "雖然看起來陰陰的，我還是忘了帶傘。",
+          "audio": "sail-listening/audio/G2-L16/r11_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Because I accidentally stepped on a loose tile near the stairs.",
+          "zh": "因為我不小心踩到樓梯旁一塊鬆動的磁磚。",
+          "audio": "sail-listening/audio/G2-L16/r11_c.mp3",
+          "trap": "同字陷阱：聽到 stepped 就聯想到踩到磁磚。"
+        },
+        {
+          "key": "D",
+          "text": "They were fully dark-adapted, so the sudden noon daylight felt overwhelming.",
+          "zh": "眼睛剛完全適應黑暗，所以突如其來的正午日光讓人受不了。",
+          "audio": "sail-listening/audio/G2-L16/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "eyes sting stepping out of dark station ↔ fully dark-adapted, sudden noon daylight felt overwhelming",
+      "explanation": "對方問走出暗處眼睛刺痛的原因，(D) 以「眼睛處於暗適應狀態、驟遇正午強光」合理回應。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Could the lack of written records simply mean sailors thought the trick was too ordinary to mention?",
+      "stemZh": "沒有書面紀錄，會不會只是因為水手覺得這招太普通，不值得一提？",
+      "stemAudio": "sail-listening/audio/G2-L16/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the record store downtown closed down last winter.",
+          "zh": "不會，市中心的唱片行去年冬天就關門了。",
+          "audio": "sail-listening/audio/G2-L16/r12_a.mp3",
+          "trap": "一字多義陷阱：把 written records（書面紀錄）誤聽成唱片（record）。"
+        },
+        {
+          "key": "B",
+          "text": "I ordered an ordinary ham sandwich with iced black tea.",
+          "zh": "我點了一份普通的火腿三明治配冰紅茶。",
+          "audio": "sail-listening/audio/G2-L16/r12_b.mp3",
+          "trap": "同字陷阱：抓到 ordinary 就聊點餐。"
+        },
+        {
+          "key": "C",
+          "text": "Possibly—historians admit everyday habits often go unrecorded in formal logs.",
+          "zh": "有可能——歷史學家也承認日常習慣在正式日誌中常不會被記錄。",
+          "audio": "sail-listening/audio/G2-L16/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, he won a gold medal for breaking the swimming record.",
+          "zh": "對啊，他因為打破游泳紀錄贏得了一面金牌。",
+          "audio": "sail-listening/audio/G2-L16/r12_d.mp3",
+          "trap": "一字多義陷阱：把紀錄聯想到運動紀錄。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "too ordinary to mention ↔ everyday habits often go unrecorded",
+      "explanation": "對方推測日常技巧可能因太平常而未被記載，(C) 認同這種可能性並補充史學觀點，邏輯最連貫。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "What happened when the science show tested the eye-patch theory in a dark obstacle room?",
+      "stemZh": "那個科學節目在漆黑障礙室裡實測眼罩理論時，結果怎麼樣？",
+      "stemAudio": "sail-listening/audio/G2-L16/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The team wearing patches navigated the dark room noticeably faster.",
+          "zh": "戴著眼罩的那一組穿越暗房的速度明顯快得多。",
+          "audio": "sail-listening/audio/G2-L16/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The show was canceled because the host caught a bad cold.",
+          "zh": "節目因為主持人重感冒而停播了。",
+          "audio": "sail-listening/audio/G2-L16/r13_b.mp3",
+          "trap": "答非所問：沒回答實驗結果。"
+        },
+        {
+          "key": "C",
+          "text": "They forgot to lock the classroom door after the evening rehearsal.",
+          "zh": "他們晚間排練結束後忘了鎖教室門。",
+          "audio": "sail-listening/audio/G2-L16/r13_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Everyone agreed the pirates' treasure map was drawn upside down.",
+          "zh": "大家都同意海盜的藏寶圖畫反了。",
+          "audio": "sail-listening/audio/G2-L16/r13_d.mp3",
+          "trap": "離題：與暗室障礙測試無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "what happened when tested in dark obstacle room ↔ team wearing patches navigated noticeably faster",
+      "explanation": "問句詢問實測結果，(A) 直接說明戴眼罩的組別在暗室中移動明顯更快，切中要點。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Why did you wink at me right before giving your presentation on pirate myths?",
+      "stemZh": "你在上台報告海盜迷思之前，為什麼對我眨了一下眼？",
+      "stemAudio": "sail-listening/audio/G2-L16/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I stayed up late drinking hot tea to warm my throat.",
+          "zh": "我熬夜喝熱茶好讓喉嚨暖和起來。",
+          "audio": "sail-listening/audio/G2-L16/r14_a.mp3",
+          "trap": "音近陷阱：把 wink（眨眼）聯想到 drink（喝）。"
+        },
+        {
+          "key": "B",
+          "text": "I was actually practicing keeping one eye shut for my vision demo!",
+          "zh": "我其實是在練習閉上一隻眼，準備待會做視覺示範！",
+          "audio": "sail-listening/audio/G2-L16/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The presentation slides are saved on the green flash drive.",
+          "zh": "簡報投影片存在那支綠色隨身碟裡。",
+          "audio": "sail-listening/audio/G2-L16/r14_c.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Because the classroom window wouldn't close all the way.",
+          "zh": "因為教室的窗戶沒辦法完全關起來。",
+          "audio": "sail-listening/audio/G2-L16/r14_d.mp3",
+          "trap": "音近陷阱：把 wink 聯想到 window。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "wink before presentation ↔ practicing keeping one eye shut for vision demo",
+      "explanation": "對方好奇你報告前為何眨眼，(B) 幽默回應「其實是在練習單眼暗適應示範」，自然又貼合單元主題。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why didn't real pirates love getting into bloody cannon battles every time they spotted a merchant ship?",
+      "stemZh": "為什麼真實海盜每次發現商船時，並不喜歡打一場血腥的大砲戰？",
+      "stemAudio": "sail-listening/audio/G2-L16/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because they preferred hiking through deep mountain canyons instead.",
+          "zh": "因為他們反而比較喜歡在深山峽谷健行。",
+          "audio": "sail-listening/audio/G2-L16/r15_a.mp3",
+          "trap": "音近陷阱：把 cannon（大砲）誤聽成 canyon（峽谷）！"
+        },
+        {
+          "key": "B",
+          "text": "Merchant ships only sailed during calm summer weekends.",
+          "zh": "商船只會在平靜的夏季週末出航。",
+          "audio": "sail-listening/audio/G2-L16/r15_b.mp3",
+          "trap": "邏輯不合理且未回答原因。"
+        },
+        {
+          "key": "C",
+          "text": "My cousin spotted a rare sea turtle while snorkeling in Kenting.",
+          "zh": "我表哥在墾丁浮潛時發現了一隻稀有的海龜。",
+          "audio": "sail-listening/audio/G2-L16/r15_c.mp3",
+          "trap": "同字陷阱：聽到 spotted 就聊浮潛看海龜。"
+        },
+        {
+          "key": "D",
+          "text": "Damaging the target meant risking their own lives and ruining valuable loot.",
+          "zh": "把目標打壞代表得拿自己的命去冒險，還會毀掉值錢的戰利品。",
+          "audio": "sail-listening/audio/G2-L16/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "didn't love bloody cannon battles ↔ risking their own lives and ruining valuable loot",
+      "explanation": "問句問海盜為何避免血腥砲戰，(D) 務實說明會危及性命並毀損戰利品，完全正確。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "How long should I wait in the dark before I can spot faint stars without a telescope?",
+      "stemZh": "我要在暗處等多久，才能不用望遠鏡就看見微弱的星星？",
+      "stemAudio": "sail-listening/audio/G2-L16/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The telescope lens needs to be wiped with a soft cloth.",
+          "zh": "望遠鏡鏡片需要用軟布擦拭。",
+          "audio": "sail-listening/audio/G2-L16/r16_a.mp3",
+          "trap": "答非所問：沒回答需要等待的時間。"
+        },
+        {
+          "key": "B",
+          "text": "I felt a little faint after standing in the hot sun too long.",
+          "zh": "我在烈日下站太久後覺得有點頭暈。",
+          "audio": "sail-listening/audio/G2-L16/r16_b.mp3",
+          "trap": "一字多義陷阱：把 faint（微弱的星光）誤解成頭暈昏倒（faint）。"
+        },
+        {
+          "key": "C",
+          "text": "Give your eyes about twenty to thirty minutes without checking any bright screens.",
+          "zh": "別看任何明亮螢幕，給眼睛大約二十到三十分鐘適應。",
+          "audio": "sail-listening/audio/G2-L16/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "That movie star visited our city to promote her new film.",
+          "zh": "那位電影明星來我們城市宣傳她的新片。",
+          "audio": "sail-listening/audio/G2-L16/r16_d.mp3",
+          "trap": "同字陷阱：把 stars（星星）聯想到 movie star。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "how long wait to spot faint stars ↔ about twenty to thirty minutes without bright screens",
+      "explanation": "對方問暗適應所需時間，(C) 給出「二十到三十分鐘並避開亮螢幕」的正確科學建議。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Isn't it amazing how a fun pirate legend can shed light on how human vision works?",
+      "stemZh": "一個有趣的海盜傳說竟能闡明人類視覺的原理，這不是很神奇嗎？",
+      "stemAudio": "sail-listening/audio/G2-L16/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, please turn off the shed light before locking the backyard gate.",
+          "zh": "對啊，鎖後院大門前請把儲藏室的燈關掉。",
+          "audio": "sail-listening/audio/G2-L16/r17_a.mp3",
+          "trap": "字面誤解陷阱：把片語 shed light on（闡明）誤聽成儲藏室的燈（shed light）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the sunglasses are much lighter than the heavy metal frame.",
+          "zh": "不會，這副太陽眼鏡比厚重的金屬框輕多了。",
+          "audio": "sail-listening/audio/G2-L16/r17_b.mp3",
+          "trap": "音近／同字陷阱：把 light 誤解成「輕的」。"
+        },
+        {
+          "key": "C",
+          "text": "I forgot to pack my swimsuit for the afternoon swimming class.",
+          "zh": "我忘了帶下午游泳課要穿的泳衣。",
+          "audio": "sail-listening/audio/G2-L16/r17_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Totally—linking pop culture with real biology makes science way more memorable.",
+          "zh": "完全同意——把流行文化和真實生物學結合，讓科學變得更令人印象深刻。",
+          "audio": "sail-listening/audio/G2-L16/r17_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "fun pirate legend shed light on vision ↔ linking pop culture with real biology makes science memorable",
+      "explanation": "對方讚嘆海盜傳說能帶出視覺科學，(D) 高度認同並呼應科普結合流行文化的魅力。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "What makes a scientific claim plausible even before we have every historical detail?",
+      "stemZh": "即使還沒掌握所有歷史細節，是什麼讓一個科學主張顯得合情合理？",
+      "stemAudio": "sail-listening/audio/G2-L16/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It matches proven biological facts and produces consistent results in lab tests.",
+          "zh": "它符合已證實的生物學事實，並在實驗室測試中產生一致結果。",
+          "audio": "sail-listening/audio/G2-L16/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the speaker used colorful animations during the short video.",
+          "zh": "因為講者在短片裡使用了色彩繽紛的動畫。",
+          "audio": "sail-listening/audio/G2-L16/r18_b.mp3",
+          "trap": "邏輯偏差：動畫好看不等於主張合理。"
+        },
+        {
+          "key": "C",
+          "text": "We can pause the audio track whenever the narrator speaks too fast.",
+          "zh": "只要旁白唸太快，我們隨時可以暫停音檔。",
+          "audio": "sail-listening/audio/G2-L16/r18_c.mp3",
+          "trap": "音近陷阱：把 plausible（合理的）聯想到 pause（暫停）！"
+        },
+        {
+          "key": "D",
+          "text": "Most students prefer multiple-choice quizzes over long essay exams.",
+          "zh": "大多數學生喜歡選擇題測驗勝過長篇申論題。",
+          "audio": "sail-listening/audio/G2-L16/r18_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "makes a scientific claim plausible ↔ matches proven biological facts and consistent lab tests",
+      "explanation": "問句問科學主張為何具說服力，(A) 點出「符合生物學事實與一致實驗結果」，正確切題。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Do you believe that viral post claiming pirates wore patches just to look scary?",
+      "stemZh": "你相信那篇爆紅貼文說海盜戴眼罩只是為了看起來很嚇人嗎？",
+      "stemAudio": "sail-listening/audio/G2-L16/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I posted my science notes on the class bulletin board yesterday.",
+          "zh": "我昨天把自然筆記貼在班級公佈欄上了。",
+          "audio": "sail-listening/audio/G2-L16/r19_a.mp3",
+          "trap": "同字陷阱：聽到 post 就聊貼筆記。"
+        },
+        {
+          "key": "B",
+          "text": "I'm skeptical—there's no solid evidence backing up that claim either.",
+          "zh": "我持懷疑態度——這個說法同樣沒有確鑿證據支持。",
+          "audio": "sail-listening/audio/G2-L16/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, the scary roller coaster gave me a huge headache.",
+          "zh": "對啊，那座可怕的雲霄飛車害我頭超痛。",
+          "audio": "sail-listening/audio/G2-L16/r19_c.mp3",
+          "trap": "同字陷阱：聽到 scary 就聊雲霄飛車。"
+        },
+        {
+          "key": "D",
+          "text": "The doctor said my cold was caused by a common winter virus.",
+          "zh": "醫生說我的感冒是常見的冬季病毒引起的。",
+          "audio": "sail-listening/audio/G2-L16/r19_d.mp3",
+          "trap": "音近／詞源陷阱：把 viral post（爆紅貼文）聽成 virus（病毒）！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "believe that viral post ↔ skeptical, no solid evidence backing up that claim",
+      "explanation": "對方問你是否相信爆紅貼文的說法，(B) 以「缺乏證據佐證」表達理性懷疑，最符合思辨語境。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Next time I drive into a long mountain tunnel at noon, why do I briefly feel blind?",
+      "stemZh": "下次我中午開車進長長的雪山隧道時，為什麼會短暫覺得眼前一片黑？",
+      "stemAudio": "sail-listening/audio/G2-L16/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Make sure you close the car window blinds before parking outside.",
+          "zh": "在戶外停車前，記得先把車窗遮陽簾拉上。",
+          "audio": "sail-listening/audio/G2-L16/r20_a.mp3",
+          "trap": "一字多義陷阱：把形容詞 blind（看不見）聽成名詞 blinds（遮陽簾）！"
+        },
+        {
+          "key": "B",
+          "text": "The tunnel toll is automatically charged to your electronic pass.",
+          "zh": "隧道過路費會自動從你的電子通行證扣款。",
+          "audio": "sail-listening/audio/G2-L16/r20_b.mp3",
+          "trap": "答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "Your pupils and retinal pigments need a few moments to adapt after bright sunlight.",
+          "zh": "在強烈陽光之後，你的瞳孔與視網膜色素需要幾秒鐘來適應。",
+          "audio": "sail-listening/audio/G2-L16/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Because mountain roads are usually much steeper than coastal highways.",
+          "zh": "因為山路通常比濱海公路陡峭得多。",
+          "audio": "sail-listening/audio/G2-L16/r20_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "drive into tunnel at noon, briefly feel blind ↔ pupils and retinal pigments need moments to adapt",
+      "explanation": "對方問中午進隧道瞬間看不清的原因，(C) 以瞳孔與視網膜色素需要時間適應作答，自然準確。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Popular movies turned the black eye patch into a stereotypical pirate symbol.",
+      "zh": "熱門電影把黑色眼罩變成了刻板的海盜象徵。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd01.mp3",
+      "hint": "注意片語 turn A into B 以及形容詞 stereotypical 的長音節拼寫。",
+      "phraseNote": "turn A into B（把 A 變成 B）；eye patch（眼罩）",
+      "tip": "turned the 連音時 d 音輕化，靠前文過去式語境補回 -ed。"
+    },
+    {
+      "id": "fd02",
+      "text": "No historical record confirms that most real pirates wore eye patches.",
+      "zh": "沒有任何歷史紀錄能證實大多數真實海盜都戴著眼罩。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd02.mp3",
+      "hint": "留意開頭的否定主詞與第三人稱單數動詞字尾。",
+      "phraseNote": "historical record（歷史紀錄）；confirm that...（證實……）",
+      "tip": "confirms 字尾 /z/ 音要聽清楚，wore 是 wear 的過去式，與 war 同音。"
+    },
+    {
+      "id": "fd03",
+      "text": "At first glance, concealing an old cannon injury sounds completely straightforward.",
+      "zh": "乍看之下，遮掩舊的大砲傷勢聽起來完全合情合理。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd03.mp3",
+      "hint": "句首有常見三字片語，動名詞片語當主詞時注意動詞單數變化。",
+      "phraseNote": "at first glance（乍看之下）；straightforward（直接明瞭的）",
+      "tip": "concealing 與 sounds 之間音節流暢，注意 cannon 雙寫 n，別拼成 canyon。"
+    },
+    {
+      "id": "fd04",
+      "text": "Ordinary sailors faced the exact same storms and injuries as pirates.",
+      "zh": "普通水手面對著與海盜完全相同的暴風雨和傷痛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd04.mp3",
+      "hint": "注意複數名詞的字尾變化以及 the exact same ... as 結構。",
+      "phraseNote": "ordinary sailors（普通水手）；the exact same ... as（與……完全相同）",
+      "tip": "faced the 連讀時 /t/ 幾乎融入 /ð/，靠語境判斷過去式。"
+    },
+    {
+      "id": "fd05",
+      "text": "Vision scientists speculate that patches helped fighters adapt quickly below deck.",
+      "zh": "視覺科學家推測，眼罩幫助作戰人員在甲板下快速適應。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd05.mp3",
+      "hint": "注意「推測」與「適應」兩個高二核心動詞，以及船艙的英文表達。",
+      "phraseNote": "speculate that...（推測……）；below deck（在甲板下）",
+      "tip": "adapt（適應）母音為 /æ/，聽寫時別誤拼成 adopt（採納）。"
+    },
+    {
+      "id": "fd06",
+      "text": "Bright noon daylight reflects fiercely off the wet wooden ship deck.",
+      "zh": "刺眼的正午日光在潮濕的木頭船甲板上強烈反射。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd06.mp3",
+      "hint": "留意複合名詞 daylight、副詞 fiercely 以及多個形容詞的排列順序。",
+      "phraseNote": "noon daylight（正午日光）；reflect off（從……表面反射）",
+      "tip": "reflects 字尾 /kts/ 輔音群唸得較快，記得補上第三人稱單數 -s。"
+    },
+    {
+      "id": "fd07",
+      "text": "Stepping from harsh sunlight into dark cabins causes sudden temporary blindness.",
+      "zh": "從刺眼陽光走進漆黑船艙會造成短暫的突然失明。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd07.mp3",
+      "hint": "動名詞 Stepping 當主詞，後面搭配單數動詞 causes。",
+      "phraseNote": "harsh sunlight（刺眼陽光）；temporary blindness（短暫失明）",
+      "tip": "causes 唸作兩音節 /ˈkɔzɪz/，sudden 與 temporary 連讀時注意音節切分。"
+    },
+    {
+      "id": "fd08",
+      "text": "Light-sensitive pigments inside human eyes detect even faint candlelight in darkness.",
+      "zh": "人眼裡的感光色素甚至能在黑暗中偵測到微弱的燭光。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd08.mp3",
+      "hint": "注意連字號複合形容詞 light-sensitive 與複數名詞 pigments。",
+      "phraseNote": "light-sensitive pigments（感光色素）；faint candlelight（微弱燭光）",
+      "tip": "detect even 連音時 t 變成輕彈音，faint 字尾 t 別漏聽。"
+    },
+    {
+      "id": "fd09",
+      "text": "Full dark adaptation takes twenty minutes once pigments are exposed to glare.",
+      "zh": "一旦色素暴露在強光下，完全的暗適應就需要二十分鐘。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd09.mp3",
+      "hint": "句中包含被動片語 be exposed to 以及名詞 adaptation。",
+      "phraseNote": "dark adaptation（暗適應）；be exposed to glare（暴露在強光下）",
+      "tip": "exposed to 兩個齒齦音相接會合併發音，記得拼出 -ed。"
+    },
+    {
+      "id": "fd10",
+      "text": "Switching the patch over allowed raiders to gain an instant combat edge.",
+      "zh": "把眼罩換到另一邊讓襲擊者能立刻取得戰鬥優勢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd10.mp3",
+      "hint": "注意動名詞主詞 Switching 以及片語 gain an edge。",
+      "phraseNote": "switch over（切換）；gain an edge（取得優勢）",
+      "tip": "raiders 發 /ˈreɪdərz/，不要誤聽成 readers（讀者）。"
+    },
+    {
+      "id": "fd11",
+      "text": "Covering one eye weakens depth perception during fast hand-to-hand combat.",
+      "zh": "在快速的徒手搏鬥中，遮住一隻眼會削弱深度知覺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd11.mp3",
+      "hint": "注意動詞 weakens 的第三人稱單數字尾與複合形容詞 hand-to-hand。",
+      "phraseNote": "depth perception（深度知覺）；hand-to-hand combat（徒手搏鬥）",
+      "tip": "depth 中的 p 音發得很輕，注意不要拼成 deaf（耳聾的）。"
+    },
+    {
+      "id": "fd12",
+      "text": "Controlled lab experiments confirm that the optical principle genuinely holds true.",
+      "zh": "受控的實驗室測試證實，這項光學原理確實成立。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd12.mp3",
+      "hint": "句尾包含高頻片語 hold true，注意主詞單數時動詞加 -s。",
+      "phraseNote": "controlled experiments（受控實驗）；hold true（成立）",
+      "tip": "Controlled 雙寫 l 加 ed，optical（光學的）注意別聽成 optional。"
+    },
+    {
+      "id": "fd13",
+      "text": "Lack of written diaries does not completely rule out the vision theory.",
+      "zh": "缺乏書面日記並不能完全排除暗視覺理論。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd13.mp3",
+      "hint": "留意開頭名詞 Lack of 以及片語動詞 rule out。",
+      "phraseNote": "lack of（缺乏）；rule out（排除……的可能性）",
+      "tip": "rule out 連音順暢，diaries 是 diary 去 y 加 ies 的複數形式。"
+    },
+    {
+      "id": "fd14",
+      "text": "Modern historians always demand primary records to back up viral claims.",
+      "zh": "現代歷史學家總是要求第一手紀錄來佐證網路爆紅的說法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd14.mp3",
+      "hint": "注意片語動詞 back up 與形容詞 primary、viral 的拼寫。",
+      "phraseNote": "primary records（第一手紀錄）；back up claims（佐證主張）",
+      "tip": "back up 連音像 /ˈbækʌp/，claims 字尾複數 -s 別漏掉。"
+    },
+    {
+      "id": "fd15",
+      "text": "Night pilots keep cabin lights dim to protect their sharp night vision.",
+      "zh": "夜間飛行員會讓駕駛艙燈光保持昏暗，以保護敏銳的夜視力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd15.mp3",
+      "hint": "注意 keep + 受詞 + 形容詞（dim）的句型與不定詞表目的。",
+      "phraseNote": "keep ... dim（保持昏暗）；night vision（夜視力）",
+      "tip": "pilots（飛行員）是 /l/ 音，仔細區分本單元常出現的 pirates（海盜）。"
+    },
+    {
+      "id": "fd16",
+      "text": "Checking a bright phone screen at midnight quickly resets your dark adaptation.",
+      "zh": "半夜滑明亮的手機螢幕會迅速重置你的暗適應狀態。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd16.mp3",
+      "hint": "動名詞 Checking 當主詞，後面動詞 resets 要加 -s。",
+      "phraseNote": "at midnight（在午夜）；reset dark adaptation（重置暗適應）",
+      "tip": "bright phone 連讀時 t 音不爆破（無聲除阻），注意拼寫完整。"
+    },
+    {
+      "id": "fd17",
+      "text": "Shutting one eye before turning on the lamp makes practical scientific sense.",
+      "zh": "開燈前先閉上一隻眼睛在科學上確實說得通。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd17.mp3",
+      "hint": "句尾搭配片語 make sense，中間插入形容詞 practical scientific。",
+      "phraseNote": "shut one eye（閉上一隻眼）；make sense（有道理）",
+      "tip": "Shutting 雙寫 t 加 ing，注意區分 shouting（大喊）。"
+    },
+    {
+      "id": "fd18",
+      "text": "Classic adventure tales created recognizable pirates that audiences still love today.",
+      "zh": "經典冒險故事塑造出容易辨認的海盜形象，至今仍深受觀眾喜愛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd18.mp3",
+      "hint": "注意形容詞 recognizable 的拼寫以及關係代名詞 that 引導的子句。",
+      "phraseNote": "classic adventure tales（經典冒險故事）；recognizable（易辨認的）",
+      "tip": "tales 與 tails 同音，依「故事」語境拼作 tales。"
+    },
+    {
+      "id": "fd19",
+      "text": "Real pirates preferred quick surrender so they could defeat ships without damage.",
+      "zh": "真實海盜偏好對方迅速投降，好讓他們無損地擊敗船隻。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L16/fd19.mp3",
+      "hint": "注意 preferred 雙寫 r 加 ed 以及名詞 surrender 的拼寫。",
+      "phraseNote": "quick surrender（迅速投降）；defeat ships（擊敗船隻）",
+      "tip": "preferred 的重音在第二音節，without damage 連音時 t 音輕化。"
+    },
+    {
+      "id": "fd20",
+      "text": "This plausible pirate myth sheds light on how human eyes adapt daily.",
+      "zh": "這個看似合理的海盜迷思闡明了人眼每天如何適應光線。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L16/fd20.mp3",
+      "hint": "句中包含本單元兩大關鍵表現：plausible 與 shed light on。",
+      "phraseNote": "plausible myth（看似合理的迷思）；shed light on（闡明）",
+      "tip": "sheds light 連讀時注意第三人稱單數 -s，adapt 字尾 t 要清楚。"
+    }
+  ]
+}

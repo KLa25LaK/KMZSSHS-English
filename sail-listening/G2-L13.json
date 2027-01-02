@@ -1,0 +1,3090 @@
+{
+  "id": "G2-L13",
+  "num": 13,
+  "label": "第 13 回：不只是彈牙：臺灣「QQ」口感背後的飲食美學",
+  "enTitle": "The Science and Culture of Taiwan's Beloved 'Q' Texture",
+  "relatedReading": "對應高二閱讀第 13 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "compliment",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "讚美；稱讚",
+      "colloc": "a sincere compliment（真誠的讚美）",
+      "ex": "Calling freshly cooked noodles bouncy is the highest compliment in Taiwan.",
+      "exZh": "稱讚剛煮好的麵條很彈牙，在臺灣是最高級的讚美。",
+      "audioW": "sail-listening/audio/G2-L13/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "culinary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "烹飪的；美食的",
+      "colloc": "culinary tradition（飲食傳統）",
+      "ex": "Every region develops its own culinary habits shaped by local ingredients.",
+      "exZh": "每個地區都會依當地食材發展出獨特的飲食習慣。",
+      "audioW": "sail-listening/audio/G2-L13/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "pronunciation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "發音；讀音",
+      "colloc": "clear pronunciation（清晰的發音）",
+      "ex": "Many foreign visitors are surprised by the Taiwanese pronunciation of that letter.",
+      "exZh": "許多外國訪客對那個字母在臺灣的發音感到驚訝。",
+      "audioW": "sail-listening/audio/G2-L13/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "term",
+      "type": "word",
+      "pos": "n.",
+      "zh": "術語；專有名詞",
+      "colloc": "a culinary term（烹飪術語）",
+      "ex": "No single English term captures every shade of this chewy sensation.",
+      "exZh": "沒有單一個英文詞彙能完整捕捉這種彈牙口感的所有層次。",
+      "audioW": "sail-listening/audio/G2-L13/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "puzzle",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "使困惑；謎題",
+      "colloc": "puzzle foreign diners（讓外國食客困惑）",
+      "ex": "The single letter printed on snack menus often puzzles first-time tourists.",
+      "exZh": "小吃菜單上印著的單一字母常讓初次造訪的觀光客感到困惑。",
+      "audioW": "sail-listening/audio/G2-L13/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "convey",
+      "type": "word",
+      "pos": "v.",
+      "zh": "傳達；表達",
+      "colloc": "convey a feeling（傳達一種感受）",
+      "ex": "Food writers struggle to convey the springy bounce of tapioca pearls.",
+      "exZh": "美食作家很難用文字傳達珍珠粉圓那股彈牙的口感。",
+      "audioW": "sail-listening/audio/G2-L13/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "sensation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "感覺；感官體驗",
+      "colloc": "a pleasant sensation（愉悅的感覺）",
+      "ex": "Biting into warm mochi creates a soft yet elastic sensation.",
+      "exZh": "咬下溫熱的麻糬會帶來柔軟又富有彈性的感官體驗。",
+      "audioW": "sail-listening/audio/G2-L13/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "barely",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "幾乎不；勉強地",
+      "colloc": "barely noticeable（幾乎察覺不到）",
+      "ex": "Overcooked rice cakes turn mushy and barely bounce back at all.",
+      "exZh": "煮過頭的年糕會變得軟爛，幾乎完全沒有回彈感。",
+      "audioW": "sail-listening/audio/G2-L13/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "translate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "翻譯；轉化",
+      "colloc": "translate accurately（準確翻譯）",
+      "ex": "Some cultural food words simply cannot translate neatly into another language.",
+      "exZh": "有些具文化特色的飲食詞彙根本無法俐落地翻譯成另一種語言。",
+      "audioW": "sail-listening/audio/G2-L13/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "texture",
+      "type": "word",
+      "pos": "n.",
+      "zh": "口感；質地",
+      "colloc": "a chewy texture（有嚼勁的口感）",
+      "ex": "In Taiwanese cooking, texture matters just as much as aroma or flavor.",
+      "exZh": "在臺灣料理中，口感的重要程度絲毫不亞於香氣或風味。",
+      "audioW": "sail-listening/audio/G2-L13/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "soul",
+      "type": "word",
+      "pos": "n.",
+      "zh": "靈魂；精髓",
+      "colloc": "the soul of a dish（一道菜的靈魂）",
+      "ex": "Chewy hand-pulled noodles are truly the soul of classic beef noodle soup.",
+      "exZh": "彈牙的手工拉麵確實是經典牛肉麵的靈魂所在。",
+      "audioW": "sail-listening/audio/G2-L13/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "adorable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "可愛的；討人喜歡的",
+      "colloc": "look adorable（看起來很可愛）",
+      "ex": "The tiny golden rice dumplings looked adorable arranged neatly on the plate.",
+      "exZh": "這些小巧金黃的湯圓整齊擺在盤子上，看起來十分可愛。",
+      "audioW": "sail-listening/audio/G2-L13/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "mash",
+      "type": "word",
+      "pos": "v.",
+      "zh": "搗碎；壓成泥",
+      "colloc": "mash steamed potatoes（將蒸熟的地瓜壓成泥）",
+      "ex": "Street vendors mash steamed sweet potatoes before mixing in tapioca starch.",
+      "exZh": "街頭攤販會先將蒸熟的地瓜壓成泥，再拌入木薯粉。",
+      "audioW": "sail-listening/audio/G2-L13/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "exterior",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "外部；外層",
+      "colloc": "a crisp exterior（酥脆的外層）",
+      "ex": "Hot frying oil gives each sweet potato ball a light, crisp exterior.",
+      "exZh": "滾燙的炸油賦予每一顆地瓜球輕盈酥脆的外層。",
+      "audioW": "sail-listening/audio/G2-L13/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "crack",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "裂開；脆裂",
+      "colloc": "crack open gently（輕輕咬裂開）",
+      "ex": "The thin golden shell cracks softly the moment your teeth press down.",
+      "exZh": "當牙齒輕輕咬下的瞬間，薄脆的金黃外殼便會應聲裂開。",
+      "audioW": "sail-listening/audio/G2-L13/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "interior",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "內部；內裡",
+      "colloc": "a hollow interior（中空的內裡）",
+      "ex": "Beneath the crunchy crust lies a warm, stretchy, hollow interior.",
+      "exZh": "在酥脆外皮之下，藏著溫熱、富延展性又中空的內裡。",
+      "audioW": "sail-listening/audio/G2-L13/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "dissolve",
+      "type": "word",
+      "pos": "v.",
+      "zh": "溶解；融化",
+      "colloc": "dissolve on the tongue（在舌尖融化）",
+      "ex": "Unlike cotton candy that dissolves immediately, mochi invites slow, steady chewing.",
+      "exZh": "不像棉花糖入口即化，麻糬讓人忍不住慢慢地細細咀嚼。",
+      "audioW": "sail-listening/audio/G2-L13/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "effortlessly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "毫不費力地；輕鬆地",
+      "colloc": "stretch effortlessly（輕鬆延展）",
+      "ex": "Well-kneaded dough stretches effortlessly without tearing apart on the board.",
+      "exZh": "揉製得當的麵糰能輕鬆拉展，不會在砧板上斷裂。",
+      "audioW": "sail-listening/audio/G2-L13/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "crumble",
+      "type": "word",
+      "pos": "v.",
+      "zh": "碎裂；崩散",
+      "colloc": "crumble into pieces（碎成小塊）",
+      "ex": "Dry cookies crumble right away, whereas sticky rice balls hold together firmly.",
+      "exZh": "乾燥的餅乾一咬就碎裂，而糯米丸子則能緊密結合不散開。",
+      "audioW": "sail-listening/audio/G2-L13/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "resistance",
+      "type": "word",
+      "pos": "n.",
+      "zh": "阻力；回彈力",
+      "colloc": "gentle resistance（溫和的回彈阻力）",
+      "ex": "Fresh fish balls offer a pleasant resistance before yielding to your bite.",
+      "exZh": "新鮮魚丸在咬斷前會帶來一股恰到好處的回彈阻力。",
+      "audioW": "sail-listening/audio/G2-L13/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "chew",
+      "type": "word",
+      "pos": "v.",
+      "zh": "咀嚼；細嚼",
+      "colloc": "chew slowly（慢慢咀嚼）",
+      "ex": "Taking time to chew each pearl lets its brown sugar aroma linger.",
+      "exZh": "花點時間細嚼每顆珍珠，能讓黑糖香氣在口中久久不散。",
+      "audioW": "sail-listening/audio/G2-L13/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "contrast",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "對比；反差",
+      "colloc": "a striking contrast（鮮明的對比）",
+      "ex": "Diners love the contrast between icy shaved ice and warm chewy taro balls.",
+      "exZh": "食客最愛冰涼刨冰與溫熱彈牙芋圓之間的鮮明對比。",
+      "audioW": "sail-listening/audio/G2-L13/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "smooth",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "滑順的；光滑的",
+      "colloc": "a smooth surface（光滑的表面）",
+      "ex": "Each handmade rice dumpling should have a smooth surface with no cracks.",
+      "exZh": "每顆手工湯圓都應該表面光滑、沒有任何裂紋。",
+      "audioW": "sail-listening/audio/G2-L13/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "glide",
+      "type": "word",
+      "pos": "v.",
+      "zh": "滑過；滑行",
+      "colloc": "glide down smoothly（順口滑落）",
+      "ex": "Silky rice noodles glide across the tongue while keeping a firm bite.",
+      "exZh": "滑嫩的米線滑過舌尖，同時仍保有紮實的咬勁。",
+      "audioW": "sail-listening/audio/G2-L13/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "heighten",
+      "type": "word",
+      "pos": "v.",
+      "zh": "增強；提高",
+      "colloc": "heighten enjoyment（提升享受感）",
+      "ex": "Layering crunchy peanuts over soft mochi heightens the overall eating experience.",
+      "exZh": "在軟嫩麻糬上撒一層脆花生，大大提升了整體的品嘗體驗。",
+      "audioW": "sail-listening/audio/G2-L13/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "satisfying",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "令人滿足的；過癮的",
+      "colloc": "a satisfying bite（令人滿足的一口）",
+      "ex": "There is nothing more satisfying than biting into freshly fried taro balls.",
+      "exZh": "沒有什麼比咬下一口剛炸好的芋泥球更令人滿足了。",
+      "audioW": "sail-listening/audio/G2-L13/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "rhythm",
+      "type": "word",
+      "pos": "n.",
+      "zh": "節奏；韻律",
+      "colloc": "a steady rhythm（穩定的節奏）",
+      "ex": "The steady rhythm of chewing chewy snacks can feel oddly comforting.",
+      "exZh": "咀嚼彈牙點心時那股穩定的節奏，常讓人有種奇特的療癒感。",
+      "audioW": "sail-listening/audio/G2-L13/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "elevate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "提升；使更高級",
+      "colloc": "elevate street food（提升街頭小吃層次）",
+      "ex": "Creative chefs now elevate humble night-market textures into fine dining desserts.",
+      "exZh": "富有創意的廚師如今將樸實的夜市口感提升為精緻餐飲甜點。",
+      "audioW": "sail-listening/audio/G2-L13/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "visually",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "視覺上；外觀上",
+      "colloc": "visually appealing（視覺上吸引人）",
+      "ex": "Translucent tapioca pearls look visually appealing swirling inside creamy milk tea.",
+      "exZh": "半透明的珍珠粉圓在濃郁奶茶中翻滾，視覺上十分誘人。",
+      "audioW": "sail-listening/audio/G2-L13/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "enrich",
+      "type": "word",
+      "pos": "v.",
+      "zh": "豐富；充實",
+      "colloc": "enrich the flavor（豐富風味）",
+      "ex": "Simmering pearls in roasted brown sugar enriches both their color and aroma.",
+      "exZh": "用炒過的黑糖熬煮珍珠，能同時豐富它的色澤與香氣。",
+      "audioW": "sail-listening/audio/G2-L13/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "substitute",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "替代品；取代",
+      "colloc": "a poor substitute（糟糕的替代品）",
+      "ex": "Regular flour is a poor substitute when a recipe calls for tapioca starch.",
+      "exZh": "當食譜需要木薯粉時，一般麵粉是很不理想的替代品。",
+      "audioW": "sail-listening/audio/G2-L13/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "faithful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "忠實的；如實呈現的",
+      "colloc": "stay faithful to（忠於原本的）",
+      "ex": "The family bakery stayed faithful to its grandmother's handmade mochi method.",
+      "exZh": "這家家族烘焙坊始終忠於祖母傳下來的手工麻糬作法。",
+      "audioW": "sail-listening/audio/G2-L13/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "grasp",
+      "type": "word",
+      "pos": "v.",
+      "zh": "領會；掌握",
+      "colloc": "grasp the nuance（領會細微差別）",
+      "ex": "Once travelers taste freshly boiled pearls, they quickly grasp what locals praise.",
+      "exZh": "旅客只要嘗過現煮珍珠，很快就能領會在地人讚不絕口的精髓。",
+      "audioW": "sail-listening/audio/G2-L13/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "enhance",
+      "type": "word",
+      "pos": "v.",
+      "zh": "增強；提升",
+      "colloc": "enhance the mouthfeel（提升口感）",
+      "ex": "Chilling the dough briefly helps enhance the bounce of the finished noodles.",
+      "exZh": "將麵糰稍微冷藏，有助於增強成品麵條的彈性。",
+      "audioW": "sail-listening/audio/G2-L13/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "resemble",
+      "type": "word",
+      "pos": "v.",
+      "zh": "與……相似；像",
+      "colloc": "resemble soft rubber（像軟橡膠）",
+      "ex": "Poorly made pearls resemble stiff rubber instead of tender, bouncy treats.",
+      "exZh": "做工不佳的珍珠吃起來像硬橡膠，而非柔嫩彈牙的點心。",
+      "audioW": "sail-listening/audio/G2-L13/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "compliment someone on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "就某事稱讚某人",
+      "colloc": "compliment the chef on the noodles（稱讚主廚的麵條）",
+      "ex": "Customers frequently compliment the shop owner on her springy handmade noodles.",
+      "exZh": "顧客經常稱讚這家店老闆娘手工製作的彈牙麵條。",
+      "audioW": "sail-listening/audio/G2-L13/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "sweet potato ball",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "地瓜球；QQ 蛋",
+      "colloc": "crispy sweet potato balls（酥脆地瓜球）",
+      "ex": "We waited in a long line for freshly fried sweet potato balls.",
+      "exZh": "我們排了很長的隊，只為買到現炸出爐的地瓜球。",
+      "audioW": "sail-listening/audio/G2-L13/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "rice cake",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "米糕；年糕",
+      "colloc": "chewy steamed rice cakes（彈牙的蒸年糕）",
+      "ex": "Traditional rice cakes are pounded patiently until they turn silky and elastic.",
+      "exZh": "傳統年糕必須耐心搗打，直到質地變得柔滑又有彈性。",
+      "audioW": "sail-listening/audio/G2-L13/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "fish ball",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "魚丸",
+      "colloc": "bouncy fish ball soup（彈牙魚丸湯）",
+      "ex": "A steaming bowl of fish ball soup warms everyone up on rainy nights.",
+      "exZh": "雨夜裡來一碗熱騰騰的魚丸湯，讓每個人都暖了起來。",
+      "audioW": "sail-listening/audio/G2-L13/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "break apart",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "碎裂；散開",
+      "colloc": "break apart easily（輕易散開）",
+      "ex": "Good dumpling wrappers hold juicy filling tightly and never break apart in water.",
+      "exZh": "好的水餃皮能緊緊包住多汁內餡，下水煮絕不會破散。",
+      "audioW": "sail-listening/audio/G2-L13/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "chew on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "咀嚼……；細咬……",
+      "colloc": "chew on tapioca pearls（細嚼珍珠粉圓）",
+      "ex": "Many Taiwanese students love to chew on bouncy pearls while studying late.",
+      "exZh": "許多臺灣學生熬夜讀書時，都喜歡嚼著彈牙的珍珠。",
+      "audioW": "sail-listening/audio/G2-L13/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "break down",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "分解；軟化瓦解",
+      "colloc": "break down under heat（受熱分解軟化）",
+      "ex": "If you boil noodles too long, the starch breaks down and turns soggy.",
+      "exZh": "如果麵條煮太久，澱粉結構就會瓦解，變得軟爛無味。",
+      "audioW": "sail-listening/audio/G2-L13/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "catch on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "流行起來；風靡",
+      "colloc": "catch on worldwide（風靡全球）",
+      "ex": "Bubble tea caught on globally because drinkers loved its playful chewy texture.",
+      "exZh": "珍珠奶茶之所以風靡全球，是因為消費者愛上它趣味十足的彈牙口感。",
+      "audioW": "sail-listening/audio/G2-L13/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "find one's way into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "成功打入……；逐漸進入……",
+      "colloc": "find its way into menus（逐漸打入菜單）",
+      "ex": "Taiwanese chewy desserts have gradually found their way into trendy European cafes.",
+      "exZh": "臺灣的彈牙系甜點已逐漸打入時髦的歐洲咖啡館。",
+      "audioW": "sail-listening/audio/G2-L13/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "stand out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "脫穎而出；顯得突出",
+      "colloc": "stand out from the crowd（在眾多食物中脫穎而出）",
+      "ex": "That stall's golden taro balls stand out for their crisp shell and elastic core.",
+      "exZh": "那攤的金黃芋圓以酥脆外殼與彈牙內芯在眾多攤位中脫穎而出。",
+      "audioW": "sail-listening/audio/G2-L13/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "melt in one's mouth",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "入口即化",
+      "colloc": "almost melt in your mouth（幾乎入口即化）",
+      "ex": "Western diners often admire desserts that melt in your mouth without any chew.",
+      "exZh": "西方食客往往推崇不用咀嚼、入口即化的甜點。",
+      "audioW": "sail-listening/audio/G2-L13/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "live up to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "符合（期待、標準）",
+      "colloc": "live up to high standards（符合高標準）",
+      "ex": "The famous night-market stall truly lived up to its glowing online reviews.",
+      "exZh": "這家知名的夜市攤位確實不負網路上一致好評的期待。",
+      "audioW": "sail-listening/audio/G2-L13/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "take pride in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "以……為榮",
+      "colloc": "take pride in craftsmanship（以手工技藝為榮）",
+      "ex": "Local artisans take great pride in crafting bouncy noodles completely by hand.",
+      "exZh": "在地職人對全手工製作出彈牙麵條的工藝深感自豪。",
+      "audioW": "sail-listening/audio/G2-L13/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "bring out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "帶出；襯托出（風味或口感）",
+      "colloc": "bring out natural sweetness（帶出天然甜味）",
+      "ex": "A pinch of sea salt can bring out the natural sweetness of taro.",
+      "exZh": "一小撮海鹽能襯托出芋頭本身的天然甜味。",
+      "audioW": "sail-listening/audio/G2-L13/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "go hand in hand",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "相輔相成；密不可分",
+      "colloc": "flavor and texture go hand in hand（風味與口感相輔相成）",
+      "ex": "In Taiwanese street snacks, rich flavor and bouncy texture always go hand in hand.",
+      "exZh": "在臺灣街頭小吃中，濃郁風味與彈牙口感總是密不可分。",
+      "audioW": "sail-listening/audio/G2-L13/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L13/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Many foreign visitors are puzzled when locals use a single letter as a culinary compliment.",
+      "zh": "許多外國訪客看到在地人用單一個字母來當作美食讚美時，都感到十分困惑。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c01.mp3",
+      "tokens": [
+        "Many foreign ",
+        {
+          "blank": "visitors"
+        },
+        " are ",
+        {
+          "blank": "puzzled"
+        },
+        " when locals use a ",
+        {
+          "blank": "single"
+        },
+        " letter as a ",
+        {
+          "blank": "culinary"
+        },
+        " ",
+        {
+          "blank": "compliment"
+        },
+        "."
+      ],
+      "choices": [
+        "simple",
+        "visitors",
+        "culinary",
+        "single",
+        "complement",
+        "puzzles",
+        "compliment",
+        "puzzled",
+        "visitor"
+      ],
+      "phraseNote": "compliment 指「讚美」，別與拼字相近的 complement（互補、補足）搞混。",
+      "tip": "注意 puzzled 字尾的 /d/ 音與 single、culinary 的重音位置，別把 compliment 聽成 complement。"
+    },
+    {
+      "id": "c02",
+      "text": "No single English term can fully convey the springy sensation of freshly cooked tapioca pearls.",
+      "zh": "沒有單一個英文詞彙能完整傳達現煮珍珠粉圓那股彈牙的感覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c02.mp3",
+      "tokens": [
+        "No single English ",
+        {
+          "blank": "term"
+        },
+        " can ",
+        {
+          "blank": "fully"
+        },
+        " ",
+        {
+          "blank": "convey"
+        },
+        " the springy ",
+        {
+          "blank": "sensation"
+        },
+        " of ",
+        {
+          "blank": "freshly"
+        },
+        " cooked tapioca pearls."
+      ],
+      "choices": [
+        "term",
+        "sensitive",
+        "convey",
+        "fleshly",
+        "sensation",
+        "freshly",
+        "fully",
+        "turn",
+        "conveys"
+      ],
+      "phraseNote": "convey a sensation（傳達某種感官感受）是描述飲食體驗的高頻搭配。",
+      "tip": "區分 term 與 turn 的字尾鼻音，並留意 freshly 與 cooked 的連音節奏。"
+    },
+    {
+      "id": "c03",
+      "text": "Because this unique texture barely translates into other languages, travelers must taste it themselves.",
+      "zh": "由於這種獨特口感幾乎無法翻譯成其他語言，旅客必須親自品嘗才能體會。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c03.mp3",
+      "tokens": [
+        "Because this ",
+        {
+          "blank": "unique"
+        },
+        " ",
+        {
+          "blank": "texture"
+        },
+        " ",
+        {
+          "blank": "barely"
+        },
+        " ",
+        {
+          "blank": "translates"
+        },
+        " into other languages, ",
+        {
+          "blank": "travelers"
+        },
+        " must taste it themselves."
+      ],
+      "choices": [
+        "lecture",
+        "travelers",
+        "texture",
+        "unique",
+        "traveler",
+        "translate",
+        "translates",
+        "rarely",
+        "barely"
+      ],
+      "phraseNote": "barely translate into... 表示「幾乎無法翻譯成……」，帶有語氣上的轉折鋪陳。",
+      "tip": "留意 texture 與 lecture 的字首差異，以及 barely（幾乎不）與 rarely（很少）的發音區別。"
+    },
+    {
+      "id": "c04",
+      "text": "Vendors carefully mash steamed sweet potatoes before shaping each adorable ball for hot frying.",
+      "zh": "攤販會細心地把蒸熟的地瓜壓成泥，再捏成一顆顆可愛的球下鍋油炸。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c04.mp3",
+      "tokens": [
+        "Vendors ",
+        {
+          "blank": "carefully"
+        },
+        " ",
+        {
+          "blank": "mash"
+        },
+        " ",
+        {
+          "blank": "steamed"
+        },
+        " sweet potatoes before ",
+        {
+          "blank": "shaping"
+        },
+        " each ",
+        {
+          "blank": "adorable"
+        },
+        " ball for hot frying."
+      ],
+      "choices": [
+        "mash",
+        "smash",
+        "affordable",
+        "adorable",
+        "shopping",
+        "carefully",
+        "steamed",
+        "steam",
+        "shaping"
+      ],
+      "phraseNote": "mash steamed sweet potatoes（把蒸熟的地瓜壓成泥）是製作地瓜球的第一步。",
+      "tip": "注意 mash 與 smash 的字首差異，以及 steamed 字尾 /d/ 與 sweet 的連讀。"
+    },
+    {
+      "id": "c05",
+      "text": "As the golden exterior cracks gently, the hollow interior offers a warm, stretchy bite.",
+      "zh": "當金黃外層輕輕脆裂開時，中空的內裡會帶來一股溫熱又有延展性的咬感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c05.mp3",
+      "tokens": [
+        "As the ",
+        {
+          "blank": "golden"
+        },
+        " ",
+        {
+          "blank": "exterior"
+        },
+        " ",
+        {
+          "blank": "cracks"
+        },
+        " gently, the hollow ",
+        {
+          "blank": "interior"
+        },
+        " ",
+        {
+          "blank": "offers"
+        },
+        " a warm, stretchy bite."
+      ],
+      "choices": [
+        "cracks",
+        "offers",
+        "crack",
+        "exterior",
+        "extreme",
+        "golden",
+        "interior",
+        "inferior",
+        "orders"
+      ],
+      "phraseNote": "exterior（外部）與 interior（內部）是一組經典反義詞，常並列描寫食物的層次對比。",
+      "tip": "聽辨 exterior 與 interior 時要抓住字首音節，並注意 cracks 與 offers 的第三人稱單數 -s。"
+    },
+    {
+      "id": "c06",
+      "text": "Unlike soft cakes that dissolve effortlessly, chewy rice cakes resist your teeth with gentle bounce.",
+      "zh": "不像入口輕鬆融化的鬆軟蛋糕，有嚼勁的年糕會以溫和的彈性抵抗牙齒的咬合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c06.mp3",
+      "tokens": [
+        {
+          "blank": "Unlike"
+        },
+        " soft cakes that ",
+        {
+          "blank": "dissolve"
+        },
+        " ",
+        {
+          "blank": "effortlessly"
+        },
+        ", ",
+        {
+          "blank": "chewy"
+        },
+        " rice cakes ",
+        {
+          "blank": "resist"
+        },
+        " your teeth with gentle bounce."
+      ],
+      "choices": [
+        "dissolve",
+        "assist",
+        "Unlike",
+        "Likely",
+        "chewy",
+        "resolve",
+        "effortless",
+        "effortlessly",
+        "resist"
+      ],
+      "phraseNote": "dissolve effortlessly（毫不費力地融化）常拿來與彈牙食物的回彈感作對比。",
+      "tip": "區分 dissolve（溶解）與 resolve（解決），以及副詞 effortlessly 結尾的 -ly。"
+    },
+    {
+      "id": "c07",
+      "text": "Dry biscuits crumble into tiny pieces, whereas handmade fish balls stay firm without breaking apart.",
+      "zh": "乾燥餅乾會碎裂成細小碎塊，而手工魚丸則能保持紮實、不會散開。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c07.mp3",
+      "tokens": [
+        "Dry biscuits ",
+        {
+          "blank": "crumble"
+        },
+        " into ",
+        {
+          "blank": "tiny"
+        },
+        " pieces, ",
+        {
+          "blank": "whereas"
+        },
+        " ",
+        {
+          "blank": "handmade"
+        },
+        " fish balls stay firm without breaking ",
+        {
+          "blank": "apart"
+        },
+        "."
+      ],
+      "choices": [
+        "wherever",
+        "tumble",
+        "shiny",
+        "handmade",
+        "whereas",
+        "tiny",
+        "a part",
+        "apart",
+        "crumble"
+      ],
+      "phraseNote": "break apart（碎裂、散開）與 crumble（崩碎）意思相近，whereas 引導強烈對比。",
+      "tip": "注意 crumble 與 tumble 的字首子音，以及 whereas 語調上揚帶出後半句反差。"
+    },
+    {
+      "id": "c08",
+      "text": "Diners love the striking contrast between icy shaved ice and warm, bouncy taro balls.",
+      "zh": "食客非常喜愛冰涼刨冰與溫熱彈牙芋圓之間的鮮明對比。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c08.mp3",
+      "tokens": [
+        "Diners love the ",
+        {
+          "blank": "striking"
+        },
+        " ",
+        {
+          "blank": "contrast"
+        },
+        " between ",
+        {
+          "blank": "icy"
+        },
+        " shaved ice and ",
+        {
+          "blank": "warm"
+        },
+        ", ",
+        {
+          "blank": "bouncy"
+        },
+        " taro balls."
+      ],
+      "choices": [
+        "bounce",
+        "icy",
+        "contrast",
+        "contact",
+        "striking",
+        "strict",
+        "spicy",
+        "bouncy",
+        "warm"
+      ],
+      "phraseNote": "striking contrast（鮮明的對比）可用來形容溫度、色澤或口感的雙重反差。",
+      "tip": "區分 contrast 與 contact 的字尾子音群，並留意 icy 與 spicy 的母音前子音。"
+    },
+    {
+      "id": "c09",
+      "text": "Silky rice noodles glide smoothly across your tongue while still keeping a firm, satisfying bite.",
+      "zh": "滑嫩的米線會順口滑過舌尖，同時依然保有紮實又令人滿足的咬勁。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c09.mp3",
+      "tokens": [
+        {
+          "blank": "Silky"
+        },
+        " rice noodles ",
+        {
+          "blank": "glide"
+        },
+        " ",
+        {
+          "blank": "smoothly"
+        },
+        " across your tongue while still ",
+        {
+          "blank": "keeping"
+        },
+        " a firm, ",
+        {
+          "blank": "satisfying"
+        },
+        " bite."
+      ],
+      "choices": [
+        "satisfying",
+        "satisfied",
+        "keeping",
+        "smoothly",
+        "Salty",
+        "glide",
+        "Silky",
+        "smooth",
+        "guide"
+      ],
+      "phraseNote": "glide smoothly（順口滑過）與 satisfying bite（令人滿足的一口）精準勾勒雙重口感。",
+      "tip": "注意 glide 與 guide 的 /l/ 音差別，並區分主動形容事物的 satisfying 與形容人的 satisfied。"
+    },
+    {
+      "id": "c10",
+      "text": "The steady rhythm of chewing chewy pearls can surprisingly heighten your enjoyment of milk tea.",
+      "zh": "咀嚼彈牙珍珠時那股穩定的節奏，竟能出乎意料地提升你喝奶茶的樂趣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c10.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "steady"
+        },
+        " ",
+        {
+          "blank": "rhythm"
+        },
+        " of ",
+        {
+          "blank": "chewing"
+        },
+        " chewy pearls can surprisingly ",
+        {
+          "blank": "heighten"
+        },
+        " your ",
+        {
+          "blank": "enjoyment"
+        },
+        " of milk tea."
+      ],
+      "choices": [
+        "chewing",
+        "heighten",
+        "reason",
+        "enjoyment",
+        "choosing",
+        "frighten",
+        "ready",
+        "steady",
+        "rhythm"
+      ],
+      "phraseNote": "heighten enjoyment（提升享受感）是高二常見的進階動詞搭配。",
+      "tip": "留意 rhythm 的重音在第一音節，以及 heighten（增強）與 frighten（驚嚇）的字首音。"
+    },
+    {
+      "id": "c11",
+      "text": "Creative chefs around the globe now elevate humble street textures into visually stunning desserts.",
+      "zh": "世界各地富有創意的廚師，如今將樸實的街頭口感提升成視覺上令人驚豔的甜點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c11.mp3",
+      "tokens": [
+        {
+          "blank": "Creative"
+        },
+        " chefs around the ",
+        {
+          "blank": "globe"
+        },
+        " now ",
+        {
+          "blank": "elevate"
+        },
+        " ",
+        {
+          "blank": "humble"
+        },
+        " street textures into ",
+        {
+          "blank": "visually"
+        },
+        " stunning desserts."
+      ],
+      "choices": [
+        "globe",
+        "Created",
+        "humble",
+        "global",
+        "evaluate",
+        "visual",
+        "visually",
+        "elevate",
+        "Creative"
+      ],
+      "phraseNote": "elevate A into B 表示「將 A 提升至 B 的層次」，別和 evaluate（評估）混淆。",
+      "tip": "辨聽 elevate 與 evaluate 的音節數差異，以及副詞 visually 結尾的 -ly。"
+    },
+    {
+      "id": "c12",
+      "text": "Simmering tapioca pearls in roasted brown sugar enriches both their deep color and sweet aroma.",
+      "zh": "用炒過的黑糖細火熬煮珍珠，能同時豐富它們深邃的色澤與香甜的氣味。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Simmering"
+        },
+        " tapioca pearls in ",
+        {
+          "blank": "roasted"
+        },
+        " brown sugar ",
+        {
+          "blank": "enriches"
+        },
+        " both their ",
+        {
+          "blank": "deep"
+        },
+        " color and sweet ",
+        {
+          "blank": "aroma"
+        },
+        "."
+      ],
+      "choices": [
+        "aroma",
+        "Summer",
+        "roasted",
+        "deep",
+        "aromas",
+        "enriches",
+        "Simmering",
+        "enrich",
+        "toasted"
+      ],
+      "phraseNote": "enrich both A and B（同時豐富 A 與 B）常用於描述烹調步驟帶來的雙重加分。",
+      "tip": "注意 roasted（烘焙／炒過）與 toasted（烤吐司般烘烤），以及 enriches 的 -es 音節。"
+    },
+    {
+      "id": "c13",
+      "text": "Ordinary wheat flour is a poor substitute whenever an authentic recipe calls for tapioca starch.",
+      "zh": "每當道地食譜需要木薯粉時，普通小麥麵粉都是很不理想的替代品。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Ordinary"
+        },
+        " wheat flour is a ",
+        {
+          "blank": "poor"
+        },
+        " ",
+        {
+          "blank": "substitute"
+        },
+        " whenever an ",
+        {
+          "blank": "authentic"
+        },
+        " ",
+        {
+          "blank": "recipe"
+        },
+        " calls for tapioca starch."
+      ],
+      "choices": [
+        "pour",
+        "receipt",
+        "substitute",
+        "authentic",
+        "Ordinary",
+        "poor",
+        "Order",
+        "institute",
+        "recipe"
+      ],
+      "phraseNote": "call for（需要某種材料）與 a poor substitute（糟糕的替代品）是料理語境核心片語。",
+      "tip": "務必區分 recipe（食譜）與 receipt（收據），並留意 substitute 的重音在第一音節。"
+    },
+    {
+      "id": "c14",
+      "text": "Our neighborhood bakery stayed faithful to traditional steaming methods rather than cutting corners.",
+      "zh": "我們社區的烘焙坊始終忠於傳統蒸製工法，而不願偷工減料。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c14.mp3",
+      "tokens": [
+        "Our ",
+        {
+          "blank": "neighborhood"
+        },
+        " bakery stayed ",
+        {
+          "blank": "faithful"
+        },
+        " to ",
+        {
+          "blank": "traditional"
+        },
+        " steaming ",
+        {
+          "blank": "methods"
+        },
+        " ",
+        {
+          "blank": "rather"
+        },
+        " than cutting corners."
+      ],
+      "choices": [
+        "tradition",
+        "faithful",
+        "methods",
+        "neighbor",
+        "fate",
+        "rather",
+        "traditional",
+        "whether",
+        "neighborhood"
+      ],
+      "phraseNote": "stay faithful to（忠於……）與 cut corners（偷工減料）形成鮮明職人態度對比。",
+      "tip": "聽辨 faithful 與 fate 的尾音，以及 rather than 的連音節奏。"
+    },
+    {
+      "id": "c15",
+      "text": "Once foreign guests taste freshly pounded mochi, they immediately grasp why locals praise it.",
+      "zh": "外國賓客只要嘗過現搗的麻糬，立刻就能領會為何在地人如此讚賞它。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c15.mp3",
+      "tokens": [
+        "Once ",
+        {
+          "blank": "foreign"
+        },
+        " guests taste ",
+        {
+          "blank": "freshly"
+        },
+        " ",
+        {
+          "blank": "pounded"
+        },
+        " mochi, they ",
+        {
+          "blank": "immediately"
+        },
+        " ",
+        {
+          "blank": "grasp"
+        },
+        " why locals praise it."
+      ],
+      "choices": [
+        "grasp",
+        "pounded",
+        "foreign",
+        "pounding",
+        "forest",
+        "immediately",
+        "gasp",
+        "immediate",
+        "freshly"
+      ],
+      "phraseNote": "grasp（領會、理解）在此不是「用手抓」，而是抽象的「完全懂了」。",
+      "tip": "注意 grasp（領會）與 gasp（倒抽一口氣）的 /r/ 音差別，以及 pounded 的 -ed 尾音。"
+    },
+    {
+      "id": "c16",
+      "text": "Resting the kneaded dough in a cool room helps enhance the bounce of homemade noodles.",
+      "zh": "把揉好的麵糰放在涼爽的空間醒麵，有助於增強手工麵條的彈性。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c16.mp3",
+      "tokens": [
+        {
+          "blank": "Resting"
+        },
+        " the kneaded ",
+        {
+          "blank": "dough"
+        },
+        " in a ",
+        {
+          "blank": "cool"
+        },
+        " room helps ",
+        {
+          "blank": "enhance"
+        },
+        " the bounce of ",
+        {
+          "blank": "homemade"
+        },
+        " noodles."
+      ],
+      "choices": [
+        "dough",
+        "though",
+        "Testing",
+        "entrance",
+        "Resting",
+        "homemade",
+        "cool",
+        "enhance",
+        "cold"
+      ],
+      "phraseNote": "enhance the bounce（增強彈性）是講解麵食科學時的常用動詞搭配。",
+      "tip": "dough（麵糰）的 gh 不發音，聽起來像 /doʊ/，別與 though（雖然）混在一起。"
+    },
+    {
+      "id": "c17",
+      "text": "Overcooked noodles break down quickly and resemble soggy paste instead of a lively dish.",
+      "zh": "煮過頭的麵條會很快軟爛分解，看起來像濕糊的漿糊，而非充滿生命力的佳餚。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c17.mp3",
+      "tokens": [
+        {
+          "blank": "Overcooked"
+        },
+        " noodles break down ",
+        {
+          "blank": "quickly"
+        },
+        " and ",
+        {
+          "blank": "resemble"
+        },
+        " ",
+        {
+          "blank": "soggy"
+        },
+        " paste instead of a ",
+        {
+          "blank": "lively"
+        },
+        " dish."
+      ],
+      "choices": [
+        "lovely",
+        "soggy",
+        "Overlooked",
+        "lively",
+        "assemble",
+        "foggy",
+        "quickly",
+        "Overcooked",
+        "resemble"
+      ],
+      "phraseNote": "break down（結構瓦解、軟爛）搭配 resemble（像……）生動描繪烹調失敗的結果。",
+      "tip": "區分 Overcooked（煮過頭）與 Overlooked（忽略），以及 resemble 與 assemble。"
+    },
+    {
+      "id": "c18",
+      "text": "Taiwanese bubble tea caught on worldwide because young drinkers loved chewing on bouncy pearls.",
+      "zh": "臺灣珍珠奶茶之所以風靡全球，是因為年輕消費者愛上咀嚼彈牙珍珠的樂趣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c18.mp3",
+      "tokens": [
+        "Taiwanese bubble tea ",
+        {
+          "blank": "caught"
+        },
+        " on ",
+        {
+          "blank": "worldwide"
+        },
+        " because young ",
+        {
+          "blank": "drinkers"
+        },
+        " loved ",
+        {
+          "blank": "chewing"
+        },
+        " on ",
+        {
+          "blank": "bouncy"
+        },
+        " pearls."
+      ],
+      "choices": [
+        "bouncy",
+        "bounce",
+        "drinking",
+        "caught",
+        "taught",
+        "drinkers",
+        "world",
+        "chewing",
+        "worldwide"
+      ],
+      "phraseNote": "catch on（流行起來、風靡）的過去式是 caught on，與 chew on（咀嚼）前後呼應。",
+      "tip": "留意 caught on 的連音 /kɔːt ɑn/，別聽成 taught on。"
+    },
+    {
+      "id": "c19",
+      "text": "Chewy Taiwanese desserts have gradually found their way into stylish cafes across major capitals.",
+      "zh": "臺灣的彈牙系甜點已逐漸打入各大首都的時髦咖啡館。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/c19.mp3",
+      "tokens": [
+        {
+          "blank": "Chewy"
+        },
+        " Taiwanese desserts have ",
+        {
+          "blank": "gradually"
+        },
+        " ",
+        {
+          "blank": "found"
+        },
+        " their way into ",
+        {
+          "blank": "stylish"
+        },
+        " cafes across major ",
+        {
+          "blank": "capitals"
+        },
+        "."
+      ],
+      "choices": [
+        "gradual",
+        "Chilly",
+        "founded",
+        "Chewy",
+        "found",
+        "stylish",
+        "gradually",
+        "capital",
+        "capitals"
+      ],
+      "phraseNote": "find one's way into... 表示「逐漸進入、成功打入（某個市場或空間）」。",
+      "tip": "注意 found（find 的過去分詞）與 founded（創立）的語意與發音差異。"
+    },
+    {
+      "id": "c20",
+      "text": "In Taiwanese street food, rich savory flavor and springy texture always go hand in hand.",
+      "zh": "在臺灣街頭美食中，濃郁鹹香的風味與彈牙口感總是相輔相成。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/c20.mp3",
+      "tokens": [
+        "In Taiwanese ",
+        {
+          "blank": "street"
+        },
+        " food, rich ",
+        {
+          "blank": "savory"
+        },
+        " flavor and ",
+        {
+          "blank": "springy"
+        },
+        " ",
+        {
+          "blank": "texture"
+        },
+        " always go ",
+        {
+          "blank": "hand"
+        },
+        " in hand."
+      ],
+      "choices": [
+        "texture",
+        "savory",
+        "hands",
+        "springy",
+        "saving",
+        "street",
+        "sweet",
+        "hand",
+        "stringy"
+      ],
+      "phraseNote": "go hand in hand（相輔相成、密不可分）是寫作與聽力都極為實用的慣用語。",
+      "tip": "區分 savory（鹹香的）與 sweet（甜的），以及 springy（有彈性的）與 stringy（多纖維的）。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "compliment / puzzle",
+      "sentence": "Foreign diners are often puzzled when a Taiwanese friend praises a bowl of noodles with just a single letter, not realizing it is actually the highest culinary compliment.",
+      "sentenceZh": "外國食客聽到臺灣朋友只用一個字母就稱讚一碗麵時常感到困惑，卻不知道這其實是最高等級的美食讚美。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m01.mp3",
+      "prompt": "說話者最想傳達哪一個觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "外國食客普遍不喜歡臺灣麵條過於彈牙的口感"
+        },
+        {
+          "key": "B",
+          "text": "臺灣人習慣用簡短字母抱怨餐點品質不佳"
+        },
+        {
+          "key": "C",
+          "text": "那個讓外國人疑惑的單一字母，在臺灣飲食文化中其實是極高讚美"
+        },
+        {
+          "key": "D",
+          "text": "臺灣麵店為了節省印刷成本，才在菜單上使用英文縮寫"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "句中用 not realizing（卻沒意識到）點出外國人的困惑與在地實際含義之間的文化落差。",
+      "phraseNote": "culinary compliment（美食讚美）；not realizing...（卻未察覺……）。",
+      "tip": "聽到 not realizing 與 actually 時，後面的子句就是說話者真正想強調的重點。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "barely / translate",
+      "sentence": "Although dictionaries try to translate that beloved texture as 'chewy' or 'bouncy,' those English words barely scratch the surface of what Taiwanese eaters truly appreciate.",
+      "sentenceZh": "雖然字典試圖把那種受人喜愛的口感翻譯成「有嚼勁」或「有彈性」，但這些英文詞彙幾乎只觸及臺灣食客真正欣賞的皮毛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m02.mp3",
+      "prompt": "說話者對字典裡的英文翻譯抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為現有英文譯詞遠遠不足以傳達這種口感的豐富層次"
+        },
+        {
+          "key": "B",
+          "text": "認為把口感翻成英文反而讓臺灣小吃失去在地特色"
+        },
+        {
+          "key": "C",
+          "text": "認為外國字典完全把這種口感翻譯成相反的意思"
+        },
+        {
+          "key": "D",
+          "text": "認為英文裡已經有足夠精準的單字可以取代臺灣說法"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "barely scratch the surface（僅觸及皮毛）明確表達翻譯遠不夠完整，屬於保留與惋惜的態度。",
+      "phraseNote": "scratch the surface（只觸及表面、遠未深入）。",
+      "tip": "聽到 Although 先預期轉折，重心放在後半句的 barely 否定語氣。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "dissolve / resistance",
+      "sentence": "Whereas many Western desserts are praised for dissolving effortlessly on the tongue, Taiwanese treats earn admiration precisely because they offer gentle resistance to every bite.",
+      "sentenceZh": "許多西方甜點因入口毫不費力即化而受讚譽，臺灣點心則恰好是因為每一口都帶有溫和的回彈阻力而贏得喜愛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m03.mp3",
+      "prompt": "這句話主要呈現出哪種飲食文化的差異？",
+      "options": [
+        {
+          "key": "A",
+          "text": "西方甜點普遍比臺灣點心更注重天然食材與甜度控制"
+        },
+        {
+          "key": "B",
+          "text": "臺灣人排斥所有入口即化的西式蛋糕與布丁"
+        },
+        {
+          "key": "C",
+          "text": "西方食客認為有嚼勁的食物難以消化，因此完全不吃"
+        },
+        {
+          "key": "D",
+          "text": "西方偏好入口即化的細膩感，臺灣則欣賞帶有溫和回彈阻力的咬感"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Whereas（然而）引導東西方飲食美學的對照，precisely because 點出臺灣口感之所以迷人的核心。",
+      "phraseNote": "dissolve effortlessly（輕鬆融化）；offer gentle resistance（提供溫和阻力）。",
+      "tip": "抓取對比連接詞 Whereas，將前後兩端的特徵（dissolving vs. resistance）精準配對。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "exterior / interior",
+      "sentence": "A great sweet potato ball should never feel greasy or heavy; instead, its paper-thin exterior should crack lightly before revealing a warm, stretchy interior.",
+      "sentenceZh": "一顆優秀的地瓜球絕不該讓人覺得油膩沉重；相反地，它薄如紙的外層應該輕脆裂開，接著展現溫熱又富延展性的內裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m04.mp3",
+      "prompt": "在說話者眼中，優質地瓜球的關鍵標準是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "外皮必須厚實耐炸，才能把內餡完整鎖住不外漏"
+        },
+        {
+          "key": "B",
+          "text": "必須兼具輕脆不油膩的外殼與溫熱彈牙的內裡層次"
+        },
+        {
+          "key": "C",
+          "text": "放涼之後再吃，外皮才會比剛起鍋時更加酥脆"
+        },
+        {
+          "key": "D",
+          "text": "內餡一定要填滿地瓜泥，不能留有任何中空空間"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "never...; instead... 結構先排除NG狀態（油膩沉重），再給出理想口感（薄脆外層＋彈牙內裡）。",
+      "phraseNote": "paper-thin（薄如紙的）；reveal（展現、露出）。",
+      "tip": "聽到 instead 後面接著的是說話者真正推崇的標準，留意 exterior 與 interior 的層次描述。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "crumble / break apart",
+      "sentence": "If a fish ball crumbles the moment your chopsticks press against it, locals immediately know it lacked proper kneading rather than fresh fish.",
+      "sentenceZh": "如果一顆魚丸在筷子一夾下去的瞬間就碎裂散開，在地人立刻就知道問題出在缺乏充分捶打揉製，而非魚肉不夠新鮮。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m05.mp3",
+      "prompt": "根據說話者，魚丸一夾就碎通常反映出什麼問題？",
+      "options": [
+        {
+          "key": "A",
+          "text": "製作過程中沒有充分捶打揉捏以形成彈性"
+        },
+        {
+          "key": "B",
+          "text": "店家使用了不新鮮或冷凍過久的魚漿原料"
+        },
+        {
+          "key": "C",
+          "text": "顧客夾取魚丸時力道過大，破壞了完整外型"
+        },
+        {
+          "key": "D",
+          "text": "魚丸在湯裡煮的時間太短，中心還沒熟透"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "rather than（而非）用來排除「魚肉不新鮮」，把真正原因鎖定在 lacked proper kneading。",
+      "phraseNote": "the moment...（一……就……）；rather than（而非）。",
+      "tip": "聽到 rather than 要立刻切開「真正原因」與「被排除的誤解」，別選到被否定的選項。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "contrast / heighten",
+      "sentence": "Adding warm, chewy taro balls over a mountain of shaved ice isn't just for decoration—the sudden contrast in both temperature and texture heightens every spoonful.",
+      "sentenceZh": "在堆得像小山般的刨冰上放溫熱彈牙的芋圓不只是為了裝飾——溫度與口感上的瞬間反差，能讓每一口都更上一層樓。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m06.mp3",
+      "prompt": "說話者為何提到刨冰與溫熱芋圓的搭配？",
+      "options": [
+        {
+          "key": "A",
+          "text": "想說明溫熱芋圓容易讓刨冰快速融化，影響賣相"
+        },
+        {
+          "key": "B",
+          "text": "想指出這道冰品最大的賣點在於色彩繽紛的擺盤"
+        },
+        {
+          "key": "C",
+          "text": "想強調冷熱與軟彈的雙重對比，能大幅提升品嘗體驗"
+        },
+        {
+          "key": "D",
+          "text": "想建議店家將芋圓事先冰鎮，口感才會更一致"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "isn't just for decoration（不只是為了裝飾）先否定表面看法，破折號後給出核心功能（雙重對比提升風味）。",
+      "phraseNote": "a mountain of（堆積如山的）；heighten every spoonful（讓每一口更令人享受）。",
+      "tip": "留意 isn't just... 後面往往會接真正更深層的原因。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "rhythm / chew",
+      "sentence": "Food psychologists point out that the steady rhythm of chewing elastic snacks actually helps people unwind, which may explain why bubble tea feels so comforting after a stressful day.",
+      "sentenceZh": "飲食心理學家指出，咀嚼富彈性點心時的穩定節奏其實有助於人們放鬆，這或許能解釋為何忙碌一天後喝珍奶如此療癒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m07.mp3",
+      "prompt": "說話者引用飲食心理學家的觀點，是為了說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "喝珍珠奶茶時因為糖分偏高，才讓人產生短暫的亢奮感"
+        },
+        {
+          "key": "B",
+          "text": "壓力大時吃太硬的食物容易造成下巴疲勞與消化不良"
+        },
+        {
+          "key": "C",
+          "text": "珍珠奶茶之所以受歡迎，主要是因為價格親民又方便購買"
+        },
+        {
+          "key": "D",
+          "text": "彈牙點心帶來的規律咀嚼節奏，具有安撫情緒與舒壓的效果"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "helps people unwind（幫助人放鬆）與 feels so comforting（讓人感到療癒）前後呼應，點出咀嚼節奏的心理作用。",
+      "phraseNote": "unwind（放鬆、卸下壓力）；point out（指出）。",
+      "tip": "抓住因果銜接詞 which may explain why，就能迅速抓到這句話的核心推論。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "substitute / faithful",
+      "sentence": "Some overseas shops try to cut costs by substituting cheaper wheat starch for tapioca, yet loyal customers can spot the difference after a single bite.",
+      "sentenceZh": "有些海外店家試圖用較便宜的小麥澱粉取代木薯粉來降低成本，但忠實顧客只要咬一口就能察覺差別。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m08.mp3",
+      "prompt": "說話者對海外店家更換原料的做法有什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "肯定店家靈活運用在地原料，成功降低售價"
+        },
+        {
+          "key": "B",
+          "text": "認為偷換原料逃不過老饕的嘴，難以維持原本口碑"
+        },
+        {
+          "key": "C",
+          "text": "覺得小麥澱粉與木薯粉在口感上幾乎完全沒有差異"
+        },
+        {
+          "key": "D",
+          "text": "認為顧客只在乎飲料甜度，不太會注意到珍珠原料"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "yet（然而）帶出轉折，spot the difference after a single bite（一口就能識破）暗示這種省成本的做法得不償失。",
+      "phraseNote": "cut costs（降低成本）；substitute A for B（用 A 取代 B）。",
+      "tip": "注意 substitute A for B 的方向，以及轉折詞 yet 後面傳達的負面評價。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "elevate / culinary",
+      "sentence": "Rather than treating night-market snacks as simple comfort food, young Taiwanese chefs are elevating those familiar bouncy textures into Michelin-level tasting courses.",
+      "sentenceZh": "年輕的臺灣主廚並未把夜市小吃僅視為平價療癒食物，而是將那些熟悉的彈牙口感提升為米其林等級的品嘗套餐。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m09.mp3",
+      "prompt": "關於年輕臺灣主廚的做法，下列哪項最符合說話者的描述？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他們以創新手法將在地彈牙口感帶入精緻餐飲殿堂"
+        },
+        {
+          "key": "B",
+          "text": "他們認為夜市小吃過於油膩，決定全面改做西式甜點"
+        },
+        {
+          "key": "C",
+          "text": "他們擔心精緻餐飲會讓傳統小吃失去原本的親民價格"
+        },
+        {
+          "key": "D",
+          "text": "他們只保留傳統食材的外觀，完全放棄彈牙的口感特色"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Rather than（並非……而是）對照傳統印象與新世代的創新，elevating... into... 展現高度肯定的語氣。",
+      "phraseNote": "comfort food（療癒系家常食物）；tasting course（精緻品嘗套餐）。",
+      "tip": "聽到 Rather than 先把前面歸類為「過去或一般看法」，重點看後半句主詞正在推動的新趨勢。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "resemble / break down",
+      "sentence": "Timing is everything when boiling pearls: pull them out too early and the center feels chalky, but leave them in too long and they break down until they resemble mush.",
+      "sentenceZh": "煮珍珠時火候與時間就是一切：太早撈起中心會粉粉硬硬的，煮太久又會軟爛瓦解到像糊狀一樣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m10.mp3",
+      "prompt": "說話者想藉這句話強調煮珍珠的哪個要點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要選用頂級木薯粉，煮久一點也不必擔心軟爛"
+        },
+        {
+          "key": "B",
+          "text": "珍珠稍微煮久一點比較安全，免得中心沒熟透"
+        },
+        {
+          "key": "C",
+          "text": "烹煮時間必須精準拿捏，過短或過長都會毀掉理想口感"
+        },
+        {
+          "key": "D",
+          "text": "煮完珍珠後立刻泡冰水，就能補救原本沒煮熟的中心"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Timing is everything（時間就是一切）破題，接著用 too early... too long... 說明兩個極端的失敗結果。",
+      "phraseNote": "pull out（撈出、取出）；break down（軟化分解）。",
+      "tip": "句首的主題句 Timing is everything 已直接給出答案方向，後面兩組對照用來佐證。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "visually / enrich",
+      "sentence": "Coating freshly boiled pearls in warm brown sugar syrup doesn't merely enrich their sweetness—it also gives them a glossy shine that looks visually irresistible.",
+      "sentenceZh": "把剛煮好的珍珠裹上溫熱黑糖漿，不只是讓甜味更豐富——也賦予它們視覺上令人難以抗拒的晶亮光澤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m11.mp3",
+      "prompt": "說話者認為裹上黑糖漿帶來什麼雙重效果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "既能延長珍珠的保存期限，又能避免彼此黏成一團"
+        },
+        {
+          "key": "B",
+          "text": "既能降低整體的熱量負擔，又能掩蓋木薯粉的生味"
+        },
+        {
+          "key": "C",
+          "text": "既能讓珍珠的外層變得酥脆，又能讓飲品更冰涼"
+        },
+        {
+          "key": "D",
+          "text": "既能豐富香甜滋味，又能增添誘人的晶亮外觀"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "doesn't merely A—it also B（不只是 A，而且還 B）是典型的「雙重優點」遞進句型。",
+      "phraseNote": "coat A in B（把 A 裹上一層 B）；glossy shine（晶亮光澤）。",
+      "tip": "聽到 doesn't merely... also... 時，答案通常同時涵蓋前後兩項好處。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "grasp / soul",
+      "sentence": "You can read ten guidebooks about Taiwanese street food, yet you will never truly grasp its soul until you stand by a night-market stall and bite into a sizzling snack.",
+      "sentenceZh": "你可以讀上十本介紹臺灣街頭美食的旅遊指南，但除非你親自站在夜市攤位旁咬下一口熱騰騰的小吃，否則永遠無法真正領會它的靈魂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m12.mp3",
+      "prompt": "說話者最想給外國旅客什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "出發前應該多閱讀旅遊指南，才不會在夜市點錯餐點"
+        },
+        {
+          "key": "B",
+          "text": "唯有親身走進夜市現場品嘗，才能真正體會臺灣小吃的精髓"
+        },
+        {
+          "key": "C",
+          "text": "臺灣夜市環境太過嘈雜，建議外帶回飯店慢慢享用"
+        },
+        {
+          "key": "D",
+          "text": "光靠閱讀就能充分理解臺灣飲食文化的背景與特色"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "never truly grasp... until...（直到……才真正領會）強調親身體驗遠勝紙上閱讀。",
+      "phraseNote": "guidebook（旅遊指南）；sizzling（滋滋作響、熱騰騰的）。",
+      "tip": "抓準 never... until... 這個強調句型，重心落在 until 後面的實際行動。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "catch on / find one's way into",
+      "sentence": "What began as an everyday Taiwanese after-school drink has caught on so rapidly that chewy pearls have now found their way into pastries, pizzas, and even ice cream abroad.",
+      "sentenceZh": "原本只是臺灣學生放學後的日常飲品，如今風靡得如此迅速，連海外的烘焙點心、披薩甚至冰淇淋裡都開始出現彈牙珍珠的身影。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m13.mp3",
+      "prompt": "說話者用這句話想凸顯什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "臺灣彈牙文化已跨出飲品框架，在全球各地衍生出多元創意料理"
+        },
+        {
+          "key": "B",
+          "text": "海外餐廳隨意把珍珠加進披薩，已引起臺灣民眾強烈不滿"
+        },
+        {
+          "key": "C",
+          "text": "珍珠奶茶在臺灣本地的人氣已不如過去，因此轉往海外發展"
+        },
+        {
+          "key": "D",
+          "text": "放學後的學生族群仍是全球珍珠甜點最主要的消費主力"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "What began as... has caught on so rapidly that... 呈現從日常飲料躍升為全球創意食材的驚人擴散力。",
+      "phraseNote": "after-school drink（放學後飲品）；find one's way into（逐漸打入、出現在……之中）。",
+      "tip": "留意 so... that... 帶出的結果子句，就能掌握說話者驚嘆的趨勢。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "smooth / glide",
+      "sentence": "When visitors try handmade rice noodles for the first time, they are often amazed that a strand can glide so smoothly across the palate while still refusing to turn mushy.",
+      "sentenceZh": "當訪客初次品嘗手工米線時，常會驚訝於一根麵條竟能如此滑順地滑過味蕾，卻又絲毫不顯軟爛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m14.mp3",
+      "prompt": "初次品嘗手工米線的訪客為何感到驚訝？",
+      "options": [
+        {
+          "key": "A",
+          "text": "沒想到米線的份量如此驚人，吃起來非常有飽足感"
+        },
+        {
+          "key": "B",
+          "text": "沒想到手工米線的烹調時間比一般義大利麵長許多"
+        },
+        {
+          "key": "C",
+          "text": "沒想到米線能同時兼具滑順入口與不軟爛的雙重質地"
+        },
+        {
+          "key": "D",
+          "text": "沒想到湯頭味道極為清淡，完全沒有添加任何調味料"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "amazed that... while still... 凸顯「滑順」與「不軟爛」看似矛盾卻完美並存的驚喜感。",
+      "phraseNote": "palate（味蕾、上顎）；turn mushy（變得軟爛）。",
+      "tip": "注意 while still 連接的兩個看似相反的特質，這正是驚訝的來源。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "take pride in / faithful",
+      "sentence": "Even though automated machines could triple daily output, the third-generation mochi maker still takes pride in pounding sticky rice by hand to stay faithful to his grandfather's craft.",
+      "sentenceZh": "即使自動化機器能讓每日產量翻三倍，這位第三代麻糬師傅依然以手工搗打糯米為榮，只為忠實延續祖父的手藝。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m15.mp3",
+      "prompt": "這位第三代麻糬師傅堅持手工製作的主要原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為店內空間狹小，無法擺放大型自動化機器"
+        },
+        {
+          "key": "B",
+          "text": "因為手工搗打的成本比購買機器還要低廉許多"
+        },
+        {
+          "key": "C",
+          "text": "因為當地顧客根本不接受任何機器製作的食品"
+        },
+        {
+          "key": "D",
+          "text": "因為他珍視家族傳承的手藝，不願為了產量犧牲傳統精神"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even though（儘管）帶出產量誘因，後半句的 takes pride in 與 stay faithful to 明確展現對職人傳承的堅持。",
+      "phraseNote": "triple daily output（使日產量增為三倍）；stay faithful to（忠於……）。",
+      "tip": "聽到 Even though 先知道前半句是被師傅放棄的考量，真正動機在後半句。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "enhance / bring out",
+      "sentence": "Don't underestimate a tiny pinch of sea salt in sweet taro paste—it quietly brings out the root's natural sweetness while enhancing its creamy finish.",
+      "sentenceZh": "別小看甜芋泥裡那一小撮海鹽——它能悄悄帶出芋頭本身的天然甜味，同時提升綿密滑順的尾韻。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m16.mp3",
+      "prompt": "說話者為什麼特別提到在甜芋泥裡加海鹽？",
+      "options": [
+        {
+          "key": "A",
+          "text": "想提醒大家海鹽加太多會蓋過芋頭原本的香氣"
+        },
+        {
+          "key": "B",
+          "text": "想說明微量海鹽能畫龍點睛，讓甜味更立體、口感更滑順"
+        },
+        {
+          "key": "C",
+          "text": "想抱怨現代甜點師傅過度依賴鹽巴來掩飾食材瑕疵"
+        },
+        {
+          "key": "D",
+          "text": "想建議怕甜的消費者直接改吃鹹口味的芋頭料理"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Don't underestimate（別小看）提醒聽眾注意細節，破折號後說明海鹽的雙重加分效果。",
+      "phraseNote": "a pinch of（一小撮）；creamy finish（綿密滑順的尾韻）。",
+      "tip": "聽到 Don't underestimate 表示說話者非常推崇這個看似不起眼的小技巧。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "live up to / stand out",
+      "sentence": "Dozens of night-market stalls advertise bouncy sweet potato balls, yet only a handful truly live up to the hype and stand out for their airy crunch.",
+      "sentenceZh": "數十個夜市攤位都標榜自家地瓜球彈牙好吃，但真正名副其實、以輕盈酥脆脫穎而出的卻屈指可數。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m17.mp3",
+      "prompt": "說話者對夜市裡眾多地瓜球攤位的評價為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "雖然選擇眾多，但真正水準出眾、不負盛名的攤位其實很少"
+        },
+        {
+          "key": "B",
+          "text": "只要是有打廣告的知名攤位，口感水準幾乎都一樣優秀"
+        },
+        {
+          "key": "C",
+          "text": "多數攤位已經放棄製作地瓜球，改賣其他新潮點心"
+        },
+        {
+          "key": "D",
+          "text": "地瓜球本來就很難做得酥脆，不該對夜市攤販要求太高"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Dozens of... yet only a handful（數十家……但僅少數幾家）清楚傳達「良莠不齊、精品罕見」的觀點。",
+      "phraseNote": "live up to the hype（名副其實、不負炒作期待）；only a handful（寥寥無幾）。",
+      "tip": "注意 only a handful（屈指可數）這個限縮語氣，與前面 Dozens of 形成強烈對比。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "go hand in hand / satisfying",
+      "sentence": "To most Taiwanese food lovers, flavor alone can never make a dish truly memorable; aroma and bouncy texture must go hand in hand to create a deeply satisfying meal.",
+      "sentenceZh": "對多數臺灣美食愛好者而言，光靠味道本身永遠無法讓一道菜真正令人難忘；香氣與彈牙口感必須相輔相成，才能造就令人深深滿足的一餐。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m18.mp3",
+      "prompt": "根據說話者，一道菜要讓臺灣饕客難忘需要具備什麼條件？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要湯頭夠濃郁，麵條軟一點也完全不影響整體評價"
+        },
+        {
+          "key": "B",
+          "text": "擺盤精緻度比食物本身的香氣與口感更重要"
+        },
+        {
+          "key": "C",
+          "text": "不能只靠單一風味，必須同時結合香氣與彈牙口感"
+        },
+        {
+          "key": "D",
+          "text": "餐點份量一定要大，才能讓食客產生真正的滿足感"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "flavor alone can never...; aroma and bouncy texture must go hand in hand 強調缺一不可的整體美學。",
+      "phraseNote": "go hand in hand（相輔相成）；deeply satisfying（令人深深滿足的）。",
+      "tip": "抓準 alone can never 的否定語氣，以及 must go hand in hand 的必要條件。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "melt in one's mouth / chew on",
+      "sentence": "My French cousin used to think only pastries that melt in your mouth counted as fine desserts, until a bowl of warm taro-ball soup made her fall in love with having something playful to chew on.",
+      "sentenceZh": "我的法國表姊以前總以為只有入口即化的糕點才算精緻甜點，直到一碗溫熱的芋圓湯讓她愛上了嘴裡有東西可以俏皮咀嚼的樂趣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/m19.mp3",
+      "prompt": "關於說話者的法國表姊，下列敘述何者正確？",
+      "options": [
+        {
+          "key": "A",
+          "text": "她至今仍然無法接受中式熱甜湯的吃法與甜度"
+        },
+        {
+          "key": "B",
+          "text": "她原本就很喜歡有嚼勁的亞洲點心，特別專程來臺灣尋找"
+        },
+        {
+          "key": "C",
+          "text": "她認為法式糕點因為太過甜膩，應該全面加入芋圓改良"
+        },
+        {
+          "key": "D",
+          "text": "她在品嘗溫熱芋圓湯後，改變了原本對精緻甜點的單一標準"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "used to think... until...（過去總以為……直到……）是典型的「觀念轉變」敘事句型。",
+      "phraseNote": "used to（過去曾經）；count as（算得上是……）。",
+      "tip": "聽到 used to 就要留意後面 until 帶出的轉折事件與態度改變。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "pronunciation / convey",
+      "sentence": "Though the letter looks English on the page, its lively pronunciation and rich meaning belong unmistakably to Taiwan, conveying a whole philosophy of joyful eating.",
+      "sentenceZh": "雖然這個字母印在紙面上看起來像英文，但它在臺灣生動的讀音與豐富內涵無疑專屬於這片土地，傳達出一整套快樂飲食的哲學。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/m20.mp3",
+      "prompt": "說話者最後如何總結這個字母在臺灣飲食中的地位？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它原本是英國殖民時期留下的外來語，後來逐漸被遺忘"
+        },
+        {
+          "key": "B",
+          "text": "它雖借用英文字母外型，卻已成為代表臺灣飲食哲學的獨特文化符號"
+        },
+        {
+          "key": "C",
+          "text": "它的發音太過複雜，導致年輕一代已很少在日常對話中使用"
+        },
+        {
+          "key": "D",
+          "text": "它只適用於形容珍珠奶茶，並不適合拿來評價其他傳統料理"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Though... belong unmistakably to Taiwan（雖外觀像英文，卻無疑屬於臺灣）總結其本土化與文化象徵意義。",
+      "phraseNote": "unmistakably（無可置疑地）；a philosophy of（一套……的哲學）。",
+      "tip": "聽懂 Though 引導的讓步後，主句的 belong unmistakably to Taiwan 即是全句結論。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Why does this night-market menu have the letter Q next to the fish ball soup?",
+      "stemZh": "為什麼這個夜市菜單上在魚丸湯旁邊印了一個 Q 字？",
+      "stemAudio": "sail-listening/audio/G2-L13/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It's the quickest way to walk back to the train station.",
+          "zh": "那是走回火車站最快的一條路。",
+          "audio": "sail-listening/audio/G2-L13/r01_a.mp3",
+          "trap": "同音聯想：看到 Q 或快速聯想到 quickest，與菜單標記無關。"
+        },
+        {
+          "key": "B",
+          "text": "That's how locals describe a wonderfully bouncy, springy texture.",
+          "zh": "那是當地人用來形容極具彈性、Q 彈口感的說法。",
+          "audio": "sail-listening/audio/G2-L13/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, I prefer ordering my soup without any green onions.",
+          "zh": "其實我點湯的時候比較喜歡不要加蔥花。",
+          "audio": "sail-listening/audio/G2-L13/r01_c.mp3",
+          "trap": "答非所問：只講自己的點餐偏好，沒有解釋菜單上 Q 的意思。"
+        },
+        {
+          "key": "D",
+          "text": "The vendor usually closes his stall right before midnight.",
+          "zh": "那位攤販通常在午夜前就會收攤。",
+          "audio": "sail-listening/audio/G2-L13/r01_d.mp3",
+          "trap": "文意離題：只聊攤販營業時間，沒回答符號含義。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "letter Q next to fish ball soup ↔ how locals describe a wonderfully bouncy, springy texture",
+      "explanation": "對方詢問夜市菜單上魚丸湯旁的「Q」代表什麼，(B) 直接解釋這是當地人形容彈牙口感的標記，最自然準確。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "How did you like the handmade taro balls we tried at Jiufen?",
+      "stemZh": "你覺得我們在九份吃的手工芋圓怎麼樣？",
+      "stemAudio": "sail-listening/audio/G2-L13/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They were amazing—so chewy and fragrant, especially over shaved ice.",
+          "zh": "超讚的——又彈牙又香，尤其是配刨冰吃的時候。",
+          "audio": "sail-listening/audio/G2-L13/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I left my umbrella on the bus heading up the mountain.",
+          "zh": "我把雨傘忘在開上山的公車上了。",
+          "audio": "sail-listening/audio/G2-L13/r02_b.mp3",
+          "trap": "文意離題：談的是搭車掉傘，而非芋圓的口感評價。"
+        },
+        {
+          "key": "C",
+          "text": "You can buy a round-trip ticket right at the counter.",
+          "zh": "你可以在櫃檯直接買來回車票。",
+          "audio": "sail-listening/audio/G2-L13/r02_c.mp3",
+          "trap": "答非所問：對方問食物感想，不是問交通購票。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, I have already rolled the dough into tiny squares.",
+          "zh": "對啊，我已經把麵糰搓成小小方塊了。",
+          "audio": "sail-listening/audio/G2-L13/r02_d.mp3",
+          "trap": "語境錯位：對方問的是在九份吃過的心得，不是問自己有沒有在做。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How did you like the handmade taro balls ↔ amazing—so chewy and fragrant",
+      "explanation": "問句詢問對九份手工芋圓的感想，(A) 直接給出正面評價並描述彈牙香氣與搭配吃法，完全切題。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Did the sweet potato balls turn out crispy on the outside?",
+      "stemZh": "那些地瓜球炸起來外層有酥脆嗎？",
+      "stemAudio": "sail-listening/audio/G2-L13/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, we decided to stay indoors because of the heavy rain.",
+          "zh": "沒有，因為下大雨我們決定待在室內。",
+          "audio": "sail-listening/audio/G2-L13/r03_a.mp3",
+          "trap": "同字陷阱：把 on the outside（外層）誤聽成外出（outside）。"
+        },
+        {
+          "key": "B",
+          "text": "The sweet shop on the corner sells great chocolate brownies.",
+          "zh": "轉角那家甜點店賣的巧克力布朗尼很棒。",
+          "audio": "sail-listening/audio/G2-L13/r03_b.mp3",
+          "trap": "同字陷阱：抓到 sweet 就聯想到甜點店，未回答地瓜球口感。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can pass you the bowl of mashed potatoes right now.",
+          "zh": "沒問題，我現在就把那碗馬鈴薯泥遞給你。",
+          "audio": "sail-listening/audio/G2-L13/r03_c.mp3",
+          "trap": "答非所問：對方問的是地瓜球炸得如何，不是要遞馬鈴薯泥。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely! The thin shell cracked lightly, and the inside stayed wonderfully stretchy.",
+          "zh": "當然！薄脆外殼輕輕一咬就裂開，裡面還保有超棒的彈牙感。",
+          "audio": "sail-listening/audio/G2-L13/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "turn out crispy on the outside ↔ thin shell cracked lightly, inside stayed stretchy",
+      "explanation": "問句關心炸地瓜球的外層是否酥脆，(D) 肯定回覆並細緻描述外脆內 Q 的口感，最符合語境。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Can I substitute regular flour for tapioca starch in this mochi recipe?",
+      "stemZh": "做這份麻糬食譜時，我可以用普通麵粉代替木薯粉嗎？",
+      "stemAudio": "sail-listening/audio/G2-L13/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The substitute teacher will lead our cooking class next Tuesday.",
+          "zh": "代課老師下週二會來帶我們的烹飪課。",
+          "audio": "sail-listening/audio/G2-L13/r04_a.mp3",
+          "trap": "一字多義陷阱：把動詞 substitute（替代原料）誤接成 substitute teacher（代課老師）。"
+        },
+        {
+          "key": "B",
+          "text": "I usually buy fresh fruit at the morning market near home.",
+          "zh": "我平常都在家附近的早市買新鮮水果。",
+          "audio": "sail-listening/audio/G2-L13/r04_b.mp3",
+          "trap": "文意離題：只提到買水果，與食譜材料替換無關。"
+        },
+        {
+          "key": "C",
+          "text": "I wouldn't recommend it—you'll lose that signature bouncy texture completely.",
+          "zh": "我不建議這麼做——你會完全失去那種招牌的彈牙口感。",
+          "audio": "sail-listening/audio/G2-L13/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, please put the printed recipe back inside the folder.",
+          "zh": "好的，請把印出來的食譜放回資料夾裡。",
+          "audio": "sail-listening/audio/G2-L13/r04_d.mp3",
+          "trap": "同字陷阱：只抓到 recipe，沒回應能不能替換原料。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "substitute regular flour for tapioca starch ↔ wouldn't recommend it—lose bouncy texture",
+      "explanation": "對方詢問能否用一般麵粉取代木薯粉，(C) 婉轉勸阻並點出會失去招牌彈牙口感的原因，最合理。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Why do you think Taiwanese bubble tea caught on so quickly around the world?",
+      "stemZh": "你覺得臺灣珍珠奶茶為什麼會在全世界這麼快就流行起來？",
+      "stemAudio": "sail-listening/audio/G2-L13/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "People love the playful contrast between smooth milk tea and chewy pearls.",
+          "zh": "大家很喜歡滑順奶茶與彈牙珍珠之間那種充滿趣味的對比。",
+          "audio": "sail-listening/audio/G2-L13/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I finally caught up on all the homework I missed last week.",
+          "zh": "我終於把上週缺交的作業全部補完了。",
+          "audio": "sail-listening/audio/G2-L13/r05_b.mp3",
+          "trap": "片語混淆：把 caught on（流行起來）誤聽成 caught up on（補進度）。"
+        },
+        {
+          "key": "C",
+          "text": "The tea leaves should be stored in a cool, dry cabinet.",
+          "zh": "茶葉應該存放在陰涼乾燥的櫃子裡。",
+          "audio": "sail-listening/audio/G2-L13/r05_c.mp3",
+          "trap": "答非所問：在講保存方式，沒有回答爆紅原因。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't booked my flight around the world yet.",
+          "zh": "還沒，我還沒預訂環球旅行的機票。",
+          "audio": "sail-listening/audio/G2-L13/r05_d.mp3",
+          "trap": "字面陷阱：聽到 around the world 就聯想到環球機票。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "caught on so quickly ↔ People love the playful contrast between smooth milk tea and chewy pearls",
+      "explanation": "問句探討珍奶風靡全球的原因，(A) 從滑順奶茶與彈牙珍珠的口感反差切入，回應精準自然。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Would you like extra pearls or grass jelly in your brown sugar milk?",
+      "stemZh": "你的黑糖鮮奶要多加珍珠還是仙草凍？",
+      "stemAudio": "sail-listening/audio/G2-L13/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No thanks, I already wore my pearl necklace to the concert.",
+          "zh": "不用了謝謝，我去音樂會已經戴珍珠項鍊了。",
+          "audio": "sail-listening/audio/G2-L13/r06_a.mp3",
+          "trap": "同字陷阱：把珍珠粉圓 pearls 誤接成珍珠項鍊 pearl necklace。"
+        },
+        {
+          "key": "B",
+          "text": "The grass in the park looks much greener after the rain.",
+          "zh": "下過雨後公園的草看起來翠綠多了。",
+          "audio": "sail-listening/audio/G2-L13/r06_b.mp3",
+          "trap": "同字陷阱：抓到 grass 就離題聊公園草地。"
+        },
+        {
+          "key": "C",
+          "text": "I usually drink two glasses of water right after waking up.",
+          "zh": "我通常起床後就會先喝兩杯水。",
+          "audio": "sail-listening/audio/G2-L13/r06_c.mp3",
+          "trap": "文意離題：只講日常喝水習慣，未選擇配料。"
+        },
+        {
+          "key": "D",
+          "text": "Extra pearls, please—I love having something bouncy to chew on.",
+          "zh": "請幫我多加珍珠——我最喜歡喝飲料時有彈牙的東西可以嚼。",
+          "audio": "sail-listening/audio/G2-L13/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "extra pearls or grass jelly ↔ Extra pearls, please—love having something bouncy to chew on",
+      "explanation": "店員詢問配料要選多加珍珠還是仙草凍，(D) 明確做出選擇並補充喜歡咀嚼感的原因，最自然。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Oh no, I think I left the noodles boiling for five minutes too long!",
+      "stemZh": "糟了，我好像把麵條多煮了五分鐘！",
+      "stemAudio": "sail-listening/audio/G2-L13/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Great, let's boil another pot of water for the green tea.",
+          "zh": "太好了，我們再煮一壺水來泡綠茶吧。",
+          "audio": "sail-listening/audio/G2-L13/r07_a.mp3",
+          "trap": "情緒錯位：沒回應麵條煮過頭的危機，自顧自說要泡茶。"
+        },
+        {
+          "key": "B",
+          "text": "Drain them right away, or they'll break down and turn completely mushy.",
+          "zh": "趕快撈起來瀝乾，不然麵條會軟爛瓦解、完全糊掉。",
+          "audio": "sail-listening/audio/G2-L13/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Five minutes is plenty of time to walk to the bookstore.",
+          "zh": "五分鐘走去書店綽綽有餘。",
+          "audio": "sail-listening/audio/G2-L13/r07_c.mp3",
+          "trap": "同字陷阱：抓到 five minutes 就離題講走路時間。"
+        },
+        {
+          "key": "D",
+          "text": "I'll bring a warm jacket since it looks freezing outside.",
+          "zh": "外面看起來很冷，我會帶一件保暖外套。",
+          "audio": "sail-listening/audio/G2-L13/r07_d.mp3",
+          "trap": "文意離題：談的是天氣與外套，與煮麵完全無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "left the noodles boiling too long ↔ Drain them right away, or they'll break down and turn mushy",
+      "explanation": "對方焦急表示麵條煮過頭了，(B) 立刻建議趕快瀝乾以免麵條軟爛糊掉，是最即時貼切的回應。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How would you describe Taiwan's 'Q' texture to a friend who has never tried it?",
+      "stemZh": "你會怎麼向沒吃過的朋友形容臺灣的「Q」口感？",
+      "stemAudio": "sail-listening/audio/G2-L13/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "My friend moved to Kaohsiung right after graduating from college.",
+          "zh": "我朋友大學一畢業就搬去高雄了。",
+          "audio": "sail-listening/audio/G2-L13/r08_a.mp3",
+          "trap": "答非所問：只聊朋友搬家，沒回答如何形容口感。"
+        },
+        {
+          "key": "B",
+          "text": "We should definitely take the high-speed rail to save time.",
+          "zh": "我們絕對應該搭高鐵來節省時間。",
+          "audio": "sail-listening/audio/G2-L13/r08_b.mp3",
+          "trap": "文意離題：談交通方式，與食物形容無關。"
+        },
+        {
+          "key": "C",
+          "text": "I'd say it's tender yet springy—it pushes back gently before you bite through.",
+          "zh": "我會說它柔嫩又有彈性——在你咬斷前會輕輕回彈。",
+          "audio": "sail-listening/audio/G2-L13/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished describing the painting for art class.",
+          "zh": "還沒，我還沒寫完美術課那幅畫的描述。",
+          "audio": "sail-listening/audio/G2-L13/r08_d.mp3",
+          "trap": "同字陷阱：聽到 describe 就聯想到美術課作業。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "describe Taiwan's 'Q' texture ↔ tender yet springy—pushes back gently",
+      "explanation": "對方詢問如何向新手形容「Q」的口感，(C) 用柔嫩有彈性、輕輕回彈具體說明，精準到位。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Did you compliment the chef on his handmade beef noodles?",
+      "stemZh": "你有向主廚稱讚他手工做的牛肉麵嗎？",
+      "stemAudio": "sail-listening/audio/G2-L13/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I told him the broth was rich and the noodles had incredible bounce.",
+          "zh": "有啊，我跟他說湯頭很濃郁，麵條的彈牙度也棒極了。",
+          "audio": "sail-listening/audio/G2-L13/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, the restaurant doesn't offer complimentary parking on weekends.",
+          "zh": "沒有，這家餐廳週末沒有提供免費停車。",
+          "audio": "sail-listening/audio/G2-L13/r09_b.mp3",
+          "trap": "近音陷阱：把 compliment（稱讚）誤聽成 complimentary（免費贈送的）。"
+        },
+        {
+          "key": "C",
+          "text": "I'm allergic to seafood, so I rarely order clam chowder.",
+          "zh": "我對海鮮過敏，所以我很少點蛤蜊濃湯。",
+          "audio": "sail-listening/audio/G2-L13/r09_c.mp3",
+          "trap": "文意離題：牛肉麵與海鮮過敏無關。"
+        },
+        {
+          "key": "D",
+          "text": "He usually buys fresh beef from the supplier every Friday morning.",
+          "zh": "他通常每週五早上會向供應商買新鮮牛肉。",
+          "audio": "sail-listening/audio/G2-L13/r09_d.mp3",
+          "trap": "答非所問：沒回答自己有沒有稱讚主廚。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "compliment the chef on handmade beef noodles ↔ told him the broth was rich and noodles had incredible bounce",
+      "explanation": "問句詢問是否稱讚了主廚的手工牛肉麵，(A) 肯定回答並轉述自己稱讚湯頭與麵條彈性的內容，完全符合。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why did this famous mochi shop refuse to switch to factory machines?",
+      "stemZh": "這家知名的麻糬店為什麼拒絕改用工廠機器製作？",
+      "stemAudio": "sail-listening/audio/G2-L13/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You can switch off the kitchen lights before locking the door.",
+          "zh": "鎖門前你可以把廚房的燈關掉。",
+          "audio": "sail-listening/audio/G2-L13/r10_a.mp3",
+          "trap": "同字陷阱：把 switch to（改用）誤接成 switch off（關燈）。"
+        },
+        {
+          "key": "B",
+          "text": "The factory tour starts promptly at ten o'clock tomorrow morning.",
+          "zh": "工廠導覽明天早上十點準時開始。",
+          "audio": "sail-listening/audio/G2-L13/r10_b.mp3",
+          "trap": "同字陷阱：抓到 factory 就聊參觀導覽時間。"
+        },
+        {
+          "key": "C",
+          "text": "I think their peanut flavor costs ten dollars more than sesame.",
+          "zh": "我覺得他們的花生口味比芝麻貴十塊錢。",
+          "audio": "sail-listening/audio/G2-L13/r10_c.mp3",
+          "trap": "答非所問：只講售價差異，未解釋為何不用機器。"
+        },
+        {
+          "key": "D",
+          "text": "The owners take pride in pounding the rice by hand to keep the texture authentic.",
+          "zh": "老闆們以手工搗米為榮，只為維持最道地的口感。",
+          "audio": "sail-listening/audio/G2-L13/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "refuse to switch to factory machines ↔ take pride in pounding the rice by hand to keep texture authentic",
+      "explanation": "對方詢問老店為何不改用機器生產，(D) 點出老闆以手工搗米為榮、堅持道地口感的原因，最合邏輯。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Did that trending night-market stall really live up to its online reviews?",
+      "stemZh": "那個網路爆紅的夜市攤位真的像評論說的那麼厲害嗎？",
+      "stemAudio": "sail-listening/audio/G2-L13/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She lives right upstairs from the convenience store on Main Street.",
+          "zh": "她就住在大街那家便利商店的正樓上。",
+          "audio": "sail-listening/audio/G2-L13/r11_a.mp3",
+          "trap": "同字陷阱：把 live up to（符合期待）誤聽成 live upstairs（住在樓上）。"
+        },
+        {
+          "key": "B",
+          "text": "Honestly, yes—the rice cakes were crisp outside and unbelievably chewy inside.",
+          "zh": "說真的，名不虛傳——年糕外皮酥脆，裡面更是彈牙得不可思議。",
+          "audio": "sail-listening/audio/G2-L13/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I still need to review two more chapters before tomorrow's quiz.",
+          "zh": "明天小考前我還需要再複習兩章。",
+          "audio": "sail-listening/audio/G2-L13/r11_c.mp3",
+          "trap": "一字多義陷阱：把 online reviews（網路評論）誤接成 review（複習功課）。"
+        },
+        {
+          "key": "D",
+          "text": "We waited twenty minutes for the bus to arrive at the stop.",
+          "zh": "我們在站牌等了二十分鐘公車才來。",
+          "audio": "sail-listening/audio/G2-L13/r11_d.mp3",
+          "trap": "文意離題：只講等公車，未評價攤位表現。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "live up to its online reviews ↔ Honestly, yes—crisp outside and unbelievably chewy inside",
+      "explanation": "問句詢問爆紅攤位是否名副其實，(B) 給予肯定並用外脆內彈的實際口感佐證，最自然切題。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why did you add a tiny pinch of salt to the sweet taro filling?",
+      "stemZh": "你為什麼在甜芋頭內餡裡加了一小撮鹽？",
+      "stemAudio": "sail-listening/audio/G2-L13/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Be careful not to pinch your fingers when closing that heavy drawer.",
+          "zh": "關那個沉重抽屜時小心別夾到手指。",
+          "audio": "sail-listening/audio/G2-L13/r12_a.mp3",
+          "trap": "一字多義陷阱：把 a pinch of（一小撮）誤接成動詞 pinch（夾到）。"
+        },
+        {
+          "key": "B",
+          "text": "I forgot to fill up the gas tank on my way back home.",
+          "zh": "我回家的路上忘記把油箱加滿了。",
+          "audio": "sail-listening/audio/G2-L13/r12_b.mp3",
+          "trap": "同字陷阱：把 filling（內餡）聯想到 fill up（加油）。"
+        },
+        {
+          "key": "C",
+          "text": "Just a hint of salt really brings out the taro's natural sweetness.",
+          "zh": "只要一點點鹽就能真正襯托出芋頭本身的天然甜味。",
+          "audio": "sail-listening/audio/G2-L13/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished peeling the sweet potatoes yet.",
+          "zh": "還沒，我還沒把地瓜削完皮。",
+          "audio": "sail-listening/audio/G2-L13/r12_d.mp3",
+          "trap": "答非所問：沒解釋加鹽的用意，還把食材說成地瓜。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "add a tiny pinch of salt to sweet taro filling ↔ brings out the taro's natural sweetness",
+      "explanation": "對方好奇為何在甜餡裡加鹽，(C) 解釋微量鹽分能帶出天然甜味，是料理常識且完全切題。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Have Taiwanese chewy desserts started appearing in European cafes too?",
+      "stemZh": "臺灣的彈牙系甜點也開始出現在歐洲的咖啡館了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L13/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They sure have—mochi donuts and boba cakes have found their way onto menus in Paris.",
+          "zh": "確實如此——麻糬甜甜圈和珍珠蛋糕都已經打入巴黎的菜單了。",
+          "audio": "sail-listening/audio/G2-L13/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I'm planning to take a European history course next semester.",
+          "zh": "對啊，我打算下學期修一門歐洲歷史課。",
+          "audio": "sail-listening/audio/G2-L13/r13_b.mp3",
+          "trap": "同字陷阱：聽到 European 就離題聊歷史課。"
+        },
+        {
+          "key": "C",
+          "text": "The cafe downtown opens at seven every weekday morning.",
+          "zh": "市中心那家咖啡館平日每天早上七點開門。",
+          "audio": "sail-listening/audio/G2-L13/r13_c.mp3",
+          "trap": "答非所問：只說本地咖啡館營業時間，沒回答歐洲趨勢。"
+        },
+        {
+          "key": "D",
+          "text": "I prefer drinking black coffee without any sugar or cream.",
+          "zh": "我比較喜歡喝不加糖也不加奶精的黑咖啡。",
+          "audio": "sail-listening/audio/G2-L13/r13_d.mp3",
+          "trap": "文意離題：只講個人喝咖啡習慣，與甜點流行無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "started appearing in European cafes ↔ found their way onto menus in Paris",
+      "explanation": "問句詢問臺灣彈牙甜點是否進軍歐洲咖啡館，(A) 肯定回覆並舉巴黎菜單上的麻糬甜甜圈與珍珠蛋糕為例，最貼切。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "What makes that small alley stall stand out from all the other noodle shops?",
+      "stemZh": "是什麼讓那家小巷弄攤位在這麼多麵店中脫穎而出？",
+      "stemAudio": "sail-listening/audio/G2-L13/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "You'll have to stand outside for a minute while we mop the floor.",
+          "zh": "我們拖地的時候你得先到外面站一分鐘。",
+          "audio": "sail-listening/audio/G2-L13/r14_a.mp3",
+          "trap": "同字陷阱：把 stand out（脫穎而出）誤聽成 stand outside（站在外面）。"
+        },
+        {
+          "key": "B",
+          "text": "The alley gets pretty dark after nine, so bring a flashlight.",
+          "zh": "那條巷子九點後會變很暗，記得帶手電筒。",
+          "audio": "sail-listening/audio/G2-L13/r14_b.mp3",
+          "trap": "文意離題：只提醒巷子照明，未回答麵店特色。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I ordered a large bowl of dry noodles with sesame sauce.",
+          "zh": "對啊，我點了一大碗麻醬乾麵。",
+          "audio": "sail-listening/audio/G2-L13/r14_c.mp3",
+          "trap": "答非所問：只說自己點了什麼，沒解釋店家為何出色。"
+        },
+        {
+          "key": "D",
+          "text": "Their handmade noodles keep a firm, silky glide even in hot broth.",
+          "zh": "他們的手工麵條即使泡在熱湯裡，依然保有紮實又滑順的口感。",
+          "audio": "sail-listening/audio/G2-L13/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "stand out from other noodle shops ↔ handmade noodles keep a firm, silky glide even in hot broth",
+      "explanation": "問句詢問巷弄麵攤脫穎而出的原因，(D) 直接點出手工麵條泡熱湯依然紮實滑順的優勢，最準確。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why are you resting the dough in the fridge before rolling it out?",
+      "stemZh": "你為什麼要把麵糰先放進冰箱醒一下再桿開？",
+      "stemAudio": "sail-listening/audio/G2-L13/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm exhausted, so I'm going to rest on the sofa for an hour.",
+          "zh": "我累壞了，所以我要去沙發上休息一小時。",
+          "audio": "sail-listening/audio/G2-L13/r15_a.mp3",
+          "trap": "一字多義陷阱：把 baking 術語 rest the dough（醒麵）誤接成自己去休息。"
+        },
+        {
+          "key": "B",
+          "text": "Chilling it briefly helps enhance the bounce once we boil the noodles.",
+          "zh": "稍微冷藏一下，有助於麵條下鍋煮好後更有彈性。",
+          "audio": "sail-listening/audio/G2-L13/r15_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The fridge door wasn't closed tightly, so the milk went sour.",
+          "zh": "冰箱門沒關緊，所以牛奶酸掉了。",
+          "audio": "sail-listening/audio/G2-L13/r15_c.mp3",
+          "trap": "文意離題：只講冰箱門沒關緊，沒解釋醒麵原因。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can buy a fresh loaf of bread on my way back.",
+          "zh": "沒問題，我回來的路上可以買一條新鮮吐司。",
+          "audio": "sail-listening/audio/G2-L13/r15_d.mp3",
+          "trap": "答非所問：與做麵糰的步驟無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "resting the dough in the fridge ↔ Chilling it briefly helps enhance the bounce",
+      "explanation": "對方詢問為何把麵糰放進冰箱靜置，(B) 從烹飪原理說明冷藏能提升麵條煮後的彈性，完全切題。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "I thought you only liked Western desserts that melt in your mouth!",
+      "stemZh": "我以為你只喜歡入口即化的西式甜點呢！",
+      "stemAudio": "sail-listening/audio/G2-L13/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Careful, your ice cream cone is melting all over your sleeve.",
+          "zh": "小心，你的冰淇淋甜筒融化得整隻袖子都是了。",
+          "audio": "sail-listening/audio/G2-L13/r16_a.mp3",
+          "trap": "同字陷阱：聽到 melt 就提醒冰淇淋融化，沒回應飲食口味轉變。"
+        },
+        {
+          "key": "B",
+          "text": "We flew to Western Australia for our summer vacation last year.",
+          "zh": "我們去年暑假飛去西澳度假了。",
+          "audio": "sail-listening/audio/G2-L13/r16_b.mp3",
+          "trap": "同字陷阱：聽到 Western 就離題聊西澳旅遊。"
+        },
+        {
+          "key": "C",
+          "text": "I used to, until I tried warm Taiwanese mochi coated in roasted peanut powder.",
+          "zh": "以前是這樣沒錯，直到我吃了裹滿炒花生粉的溫熱臺灣麻糬。",
+          "audio": "sail-listening/audio/G2-L13/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I always brush my teeth right after eating sweet snacks.",
+          "zh": "對啊，我吃完甜食後一定會馬上刷牙。",
+          "audio": "sail-listening/audio/G2-L13/r16_d.mp3",
+          "trap": "文意離題：談的是潔牙習慣，不是甜點偏好改變。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "thought you only liked desserts that melt in your mouth ↔ I used to, until I tried warm Taiwanese mochi",
+      "explanation": "對方驚訝於說話者口味的轉變，(C) 用「以前確實如此，直到吃了溫熱花生麻糬」自然回應轉折。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Do you think the pearls are done simmering in the brown sugar syrup yet?",
+      "stemZh": "你覺得珍珠在黑糖漿裡熬煮得差不多了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L13/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let me taste one—if it offers gentle resistance with no hard core, it's ready.",
+          "zh": "我試吃一顆看看——如果咬起來有溫和回彈感又沒有硬芯，就好了。",
+          "audio": "sail-listening/audio/G2-L13/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, summer vacation always feels much shorter than we expect.",
+          "zh": "對啊，暑假總是過得比我們想像中快很多。",
+          "audio": "sail-listening/audio/G2-L13/r17_b.mp3",
+          "trap": "近音陷阱：把 simmering（小火熬煮）誤聽成 summer（夏天）。"
+        },
+        {
+          "key": "C",
+          "text": "I bought two bags of brown paper envelopes for the art project.",
+          "zh": "我為美術專題買了兩袋牛皮紙信封。",
+          "audio": "sail-listening/audio/G2-L13/r17_c.mp3",
+          "trap": "同字陷阱：抓到 brown 就聯想到牛皮紙信封。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't finished painting the wooden sugar jar yet.",
+          "zh": "還沒，我還沒幫那個木頭糖罐上完漆。",
+          "audio": "sail-listening/audio/G2-L13/r17_d.mp3",
+          "trap": "文意離題：與煮珍珠熟度無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "pearls done simmering ↔ Let me taste one—gentle resistance with no hard core, it's ready",
+      "explanation": "問句確認珍珠是否熬煮完成，(A) 提出試吃並說明判斷熟度的標準（溫和回彈、無硬芯），最專業自然。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Why do food writers find it so hard to translate Taiwan's love for bouncy food?",
+      "stemZh": "為什麼美食作家覺得很難把臺灣人對彈牙食物的熱愛翻譯出來？",
+      "stemAudio": "sail-listening/audio/G2-L13/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "That famous writer is signing copies of her new novel this Saturday.",
+          "zh": "那位知名作家這週六要辦新小說的簽書會。",
+          "audio": "sail-listening/audio/G2-L13/r18_a.mp3",
+          "trap": "同字陷阱：只抓到 writer，離題聊小說簽書會。"
+        },
+        {
+          "key": "B",
+          "text": "Please hand in your English translation before the bell rings.",
+          "zh": "請在打鐘前把你的英文翻譯作業交上來。",
+          "audio": "sail-listening/audio/G2-L13/r18_b.mp3",
+          "trap": "同字陷阱：把文化轉譯 translate 誤接成交翻譯作業。"
+        },
+        {
+          "key": "C",
+          "text": "The train to Tainan departs from platform four in ten minutes.",
+          "zh": "開往臺南的火車十分鐘後從第四月台發車。",
+          "audio": "sail-listening/audio/G2-L13/r18_c.mp3",
+          "trap": "文意離題：談搭火車資訊，與美食文化翻譯無關。"
+        },
+        {
+          "key": "D",
+          "text": "Because no single English word captures both the elastic bite and the joy it brings.",
+          "zh": "因為沒有單一個英文單字能同時捕捉那股彈牙咬感與它帶來的愉悅。",
+          "audio": "sail-listening/audio/G2-L13/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "hard to translate Taiwan's love for bouncy food ↔ no single English word captures elastic bite and joy",
+      "explanation": "問句探討美食作家難以翻譯這種飲食文化的原因，(D) 精準指出單一英文詞無法涵蓋彈性口感與愉悅感。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How are young chefs reimagining traditional night-market textures nowadays?",
+      "stemZh": "現在的年輕主廚是如何重新詮釋傳統夜市口感的？",
+      "stemAudio": "sail-listening/audio/G2-L13/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I can't imagine walking home without my phone's map app.",
+          "zh": "我無法想像沒有手機地圖要怎麼走回家。",
+          "audio": "sail-listening/audio/G2-L13/r19_a.mp3",
+          "trap": "同字陷阱：聽到 reimagining 就聯想到 can't imagine。"
+        },
+        {
+          "key": "B",
+          "text": "They're elevating classics like taro balls and mochi into fine-dining desserts.",
+          "zh": "他們把芋圓、麻糬這類經典元素提升為精緻餐飲的甜點。",
+          "audio": "sail-listening/audio/G2-L13/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The night market usually gets most crowded around eight on Saturday nights.",
+          "zh": "夜市通常在週六晚上八點左右人潮最多。",
+          "audio": "sail-listening/audio/G2-L13/r19_c.mp3",
+          "trap": "答非所問：只講夜市人潮時段，沒回答主廚如何創新。"
+        },
+        {
+          "key": "D",
+          "text": "My younger brother wants to study architecture after high school.",
+          "zh": "我弟弟高中畢業後想念建築系。",
+          "audio": "sail-listening/audio/G2-L13/r19_d.mp3",
+          "trap": "文意離題：與餐飲主廚無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "reimagining traditional night-market textures ↔ elevating classics like taro balls and mochi into fine-dining desserts",
+      "explanation": "問句詢問年輕主廚如何重新詮釋夜市口感，(B) 具體舉出將芋圓與麻糬升級為精緻甜點的趨勢，十分貼切。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Wait—is flavor or texture more important in a truly unforgettable Taiwanese dish?",
+      "stemZh": "等等——在一道真正令人難忘的臺灣料理中，味道還是口感更重要？",
+      "stemAudio": "sail-listening/audio/G2-L13/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Wait a second, I think I dropped my transit card near the ticket gate.",
+          "zh": "等一下，我好像把悠遊卡掉在票閘口附近了。",
+          "audio": "sail-listening/audio/G2-L13/r20_a.mp3",
+          "trap": "同字陷阱：只回應句首的 Wait，完全沒回答問題。"
+        },
+        {
+          "key": "B",
+          "text": "I usually wash all the dishes right after finishing dinner.",
+          "zh": "我通常吃完晚餐就會立刻把所有碗盤洗乾淨。",
+          "audio": "sail-listening/audio/G2-L13/r20_b.mp3",
+          "trap": "一字多義陷阱：把 dish（料理）誤接成 wash the dishes（洗碗）。"
+        },
+        {
+          "key": "C",
+          "text": "Neither works alone—rich flavor and bouncy texture really go hand in hand.",
+          "zh": "兩者缺一不可——濃郁風味和彈牙口感真的是相輔相成的。",
+          "audio": "sail-listening/audio/G2-L13/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can pick whichever ice cream flavor looks best to you.",
+          "zh": "沒問題，你可以挑任何你看起來最喜歡的冰淇淋口味。",
+          "audio": "sail-listening/audio/G2-L13/r20_d.mp3",
+          "trap": "答非所問：把飲食美學討論誤當成選冰淇淋口味。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "flavor or texture more important ↔ Neither works alone—rich flavor and bouncy texture go hand in hand",
+      "explanation": "對方詢問味道與口感何者更重要，(C) 以「兩者相輔相成、缺一不可」作答，呼應單元核心飲食美學。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Calling handmade noodles bouncy is a sincere culinary compliment in Taiwan.",
+      "zh": "稱讚手工麵條很彈牙，在臺灣是一種真誠的美食讚美。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd01.mp3",
+      "hint": "留意句首動名詞片語主詞，以及句尾形容「美食讚美」的兩個高頻字。",
+      "phraseNote": "culinary compliment（美食讚美）",
+      "tip": "注意 handmade noodles 與 bouncy 的連貫節奏，以及 compliment 結尾的 /t/。"
+    },
+    {
+      "id": "fd02",
+      "text": "No single English term can fully convey this lively chewy sensation.",
+      "zh": "沒有單一個英文詞彙能完整傳達這種充滿活力的彈牙感覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd02.mp3",
+      "hint": "注意句首的否定結構 No single...，以及動詞 convey 後接的受詞名詞。",
+      "phraseNote": "convey a sensation（傳達一種感官感受）",
+      "tip": "term 與 can 的鼻音銜接流暢，留意 sensation 重音在第二音節。"
+    },
+    {
+      "id": "fd03",
+      "text": "Some beloved street snacks barely translate neatly into other languages.",
+      "zh": "有些深受喜愛的街頭小吃幾乎無法俐落地翻譯成其他語言。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd03.mp3",
+      "hint": "注意副詞 barely 與動詞 translate 的搭配，以及句尾複數名詞。",
+      "phraseNote": "translate into（翻譯成……）",
+      "tip": "snacks 結尾的 /s/ 與 barely 連讀時要仔細辨別，別漏掉 languages 的複數音節。"
+    },
+    {
+      "id": "fd04",
+      "text": "Street vendors mash steamed sweet potatoes before frying each golden ball.",
+      "zh": "街頭攤販在油炸每顆金黃地瓜球前，會先將蒸熟的地瓜壓成泥。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd04.mp3",
+      "hint": "留意過去分詞 steamed 修飾名詞，以及介系詞 before 後接動名詞。",
+      "phraseNote": "mash steamed sweet potatoes（把蒸熟的地瓜壓成泥）",
+      "tip": "注意 steamed 的 /d/ 尾音與 sweet 的連音，以及 potatoes 的複數 -es。"
+    },
+    {
+      "id": "fd05",
+      "text": "The crisp exterior cracks lightly before revealing a warm, stretchy interior.",
+      "zh": "酥脆的外層輕輕裂開，接著展現出溫熱又有延展性的內裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd05.mp3",
+      "hint": "抓住 exterior 與 interior 這組對比名詞，以及第三人稱單數動詞 cracks。",
+      "phraseNote": "exterior / interior（外部／內部）",
+      "tip": "cracks lightly 連音時 /s/ 很清楚，留意 revealing 的重音在第二音節。"
+    },
+    {
+      "id": "fd06",
+      "text": "Unlike soft cakes that dissolve effortlessly, mochi offers gentle elastic resistance.",
+      "zh": "不像輕鬆融化的鬆軟蛋糕，麻糬會帶來溫和且富有彈性的阻力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd06.mp3",
+      "hint": "注意句首對比介系詞 Unlike，以及副詞 effortlessly 的完整拼法。",
+      "phraseNote": "dissolve effortlessly（毫不費力地融化）",
+      "tip": "留意 offers 結尾的 /z/ 音，並把 resistance 的重音鎖定在第二音節。"
+    },
+    {
+      "id": "fd07",
+      "text": "Dry cookies crumble quickly, whereas handmade fish balls never break apart.",
+      "zh": "乾燥餅乾會很快碎裂，而手工魚丸絕不會散開。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd07.mp3",
+      "hint": "注意連接詞 whereas 引導對比子句，以及句尾動詞片語 break apart。",
+      "phraseNote": "break apart（碎裂、散開）",
+      "tip": "區分 crumble 與 tumble 的字首音，並留意 fish balls 的複數 -s。"
+    },
+    {
+      "id": "fd08",
+      "text": "Diners adore the striking contrast between icy shaved ice and warm pearls.",
+      "zh": "食客非常喜愛冰涼刨冰與溫熱珍珠之間的鮮明對比。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd08.mp3",
+      "hint": "注意名詞搭配 striking contrast，以及 between A and B 的並列結構。",
+      "phraseNote": "striking contrast（鮮明的對比）",
+      "tip": "注意 shaved ice 連音時 /d/ 會連到 ice 開頭母音，聽起來像 shave-dice。"
+    },
+    {
+      "id": "fd09",
+      "text": "Silky rice noodles glide smoothly across your tongue with satisfying bounce.",
+      "zh": "滑嫩的米線伴隨著令人滿足的彈性，順口滑過你的舌尖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd09.mp3",
+      "hint": "留意動詞 glide 搭配副詞 smoothly，以及句尾的現在分詞形容詞。",
+      "phraseNote": "glide smoothly（順口滑過）",
+      "tip": "聽辨 glide 的 /l/ 音與 noodles 的複數，並留意 tongue 結尾不發音的 ue。"
+    },
+    {
+      "id": "fd10",
+      "text": "A steady chewing rhythm can surprisingly heighten your enjoyment of snacks.",
+      "zh": "穩定的咀嚼節奏竟能出乎意料地提升你品嘗點心的樂趣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd10.mp3",
+      "hint": "注意 rhythm 的拼字，以及動詞 heighten 搭配受詞 enjoyment。",
+      "phraseNote": "heighten enjoyment（提升享受感）",
+      "tip": "steady rhythm 的節奏輕快，留意 surprisingly 的四音節與 -ly 結尾。"
+    },
+    {
+      "id": "fd11",
+      "text": "Creative chefs now elevate humble street textures into visually stunning desserts.",
+      "zh": "富有創意的廚師如今將樸實的街頭口感提升為視覺驚豔的甜點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd11.mp3",
+      "hint": "留意動詞片語 elevate... into...，以及副詞 visually 修飾形容詞。",
+      "phraseNote": "elevate A into B（將 A 提升至 B 層次）",
+      "tip": "注意 chefs 與 textures 的複數 -s，別把 elevate 拼成 evaluate。"
+    },
+    {
+      "id": "fd12",
+      "text": "Simmering pearls in brown sugar enriches both their color and aroma.",
+      "zh": "用黑糖細火熬煮珍珠，能同時豐富它們的色澤與香氣。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd12.mp3",
+      "hint": "句首為動名詞主詞，注意第三人稱單數動詞 enriches 與 both... and...。",
+      "phraseNote": "enrich both A and B（同時豐富 A 與 B）",
+      "tip": "enriches 結尾多出一個 /ɪz/ 音節，aroma 重音在第二音節。"
+    },
+    {
+      "id": "fd13",
+      "text": "Regular wheat flour is a poor substitute for authentic tapioca starch.",
+      "zh": "一般小麥麵粉對道地的木薯粉而言，是很不理想的替代品。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd13.mp3",
+      "hint": "留意名詞片語 a poor substitute for...，以及形容詞 authentic。",
+      "phraseNote": "a poor substitute for（……的不良替代品）",
+      "tip": "flour 發音與 flower 相同，別寫錯拼字；starch 結尾是清晰的 /tʃ/。"
+    },
+    {
+      "id": "fd14",
+      "text": "That family bakery stayed faithful to its grandmother's handmade mochi method.",
+      "zh": "那家家族烘焙坊始終忠於祖母傳下來的手工麻糬作法。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd14.mp3",
+      "hint": "注意過去式動詞 stayed 搭配 faithful to，以及所有格 grandmother's。",
+      "phraseNote": "stay faithful to（忠於……）",
+      "tip": "stayed faithful 連讀時 /d/ 音較輕，要靠語境與文法確認過去式。"
+    },
+    {
+      "id": "fd15",
+      "text": "Once foreign guests taste fresh mochi, they immediately grasp its charm.",
+      "zh": "外國賓客只要嘗過新鮮麻糬，立刻就能領會它的魅力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd15.mp3",
+      "hint": "留意連接詞 Once（一旦），以及動詞 grasp 在句中的抽象含義。",
+      "phraseNote": "grasp its charm（領會它的魅力）",
+      "tip": "foreign 的 g 不發音；注意 guests 複數 -s 與 immediately 的重音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Chilling the kneaded dough briefly helps enhance the bounce of noodles.",
+      "zh": "把揉好的麵糰稍微冷藏，有助於增強麵條的彈性。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd16.mp3",
+      "hint": "注意動名詞主詞 Chilling...，以及動詞片語 helps enhance。",
+      "phraseNote": "enhance the bounce（增強彈性）",
+      "tip": "kneaded 的字首 k 不發音，dough 的 gh 不發音，都是聽寫常考拼字。"
+    },
+    {
+      "id": "fd17",
+      "text": "Overcooked rice cakes break down fast and resemble dull, soggy paste.",
+      "zh": "煮過頭的年糕會迅速軟爛分解，看起來像毫無生氣的濕糊漿糊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd17.mp3",
+      "hint": "留意複合形容詞 Overcooked，以及並列動詞 break down 與 resemble。",
+      "phraseNote": "break down（軟化瓦解）",
+      "tip": "注意 Overcooked 字尾 /t/ 音，以及 cakes 的複數 -s 與 soggy 的拼法。"
+    },
+    {
+      "id": "fd18",
+      "text": "Taiwanese bubble tea caught on worldwide for its playful chewy pearls.",
+      "zh": "臺灣珍珠奶茶憑藉趣味十足的彈牙珍珠而風靡全球。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd18.mp3",
+      "hint": "注意過去式片語動詞 caught on，以及副詞 worldwide。",
+      "phraseNote": "catch on worldwide（風靡全球）",
+      "tip": "caught on 連音為 /kɔːt ɑn/，留意 pearls 結尾的複數 /z/ 音。"
+    },
+    {
+      "id": "fd19",
+      "text": "Bouncy Taiwanese desserts have gradually found their way into global cafes.",
+      "zh": "臺灣的彈牙系甜點已逐漸打入全球各地的咖啡館。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L13/fd19.mp3",
+      "hint": "留意現在完成式 have gradually found，以及片語 find one's way into。",
+      "phraseNote": "find one's way into（逐漸進入、打入）",
+      "tip": "gradually 有四個音節，聽寫時別漏掉其中的 u 與雙寫 l。"
+    },
+    {
+      "id": "fd20",
+      "text": "In memorable Taiwanese snacks, savory flavor and springy texture go hand in hand.",
+      "zh": "在令人難忘的臺灣小吃中，鹹香風味與彈牙口感總是相輔相成。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L13/fd20.mp3",
+      "hint": "注意形容詞 memorable、savory 與 springy，以及句尾慣用語。",
+      "phraseNote": "go hand in hand（相輔相成）",
+      "tip": "留意 hand in hand 連讀流暢，hand 結尾的 /d/ 與 in 自然相連。"
+    }
+  ]
+}
