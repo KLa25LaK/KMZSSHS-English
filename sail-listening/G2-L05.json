@@ -1,0 +1,3098 @@
+{
+  "id": "G2-L05",
+  "num": 5,
+  "label": "第 05 回：當多瑙河見底：極端乾旱與歐洲內陸航運危機",
+  "enTitle": "When Rivers Run Dry: Drought and Europe's Waterways",
+  "relatedReading": "對應高二閱讀第 5 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "prolonged",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "長期的；持續很久的",
+      "colloc": "a prolonged drought（長期乾旱）",
+      "ex": "A prolonged heat wave dried out farms across central Europe.",
+      "exZh": "一場長期的熱浪讓中歐各地的農田乾涸。",
+      "audioW": "sail-listening/audio/G2-L05/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "drought",
+      "type": "word",
+      "pos": "n.",
+      "zh": "乾旱；旱災",
+      "colloc": "severe drought（嚴重乾旱）",
+      "ex": "Months without rain turned the mild dry spell into a severe drought.",
+      "exZh": "數個月無雨讓溫和的乾季演變成一場嚴重乾旱。",
+      "audioW": "sail-listening/audio/G2-L05/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "rainfall",
+      "type": "word",
+      "pos": "n.",
+      "zh": "降雨量；雨量",
+      "colloc": "annual rainfall（年降雨量）",
+      "ex": "Annual rainfall in the valley dropped far below the seasonal average.",
+      "exZh": "這個山谷的年降雨量遠低於往年同期平均。",
+      "audioW": "sail-listening/audio/G2-L05/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "region",
+      "type": "word",
+      "pos": "n.",
+      "zh": "地區；區域",
+      "colloc": "a dry region（乾燥地區）",
+      "ex": "Several towns in the northern region had to ration tap water.",
+      "exZh": "北部地區的好幾個城鎮不得不實施自來水配給。",
+      "audioW": "sail-listening/audio/G2-L05/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "plunge",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "驟降；暴跌；跳入",
+      "colloc": "plunge to a new low（驟降至新低）",
+      "ex": "Water levels along the river plunged sharply after three hot weeks.",
+      "exZh": "歷經三週酷熱後，這條河的水位急劇驟降。",
+      "audioW": "sail-listening/audio/G2-L05/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "stretch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "延伸；一段（河道／路程）",
+      "colloc": "a narrow stretch of river（一段狹窄的河道）",
+      "ex": "Boats moved slowly through the shallow stretch near the old bridge.",
+      "exZh": "船隻在老橋附近這段淺水河道緩慢航行。",
+      "audioW": "sail-listening/audio/G2-L05/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "shore",
+      "type": "word",
+      "pos": "n.",
+      "zh": "岸邊；河岸；海岸",
+      "colloc": "along the rocky shore（沿著多岩的岸邊）",
+      "ex": "Walkers noticed dead fish washing up along the muddy shore.",
+      "exZh": "散步的民眾注意到死魚被沖上泥濘的岸邊。",
+      "audioW": "sail-listening/audio/G2-L05/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "crack",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "裂開；龜裂；裂縫",
+      "colloc": "crack under the sun（在烈日下龜裂）",
+      "ex": "Without moisture, the clay soil began to crack into deep lines.",
+      "exZh": "缺乏水分的黏土開始龜裂出一道道深痕。",
+      "audioW": "sail-listening/audio/G2-L05/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "riverbed",
+      "type": "word",
+      "pos": "n.",
+      "zh": "河床",
+      "colloc": "an exposed riverbed（裸露的河床）",
+      "ex": "Receding waters uncovered miles of dry riverbed littered with stones.",
+      "exZh": "退去的河水露出了綿延數英里、布滿石塊的乾涸河床。",
+      "audioW": "sail-listening/audio/G2-L05/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "rocky",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "多岩石的；崎嶇的",
+      "colloc": "a rocky channel（多岩石的航道）",
+      "ex": "Captains steered carefully past the rocky shoals beneath the surface.",
+      "exZh": "船長們小心翼翼地避開水面下多岩石的淺灘。",
+      "audioW": "sail-listening/audio/G2-L05/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "wreckage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "殘骸；失事船體碎片",
+      "colloc": "sunken wreckage（沉沒的殘骸）",
+      "ex": "Low tides revealed the rusted wreckage of a wartime patrol boat.",
+      "exZh": "退潮時露出一艘戰時巡邏艇生鏽的殘骸。",
+      "audioW": "sail-listening/audio/G2-L05/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "fragment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "碎片；片段",
+      "colloc": "metal fragments（金屬碎片）",
+      "ex": "Divers collected small metal fragments from the historic sunken ship.",
+      "exZh": "潛水員從這艘歷史沉船上收集了細小的金屬碎片。",
+      "audioW": "sail-listening/audio/G2-L05/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "stream",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "溪流；水流；湧流",
+      "colloc": "a narrow stream（狹窄的水流）",
+      "ex": "The once mighty river shrank into a thin, slow stream.",
+      "exZh": "這條曾經波瀾壯闊的大河縮減成一道細弱緩慢的水流。",
+      "audioW": "sail-listening/audio/G2-L05/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "disrupt",
+      "type": "word",
+      "pos": "v.",
+      "zh": "擾亂；中斷",
+      "colloc": "disrupt shipping routes（擾亂航運路線）",
+      "ex": "Shallow water levels disrupted vital shipping routes for several months.",
+      "exZh": "過淺的水位擾亂了重要航運路線長達數個月。",
+      "audioW": "sail-listening/audio/G2-L05/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "transportation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "運輸；交通系統",
+      "colloc": "inland transportation（內陸運輸）",
+      "ex": "River barges remain a low-cost method of inland transportation.",
+      "exZh": "內河駁船依然是一種低成本的內陸運輸方式。",
+      "audioW": "sail-listening/audio/G2-L05/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "cargo",
+      "type": "word",
+      "pos": "n.",
+      "zh": "貨物；船貨",
+      "colloc": "heavy cargo（重型貨物）",
+      "ex": "Many ships had to unload half their cargo before sailing onward.",
+      "exZh": "許多船隻在繼續航行前，必須卸下一半的貨物。",
+      "audioW": "sail-listening/audio/G2-L05/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "vessel",
+      "type": "word",
+      "pos": "n.",
+      "zh": "船隻；大船",
+      "colloc": "a commercial vessel（商業船隻）",
+      "ex": "Every commercial vessel now carries sensors to measure river depth.",
+      "exZh": "現在每艘商船都裝有感測器來量測河水深度。",
+      "audioW": "sail-listening/audio/G2-L05/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "fraction",
+      "type": "word",
+      "pos": "n.",
+      "zh": "小部分；分數",
+      "colloc": "a small fraction（一小部分）",
+      "ex": "Trains could carry only a tiny fraction of the delayed grain.",
+      "exZh": "火車只能載運延誤穀物中的極小一部分。",
+      "audioW": "sail-listening/audio/G2-L05/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "sailor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "船員；水手",
+      "colloc": "an experienced sailor（經驗豐富的船員）",
+      "ex": "Even experienced sailors felt nervous crossing the narrow rocky channel.",
+      "exZh": "就連經驗豐富的船員在穿越狹窄多岩的航道時也感到緊張。",
+      "audioW": "sail-listening/audio/G2-L05/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "upward",
+      "type": "word",
+      "pos": "adv./adj.",
+      "zh": "向上地；上升的",
+      "colloc": "push prices upward（推升價格）",
+      "ex": "Rising freight charges pushed factory material costs steadily upward.",
+      "exZh": "上漲的運費將工廠的原料成本穩定往上推升。",
+      "audioW": "sail-listening/audio/G2-L05/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "nuclear",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "核能的；核子的",
+      "colloc": "a nuclear power plant（核能發電廠）",
+      "ex": "Several nuclear plants depend on cold river water for cooling.",
+      "exZh": "好幾座核電廠都仰賴冰涼的河水來進行冷卻。",
+      "audioW": "sail-listening/audio/G2-L05/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "shutdown",
+      "type": "word",
+      "pos": "n.",
+      "zh": "停機；停工；關閉",
+      "colloc": "a temporary shutdown（暫時停機）",
+      "ex": "Warm river water forced a temporary shutdown at two reactors.",
+      "exZh": "過暖的河水迫使兩座反應爐暫時停機。",
+      "audioW": "sail-listening/audio/G2-L05/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "output",
+      "type": "word",
+      "pos": "n.",
+      "zh": "產量；發電量；產出",
+      "colloc": "power output（發電量）",
+      "ex": "The energy company cut its afternoon power output by twenty percent.",
+      "exZh": "這家能源公司將下午的發電量調降了百分之二十。",
+      "audioW": "sail-listening/audio/G2-L05/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "shortage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "短缺；不足",
+      "colloc": "an energy shortage（能源短缺）",
+      "ex": "Officials warned that a sudden fuel shortage could raise heating bills.",
+      "exZh": "官員警告，突如其來的燃料短缺可能讓暖氣帳單飆升。",
+      "audioW": "sail-listening/audio/G2-L05/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "grid",
+      "type": "word",
+      "pos": "n.",
+      "zh": "電網；輸電網",
+      "colloc": "strain the electrical grid（使電網負荷過重）",
+      "ex": "Air conditioners running all day placed heavy stress on the grid.",
+      "exZh": "整天運轉的冷氣讓供電網承受沉重壓力。",
+      "audioW": "sail-listening/audio/G2-L05/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "urgent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "緊急的；迫切的",
+      "colloc": "urgent repairs（緊急修繕）",
+      "ex": "Engineers scheduled urgent repairs on the cracked river lock.",
+      "exZh": "工程師針對出現裂縫的河道水閘安排了緊急修繕。",
+      "audioW": "sail-listening/audio/G2-L05/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "storage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "儲存；倉儲",
+      "colloc": "grain storage（穀物倉儲）",
+      "ex": "Delayed deliveries left local ports running out of warehouse storage.",
+      "exZh": "延誤的貨運讓當地港口的倉庫儲存空間瀕臨耗盡。",
+      "audioW": "sail-listening/audio/G2-L05/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "facility",
+      "type": "word",
+      "pos": "n.",
+      "zh": "設施；廠房設備",
+      "colloc": "a cooling facility（冷卻設施）",
+      "ex": "The industrial facility recycled wastewater to keep machines running.",
+      "exZh": "這座工業廠房回收再利用廢水，好讓機器持續運轉。",
+      "audioW": "sail-listening/audio/G2-L05/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "halt",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "停止；中斷；暫停",
+      "colloc": "halt river traffic（暫停河運交通）",
+      "ex": "Authorities had to halt heavy barge traffic until rains returned.",
+      "exZh": "當局不得不暫停重型駁船通行，直到雨勢回歸。",
+      "audioW": "sail-listening/audio/G2-L05/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "supply",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "供應；補給；供給",
+      "colloc": "the global supply chain（全球供應鏈）",
+      "ex": "Slow river deliveries threatened the regional supply of fertilizer.",
+      "exZh": "緩慢的河運配送威脅到區域內的肥料供應。",
+      "audioW": "sail-listening/audio/G2-L05/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "drainage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "排水；排水系統",
+      "colloc": "poor drainage（排水不良）",
+      "ex": "Hard, baked soil suffers from poor drainage during sudden storms.",
+      "exZh": "乾硬板結的土壤在突發暴雨時會出現排水不良的問題。",
+      "audioW": "sail-listening/audio/G2-L05/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "reveal",
+      "type": "word",
+      "pos": "v.",
+      "zh": "揭示；顯露；曝光",
+      "colloc": "reveal hidden risks（揭示隱藏的風險）",
+      "ex": "The crisis revealed how deeply modern industry relies on rivers.",
+      "exZh": "這場危機揭示了現代工業對河流的依賴有多深。",
+      "audioW": "sail-listening/audio/G2-L05/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "fragile",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "脆弱的；易受損的",
+      "colloc": "a fragile ecosystem（脆弱的生態系統）",
+      "ex": "Extreme heat placed the valley's fragile ecosystem under intense pressure.",
+      "exZh": "極端高溫讓這座山谷脆弱的生態系統承受巨大壓力。",
+      "audioW": "sail-listening/audio/G2-L05/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "voluntarily",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "自願地；主動地",
+      "colloc": "voluntarily reduce usage（自願減少用量）",
+      "ex": "Many residents voluntarily shortened their showers to save precious water.",
+      "exZh": "許多居民主動縮短淋浴時間以節約珍貴的水資源。",
+      "audioW": "sail-listening/audio/G2-L05/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "consumption",
+      "type": "word",
+      "pos": "n.",
+      "zh": "消耗；消費；用量",
+      "colloc": "energy consumption（能源消耗）",
+      "ex": "Smart meters help households track and lower monthly power consumption.",
+      "exZh": "智慧電表幫助家戶追蹤並降低每月的電力消耗。",
+      "audioW": "sail-listening/audio/G2-L05/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "wind through",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "蜿蜒流經；彎曲穿過",
+      "colloc": "wind through ten countries（蜿蜒流經十個國家）",
+      "ex": "The Danube winds through ten countries before reaching the sea.",
+      "exZh": "多瑙河蜿蜒流經十個國家後才流入大海。",
+      "audioW": "sail-listening/audio/G2-L05/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "take by storm",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "席捲；迅速風靡",
+      "colloc": "take a region by storm（席捲整個地區）",
+      "ex": "The intense summer heat wave took western Europe by storm.",
+      "exZh": "這波劇烈的夏季熱浪席捲了整個西歐地區。",
+      "audioW": "sail-listening/audio/G2-L05/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "hit a record low",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "創下歷史新低",
+      "colloc": "water levels hit a record low（水位創下歷史新低）",
+      "ex": "Reservoir levels across the province hit a record low last August.",
+      "exZh": "全省各地的水庫水位在去年八月創下歷史新低。",
+      "audioW": "sail-listening/audio/G2-L05/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "turn up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "浮現；突然出現；露面",
+      "colloc": "old relics turn up（古老遺物浮現）",
+      "ex": "Sunken stone bridges turned up as the lake water retreated.",
+      "exZh": "隨著湖水退去，沉沒的石橋重新浮現出來。",
+      "audioW": "sail-listening/audio/G2-L05/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "a fraction of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一小部分的；極少量的",
+      "colloc": "a fraction of normal capacity（正常載運量的一小部分）",
+      "ex": "Barges sailed with only a fraction of their usual coal load.",
+      "exZh": "駁船航行時只載運了平時煤炭載運量的一小部分。",
+      "audioW": "sail-listening/audio/G2-L05/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "be flooded with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "大量湧入；被……淹沒",
+      "colloc": "be flooded with urgent requests（湧入大量緊急請求）",
+      "ex": "Rail offices were flooded with urgent requests from stranded exporters.",
+      "exZh": "鐵路局辦公室湧入了來自受困出口商的大量緊急請求。",
+      "audioW": "sail-listening/audio/G2-L05/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "fossil fuel",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "化石燃料",
+      "colloc": "burn fossil fuels（燃燒化石燃料）",
+      "ex": "Burning fewer fossil fuels helps slow long-term global warming.",
+      "exZh": "減少燃燒化石燃料有助於減緩長期的全球暖化。",
+      "audioW": "sail-listening/audio/G2-L05/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "fly into a rage",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "勃然大怒；大發雷霆",
+      "colloc": "fly into a rage over delays（因延誤而勃然大怒）",
+      "ex": "The buyer flew into a rage when his shipment arrived late.",
+      "exZh": "貨品遲到時，這位買家當場勃然大怒。",
+      "audioW": "sail-listening/audio/G2-L05/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "come with a price",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "伴隨代價；付出代價",
+      "colloc": "convenience comes with a price（便利伴隨代價）",
+      "ex": "Ignoring climate warnings always comes with a heavy economic price.",
+      "exZh": "忽視氣候警訊總會伴隨沉重的經濟代價。",
+      "audioW": "sail-listening/audio/G2-L05/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "cut back on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "縮減；減少用量",
+      "colloc": "cut back on water use（縮減用水量）",
+      "ex": "Local farms had to cut back on irrigation during July.",
+      "exZh": "當地農場在七月期間不得不縮減灌溉用水。",
+      "audioW": "sail-listening/audio/G2-L05/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "drop by",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "順道拜訪；順路造訪",
+      "colloc": "drop by the port office（順道拜訪港務辦公室）",
+      "ex": "The inspector dropped by the dock to check the river gauge.",
+      "exZh": "檢察員順道造訪碼頭，查看河道水位計。",
+      "audioW": "sail-listening/audio/G2-L05/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "run dry",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "乾涸；枯竭",
+      "colloc": "major rivers run dry（主要河流乾涸）",
+      "ex": "When key tributaries run dry, towns downstream face immediate shortages.",
+      "exZh": "當重要支流乾涸時，下游城鎮會立即面臨缺水。",
+      "audioW": "sail-listening/audio/G2-L05/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "come to a halt",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "停頓；陷入停擺",
+      "colloc": "river trade comes to a halt（河運貿易陷入停擺）",
+      "ex": "Without deeper channels, regional barge trade nearly came to a halt.",
+      "exZh": "少了更深的航道，區域駁船貿易幾乎陷入停擺。",
+      "audioW": "sail-listening/audio/G2-L05/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "inland waterway",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "內陸水道；內河航道",
+      "colloc": "Europe's inland waterways（歐洲的內陸水道）",
+      "ex": "Factories rely heavily on inland waterways to move bulk steel.",
+      "exZh": "工廠高度仰賴內陸水道來運送大宗鋼材。",
+      "audioW": "sail-listening/audio/G2-L05/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "power grid",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "電力網；供電系統",
+      "colloc": "protect the national power grid（保護國家電網）",
+      "ex": "Engineers balanced wind and solar energy to steady the power grid.",
+      "exZh": "工程師協調風力與太陽能以穩定國家電力網。",
+      "audioW": "sail-listening/audio/G2-L05/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L05/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "After a prolonged drought, rainfall across the central region plunged to historic lows.",
+      "zh": "歷經一場長期乾旱後，中部地區的降雨量驟降至歷史低點。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c01.mp3",
+      "tokens": [
+        "After a ",
+        {
+          "blank": "prolonged"
+        },
+        " ",
+        {
+          "blank": "drought"
+        },
+        ", ",
+        {
+          "blank": "rainfall"
+        },
+        " across the central ",
+        {
+          "blank": "region"
+        },
+        " ",
+        {
+          "blank": "plunged"
+        },
+        " to historic lows."
+      ],
+      "choices": [
+        "plunged",
+        "region",
+        "belonged",
+        "religion",
+        "drought",
+        "rainfall",
+        "waterfall",
+        "draft",
+        "prolonged"
+      ],
+      "phraseNote": "prolonged drought（長期乾旱）；plunge to historic lows（驟降至歷史低點）。",
+      "tip": "注意 drought（乾旱）與 draft（草稿／氣流）母音不同，plunged 尾音 /d/ 要聽清楚。"
+    },
+    {
+      "id": "c02",
+      "text": "The famous river winds through ten nations before reaching the distant ocean port safely.",
+      "zh": "這條著名的河流蜿蜒流經十個國家，最後匯入遙遠的海洋港口。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c02.mp3",
+      "tokens": [
+        "The famous river ",
+        {
+          "blank": "winds"
+        },
+        " through ten nations before ",
+        {
+          "blank": "reaching"
+        },
+        " the distant ",
+        {
+          "blank": "ocean"
+        },
+        " ",
+        {
+          "blank": "port"
+        },
+        " ",
+        {
+          "blank": "safely"
+        },
+        "."
+      ],
+      "choices": [
+        "ocean",
+        "motion",
+        "reaching",
+        "wins",
+        "teaching",
+        "port",
+        "part",
+        "safely",
+        "winds"
+      ],
+      "phraseNote": "wind through（蜿蜒流經），此處 wind 讀 /waɪnd/，並非名詞「風」/wɪnd/。",
+      "tip": "winds 在這裡發 /waɪndz/，和 wins（贏得）發音不同，別因拼法相同而混淆。"
+    },
+    {
+      "id": "c03",
+      "text": "Along the cracked riverbed, sharp rocky ridges forced nervous sailors to slow down.",
+      "zh": "沿著龜裂的河床，尖銳多岩的礁脊迫使緊張的船員放慢速度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c03.mp3",
+      "tokens": [
+        "Along the ",
+        {
+          "blank": "cracked"
+        },
+        " ",
+        {
+          "blank": "riverbed"
+        },
+        ", sharp ",
+        {
+          "blank": "rocky"
+        },
+        " ridges forced ",
+        {
+          "blank": "nervous"
+        },
+        " ",
+        {
+          "blank": "sailors"
+        },
+        " to slow down."
+      ],
+      "choices": [
+        "tailors",
+        "nervous",
+        "rocky",
+        "riverbed",
+        "roadbed",
+        "cracked",
+        "tracked",
+        "sailors",
+        "lucky"
+      ],
+      "phraseNote": "cracked riverbed（龜裂的河床）；force sb. to slow down（迫使某人減速）。",
+      "tip": "sailors（船員）與 tailors（裁縫）只差字首音，cracked 尾音 /t/ 與後字相連容易弱化。"
+    },
+    {
+      "id": "c04",
+      "text": "As waters dropped, rusted metal wreckage and wartime fragments suddenly turned up ashore.",
+      "zh": "隨著水位下降，生鏽的金屬殘骸與戰時碎片突然在岸邊浮現。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c04.mp3",
+      "tokens": [
+        "As waters ",
+        {
+          "blank": "dropped"
+        },
+        ", rusted ",
+        {
+          "blank": "metal"
+        },
+        " ",
+        {
+          "blank": "wreckage"
+        },
+        " and wartime ",
+        {
+          "blank": "fragments"
+        },
+        " suddenly ",
+        {
+          "blank": "turned"
+        },
+        " up ashore."
+      ],
+      "choices": [
+        "metal",
+        "fragments",
+        "medal",
+        "package",
+        "turned",
+        "dropped",
+        "burned",
+        "wreckage",
+        "stopped"
+      ],
+      "phraseNote": "turn up（突然出現、浮現）；rusted metal wreckage（生鏽的金屬殘骸）。",
+      "tip": "metal 與 medal 在美式口語常都讀成閃音，需靠前後文 wreckage 與 fragments 辨義。"
+    },
+    {
+      "id": "c05",
+      "text": "Shallow streams quickly disrupted inland transportation, leaving heavy cargo vessels stranded upstream.",
+      "zh": "過淺的水流迅速擾亂了內陸運輸，讓重型貨輪受困在上游。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c05.mp3",
+      "tokens": [
+        "Shallow ",
+        {
+          "blank": "streams"
+        },
+        " quickly ",
+        {
+          "blank": "disrupted"
+        },
+        " inland ",
+        {
+          "blank": "transportation"
+        },
+        ", leaving heavy ",
+        {
+          "blank": "cargo"
+        },
+        " ",
+        {
+          "blank": "vessels"
+        },
+        " stranded upstream."
+      ],
+      "choices": [
+        "translation",
+        "steams",
+        "streams",
+        "corrupted",
+        "transportation",
+        "vessels",
+        "cargo",
+        "disrupted",
+        "whistles"
+      ],
+      "phraseNote": "disrupt inland transportation（擾亂內陸運輸）；cargo vessels（貨運船隻）。",
+      "tip": "streams（水流）比 steams（蒸氣）多一個 /r/ 音，vessels 的 /v/ 唇齒音要與 whistles 區分。"
+    },
+    {
+      "id": "c06",
+      "text": "Each barge carried only a fraction of its usual load, pushing shipping costs steadily upward again.",
+      "zh": "每艘駁船只載運平時載量的一小部分，再次把航運成本穩定往上推升。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c06.mp3",
+      "tokens": [
+        "Each barge carried only a ",
+        {
+          "blank": "fraction"
+        },
+        " of its ",
+        {
+          "blank": "usual"
+        },
+        " load, pushing shipping costs ",
+        {
+          "blank": "steadily"
+        },
+        " ",
+        {
+          "blank": "upward"
+        },
+        " ",
+        {
+          "blank": "again"
+        },
+        "."
+      ],
+      "choices": [
+        "steadily",
+        "upward",
+        "usual",
+        "casual",
+        "outward",
+        "friction",
+        "again",
+        "readily",
+        "fraction"
+      ],
+      "phraseNote": "a fraction of（一小部分的）；push costs upward（推升成本）。",
+      "tip": "fraction（小部分）與 friction（摩擦）只差第一個母音，upward 重音在前音節。"
+    },
+    {
+      "id": "c07",
+      "text": "Because river water grew too warm, two nuclear stations faced a temporary shutdown in output.",
+      "zh": "由於河水變得過於溫熱，兩座核電廠面臨發電量暫時停機的困境。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c07.mp3",
+      "tokens": [
+        "Because river water grew too ",
+        {
+          "blank": "warm"
+        },
+        ", two ",
+        {
+          "blank": "nuclear"
+        },
+        " stations faced a ",
+        {
+          "blank": "temporary"
+        },
+        " ",
+        {
+          "blank": "shutdown"
+        },
+        " in ",
+        {
+          "blank": "output"
+        },
+        "."
+      ],
+      "choices": [
+        "nuclear",
+        "shutdown",
+        "unclear",
+        "output",
+        "contemporary",
+        "temporary",
+        "outpost",
+        "worn",
+        "warm"
+      ],
+      "phraseNote": "temporary shutdown（暫時停機）；cut in output（產出／發電量減少）。",
+      "tip": "nuclear 三個音節為 /ˈnuːkliər/，注意不要聽成 unclear；output 與 outpost 尾音不同。"
+    },
+    {
+      "id": "c08",
+      "text": "Growing electricity shortages put heavy strain on the national power grid during urgent peaks.",
+      "zh": "日益嚴重的電力短缺在緊迫的尖峰時段讓國家電網承受沉重壓力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c08.mp3",
+      "tokens": [
+        "Growing electricity ",
+        {
+          "blank": "shortages"
+        },
+        " put heavy ",
+        {
+          "blank": "strain"
+        },
+        " on the national ",
+        {
+          "blank": "power"
+        },
+        " ",
+        {
+          "blank": "grid"
+        },
+        " during ",
+        {
+          "blank": "urgent"
+        },
+        " peaks."
+      ],
+      "choices": [
+        "shortages",
+        "urgent",
+        "grid",
+        "urban",
+        "power",
+        "stain",
+        "strain",
+        "tower",
+        "storages"
+      ],
+      "phraseNote": "put strain on the power grid（讓電網承受壓力）；urgent（緊急的）。",
+      "tip": "shortages（短缺）與 storages（倉儲）拼法與發音高度相似，留意字首 sh 與 st 差異。"
+    },
+    {
+      "id": "c09",
+      "text": "Rail networks were soon flooded with urgent orders as warehouse storage facilities reached full capacity.",
+      "zh": "隨著倉儲設施達到滿載，鐵路網很快湧入大量緊急訂單。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c09.mp3",
+      "tokens": [
+        "Rail networks were soon ",
+        {
+          "blank": "flooded"
+        },
+        " with ",
+        {
+          "blank": "urgent"
+        },
+        " orders as warehouse ",
+        {
+          "blank": "storage"
+        },
+        " ",
+        {
+          "blank": "facilities"
+        },
+        " reached ",
+        {
+          "blank": "full"
+        },
+        " capacity."
+      ],
+      "choices": [
+        "full",
+        "faculties",
+        "storage",
+        "facilities",
+        "folded",
+        "shortage",
+        "flooded",
+        "current",
+        "urgent"
+      ],
+      "phraseNote": "be flooded with（湧入大量……）；storage facilities（倉儲設施）。",
+      "tip": "facilities（設施）與 faculties（教職員／才能）只差中間母音，結合 storage 就能準確判斷。"
+    },
+    {
+      "id": "c10",
+      "text": "When regional river trade came to a halt, farmers worried about their vital fuel supply chain.",
+      "zh": "當區域河運貿易陷入停擺時，農民開始擔憂重要的燃料供應鏈。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c10.mp3",
+      "tokens": [
+        "When regional river ",
+        {
+          "blank": "trade"
+        },
+        " came to a ",
+        {
+          "blank": "halt"
+        },
+        ", farmers worried about their ",
+        {
+          "blank": "vital"
+        },
+        " fuel ",
+        {
+          "blank": "supply"
+        },
+        " ",
+        {
+          "blank": "chain"
+        },
+        "."
+      ],
+      "choices": [
+        "haunt",
+        "supply",
+        "chain",
+        "grade",
+        "halt",
+        "final",
+        "vital",
+        "apply",
+        "trade"
+      ],
+      "phraseNote": "come to a halt（陷入停擺）；supply chain（供應鏈）。",
+      "tip": "halt 尾音有明確的 /lt/，別誤選 haunt；trade 與 grade 字首清濁音要分辨清楚。"
+    },
+    {
+      "id": "c11",
+      "text": "Some delayed buyers nearly flew into a rage while waiting for fossil fuel deliveries.",
+      "zh": "部分遭遇延誤的買家在等待化石燃料送達時，幾乎勃然大怒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c11.mp3",
+      "tokens": [
+        "Some delayed ",
+        {
+          "blank": "buyers"
+        },
+        " nearly ",
+        {
+          "blank": "flew"
+        },
+        " into a ",
+        {
+          "blank": "rage"
+        },
+        " while waiting for ",
+        {
+          "blank": "fossil"
+        },
+        " ",
+        {
+          "blank": "fuel"
+        },
+        " deliveries."
+      ],
+      "choices": [
+        "buyers",
+        "fossil",
+        "rage",
+        "hostile",
+        "fuel",
+        "builders",
+        "blew",
+        "stage",
+        "flew"
+      ],
+      "phraseNote": "fly into a rage（勃然大怒）；fossil fuel（化石燃料）。",
+      "tip": "flew into 連讀順暢，注意 fossil（化石的）與 hostile（懷有敵意的）字首音不同。"
+    },
+    {
+      "id": "c12",
+      "text": "Neither sudden storms nor quick repairs could fix baked soil with terrible drainage overnight.",
+      "zh": "無論是突如其來的暴風雨還是倉促的修繕，都無法在一夜之間改善排水極差的乾硬土壤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c12.mp3",
+      "tokens": [
+        "Neither sudden ",
+        {
+          "blank": "storms"
+        },
+        " ",
+        {
+          "blank": "nor"
+        },
+        " quick ",
+        {
+          "blank": "repairs"
+        },
+        " could fix ",
+        {
+          "blank": "baked"
+        },
+        " ",
+        {
+          "blank": "soil"
+        },
+        " with terrible drainage overnight."
+      ],
+      "choices": [
+        "spoil",
+        "soil",
+        "storms",
+        "forms",
+        "more",
+        "prepares",
+        "repairs",
+        "baked",
+        "nor"
+      ],
+      "phraseNote": "neither ... nor ...（既不……也不……）；baked soil（乾硬龜裂的土壤）。",
+      "tip": "soil（土壤）與 spoil（寵壞／變質）差一個 /p/ 音；nor 在句子中常輕讀成 /nər/。"
+    },
+    {
+      "id": "c13",
+      "text": "Poor drainage turns heavy rain into flash floods, rather than slowly refilling underground water reserves.",
+      "zh": "排水不良會讓大雨瞬間變成暴洪，而不是慢慢補充地下水庫存。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c13.mp3",
+      "tokens": [
+        "Poor ",
+        {
+          "blank": "drainage"
+        },
+        " turns heavy rain into flash ",
+        {
+          "blank": "floods"
+        },
+        ", ",
+        {
+          "blank": "rather"
+        },
+        " than ",
+        {
+          "blank": "slowly"
+        },
+        " refilling underground ",
+        {
+          "blank": "water"
+        },
+        " reserves."
+      ],
+      "choices": [
+        "damage",
+        "floods",
+        "water",
+        "solely",
+        "rather",
+        "feather",
+        "slowly",
+        "bloods",
+        "drainage"
+      ],
+      "phraseNote": "rather than（而不是）；flash floods（突發暴洪）。",
+      "tip": "drainage（排水）與 damage（損害）重音都在第一音節，聽清 dr- 的捲舌子音群。"
+    },
+    {
+      "id": "c14",
+      "text": "The crisis thus revealed how fragile our modern industrial society becomes without reliable waterways.",
+      "zh": "這場危機因此揭示了，少了可靠的水道，現代工業社會變得何等脆弱。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c14.mp3",
+      "tokens": [
+        "The crisis ",
+        {
+          "blank": "thus"
+        },
+        " ",
+        {
+          "blank": "revealed"
+        },
+        " how ",
+        {
+          "blank": "fragile"
+        },
+        " our ",
+        {
+          "blank": "modern"
+        },
+        " industrial ",
+        {
+          "blank": "society"
+        },
+        " becomes without reliable waterways."
+      ],
+      "choices": [
+        "revealed",
+        "agile",
+        "revived",
+        "plus",
+        "thus",
+        "variety",
+        "society",
+        "fragile",
+        "modern"
+      ],
+      "phraseNote": "thus（因此）；reveal how fragile ...（揭示……有多脆弱）。",
+      "tip": "fragile（脆弱的）有字首 fr-，不要和 agile（敏捷的）混淆；revealed 過去式尾音 /d/ 較輕。"
+    },
+    {
+      "id": "c15",
+      "text": "Economic convenience always comes with a price when communities ignore natural climate limits.",
+      "zh": "當社區忽視自然的氣候界線時，經濟便利總會伴隨代價。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c15.mp3",
+      "tokens": [
+        "Economic ",
+        {
+          "blank": "convenience"
+        },
+        " always ",
+        {
+          "blank": "comes"
+        },
+        " with a ",
+        {
+          "blank": "price"
+        },
+        " when communities ",
+        {
+          "blank": "ignore"
+        },
+        " ",
+        {
+          "blank": "natural"
+        },
+        " climate limits."
+      ],
+      "choices": [
+        "natural",
+        "price",
+        "calms",
+        "ignore",
+        "explore",
+        "comes",
+        "convenience",
+        "prize",
+        "conference"
+      ],
+      "phraseNote": "come with a price（伴隨代價）；natural limits（自然界線）。",
+      "tip": "price（代價）結尾是清音 /s/，prize（獎品）結尾是濁音 /z/，兩者要靠子音清濁與語境區分。"
+    },
+    {
+      "id": "c16",
+      "text": "Many families voluntarily cut back on water consumption before city leaders issued strict rules.",
+      "zh": "在市政領袖發布嚴格規定之前，許多家庭就已經主動縮減了用水量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c16.mp3",
+      "tokens": [
+        "Many families ",
+        {
+          "blank": "voluntarily"
+        },
+        " ",
+        {
+          "blank": "cut"
+        },
+        " back on water ",
+        {
+          "blank": "consumption"
+        },
+        " before city ",
+        {
+          "blank": "leaders"
+        },
+        " issued ",
+        {
+          "blank": "strict"
+        },
+        " rules."
+      ],
+      "choices": [
+        "assumption",
+        "momentarily",
+        "cut",
+        "leaders",
+        "caught",
+        "consumption",
+        "voluntarily",
+        "strict",
+        "readers"
+      ],
+      "phraseNote": "voluntarily（自願地）；cut back on consumption（縮減消耗量）。",
+      "tip": "consumption（消耗）與 assumption（假設）尾音完全相同，靠字首 /k/ 音鎖定正確單字。"
+    },
+    {
+      "id": "c17",
+      "text": "New green technology can help protect inland rivers, yet human habits must change as well.",
+      "zh": "新的綠色科技能協助保護內陸河流，但人類的習慣也必須隨之改變。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c17.mp3",
+      "tokens": [
+        "New green ",
+        {
+          "blank": "technology"
+        },
+        " can help ",
+        {
+          "blank": "protect"
+        },
+        " ",
+        {
+          "blank": "inland"
+        },
+        " rivers, yet human ",
+        {
+          "blank": "habits"
+        },
+        " must ",
+        {
+          "blank": "change"
+        },
+        " as well."
+      ],
+      "choices": [
+        "psychology",
+        "inland",
+        "island",
+        "change",
+        "project",
+        "habits",
+        "protect",
+        "rabbits",
+        "technology"
+      ],
+      "phraseNote": "protect inland rivers（保護內陸河流）；as well（也）。",
+      "tip": "inland（內陸的）發 /ˈɪnlənd/，island（島嶼）的 s 不發音讀 /ˈaɪlənd/，切勿混淆。"
+    },
+    {
+      "id": "c18",
+      "text": "Last August, record summer heat took Europe by storm and left shallow shores baking dry.",
+      "zh": "去年八月，破紀錄的夏季高溫席捲歐洲，讓淺水河岸曝曬到乾涸。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c18.mp3",
+      "tokens": [
+        "Last August, ",
+        {
+          "blank": "record"
+        },
+        " summer heat ",
+        {
+          "blank": "took"
+        },
+        " Europe by ",
+        {
+          "blank": "storm"
+        },
+        " and left ",
+        {
+          "blank": "shallow"
+        },
+        " ",
+        {
+          "blank": "shores"
+        },
+        " baking dry."
+      ],
+      "choices": [
+        "sores",
+        "shores",
+        "took",
+        "storm",
+        "shallow",
+        "shook",
+        "record",
+        "swarm",
+        "reward"
+      ],
+      "phraseNote": "take ... by storm（席捲……）；record heat（破紀錄的高溫）。",
+      "tip": "shores（岸邊）字首為 /ʃ/，sores（疼痛處）為 /s/；storm 與 swarm 差在 /t/ 與 /w/。"
+    },
+    {
+      "id": "c19",
+      "text": "An engineer dropped by the dock to inspect a narrow stretch of the drying channel.",
+      "zh": "一位工程師順道造訪碼頭，巡檢這條逐漸乾涸航道上的狹窄河段。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/c19.mp3",
+      "tokens": [
+        "An engineer ",
+        {
+          "blank": "dropped"
+        },
+        " by the ",
+        {
+          "blank": "dock"
+        },
+        " to inspect a ",
+        {
+          "blank": "narrow"
+        },
+        " ",
+        {
+          "blank": "stretch"
+        },
+        " of the ",
+        {
+          "blank": "drying"
+        },
+        " channel."
+      ],
+      "choices": [
+        "dropped",
+        "trapped",
+        "drying",
+        "dock",
+        "duck",
+        "narrow",
+        "stretch",
+        "arrow",
+        "dying"
+      ],
+      "phraseNote": "drop by（順道拜訪）；a narrow stretch of（一段狹窄的……）。",
+      "tip": "drying（正在乾涸的）比 dying（垂死的）多一個 /r/ 音，dock 與 duck 母音差異明顯。"
+    },
+    {
+      "id": "c20",
+      "text": "If major rivers run dry every summer, local ports must redesign vessels for shallower waters.",
+      "zh": "如果主要河流每年夏天都乾涸，當地港口就必須重新設計適合淺水的船隻。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/c20.mp3",
+      "tokens": [
+        "If major rivers ",
+        {
+          "blank": "run"
+        },
+        " ",
+        {
+          "blank": "dry"
+        },
+        " every summer, local ",
+        {
+          "blank": "ports"
+        },
+        " must ",
+        {
+          "blank": "redesign"
+        },
+        " ",
+        {
+          "blank": "vessels"
+        },
+        " for shallower waters."
+      ],
+      "choices": [
+        "won",
+        "vessels",
+        "sports",
+        "dry",
+        "redesign",
+        "run",
+        "try",
+        "ports",
+        "assign"
+      ],
+      "phraseNote": "run dry（乾涸）；redesign vessels（重新設計船隻）。",
+      "tip": "dry 起始為濁音 /d/，try 為清音 /t/；ports 與 sports 差在字首是否有 /s/。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "prolonged drought / plunge",
+      "sentence": "Although brief summer dry spells are nothing new along the Danube, a prolonged drought this severe has never plunged water levels so low before.",
+      "sentenceZh": "雖然多瑙河沿岸短暫的夏季乾旱並不罕見，但如此嚴重的長期乾旱過去從未讓水位驟降到這麼低。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m01.mp3",
+      "prompt": "說話者如何看待今年多瑙河的水位變化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "夏季水位下降很正常，這次的情況與往年幾乎沒有差別"
+        },
+        {
+          "key": "B",
+          "text": "這場長期乾旱的嚴重程度前所未見，導致水位驟降至空前低點"
+        },
+        {
+          "key": "C",
+          "text": "多瑙河過去常在冬天完全乾涸，今年只是提早發生而已"
+        },
+        {
+          "key": "D",
+          "text": "只要等幾天短暫陣雨過後，河道水位就會立刻恢復往常水準"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Although（雖然）先承認短暫乾燥常見，但後方 never ... so low before 強調這次乾旱的極端與史無前例。",
+      "phraseNote": "nothing new（並非新鮮事）；plunge water levels（讓水位驟降）",
+      "tip": "聽到 Although 引導的讓步子句時，重點永遠放在逗號後的主句轉折。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "turn up / wreckage",
+      "sentence": "Seeing wartime ship wreckage turn up on the cracked riverbed may draw curious tourists, yet to local historians it is an alarming sign of climate trouble.",
+      "sentenceZh": "看著戰時船隻殘骸在龜裂的河床上浮現或許會吸引好奇的遊客，但對當地歷史學家來說，這是氣候危機的警訊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m02.mp3",
+      "prompt": "關於乾涸河床上浮現戰時殘骸一事，說話者傳達了什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鼓勵地方政府把整片河床改造成長期的戰史觀光園區"
+        },
+        {
+          "key": "B",
+          "text": "認為歷史學家過度放大問題，其實殘骸出土有助研究"
+        },
+        {
+          "key": "C",
+          "text": "相信這只是潮汐週期的正常現象，與氣候變遷毫無關聯"
+        },
+        {
+          "key": "D",
+          "text": "指出這雖能吸引遊客目光，背後卻反映出令人憂心的氣候警訊"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "may draw curious tourists（或許吸引遊客）後接轉折詞 yet（然而），點出真正立場是「令人憂心的警訊」。",
+      "phraseNote": "turn up（浮現）；an alarming sign（令人憂心的警訊）",
+      "tip": "留意轉折連詞 yet 之後的評價形容詞 alarming（令人憂心的），直接決定說話者立場。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "a fraction of / cargo",
+      "sentence": "Technically, cargo barges can still sail down the shallow channel, but carrying only a fraction of their usual load makes each trip painfully expensive.",
+      "sentenceZh": "嚴格來說，貨運駁船仍能在淺水航道上行駛，但只載運平時一小部分的貨量，讓每趟航程的成本高得驚人。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m03.mp3",
+      "prompt": "說話者想強調淺水對內河貨運造成什麼影響？",
+      "options": [
+        {
+          "key": "A",
+          "text": "船隻雖未完全停航，但載運量大幅縮水導致單趟運費變得極為昂貴"
+        },
+        {
+          "key": "B",
+          "text": "由於航道變淺，所有商業貨運駁船目前都已經全面禁止通行"
+        },
+        {
+          "key": "C",
+          "text": "減少載貨量反而能幫航運公司省下大量燃料與維修費用"
+        },
+        {
+          "key": "D",
+          "text": "航運業者正計畫改用更大型的重載船隻來一次運完所有貨物"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Technically ... can still sail（嚴格來說仍可航行）先做讓步，but 後指出「載量驟減導致成本高昂」的實際困境。",
+      "phraseNote": "a fraction of（一小部分的）；painfully expensive（貴得驚人）",
+      "tip": "聽到 Technically ... but ... 句型時，說話者要凸顯的是現實中面臨的嚴重限制。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "sailor / rocky",
+      "sentence": "Even veteran sailors who have navigated this river for thirty years admit they feel nervous steering past newly exposed rocky shoals.",
+      "sentenceZh": "就連在這條河上航行三十年的資深船員都坦承，駕船繞過新露出的多岩淺灘時會感到緊張。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m04.mp3",
+      "prompt": "說話者提及資深船員的用意為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "批評年輕船員缺乏足夠的河道導航訓練與實務經驗"
+        },
+        {
+          "key": "B",
+          "text": "說明老船員因為年紀漸長，對河道變化已不再熟悉"
+        },
+        {
+          "key": "C",
+          "text": "藉由經驗豐富者的不安，凸顯目前河道航行條件極為險峻"
+        },
+        {
+          "key": "D",
+          "text": "建議政府規定只有三十年以上資歷的船員才能繼續出航"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even veteran sailors ... feel nervous（連老手都感到緊張）是以「連最熟練的人都害怕」來強化航行風險之高。",
+      "phraseNote": "veteran sailors（資深船員）；exposed rocky shoals（裸露的多岩淺灘）",
+      "tip": "句首的 Even（就連……都）常帶有強調與襯托效果，用來放大情況的嚴重性。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "nuclear / shutdown",
+      "sentence": "People assume rivers only affect shipping, whereas overly warm water can actually force nuclear plants to cut output or face a shutdown.",
+      "sentenceZh": "人們以為河流只影響航運，然而過暖的河水其實會迫使核電廠降低發電量，甚至面臨停機。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m05.mp3",
+      "prompt": "說話者想糾正大眾哪一項常見的片面認知？",
+      "options": [
+        {
+          "key": "A",
+          "text": "以為核能發電廠完全不需要任何水資源就能維持運轉"
+        },
+        {
+          "key": "B",
+          "text": "以為氣溫升高反而有助於提升核電廠整體的發電效率"
+        },
+        {
+          "key": "C",
+          "text": "以為河流乾旱只會衝擊船隻航運，卻忽略它也會威脅核電供應"
+        },
+        {
+          "key": "D",
+          "text": "以為歐洲各國已全面關閉核電廠，不再依賴河水冷卻"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "People assume A, whereas B（人們以為 A，然而實際上還有 B），對比大眾狹隘認知與真實的能源衝擊。",
+      "phraseNote": "cut output（調降發電量）；face a shutdown（面臨停機）",
+      "tip": "聽到 People assume ... whereas ... 時，答案通常聚焦在 whereas 後被忽略的事實。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "be flooded with / urgent",
+      "sentence": "Switching cargo from river barges to freight trains sounds simple on paper, until rail offices are flooded with urgent requests they simply lack the tracks to handle.",
+      "sentenceZh": "把貨物從內河駁船改由貨運列車運送聽起來很簡單，直到鐵路局湧入大量緊急請求，才發現軌道運能根本負荷不了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m06.mp3",
+      "prompt": "對於改用鐵路取代河運的構想，說話者持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "持保留與懷疑態度，認為鐵路運能不足以承接龐大的轉移需求"
+        },
+        {
+          "key": "B",
+          "text": "高度支持這個方案，認為鐵路能迅速且徹底取代所有河運"
+        },
+        {
+          "key": "C",
+          "text": "認為只要調漲鐵路票價，就能輕鬆解決貨物延誤的問題"
+        },
+        {
+          "key": "D",
+          "text": "覺得航運公司根本沒有提出轉運請求，鐵路仍相當空閒"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "sounds simple on paper（紙上談兵聽來簡單）搭配 lack the tracks to handle（缺乏足夠軌道應付），明確質疑可行性。",
+      "phraseNote": "on paper（理論上／紙上談兵）；be flooded with（大量湧入）",
+      "tip": "聽到 sounds simple on paper 就是典型的反諷訊號，後面一定會揭露現實障礙。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "storage / supply",
+      "sentence": "What worries factory managers most isn't a single delayed vessel, but a domino effect that leaves storage facilities empty and halts production lines.",
+      "sentenceZh": "最讓工廠經理憂心的並不是單一艘船延誤，而是引發連鎖效應，導致倉儲設施見底並讓生產線停擺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m07.mp3",
+      "prompt": "工廠經理真正最擔心的是什麼情況？",
+      "options": [
+        {
+          "key": "A",
+          "text": "單一艘貨船因機械故障而比原定時間晚到幾個小時"
+        },
+        {
+          "key": "B",
+          "text": "港口倉儲空間過度擁擠，導致新運到的原料無處堆放"
+        },
+        {
+          "key": "C",
+          "text": "員工因為天氣太熱而要求縮短工廠每日的作業時數"
+        },
+        {
+          "key": "D",
+          "text": "航運延誤引發連鎖反應，使存貨耗盡並迫使工廠停工"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "isn't A, but B（不是 A，而是 B）明確排除單一船隻延誤，指出連鎖停產才是最大隱憂。",
+      "phraseNote": "a domino effect（骨牌／連鎖效應）；halt production lines（使生產線停擺）",
+      "tip": "遇到 isn't ... but ... 結構，務必鎖定 but 之後的核心擔憂。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "upward / fossil fuel",
+      "sentence": "When low rivers block coal and fuel deliveries, utility bills rarely stay flat; instead, tight supplies push household energy costs steadily upward.",
+      "sentenceZh": "當低水位阻斷煤炭與燃料運送時，水電瓦斯帳單鮮少能維持平穩；相反地，吃緊的供應會把家戶能源支出穩定往上推升。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m08.mp3",
+      "prompt": "河道低水位最終會對一般家庭帶來什麼後果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "家庭每月繳納的能源費用將不受影響，甚至可能微幅調降"
+        },
+        {
+          "key": "B",
+          "text": "燃料供應吃緊將連帶推升一般家庭的日常能源開銷"
+        },
+        {
+          "key": "C",
+          "text": "家戶被迫全面改用太陽能發電，不再向電力公司購電"
+        },
+        {
+          "key": "D",
+          "text": "由於煤炭供應過剩，政府將免費補助偏鄉家庭的冬季暖氣"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "rarely stay flat（很少持平）加上 instead（相反地）與 push ... upward（往上推升），明確指出電費上漲。",
+      "phraseNote": "rarely stay flat（鮮少持平）；push costs upward（推升成本）",
+      "tip": "注意否定頻率副詞 rarely（幾乎不），加上轉折副詞 instead，清楚指明結果方向。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "drainage / soil",
+      "sentence": "Ironically, a sudden heavy downpour rarely solves a severe drought, because rock-hard soil has such poor drainage that rainwater simply runs off and causes floods.",
+      "sentenceZh": "諷刺的是，一場突如其來的傾盆大雨很少能解決嚴重乾旱，因為堅硬如石的土壤排水太差，雨水只會直接流走並釀成水災。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m09.mp3",
+      "prompt": "為什麼說話者認為一場大雨難以立刻解除嚴重乾旱？",
+      "options": [
+        {
+          "key": "A",
+          "text": "乾硬的土地排水與吸水能力差，豪雨反而容易形成地表逕流與水患"
+        },
+        {
+          "key": "B",
+          "text": "歐洲夏季的傾盆大雨通常雨量太小，根本無法淋濕表層土壤"
+        },
+        {
+          "key": "C",
+          "text": "當地排水系統過度發達，把雨水在進入土壤前就全部抽往大海"
+        },
+        {
+          "key": "D",
+          "text": "農民會在暴雨來臨前用塑膠布覆蓋整片農田，阻擋雨水滲透"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Ironically（諷刺的是）與 rarely solves（很少解決）點出反直覺現象：板結土壤吸不了水，反釀水災。",
+      "phraseNote": "poor drainage（排水不良）；run off（地表逕流流走）",
+      "tip": "聽到 Ironically 或 Surprisingly，通常代表後面會出現違背直覺的因果關係。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "fly into a rage / halt",
+      "sentence": "Flying into a rage at dockworkers won't deepen the river by a single inch; exporters need realistic backup plans when river trade comes to a halt.",
+      "sentenceZh": "對碼頭工人勃然大怒並無法讓河水加深半吋；當河運貿易停擺時，出口商需要的是切合實際的備案。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m10.mp3",
+      "prompt": "說話者對出口商提出了什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應向碼頭工會施壓，要求工人在水位回升前加班趕工"
+        },
+        {
+          "key": "B",
+          "text": "應放棄所有歐洲內陸市場，全面改以空運方式出口商品"
+        },
+        {
+          "key": "C",
+          "text": "別把怒氣發洩在基層工人身上，而該及早規劃務實的替代方案"
+        },
+        {
+          "key": "D",
+          "text": "只要等河運自動恢復正常即可，不必花錢準備任何備案"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "won't deepen the river（無濟於事）否定發脾氣的作法，接著用 need realistic backup plans 提出務實建議。",
+      "phraseNote": "fly into a rage（勃然大怒）；come to a halt（陷入停擺）",
+      "tip": "英語中常用「做某事無法改變客觀事實」來委婉批評情緒反應，並引出真正建議。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "reveal / fragile",
+      "sentence": "It took a historic drought to reveal just how fragile our supply network is when one major inland waterway stops functioning.",
+      "sentenceZh": "一場歷史性的乾旱才讓人看清，只要一條主要內陸水道停止運作，我們的供應網其實是多麼脆弱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m11.mp3",
+      "prompt": "這句話主要想傳達什麼省思？",
+      "options": [
+        {
+          "key": "A",
+          "text": "歐洲的物流網絡設計得極為堅固，單一河道停擺毫無影響"
+        },
+        {
+          "key": "B",
+          "text": "一場空前乾旱揭露了供應體系高度依賴主要水道的脆弱本質"
+        },
+        {
+          "key": "C",
+          "text": "過去數十年人們早已做好萬全準備，乾旱並未造成任何意外"
+        },
+        {
+          "key": "D",
+          "text": "內陸水道在現代經濟中的角色已經微不足道，隨時可以廢除"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "It took X to reveal Y（直到發生 X 才揭露 Y），強調人們原本低估了供應網對單一水道的依賴風險。",
+      "phraseNote": "reveal how fragile（揭示多麼脆弱）；inland waterway（內陸水道）",
+      "tip": "It took ... to reveal ... 帶有「直到出事才驚覺」的反思語氣，注意抓關鍵形容詞 fragile。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "voluntarily / consumption",
+      "sentence": "We shouldn't wait for strict emergency bans before acting; cutting back on water and power consumption voluntarily now can spare the whole city tougher rules later.",
+      "sentenceZh": "我們不該等到嚴格的緊急禁令發布才行動；現在主動縮減水電消耗，往後就能讓整座城市免於更嚴厲的管制。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m12.mp3",
+      "prompt": "關於節約水電，說話者主張什麼作法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在政府正式頒布罰則之前，民眾不需要提前改變生活習慣"
+        },
+        {
+          "key": "B",
+          "text": "緊急限水禁令的效果永遠比民間自主節約還要有效率"
+        },
+        {
+          "key": "C",
+          "text": "城市水電存量相當充足，短期內不會面臨任何管制措施"
+        },
+        {
+          "key": "D",
+          "text": "趁現在主動減少水電用量，才能避免日後被迫承受更嚴格的限制"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "shouldn't wait for（不該等到）與 spare ... tougher rules（免於更嚴厲規定）鼓勵民眾提早自發節能。",
+      "phraseNote": "voluntarily（自願地）；cut back on consumption（縮減消耗量）",
+      "tip": "spare someone something 意思是「讓某人免於遭受某種麻煩」，聽懂這詞就能秒判立場。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "come with a price / technology",
+      "sentence": "Dredging deeper channels may keep vessels moving this summer, yet forcing a river to fit our demands always comes with a long-term ecological price.",
+      "sentenceZh": "疏濬更深的航道或許能讓船隻在今夏繼續通行，但強迫河流迎合人類需求，總會伴隨長期的生態代價。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m13.mp3",
+      "prompt": "對於疏濬加深河道的作法，說話者的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這項工程既能解決今夏航運問題，也能同時復育河岸生態"
+        },
+        {
+          "key": "B",
+          "text": "這雖能帶來短期航運便利，卻會對河流生態造成長期負面代價"
+        },
+        {
+          "key": "C",
+          "text": "疏濬工程完全無法讓任何船隻通過，因此毫無短期效果"
+        },
+        {
+          "key": "D",
+          "text": "只要運用最新挖泥技術，就能徹底消除對環境的一切衝擊"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "may keep ... moving（或許能維持通行）搭配 yet ... always comes with a price（但總伴隨代價），點出短期利與長期弊。",
+      "phraseNote": "dredge deeper channels（疏濬更深航道）；come with a price（伴隨代價）",
+      "tip": "may ... yet ... 是高二聽力極常見的「先肯定短期好處、再點出長期隱憂」句型。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "power grid / shortage",
+      "sentence": "Without closer energy sharing across neighboring countries, a regional power grid can quickly buckle under combined heat waves and river shortages.",
+      "sentenceZh": "若缺乏鄰國之間更緊密的能源共享，區域電網在熱浪與河川缺水的雙重夾擊下很快就會撐不住。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m14.mp3",
+      "prompt": "說話者認為要避免區域電網崩潰，關鍵為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "各國應切斷跨境輸電線路，優先確保國內電力不外流"
+        },
+        {
+          "key": "B",
+          "text": "只要提高夏季電費費率，電網就能在熱浪中安然無恙"
+        },
+        {
+          "key": "C",
+          "text": "鄰國之間必須加強跨區能源共享，才能共同抵禦極端氣候衝擊"
+        },
+        {
+          "key": "D",
+          "text": "未來只需依賴河川水力發電，就能完全取代其他能源形式"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Without A, B can quickly buckle（沒有 A，B 很快就會垮掉），用反面假設強調「跨國能源共享」不可或缺。",
+      "phraseNote": "power grid（電力網）；buckle under（在重壓下撐不住）",
+      "tip": "聽到 Without ..., ... can/would ... 時，答案一定緊扣 Without 後所缺少的關鍵條件。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "hit a record low / region",
+      "sentence": "When river gauges hit a record low across an entire region, treating the problem as a one-time weather fluke is a mistake we can no longer afford.",
+      "sentenceZh": "當整個地區的河流水位計都創下歷史新低時，把這件事當作一次性的天氣巧合，是我們再也承擔不起的錯誤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m15.mp3",
+      "prompt": "說話者對將此次乾旱視為「單次巧合」的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "強烈反對這種輕忽的心態，強調必須正視這可能是長期危機"
+        },
+        {
+          "key": "B",
+          "text": "贊同這只是百年一遇的偶然現象，明年氣候就會恢復正常"
+        },
+        {
+          "key": "C",
+          "text": "認為水位計數據存在嚴重誤差，不應作為決策參考依據"
+        },
+        {
+          "key": "D",
+          "text": "主張只需針對單一城市進行改善，不必擴大到整個區域"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "a mistake we can no longer afford（我們再也承擔不起的錯誤）強烈否定「只是偶發巧合」的僥倖想法。",
+      "phraseNote": "hit a record low（創下歷史新低）；a weather fluke（偶然的天氣巧合）",
+      "tip": "afford 在此不是「買得起」，而是「承擔得起（後果）」，搭配 no longer 語氣極為堅決。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "run dry / transportation",
+      "sentence": "If Europe's key waterways keep running dry each August, manufacturers will have to rethink not just how they ship goods, but where they build factories.",
+      "sentenceZh": "如果歐洲的主要水道每年八月都持續乾涸，製造商必須重新思考的不只是運送貨品的方式，還包括工廠該蓋在哪裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m16.mp3",
+      "prompt": "若乾旱成為夏季常態，製造業可能面臨什麼深層改變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只需把出貨時間改到八月進行，就能避開所有水運瓶頸"
+        },
+        {
+          "key": "B",
+          "text": "企業將會關閉所有鐵路與公路物流，全力投資內河港口"
+        },
+        {
+          "key": "C",
+          "text": "製造商將把重心轉向觀光業，逐步退出傳統的工業生產"
+        },
+        {
+          "key": "D",
+          "text": "企業除了調整運輸方式外，恐怕連設廠地點都得重新評估"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "not just A, but B（不只是 A，還包括 B）把焦點從運輸方式進一步擴大到「設廠選址」的長期布局。",
+      "phraseNote": "run dry（乾涸）；rethink（重新思考）",
+      "tip": "聽到 not just ... but ... 時，選項通常會涵蓋兩個層面，特別留意 but 後的新增重點。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "fragment / shore",
+      "sentence": "Local officials urged visitors not to pocket rusty metal fragments along the dry shore, warning that some wartime relics could still contain live explosives.",
+      "sentenceZh": "當地官員呼籲遊客不要順手拿走乾涸岸邊生鏽的金屬碎片，警告部分戰時遺物仍可能含有未爆彈藥。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m17.mp3",
+      "prompt": "官員為何勸阻民眾撿拾河岸邊的金屬碎片？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這些金屬碎片具有極高商業價值，必須全數拍賣充實國庫"
+        },
+        {
+          "key": "B",
+          "text": "這類戰時遺物可能仍存有引爆風險，隨意撿拾相當危險"
+        },
+        {
+          "key": "C",
+          "text": "撿走河岸碎片會加速水流沖刷，導致附近橋梁地基受損"
+        },
+        {
+          "key": "D",
+          "text": "官員擔心遊客把碎片帶回家後會造成住家環境生鏽髒亂"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "warning that ... could still contain live explosives（警告仍可能含未爆彈藥）直接點出安全威脅。",
+      "phraseNote": "pocket（放進口袋／私自拿走）；live explosives（仍有威力的爆裂物）",
+      "tip": "動詞 pocket 在口語中常指「順手塞進口袋帶走」，搭配 warning 就能聽出安全顧慮。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "take by storm / urgent",
+      "sentence": "Because heat waves took several northern towns by storm, hospitals had to issue urgent hydration alerts to protect elderly residents living alone.",
+      "sentenceZh": "由於熱浪席捲了好幾個北方城鎮，醫院不得不發布緊急補水警報，以保護獨居的年長居民。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m18.mp3",
+      "prompt": "北方城鎮的醫院發布緊急警報的主要目的為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "通知居民河水已經受到污染，暫時不要飲用當地自來水"
+        },
+        {
+          "key": "B",
+          "text": "提醒健康年輕人在熱浪期間減少戶外運動以節省醫療資源"
+        },
+        {
+          "key": "C",
+          "text": "宣布醫院因電力短缺將暫停門診，請病患轉往鄰近城市就醫"
+        },
+        {
+          "key": "D",
+          "text": "因應突如其來的熱浪，提醒並保護獨居長者適時補充水分"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "take ... by storm（席捲）交代背景原因，to protect elderly residents living alone 明確點出警報對象與目的。",
+      "phraseNote": "take ... by storm（席捲）；hydration alert（補水警報）",
+      "tip": "抓準不定詞片語 to protect ...，往往就能直接對應「主要目的」類考題的正確答案。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "cut back on / fossil fuel",
+      "sentence": "Modernizing vessels for shallow rivers buys us valuable time, but unless we also cut back on fossil fuels, we are only treating the symptoms.",
+      "sentenceZh": "將船隻改造成適合淺水航行能為我們爭取寶貴時間，但除非我們同時減少化石燃料的使用，否則只是治標不治本。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/m19.mp3",
+      "prompt": "說話者如何看待「改造淺水船隻」這項對策？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這項改造已能徹底根治氣候變遷，無須再調整能源政策"
+        },
+        {
+          "key": "B",
+          "text": "認為改造船隻毫無任何幫助，純粹是在浪費寶貴時間"
+        },
+        {
+          "key": "C",
+          "text": "肯定它能爭取應變時間，但若不減碳仍無法解決根本問題"
+        },
+        {
+          "key": "D",
+          "text": "主張應該增加化石燃料的開採，好加快新船隻的製造速度"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "buys us valuable time（爭取時間）肯定短期價值，unless ... only treating the symptoms（除非……否則只是治標）點出根本之道。",
+      "phraseNote": "buy time（爭取時間）；treat the symptoms（治標不治本）",
+      "tip": "unless（除非）引導的條件子句常藏著說話者認為最核心、不可缺少的解決方案。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "drop by / stretch",
+      "sentence": "Our geography teacher suggested we drop by the local river station this weekend to see firsthand how engineers measure depth along that narrow stretch.",
+      "sentenceZh": "地理老師建議我們這週末順道造訪當地河川觀測站，親眼看看工程師如何量測那段狹窄河道的水深。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/m20.mp3",
+      "prompt": "地理老師提出這項週末建議的主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓學生實地參觀觀測站，親眼了解工程師量測河道水深的方法"
+        },
+        {
+          "key": "B",
+          "text": "請學生週末幫忙清理狹窄河道上的石塊與廢棄船隻殘骸"
+        },
+        {
+          "key": "C",
+          "text": "安排學生與工程師辯論是否應該全面封閉當地的內陸航運"
+        },
+        {
+          "key": "D",
+          "text": "讓學生在觀測站進行體能測驗，為下週的划船比賽做好準備"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "to see firsthand how engineers measure depth（親眼看工程師如何量測水深）清楚點出實地見學的目的。",
+      "phraseNote": "drop by（順道造訪）；see firsthand（親眼見證）",
+      "tip": "firsthand 是「親身、第一手」的意思，搭配 drop by 表示輕鬆實用的實地參訪建議。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "How seriously has the prolonged drought affected shipping along the Danube?",
+      "stemZh": "這場長期乾旱對多瑙河沿線的航運影響有多嚴重？",
+      "stemAudio": "sail-listening/audio/G2-L05/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The first draft of my geography report is almost finished.",
+          "zh": "我地理報告的初稿快寫完了。",
+          "audio": "sail-listening/audio/G2-L05/r01_a.mp3",
+          "trap": "音近陷阱：把 drought（乾旱）誤聽成 draft（草稿）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we took a scenic boat tour there two summers ago.",
+          "zh": "對啊，我們兩年前的夏天在那裡搭過觀光船。",
+          "audio": "sail-listening/audio/G2-L05/r01_b.mp3",
+          "trap": "答非所問：題幹是 How seriously 問句，並非 Yes/No 問句。"
+        },
+        {
+          "key": "C",
+          "text": "Water levels are so low that many barges can barely sail half-full.",
+          "zh": "水位低到許多駁船連半載都勉強才能航行。",
+          "audio": "sail-listening/audio/G2-L05/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The shopping mall downtown closes at nine on weekdays.",
+          "zh": "市中心的購物中心平日九點關門。",
+          "audio": "sail-listening/audio/G2-L05/r01_d.mp3",
+          "trap": "音近陷阱：把 shipping（航運）誤聽成 shopping（購物）！"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How seriously has drought affected shipping ↔ water levels so low that barges can barely sail half-full",
+      "explanation": "題幹詢問乾旱對航運的影響程度，(C) 以低水位迫使駁船連半載都難以通行具體回應，最貼切自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did the port office tell those cargo vessels to unload half their grain?",
+      "stemZh": "港務辦公室為什麼要那些貨船卸下一半的穀物？",
+      "stemAudio": "sail-listening/audio/G2-L05/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because lighter ships can clear the shallow rocky stretch safely.",
+          "zh": "因為較輕的船隻才能安全通過那段多岩的淺水河道。",
+          "audio": "sail-listening/audio/G2-L05/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The train to the southern harbor departs every twenty minutes.",
+          "zh": "開往南部港口的火車每二十分鐘一班。",
+          "audio": "sail-listening/audio/G2-L05/r02_b.mp3",
+          "trap": "音近陷阱：把 grain（穀物）誤聽成 train（火車）！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can help you upload the slides before class starts.",
+          "zh": "沒問題，上課前我可以幫你上傳簡報檔。",
+          "audio": "sail-listening/audio/G2-L05/r02_c.mp3",
+          "trap": "音近陷阱：把 unload（卸貨）誤聽成 upload（上傳）！"
+        },
+        {
+          "key": "D",
+          "text": "Actually, my grandfather worked as a postman for thirty years.",
+          "zh": "其實我爺爺當了三十年的郵差。",
+          "audio": "sail-listening/audio/G2-L05/r02_d.mp3",
+          "trap": "音近陷阱：把 port（港口）誤聽成 post（郵政）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "unload half their grain ↔ lighter ships can clear the shallow stretch safely",
+      "explanation": "問句問為何必須減載卸貨，(A) 清楚解釋「船身變輕才能安全通過淺水河段」，邏輯完全吻合。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Did anything unexpected turn up when the reservoir hit a record low?",
+      "stemZh": "水庫水位創下歷史新低時，有什麼意想不到的東西浮現出來嗎？",
+      "stemAudio": "sail-listening/audio/G2-L05/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, please turn up the volume so everyone in the back can hear.",
+          "zh": "不，請把音量調大，好讓後排每個人都聽得到。",
+          "audio": "sail-listening/audio/G2-L05/r03_a.mp3",
+          "trap": "多義陷阱：把「浮現」的 turn up 誤解成「調大音量」。"
+        },
+        {
+          "key": "B",
+          "text": "I bought a classic jazz record at the flea market yesterday.",
+          "zh": "我昨天在跳蚤市場買了一張經典爵士唱片。",
+          "audio": "sail-listening/audio/G2-L05/r03_b.mp3",
+          "trap": "同字陷阱：把 record low（歷史新低）的 record 誤解成「唱片」。"
+        },
+        {
+          "key": "C",
+          "text": "Our reservation at the lakeside hotel was confirmed last night.",
+          "zh": "我們在湖畔飯店的訂房昨晚已經確認了。",
+          "audio": "sail-listening/audio/G2-L05/r03_c.mp3",
+          "trap": "音近陷阱：把 reservoir（水庫）誤聽成 reservation（預訂）！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, locals spotted the rusted wreckage of an old bridge and a wartime boat.",
+          "zh": "有的，當地人發現了一座古橋和一艘戰時船隻生鏽的殘骸。",
+          "audio": "sail-listening/audio/G2-L05/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "unexpected turn up when hitting a record low ↔ spotted rusted wreckage of an old bridge and boat",
+      "explanation": "問句詢問水位創新低時是否浮現意外之物，(D) 回答確實發現古橋與戰船殘骸，完全呼應題意。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "What's causing the sudden electricity shortage in the southern region?",
+      "stemZh": "是什麼原因導致南部地區突然出現電力短缺？",
+      "stemAudio": "sail-listening/audio/G2-L05/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We moved those extra boxes into the basement storage room.",
+          "zh": "我們把那些多餘的箱子搬進地下室儲藏室了。",
+          "audio": "sail-listening/audio/G2-L05/r04_a.mp3",
+          "trap": "音近陷阱：把 shortage（短缺）誤聽成 storage（儲藏）！"
+        },
+        {
+          "key": "B",
+          "text": "Warm river water forced two nuclear plants to lower their output.",
+          "zh": "過暖的河水迫使兩座核電廠降低了發電量。",
+          "audio": "sail-listening/audio/G2-L05/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "She studied world religions during her first year in college.",
+          "zh": "她大一時修習過世界宗教課程。",
+          "audio": "sail-listening/audio/G2-L05/r04_c.mp3",
+          "trap": "音近陷阱：把 region（地區）誤聽成 religion（宗教）！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the short path through the park saves about ten minutes.",
+          "zh": "對，穿過公園的捷徑可以省下大約十分鐘。",
+          "audio": "sail-listening/audio/G2-L05/r04_d.mp3",
+          "trap": "答非所問且誤抓 short 字根。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "causing electricity shortage ↔ warm river water forced nuclear plants to lower output",
+      "explanation": "題幹問停電缺電的主因，(B) 具體指出河水升溫導致核電廠降載減產，是唯一切題的因果回應。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Can freight trains just take over all the cargo stuck on the river?",
+      "stemZh": "貨運列車能不能直接接手所有受困在河上的貨物？",
+      "stemAudio": "sail-listening/audio/G2-L05/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I took over my sister's shift at the bakery on Sunday.",
+          "zh": "對，我星期天接替了我姊姊在麵包店的班。",
+          "audio": "sail-listening/audio/G2-L05/r05_a.mp3",
+          "trap": "同片語陷阱：誤用 take over 到打工代班語境。"
+        },
+        {
+          "key": "B",
+          "text": "Not really—rail lines are already flooded with urgent orders and lack space.",
+          "zh": "恐怕不行——鐵路線早就湧入大量緊急訂單，運能根本不夠。",
+          "audio": "sail-listening/audio/G2-L05/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, the river festival was canceled because of heavy rain.",
+          "zh": "其實河川節因為下大雨而取消了。",
+          "audio": "sail-listening/audio/G2-L05/r05_c.mp3",
+          "trap": "文意離題，且與乾旱情境相反。"
+        },
+        {
+          "key": "D",
+          "text": "I usually catch the morning express right outside the campus gate.",
+          "zh": "我通常在校門口搭早上的快車。",
+          "audio": "sail-listening/audio/G2-L05/r05_d.mp3",
+          "trap": "文意離題：把貨運列車聯想到個人通勤。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "take over all the cargo ↔ rail lines already flooded with urgent orders and lack space",
+      "explanation": "問句問鐵路是否能全面接手河運貨物，(B) 以 Not really 委婉否定並說明軌道運能已滿載，最自然準確。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why did the client fly into a rage during this morning's call?",
+      "stemZh": "那位客戶今天早上講電話時為什麼突然勃然大怒？",
+      "stemAudio": "sail-listening/audio/G2-L05/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "His flight to Vienna was delayed by thick fog at the airport.",
+          "zh": "他飛往維也納的班機因為機場濃霧而延誤了。",
+          "audio": "sail-listening/audio/G2-L05/r06_a.mp3",
+          "trap": "音近陷阱：把 fly into a rage 誤聯想到搭飛機 flight！"
+        },
+        {
+          "key": "B",
+          "text": "The actor stepped onto the stage to accept his lifetime award.",
+          "zh": "那位演員走上舞台領取他的終身成就獎。",
+          "audio": "sail-listening/audio/G2-L05/r06_b.mp3",
+          "trap": "音近陷阱：把 rage（憤怒）誤聽成 stage（舞台）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't called the repair shop about my bicycle yet.",
+          "zh": "還沒，我還沒打電話問腳踏車維修店。",
+          "audio": "sail-listening/audio/G2-L05/r06_c.mp3",
+          "trap": "答非所問：題幹是 Why 問句。"
+        },
+        {
+          "key": "D",
+          "text": "His fuel shipment has been stuck upstream for nearly two weeks.",
+          "zh": "他的燃料貨運已經困在上游快兩個星期了。",
+          "audio": "sail-listening/audio/G2-L05/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "fly into a rage ↔ fuel shipment stuck upstream for nearly two weeks",
+      "explanation": "題幹問客戶大發雷霆的原因，(D) 點出燃料貨運延宕近兩週，與本單元航運受阻的主題完全吻合。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Won't a sudden summer storm quickly solve the drought problem?",
+      "stemZh": "一場突如其來的夏季暴風雨難道不會迅速解決乾旱問題嗎？",
+      "stemAudio": "sail-listening/audio/G2-L05/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Actually, hard dry soil has poor drainage, so heavy rain just causes floods.",
+          "zh": "其實乾硬的土壤排水很差，所以豪雨只會引發水災。",
+          "audio": "sail-listening/audio/G2-L05/r07_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, our drama club performed a play about a desert storm.",
+          "zh": "對，我們戲劇社演了一齣關於沙漠風暴的戲。",
+          "audio": "sail-listening/audio/G2-L05/r07_b.mp3",
+          "trap": "同字陷阱：抓住 storm 卻答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "I love solving crossword puzzles while riding the subway home.",
+          "zh": "我喜歡搭捷運回家時玩填字遊戲。",
+          "audio": "sail-listening/audio/G2-L05/r07_c.mp3",
+          "trap": "同字陷阱：把 solve the drought 跳接到解謎題。"
+        },
+        {
+          "key": "D",
+          "text": "My uniform is still drying on the balcony after the wash.",
+          "zh": "我的制服洗完後還在陽台晾乾。",
+          "audio": "sail-listening/audio/G2-L05/r07_d.mp3",
+          "trap": "音近／離題陷阱：把 storm 相關語境扯到制服。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "sudden storm solve drought ↔ hard dry soil has poor drainage, so rain causes floods",
+      "explanation": "題幹為反問句「暴雨難道不能解決乾旱嗎」，(A) 以 Actually 禮貌反駁並點出乾硬土壤排水不良反致水患，完全切題。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How can ordinary households help protect the power grid during a heat wave?",
+      "stemZh": "一般家庭在熱浪期間要如何協助保護電網？",
+      "stemAudio": "sail-listening/audio/G2-L05/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please draw a neat grid on your graph paper before plotting.",
+          "zh": "畫圖表前請先在方格紙上畫好整齊的網格。",
+          "audio": "sail-listening/audio/G2-L05/r08_a.mp3",
+          "trap": "多義陷阱：把 power grid（電網）的 grid 誤解成方格紙網格。"
+        },
+        {
+          "key": "B",
+          "text": "Greed often leads companies to ignore basic safety standards.",
+          "zh": "貪婪往往會讓企業忽視基本的安全標準。",
+          "audio": "sail-listening/audio/G2-L05/r08_b.mp3",
+          "trap": "音近陷阱：把 grid（電網）誤聽成 greed（貪婪）！"
+        },
+        {
+          "key": "C",
+          "text": "We can voluntarily cut back on air conditioning during peak afternoon hours.",
+          "zh": "我們可以在下午用電尖峰時段主動減少冷氣使用。",
+          "audio": "sail-listening/audio/G2-L05/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, my parents just bought a new house near the coast.",
+          "zh": "對，我爸媽剛在海岸附近買了一棟新房子。",
+          "audio": "sail-listening/audio/G2-L05/r08_d.mp3",
+          "trap": "答非所問：題幹是 How 問句。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "help protect the power grid ↔ voluntarily cut back on air conditioning during peak hours",
+      "explanation": "問句詢問一般家庭協助穩固電網的方式，(C) 提出尖峰時段主動節電的具體作法，最合乎常理。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "What did this summer's inland shipping crisis reveal about modern industry?",
+      "stemZh": "今年夏天的內陸航運危機揭示了現代工業的什麼現象？",
+      "stemAudio": "sail-listening/audio/G2-L05/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The city museum will revive its annual lantern parade next month.",
+          "zh": "市立博物館下個月將恢復舉辦年度花燈遊行。",
+          "audio": "sail-listening/audio/G2-L05/r09_a.mp3",
+          "trap": "音近陷阱：把 reveal（揭示）誤聽成 revive（恢復／復興）！"
+        },
+        {
+          "key": "B",
+          "text": "My cousin works in the fashion industry in northern Italy.",
+          "zh": "我表姊在義大利北部的時尚產業工作。",
+          "audio": "sail-listening/audio/G2-L05/r09_b.mp3",
+          "trap": "同字陷阱：抓住 industry 卻偏離航運危機主題。"
+        },
+        {
+          "key": "C",
+          "text": "No, we haven't booked our ferry tickets for the island trip yet.",
+          "zh": "還沒，我們還沒預訂去離島玩的渡輪船票。",
+          "audio": "sail-listening/audio/G2-L05/r09_c.mp3",
+          "trap": "音近陷阱：把 inland（內陸的）誤聽成 island（島嶼）！"
+        },
+        {
+          "key": "D",
+          "text": "It showed how fragile our supply chains are when major rivers run dry.",
+          "zh": "它顯示了當主要河流乾涸時，我們的供應鏈其實有多脆弱。",
+          "audio": "sail-listening/audio/G2-L05/r09_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "reveal about modern industry ↔ showed how fragile our supply chains are",
+      "explanation": "題幹問航運危機揭示了什麼，(D) 以 showed 換字對應 reveal，點出供應鏈在河川乾涸時的脆弱性。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Is the city planning to impose strict water rationing right away?",
+      "stemZh": "市政府打算馬上實施嚴格的限水配給嗎？",
+      "stemAudio": "sail-listening/audio/G2-L05/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my math teacher explained how to simplify that ratio.",
+          "zh": "對，數學老師解釋了怎麼化簡那個比例。",
+          "audio": "sail-listening/audio/G2-L05/r10_a.mp3",
+          "trap": "音近陷阱：把 rationing（配給）誤聽成 ratio（比例）！"
+        },
+        {
+          "key": "B",
+          "text": "Not yet—they're asking residents to lower consumption voluntarily first.",
+          "zh": "還沒——他們先呼籲居民自願減少用水量。",
+          "audio": "sail-listening/audio/G2-L05/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "The bakery across the street makes the best cinnamon rolls.",
+          "zh": "街對面的麵包店做的肉桂捲最好吃。",
+          "audio": "sail-listening/audio/G2-L05/r10_c.mp3",
+          "trap": "文意完全無關。"
+        },
+        {
+          "key": "D",
+          "text": "I strictly follow a balanced diet before every track meet.",
+          "zh": "我在每次田徑賽前都會嚴格遵守均衡飲食。",
+          "audio": "sail-listening/audio/G2-L05/r10_d.mp3",
+          "trap": "同字陷阱：重複 strict 卻答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "impose strict water rationing right away ↔ Not yet, asking residents to lower consumption voluntarily first",
+      "explanation": "問句為 Yes/No 問句詢問是否立即強制配水，(B) 先以 Not yet 否定，再說明目前先鼓勵自願節水，回應最自然。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Do you think deepening the riverbed is a permanent solution to low water?",
+      "stemZh": "你覺得挖深河床是解決低水位的永久辦法嗎？",
+      "stemAudio": "sail-listening/audio/G2-L05/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a softer mattress for my new bed yesterday.",
+          "zh": "對，我昨天幫新床買了一張比較軟的床墊。",
+          "audio": "sail-listening/audio/G2-L05/r11_a.mp3",
+          "trap": "拆字陷阱：把 riverbed（河床）誤抓成 bed（床鋪）！"
+        },
+        {
+          "key": "B",
+          "text": "The science fair will take place in the main gym on Friday.",
+          "zh": "科學展覽星期五將在主體育館舉行。",
+          "audio": "sail-listening/audio/G2-L05/r11_b.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "C",
+          "text": "Probably not—it helps for now, but it comes with a heavy ecological price.",
+          "zh": "恐怕不是——它雖能解燃眉之急，但會伴隨沉重的生態代價。",
+          "audio": "sail-listening/audio/G2-L05/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer swimming in an indoor pool during winter.",
+          "zh": "其實冬天我比較喜歡在室內泳池游泳。",
+          "audio": "sail-listening/audio/G2-L05/r11_d.mp3",
+          "trap": "聯想離題：聽到 water 就扯到游泳。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "a permanent solution ↔ Probably not, helps for now but comes with a heavy ecological price",
+      "explanation": "問句徵詢對挖深河床是否治本的看法，(C) 清楚表態恐怕不行並指出其伴隨生態代價，觀點精準。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why did the captain halt the vessel right before the narrow bend?",
+      "stemZh": "船長為什麼在狹窄河彎前突然讓船停下來？",
+      "stemAudio": "sail-listening/audio/G2-L05/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "His depth sensor detected rocky shoals just beneath the surface.",
+          "zh": "他的水深感測器偵測到水面下就有多岩淺灘。",
+          "audio": "sail-listening/audio/G2-L05/r12_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The old haunted house on the hill scares all the kids.",
+          "zh": "山丘上那棟古老的鬼屋把孩子們都嚇壞了。",
+          "audio": "sail-listening/audio/G2-L05/r12_b.mp3",
+          "trap": "音近陷阱：把 halt（停止）誤聽成 haunted（鬧鬼的）！"
+        },
+        {
+          "key": "C",
+          "text": "Our school band is practicing a new march for graduation.",
+          "zh": "我們學校樂隊正在練習畢業典禮的新進行曲。",
+          "audio": "sail-listening/audio/G2-L05/r12_c.mp3",
+          "trap": "音近陷阱：把 bend（轉彎）誤聽成 band（樂隊）！"
+        },
+        {
+          "key": "D",
+          "text": "No, he blew the whistle as soon as the final quarter ended.",
+          "zh": "沒有，最後一節一結束他就吹哨了。",
+          "audio": "sail-listening/audio/G2-L05/r12_d.mp3",
+          "trap": "音近陷阱：把 vessel（船隻）誤聽成 whistle（哨子）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "halt the vessel before the narrow bend ↔ depth sensor detected rocky shoals beneath the surface",
+      "explanation": "問句問船長急停的原因，(A) 說明感測器測出水面下的多岩淺灘，完美解釋停船避險的理由。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Have factory delivery costs stayed the same since river traffic slowed down?",
+      "stemZh": "自從河運交通放緩以來，工廠的配送成本還維持不變嗎？",
+      "stemAudio": "sail-listening/audio/G2-L05/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, our history teacher delivered an inspiring lecture today.",
+          "zh": "對，我們歷史老師今天做了一場很激勵人心的演講。",
+          "audio": "sail-listening/audio/G2-L05/r13_a.mp3",
+          "trap": "多義陷阱：把 delivery（貨運配送）聯想到 deliver a lecture（演講）。"
+        },
+        {
+          "key": "B",
+          "text": "The traffic light on Main Street broke down during rush hour.",
+          "zh": "大街上的紅綠燈在尖峰時段故障了。",
+          "audio": "sail-listening/audio/G2-L05/r13_b.mp3",
+          "trap": "同字陷阱：誤把 river traffic（河運交通）當成馬路紅綠燈。"
+        },
+        {
+          "key": "C",
+          "text": "Not at all—limited barge space has pushed freight rates sharply upward.",
+          "zh": "完全沒有——受限的駁船空間已經把運費大幅推高。",
+          "audio": "sail-listening/audio/G2-L05/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I stayed home all weekend to finish reading my mystery novel.",
+          "zh": "我整個週末都待在家裡把推理小說看完。",
+          "audio": "sail-listening/audio/G2-L05/r13_d.mp3",
+          "trap": "同字陷阱：重複 stayed 卻離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "delivery costs stayed the same ↔ Not at all, pushed freight rates sharply upward",
+      "explanation": "問句問配送成本是否持平，(C) 以 Not at all 否定並說明運費大幅上漲（pushed upward），完全對應。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Would you like to drop by the river monitoring station with me after school?",
+      "stemZh": "放學後你想不想跟我一起順道去河川監測站看看？",
+      "stemAudio": "sail-listening/audio/G2-L05/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Careful, you almost dropped your water bottle on the stairs.",
+          "zh": "小心，你的水壺差點掉在樓梯上了。",
+          "audio": "sail-listening/audio/G2-L05/r14_a.mp3",
+          "trap": "同字陷阱：把 drop by（順道拜訪）誤解成 drop（掉落）。"
+        },
+        {
+          "key": "B",
+          "text": "Sure! I'd love to see how engineers track daily water levels.",
+          "zh": "好啊！我很想看看工程師怎麼追蹤每日水位變化。",
+          "audio": "sail-listening/audio/G2-L05/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the subway station is only two blocks from the library.",
+          "zh": "不用，捷運站離圖書館只有兩個街區。",
+          "audio": "sail-listening/audio/G2-L05/r14_c.mp3",
+          "trap": "同字陷阱：把 monitoring station（監測站）當成捷運站。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, our class monitor collects the homework every morning.",
+          "zh": "對，我們班長每天早上都會收作業。",
+          "audio": "sail-listening/audio/G2-L05/r14_d.mp3",
+          "trap": "音近／詞族陷阱：把 monitoring 聯想到 class monitor（班長）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "drop by the river monitoring station ↔ Sure, love to see how engineers track daily water levels",
+      "explanation": "題幹發出課後順道參觀監測站的邀請，(B) 欣然答應並提及想看水位追蹤，是唯一自然的回應。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why are officials warning hikers not to pick up metal fragments along the dry shore?",
+      "stemZh": "官員為什麼警告健行者不要撿拾乾涸岸邊的金屬碎片？",
+      "stemAudio": "sail-listening/audio/G2-L05/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The medal ceremony for the track team begins at four o'clock.",
+          "zh": "田徑隊的頒獎典禮四點開始。",
+          "audio": "sail-listening/audio/G2-L05/r15_a.mp3",
+          "trap": "音近陷阱：把 metal（金屬）誤聽成 medal（獎牌）！"
+        },
+        {
+          "key": "B",
+          "text": "My legs felt really sore after hiking up that steep trail.",
+          "zh": "爬完那條陡峭步道後，我的腿真的好痠。",
+          "audio": "sail-listening/audio/G2-L05/r15_b.mp3",
+          "trap": "音近陷阱：把 shore（岸邊）誤聽成 sore（痠痛的）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I picked up some fresh fruit on my way home.",
+          "zh": "對，我回家路上順便買了些新鮮水果。",
+          "audio": "sail-listening/audio/G2-L05/r15_c.mp3",
+          "trap": "同片語陷阱：誤用 pick up 到買水果且答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Some of those wartime relics could still be dangerous unexploded shells.",
+          "zh": "那些戰時遺物當中，有些可能仍是危險的未爆彈殼。",
+          "audio": "sail-listening/audio/G2-L05/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "warning hikers not to pick up metal fragments ↔ wartime relics could still be dangerous unexploded shells",
+      "explanation": "問句問官員警告別撿金屬碎片的原因，(D) 點出可能是未爆彈殼的安全危機，符合本單元情境。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "What happened to the local warehouse storage facilities during the barge delay?",
+      "stemZh": "在駁船延誤期間，當地的倉儲設施發生了什麼事？",
+      "stemAudio": "sail-listening/audio/G2-L05/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They quickly filled up because outbound goods had nowhere to go.",
+          "zh": "因為外運貨品無處可去，倉庫很快就全滿了。",
+          "audio": "sail-listening/audio/G2-L05/r16_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The university faculty voted to update the science curriculum.",
+          "zh": "大學教職員投票通過更新科學課程。",
+          "audio": "sail-listening/audio/G2-L05/r16_b.mp3",
+          "trap": "音近陷阱：把 facilities（設施）誤聽成 faculty（教職員）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the bookstore is having a huge clearance sale this week.",
+          "zh": "對，這家書店這週正在舉辦大型清倉拍賣。",
+          "audio": "sail-listening/audio/G2-L05/r16_c.mp3",
+          "trap": "答非所問：題幹是 What happened 問句。"
+        },
+        {
+          "key": "D",
+          "text": "Our school bus was delayed twenty minutes by road construction.",
+          "zh": "我們校車因為道路施工延誤了二十分鐘。",
+          "audio": "sail-listening/audio/G2-L05/r16_d.mp3",
+          "trap": "同字陷阱：誤將 barge delay 跳接到校車延誤。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What happened to storage facilities ↔ quickly filled up because outbound goods had nowhere to go",
+      "explanation": "題幹問駁船延誤對倉儲設施的影響，(A) 說明出口貨物堆置導致倉庫迅速爆滿，邏輯合理。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "How long did the heat wave take western Europe by storm last summer?",
+      "stemZh": "去年夏天的熱浪席捲西歐持續了多久？",
+      "stemAudio": "sail-listening/audio/G2-L05/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We took a direct train from Paris to Brussels in March.",
+          "zh": "我們三月從巴黎搭直達火車去布魯塞爾。",
+          "audio": "sail-listening/audio/G2-L05/r17_a.mp3",
+          "trap": "同字陷阱：重複 took 卻與熱浪時長無關。"
+        },
+        {
+          "key": "B",
+          "text": "A swarm of bees gathered near the flowering apple tree.",
+          "zh": "一群蜜蜂聚集在開花的蘋果樹附近。",
+          "audio": "sail-listening/audio/G2-L05/r17_b.mp3",
+          "trap": "音近陷阱：把 storm（風暴）誤聽成 swarm（蜂群）！"
+        },
+        {
+          "key": "C",
+          "text": "Record temperatures lingered for weeks, breaking decades-old climate records.",
+          "zh": "破紀錄的高溫持續了好幾週，打破了數十年來的氣候紀錄。",
+          "audio": "sail-listening/audio/G2-L05/r17_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, Western movies used to be very popular with my uncle.",
+          "zh": "對，西部片以前很受我叔叔歡迎。",
+          "audio": "sail-listening/audio/G2-L05/r17_d.mp3",
+          "trap": "答非所問且誤解 Western Europe。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How long did heat wave take Europe by storm ↔ Record temperatures lingered for weeks",
+      "explanation": "問句以 How long 詢問熱浪持續時間，(C) 以 lingered for weeks（持續數週）直接回應時長。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Do experts think green technology alone can protect our fragile waterways?",
+      "stemZh": "專家認為光靠綠色科技就能保護我們脆弱的水道嗎？",
+      "stemAudio": "sail-listening/audio/G2-L05/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the agile gymnast landed every single jump cleanly.",
+          "zh": "對，那位敏捷的體操選手每一次跳躍都落地得非常俐落。",
+          "audio": "sail-listening/audio/G2-L05/r18_a.mp3",
+          "trap": "音近陷阱：把 fragile（脆弱的）誤聽成 agile（敏捷的）！"
+        },
+        {
+          "key": "B",
+          "text": "No, they stress that people must also cut back on fossil fuels and waste.",
+          "zh": "不，他們強調人們也必須同步減少化石燃料的使用與浪費。",
+          "audio": "sail-listening/audio/G2-L05/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Our biology project compares wetlands in Taiwan and central Europe.",
+          "zh": "我們的生物專題比較了台灣與中歐的濕地。",
+          "audio": "sail-listening/audio/G2-L05/r18_c.mp3",
+          "trap": "音近陷阱：把 protect（保護）誤聽成 project（專題）！"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I forgot to charge my tablet before leaving home.",
+          "zh": "其實我出門前忘了幫平板電腦充電。",
+          "audio": "sail-listening/audio/G2-L05/r18_d.mp3",
+          "trap": "聯想離題：聽到 technology 扯到平板。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "technology alone can protect waterways ↔ No, people must also cut back on fossil fuels and waste",
+      "explanation": "問句問單靠科技是否足夠，(B) 否定並指出人類還須減少化石燃料與浪費，呼應單元核心省思。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Why did two riverfront factories have to schedule urgent maintenance this week?",
+      "stemZh": "那兩家河岸工廠這週為什麼必須安排緊急維修？",
+      "stemAudio": "sail-listening/audio/G2-L05/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Low water levels damaged the pumps inside their cooling facilities.",
+          "zh": "過低的水位損壞了他們冷卻設施裡的抽水幫浦。",
+          "audio": "sail-listening/audio/G2-L05/r19_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The urban planning committee meets every second Thursday.",
+          "zh": "都市計畫委員會每隔週的星期四開會。",
+          "audio": "sail-listening/audio/G2-L05/r19_b.mp3",
+          "trap": "音近陷阱：把 urgent（緊急的）誤聽成 urban（都市的）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I checked my weekly schedule and Friday afternoon is free.",
+          "zh": "不會，我查了這週行程，星期五下午有空。",
+          "audio": "sail-listening/audio/G2-L05/r19_c.mp3",
+          "trap": "同字陷阱：誤抓 schedule 且答非所問。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the front desk will hold your luggage until check-in time.",
+          "zh": "好的，櫃檯會幫您寄放行李直到入住時間。",
+          "audio": "sail-listening/audio/G2-L05/r19_d.mp3",
+          "trap": "拆字陷阱：把 riverfront 聯想到飯店櫃檯 front desk。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "schedule urgent maintenance ↔ low water levels damaged pumps inside cooling facilities",
+      "explanation": "問句問為何必須安排緊急維修，(A) 具體交代低水位損壞了冷卻設備幫浦，因果明確。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What does the river report suggest countries do before another severe drought strikes?",
+      "stemZh": "這份河川報告建議各國在另一場嚴重乾旱來襲前應該怎麼做？",
+      "stemAudio": "sail-listening/audio/G2-L05/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The reporters waited outside the stadium to interview the winning coach.",
+          "zh": "記者們在體育場外等著採訪獲勝的教練。",
+          "audio": "sail-listening/audio/G2-L05/r20_a.mp3",
+          "trap": "詞族陷阱：把 report（報告）聯想到體育記者 reporters。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the baseball player struck out twice in the first three innings.",
+          "zh": "對，那位棒球選手在前三局被三振了兩次。",
+          "audio": "sail-listening/audio/G2-L05/r20_b.mp3",
+          "trap": "同字陷阱：把 strikes（來襲）誤解成棒球三振且答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "I wrote a short summary of the novel for my English class.",
+          "zh": "我為英文課寫了一篇小說的簡短摘要。",
+          "audio": "sail-listening/audio/G2-L05/r20_c.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "D",
+          "text": "It urges them to modernize vessels, share power grids, and save water early.",
+          "zh": "它呼籲各國升級船隻、共享電網，並提早節約用水。",
+          "audio": "sail-listening/audio/G2-L05/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "suggest countries do before drought strikes ↔ urges them to modernize vessels, share power grids, and save water",
+      "explanation": "題幹詢問報告對各國的建議措施，(D) 以 urges them to 換字對應 suggest，完整統整本單元對策。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "The Danube winds through ten countries before reaching the Black Sea.",
+      "zh": "多瑙河蜿蜒流經十個國家後才流入黑海。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd01.mp3",
+      "hint": "注意表示「蜿蜒流經」的動詞片語，以及專有名詞的字首大寫。",
+      "phraseNote": "wind through（蜿蜒流經）",
+      "tip": "winds 在這裡讀 /waɪndz/，和 through 連讀時注意不要漏聽字尾的 /z/。"
+    },
+    {
+      "id": "fd02",
+      "text": "A prolonged drought caused rainfall across the region to plunge sharply.",
+      "zh": "一場長期乾旱導致整個地區的降雨量急劇驟降。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd02.mp3",
+      "hint": "先抓句首的「長期乾旱」與過去式動詞，再留意句尾表示驟降的動詞副詞。",
+      "phraseNote": "prolonged drought / plunge sharply",
+      "tip": "prolonged 過去分詞形容詞的 /d/ 與 drought 的 /d/ 相接合併成一音，拼寫別漏掉 -ed。"
+    },
+    {
+      "id": "fd03",
+      "text": "Water levels along the shallow riverbed hit a record low last summer.",
+      "zh": "去年夏天，淺水河床沿線的水位創下了歷史新低。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd03.mp3",
+      "hint": "注意主詞複數名詞與句中「創下歷史新低」的四字高頻片語。",
+      "phraseNote": "hit a record low（創下歷史新低）",
+      "tip": "hit a record low 連讀極快，hit a 的 t 會閃音化，聽起來像 /hɪɾə/。"
+    },
+    {
+      "id": "fd04",
+      "text": "Rusted metal wreckage suddenly turned up along the cracked rocky shore.",
+      "zh": "生鏽的金屬殘骸突然沿著龜裂多岩的岸邊浮現出來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd04.mp3",
+      "hint": "留意句首的複合修飾語與「突然出現」的過去式片語動詞。",
+      "phraseNote": "turn up（浮現、出現）",
+      "tip": "turned up 連音時 d 與 u 相接讀成 /tɜːrndʌp/，cracked 尾音 /t/ 較輕要靠語法補齊。"
+    },
+    {
+      "id": "fd05",
+      "text": "Shallow streams disrupted inland transportation and trapped heavy cargo vessels.",
+      "zh": "過淺的水流擾亂了內陸運輸，並困住了重型貨運船隻。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd05.mp3",
+      "hint": "本句有兩個並列過去式動詞，留意「內陸運輸」與「貨運船隻」的拼法。",
+      "phraseNote": "disrupt transportation / cargo vessels",
+      "tip": "trapped 需雙寫 p 再加 ed，字尾發清音 /t/，與後方的 heavy 連讀順暢。"
+    },
+    {
+      "id": "fd06",
+      "text": "Each vessel carried only a fraction of its usual coal load.",
+      "zh": "每艘船只載運了平時煤炭載運量的一小部分。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd06.mp3",
+      "hint": "注意「一小部分的」介系詞片語，以及過去式動詞的拼寫變化。",
+      "phraseNote": "a fraction of（一小部分的）",
+      "tip": "fraction of 連讀時 of 弱化為 /əv/，留意 fraction 與 friction 的母音差異。"
+    },
+    {
+      "id": "fd07",
+      "text": "Nervous sailors steered carefully through that narrow rocky stretch of water.",
+      "zh": "緊張的船員小心翼翼地駕船穿過那段狹窄多岩的河道。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd07.mp3",
+      "hint": "注意表示「掌舵駕船」的過去式動詞拼寫，以及表示「一段河道」的名詞。",
+      "phraseNote": "a rocky stretch of water（一段多岩的水道）",
+      "tip": "sailors 的複數 -s 音與 steered 的字首 s 相連，需由動詞與語意判斷複數主詞。"
+    },
+    {
+      "id": "fd08",
+      "text": "Rising freight charges pushed regional factory costs steadily upward this year.",
+      "zh": "不斷上漲的運費在今年把區域內的工廠成本穩定往上推升。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd08.mp3",
+      "hint": "留意主詞與受詞的複數名詞，以及句尾表示「向上」的副詞。",
+      "phraseNote": "push costs upward（推升成本）",
+      "tip": "pushed 結尾為清音 /t/，costs 字尾 -sts 子音群較難分辨，多聽幾次熟悉節奏。"
+    },
+    {
+      "id": "fd09",
+      "text": "Warm river water forced two nuclear plants into a temporary shutdown.",
+      "zh": "過暖的河水迫使兩座核電廠進入暫時停機狀態。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd09.mp3",
+      "hint": "留意「核電廠」與「暫時停機」兩組能源關鍵字。",
+      "phraseNote": "temporary shutdown（暫時停機）",
+      "tip": "forced two 連讀時 forced 字尾的 /t/ 與 two 的 /t/ 合併，注意 nuclear 的重音在第一音節 /ˈnuːkliər/。"
+    },
+    {
+      "id": "fd10",
+      "text": "Lower power output created urgent shortages across the national electrical grid.",
+      "zh": "較低的發電量在全國電網各地造成了緊急短缺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd10.mp3",
+      "hint": "注意「發電量」、「緊急短缺」與句尾的「電網」拼寫。",
+      "phraseNote": "power output / electrical grid",
+      "tip": "shortages 字尾發 /ɪʤɪz/，別和 storages（倉儲）混淆；grid 尾音 /d/ 需聽清。"
+    },
+    {
+      "id": "fd11",
+      "text": "Rail offices were flooded with urgent requests from stranded European exporters.",
+      "zh": "鐵路局辦公室湧入了來自受困歐洲出口商的大量緊急請求。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd11.mp3",
+      "hint": "句中包含被動片語「大量湧入」，留意過去分詞與複數名詞結尾。",
+      "phraseNote": "be flooded with（大量湧入）",
+      "tip": "flooded 尾音發 /ɪd/，不要寫成原形 flood；requests 結尾 -sts 音輕但不可漏。"
+    },
+    {
+      "id": "fd12",
+      "text": "Local storage facilities quickly ran out of space during the shipping halt.",
+      "zh": "在航運停擺期間，當地的倉儲設施很快就沒有空間了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd12.mp3",
+      "hint": "留意「倉儲設施」、「用完空間」以及句尾表示停擺的名詞。",
+      "phraseNote": "run out of space（空間耗盡）",
+      "tip": "facilities 是 facility 的複數去 y 加 ies，注意與 faculties（教職員）的發音區別。"
+    },
+    {
+      "id": "fd13",
+      "text": "Regional river trade almost came to a halt without reliable water supply.",
+      "zh": "少了可靠的供水，區域河運貿易幾乎陷入停擺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd13.mp3",
+      "hint": "注意「陷入停擺」的四字慣用語，以及句尾的「供水」搭配。",
+      "phraseNote": "come to a halt（陷入停擺）",
+      "tip": "came to a halt 裡的 to a 弱讀極快，聽起來像 /təwə/，要靠片語結構直接還原。"
+    },
+    {
+      "id": "fd14",
+      "text": "Several buyers flew into a rage over delayed fossil fuel shipments.",
+      "zh": "好幾位買家因為化石燃料貨運延誤而勃然大怒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd14.mp3",
+      "hint": "留意不規則過去式「勃然大怒」片語與「化石燃料」的拼寫。",
+      "phraseNote": "fly into a rage / fossil fuel",
+      "tip": "flew into 連讀時 w 滑音自然銜接母音，shipments 複數字尾 -s 別忘記加上。"
+    },
+    {
+      "id": "fd15",
+      "text": "Baked soil with poor drainage cannot absorb sudden storms very effectively.",
+      "zh": "排水不良的乾硬土壤無法非常有效地吸收突發暴雨。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd15.mp3",
+      "hint": "注意主詞的過去分詞形容詞，以及「排水不良」的名詞拼寫。",
+      "phraseNote": "poor drainage（排水不良）",
+      "tip": "cannot 在美式標準拼法常連寫成一字，drainage 重音在首音節 /ˈdreɪnɪʤ/。"
+    },
+    {
+      "id": "fd16",
+      "text": "The crisis revealed how fragile modern supply chains are without rivers.",
+      "zh": "這場危機揭示了沒有河流時，現代供應鏈是多麼脆弱。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd16.mp3",
+      "hint": "注意 how 引導的名詞子句語序，把形容詞緊接在 how 後面。",
+      "phraseNote": "reveal how fragile ...（揭示……多脆弱）",
+      "tip": "revealed 結尾的 /d/ 接 how 時較弱，注意 fragile 與 agile 的字首音差異。"
+    },
+    {
+      "id": "fd17",
+      "text": "Ignoring climate limits always comes with a heavy long-term economic price.",
+      "zh": "忽視氣候界線總會伴隨沉重的長期經濟代價。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd17.mp3",
+      "hint": "動名詞當主詞時動詞記得加 s，留意「伴隨代價」片語。",
+      "phraseNote": "come with a price（伴隨代價）",
+      "tip": "comes with 連音時 /z/ 音輕微，price 結尾為清音 /s/，別誤拼成 prize。"
+    },
+    {
+      "id": "fd18",
+      "text": "Many residents voluntarily cut back on daily water consumption this August.",
+      "zh": "今年八月，許多居民主動縮減了每日的用水量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd18.mp3",
+      "hint": "注意「自願地」的長副詞拼寫，以及「縮減」三字片語動詞。",
+      "phraseNote": "voluntarily / cut back on",
+      "tip": "cut back on 連音流暢，consumption 的字首 /k/ 音清楚，勿與 assumption 混淆。"
+    },
+    {
+      "id": "fd19",
+      "text": "Smart technology alone cannot protect society unless we change our habits.",
+      "zh": "除非我們改變自身習慣，否則光靠智慧科技無法保護社會。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L05/fd19.mp3",
+      "hint": "注意連接詞 unless 引導的條件子句，以及「保護社會」的搭配。",
+      "phraseNote": "protect society（保護社會）",
+      "tip": "cannot protect 兩個 /t/ 音相接會有停頓感，habits 複數尾音 -s 要寫完整。"
+    },
+    {
+      "id": "fd20",
+      "text": "Engineers dropped by the dock to inspect the drying inland waterway.",
+      "zh": "工程師們順道造訪碼頭，巡檢這條逐漸乾涸的內陸水道。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L05/fd20.mp3",
+      "hint": "注意「順道拜訪」的過去式雙寫拼法，以及句尾的「內陸水道」。",
+      "phraseNote": "drop by / inland waterway",
+      "tip": "dropped 雙寫 p 加 ed 發 /t/ 音，drying 比 dying 多一個 /r/ 音別拼錯。"
+    }
+  ]
+}

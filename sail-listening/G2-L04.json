@@ -1,0 +1,3092 @@
+{
+  "id": "G2-L04",
+  "num": 4,
+  "label": "第 04 回：公園裡的「胖地瓜」：黑冠麻鷺與都市微棲地",
+  "enTitle": "The Motionless Hunter: How Night Herons Made City Parks Their Home",
+  "relatedReading": "對應高二閱讀第 4 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "courtyard",
+      "type": "word",
+      "pos": "n.",
+      "zh": "中庭；庭院",
+      "colloc": "a quiet school courtyard（安靜的校園中庭）",
+      "ex": "Students often watch birds resting in the shady school courtyard.",
+      "exZh": "學生常在陰涼的校園中庭觀察休息的鳥類。",
+      "audioW": "sail-listening/audio/G2-L04/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "spot",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "發現；注意到；地點",
+      "colloc": "spot a bird on the lawn（在草坪上發現一隻鳥）",
+      "ex": "We spotted a plump brown bird standing near the campus pond.",
+      "exZh": "我們在校園池塘附近發現一隻圓胖的棕色大鳥。",
+      "audioW": "sail-listening/audio/G2-L04/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "plump",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "圓胖的；豐滿的",
+      "colloc": "a plump silhouette（圓滾滾的輪廓）",
+      "ex": "Its plump shape reminds many locals of a roasted sweet potato.",
+      "exZh": "牠圓滾滾的外型讓許多在地人聯想到烤地瓜。",
+      "audioW": "sail-listening/audio/G2-L04/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "passerby",
+      "type": "word",
+      "pos": "n.",
+      "zh": "路人；過路者",
+      "colloc": "a curious passerby（好奇的路人）",
+      "ex": "A curious passerby stopped to snap a photo from the sidewalk.",
+      "exZh": "一位好奇的路人停下腳步，從人行道上拍了張照片。",
+      "audioW": "sail-listening/audio/G2-L04/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "misleading",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "具誤導性的；引人誤解的",
+      "colloc": "a misleading nickname（引人誤解的綽號）",
+      "ex": "Calling the night heron clumsy is actually quite a misleading nickname.",
+      "exZh": "把黑冠麻鷺叫做笨鳥其實是一個相當具誤導性的綽號。",
+      "audioW": "sail-listening/audio/G2-L04/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "mechanism",
+      "type": "word",
+      "pos": "n.",
+      "zh": "機制；運作原理",
+      "colloc": "a defense mechanism（防禦機制）",
+      "ex": "Standing still is an effective survival mechanism rather than a sign of panic.",
+      "exZh": "靜立不動是一種有效的生存機制，而非慌張的表現。",
+      "audioW": "sail-listening/audio/G2-L04/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "approach",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "靠近；接近；方法",
+      "colloc": "approach with caution（謹慎靠近）",
+      "ex": "The bird stayed calm even as morning joggers approached the grass.",
+      "exZh": "即使晨跑者靠近草地，這隻鳥依然保持冷靜。",
+      "audioW": "sail-listening/audio/G2-L04/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "freeze",
+      "type": "word",
+      "pos": "v.",
+      "zh": "僵住不動；結冰；凍結",
+      "colloc": "freeze immediately（立刻僵住不動）",
+      "ex": "When a stray dog barked nearby, the heron froze beside the bushes.",
+      "exZh": "當附近有流浪狗吠叫時，這隻鷺鳥立刻在灌木叢旁僵住不動。",
+      "audioW": "sail-listening/audio/G2-L04/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "stretch",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "伸展；拉長；延伸",
+      "colloc": "stretch its neck upward（把脖子向上伸長）",
+      "ex": "It stretched its long neck skyward to resemble a wooden branch.",
+      "exZh": "牠把長脖子朝天空伸直，好讓自己看起來像一根樹枝。",
+      "audioW": "sail-listening/audio/G2-L04/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "motionless",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "靜止不動的；一動也不動的",
+      "colloc": "remain completely motionless（保持完全靜止）",
+      "ex": "The hunter remained completely motionless while waiting for earthworms to surface.",
+      "exZh": "這位獵手保持完全靜止，等待蚯蚓鑽出地面。",
+      "audioW": "sail-listening/audio/G2-L04/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "mottled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有斑點的；斑駁的",
+      "colloc": "mottled brown feathers（斑駁的棕色羽毛）",
+      "ex": "Its mottled feathers break up its outline beneath the leafy trees.",
+      "exZh": "牠斑駁的羽毛在綠葉成蔭的樹下模糊了身體輪廓。",
+      "audioW": "sail-listening/audio/G2-L04/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "stiff",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "僵硬的；生硬的",
+      "colloc": "hold a stiff pose（維持僵硬姿勢）",
+      "ex": "Holding that stiff upright pose helps the bird imitate dry reeds.",
+      "exZh": "維持那種僵硬直立的姿勢有助於這隻鳥模仿枯萎的蘆葦。",
+      "audioW": "sail-listening/audio/G2-L04/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "posture",
+      "type": "word",
+      "pos": "n.",
+      "zh": "姿勢；姿態",
+      "colloc": "an upright posture（直立的姿勢）",
+      "ex": "Tourists often laugh at the bird's unusual posture in city parks.",
+      "exZh": "遊客常對這隻鳥在都市公園裡奇特的姿勢發笑。",
+      "audioW": "sail-listening/audio/G2-L04/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "dense",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "濃密的；密集的",
+      "colloc": "dense park foliage（濃密的公園樹叢）",
+      "ex": "Night herons prefer nesting high up in dense tropical tree canopies.",
+      "exZh": "黑冠麻鷺偏好在濃密的熱帶樹冠高處築巢。",
+      "audioW": "sail-listening/audio/G2-L04/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "vegetation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "植被；草木",
+      "colloc": "lush urban vegetation（茂盛的都市植被）",
+      "ex": "Thick park vegetation provides cool shade and shelter for wild birds.",
+      "exZh": "濃密的公園植被為野鳥提供涼爽的樹蔭與庇護所。",
+      "audioW": "sail-listening/audio/G2-L04/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "sway",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "搖擺；晃動",
+      "colloc": "sway gently in the breeze（在微風中輕輕搖擺）",
+      "ex": "The heron even sways slowly side to side like windblown grass.",
+      "exZh": "這隻鷺鳥甚至會像隨風吹拂的草一樣緩緩左右搖擺。",
+      "audioW": "sail-listening/audio/G2-L04/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "detection",
+      "type": "word",
+      "pos": "n.",
+      "zh": "察覺；偵測；發現",
+      "colloc": "escape detection（躲過察覺）",
+      "ex": "Careful camouflage allows smaller wildlife to avoid detection by larger animals.",
+      "exZh": "巧妙的偽裝讓體型較小的野生動物能避開大型動物的察覺。",
+      "audioW": "sail-listening/audio/G2-L04/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "predator",
+      "type": "word",
+      "pos": "n.",
+      "zh": "掠食者；天敵",
+      "colloc": "evade natural predators（躲避天敵）",
+      "ex": "Few natural predators hunt inside busy downtown parks during the day.",
+      "exZh": "白天很少有自然界的天敵會在熱鬧的市中心公園裡捕獵。",
+      "audioW": "sail-listening/audio/G2-L04/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "concealment",
+      "type": "word",
+      "pos": "n.",
+      "zh": "隱蔽；隱藏；遮蔽",
+      "colloc": "natural concealment（天然隱蔽）",
+      "ex": "Fallen leaves and low shrubs offer reliable concealment for ground feeders.",
+      "exZh": "落葉與低矮灌木為地面覓食的鳥類提供可靠的隱蔽空間。",
+      "audioW": "sail-listening/audio/G2-L04/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "seemingly",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "看似；表面上",
+      "colloc": "seemingly harmless（看似無害的）",
+      "ex": "That seemingly sleepy bird can snatch a moving worm within milliseconds.",
+      "exZh": "那隻表面上昏昏欲睡的鳥能在幾毫秒內抓起移動的蚯蚓。",
+      "audioW": "sail-listening/audio/G2-L04/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "forage",
+      "type": "word",
+      "pos": "v.",
+      "zh": "覓食；搜尋食物",
+      "colloc": "forage on damp lawns（在潮濕草坪上覓食）",
+      "ex": "After a heavy afternoon shower, several herons forage across the wet field.",
+      "exZh": "午後大雨過後，好幾隻鷺鳥會在潮濕的草地上覓食。",
+      "audioW": "sail-listening/audio/G2-L04/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "vibration",
+      "type": "word",
+      "pos": "n.",
+      "zh": "震動；微震",
+      "colloc": "sense faint vibrations（感應微弱震動）",
+      "ex": "Sensitive feet help the bird detect faint vibrations beneath the damp earth.",
+      "exZh": "敏銳的雙腳幫助這隻鳥察覺潮濕泥土下方的微弱震動。",
+      "audioW": "sail-listening/audio/G2-L04/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "prey",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "獵物；捕食",
+      "colloc": "strike unsuspecting prey（突襲毫無防備的獵物）",
+      "ex": "Patience matters far more than speed when stalking underground prey.",
+      "exZh": "追蹤地下獵物時，耐心遠比速度來得重要。",
+      "audioW": "sail-listening/audio/G2-L04/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "lure",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "引誘；誘餌",
+      "colloc": "lure worms to the surface（把蚯蚓引誘到地面）",
+      "ex": "Soft tapping on wet soil can lure buried worms toward the surface.",
+      "exZh": "輕拍潮濕土壤能把藏在地底的蚯蚓引誘到地表。",
+      "audioW": "sail-listening/audio/G2-L04/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "contraction",
+      "type": "word",
+      "pos": "n.",
+      "zh": "收縮；緊縮",
+      "colloc": "rapid muscle contraction（快速的肌肉收縮）",
+      "ex": "A sudden muscle contraction launches the heron's beak straight into the mud.",
+      "exZh": "突然的肌肉收縮讓鷺鳥的鳥喙筆直刺入泥土中。",
+      "audioW": "sail-listening/audio/G2-L04/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "precision",
+      "type": "word",
+      "pos": "n.",
+      "zh": "精準；精確度",
+      "colloc": "remarkable precision（驚人的精準度）",
+      "ex": "The bird pulls up slippery earthworms with remarkable speed and precision.",
+      "exZh": "這隻鳥以驚人的速度與精準度拉出滑溜的蚯蚓。",
+      "audioW": "sail-listening/audio/G2-L04/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "crucial",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "關鍵的；至關重要的",
+      "colloc": "play a crucial role（扮演關鍵角色）",
+      "ex": "Urban green spaces play a crucial role in supporting native bird populations.",
+      "exZh": "都市綠地在維繫原生鳥類族群方面扮演至關重要的角色。",
+      "audioW": "sail-listening/audio/G2-L04/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "habitat",
+      "type": "word",
+      "pos": "n.",
+      "zh": "棲息地；生態環境",
+      "colloc": "an urban micro-habitat（都市微棲地）",
+      "ex": "Quiet campus lawns have become a thriving secondary habitat for herons.",
+      "exZh": "安靜的校園草坪已成為黑冠麻鷺欣欣向榮的次級棲息地。",
+      "audioW": "sail-listening/audio/G2-L04/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "shift",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "轉變；遷移；移動",
+      "colloc": "a gradual habitat shift（漸進的棲地轉移）",
+      "ex": "Over two decades, many forest birds gradually shifted into suburban parks.",
+      "exZh": "二十多年來，許多森林鳥類逐漸遷移到了郊區公園。",
+      "audioW": "sail-listening/audio/G2-L04/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "availability",
+      "type": "word",
+      "pos": "n.",
+      "zh": "可得性；供應量",
+      "colloc": "year-round food availability（全年穩定的食物供應）",
+      "ex": "Steady food availability explains why the birds stay all year round.",
+      "exZh": "穩定的食物供應解釋了為什麼這些鳥全年都留在此地。",
+      "audioW": "sail-listening/audio/G2-L04/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "sparse",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "稀疏的；稀少的",
+      "colloc": "sparse forest undergrowth（稀疏的林下植被）",
+      "ex": "Finding enough worms can be difficult in dry areas with sparse soil.",
+      "exZh": "在土壤貧瘠稀疏的乾燥地區，要找到足夠的蚯蚓相當困難。",
+      "audioW": "sail-listening/audio/G2-L04/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "pesticide",
+      "type": "word",
+      "pos": "n.",
+      "zh": "農藥；殺蟲劑",
+      "colloc": "pesticide-free park lawns（無農藥的公園草坪）",
+      "ex": "Reducing chemical pesticides in public parks keeps earthworms abundant and safe.",
+      "exZh": "減少公共公園的化學農藥使用能讓蚯蚓保持豐富且無毒。",
+      "audioW": "sail-listening/audio/G2-L04/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "byproduct",
+      "type": "word",
+      "pos": "n.",
+      "zh": "副產品；連帶結果",
+      "colloc": "an unexpected byproduct（意想不到的連帶結果）",
+      "ex": "A flourishing heron population is a welcome byproduct of greener city planning.",
+      "exZh": "繁盛的黑冠麻鷺族群是更綠化城市規劃所帶來的可喜副產品。",
+      "audioW": "sail-listening/audio/G2-L04/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "disturb",
+      "type": "word",
+      "pos": "v.",
+      "zh": "打擾；干擾；擾亂",
+      "colloc": "disturb nesting birds（打擾築巢的鳥類）",
+      "ex": "Park signs kindly remind visitors not to feed or disturb resting birds.",
+      "exZh": "公園告示親切提醒遊客不要餵食或打擾休息中的鳥類。",
+      "audioW": "sail-listening/audio/G2-L04/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "flourish",
+      "type": "word",
+      "pos": "v.",
+      "zh": "繁盛；蓬勃發展；茂盛生長",
+      "colloc": "flourish in urban parks（在都市公園蓬勃繁衍）",
+      "ex": "With safe trees and clean soil, native wildlife can flourish alongside residents.",
+      "exZh": "只要有安全的樹木與乾淨土壤，原生野生動物就能與居民一同繁盛共存。",
+      "audioW": "sail-listening/audio/G2-L04/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "blend into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "融入；與……融為一體",
+      "colloc": "blend into the background（融入背景之中）",
+      "ex": "Its earthy brown plumage helps it blend into fallen twigs and shadows.",
+      "exZh": "牠土棕色的羽毛有助於融入落枝與陰影之中。",
+      "audioW": "sail-listening/audio/G2-L04/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "contribute to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "促成；導致；有助於",
+      "colloc": "contribute to urban biodiversity（促進都市生物多樣性）",
+      "ex": "Regular watering and shade trees contribute to rich, worm-filled park lawns.",
+      "exZh": "定期澆水與遮蔭樹木造就了肥沃且充滿蚯蚓的公園草坪。",
+      "audioW": "sail-listening/audio/G2-L04/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "all but",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "幾乎；差一點就",
+      "colloc": "all but invisible（幾乎隱形）",
+      "ex": "Once the heron freezes beneath the bushes, it becomes all but invisible.",
+      "exZh": "這隻鷺鳥只要在灌木叢下僵住不動，就幾乎完全隱形。",
+      "audioW": "sail-listening/audio/G2-L04/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "disappear from view",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從視線中消失；消失於視野中",
+      "colloc": "disappear from view in seconds（在幾秒內從視線中消失）",
+      "ex": "Stepping behind a low hedge, the shy fledgling quickly disappeared from view.",
+      "exZh": "躲到低矮樹籬後面後，害羞的幼鳥很快從視線中消失。",
+      "audioW": "sail-listening/audio/G2-L04/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "discourage someone from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "勸阻某人不做；使打消念頭",
+      "colloc": "discourage visitors from getting too close（勸阻遊客靠得太近）",
+      "ex": "Low wooden fences discourage curious visitors from stepping onto nesting areas.",
+      "exZh": "低矮木柵欄能勸阻好奇的遊客踏入鳥類築巢區。",
+      "audioW": "sail-listening/audio/G2-L04/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "take a liking to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "喜歡上；開始喜愛",
+      "colloc": "take a liking to campus lawns（喜歡上校園草坪）",
+      "ex": "Over recent years, Malayan night herons have taken a liking to Taiwanese campuses.",
+      "exZh": "近年來，黑冠麻鷺漸漸喜歡上了台灣的校園環境。",
+      "audioW": "sail-listening/audio/G2-L04/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "freeze in place",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "原地僵住不動",
+      "colloc": "freeze in place at the sound（聽到聲音原地僵住）",
+      "ex": "Instead of flying off, the bird simply froze in place as we passed.",
+      "exZh": "我們經過時，這隻鳥沒有飛走，只是原地僵住不動。",
+      "audioW": "sail-listening/audio/G2-L04/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "avoid detection",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "避開察覺；躲避偵測",
+      "colloc": "avoid detection by staying still（靠保持靜止避開察覺）",
+      "ex": "Many forest creatures rely on patience and stillness to avoid detection.",
+      "exZh": "許多森林生物仰賴耐心與靜止不動來避開察覺。",
+      "audioW": "sail-listening/audio/G2-L04/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "at first glance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "乍看之下；第一眼看來",
+      "colloc": "at first glance look awkward（乍看之下顯得笨拙）",
+      "ex": "At first glance, the bird looks like a forgotten lawn ornament.",
+      "exZh": "乍看之下，這隻鳥就像一個被遺忘的草坪裝飾品。",
+      "audioW": "sail-listening/audio/G2-L04/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "lie in wait",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "埋伏等候；伺機而動",
+      "colloc": "lie in wait for worms（埋伏等候蚯蚓）",
+      "ex": "The skilled hunter can lie in wait beside a puddle for twenty minutes.",
+      "exZh": "這位熟練的獵手能在水窪旁埋伏等候整整二十分鐘。",
+      "audioW": "sail-listening/audio/G2-L04/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "coexist with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……和平共處；共存",
+      "colloc": "coexist with city residents（與城市居民和平共處）",
+      "ex": "Urban ecology explores how wild species learn to coexist with human neighbors.",
+      "exZh": "都市生態學探討野生物種如何學會與人類鄰居和平共處。",
+      "audioW": "sail-listening/audio/G2-L04/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "on the lookout for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "密切留意；四處尋找",
+      "colloc": "on the lookout for movement（密切留意動靜）",
+      "ex": "Biology students walked quietly, always on the lookout for active nests.",
+      "exZh": "生物社學生安靜地走著，隨時密切留意活躍的鳥巢。",
+      "audioW": "sail-listening/audio/G2-L04/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "adapt to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "適應；調整以配合",
+      "colloc": "adapt to city noise（適應城市噪音）",
+      "ex": "Surprisingly, these once-shy forest birds adapted to city traffic quite rapidly.",
+      "exZh": "令人驚訝的是，這些曾經害羞的森林鳥類相當迅速地適應了城市車流。",
+      "audioW": "sail-listening/audio/G2-L04/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "strike with precision",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "精準出擊",
+      "colloc": "strike with precision at dawn（在黎明時精準出擊）",
+      "ex": "After minutes of total stillness, the heron struck with precision into the grass.",
+      "exZh": "在數分鐘完全靜止之後，鷺鳥精準出擊刺入草叢。",
+      "audioW": "sail-listening/audio/G2-L04/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "keep one's distance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "保持距離",
+      "colloc": "keep a respectful distance（保持尊重的距離）",
+      "ex": "Wildlife photographers always remind beginners to keep their distance from chicks.",
+      "exZh": "生態攝影師總是提醒新手要與幼鳥保持適當距離。",
+      "audioW": "sail-listening/audio/G2-L04/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L04/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Many curious passersby spot plump night herons standing calmly across shady campus courtyards.",
+      "zh": "許多好奇的路人會在陰涼的校園中庭發現圓胖的黑冠麻鷺正冷靜佇立。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c01.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "curious"
+        },
+        " passersby ",
+        {
+          "blank": "spot"
+        },
+        " ",
+        {
+          "blank": "plump"
+        },
+        " night herons standing ",
+        {
+          "blank": "calmly"
+        },
+        " across shady campus ",
+        {
+          "blank": "courtyards"
+        },
+        "."
+      ],
+      "choices": [
+        "curious",
+        "serious",
+        "couriers",
+        "sport",
+        "courtyards",
+        "plump",
+        "calmly",
+        "spot",
+        "pump"
+      ],
+      "phraseNote": "spot 作動詞表「注意到、發現」；plump（圓胖的）常用來形容黑冠麻鷺「胖地瓜」般的外型。",
+      "tip": "留意 spot 與 sport 的母音長短，以及 plump 尾音的 /p/，courtyards 為複數別漏了字尾 -s。"
+    },
+    {
+      "id": "c02",
+      "text": "Although its clumsy nickname sounds entertaining, calling this skilled hunter foolish is quite misleading.",
+      "zh": "雖然牠那笨拙的綽號聽起來很有趣，但把這位熟練的獵手稱為傻瓜其實相當具誤導性。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " its clumsy nickname sounds ",
+        {
+          "blank": "entertaining"
+        },
+        ", calling this ",
+        {
+          "blank": "skilled"
+        },
+        " hunter ",
+        {
+          "blank": "foolish"
+        },
+        " is quite ",
+        {
+          "blank": "misleading"
+        },
+        "."
+      ],
+      "choices": [
+        "Although",
+        "skilled",
+        "leading",
+        "misleading",
+        "foolish",
+        "entering",
+        "Though",
+        "entertaining",
+        "spilled"
+      ],
+      "phraseNote": "Although 引導讓步子句；misleading（具誤導性的）用來反駁大眾對「大笨鳥」的刻板印象。",
+      "tip": "skilled 與 spilled 僅字首不同，misleading 前綴 mis- 不可聽漏。"
+    },
+    {
+      "id": "c03",
+      "text": "When an eager jogger approaches the grass, the startled bird immediately freezes in place.",
+      "zh": "當熱切的慢跑者靠近草地時，受驚的鳥兒會立刻原地僵住不動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c03.mp3",
+      "tokens": [
+        "When an ",
+        {
+          "blank": "eager"
+        },
+        " jogger ",
+        {
+          "blank": "approaches"
+        },
+        " the grass, the ",
+        {
+          "blank": "startled"
+        },
+        " bird ",
+        {
+          "blank": "immediately"
+        },
+        " ",
+        {
+          "blank": "freezes"
+        },
+        " in place."
+      ],
+      "choices": [
+        "freezes",
+        "breezes",
+        "started",
+        "eagerly",
+        "startled",
+        "approaches",
+        "eager",
+        "approached",
+        "immediately"
+      ],
+      "phraseNote": "freeze in place（原地僵住不動）是黑冠麻鷺面對干擾時的經典反應。",
+      "tip": "approaches 與 freezes 的第三人稱單數尾音 /ɪz/ 很明顯；startled（受驚的）別聽成 started。"
+    },
+    {
+      "id": "c04",
+      "text": "Stretching its neck upward into a stiff posture helps the heron imitate dry branches.",
+      "zh": "將脖子向上伸展成僵硬的姿勢，有助於黑冠麻鷺模仿枯乾的樹枝。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c04.mp3",
+      "tokens": [
+        {
+          "blank": "Stretching"
+        },
+        " its neck ",
+        {
+          "blank": "upward"
+        },
+        " into a ",
+        {
+          "blank": "stiff"
+        },
+        " ",
+        {
+          "blank": "posture"
+        },
+        " helps the heron ",
+        {
+          "blank": "imitate"
+        },
+        " dry branches."
+      ],
+      "choices": [
+        "stiff",
+        "posture",
+        "pasture",
+        "Scratching",
+        "staff",
+        "imitate",
+        "Stretching",
+        "onward",
+        "upward"
+      ],
+      "phraseNote": "stretch ... upward（向上伸展）；stiff posture（僵硬姿勢）是擬態偽裝的關鍵動作。",
+      "tip": "posture（姿勢）與 pasture（牧場）僅差一個母音；stiff（僵硬的）要與 staff（員工）區分。"
+    },
+    {
+      "id": "c05",
+      "text": "Its mottled brown feathers allow the bird to blend into dense park vegetation effortlessly.",
+      "zh": "牠斑駁的棕色羽毛讓這隻鳥能毫不費力地融入濃密的公園植被中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c05.mp3",
+      "tokens": [
+        "Its ",
+        {
+          "blank": "mottled"
+        },
+        " brown ",
+        {
+          "blank": "feathers"
+        },
+        " allow the bird to ",
+        {
+          "blank": "blend"
+        },
+        " into ",
+        {
+          "blank": "dense"
+        },
+        " park ",
+        {
+          "blank": "vegetation"
+        },
+        " effortlessly."
+      ],
+      "choices": [
+        "feathers",
+        "vegetation",
+        "tense",
+        "vacation",
+        "dense",
+        "bend",
+        "modeled",
+        "blend",
+        "mottled"
+      ],
+      "phraseNote": "blend into（融入……）；dense vegetation（濃密植被）是生態文章高頻搭配。",
+      "tip": "blend（融合）多了一個 l 音，別和 bend（彎曲）混淆；dense 與 tense 靠字首子音辨識。"
+    },
+    {
+      "id": "c06",
+      "text": "By swaying gently with the breeze, the motionless bird avoids detection by nearby predators.",
+      "zh": "透過隨微風輕輕搖擺，靜止不動的鳥兒能避開附近掠食者的察覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c06.mp3",
+      "tokens": [
+        "By ",
+        {
+          "blank": "swaying"
+        },
+        " ",
+        {
+          "blank": "gently"
+        },
+        " with the breeze, the ",
+        {
+          "blank": "motionless"
+        },
+        " bird avoids ",
+        {
+          "blank": "detection"
+        },
+        " by nearby ",
+        {
+          "blank": "predators"
+        },
+        "."
+      ],
+      "choices": [
+        "gently",
+        "swaying",
+        "staying",
+        "motionless",
+        "predators",
+        "detection",
+        "emotions",
+        "editors",
+        "direction"
+      ],
+      "phraseNote": "avoid detection（避開察覺）；sway（搖擺）模擬植物隨風晃動的效果。",
+      "tip": "swaying 與 staying 聲音接近；detection（偵測）與 direction（方向）要抓準中間音節。"
+    },
+    {
+      "id": "c07",
+      "text": "Once a heron hides beneath low shrubs, it all but disappears from human view.",
+      "zh": "一旦黑冠麻鷺躲到低矮灌木叢下，牠就幾乎從人類的視線中消失。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c07.mp3",
+      "tokens": [
+        "Once a heron hides ",
+        {
+          "blank": "beneath"
+        },
+        " low ",
+        {
+          "blank": "shrubs"
+        },
+        ", it ",
+        {
+          "blank": "all"
+        },
+        " but ",
+        {
+          "blank": "disappears"
+        },
+        " from human ",
+        {
+          "blank": "view"
+        },
+        "."
+      ],
+      "choices": [
+        "beneath",
+        "below",
+        "appears",
+        "scrubs",
+        "all",
+        "disappears",
+        "few",
+        "view",
+        "shrubs"
+      ],
+      "phraseNote": "all but（幾乎）與 disappear from view（從視線中消失）皆為本課核心片語。",
+      "tip": "disappears 字首 dis- 表否定，別聽漏變成 appears；view（視線）與 few（少數）子音不同。"
+    },
+    {
+      "id": "c08",
+      "text": "Natural concealment serves as a reliable defense mechanism rather than a sign of confusion.",
+      "zh": "天然隱蔽是一種可靠的防禦機制，而不是感到困惑的表現。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c08.mp3",
+      "tokens": [
+        "Natural ",
+        {
+          "blank": "concealment"
+        },
+        " serves as a ",
+        {
+          "blank": "reliable"
+        },
+        " ",
+        {
+          "blank": "defense"
+        },
+        " ",
+        {
+          "blank": "mechanism"
+        },
+        " rather than a sign of ",
+        {
+          "blank": "confusion"
+        },
+        "."
+      ],
+      "choices": [
+        "mechanism",
+        "defense",
+        "settlement",
+        "concealment",
+        "defend",
+        "reliable",
+        "conclusion",
+        "confusion",
+        "medicine"
+      ],
+      "phraseNote": "defense mechanism（防禦機制）；rather than（而不是）帶出正確與錯誤詮釋的對比。",
+      "tip": "mechanism（機制）常被誤聽為 medicine（藥物）；confusion（困惑）別和 conclusion（結論）搞混。"
+    },
+    {
+      "id": "c09",
+      "text": "At first glance, that seemingly sleepy bird looks completely harmless beside the quiet pond.",
+      "zh": "乍看之下，那隻表面上昏昏欲睡的鳥在安靜的池塘邊看起來完全無害。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c09.mp3",
+      "tokens": [
+        "At first ",
+        {
+          "blank": "glance"
+        },
+        ", that ",
+        {
+          "blank": "seemingly"
+        },
+        " ",
+        {
+          "blank": "sleepy"
+        },
+        " bird looks completely ",
+        {
+          "blank": "harmless"
+        },
+        " beside the quiet ",
+        {
+          "blank": "pond"
+        },
+        "."
+      ],
+      "choices": [
+        "sleepy",
+        "chance",
+        "simply",
+        "glance",
+        "harmless",
+        "pond",
+        "seemingly",
+        "slippery",
+        "harmful"
+      ],
+      "phraseNote": "at first glance（乍看之下）；seemingly（表面上）暗示實際情況與外表相反。",
+      "tip": "glance 與 chance 押韻但字首不同；harmless（無害）與 harmful（有害）字尾決定正反義。"
+    },
+    {
+      "id": "c10",
+      "text": "After summer rain softens the soil, herons forage patiently across the damp school lawn.",
+      "zh": "夏季雨後使土壤變鬆軟，黑冠麻鷺會在潮濕的校園草坪上耐心覓食。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c10.mp3",
+      "tokens": [
+        "After summer rain ",
+        {
+          "blank": "softens"
+        },
+        " the ",
+        {
+          "blank": "soil"
+        },
+        ", herons ",
+        {
+          "blank": "forage"
+        },
+        " ",
+        {
+          "blank": "patiently"
+        },
+        " across the ",
+        {
+          "blank": "damp"
+        },
+        " school lawn."
+      ],
+      "choices": [
+        "patiently",
+        "partially",
+        "soil",
+        "forged",
+        "dump",
+        "spoil",
+        "softens",
+        "damp",
+        "forage"
+      ],
+      "phraseNote": "forage（覓食）專指野生動物搜尋食物；damp soil（潮濕土壤）是蚯蚓活躍的環境。",
+      "tip": "soil（土壤）別誤聽成 spoil（寵壞、腐壞）；damp（潮濕的）與 dump（傾倒）母音不同。"
+    },
+    {
+      "id": "c11",
+      "text": "Sensitive toes help the hunter sense faint underground vibrations before any prey appears.",
+      "zh": "敏銳的腳趾幫助這位獵手在任何獵物現身前，就先感應到地底微弱的震動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c11.mp3",
+      "tokens": [
+        {
+          "blank": "Sensitive"
+        },
+        " toes help the hunter ",
+        {
+          "blank": "sense"
+        },
+        " ",
+        {
+          "blank": "faint"
+        },
+        " underground ",
+        {
+          "blank": "vibrations"
+        },
+        " before any ",
+        {
+          "blank": "prey"
+        },
+        " appears."
+      ],
+      "choices": [
+        "paint",
+        "pray",
+        "variations",
+        "Sensible",
+        "prey",
+        "sense",
+        "faint",
+        "Sensitive",
+        "vibrations"
+      ],
+      "phraseNote": "sense vibrations（感應震動）；prey（獵物）與 pray（祈禱）為經典同音異義字。",
+      "tip": "vibrations（震動）與 variations（變化）音節相近；prey 與 pray 必須依獵手語境判斷。"
+    },
+    {
+      "id": "c12",
+      "text": "Tapping gently on wet grass can lure hidden earthworms upward toward the muddy surface.",
+      "zh": "輕拍潮濕草地能把藏匿的蚯蚓向上引誘到泥濘的地表。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c12.mp3",
+      "tokens": [
+        {
+          "blank": "Tapping"
+        },
+        " gently on wet grass can ",
+        {
+          "blank": "lure"
+        },
+        " ",
+        {
+          "blank": "hidden"
+        },
+        " earthworms upward toward the ",
+        {
+          "blank": "muddy"
+        },
+        " ",
+        {
+          "blank": "surface"
+        },
+        "."
+      ],
+      "choices": [
+        "Trapping",
+        "muddy",
+        "service",
+        "hidden",
+        "blur",
+        "lure",
+        "sudden",
+        "Tapping",
+        "surface"
+      ],
+      "phraseNote": "lure ... toward the surface（引誘至地表）說明鳥類如何利用行為讓獵物自投羅網。",
+      "tip": "surface（表面）與 service（服務）發音非常接近，務必搭配 muddy 判斷；lure 別聽成 blur。"
+    },
+    {
+      "id": "c13",
+      "text": "Following a rapid muscle contraction, the heron strikes with remarkable speed and precision.",
+      "zh": "在快速的肌肉收縮之後，黑冠麻鷺會以驚人的速度與精準度出擊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c13.mp3",
+      "tokens": [
+        "Following a ",
+        {
+          "blank": "rapid"
+        },
+        " ",
+        {
+          "blank": "muscle"
+        },
+        " ",
+        {
+          "blank": "contraction"
+        },
+        ", the heron ",
+        {
+          "blank": "strikes"
+        },
+        " with remarkable speed and ",
+        {
+          "blank": "precision"
+        },
+        "."
+      ],
+      "choices": [
+        "strikes",
+        "attraction",
+        "rabbit",
+        "muscle",
+        "decision",
+        "precision",
+        "rapid",
+        "contraction",
+        "strokes"
+      ],
+      "phraseNote": "muscle contraction（肌肉收縮）與 strike with precision（精準出擊）描述極速捕食動作。",
+      "tip": "contraction（收縮）與 attraction（吸引）尾音相同；precision（精準）別聽成 decision（決定）。"
+    },
+    {
+      "id": "c14",
+      "text": "Over recent decades, many forest herons have gradually shifted into leafy city neighborhoods.",
+      "zh": "近數十年來，許多森林裡的黑冠麻鷺已經逐漸遷移到綠意盎然的城市社區。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c14.mp3",
+      "tokens": [
+        "Over recent ",
+        {
+          "blank": "decades"
+        },
+        ", many forest herons have ",
+        {
+          "blank": "gradually"
+        },
+        " ",
+        {
+          "blank": "shifted"
+        },
+        " into ",
+        {
+          "blank": "leafy"
+        },
+        " city ",
+        {
+          "blank": "neighborhoods"
+        },
+        "."
+      ],
+      "choices": [
+        "leafy",
+        "decades",
+        "declines",
+        "shifted",
+        "gradually",
+        "neighborhoods",
+        "generally",
+        "lifted",
+        "lively"
+      ],
+      "phraseNote": "shift into（轉移至……）描述物種從山林進入都市微棲地的長期變化。",
+      "tip": "shifted（遷移）與 lifted（舉起）字首不同；gradually（逐漸地）與 generally（一般地）要分清。"
+    },
+    {
+      "id": "c15",
+      "text": "Steady food availability and fewer predators contribute to their rapid rise in urban parks.",
+      "zh": "穩定的食物供應與較少的天敵，促成了牠們在都市公園裡族群數量的迅速增加。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c15.mp3",
+      "tokens": [
+        {
+          "blank": "Steady"
+        },
+        " food ",
+        {
+          "blank": "availability"
+        },
+        " and ",
+        {
+          "blank": "fewer"
+        },
+        " predators ",
+        {
+          "blank": "contribute"
+        },
+        " to their rapid rise in ",
+        {
+          "blank": "urban"
+        },
+        " parks."
+      ],
+      "choices": [
+        "urgent",
+        "Steady",
+        "Ready",
+        "urban",
+        "availability",
+        "fewer",
+        "distribute",
+        "contribute",
+        "ability"
+      ],
+      "phraseNote": "contribute to（促成、導致）；availability（可得性、供應量）與 ability（能力）常考辨析。",
+      "tip": "availability 比 ability 多了兩個音節，聽的時候留意前段 /əˌveɪlə-/；contribute 別和 distribute 搞混。"
+    },
+    {
+      "id": "c16",
+      "text": "Unlike sparse mountain ground, watered park lawns support abundant earthworms throughout the year.",
+      "zh": "不同於貧瘠稀疏的山區地面，定期澆水的公園草坪全年都能孕育豐富的蚯蚓。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c16.mp3",
+      "tokens": [
+        {
+          "blank": "Unlike"
+        },
+        " ",
+        {
+          "blank": "sparse"
+        },
+        " mountain ground, ",
+        {
+          "blank": "watered"
+        },
+        " park lawns support ",
+        {
+          "blank": "abundant"
+        },
+        " earthworms ",
+        {
+          "blank": "throughout"
+        },
+        " the year."
+      ],
+      "choices": [
+        "wandered",
+        "sparse",
+        "abundant",
+        "watered",
+        "sparks",
+        "abandoned",
+        "Alike",
+        "Unlike",
+        "throughout"
+      ],
+      "phraseNote": "Unlike 引導對比；sparse（稀疏的）與 abundant（豐富的）正好形成強烈反義對照。",
+      "tip": "sparse（稀疏）別誤聽成 sparks（火花）；abundant（豐富）與 abandoned（被遺棄的）要靠重音區分。"
+    },
+    {
+      "id": "c17",
+      "text": "Avoiding chemical pesticides in public gardens plays a crucial role in protecting local wildlife.",
+      "zh": "在公共花園避免使用化學農藥，對保護當地野生動物扮演至關重要的角色。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c17.mp3",
+      "tokens": [
+        "Avoiding ",
+        {
+          "blank": "chemical"
+        },
+        " ",
+        {
+          "blank": "pesticides"
+        },
+        " in public gardens plays a ",
+        {
+          "blank": "crucial"
+        },
+        " role in ",
+        {
+          "blank": "protecting"
+        },
+        " local ",
+        {
+          "blank": "wildlife"
+        },
+        "."
+      ],
+      "choices": [
+        "wildlife",
+        "casual",
+        "classical",
+        "projecting",
+        "crucial",
+        "protecting",
+        "pessimists",
+        "chemical",
+        "pesticides"
+      ],
+      "phraseNote": "play a crucial role in（在……扮演關鍵角色）是學測聽讀高頻句型。",
+      "tip": "crucial（關鍵的）與 casual（隨意的）極易混淆；pesticides（農藥）重音在第一音節。"
+    },
+    {
+      "id": "c18",
+      "text": "This flourishing bird population is actually an unexpected byproduct of greener city policies.",
+      "zh": "這支繁盛的鳥類族群其實是更綠化的城市政策所帶來的意外副產品。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c18.mp3",
+      "tokens": [
+        "This ",
+        {
+          "blank": "flourishing"
+        },
+        " bird ",
+        {
+          "blank": "population"
+        },
+        " is actually an ",
+        {
+          "blank": "unexpected"
+        },
+        " ",
+        {
+          "blank": "byproduct"
+        },
+        " of greener city ",
+        {
+          "blank": "policies"
+        },
+        "."
+      ],
+      "choices": [
+        "policies",
+        "pollution",
+        "byproduct",
+        "expected",
+        "population",
+        "unexpected",
+        "flourishing",
+        "politics",
+        "furnishing"
+      ],
+      "phraseNote": "flourish（繁盛）與 byproduct（副產品、連帶結果）是高二環境議題核心詞彙。",
+      "tip": "flourishing（繁盛）別聽成 furnishing（布置家具）；policies（政策）與 politics（政治）尾音不同。"
+    },
+    {
+      "id": "c19",
+      "text": "Friendly park signs discourage visitors from disturbing nesting birds or approaching young chicks.",
+      "zh": "友善的公園告示會勸阻遊客不要打擾築巢的鳥類或靠近年幼的雛鳥。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/c19.mp3",
+      "tokens": [
+        "Friendly park signs ",
+        {
+          "blank": "discourage"
+        },
+        " ",
+        {
+          "blank": "visitors"
+        },
+        " from ",
+        {
+          "blank": "disturbing"
+        },
+        " ",
+        {
+          "blank": "nesting"
+        },
+        " birds or ",
+        {
+          "blank": "approaching"
+        },
+        " young chicks."
+      ],
+      "choices": [
+        "visitors",
+        "nesting",
+        "encourage",
+        "discourage",
+        "approaching",
+        "deserving",
+        "resting",
+        "reproaching",
+        "disturbing"
+      ],
+      "phraseNote": "discourage sb. from V-ing（勸阻某人做某事）；disturb（打擾）常見於生態保育標語。",
+      "tip": "discourage（勸阻）與 encourage（鼓勵）語意完全相反，一定要抓牢字首 dis-。"
+    },
+    {
+      "id": "c20",
+      "text": "Because night herons have taken a liking to city parks, residents must coexist respectfully.",
+      "zh": "由於黑冠麻鷺已經喜歡上都市公園，市民必須以尊重的態度與牠們共存。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/c20.mp3",
+      "tokens": [
+        "Because night herons have ",
+        {
+          "blank": "taken"
+        },
+        " a ",
+        {
+          "blank": "liking"
+        },
+        " to city parks, ",
+        {
+          "blank": "residents"
+        },
+        " must ",
+        {
+          "blank": "coexist"
+        },
+        " ",
+        {
+          "blank": "respectfully"
+        },
+        "."
+      ],
+      "choices": [
+        "presidents",
+        "liking",
+        "consist",
+        "respectfully",
+        "respectively",
+        "coexist",
+        "residents",
+        "likeness",
+        "taken"
+      ],
+      "phraseNote": "take a liking to（喜歡上……）；coexist（共存）展現人與都市野生動物的關係。",
+      "tip": "respectfully（恭敬有禮地）與 respectively（分別地）是高二必考易混淆副詞。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "misleading / clumsy",
+      "sentence": "People jokingly call the Malayan night heron a clumsy bird, yet standing completely motionless is actually a refined survival strategy.",
+      "sentenceZh": "人們常開玩笑地把黑冠麻鷺稱為笨鳥，但完全靜止不動其實是一種精巧的生存策略。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m01.mp3",
+      "prompt": "說話者想透過這句話澄清什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "黑冠麻鷺因體型圓胖而行動遲緩，經常難以避開路人"
+        },
+        {
+          "key": "B",
+          "text": "民眾為都市野鳥取有趣綽號能有效提升生態保育意識"
+        },
+        {
+          "key": "C",
+          "text": "黑冠麻鷺靜立不動看似呆笨，實則是高明的求生偽裝"
+        },
+        {
+          "key": "D",
+          "text": "黑冠麻鷺只有在夜間狩獵時才會展現出敏捷的反應力"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "句中用 yet 轉折，對比大眾玩笑式的「笨鳥」稱呼與其實際上的「精巧生存策略（refined survival strategy）」。",
+      "phraseNote": "yet（然而）引導真正的作者立場；refined（精巧的、高明的）。",
+      "tip": "聽到 jokingly call... yet... 時，答案必定落在後半句「推翻刻板印象」的內容。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "freeze in place",
+      "sentence": "Rather than flying away in panic when joggers run past, the heron simply freezes in place and lets its mottled feathers do the hiding.",
+      "sentenceZh": "慢跑者經過時，黑冠麻鷺並不會驚慌飛走，而是乾脆原地僵住，靠著斑駁的羽毛來隱匿行蹤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m02.mp3",
+      "prompt": "這隻黑冠麻鷺面對跑者經過時採取了哪種應對方式？",
+      "options": [
+        {
+          "key": "A",
+          "text": "保持原地靜止，仰賴羽毛花紋與環境融為一體"
+        },
+        {
+          "key": "B",
+          "text": "立刻展翅飛到附近高大的樹冠上避開人群干擾"
+        },
+        {
+          "key": "C",
+          "text": "刻意拍動翅膀發出聲響，試圖把跑者從草坪趕走"
+        },
+        {
+          "key": "D",
+          "text": "迅速鑽進灌木叢深處，直到整個公園恢復安靜"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Rather than flying away 明確排除「飛走」，後半句說明牠是靠 freezes in place 與 mottled feathers 隱藏自己。",
+      "phraseNote": "rather than（而不是）；freeze in place（原地僵住）。",
+      "tip": "注意句首的 Rather than，後方接的動作是「沒有發生」的干擾選項來源。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "sway / blend into",
+      "sentence": "You might think the bird is dizzy when it sways slowly from side to side, but it is mimicking reeds bending in the wind.",
+      "sentenceZh": "看到這隻鳥緩緩左右搖擺時，你可能會以為牠頭暈了，但牠其實是在模仿隨風彎折的蘆葦。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m03.mp3",
+      "prompt": "說話者為何提到黑冠麻鷺左右搖擺的動作？",
+      "options": [
+        {
+          "key": "A",
+          "text": "說明這種鳥類在長時間曝曬後容易出現身體不適"
+        },
+        {
+          "key": "B",
+          "text": "強調公園強風經常吹得草坪上的水鳥站立不穩"
+        },
+        {
+          "key": "C",
+          "text": "指出牠透過搖晃身體來威嚇靠近的流浪狗與貓咪"
+        },
+        {
+          "key": "D",
+          "text": "解釋這個看似古怪的舉動其實是融入植物背景的擬態"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "You might think... but... 是典型的「先破除誤解、再給真相」句型，mimicking reeds（模仿蘆葦）點出擬態目的。",
+      "phraseNote": "mimic（模仿）；from side to side（左右搖擺）。",
+      "tip": "聽到 You might think... 就要準備抓 but 後面的真正解釋。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "seemingly / precision",
+      "sentence": "Don't let that seemingly sleepy stare fool you—the moment an earthworm twitches underground, the heron can strike with astonishing precision.",
+      "sentenceZh": "別被那雙看似昏昏欲睡的眼神騙了——只要地底下的蚯蚓微微抽動，黑冠麻鷺就能以驚人的精準度出擊。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m04.mp3",
+      "prompt": "說話者這番話最想強調黑冠麻鷺的哪項特質？",
+      "options": [
+        {
+          "key": "A",
+          "text": "牠們白天通常精神不濟，必須等到入夜才會開始覓食"
+        },
+        {
+          "key": "B",
+          "text": "牠們外表看似放鬆慵懶，實則隨時保持高度警覺與準度"
+        },
+        {
+          "key": "C",
+          "text": "牠們只能靠視覺鎖定地面上的獵物，對地下動靜反應較慢"
+        },
+        {
+          "key": "D",
+          "text": "牠們在獵食前需要長時間的助跑才能順利抓住滑溜的蚯蚓"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Don't let ... fool you（別被……騙了）直接反轉「看似愛睏」的印象，強調其瞬間鎖定並精準出擊的狩獵本領。",
+      "phraseNote": "seemingly（表面上）；strike with precision（精準出擊）。",
+      "tip": "口語中的 Don't let X fool you 必定引導出與 X 截然相反的真實特質。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "lure / vibration",
+      "sentence": "Far from waiting purely by luck, the night heron sometimes taps the damp ground lightly to mimic raindrops and lure earthworms upward.",
+      "sentenceZh": "黑冠麻鷺絕非單靠運氣傻等，牠有時會輕拍潮濕的地面來模擬雨滴聲，把蚯蚓引誘到地表。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m05.mp3",
+      "prompt": "說話者對黑冠麻鷺的覓食行為抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為牠們懂得主動運用技巧誘導獵物，而非消極碰運氣"
+        },
+        {
+          "key": "B",
+          "text": "認為牠們只有在下大雨的日子才能在草坪上找到食物"
+        },
+        {
+          "key": "C",
+          "text": "認為牠們拍打地面的動作其實是在標記自己的領地範圍"
+        },
+        {
+          "key": "D",
+          "text": "認為牠們的覓食成功率很大程度取決於運氣而非經驗"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Far from waiting purely by luck（絕非單純靠運氣等待）強烈肯定黑冠麻鷺的智慧與主動誘捕策略。",
+      "phraseNote": "far from（遠非、絕非）；lure ... upward（將……引誘向上）。",
+      "tip": "聽到句首的 Far from... 要立刻意識到這是強烈否定句，等同於 Not at all。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "habitat / shift",
+      "sentence": "Two decades ago, spotting a Malayan night heron required trekking into remote mountain forests; today, you can see one right outside a subway exit.",
+      "sentenceZh": "二十年前，想看到一隻黑冠麻鷺還得跋涉進入偏遠山林；如今，你在捷運出口外就能遇見一隻。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m06.mp3",
+      "prompt": "說話者想藉這個今昔對比凸顯什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "現代都市捷運系統已經延伸到過去偏遠的山區森林中"
+        },
+        {
+          "key": "B",
+          "text": "黑冠麻鷺因為山林步道開發過多而瀕臨族群滅絕危機"
+        },
+        {
+          "key": "C",
+          "text": "近年來越來越多市民喜歡利用週末到偏遠山區賞鳥踏青"
+        },
+        {
+          "key": "D",
+          "text": "黑冠麻鷺的棲地分布已從深山大幅擴展至日常都市空間"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "透過「二十年前要進深山」與「今日在捷運出口外就能見到」的鮮明對比，凸顯黑冠麻鷺成功進駐都市微棲地。",
+      "phraseNote": "trek into（長途跋涉進入）；remote（偏遠的）。",
+      "tip": "聽到時間對比詞 Two decades ago ... today ... 時，主旨一定是某種「顯著的轉變」。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "availability / sparse",
+      "sentence": "Forest floors may look wild and untouched, yet manicured city lawns watered every morning often hold far more earthworms than sparse woodland soil.",
+      "sentenceZh": "森林地表看似原始未受破壞，但每天早晨澆水養護的城市草坪，所蘊含的蚯蚓數量往往遠高於貧瘠的林地土壤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m07.mp3",
+      "prompt": "根據說話者的說法，為什麼都市草坪會吸引黑冠麻鷺？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為森林裡的大型掠食者數量過多，迫使鳥類逃離原棲地"
+        },
+        {
+          "key": "B",
+          "text": "因為規律澆水維護的城市草地反而提供了更豐富的食物來源"
+        },
+        {
+          "key": "C",
+          "text": "因為人類遊客經常在城市公園草坪上主動餵食野生鳥類"
+        },
+        {
+          "key": "D",
+          "text": "因為原始森林的土壤過於潮濕，不利於黑冠麻鷺築巢育雛"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "yet 之後點出核心原因：每日澆水的城市草坪（watered every morning）比稀疏林土含有更多蚯蚓（far more earthworms）。",
+      "phraseNote": "manicured lawns（精心修剪養護的草坪）；sparse（稀疏貧瘠的）。",
+      "tip": "注意比較級 far more ... than ...，這正是解釋鳥類選擇都市公園的關鍵理由。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "pesticide / byproduct",
+      "sentence": "City planners didn't ban harsh lawn pesticides specifically to invite night herons, yet a thriving bird population turned out to be a wonderful byproduct.",
+      "sentenceZh": "城市規劃者當初禁止在草坪使用劇烈農藥並非專程為了吸引黑冠麻鷺，但繁盛的鳥類族群卻成了令人欣喜的連帶結果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m08.mp3",
+      "prompt": "關於黑冠麻鷺在都市繁衍與禁藥政策的關係，說話者的觀點為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "市府最初制定禁藥法規的主要目標就是復育黑冠麻鷺"
+        },
+        {
+          "key": "B",
+          "text": "停止使用草坪農藥雖然保護了野鳥，卻導致公園害蟲失控"
+        },
+        {
+          "key": "C",
+          "text": "野鳥族群興旺雖非政策原先預期目的，卻是極佳的意外收穫"
+        },
+        {
+          "key": "D",
+          "text": "即使繼續噴灑化學農藥，黑冠麻鷺依然能在城市中順利繁衍"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "didn't ban ... specifically to invite ... yet ... wonderful byproduct 清楚表達「無心插柳卻帶來美好連帶成果」。",
+      "phraseNote": "byproduct（副產品、連帶結果）；turn out to be（結果竟然是）。",
+      "tip": "聽到 didn't ... specifically to ... yet ... 就能判斷這是「非刻意為之的正面副作用」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "discourage from / disturb",
+      "sentence": "Just because a heron doesn't fly off when you walk closer doesn't mean it enjoys having a smartphone shoved inches from its face.",
+      "sentenceZh": "一隻黑冠麻鷺在你走近時沒有飛走，並不代表牠喜歡有人把智慧型手機湊到離牠臉只有幾吋的地方。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m09.mp3",
+      "prompt": "說話者最可能想藉這句話傳達什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鳥類不逃跑並非不怕人，拍照時仍應保持距離避免打擾"
+        },
+        {
+          "key": "B",
+          "text": "黑冠麻鷺已完全習慣人類靠近，近距離自拍並不會造成影響"
+        },
+        {
+          "key": "C",
+          "text": "在公園拍攝野生動物時應關閉閃光燈，才能拍出清晰的畫面"
+        },
+        {
+          "key": "D",
+          "text": "如果黑冠麻鷺沒有立刻飛走，就代表牠可能受傷需要救援"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Just because A doesn't mean B（不能因為 A 就以為 B）是標準的勸誡與糾正句型，呼籲民眾勿因鳥不逃就貼近干擾。",
+      "phraseNote": "Just because ... doesn't mean ...（不代表……）；shove（硬塞、湊近）。",
+      "tip": "聽到 Just because ... doesn't mean ... 時，說話者通常帶著勸戒或批判不當行為的語氣。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "all but / disappear from view",
+      "sentence": "Even experienced birdwatchers sometimes walk right past a nesting heron, because its dark plumage makes it all but disappear from view among shadowed branches.",
+      "sentenceZh": "就連經驗老到的賞鳥人有時也會直接從築巢的黑冠麻鷺身旁走過，因為牠深色的羽毛讓牠在樹枝陰影間幾乎完全隱形。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m10.mp3",
+      "prompt": "說話者提到「經驗老到的賞鳥人」是為了強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "黑冠麻鷺非常害怕賞鳥人，一見到人類就會立刻飛離鳥巢"
+        },
+        {
+          "key": "B",
+          "text": "都市公園裡的樹蔭過於昏暗，導致賞鳥活動變得十分危險"
+        },
+        {
+          "key": "C",
+          "text": "黑冠麻鷺的保護色極為出色，連內行人都很容易看漏眼"
+        },
+        {
+          "key": "D",
+          "text": "只有配備高倍數望遠鏡的專家才能在公園裡辨識出黑冠麻鷺"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even experienced birdwatchers（就連資深賞鳥人）用讓步遞進手法，極力凸顯黑冠麻鷺融入陰影的偽裝威力。",
+      "phraseNote": "all but（幾乎）；plumage（鳥類全身羽毛）。",
+      "tip": "聽到 Even + 專家/資深者，通常是用來襯托某件事的難度或某項能力的極致程度。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "predator / flourish",
+      "sentence": "With far fewer large raptors patrolling downtown skies, city parks offer night herons a remarkably safe nursery where chicks can flourish.",
+      "sentenceZh": "由於在市中心上空巡邏的大型猛禽少得多，都市公園為黑冠麻鷺提供了一個極為安全的育幼場所，讓雛鳥得以茁壯成長。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m11.mp3",
+      "prompt": "說話者認為都市公園對黑冠麻鷺育雛有什麼優勢？",
+      "options": [
+        {
+          "key": "A",
+          "text": "都市高樓林立能幫雛鳥擋住所有夏季颱風與強降雨"
+        },
+        {
+          "key": "B",
+          "text": "市區缺少大型天敵威脅，讓幼鳥擁有更高的存活與成長機會"
+        },
+        {
+          "key": "C",
+          "text": "公園管理員會定期幫育雛期的鳥巢補充食物與乾淨水源"
+        },
+        {
+          "key": "D",
+          "text": "都市夜間明亮的街燈能幫助幼鳥更早學會獨立在夜間飛行"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "far fewer large raptors（大型猛禽少得多）對應「天敵較少」，safe nursery where chicks can flourish 對應「適合幼鳥安全成長」。",
+      "phraseNote": "raptor（猛禽）；nursery（育幼處）；flourish（茁壯、繁盛）。",
+      "tip": "注意句首 With + 名詞片語表原因，直接連結後半句的結果。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "contraction / jerk",
+      "sentence": "Students watching in slow motion are always stunned by how a single neck contraction launches the bird's head forward like a coiled spring.",
+      "sentenceZh": "透過慢動作影片觀看的學生總是驚嘆不已，短短一次頸部肌肉收縮竟能讓這隻鳥的頭部像緊繃彈簧般向前彈射。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m12.mp3",
+      "prompt": "學生看慢動作影片時對什麼感到最驚訝？",
+      "options": [
+        {
+          "key": "A",
+          "text": "黑冠麻鷺為了消化大型獵物必須不斷反覆吞嚥"
+        },
+        {
+          "key": "B",
+          "text": "黑冠麻鷺在起飛前需要大幅度擺動雙翼才能離地"
+        },
+        {
+          "key": "C",
+          "text": "黑冠麻鷺僵立數小時後頸部肌肉竟然不會感到痠痛"
+        },
+        {
+          "key": "D",
+          "text": "黑冠麻鷺頸部瞬間發力向前突刺獵物的爆發速度"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "a single neck contraction launches the bird's head forward like a coiled spring 生動描繪出出擊瞬間的爆發力。",
+      "phraseNote": "stunned by（對……感到震驚）；coiled spring（捲緊的彈簧）。",
+      "tip": "比喻句 like a coiled spring（像緊繃的彈簧）直接點出動作「蓄勢待發、瞬間彈射」的特性。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "crucial / micro-habitat",
+      "sentence": "Even a pocket-sized neighborhood park with a few native trees can play a crucial role as a stepping stone for urban wildlife.",
+      "sentenceZh": "即使是一座只種了幾棵原生樹木的袖珍型社區公園，也能作為都市野生動物的跳板而扮演關鍵角色。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m13.mp3",
+      "prompt": "說話者對小型社區公園的生態價值抱持什麼立場？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為面積太小的公園無法提供足夠空間，生態效益微乎其微"
+        },
+        {
+          "key": "B",
+          "text": "認為社區公園應該全面改種外來觀賞花卉以吸引更多遊客"
+        },
+        {
+          "key": "C",
+          "text": "認為再小的綠地只要有原生樹木，對都市生態連結都至關重要"
+        },
+        {
+          "key": "D",
+          "text": "認為野生動物應該被集中安置在郊區大型保留區，不該進入市區"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even a pocket-sized neighborhood park ... play a crucial role 明確肯定小型綠地不可忽視的生態跳板價值。",
+      "phraseNote": "pocket-sized（袖珍型的）；stepping stone（踏腳石、中繼站）。",
+      "tip": "聽到 Even a small/pocket-sized ... can play a crucial role，語氣通常是正向肯定「小處也能立大功」。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "approach / keep one's distance",
+      "sentence": "If a night heron suddenly flattens its body and raises its dark crest feathers, that's your cue to step back and give it plenty of space.",
+      "sentenceZh": "如果一隻黑冠麻鷺突然壓低身體並豎起深色冠羽，那就是提醒你該往後退並給牠充足空間的訊號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m14.mp3",
+      "prompt": "黑冠麻鷺壓低身體並豎起冠羽代表什麼意思？",
+      "options": [
+        {
+          "key": "A",
+          "text": "牠正感到不安或戒備，旁觀者應該立刻後退保持距離"
+        },
+        {
+          "key": "B",
+          "text": "牠準備開始向路人乞討食物，代表牠對人類非常信任"
+        },
+        {
+          "key": "C",
+          "text": "牠剛成功吞下獵物，正用這個姿勢表達滿足與放鬆"
+        },
+        {
+          "key": "D",
+          "text": "牠準備進行求偶舞蹈，邀請附近的同類前來草坪會合"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "that's your cue to step back（那就是你該後退的提示）清楚說明這動作是警告與防衛訊號，不可再靠近。",
+      "phraseNote": "cue（提示、訊號）；crest feathers（冠羽）。",
+      "tip": "口語中的 that's your cue to... 意思是「那就在提醒你該做某件事了」。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "confusion / posture",
+      "sentence": "No wonder foreign visitors stare in confusion when they see a bird posing like a statue right next to a busy basketball court.",
+      "sentenceZh": "難怪外國遊客看到一隻鳥在熱鬧的籃球場旁像雕像般擺姿勢時，會困惑地盯著看。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m15.mp3",
+      "prompt": "說話者使用 No wonder 表達什麼樣的語氣？",
+      "options": [
+        {
+          "key": "A",
+          "text": "抱怨外國遊客的目光經常嚇跑正在校園裡覓食的野鳥"
+        },
+        {
+          "key": "B",
+          "text": "懷疑這隻黑冠麻鷺其實是因為受傷才無法飛離籃球場"
+        },
+        {
+          "key": "C",
+          "text": "認為籃球場的噪音已經嚴重影響了公園裡所有鳥類的作息"
+        },
+        {
+          "key": "D",
+          "text": "覺得外國遊客對這幅奇特畫面感到納悶是非常合情合理的"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "No wonder（難怪）表示說話者完全能理解對方的困惑反應，並帶著輕鬆幽默的口吻描寫這幅台灣常見奇景。",
+      "phraseNote": "no wonder（難怪）；stare in confusion（困惑地凝視）。",
+      "tip": "聽到句首的 No wonder，代表說話者認為後方的反應「合情合理、一點也不意外」。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "take a liking to / adapt to",
+      "sentence": "Few biologists would have predicted thirty years ago that such a secretive forest bird would take a liking to bustling university campuses.",
+      "sentenceZh": "三十年前幾乎沒有生物學家能預料到，這樣一種行蹤隱密的森林鳥類竟會喜歡上熱鬧的大學校園。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m16.mp3",
+      "prompt": "這句話透露出生物學家對黑冠麻鷺的現況有何感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得一切完全符合三十年前生態模型的精準預測"
+        },
+        {
+          "key": "B",
+          "text": "對這種原本害羞的鳥類能如此適應熱鬧校園感到相當意外"
+        },
+        {
+          "key": "C",
+          "text": "認為大學校園的人潮最終會把黑冠麻鷺徹底趕回深山裡"
+        },
+        {
+          "key": "D",
+          "text": "批評現代都市規劃讓太多森林鳥類失去了原本的飛行能力"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Few biologists would have predicted（幾乎沒有生物學家預料得到）強烈表達對黑冠麻鷺都市化適應力的驚訝。",
+      "phraseNote": "secretive（隱密的、害羞的）；take a liking to（喜歡上）；bustling（熱鬧喧囂的）。",
+      "tip": "注意句首的 Few 帶有否定意味（幾乎沒有），千萬不要誤解成 a few（有一些）。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "forage / on the lookout for",
+      "sentence": "Early morning is easily the best window to observe herons foraging, before crowds fill the paths and drive earthworms deeper underground.",
+      "sentenceZh": "清晨無疑是觀察黑冠麻鷺覓食的最佳時段，趁著人潮還沒擠滿步道、腳步震動還沒把蚯蚓嚇回地底深處之前。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m17.mp3",
+      "prompt": "為什麼說話者推薦在清晨觀察黑冠麻鷺覓食？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為黑冠麻鷺只有在太陽剛升起時才看得清楚草坪顏色"
+        },
+        {
+          "key": "B",
+          "text": "因為公園管理處規定中午過後禁止民眾在草坪旁停留賞鳥"
+        },
+        {
+          "key": "C",
+          "text": "因為當時干擾少且蚯蚓較靠近地表，鳥類覓食活動最頻繁"
+        },
+        {
+          "key": "D",
+          "text": "因為清晨的公園溫度最低，鳥類必須不斷走動來保持體溫"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "before crowds fill the paths and drive earthworms deeper underground 點出清晨人少、蚯蚓尚未躲回地底的絕佳觀察條件。",
+      "phraseNote": "best window（最佳時段）；drive ... deeper underground（迫使……鑽到更深的地底）。",
+      "tip": "在時間語境中，window 指的不是窗戶，而是「機會之窗、合適時段」。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "coexist with / disturb",
+      "sentence": "Learning to coexist with urban wildlife doesn't require building glass walls around every park; it simply starts with respecting their quiet space.",
+      "sentenceZh": "學會與都市野生動物共存不需要在每座公園周圍蓋起玻璃牆；它其實只需從尊重牠們的安靜空間開始。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m18.mp3",
+      "prompt": "說話者認為市民要與都市野鳥和平共處，最實際的做法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "由政府編列預算在所有公園四周加裝隔音與防護玻璃牆"
+        },
+        {
+          "key": "B",
+          "text": "從日常做起，不刻意干擾並給予野生動物足夠的安靜空間"
+        },
+        {
+          "key": "C",
+          "text": "禁止市民在鳥類繁殖季節進入任何種有大樹的社區公園"
+        },
+        {
+          "key": "D",
+          "text": "在校園與公園廣設餵食站，讓野鳥與人類建立親密互動"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "doesn't require A; it simply starts with B 明確指出重點在於日常尊重空間，而非大費周章的硬體隔離。",
+      "phraseNote": "coexist with（與……共存）；simply starts with（單純從……開始）。",
+      "tip": "留意分號前後的否定與肯定對照（doesn't require...; it simply starts with...），答案就在肯定句裡。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "detection / concealment",
+      "sentence": "When a fledgling leaves the nest for the first time, surviving its opening week depends heavily on staying quiet and trusting its natural concealment.",
+      "sentenceZh": "當一隻幼鳥初次離巢時，能否熬過頭一個星期，很大程度取決於保持安靜並仰賴天生的隱蔽能力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/m19.mp3",
+      "prompt": "根據說話者，剛離巢的幼鳥第一週要存活的關鍵是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "安靜不動並妥善運用保護色來躲避潛在的危險"
+        },
+        {
+          "key": "B",
+          "text": "盡快學會長距離高空飛行以便跟隨成鳥外出覓食"
+        },
+        {
+          "key": "C",
+          "text": "主動靠近人類步道以獲得民眾提供的食物與保護"
+        },
+        {
+          "key": "D",
+          "text": "發出響亮叫聲來驅趕附近可能威脅到牠們的流浪動物"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "depends heavily on staying quiet and trusting its natural concealment 直接點出「保持安靜」與「天然保護色隱蔽」兩大關鍵。",
+      "phraseNote": "fledgling（剛學會飛的幼鳥）；depend heavily on（高度仰賴）。",
+      "tip": "聽到 depends heavily on 就要專注聽後面接的兩個動名詞片語。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "contribute to / vegetation",
+      "sentence": "Replacing bare concrete corners with layered bushes and damp lawns doesn't just cool down our streets—it also invites native birds back home.",
+      "sentenceZh": "把光禿禿的水泥角落改造成多層次灌木叢與濕潤草坪，不只能替街道降溫，還能邀請原生鳥類重返家園。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/m20.mp3",
+      "prompt": "說話者對將城市水泥地改建為綠地的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "擔心灌木叢過於茂密會增加社區清理落葉的維護成本"
+        },
+        {
+          "key": "B",
+          "text": "認為綠化工程雖然能降低氣溫，但對鳥類棲地幫助有限"
+        },
+        {
+          "key": "C",
+          "text": "質疑原生鳥類是否願意回到車水馬龍的城市街道旁築巢"
+        },
+        {
+          "key": "D",
+          "text": "高度肯定這項做法能同時兼顧都市降溫與生態復育雙重效益"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "doesn't just A — it also B（不只帶來 A，更同時達成 B）表達強烈的正面肯定，強調降溫與生態雙贏。",
+      "phraseNote": "bare concrete（光禿禿的水泥地）；layered bushes（多層次灌木）。",
+      "tip": "聽到 doesn't just ... also ... 的遞進結構，通常代表說話者正在強調「一舉兩得」的好處。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you spot that plump brown bird standing motionless near the school courtyard?",
+      "stemZh": "你有發現校園中庭附近站著一動也不動的那隻圓胖棕色大鳥嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I haven't played any outdoor sports since last Friday.",
+          "zh": "沒有，我從上週五起就沒做任何戶外運動了。",
+          "audio": "sail-listening/audio/G2-L04/r01_a.mp3",
+          "trap": "音近陷阱：把 spot（發現）誤聽成 sport（運動）！"
+        },
+        {
+          "key": "B",
+          "text": "Yeah, that's a Malayan night heron—it's been hunting worms there all week.",
+          "zh": "有啊，那是黑冠麻鷺——牠這整週都在那裡抓蚯蚓。",
+          "audio": "sail-listening/audio/G2-L04/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, I forgot to bring my brown notebook to biology class.",
+          "zh": "其實我忘了把棕色筆記本帶到生物課。",
+          "audio": "sail-listening/audio/G2-L04/r01_c.mp3",
+          "trap": "同字陷阱：只抓到 brown 就扯開話題到筆記本。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the courtyard doors usually stay unlocked until six.",
+          "zh": "當然，中庭的門通常會開到六點才上鎖。",
+          "audio": "sail-listening/audio/G2-L04/r01_d.mp3",
+          "trap": "答非所問：對方問的是有沒有看到那隻鳥，不是問門鎖時間。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "spot that plump brown bird ↔ Yeah, that's a Malayan night heron—hunting worms there all week",
+      "explanation": "問句詢問是否看到中庭那隻圓胖棕色鳥，(B) 立刻認出是黑冠麻鷺並補充牠整週都在抓蚯蚓，銜接最自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why is that heron stretching its neck straight upward without moving an inch?",
+      "stemZh": "那隻黑冠麻鷺為什麼把脖子筆直往上伸，連一吋都不動？",
+      "stemAudio": "sail-listening/audio/G2-L04/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It's probably warming up before its morning stretch routine.",
+          "zh": "牠大概是在做晨間伸展操前的暖身吧。",
+          "audio": "sail-listening/audio/G2-L04/r02_a.mp3",
+          "trap": "字面陷阱：把鳥類擬態動作誤當成人的拉筋伸展操。"
+        },
+        {
+          "key": "B",
+          "text": "No, we usually walk straight down the park trail after school.",
+          "zh": "沒有，我們放學後通常會沿著公園步道直走。",
+          "audio": "sail-listening/audio/G2-L04/r02_b.mp3",
+          "trap": "同字陷阱：抓到 straight 就離題講散步路線。"
+        },
+        {
+          "key": "C",
+          "text": "Because the library elevator has been out of service since noon.",
+          "zh": "因為圖書館電梯從中午就故障了。",
+          "audio": "sail-listening/audio/G2-L04/r02_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "It's trying to blend into the trees like a branch so we won't notice it.",
+          "zh": "牠正試著像樹枝一樣融入樹木中，好讓我們沒注意到牠。",
+          "audio": "sail-listening/audio/G2-L04/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "stretching neck upward without moving ↔ blend into the trees like a branch",
+      "explanation": "問句詢問黑冠麻鷺伸長脖子不動的原因，(D) 精準點出這是模仿樹枝融入背景的偽裝行為。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Should I walk a bit closer so I can get a clearer shot of the chicks?",
+      "stemZh": "我可以走近一點，好把那些幼鳥拍得更清楚嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Better not—getting too close might disturb them, so just zoom in from here.",
+          "zh": "最好不要——靠太近可能會打擾到牠們，在這裡拉近鏡頭拍就好。",
+          "audio": "sail-listening/audio/G2-L04/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I already got my annual flu shot at the clinic yesterday.",
+          "zh": "對啊，我昨天已經在診所打完年度流感疫苗了。",
+          "audio": "sail-listening/audio/G2-L04/r03_b.mp3",
+          "trap": "一詞多義陷阱：把 shot（拍照鏡頭）誤解成打針（flu shot）！"
+        },
+        {
+          "key": "C",
+          "text": "No thanks, I already checked the weather report for this weekend.",
+          "zh": "不用了謝謝，我已經看過這週末的氣象預報了。",
+          "audio": "sail-listening/audio/G2-L04/r03_c.mp3",
+          "trap": "音近陷阱：把 chicks（幼鳥）或 closer 聯想到無關的 check。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the camera store closed twenty minutes ago.",
+          "zh": "其實相機店二十分鐘前就關門了。",
+          "audio": "sail-listening/audio/G2-L04/r03_d.mp3",
+          "trap": "答非所問：沒回應是否該走近拍照。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "walk closer for a clearer shot ↔ Better not—might disturb them, zoom in from here",
+      "explanation": "對方詢問是否能走近拍幼鳥，(A) 禮貌勸阻並建議原地拉近焦距以免打擾，完全符合情境。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "How could such a seemingly sleepy bird catch a slippery earthworm so quickly?",
+      "stemZh": "一隻表面上這麼愛睏的鳥怎麼能這麼快抓到滑溜的蚯蚓？",
+      "stemAudio": "sail-listening/audio/G2-L04/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I usually feel sleepy after staying up late to study chemistry.",
+          "zh": "我熬夜念化學後通常也會覺得很想睡。",
+          "audio": "sail-listening/audio/G2-L04/r04_a.mp3",
+          "trap": "同字陷阱：只抓到 sleepy 就講自己的睡眠狀況。"
+        },
+        {
+          "key": "B",
+          "text": "No, the school bus rarely arrives early on rainy Mondays.",
+          "zh": "不，下雨的星期一校車很少提早到。",
+          "audio": "sail-listening/audio/G2-L04/r04_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "It stays alert the whole time and uses a sudden neck contraction to strike.",
+          "zh": "牠其實全程保持警覺，並利用突然的頸部收縮瞬間出擊。",
+          "audio": "sail-listening/audio/G2-L04/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I forgot to slip my lab worksheet into my folder.",
+          "zh": "其實我忘了把實驗學習單放進資料夾。",
+          "audio": "sail-listening/audio/G2-L04/r04_d.mp3",
+          "trap": "音近陷阱：把 slippery（滑溜的）誤聽成 slip into。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "seemingly sleepy yet catch quickly ↔ stays alert and uses sudden neck contraction to strike",
+      "explanation": "問句驚訝於看似愛睏的鳥為何捕食迅速，(C) 解釋牠其實全程警覺並靠頸部肌肉瞬間收縮出擊，最切題。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Is that bird swaying because it's injured, or is that normal behavior?",
+      "stemZh": "那隻鳥在左右搖擺是因為受傷了嗎，還是那是正常行為？",
+      "stemAudio": "sail-listening/audio/G2-L04/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, we can stay at the park pavilion until the rain stops.",
+          "zh": "當然，我們可以待在公園涼亭直到雨停。",
+          "audio": "sail-listening/audio/G2-L04/r05_a.mp3",
+          "trap": "音近陷阱：把 swaying（搖擺）聽成 staying（停留）！"
+        },
+        {
+          "key": "B",
+          "text": "Totally normal—it sways gently to imitate grass moving in the breeze.",
+          "zh": "完全正常——牠輕輕搖擺是為了模仿隨微風晃動的草叢。",
+          "audio": "sail-listening/audio/G2-L04/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the school nurse said my ankle will heal by next week.",
+          "zh": "沒有，校護說我的腳踝下週就會痊癒了。",
+          "audio": "sail-listening/audio/G2-L04/r05_c.mp3",
+          "trap": "同字陷阱：聽到 injured 就離題講自己腳踝受傷。"
+        },
+        {
+          "key": "D",
+          "text": "I think the biology exam covers chapters four through six.",
+          "zh": "我覺得生物考試範圍是第四到第六章。",
+          "audio": "sail-listening/audio/G2-L04/r05_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "injured or normal behavior ↔ Totally normal—imitate grass moving in the breeze",
+      "explanation": "題幹是選擇問句「受傷還是正常行為」，(B) 明確回答完全正常並解釋模仿微風搖曳草叢的原因。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why do people call the night heron a misleading nickname like 'clumsy bird'?",
+      "stemZh": "為什麼大家會幫黑冠麻鷺取個像「大笨鳥」這種具誤導性的綽號？",
+      "stemAudio": "sail-listening/audio/G2-L04/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mostly because it freezes in place instead of fleeing, which makes it look slow.",
+          "zh": "主要是因為牠會原地僵住而不是逃跑，讓牠看起來笨笨的。",
+          "audio": "sail-listening/audio/G2-L04/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because our club president has been leading the birdwatching group since fall.",
+          "zh": "因為我們社長從秋天起就一直在帶領賞鳥社團。",
+          "audio": "sail-listening/audio/G2-L04/r06_b.mp3",
+          "trap": "音近陷阱：把 misleading（誤導的）拆解誤聽成 leading（帶領）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I already wrote my nickname on the top corner of the sign-in sheet.",
+          "zh": "對，我已經在簽到表右上角寫上我的綽號了。",
+          "audio": "sail-listening/audio/G2-L04/r06_c.mp3",
+          "trap": "答非所問：題幹是 Why 疑問句，卻用 Yes 回答簽到表。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the park map is posted right beside the main entrance.",
+          "zh": "其實公園地圖就張貼在主入口旁邊。",
+          "audio": "sail-listening/audio/G2-L04/r06_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why misleading nickname 'clumsy bird' ↔ freezes instead of fleeing, makes it look slow",
+      "explanation": "問句詢問「大笨鳥」綽號的由來，(A) 解釋因為牠遇到人只僵住不逃而讓人誤以為反應遲鈍，邏輯完美。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Have Malayan night herons always flourished in Taipei's city parks?",
+      "stemZh": "黑冠麻鷺一直都在台北的都市公園裡這麼繁盛嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the flower shop near the station sells fresh roses every morning.",
+          "zh": "對，車站旁的花店每天早上都有賣新鮮玫瑰。",
+          "audio": "sail-listening/audio/G2-L04/r07_a.mp3",
+          "trap": "音近陷阱：把 flourished（繁盛）誤聽成 flower（花朵）！"
+        },
+        {
+          "key": "B",
+          "text": "No, we usually park our bicycles behind the gymnasium.",
+          "zh": "不，我們通常把腳踏車停在體育館後面。",
+          "audio": "sail-listening/audio/G2-L04/r07_b.mp3",
+          "trap": "一詞多義陷阱：把 city parks（都市公園）聽成停車（park）！"
+        },
+        {
+          "key": "C",
+          "text": "I think the science museum opens at nine on Saturdays.",
+          "zh": "我想科學博物館星期六是九點開門。",
+          "audio": "sail-listening/audio/G2-L04/r07_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all—they used to be rare forest birds before shifting into cities.",
+          "zh": "完全不是——在遷移到都市以前，牠們曾經是稀有的森林鳥類。",
+          "audio": "sail-listening/audio/G2-L04/r07_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "always flourished in city parks ↔ Not at all—used to be rare forest birds before shifting",
+      "explanation": "問句詢問黑冠麻鷺是否「一直都在」都市公園繁盛，(D) 否定並補充牠們過去曾是稀有森林鳥的歷史轉變。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "What contributed to the sudden rise of night herons on campus lawns?",
+      "stemZh": "是什麼促成了校園草坪上黑冠麻鷺數量的突然增加？",
+      "stemAudio": "sail-listening/audio/G2-L04/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The student council distributed free pamphlets at the campus gate.",
+          "zh": "學生會在校門口發放了免費小冊子。",
+          "audio": "sail-listening/audio/G2-L04/r08_a.mp3",
+          "trap": "音近陷阱：把 contributed（促成）聽成 distributed（發放）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the sun usually rises much earlier in July than in January.",
+          "zh": "不，七月的日出通常比一月早得多。",
+          "audio": "sail-listening/audio/G2-L04/r08_b.mp3",
+          "trap": "同字陷阱：把 rise（族群增加）誤解成太陽升起（sun rises）。"
+        },
+        {
+          "key": "C",
+          "text": "Cleaner pesticide-free soil and plenty of earthworms made campuses ideal habitats.",
+          "zh": "更乾淨無農藥的土壤加上大量蚯蚓，讓校園成了理想的棲息地。",
+          "audio": "sail-listening/audio/G2-L04/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I'd love to contribute two hundred dollars to the class fund.",
+          "zh": "好啊，我很樂意捐兩百元當班費。",
+          "audio": "sail-listening/audio/G2-L04/r08_d.mp3",
+          "trap": "一詞多義陷阱：把 contribute to（促成）誤解成捐款。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What contributed to the rise ↔ pesticide-free soil and plenty of earthworms made ideal habitats",
+      "explanation": "問句詢問校園黑冠麻鷺增多的原因，(C) 點出無農藥土壤與豐富蚯蚓造就理想棲地，完全切合題意。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Wait—where did the heron go? It was standing right beside that bush a second ago!",
+      "stemZh": "等一下——那隻黑冠麻鷺去哪裡了？一秒鐘前牠還站在那叢灌木旁邊呢！",
+      "stemAudio": "sail-listening/audio/G2-L04/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think you left your water bottle on the bench by the track.",
+          "zh": "我想你把水壺忘在跑道旁的長椅上了。",
+          "audio": "sail-listening/audio/G2-L04/r09_a.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "B",
+          "text": "Look closely—it didn't leave; it just froze and blended into the shadows.",
+          "zh": "仔細看——牠沒離開；牠只是僵住不動並融入陰影裡了。",
+          "audio": "sail-listening/audio/G2-L04/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can wait another ten minutes if you need to print your slides.",
+          "zh": "沒問題，如果你要印簡報我可以再等十分鐘。",
+          "audio": "sail-listening/audio/G2-L04/r09_c.mp3",
+          "trap": "同字陷阱：只抓到開頭的 Wait 就答應等人。"
+        },
+        {
+          "key": "D",
+          "text": "No, we already finished reading the second chapter yesterday.",
+          "zh": "沒有，我們昨天就已經讀完第二章了。",
+          "audio": "sail-listening/audio/G2-L04/r09_d.mp3",
+          "trap": "同字陷阱：把 a second ago（一秒前）誤聽成第二章。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "where did the heron go ↔ didn't leave; froze and blended into the shadows",
+      "explanation": "對方驚訝鳥突然不見了，(B) 提醒仔細看其實牠根本沒走、只是融入陰影，生動貼近賞鳥情境。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Do you know how these birds find buried earthworms without seeing them?",
+      "stemZh": "你知道這些鳥在看不見的情況下，是怎麼找到埋在地底的蚯蚓的嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They can sense faint vibrations through the damp soil as worms move.",
+          "zh": "牠們在蚯蚓移動時，能透過潮濕土壤感應到微弱震動。",
+          "audio": "sail-listening/audio/G2-L04/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I borrowed three ecology books from the library last Tuesday.",
+          "zh": "有啊，我上星期二從圖書館借了三本生態書。",
+          "audio": "sail-listening/audio/G2-L04/r10_b.mp3",
+          "trap": "音近陷阱：把 buried（埋藏的）誤聽成 borrowed（借閱）！"
+        },
+        {
+          "key": "C",
+          "text": "Actually, I forgot to buy warm gloves before the cold front arrived.",
+          "zh": "其實我在冷氣團來之前忘了買保暖手套。",
+          "audio": "sail-listening/audio/G2-L04/r10_c.mp3",
+          "trap": "音近陷阱：把 worms（蚯蚓）聽成 warm（保暖的）！"
+        },
+        {
+          "key": "D",
+          "text": "No, the biology lab doesn't start until third period today.",
+          "zh": "不，生物實驗課今天要第三節才開始。",
+          "audio": "sail-listening/audio/G2-L04/r10_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "find buried earthworms without seeing ↔ sense faint vibrations through damp soil",
+      "explanation": "問句詢問鳥類如何不用眼睛就找到地下蚯蚓，(A) 清楚解釋透過潮濕土壤感應微弱震動的機制。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why did the park office stop spraying chemical pesticides on the central lawn?",
+      "stemZh": "公園處為什麼停止在中央草坪噴灑化學農藥？",
+      "stemAudio": "sail-listening/audio/G2-L04/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the fountain in the center has been turned off for repairs.",
+          "zh": "因為中央噴水池為了維修而暫時關閉了。",
+          "audio": "sail-listening/audio/G2-L04/r11_a.mp3",
+          "trap": "同字陷阱：抓到 central 就扯到噴水池維修。"
+        },
+        {
+          "key": "B",
+          "text": "No, I don't think the weather will stay dry through Friday.",
+          "zh": "不，我不覺得乾爽天氣會持續到星期五。",
+          "audio": "sail-listening/audio/G2-L04/r11_b.mp3",
+          "trap": "音近陷阱：把 spraying 聯想到無關天氣。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, the art club painted a huge mural along the park wall.",
+          "zh": "其實美術社在公園圍牆畫了一幅超大壁畫。",
+          "audio": "sail-listening/audio/G2-L04/r11_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "To keep the soil healthy for local insects, worms, and the birds that eat them.",
+          "zh": "為了維持土壤健康，保護當地的昆蟲、蚯蚓以及以牠們為食的鳥類。",
+          "audio": "sail-listening/audio/G2-L04/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why stop spraying pesticides ↔ keep soil healthy for insects, worms, and birds",
+      "explanation": "問句詢問停用化學農藥的原因，(D) 完整說明維護土壤與食物鏈生態的目的，最符合邏輯。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Our biology teacher says urban parks act as vital micro-habitats. Do you agree?",
+      "stemZh": "我們生物老師說都市公園扮演著重要的微棲地角色。你同意嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I have a habit of jogging three laps before breakfast.",
+          "zh": "對啊，我有早餐前慢跑三圈的習慣。",
+          "audio": "sail-listening/audio/G2-L04/r12_a.mp3",
+          "trap": "音近陷阱：把 micro-habitats（微棲地）聽成 habit（習慣）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the microscope in lab room two needs a new lens.",
+          "zh": "不，二號實驗室的顯微鏡需要換新鏡頭。",
+          "audio": "sail-listening/audio/G2-L04/r12_b.mp3",
+          "trap": "音近陷阱：把 micro-habitats 前半部聽成 microscope（顯微鏡）！"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—even small green spaces give native birds shelter and steady food.",
+          "zh": "當然同意——連小型綠地都能為原生鳥類提供庇護與穩定食物。",
+          "audio": "sail-listening/audio/G2-L04/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, Mr. Lin taught us physics rather than biology last semester.",
+          "zh": "其實林老師上學期教我們的是物理而不是生物。",
+          "audio": "sail-listening/audio/G2-L04/r12_d.mp3",
+          "trap": "答非所問：沒回應對都市微棲地的看法。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "agree that urban parks act as vital micro-habitats ↔ Definitely—give native birds shelter and food",
+      "explanation": "題幹詢問是否同意公園是重要微棲地，(C) 表達贊同並具體指出提供庇護與食物兩大功能。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Why is it so much easier to spot herons right after an afternoon rainstorm?",
+      "stemZh": "為什麼午後雷陣雨剛停時會特別容易看到黑冠麻鷺？",
+      "stemAudio": "sail-listening/audio/G2-L04/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rain drives earthworms up to the wet surface, so the birds come out to forage.",
+          "zh": "雨水會把蚯蚓逼到潮濕的地表，所以這些鳥就出來覓食了。",
+          "audio": "sail-listening/audio/G2-L04/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because most commuters forget to pack an umbrella in their backpacks.",
+          "zh": "因為大部分通勤族都忘了在背包裡放雨傘。",
+          "audio": "sail-listening/audio/G2-L04/r13_b.mp3",
+          "trap": "答非所問：講通勤族忘帶傘，沒解釋為何容易看到鳥。"
+        },
+        {
+          "key": "C",
+          "text": "No, the track meet was postponed until next Wednesday afternoon.",
+          "zh": "沒有，田徑賽延到下星期三下午了。",
+          "audio": "sail-listening/audio/G2-L04/r13_c.mp3",
+          "trap": "答非所問：題幹是 Why 疑問句，卻回答比賽延期。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I love watching raindrops slide down the classroom window.",
+          "zh": "其實我很喜歡看雨滴從教室窗戶滑落。",
+          "audio": "sail-listening/audio/G2-L04/r13_d.mp3",
+          "trap": "離題回應：只接續雨天話題，未回答問題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "easier to spot after rainstorm ↔ drives earthworms to surface, birds come out to forage",
+      "explanation": "問句詢問雨後容易看到黑冠麻鷺的原因，(A) 精準點出雨水促使蚯蚓爬出地表、吸引鳥類現身覓食。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Have you taken a liking to birdwatching since joining the nature club?",
+      "stemZh": "自從加入自然生態社後，你開始喜歡上賞鳥了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't think the two sketches look alike at all.",
+          "zh": "不，我覺得那兩張素描一點也不像。",
+          "audio": "sail-listening/audio/G2-L04/r14_a.mp3",
+          "trap": "音近陷阱：把 taken a liking to（喜歡上）誤聽成 look alike（長得像）！"
+        },
+        {
+          "key": "B",
+          "text": "Absolutely—I now notice birds on campus I used to walk right past.",
+          "zh": "當然——我現在會注意到校園裡許多以前總是直接走過的鳥。",
+          "audio": "sail-listening/audio/G2-L04/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I already took my raincoat out of the locker this morning.",
+          "zh": "對，我今天早上已經把雨衣從置物櫃拿出來了。",
+          "audio": "sail-listening/audio/G2-L04/r14_c.mp3",
+          "trap": "同字陷阱：只抓到 taken 就回應拿東西。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the nature club usually meets every Thursday after seventh period.",
+          "zh": "沒問題，自然社通常每個星期四第七節後集會。",
+          "audio": "sail-listening/audio/G2-L04/r14_d.mp3",
+          "trap": "答非所問：對方問的是喜不喜歡賞鳥，不是社團開會時間。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "taken a liking to birdwatching ↔ Absolutely—now notice birds I used to walk past",
+      "explanation": "take a liking to 表示「漸漸喜歡上」，(B) 熱情肯定並分享開始留心校園鳥類的改變，十分自然。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What's the best way to discourage park visitors from feeding wild herons?",
+      "stemZh": "勸阻公園遊客不要餵食野生黑冠麻鷺的最佳方式是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L04/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Our coach always encourages players to stretch before practice.",
+          "zh": "我們教練總是鼓勵球員在練習前先做伸展。",
+          "audio": "sail-listening/audio/G2-L04/r15_a.mp3",
+          "trap": "反義音近陷阱：把 discourage（勸阻）聽成 encourage（鼓勵）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the cafeteria stops serving hot noodles at one thirty.",
+          "zh": "不，餐廳一點半就不供應熱湯麵了。",
+          "audio": "sail-listening/audio/G2-L04/r15_b.mp3",
+          "trap": "答非所問：聽到 feeding 聯想到餐廳供餐。"
+        },
+        {
+          "key": "C",
+          "text": "Clear signs explaining how human food harms wild birds usually work well.",
+          "zh": "設置清楚的告示牌，說明人類食物如何傷害野鳥，通常很有效果。",
+          "audio": "sail-listening/audio/G2-L04/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I visited the botanical garden with my cousin last Sunday.",
+          "zh": "其實我上週日才跟表哥去過植物園。",
+          "audio": "sail-listening/audio/G2-L04/r15_d.mp3",
+          "trap": "同字陷阱：聽到 visitors 就離題講自己去植物園。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "best way to discourage feeding ↔ Clear signs explaining how human food harms wild birds",
+      "explanation": "問句詢問勸阻遊客餵食的最佳方法，(C) 提出設置具教育意義的告示牌，切實回應問題。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Did you hear that the heron pair built a new nest high in the banyan tree?",
+      "stemZh": "你有聽說那對黑冠麻鷺在高高的榕樹上築了個新鳥巢嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a fresh pair of running shoes at the mall.",
+          "zh": "對，我在商場買了一雙新的慢跑鞋。",
+          "audio": "sail-listening/audio/G2-L04/r16_a.mp3",
+          "trap": "同字陷阱：把 heron pair（一對鳥）誤聯想到一雙鞋。"
+        },
+        {
+          "key": "B",
+          "text": "No, our next science quiz isn't until Friday morning.",
+          "zh": "不，我們下一次自然小考星期五早上才考。",
+          "audio": "sail-listening/audio/G2-L04/r16_b.mp3",
+          "trap": "音近陷阱：把 nest（鳥巢）誤聽成 next（下一次）！"
+        },
+        {
+          "key": "C",
+          "text": "Actually, the school band is rehearsing in the auditorium right now.",
+          "zh": "其實學校管樂隊現在正在禮堂排練。",
+          "audio": "sail-listening/audio/G2-L04/r16_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Really? I'll bring my binoculars tomorrow so we can watch from a safe distance.",
+          "zh": "真的嗎？我明天帶望遠鏡來，這樣我們就能從安全距離觀察。",
+          "audio": "sail-listening/audio/G2-L04/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "built a new nest in the banyan tree ↔ Really? bring binoculars, watch from a safe distance",
+      "explanation": "對方分享黑冠麻鷺在榕樹築巢的新消息，(D) 表達驚喜並提議帶望遠鏡遠距離觀賞，兼具保育觀念與自然度。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why do herons prefer dense tree canopies over open rooftops for nesting?",
+      "stemZh": "為什麼黑冠麻鷺築巢時偏好濃密的樹冠，而不是空曠的屋頂？",
+      "stemAudio": "sail-listening/audio/G2-L04/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thick branches shield their eggs from harsh sun, heavy rain, and predators.",
+          "zh": "濃密的樹枝能保護牠們的蛋免受烈日、大雨與天敵威脅。",
+          "audio": "sail-listening/audio/G2-L04/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the dance team already reserved the rooftop gym for rehearsal.",
+          "zh": "因為熱舞社已經預約了頂樓體育館要排練。",
+          "audio": "sail-listening/audio/G2-L04/r17_b.mp3",
+          "trap": "音近陷阱：把 dense（濃密的）聽成 dance（舞蹈）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I don't think the library roof leaks anymore after the repair.",
+          "zh": "不，修好之後我覺得圖書館屋頂不會再漏水了。",
+          "audio": "sail-listening/audio/G2-L04/r17_c.mp3",
+          "trap": "同字陷阱：抓到 rooftop 卻扯到圖書館漏水。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, we planted twenty new saplings along the fence last spring.",
+          "zh": "其實我們去年春天沿著圍牆種了二十棵新樹苗。",
+          "audio": "sail-listening/audio/G2-L04/r17_d.mp3",
+          "trap": "答非所問：沒解釋為何偏好樹冠而非屋頂。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "prefer dense tree canopies over open rooftops ↔ Thick branches shield eggs from sun, rain, predators",
+      "explanation": "問句詢問鳥類選擇濃密樹冠築巢的原因，(A) 指出茂密枝葉能遮風擋雨並防範天敵，條理分明。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Isn't it amazing how well wild birds have adapted to busy city noise?",
+      "stemZh": "野鳥竟然能如此適應繁忙的城市噪音，這不是很令人驚嘆嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my aunt adopted a cute brown puppy from the shelter.",
+          "zh": "對啊，我阿姨從收容所領養了一隻可愛的棕色小狗。",
+          "audio": "sail-listening/audio/G2-L04/r18_a.mp3",
+          "trap": "音近陷阱：把 adapted（適應）誤聽成 adopted（領養）！"
+        },
+        {
+          "key": "B",
+          "text": "No, I already turned down the volume on my headphones.",
+          "zh": "不，我已經把耳機音量調小了。",
+          "audio": "sail-listening/audio/G2-L04/r18_b.mp3",
+          "trap": "同字陷阱：聽到 noise 就扯到耳機音量。"
+        },
+        {
+          "key": "C",
+          "text": "It really is—they barely flinch even when buses rumble past the park.",
+          "zh": "真的很驚人——就算公車轟隆隆經過公園，牠們也幾乎不為所動。",
+          "audio": "sail-listening/audio/G2-L04/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, the music room is located on the fourth floor.",
+          "zh": "其實音樂教室位在四樓。",
+          "audio": "sail-listening/audio/G2-L04/r18_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "amazing how well adapted to city noise ↔ really is—barely flinch when buses rumble past",
+      "explanation": "對方用否定疑問句 Isn't it amazing 表達讚嘆，(C) 認同並舉例公車經過也面不改色，呼應最自然。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "I thought night herons only hunted at night, so why is this one out at noon?",
+      "stemZh": "我以為黑冠麻鷺只在晚上捕獵，那這隻為什麼中午也出來活動？",
+      "stemAudio": "sail-listening/audio/G2-L04/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, we usually eat lunch together in the classroom at noon.",
+          "zh": "沒有，我們通常中午會在教室一起吃午餐。",
+          "audio": "sail-listening/audio/G2-L04/r19_a.mp3",
+          "trap": "同字陷阱：只抓到 noon 就講吃午餐。"
+        },
+        {
+          "key": "B",
+          "text": "Because the history test took almost two hours to finish.",
+          "zh": "因為歷史考試花了快兩個小時才寫完。",
+          "audio": "sail-listening/audio/G2-L04/r19_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, I prefer studying quietly late at night.",
+          "zh": "其實我比較喜歡深夜安靜地念書。",
+          "audio": "sail-listening/audio/G2-L04/r19_c.mp3",
+          "trap": "同字陷阱：抓到 at night 卻講自己的讀書習慣。"
+        },
+        {
+          "key": "D",
+          "text": "When raising hungry chicks, parents often forage during the day as well.",
+          "zh": "在撫養飢餓的幼鳥期間，親鳥常常白天也會出來覓食。",
+          "audio": "sail-listening/audio/G2-L04/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "why out at noon despite being night herons ↔ raising hungry chicks, parents forage during the day",
+      "explanation": "問句對黑冠麻鷺大白天出來活動感到疑惑，(D) 說明育雛期親鳥食量需求大、白天也會加班覓食，專業又自然。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Could you help me edit our poster about coexisting with campus birds?",
+      "stemZh": "你能幫我修改我們那張關於與校園鳥類共存的海報嗎？",
+      "stemAudio": "sail-listening/audio/G2-L04/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the convenience store across the street doesn't sell posters.",
+          "zh": "不，街對面的便利商店沒有賣海報。",
+          "audio": "sail-listening/audio/G2-L04/r20_a.mp3",
+          "trap": "答非所問：對方請你協助修改海報，不是問哪裡買海報。"
+        },
+        {
+          "key": "B",
+          "text": "Sure—send me the draft tonight, and I'll check the wording and layout.",
+          "zh": "沒問題——今晚把草稿傳給我，我來幫你檢查用字跟排版。",
+          "audio": "sail-listening/audio/G2-L04/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, I already exited the school gate five minutes ago.",
+          "zh": "其實我五分鐘前就已經走出校門了。",
+          "audio": "sail-listening/audio/G2-L04/r20_c.mp3",
+          "trap": "音近陷阱：把 coexisting（共存）或 edit 誤聽成 exited（離開）！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, our homeroom teacher said the field trip starts at eight.",
+          "zh": "對，我們班導說校外教學八點出發。",
+          "audio": "sail-listening/audio/G2-L04/r20_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "help me edit our poster ↔ Sure—send me the draft tonight, check wording and layout",
+      "explanation": "對方請求幫忙編修海報，(B) 爽快答應並說明今晚收到草稿後會幫忙檢查用字與排版，最合情境。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Several curious passersby spotted a plump heron beside the quiet courtyard.",
+      "zh": "好幾位好奇的路人在安靜的中庭旁發現了一隻圓胖的黑冠麻鷺。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd01.mp3",
+      "hint": "注意句首複數名詞 passersby 的拼法，以及過去式動詞 spotted 要雙寫 t。",
+      "phraseNote": "spot a plump heron（發現一隻圓胖的鷺鳥）",
+      "tip": "spotted a 連讀時 -ed 輕彈成 /ɾ/，plump 尾音 p 要與後方的 h 分開聽清。"
+    },
+    {
+      "id": "fd02",
+      "text": "Calling this patient hunter clumsy is actually a very misleading nickname.",
+      "zh": "把這位有耐心的獵手稱為笨鳥，其實是個非常具誤導性的綽號。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd02.mp3",
+      "hint": "開頭用動名詞片語當主詞，注意表示「具誤導性的」形容詞前綴。",
+      "phraseNote": "a misleading nickname（具誤導性的綽號）",
+      "tip": "misleading 的 mis- 輕讀但清晰，clumsy 中的 s 發有聲的 /z/ 音。"
+    },
+    {
+      "id": "fd03",
+      "text": "When joggers approach the lawn, the heron freezes in place immediately.",
+      "zh": "當慢跑者靠近草坪時，黑冠麻鷺會立刻原地僵住不動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd03.mp3",
+      "hint": "留意時間子句與主句都用現在簡單式，並包含「原地僵住」的片語。",
+      "phraseNote": "freeze in place（原地僵住不動）",
+      "tip": "freezes in 連讀自然，第三人稱單數結尾的 /ɪz/ 音節不要漏拼。"
+    },
+    {
+      "id": "fd04",
+      "text": "The bird stretches its neck upward to hold a stiff posture.",
+      "zh": "這隻鳥會把脖子向上伸展，以維持一個僵硬的姿勢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd04.mp3",
+      "hint": "注意「向上地」的副詞拼法，以及句尾「僵硬姿勢」的搭配。",
+      "phraseNote": "stretch upward / stiff posture（向上伸展／僵硬姿勢）",
+      "tip": "stretches 字尾多一個音節，posture 記得不要跟 pasture（牧場）拼混。"
+    },
+    {
+      "id": "fd05",
+      "text": "Mottled brown feathers help the bird blend into dense park vegetation.",
+      "zh": "斑駁的棕色羽毛幫助這隻鳥融入濃密的公園植被之中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd05.mp3",
+      "hint": "句首形容詞意為「斑駁的」，動詞片語表達「融入……」。",
+      "phraseNote": "blend into dense vegetation（融入濃密植被）",
+      "tip": "blend into 連讀時 d 音輕化，vegetation 四音節重音在 -ta-。"
+    },
+    {
+      "id": "fd06",
+      "text": "By swaying slowly in the wind, the motionless bird avoids detection.",
+      "zh": "透過在風中緩緩搖擺，這隻靜止的鳥兒能避開察覺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd06.mp3",
+      "hint": "注意介系詞 By 後接動名詞，句尾片語表達「避開偵測」。",
+      "phraseNote": "avoid detection（避開察覺）",
+      "tip": "swaying 與 staying 僅字首不同，avoids detection 連讀時注意 s 尾音。"
+    },
+    {
+      "id": "fd07",
+      "text": "Behind those low shrubs, the shy fledgling all but disappeared from view.",
+      "zh": "在那些低矮灌木叢後方，害羞的幼鳥幾乎從視線中消失。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd07.mp3",
+      "hint": "句中包含兩個核心片語：「幾乎」與「從視線中消失」，動詞為過去式。",
+      "phraseNote": "all but / disappear from view（幾乎／從視線中消失）",
+      "tip": "disappeared 的 -ed 接 from 時幾乎弱化，書寫時別忘記過去式詞尾。"
+    },
+    {
+      "id": "fd08",
+      "text": "Natural concealment works as a survival mechanism rather than simple confusion.",
+      "zh": "天然隱蔽是一種求生機制，而不只是單純的困惑。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd08.mp3",
+      "hint": "留意三個核心名詞：「隱蔽」、「機制」與「困惑」，以及對比片語。",
+      "phraseNote": "survival mechanism（求生機制）；rather than（而不是）",
+      "tip": "concealment 源自 conceal，mechanism 中的 ch 發 /k/ 音，別與 medicine 混淆。"
+    },
+    {
+      "id": "fd09",
+      "text": "At first glance, the seemingly sleepy bird looks completely harmless outdoors.",
+      "zh": "乍看之下，這隻表面上昏昏欲睡的鳥在戶外看起來完全無害。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd09.mp3",
+      "hint": "句首是三字慣用語「乍看之下」，並搭配「表面上」的副詞。",
+      "phraseNote": "at first glance（乍看之下）；seemingly（表面上）",
+      "tip": "first glance 連讀時 t 音省略，seemingly 三音節要拼出完整的 -ing-ly。"
+    },
+    {
+      "id": "fd10",
+      "text": "After heavy summer rain, hungry herons forage across the damp soil.",
+      "zh": "夏季大雨過後，飢餓的黑冠麻鷺會在潮濕的土壤上覓食。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd10.mp3",
+      "hint": "注意動詞「覓食」以及句尾形容詞「潮濕的」與名詞「土壤」。",
+      "phraseNote": "forage across damp soil（在潮濕土壤上覓食）",
+      "tip": "forage 中的 g 發 /dʒ/ 音，soil 結尾的 l 音要聽清，勿寫成 spoil。"
+    },
+    {
+      "id": "fd11",
+      "text": "Sensitive feet allow the bird to sense faint vibrations underground.",
+      "zh": "敏銳的雙腳讓這隻鳥能夠感應到地底微弱的震動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd11.mp3",
+      "hint": "句中使用 allow sb. to V 句型，並包含名詞複數「震動」。",
+      "phraseNote": "sense faint vibrations（感應微弱震動）",
+      "tip": "sensitive 別誤寫成 sensible，vibrations 的複數 -s 音清楚。"
+    },
+    {
+      "id": "fd12",
+      "text": "Soft tapping on wet grass can lure buried prey toward the surface.",
+      "zh": "輕拍濕潤草地能把埋在地下的獵物引誘到地表。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd12.mp3",
+      "hint": "注意動詞「引誘」以及同音易混淆字「獵物」的正確拼法。",
+      "phraseNote": "lure prey toward the surface（將獵物引誘至地表）",
+      "tip": "prey（獵物）是 e-y 結尾，不要拼成祈禱 pray；surface 別聽成 service。"
+    },
+    {
+      "id": "fd13",
+      "text": "A sudden muscle contraction helps the heron strike with remarkable precision.",
+      "zh": "突然的肌肉收縮幫助黑冠麻鷺以驚人的精準度出擊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd13.mp3",
+      "hint": "句首名詞組意為「肌肉收縮」，句尾則是「以驚人的精準度出擊」。",
+      "phraseNote": "muscle contraction / strike with precision",
+      "tip": "muscle 中的 c 不發音，precision 結尾 -sion 發 /ʒən/ 音。"
+    },
+    {
+      "id": "fd14",
+      "text": "Over recent decades, many forest birds shifted into leafy city habitats.",
+      "zh": "近數十年來，許多森林鳥類遷移到了綠意盎然的都市棲息地。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd14.mp3",
+      "hint": "注意時間片語與過去式動詞「遷移」，以及句尾「棲息地」複數。",
+      "phraseNote": "shift into city habitats（遷移到都市棲息地）",
+      "tip": "shifted into 連讀順暢，leafy（多葉的）由 leaf 加 y 構成。"
+    },
+    {
+      "id": "fd15",
+      "text": "Steady food availability and safe trees contribute to flourishing park populations.",
+      "zh": "穩定的食物供應與安全的樹木，促成了繁盛的公園鳥類族群。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd15.mp3",
+      "hint": "主詞包含「可得性／供應量」，動詞片語意為「促成……」。",
+      "phraseNote": "contribute to（促成）；food availability（食物供應）",
+      "tip": "availability 音節較長可拆成 a-vail-a-bil-i-ty，flourishing 勿與 furnishing 混淆。"
+    },
+    {
+      "id": "fd16",
+      "text": "Earthworms grow much faster in watered lawns than in sparse dry soil.",
+      "zh": "蚯蚓在有澆水的草坪裡長得比在稀疏乾燥的土壤裡快得多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd16.mp3",
+      "hint": "注意比較級結構，以及形容詞「稀疏的」正確拼寫。",
+      "phraseNote": "sparse dry soil（稀疏乾燥的土壤）",
+      "tip": "watered lawns 的 d 音輕化，sparse 尾音是 /s/，別聽成 sparks。"
+    },
+    {
+      "id": "fd17",
+      "text": "Avoiding harsh pesticides plays a crucial role in protecting urban wildlife.",
+      "zh": "避免使用劇烈農藥在保護都市野生動物方面扮演關鍵角色。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd17.mp3",
+      "hint": "句首動名詞作主詞配單數動詞，並使用「扮演關鍵角色」句型。",
+      "phraseNote": "play a crucial role in（扮演關鍵角色）",
+      "tip": "pesticides 複數音要聽出，crucial 重音在第一音節且 cial 發 /ʃəl/。"
+    },
+    {
+      "id": "fd18",
+      "text": "Greener neighborhood parks created a welcome byproduct of thriving native birds.",
+      "zh": "更綠化的社區公園帶來了原生鳥類興旺這個可喜的連帶結果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd18.mp3",
+      "hint": "留意表示「副產品／連帶結果」的複合名詞，以及「興旺的」形容詞。",
+      "phraseNote": "a welcome byproduct（可喜的連帶結果）",
+      "tip": "byproduct 為單字無連字號，thriving 字首 th 咬舌音要仔細辨別。"
+    },
+    {
+      "id": "fd19",
+      "text": "Friendly park signs discourage visitors from disturbing nesting birds nearby.",
+      "zh": "友善的公園告示會勸阻遊客不要打擾附近正在築巢的鳥類。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L04/fd19.mp3",
+      "hint": "句中包含重要句型「勸阻某人不做某事」，介系詞後接動名詞。",
+      "phraseNote": "discourage someone from V-ing（勸阻某人做某事）",
+      "tip": "discourage 不可聽成 encourage，disturbing 結尾 -ing 音清晰。"
+    },
+    {
+      "id": "fd20",
+      "text": "Because night herons took a liking to campuses, students keep their distance.",
+      "zh": "因為黑冠麻鷺喜歡上了校園，學生們都會與牠們保持距離。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L04/fd20.mp3",
+      "hint": "前後子句各含一個本課慣用語：「喜歡上」過去式與「保持距離」。",
+      "phraseNote": "take a liking to（喜歡上）；keep one's distance（保持距離）",
+      "tip": "took a 連讀很快，campuses 複數多一個 /ɪz/ 音節，distance 尾音為 /s/。"
+    }
+  ]
+}

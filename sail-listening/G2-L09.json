@@ -1,0 +1,3092 @@
+{
+  "id": "G2-L09",
+  "num": 9,
+  "label": "第 09 回：職場版圖翻轉：照護經濟崛起與性別結構變遷",
+  "enTitle": "Shifting Workforces: Gender Trends in the Modern Economy",
+  "relatedReading": "對應高二閱讀第 9 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "consecutive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "連續的",
+      "colloc": "three consecutive months（連續三個月）",
+      "ex": "Women have outnumbered men in city clinics for five consecutive years.",
+      "exZh": "女性在市立診所的人數已連續五年超過男性。",
+      "audioW": "sail-listening/audio/G2-L09/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "workforce",
+      "type": "word",
+      "pos": "n.",
+      "zh": "勞動力；全體員工",
+      "colloc": "a diverse workforce（多元化的勞動力）",
+      "ex": "Our local workforce is shifting rapidly toward healthcare and education.",
+      "exZh": "我們當地的勞動力正迅速轉向醫療照護與教育領域。",
+      "audioW": "sail-listening/audio/G2-L09/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "transformation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "轉變；轉型；改造",
+      "colloc": "an economic transformation（經濟轉型）",
+      "ex": "The town went through a major transformation after factories closed.",
+      "exZh": "工廠關閉後，這座城鎮經歷了一場重大的轉型。",
+      "audioW": "sail-listening/audio/G2-L09/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "outnumber",
+      "type": "word",
+      "pos": "v.",
+      "zh": "在數量上超過；多於",
+      "colloc": "outnumber men in healthcare（在醫療領域人數超過男性）",
+      "ex": "Female nursing students still outnumber male students by nearly four to one.",
+      "exZh": "女性護理系學生的人數仍以將近四比一超過男性學生。",
+      "audioW": "sail-listening/audio/G2-L09/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "caregiving",
+      "type": "word",
+      "pos": "n.",
+      "zh": "照護工作；照顧行為",
+      "colloc": "hands-on caregiving（親身實作的照護工作）",
+      "ex": "As the population ages, professional caregiving has become essential everywhere.",
+      "exZh": "隨著人口高齡化，專業照護工作在各地都變得不可或缺。",
+      "audioW": "sail-listening/audio/G2-L09/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "surge",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "急劇上升；激增",
+      "colloc": "a surge in demand（需求激增）",
+      "ex": "Hospitals reported a sudden surge in applications for physical therapy jobs.",
+      "exZh": "醫院回報物理治療職缺的應徵人數突然激增。",
+      "audioW": "sail-listening/audio/G2-L09/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "workplace",
+      "type": "word",
+      "pos": "n.",
+      "zh": "工作場所；職場",
+      "colloc": "a respectful workplace（彼此尊重的職場）",
+      "ex": "Modern companies are redesigning the workplace to support working parents.",
+      "exZh": "現代企業正在重新規劃職場環境，以支持在職父母。",
+      "audioW": "sail-listening/audio/G2-L09/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "traditional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "傳統的；慣例的",
+      "colloc": "traditional gender roles（傳統性別角色）",
+      "ex": "Younger graduates are questioning traditional assumptions about men's and women's careers.",
+      "exZh": "年輕一代的畢業生正質疑關於男女職涯的傳統刻板假設。",
+      "audioW": "sail-listening/audio/G2-L09/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "declining",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "衰退中的；逐漸減少的",
+      "colloc": "declining factory output（衰退中的工廠產量）",
+      "ex": "Workers in declining industries often retrain for service and care roles.",
+      "exZh": "身處衰退產業的勞工經常接受再培訓，轉往服務與照護職務。",
+      "audioW": "sail-listening/audio/G2-L09/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "vulnerable",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "脆弱的；易受衝擊的",
+      "colloc": "vulnerable to downturns（容易受到景氣下滑衝擊）",
+      "ex": "Construction jobs are often more vulnerable during an unexpected economic slowdown.",
+      "exZh": "營建業工作在突如其來的經濟放緩期間往往更容易受衝擊。",
+      "audioW": "sail-listening/audio/G2-L09/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "adverse",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "不利的；有害的",
+      "colloc": "adverse economic effects（不利的經濟影響）",
+      "ex": "Long working hours can have adverse effects on family life.",
+      "exZh": "過長的工時可能會對家庭生活造成不利的影響。",
+      "audioW": "sail-listening/audio/G2-L09/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "severe",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴重的；嚴峻的",
+      "colloc": "a severe labor shortage（嚴重的勞動力短缺）",
+      "ex": "Rural clinics are facing a severe shortage of trained medical assistants.",
+      "exZh": "偏鄉診所正面臨受訓醫療助理嚴重短缺的困境。",
+      "audioW": "sail-listening/audio/G2-L09/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "recession",
+      "type": "word",
+      "pos": "n.",
+      "zh": "經濟衰退；不景氣",
+      "colloc": "survive a recession（度過經濟衰退）",
+      "ex": "Healthcare hiring stayed steady even when a global recession hit hard.",
+      "exZh": "即使在全球經濟衰退重創之際，醫療領域的招募仍維持穩定。",
+      "audioW": "sail-listening/audio/G2-L09/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "interpersonal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "人際的；人與人之間的",
+      "colloc": "strong interpersonal skills（出色的人際溝通技巧）",
+      "ex": "Counselors rely heavily on warm interpersonal skills to earn clients' trust.",
+      "exZh": "諮商師非常仰賴溫暖的人際技巧來贏得個案的信任。",
+      "audioW": "sail-listening/audio/G2-L09/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "converse",
+      "type": "word",
+      "pos": "v.",
+      "zh": "交談；對話",
+      "colloc": "converse warmly with patients（與病患親切交談）",
+      "ex": "Good home aides take time to converse patiently with elderly residents.",
+      "exZh": "優秀的居家照服員會花時間耐心地與年長住民交談。",
+      "audioW": "sail-listening/audio/G2-L09/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "shift",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "轉變；輪班；移動",
+      "colloc": "a major career shift（重大的職涯轉變）",
+      "ex": "My uncle works the night shift at a regional rehabilitation center.",
+      "exZh": "我舅舅在一家區域復健中心上夜班。",
+      "audioW": "sail-listening/audio/G2-L09/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "transform",
+      "type": "word",
+      "pos": "v.",
+      "zh": "徹底改變；轉型",
+      "colloc": "transform the labor market（徹底改變勞動市場）",
+      "ex": "Automation and aging populations will transform how cities hire workers.",
+      "exZh": "自動化與高齡化人口將徹底改變城市的徵才模式。",
+      "audioW": "sail-listening/audio/G2-L09/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "briefcase",
+      "type": "word",
+      "pos": "n.",
+      "zh": "公事包",
+      "colloc": "carry a leather briefcase（提著皮製公事包）",
+      "ex": "Not every respected professional carries a briefcase into a glass tower.",
+      "exZh": "並非每位受人尊敬的專業人士都提著公事包走進玻璃帷幕大樓。",
+      "audioW": "sail-listening/audio/G2-L09/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "historic",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "歷史性的；具歷史意義的",
+      "colloc": "a historic milestone（歷史性的里程碑）",
+      "ex": "Labor economists called the rising share of female earners a historic milestone.",
+      "exZh": "勞動經濟學家稱女性受薪比例攀升是一項歷史性的里程碑。",
+      "audioW": "sail-listening/audio/G2-L09/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "analyst",
+      "type": "word",
+      "pos": "n.",
+      "zh": "分析師；分析家",
+      "colloc": "a labor market analyst（勞動市場分析師）",
+      "ex": "The economic analyst predicted steady job growth in senior care.",
+      "exZh": "這位經濟分析師預測高齡照護領域的工作機會將穩定成長。",
+      "audioW": "sail-listening/audio/G2-L09/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "contend",
+      "type": "word",
+      "pos": "v.",
+      "zh": "主張；聲稱；爭奪",
+      "colloc": "contend that pay matters（主張薪資很重要）",
+      "ex": "Several researchers contend that outdated stereotypes discourage men from nursing.",
+      "exZh": "多位研究人員主張，過時的刻板印象讓男性對護理工作卻步。",
+      "audioW": "sail-listening/audio/G2-L09/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "gender",
+      "type": "word",
+      "pos": "n.",
+      "zh": "性別",
+      "colloc": "gender equality at work（職場性別平等）",
+      "ex": "Fair promotion policies help reduce gender gaps across every department.",
+      "exZh": "公平的升遷制度有助於縮小各部門的性別差距。",
+      "audioW": "sail-listening/audio/G2-L09/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "bias",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "偏見；成見",
+      "colloc": "overcome hidden bias（克服隱性偏見）",
+      "ex": "Blind resume reviews help hiring committees reduce unconscious gender bias.",
+      "exZh": "匿名履歷審查有助於招募委員會減少無意識的性別偏見。",
+      "audioW": "sail-listening/audio/G2-L09/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "bonus",
+      "type": "word",
+      "pos": "n.",
+      "zh": "獎金；紅利；額外好處",
+      "colloc": "an annual performance bonus（年度績效獎金）",
+      "ex": "The clinic offered a signing bonus to attract experienced weekend nurses.",
+      "exZh": "這家診所提供簽約獎金，以吸引經驗豐富的假日護理師。",
+      "audioW": "sail-listening/audio/G2-L09/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "reward",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "獎勵；回報；給予報酬",
+      "colloc": "emotional and financial rewards（情感與財務上的回報）",
+      "ex": "Helping a stroke patient walk again brings a deep personal reward.",
+      "exZh": "協助中風病患重新站起來行走，帶來深層的個人成就回報。",
+      "audioW": "sail-listening/audio/G2-L09/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "skilled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟練的；具專業技能的",
+      "colloc": "highly skilled technicians（高度熟練的技術人員）",
+      "ex": "Modern hospitals urgently need skilled therapists who understand new equipment.",
+      "exZh": "現代醫院迫切需要熟悉新設備的專業熟練治療師。",
+      "audioW": "sail-listening/audio/G2-L09/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "struggle",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "掙扎；艱難奮鬥",
+      "colloc": "struggle to balance shifts（艱難地平衡班表）",
+      "ex": "Many young parents struggle to manage rigid hours and childcare duties.",
+      "exZh": "許多年輕父母在僵化工作時間與育兒責任之間艱難掙扎。",
+      "audioW": "sail-listening/audio/G2-L09/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "schedule",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "時間表；班表；排定",
+      "colloc": "adjust a work schedule（調整工作班表）",
+      "ex": "The manager created a fair schedule so everyone gets weekends off.",
+      "exZh": "經理排定了一份公平的班表，讓每個人都能輪流休週末。",
+      "audioW": "sail-listening/audio/G2-L09/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "accommodation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "調整配合；彈性安排；住宿",
+      "colloc": "workplace accommodation（職場彈性配合措施）",
+      "ex": "Small schedule accommodations can keep talented caregivers from quitting early.",
+      "exZh": "微小的排班彈性配合就能留住優秀的照護人員，不致提早離職。",
+      "audioW": "sail-listening/audio/G2-L09/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "reverse",
+      "type": "word",
+      "pos": "v./adj.",
+      "zh": "扭轉；反轉；相反的",
+      "colloc": "reverse a declining trend（扭轉下滑趨勢）",
+      "ex": "Higher wages and paid training could reverse the nursing shortage.",
+      "exZh": "提高薪資與提供帶薪培訓，或許能扭轉護理人力短缺的趨勢。",
+      "audioW": "sail-listening/audio/G2-L09/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "coherent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "連貫的；條理分明的",
+      "colloc": "a coherent career plan（條理分明的職涯規劃）",
+      "ex": "The policy report presented a coherent plan for supporting family caregivers.",
+      "exZh": "這份政策報告提出了一套條理分明的家庭照護者支持計畫。",
+      "audioW": "sail-listening/audio/G2-L09/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "clarity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "清晰度；明確性",
+      "colloc": "communicate with clarity（清晰明確地溝通）",
+      "ex": "Speaking with clarity prevents costly mistakes during busy hospital handovers.",
+      "exZh": "清晰明確地溝通能避免在繁忙的醫院交班期間發生嚴重失誤。",
+      "audioW": "sail-listening/audio/G2-L09/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "collaboration",
+      "type": "word",
+      "pos": "n.",
+      "zh": "合作；協作",
+      "colloc": "close team collaboration（緊密的團隊合作）",
+      "ex": "Effective patient recovery requires close collaboration between doctors and nurses.",
+      "exZh": "病患能否順利康復，仰賴醫師與護理師之間的緊密合作。",
+      "audioW": "sail-listening/audio/G2-L09/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "diverse",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "多元的；多樣化的",
+      "colloc": "a diverse care team（多元化的照護團隊）",
+      "ex": "Patients feel more comfortable when clinics hire a diverse staff.",
+      "exZh": "當診所聘用多元背景的員工時，病患會感到更安心自在。",
+      "audioW": "sail-listening/audio/G2-L09/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "cling",
+      "type": "word",
+      "pos": "v.",
+      "zh": "緊抓不放；固守",
+      "colloc": "cling to old habits（固守舊習慣）",
+      "ex": "Some traditional firms still cling to outdated ideas about leadership.",
+      "exZh": "部分傳統企業至今仍固守關於領導方式的過時觀念。",
+      "audioW": "sail-listening/audio/G2-L09/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "as of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "截至（某時間點）",
+      "colloc": "as of last quarter（截至上一季）",
+      "ex": "As of this spring, over half of our clinic staff work part-time.",
+      "exZh": "截至今年春天，我們診所已有超過一半的員工採兼職排班。",
+      "audioW": "sail-listening/audio/G2-L09/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "payroll job",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "正式受薪職位",
+      "colloc": "hold a steady payroll job（擁有穩定的正式受薪職位）",
+      "ex": "Official surveys count every full-time and part-time payroll job monthly.",
+      "exZh": "官方調查每個月都會統計所有全職與兼職的正式受薪職位。",
+      "audioW": "sail-listening/audio/G2-L09/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "show no sign of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "毫無……的跡象",
+      "colloc": "show no sign of slowing down（毫無減緩的跡象）",
+      "ex": "Demand for qualified eldercare specialists shows no sign of slowing down.",
+      "exZh": "市場對合格長照專才的需求毫無減緩的跡象。",
+      "audioW": "sail-listening/audio/G2-L09/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "point to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "指出；指向（某原因或趨勢）",
+      "colloc": "point to a lasting shift（指出一場持久的轉變）",
+      "ex": "Economists point to longer lifespans as the main driver of care jobs.",
+      "exZh": "經濟學家指出，平均壽命延長是照護工作成長的主因。",
+      "audioW": "sail-listening/audio/G2-L09/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "hands-on experience",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "親身實作經驗",
+      "colloc": "gain hands-on experience（獲得親身實作經驗）",
+      "ex": "Vocational students gain valuable hands-on experience at community health centers.",
+      "exZh": "技職學生在社區健康中心獲得了寶貴的親身實作經驗。",
+      "audioW": "sail-listening/audio/G2-L09/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "cling to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "固守；緊抓不放",
+      "colloc": "cling to outdated stereotypes（固守過時的刻板印象）",
+      "ex": "Companies that cling to rigid rules often lose younger workers quickly.",
+      "exZh": "固守僵化規定的企業往往會迅速流失年輕員工。",
+      "audioW": "sail-listening/audio/G2-L09/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "be vulnerable to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "容易受到……的衝擊",
+      "colloc": "be vulnerable to layoffs（容易受到裁員衝擊）",
+      "ex": "Factory assembly lines can be vulnerable to sudden drops in global trade.",
+      "exZh": "工廠組裝線很容易受到全球貿易驟降的衝擊。",
+      "audioW": "sail-listening/audio/G2-L09/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take pride in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "以……為榮",
+      "colloc": "take pride in caregiving（以照護工作為榮）",
+      "ex": "My brother takes genuine pride in helping seniors regain their strength.",
+      "exZh": "我哥哥真心以協助長輩恢復體力這份工作為榮。",
+      "audioW": "sail-listening/audio/G2-L09/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "make room for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "為……騰出空間／機會",
+      "colloc": "make room for diverse talent（為多元人才騰出發展空間）",
+      "ex": "Updated hiring standards make room for career changers from other industries.",
+      "exZh": "更新後的徵才標準為來自其他產業的轉職者騰出了機會。",
+      "audioW": "sail-listening/audio/G2-L09/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "bridge the gap",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "縮小差距；彌合鴻溝",
+      "colloc": "bridge the wage gap（縮小薪資差距）",
+      "ex": "Transparent pay scales can help employers bridge the gender wage gap.",
+      "exZh": "透明的薪資制度能協助雇主縮小性別薪資差距。",
+      "audioW": "sail-listening/audio/G2-L09/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "on the rise",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "正在上升；持續增加中",
+      "colloc": "male nurses on the rise（男性護理師人數持續上升）",
+      "ex": "Enrollment in healthcare training programs has been steadily on the rise.",
+      "exZh": "醫療照護培訓課程的報名人數一直穩定上升。",
+      "audioW": "sail-listening/audio/G2-L09/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "work-life balance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "工作與生活的平衡",
+      "colloc": "protect work-life balance（維護工作與生活的平衡）",
+      "ex": "Many job seekers now value work-life balance almost as much as salary.",
+      "exZh": "許多求職者現在重視工作與生活平衡的程度幾乎不亞於薪水。",
+      "audioW": "sail-listening/audio/G2-L09/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "flexible schedule",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "彈性排班／時間表",
+      "colloc": "offer a flexible schedule（提供彈性班表）",
+      "ex": "A flexible schedule lets Eva care for her father while working.",
+      "exZh": "彈性班表讓伊娃能在工作的同時照顧父親。",
+      "audioW": "sail-listening/audio/G2-L09/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "career path",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "職涯發展路徑",
+      "colloc": "choose an unconventional career path（選擇非傳統的職涯路徑）",
+      "ex": "High school counselors encourage students to explore every modern career path.",
+      "exZh": "高中輔導老師鼓勵學生探索各種現代職涯發展路徑。",
+      "audioW": "sail-listening/audio/G2-L09/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "step into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "踏入；接手（某角色或領域）",
+      "colloc": "step into a leadership role（踏入領導角色）",
+      "ex": "More male graduates are choosing to step into early childhood education.",
+      "exZh": "越來越多男性畢業生選擇踏入幼兒教育領域。",
+      "audioW": "sail-listening/audio/G2-L09/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L09/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "As of last winter, women have outnumbered men across the nation's payroll workforce.",
+      "zh": "截至去年冬天，全國正式受薪勞動力中女性人數已經超過男性。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c01.mp3",
+      "tokens": [
+        "As of last ",
+        {
+          "blank": "winter"
+        },
+        ", women have ",
+        {
+          "blank": "outnumbered"
+        },
+        " men ",
+        {
+          "blank": "across"
+        },
+        " the nation's ",
+        {
+          "blank": "payroll"
+        },
+        " ",
+        {
+          "blank": "workforce"
+        },
+        "."
+      ],
+      "choices": [
+        "patrol",
+        "workplace",
+        "winter",
+        "across",
+        "payroll",
+        "workforce",
+        "outdated",
+        "winner",
+        "outnumbered"
+      ],
+      "phraseNote": "as of（截至某時間點）常置於句首；payroll workforce 指「正式受薪勞動力」。",
+      "tip": "留意 outnumbered 過去分詞的 -ed 尾音，以及 payroll（薪資名冊）與 patrol（巡邏）的子音差異。"
+    },
+    {
+      "id": "c02",
+      "text": "Economic analysts contend that the rapid surge in caregiving shows no sign of stopping.",
+      "zh": "經濟分析師主張，照護領域的急速成長毫無停止的跡象。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c02.mp3",
+      "tokens": [
+        "Economic ",
+        {
+          "blank": "analysts"
+        },
+        " ",
+        {
+          "blank": "contend"
+        },
+        " that the ",
+        {
+          "blank": "rapid"
+        },
+        " ",
+        {
+          "blank": "surge"
+        },
+        " in ",
+        {
+          "blank": "caregiving"
+        },
+        " shows no sign of stopping."
+      ],
+      "choices": [
+        "search",
+        "surge",
+        "rapid",
+        "artists",
+        "analysts",
+        "rigid",
+        "content",
+        "caregiving",
+        "contend"
+      ],
+      "phraseNote": "contend that...（主張……）與 show no sign of V-ing（毫無……的跡象）都是高二新聞聽力高頻片語。",
+      "tip": "區分 contend（主張，尾音 /d/）和 content（滿足的，尾音 /t/），以及 surge（激增）與 search（搜尋）。"
+    },
+    {
+      "id": "c03",
+      "text": "Traditional factory roles proved surprisingly vulnerable when a severe global recession struck suddenly.",
+      "zh": "當一場嚴重的全球經濟衰退突然來襲時，傳統工廠職位顯得格外脆弱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c03.mp3",
+      "tokens": [
+        {
+          "blank": "Traditional"
+        },
+        " factory roles ",
+        {
+          "blank": "proved"
+        },
+        " surprisingly ",
+        {
+          "blank": "vulnerable"
+        },
+        " when a ",
+        {
+          "blank": "severe"
+        },
+        " global ",
+        {
+          "blank": "recession"
+        },
+        " struck suddenly."
+      ],
+      "choices": [
+        "recession",
+        "improved",
+        "proved",
+        "several",
+        "Transitional",
+        "severe",
+        "valuable",
+        "vulnerable",
+        "Traditional"
+      ],
+      "phraseNote": "prove + adj.（結果證明是……）是高階語氣句型；vulnerable 與 valuable 外型相似但意義完全不同。",
+      "tip": "vulnerable 重音在第一音節，別聽成 valuable；recession 的 -ssion 唸 /ʃən/。"
+    },
+    {
+      "id": "c04",
+      "text": "Rather than clinging to outdated stereotypes, young workers are exploring diverse modern career paths.",
+      "zh": "年輕工作者並未固守過時的刻板印象，而是積極探索多元的現代職涯路徑。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c04.mp3",
+      "tokens": [
+        "Rather than ",
+        {
+          "blank": "clinging"
+        },
+        " to ",
+        {
+          "blank": "outdated"
+        },
+        " ",
+        {
+          "blank": "stereotypes"
+        },
+        ", young workers are exploring ",
+        {
+          "blank": "diverse"
+        },
+        " modern career ",
+        {
+          "blank": "paths"
+        },
+        "."
+      ],
+      "choices": [
+        "diverse",
+        "parts",
+        "cleaning",
+        "clinging",
+        "stereotypes",
+        "paths",
+        "divorce",
+        "outdated",
+        "updated"
+      ],
+      "phraseNote": "rather than + V-ing（而不是……）；cling to（緊抓不放、固守）。",
+      "tip": "clinging（緊抓）與 cleaning（清潔）母音長短不同；diverse（多元的）重音在第二音節。"
+    },
+    {
+      "id": "c05",
+      "text": "Strong interpersonal skills allow nurses to converse calmly with anxious patients every single day.",
+      "zh": "出色的人際技巧讓護理師每天都能冷靜地與焦慮的病患交談。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c05.mp3",
+      "tokens": [
+        "Strong ",
+        {
+          "blank": "interpersonal"
+        },
+        " skills allow ",
+        {
+          "blank": "nurses"
+        },
+        " to ",
+        {
+          "blank": "converse"
+        },
+        " calmly with ",
+        {
+          "blank": "anxious"
+        },
+        " ",
+        {
+          "blank": "patients"
+        },
+        " every single day."
+      ],
+      "choices": [
+        "interpersonal",
+        "anxious",
+        "converse",
+        "nurses",
+        "international",
+        "convert",
+        "patience",
+        "patients",
+        "curses"
+      ],
+      "phraseNote": "interpersonal skills（人際溝通能力）；converse with sb.（與某人交談）。",
+      "tip": "patients（病患，複數）和 patience（耐心，不可數）完全同音，必須靠前面的 anxious 與語境判斷。"
+    },
+    {
+      "id": "c06",
+      "text": "Several declining manufacturing towns underwent a historic transformation into regional medical and eldercare hubs.",
+      "zh": "好幾個衰退中的製造業城鎮經歷了歷史性的轉型，成為區域醫療與長照中心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c06.mp3",
+      "tokens": [
+        "Several ",
+        {
+          "blank": "declining"
+        },
+        " manufacturing towns ",
+        {
+          "blank": "underwent"
+        },
+        " a ",
+        {
+          "blank": "historic"
+        },
+        " ",
+        {
+          "blank": "transformation"
+        },
+        " into ",
+        {
+          "blank": "regional"
+        },
+        " medical and eldercare hubs."
+      ],
+      "choices": [
+        "underwent",
+        "regional",
+        "transportation",
+        "declining",
+        "historic",
+        "history",
+        "transformation",
+        "understood",
+        "deciding"
+      ],
+      "phraseNote": "undergo a transformation（經歷轉型），過去式為 underwent。",
+      "tip": "transformation（轉型）和 transportation（運輸）前半部幾乎一樣，要鎖定中間的 -form- 音節。"
+    },
+    {
+      "id": "c07",
+      "text": "Even modest schedule accommodations can help struggling parents maintain a healthier work-life balance.",
+      "zh": "即使是小幅度的班表彈性配合，也能協助苦苦支撐的父母維持更健康的工作與生活平衡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c07.mp3",
+      "tokens": [
+        "Even ",
+        {
+          "blank": "modest"
+        },
+        " ",
+        {
+          "blank": "schedule"
+        },
+        " ",
+        {
+          "blank": "accommodations"
+        },
+        " can help ",
+        {
+          "blank": "struggling"
+        },
+        " parents maintain a healthier work-life ",
+        {
+          "blank": "balance"
+        },
+        "."
+      ],
+      "choices": [
+        "modest",
+        "accommodations",
+        "school",
+        "recommendations",
+        "schedule",
+        "balance",
+        "modern",
+        "strolling",
+        "struggling"
+      ],
+      "phraseNote": "accommodation 在職場語境多指「彈性配合、調整措施」，而非飯店住宿。",
+      "tip": "accommodations 與 recommendations 尾音相同，要聽清楚開頭的 a- 與 re- 音節。"
+    },
+    {
+      "id": "c08",
+      "text": "Recent labor reports point to rising salaries and signing bonuses across skilled healthcare positions.",
+      "zh": "近期的勞動報告指出，專業熟練的醫療職位薪資與簽約獎金雙雙攀升。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c08.mp3",
+      "tokens": [
+        {
+          "blank": "Recent"
+        },
+        " labor reports ",
+        {
+          "blank": "point"
+        },
+        " to rising ",
+        {
+          "blank": "salaries"
+        },
+        " and signing ",
+        {
+          "blank": "bonuses"
+        },
+        " across ",
+        {
+          "blank": "skilled"
+        },
+        " healthcare positions."
+      ],
+      "choices": [
+        "Recent",
+        "bonuses",
+        "Decent",
+        "spilled",
+        "paint",
+        "skilled",
+        "point",
+        "salaries",
+        "cellars"
+      ],
+      "phraseNote": "point to（指出、顯示……的趨勢）；signing bonus（簽約獎金）。",
+      "tip": "skilled（熟練的）字尾 -ed 唸濁音 /d/，不要和 spilled（打翻的）混淆。"
+    },
+    {
+      "id": "c09",
+      "text": "Addressing hidden gender bias requires coherent policies and honest collaboration among senior managers.",
+      "zh": "處理隱性性別偏見，需要高階主管之間條理分明的政策與誠實的合作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c09.mp3",
+      "tokens": [
+        "Addressing ",
+        {
+          "blank": "hidden"
+        },
+        " ",
+        {
+          "blank": "gender"
+        },
+        " ",
+        {
+          "blank": "bias"
+        },
+        " requires ",
+        {
+          "blank": "coherent"
+        },
+        " policies and honest ",
+        {
+          "blank": "collaboration"
+        },
+        " among senior managers."
+      ],
+      "choices": [
+        "celebration",
+        "heading",
+        "bias",
+        "general",
+        "collaboration",
+        "hidden",
+        "buyers",
+        "coherent",
+        "gender"
+      ],
+      "phraseNote": "address bias（處理偏見）；coherent policies（前後一致且條理分明的政策）。",
+      "tip": "collaboration（合作）與 celebration（慶祝）容易在快語速中混淆，注意字首 col- 的母音。"
+    },
+    {
+      "id": "c10",
+      "text": "Not every respected leader carries a heavy leather briefcase into a downtown office tower.",
+      "zh": "並非每一位受人敬重的領導者，都是提著沉重皮公事包走進市中心辦公大樓的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c10.mp3",
+      "tokens": [
+        "Not every ",
+        {
+          "blank": "respected"
+        },
+        " leader ",
+        {
+          "blank": "carries"
+        },
+        " a heavy ",
+        {
+          "blank": "leather"
+        },
+        " ",
+        {
+          "blank": "briefcase"
+        },
+        " into a ",
+        {
+          "blank": "downtown"
+        },
+        " office tower."
+      ],
+      "choices": [
+        "leather",
+        "downtown",
+        "marries",
+        "weather",
+        "expected",
+        "briefcase",
+        "carries",
+        "respected",
+        "suitcase"
+      ],
+      "phraseNote": "Not every... 表「部分否定」（並非每一個都……），口語中極常出現。",
+      "tip": "respected（受尊敬的）和 expected（預期的）後半部完全相同，務必聽清字首 re-。"
+    },
+    {
+      "id": "c11",
+      "text": "Speaking with remarkable clarity during hectic hospital shifts prevents dangerous mistakes in patient care.",
+      "zh": "在忙碌混亂的醫院輪班期間以極高的清晰度溝通，能防止病患照護上的危險失誤。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c11.mp3",
+      "tokens": [
+        "Speaking with ",
+        {
+          "blank": "remarkable"
+        },
+        " ",
+        {
+          "blank": "clarity"
+        },
+        " during ",
+        {
+          "blank": "hectic"
+        },
+        " hospital ",
+        {
+          "blank": "shifts"
+        },
+        " ",
+        {
+          "blank": "prevents"
+        },
+        " dangerous mistakes in patient care."
+      ],
+      "choices": [
+        "shifts",
+        "presents",
+        "remarkable",
+        "historic",
+        "hectic",
+        "clarity",
+        "lifts",
+        "prevents",
+        "charity"
+      ],
+      "phraseNote": "speak with clarity（清晰明確地表達）；hospital shifts（醫院班次）。",
+      "tip": "clarity（清晰）與 charity（慈善）只差中間子音 /l/ 與 /tʃ/，搭配 Speaking 語境可快速鎖定。"
+    },
+    {
+      "id": "c12",
+      "text": "Long periods of adverse economic weather often push displaced workers toward steadier service jobs.",
+      "zh": "長時間的不利經濟環境往往促使失業轉職的勞工轉向更穩定的服務業工作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c12.mp3",
+      "tokens": [
+        "Long ",
+        {
+          "blank": "periods"
+        },
+        " of ",
+        {
+          "blank": "adverse"
+        },
+        " economic weather often ",
+        {
+          "blank": "push"
+        },
+        " ",
+        {
+          "blank": "displaced"
+        },
+        " workers toward ",
+        {
+          "blank": "steadier"
+        },
+        " service jobs."
+      ],
+      "choices": [
+        "studier",
+        "push",
+        "pull",
+        "steadier",
+        "displaced",
+        "displayed",
+        "periods",
+        "advance",
+        "adverse"
+      ],
+      "phraseNote": "adverse（不利的）常修飾 weather、effects、conditions 等名詞；displaced workers 指「因產業變遷而離職的勞工」。",
+      "tip": "注意 adverse（不利的）與 advance（前進）的字尾差異，以及 displaced（流離／失業的）與 displayed（展示的）。"
+    },
+    {
+      "id": "c13",
+      "text": "Vocational colleges now emphasize hands-on experience so graduates can step into clinics confidently.",
+      "zh": "技職院校現在強調親身實作經驗，讓畢業生能充滿自信地踏入診所工作。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Vocational"
+        },
+        " colleges now ",
+        {
+          "blank": "emphasize"
+        },
+        " ",
+        {
+          "blank": "hands-on"
+        },
+        " experience so graduates can ",
+        {
+          "blank": "step"
+        },
+        " into clinics ",
+        {
+          "blank": "confidently"
+        },
+        "."
+      ],
+      "choices": [
+        "hands-on",
+        "Vocational",
+        "organize",
+        "Vacation",
+        "confidently",
+        "step",
+        "hands-off",
+        "stop",
+        "emphasize"
+      ],
+      "phraseNote": "hands-on experience（實作經驗）；step into（踏入、接任某職務）。",
+      "tip": "vocational（職業／技職的）容易誤聽成 vacation（假期），重音在第二音節 -ca-。"
+    },
+    {
+      "id": "c14",
+      "text": "More men are taking genuine pride in caregiving roles that once felt socially unfamiliar.",
+      "zh": "越來越多男性對過去在社會上較不熟悉的照護角色抱持真誠的自豪感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c14.mp3",
+      "tokens": [
+        "More men are taking ",
+        {
+          "blank": "genuine"
+        },
+        " ",
+        {
+          "blank": "pride"
+        },
+        " in ",
+        {
+          "blank": "caregiving"
+        },
+        " roles that once felt ",
+        {
+          "blank": "socially"
+        },
+        " ",
+        {
+          "blank": "unfamiliar"
+        },
+        "."
+      ],
+      "choices": [
+        "genuine",
+        "caregiving",
+        "similar",
+        "socially",
+        "general",
+        "prize",
+        "unfamiliar",
+        "forgiving",
+        "pride"
+      ],
+      "phraseNote": "take pride in（以……為榮）；genuine（真誠的、發自內心的）。",
+      "tip": "pride（自豪）與 prize（獎品）尾音分別為 /d/ 與 /z/，搭配 take 構成固定片語 take pride in。"
+    },
+    {
+      "id": "c15",
+      "text": "Higher wages and respectful treatment could eventually reverse the severe shortage of local caregivers.",
+      "zh": "更高的薪資與受尊重的待遇，最終或許能扭轉當地照護人員嚴重短缺的局面。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c15.mp3",
+      "tokens": [
+        "Higher ",
+        {
+          "blank": "wages"
+        },
+        " and respectful ",
+        {
+          "blank": "treatment"
+        },
+        " could ",
+        {
+          "blank": "eventually"
+        },
+        " ",
+        {
+          "blank": "reverse"
+        },
+        " the severe ",
+        {
+          "blank": "shortage"
+        },
+        " of local caregivers."
+      ],
+      "choices": [
+        "storage",
+        "treatment",
+        "wages",
+        "eventually",
+        "shortage",
+        "pages",
+        "agreement",
+        "reverse",
+        "reserve"
+      ],
+      "phraseNote": "reverse a shortage（扭轉短缺）；注意 reverse（反轉）與 reserve（保留、預訂）的字母順序。",
+      "tip": "shortage（短缺）和 storage（儲存空間）只差字首 sh- 與 st-，要特別留神。"
+    },
+    {
+      "id": "c16",
+      "text": "Transparent promotion standards help modern companies bridge the gap between different employee groups.",
+      "zh": "透明的升遷標準有助於現代企業彌合不同員工族群之間的差距。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c16.mp3",
+      "tokens": [
+        {
+          "blank": "Transparent"
+        },
+        " ",
+        {
+          "blank": "promotion"
+        },
+        " standards help modern companies ",
+        {
+          "blank": "bridge"
+        },
+        " the gap ",
+        {
+          "blank": "between"
+        },
+        " different ",
+        {
+          "blank": "employee"
+        },
+        " groups."
+      ],
+      "choices": [
+        "promotion",
+        "employer",
+        "bring",
+        "protection",
+        "Transparent",
+        "Transport",
+        "employee",
+        "between",
+        "bridge"
+      ],
+      "phraseNote": "bridge the gap（縮小差距、彌合鴻溝）；區分 employee（員工）與 employer（雇主）。",
+      "tip": "employee 重音在字尾 -ee，與重音在中間的 employer 明顯不同。"
+    },
+    {
+      "id": "c17",
+      "text": "Enrollment in northern medical schools has been steadily on the rise for three consecutive years.",
+      "zh": "北部醫學院的入學人數已連續三年呈現穩定上升的趨勢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c17.mp3",
+      "tokens": [
+        {
+          "blank": "Enrollment"
+        },
+        " in ",
+        {
+          "blank": "northern"
+        },
+        " medical schools has been ",
+        {
+          "blank": "steadily"
+        },
+        " on the ",
+        {
+          "blank": "rise"
+        },
+        " for three ",
+        {
+          "blank": "consecutive"
+        },
+        " years."
+      ],
+      "choices": [
+        "rise",
+        "Employment",
+        "steadily",
+        "raise",
+        "readily",
+        "northern",
+        "southern",
+        "Enrollment",
+        "consecutive"
+      ],
+      "phraseNote": "on the rise（持續上升中）；three consecutive years（連續三年）。",
+      "tip": "區分 rise（上升，名詞／不及物動詞）與 raise（舉起、調薪，及物動詞）。"
+    },
+    {
+      "id": "c18",
+      "text": "Helping elderly neighbors recover smoothly brings an emotional reward no corporate bonus can replace.",
+      "zh": "協助年長鄰居順利康復所帶來的情感回報，是任何企業獎金都無法取代的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c18.mp3",
+      "tokens": [
+        "Helping ",
+        {
+          "blank": "elderly"
+        },
+        " neighbors ",
+        {
+          "blank": "recover"
+        },
+        " smoothly brings an ",
+        {
+          "blank": "emotional"
+        },
+        " ",
+        {
+          "blank": "reward"
+        },
+        " no corporate bonus can ",
+        {
+          "blank": "replace"
+        },
+        "."
+      ],
+      "choices": [
+        "award",
+        "replace",
+        "discover",
+        "recover",
+        "orderly",
+        "reward",
+        "elderly",
+        "reply",
+        "emotional"
+      ],
+      "phraseNote": "emotional reward（情感回報）；這句用省略關係代名詞 that 的修飾子句。",
+      "tip": "reward（回報、酬勞）常與 award（獎項）混淆，聽清開頭的 re- 音節。"
+    },
+    {
+      "id": "c19",
+      "text": "Forward-thinking employers are rewriting rigid policies to make room for talented career changers.",
+      "zh": "具前瞻思維的雇主正在改寫僵化的規定，為有才華的轉職者騰出空間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/c19.mp3",
+      "tokens": [
+        "Forward-thinking ",
+        {
+          "blank": "employers"
+        },
+        " are ",
+        {
+          "blank": "rewriting"
+        },
+        " ",
+        {
+          "blank": "rigid"
+        },
+        " policies to make ",
+        {
+          "blank": "room"
+        },
+        " for ",
+        {
+          "blank": "talented"
+        },
+        " career changers."
+      ],
+      "choices": [
+        "retiring",
+        "employees",
+        "talented",
+        "roam",
+        "rapid",
+        "rewriting",
+        "employers",
+        "room",
+        "rigid"
+      ],
+      "phraseNote": "make room for（為……騰出空間或機會）；rigid（僵化的、缺乏彈性的）。",
+      "tip": "rigid（僵硬的）與 rapid（迅速的）都以 r 開頭、-id 結尾，靠中間的子音 /dʒ/ 與 /p/ 區辨。"
+    },
+    {
+      "id": "c20",
+      "text": "Neither outdated labels nor narrow expectations should stop anyone from choosing a meaningful profession.",
+      "zh": "無論是過時的標籤或狹隘的期待，都不應該阻止任何人選擇一份有意義的職業。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/c20.mp3",
+      "tokens": [
+        {
+          "blank": "Neither"
+        },
+        " outdated ",
+        {
+          "blank": "labels"
+        },
+        " nor ",
+        {
+          "blank": "narrow"
+        },
+        " ",
+        {
+          "blank": "expectations"
+        },
+        " should stop anyone from choosing a meaningful ",
+        {
+          "blank": "profession"
+        },
+        "."
+      ],
+      "choices": [
+        "labels",
+        "explanations",
+        "tables",
+        "profession",
+        "Either",
+        "expectations",
+        "arrow",
+        "narrow",
+        "Neither"
+      ],
+      "phraseNote": "Neither A nor B（既非 A 也非 B）連接兩個主詞，強調兩者皆不成立。",
+      "tip": "expectations（期待）與 explanations（解釋）字數與節奏相近，要聽清中間的 -pect- 音節。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "outnumber / historic",
+      "sentence": "Although many people still picture factory lines as the backbone of our economy, women in healthcare and education now outnumber workers in several traditional industries.",
+      "sentenceZh": "雖然許多人仍把工廠生產線想像成經濟命脈，但醫療照護與教育領域的女性從業人員，現在人數已超過好幾個傳統產業的勞工。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m01.mp3",
+      "prompt": "說話者想透過這句話指出哪項職場現況？",
+      "options": [
+        {
+          "key": "A",
+          "text": "傳統製造業的工廠生產線近年來已經全面自動化且不再徵才"
+        },
+        {
+          "key": "B",
+          "text": "大眾早已充分理解醫療照護與教育部門在經濟中的核心地位"
+        },
+        {
+          "key": "C",
+          "text": "醫療與教育領域的就業規模已悄然超越部分大眾熟知的傳統產業"
+        },
+        {
+          "key": "D",
+          "text": "女性勞工因為薪資較高而逐漸拒絕進入任何製造業工作"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "句首 Although 帶出大眾舊印象（工廠是經濟命脈），後半句用 now outnumber 點出照護與教育人力的實際成長已超越多個傳統產業。",
+      "phraseNote": "outnumber（在數量上超過）；backbone（支柱、命脈）",
+      "tip": "聽到 Although 先預期語氣轉折，核心觀點一定落在逗號後半句。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "show no sign of",
+      "sentence": "As our population continues to age, demand for skilled physical therapists and home aides shows no sign of slowing down anytime soon.",
+      "sentenceZh": "隨著我國人口持續高齡化，對專業物理治療師與居家照服員的需求在短期內毫無減緩的跡象。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m02.mp3",
+      "prompt": "說話者對照護相關職缺的未來前景抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這類專業人力的市場需求在未來相當長一段時間仍會維持強勁"
+        },
+        {
+          "key": "B",
+          "text": "擔憂高齡化社會會使年輕人對物理治療領域逐漸失去興趣"
+        },
+        {
+          "key": "C",
+          "text": "認為居家照護的職缺成長已經達到高峰，近期即將開始回落"
+        },
+        {
+          "key": "D",
+          "text": "主張政府應該放緩照護人力的培訓速度，以免造成市場供過於求"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "shows no sign of slowing down anytime soon（短期內毫無放緩跡象）強烈肯定照護人力需求會持續暢旺。",
+      "phraseNote": "show no sign of V-ing（毫無……的跡象）；skilled（具專業技能的）",
+      "tip": "雙重否定概念要注意：no sign of slowing down 等於「持續成長」，千萬別聽成「正在放緩」。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "vulnerable / recession",
+      "sentence": "Unlike heavy construction jobs that are highly vulnerable during a severe recession, hospital and clinic positions tend to remain remarkably stable.",
+      "sentenceZh": "不像重型營建業工作在嚴重經濟衰退期間極度脆弱，醫院與診所的職位往往能維持驚人的穩定。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m03.mp3",
+      "prompt": "關於營建業與醫療業在景氣低迷時的表現，說話者做出什麼對比？",
+      "options": [
+        {
+          "key": "A",
+          "text": "兩者在嚴重經濟衰退期間都會面臨大規模裁員的危機"
+        },
+        {
+          "key": "B",
+          "text": "營建業只要調整班表就能像診所一樣不受景氣波動影響"
+        },
+        {
+          "key": "C",
+          "text": "醫療機構的職位在不景氣時薪資雖然下降，但工時變得較短"
+        },
+        {
+          "key": "D",
+          "text": "相較於容易受不景氣衝擊的營建業，醫療相關工作顯得穩定許多"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Unlike A, B tends to remain remarkably stable 構成鮮明對比，凸顯醫療工作的抗景氣循環特性。",
+      "phraseNote": "be vulnerable to（易受衝擊）；remarkably stable（格外穩定）",
+      "tip": "聽到句首的 Unlike 就要立刻區分前後兩個比較對象，不要把兩者的特徵張冠李戴。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "contend / bias",
+      "sentence": "Rather than blaming a lack of male interest, labor analysts contend that outdated gender bias and low starting pay keep men away from caregiving.",
+      "sentenceZh": "勞動分析師並未歸咎於男性缺乏興趣，而是主張過時的性別偏見與偏低的起薪才是讓男性對照護工作卻步的原因。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m04.mp3",
+      "prompt": "根據這段話，勞動分析師認為男性較少投入照護工作的主因為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "男性天生對協助病患與長輩的照護工作缺乏基本興趣與耐心"
+        },
+        {
+          "key": "B",
+          "text": "社會上過時的性別成見以及不夠具吸引力的起薪形成阻礙"
+        },
+        {
+          "key": "C",
+          "text": "照護機構普遍規定只錄取擁有醫學學位的女性申請者"
+        },
+        {
+          "key": "D",
+          "text": "分析師認為男性其實早已在居家照護領域佔據多數比例"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Rather than blaming A, analysts contend that B... 明確排除「缺乏興趣」的說法，指出真正原因是性別偏見與起薪偏低。",
+      "phraseNote": "rather than（而不是）；contend that...（主張……）",
+      "tip": "Rather than 後面緊跟的是「被否定的說法」，真正立場在主要子句的 contend that 之後。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "interpersonal / converse",
+      "sentence": "Machines can sort lab samples in seconds, yet they still cannot converse warmly with a frightened patient or replace genuine interpersonal care.",
+      "sentenceZh": "機器能在幾秒內分類檢體，但它們仍無法溫暖地與驚恐的病患交談，也無法取代真誠的人際照護。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m05.mp3",
+      "prompt": "說話者提及機器與照護人員的差異，最想強調什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "真誠的情感交流與人際照護是科技目前難以取代的核心價值"
+        },
+        {
+          "key": "B",
+          "text": "醫院應該全面減少自動化儀器，改由人工手動分類所有檢體"
+        },
+        {
+          "key": "C",
+          "text": "機器只要升級語音系統，很快就能完全安撫焦慮不安的病患"
+        },
+        {
+          "key": "D",
+          "text": "照護人員若不學習操作高速分類機器，將會迅速遭到淘汰"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "yet 之後強調機器 cannot converse warmly 與 cannot replace genuine interpersonal care，凸顯人類照護的不可取代性。",
+      "phraseNote": "converse warmly（親切交談）；interpersonal care（人際照護）",
+      "tip": "注意轉折詞 yet 後面的否定動詞 cannot，那是說話者最想凸顯的核心立場。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "accommodation / struggle",
+      "sentence": "It's hardly surprising that experienced nurses quit early when hospitals refuse to offer even basic schedule accommodations for parents.",
+      "sentenceZh": "當醫院連最基本的家長彈性排班配合都不願提供時，經驗豐富的護理師提早離職其實一點也不令人意外。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m06.mp3",
+      "prompt": "說話者對資深護理師提早離職的現象持何種態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "批評護理師過度計較個人休假，忽略了照顧病患的專業使命"
+        },
+        {
+          "key": "B",
+          "text": "對醫院早已提供完善的育兒彈性措施卻仍留不住人感到困惑"
+        },
+        {
+          "key": "C",
+          "text": "認為醫院缺乏彈性排班支持是導致人才流失的合理可預期結果"
+        },
+        {
+          "key": "D",
+          "text": "主張剛入行的新手比資深護理師更需要醫院提供彈性排班"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "It's hardly surprising that...（……一點也不令人意外）暗示說話者理解離職原因，並將責任指向醫院不願提供基本彈性配合。",
+      "phraseNote": "hardly surprising（毫不意外）；schedule accommodations（排班彈性配合）",
+      "tip": "聽到 hardly 不要誤以為是「努力地」，hardly surprising 就是「毫不意外、理所當然」。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "briefcase / take pride in",
+      "sentence": "You don't need a tailored suit or a leather briefcase to build a respected career; hands-on caregivers deserve just as much public pride.",
+      "sentenceZh": "你不需要剪裁合身的西裝或皮公事包才能建立受人尊敬的職涯；親身實作的照護者同樣值得社會大眾的敬重與自豪。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m07.mp3",
+      "prompt": "說話者在這句話中倡導什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "照護人員在職場上也應該穿著正式西裝以提升專業形象"
+        },
+        {
+          "key": "B",
+          "text": "社會對專業地位的尊重不該侷限於白領階級，照護工作同樣值得肯定"
+        },
+        {
+          "key": "C",
+          "text": "白領上班族因為工作壓力龐大，其實比照護者更需要外界肯定"
+        },
+        {
+          "key": "D",
+          "text": "年輕人應該優先選擇不需要親身勞動的辦公室職涯路線"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "You don't need... 打破「西裝公事包＝體面專業」的狹隘印象，後半句強調 hands-on caregivers 同樣值得社會敬重。",
+      "phraseNote": "tailored suit（合身西裝）；hands-on（實際動手實作的）",
+      "tip": "分號前後常呈現對照或補充關係，後半句的 deserve just as much 是抓立場的關鍵。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "bonus / reverse",
+      "sentence": "Offering a one-time signing bonus might fill a few urgent openings, but it won't reverse long-term turnover unless daily workloads become manageable.",
+      "sentenceZh": "提供一次性簽約獎金或許能填補幾個緊急職缺，但除非日常工作量變得可負荷，否則無法扭轉長期的離職潮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m08.mp3",
+      "prompt": "說話者認為單靠簽約獎金解決人力短缺的效果如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "能迅速且永久地解決醫療機構長期以來的人員流失難題"
+        },
+        {
+          "key": "B",
+          "text": "因為金額通常過高，反而會導致醫院無法維持日常運作"
+        },
+        {
+          "key": "C",
+          "text": "只對剛畢業的年輕新手有效，對資深員工完全沒有吸引力"
+        },
+        {
+          "key": "D",
+          "text": "僅能暫時應急，若不改善過重的工作量便難以治本"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "might... but won't... unless... 指出簽約獎金只是短期解方，真正關鍵在於改善日常工作量。",
+      "phraseNote": "signing bonus（簽約獎金）；reverse turnover（扭轉離職率）",
+      "tip": "留意 might ... but ... unless ... 的三層邏輯，重點在於「缺了哪個條件就無效」。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "cling to / transformation",
+      "sentence": "Companies that cling to rigid nine-to-five habits will struggle to attract talent as the broader workplace undergoes a historic transformation.",
+      "sentenceZh": "隨著整體職場正經歷一場歷史性的轉型，固守僵化朝九晚五習慣的企業將難以吸引優秀人才。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m09.mp3",
+      "prompt": "說話者對仍堅持僵化上下班制度的企業提出什麼警告？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在職場轉型浪潮下，缺乏彈性的公司恐怕會在徵才上陷入劣勢"
+        },
+        {
+          "key": "B",
+          "text": "朝九晚五的制度歷史悠久，未來仍將是大多數年輕求職者的首選"
+        },
+        {
+          "key": "C",
+          "text": "企業只要提高員工薪水，就不必理會整體職場文化的轉型趨勢"
+        },
+        {
+          "key": "D",
+          "text": "歷史性的職場轉型主要只影響製造業，對辦公室上班族影響有限"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "cling to rigid habits（固守僵化習慣）配上 will struggle to attract talent（將艱難吸引人才），語氣帶有明確的警訊。",
+      "phraseNote": "cling to（固守）；undergo a transformation（經歷轉型）",
+      "tip": "聽到 cling to 常隱含「不知變通、抓著舊事物不放」的微帶批評語氣。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "collaboration / clarity",
+      "sentence": "Good healthcare isn't a solo performance; it depends on clear communication and seamless collaboration across doctors, nurses, and family members.",
+      "sentenceZh": "良好的醫療照護絕非個人獨角戲，它仰賴醫師、護理師與家屬之間清晰的溝通與無縫的合作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m10.mp3",
+      "prompt": "說話者認為優質醫療照護最關鍵的基礎是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "由最資深的主治醫師獨立做出所有治療決策以節省時間"
+        },
+        {
+          "key": "B",
+          "text": "讓病患家屬全權接手住院期間的所有專業護理流程"
+        },
+        {
+          "key": "C",
+          "text": "醫護團隊與病患家屬之間保持明確溝通並緊密協作"
+        },
+        {
+          "key": "D",
+          "text": "盡量減少不同部門之間的互動，以免增加交班時的混亂"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "isn't a solo performance（不是獨角戲）否定單打獨鬥，強調 clear communication 與 seamless collaboration。",
+      "phraseNote": "solo performance（個人獨角戲）；seamless collaboration（無縫合作）",
+      "tip": "注意否定句開頭 isn't A; it depends on B，答案幾乎都對應到後方的 B。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "diverse / patient",
+      "sentence": "Hiring a diverse care staff isn't just about fairness on paper—patients genuinely open up more when caregivers understand their language and background.",
+      "sentenceZh": "聘用多元背景的照護人員不只是為了帳面上的公平——當照護者了解病患的語言與文化背景時，病患真的會更願意敞開心扉。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m11.mp3",
+      "prompt": "說話者為何支持照護機構建立多元化的員工團隊？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為多元聘用能讓機構在政府評鑑的書面報告上獲得額外加分"
+        },
+        {
+          "key": "B",
+          "text": "因為具備相近語言與背景的照護者能實質增進病患的信任與溝通"
+        },
+        {
+          "key": "C",
+          "text": "因為病患普遍偏好由與自己背景完全不同的外籍專家進行治療"
+        },
+        {
+          "key": "D",
+          "text": "因為多元化團隊能大幅減少機構在員工訓練上的時間成本"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "isn't just about fairness on paper（不只是紙上公平）帶出實質好處：病患更願意敞開心扉（open up more）。",
+      "phraseNote": "on paper（在紙面上、形式上）；open up（敞開心扉）",
+      "tip": "破折號後的句子通常是說話者最想強調的實際理由，open up 在這裡指「願意傾訴」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "declining / step into",
+      "sentence": "When my uncle lost his steel-plant job in a declining town, stepping into physical therapy training gave his entire family a fresh start.",
+      "sentenceZh": "當我舅舅在衰退中的城鎮失去鋼鐵廠工作時，踏入物理治療培訓給了他全家人一個全新的開始。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m12.mp3",
+      "prompt": "說話者分享舅舅的經歷，主要是為了表達什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對鋼鐵廠關閉導致地方人口外移感到極度憤怒與無奈"
+        },
+        {
+          "key": "B",
+          "text": "感嘆中高齡勞工離開工廠後幾乎不可能學會任何新技能"
+        },
+        {
+          "key": "C",
+          "text": "認為物理治療的訓練過程過於艱辛，並不適合轉職者嘗試"
+        },
+        {
+          "key": "D",
+          "text": "肯定跨領域轉往照護專業為受產業衰退影響的家庭帶來新希望"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "gave his entire family a fresh start（給全家人嶄新開始）展現出高度正向、肯定的態度，說明轉職照護領域帶來轉機。",
+      "phraseNote": "declining town（衰退中的城鎮）；step into（踏入新領域）",
+      "tip": "抓到關鍵正面片語 a fresh start，就能立刻排除各種悲觀或抱怨的干擾選項。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "coherent / reverse",
+      "sentence": "Without a coherent national plan to fund training and raise wages, individual hospitals can barely scratch the surface of the caregiving shortage.",
+      "sentenceZh": "如果沒有一套條理分明的國家計畫來補助培訓與提高薪資，個別醫院面對照護人力短缺幾乎只是杯水車薪。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m13.mp3",
+      "prompt": "說話者對於解決照護人力短缺的主張為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "需要整合性的全國政策投入資金與加薪，不能只靠單一醫院自行應對"
+        },
+        {
+          "key": "B",
+          "text": "只要各家醫院各自微調班表，就能迅速弭平全國的照護人力缺口"
+        },
+        {
+          "key": "C",
+          "text": "政府不應該介入醫療薪資水準，應交由個別診所自由競爭決定"
+        },
+        {
+          "key": "D",
+          "text": "目前的國家培訓計畫已經相當完善，只剩下宣導力度略顯不足"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Without a coherent national plan..., individual hospitals can barely scratch the surface（幾乎觸不到皮毛／杯水車薪），強調需要國家層級的完整政策。",
+      "phraseNote": "coherent plan（連貫完整的計畫）；barely scratch the surface（僅觸及皮毛、杯水車薪）",
+      "tip": "聽到 barely（幾乎不）搭配 scratch the surface，就知道說話者認為個別醫院的力量遠遠不夠。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "reward / career path",
+      "sentence": "I used to measure every career path by its yearly bonus, until volunteering at a rehab center showed me how deeply rewarding hands-on care can be.",
+      "sentenceZh": "我過去總是以年終獎金來衡量每一條職涯路徑，直到在復健中心擔任志工才讓我體會到親身照護能帶來多深層的成就感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m14.mp3",
+      "prompt": "這段話反映出說話者職涯價值觀發生了什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "發現在復健中心工作其實比想像中更容易領到高額年終獎金"
+        },
+        {
+          "key": "B",
+          "text": "意識到志工服務雖然有意義，但完全無法當成未來的正式職業"
+        },
+        {
+          "key": "C",
+          "text": "不再只以金錢紅利評斷工作價值，開始體會照護助人的內在回報"
+        },
+        {
+          "key": "D",
+          "text": "因為在復健中心的經驗過於辛苦，決定轉往企業界爭取高薪"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "I used to..., until... 是典型的「過去觀念 vs. 現在領悟」轉折句型，呈現從重金錢轉向重視助人成就感。",
+      "phraseNote": "used to（過去曾經）；deeply rewarding（帶來深層成就感的）",
+      "tip": "聽到 I used to ... until ... 時，務必分辨「過去的舊想法」與「後來的真正轉變」。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "bridge the gap / work-life balance",
+      "sentence": "Making paid family leave normal for fathers as well as mothers is one of the smartest ways to bridge the gender gap at work.",
+      "sentenceZh": "讓父親和母親一樣能自然地申請有薪家庭照顧假，是縮小職場性別差距最聰明的方法之一。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m15.mp3",
+      "prompt": "說話者為何提倡讓男性也能普遍使用有薪家庭照顧假？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為男性目前比女性更頻繁地為了照顧長輩而提早退休"
+        },
+        {
+          "key": "B",
+          "text": "因為分擔家庭照顧責任有助於從根本上縮小職場中的性別落差"
+        },
+        {
+          "key": "C",
+          "text": "因為企業提供給父親的休假福利通常比母親更容易審核通過"
+        },
+        {
+          "key": "D",
+          "text": "因為這能讓公司大幅減少聘用正職員工所需要負擔的人事費用"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "one of the smartest ways to bridge the gender gap 明確表達高度贊同，認為男女共享育兒與照顧假能促進職場平權。",
+      "phraseNote": "paid family leave（有薪家庭照顧假）；bridge the gap（縮小差距）",
+      "tip": "留意 as well as（以及、同樣地）與 smartest ways，鎖定說話者大力推薦的平權解方。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "adverse / schedule",
+      "sentence": "Pushing exhausted caregivers through back-to-back double shifts doesn't save money in the long run; it leads to burnout and adverse outcomes for patients.",
+      "sentenceZh": "逼迫精疲力竭的照護人員連續上雙倍班表從長遠來看並不能省錢；這只會導致職業倦怠並對病患造成不利的後果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m16.mp3",
+      "prompt": "說話者對醫療機構要求員工連續加班的做法持何種評價？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這是醫院在人力吃緊時最能有效節省長期開支的務實做法"
+        },
+        {
+          "key": "B",
+          "text": "肯定照護人員只要多領加班費就能維持高品質的病患照顧"
+        },
+        {
+          "key": "C",
+          "text": "指出雖然員工會感到疲倦，但病患的治療成效並不會受到影響"
+        },
+        {
+          "key": "D",
+          "text": "強烈反對這種短視做法，指出它既耗盡員工心力又危及病患安全"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "doesn't save money in the long run（長遠來看並不省錢）加上 burnout（過勞）與 adverse outcomes（不利結果），展現明確反對立場。",
+      "phraseNote": "back-to-back（接連不斷的）；adverse outcomes（不利的後果）",
+      "tip": "in the long run 指「從長遠來看」，搭配否定句直接反駁「加班能省錢」的迷思。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "as of / on the rise",
+      "sentence": "As of this semester, male enrollment in our university's nursing program has doubled, proving that old career stereotypes are finally starting to crack.",
+      "sentenceZh": "截至本學期，我們大學護理系的男性入學人數已經翻倍，證明過往的職業刻板印象終於開始鬆動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m17.mp3",
+      "prompt": "說話者提到護理系男性人數翻倍，想說明什麼趨勢？",
+      "options": [
+        {
+          "key": "A",
+          "text": "該校護理系因為大幅降低入學門檻而吸引許多學生轉系"
+        },
+        {
+          "key": "B",
+          "text": "傳統對護理職業的性別刻板印象正在逐漸被打破"
+        },
+        {
+          "key": "C",
+          "text": "女性學生近年來對報考醫療照護科系的興趣正明顯下滑"
+        },
+        {
+          "key": "D",
+          "text": "護理系畢業生未來的起薪已經確定會比過去整整翻倍"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "proving that old career stereotypes are finally starting to crack（證明舊刻板印象終於開始瓦解），語氣帶有欣喜與肯定。",
+      "phraseNote": "as of this semester（截至本學期）；start to crack（開始鬆動瓦解）",
+      "tip": "crack 原意是「裂開」，在這裡比喻根深蒂固的刻板印象開始鬆動。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "point to / payroll job",
+      "sentence": "Before celebrating record payroll job numbers, economists point to a key detail: many of those new roles are part-time with limited benefits.",
+      "sentenceZh": "在慶祝創紀錄的正式受薪職缺數字之前，經濟學家指出一個關鍵細節：那些新增職位中有許多是福利有限的兼職工作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m18.mp3",
+      "prompt": "經濟學家對創紀錄的就業數字提出什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應該立刻擴大慶祝，因為所有新增職位都提供優渥的退休福利"
+        },
+        {
+          "key": "B",
+          "text": "官方統計完全遺漏了所有兼職勞工，導致數字被嚴重低估"
+        },
+        {
+          "key": "C",
+          "text": "不能只看職缺總數亮眼，還要審視其中兼職比例與福利不足的問題"
+        },
+        {
+          "key": "D",
+          "text": "新增的受薪工作幾乎全都集中在傳統製造業而非服務部門"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Before celebrating..., economists point to a key detail 帶有審慎提醒語氣，指出數字背後存在兼職與福利有限的隱憂。",
+      "phraseNote": "payroll job（正式受薪工作）；limited benefits（有限的福利）",
+      "tip": "聽到 Before celebrating... 就要提高警覺，後面通常會接出潑冷水或提醒注意盲點的細節。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "clarity / transform",
+      "sentence": "Simply buying expensive digital tablets won't transform clinic efficiency unless teams also agree on clear handover routines.",
+      "sentenceZh": "除非團隊同時對清楚的交班流程達成共識，否則光靠添購昂貴的數位平板並無法徹底改變診所的效率。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/m19.mp3",
+      "prompt": "說話者認為提升診所運作效率的關鍵條件是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不能只依賴硬體設備投資，必須搭配明確一致的團隊交班流程"
+        },
+        {
+          "key": "B",
+          "text": "只要為每位護理師配發最新款數位平板，診所效率就會立刻倍增"
+        },
+        {
+          "key": "C",
+          "text": "數位工具往往會干擾醫護溝通，因此診所應全面回復紙本紀錄"
+        },
+        {
+          "key": "D",
+          "text": "診所的預算過於有限，應該優先縮減人員編制以購買科技設備"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Simply buying... won't transform... unless...（除非……否則光靠買設備無法轉型），強調制度流程比硬體更關鍵。",
+      "phraseNote": "handover routine（交班流程）；transform efficiency（徹底提升效率）",
+      "tip": "Simply... won't... unless... 是學測聽力常考的「必要條件」句型，重點放在 unless 之後。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "consecutive / traditional",
+      "sentence": "For ten consecutive years, our career fair featured mostly tech and banking booths, so seeing nursing and therapy teams draw the biggest crowd felt refreshingly different.",
+      "sentenceZh": "連續十年來，我們的職涯博覽會攤位大多以科技業與銀行業為主，因此看到護理與復健治療團隊吸引最多人潮，讓人感覺耳目一新。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/m20.mp3",
+      "prompt": "說話者對今年職涯博覽會的變化抱持什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "對科技業與銀行業今年完全缺席校園博覽會感到相當失望"
+        },
+        {
+          "key": "B",
+          "text": "擔心過多學生同時擠向護理攤位會讓現場動線陷入混亂"
+        },
+        {
+          "key": "C",
+          "text": "認為博覽會十年來一成不變，早已無法反映當前的產業趨勢"
+        },
+        {
+          "key": "D",
+          "text": "對照護與治療專業獲得學生高度關注感到新鮮且正面欣喜"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "felt refreshingly different（感覺耳目一新）傳遞出說話者對學生職涯選擇更多元化的正面驚喜。",
+      "phraseNote": "for ten consecutive years（連續十年）；refreshingly different（令人耳目一新）",
+      "tip": "抓到關鍵感受詞 refreshingly（令人耳目一新地），就能準確判斷說話者是正向欣喜而非抱怨。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you hear that women now outnumber men in our city's payroll workforce?",
+      "stemZh": "你聽說我們城市的正式受薪勞動力中，女性人數現在已經超過男性了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L09/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I forgot my locker number again this morning.",
+          "zh": "對啊，我今天早上又忘記置物櫃號碼了。",
+          "audio": "sail-listening/audio/G2-L09/r01_a.mp3",
+          "trap": "音近／同字陷阱：聽到 outnumber 中的 number 就聯想到置物櫃號碼。"
+        },
+        {
+          "key": "B",
+          "text": "Really? I bet the surge in healthcare jobs played a huge role.",
+          "zh": "真的嗎？我敢說醫療照護職缺激增佔了很大的原因。",
+          "audio": "sail-listening/audio/G2-L09/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the payroll office only opens on Tuesday afternoons.",
+          "zh": "沒有，薪資辦公室只在星期二下午開放。",
+          "audio": "sail-listening/audio/G2-L09/r01_c.mp3",
+          "trap": "同字陷阱：把 payroll workforce（受薪勞動力）誤解成發薪辦公室。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, our gym doesn't have enough workout machines.",
+          "zh": "其實我們健身房的運動器材不太夠。",
+          "audio": "sail-listening/audio/G2-L09/r01_d.mp3",
+          "trap": "音近陷阱：把 workforce（勞動力）誤聽成 workout（健身運動）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "women outnumber men in workforce ↔ surge in healthcare jobs played a huge role",
+      "explanation": "對方分享城市受薪女性人數超越男性的趨勢，(B) 驚訝回應並合理推測與醫療照護職缺激增有關，最符合自然對話。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "How is your older brother adjusting to his new night shift at the rehab clinic?",
+      "stemZh": "你哥哥在復健診所的新夜班適應得怎麼樣？",
+      "stemAudio": "sail-listening/audio/G2-L09/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "He bought a brand-new white shirt for the interview.",
+          "zh": "他為了面試買了一件全新的白襯衫。",
+          "audio": "sail-listening/audio/G2-L09/r02_a.mp3",
+          "trap": "音近陷阱：把 shift（輪班）誤聽成 shirt（襯衫）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the library closes at nine o'clock on weekdays.",
+          "zh": "沒有，圖書館平日九點就關門了。",
+          "audio": "sail-listening/audio/G2-L09/r02_b.mp3",
+          "trap": "答非所問：未回應哥哥上夜班的適應狀況。"
+        },
+        {
+          "key": "C",
+          "text": "He decided to ship the heavy boxes by express mail.",
+          "zh": "他決定用快遞寄出那些沉重的箱子。",
+          "audio": "sail-listening/audio/G2-L09/r02_c.mp3",
+          "trap": "音近陷阱：把 shift（班次）聽成 ship（寄送）。"
+        },
+        {
+          "key": "D",
+          "text": "It was tiring at first, but he loves helping patients recover.",
+          "zh": "一開始很累，但他很喜歡協助病患康復的感覺。",
+          "audio": "sail-listening/audio/G2-L09/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "adjusting to night shift at rehab clinic ↔ tiring at first, but loves helping patients recover",
+      "explanation": "問句詢問哥哥對復健診所夜班的適應情況，(D) 先提初期疲憊再轉折肯定工作的成就感，完全切合語境。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Why do labor analysts contend that caregiving jobs are less vulnerable during a recession?",
+      "stemZh": "為什麼勞動分析師主張照護工作在經濟衰退期間比較不容易受衝擊？",
+      "stemAudio": "sail-listening/audio/G2-L09/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because families still need medical and elder care no matter how the economy performs.",
+          "zh": "因為無論景氣表現如何，家庭依然需要醫療與長輩照護。",
+          "audio": "sail-listening/audio/G2-L09/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because our class recess was shortened to ten minutes this week.",
+          "zh": "因為我們班這週的下課時間縮短成十分鐘。",
+          "audio": "sail-listening/audio/G2-L09/r03_b.mp3",
+          "trap": "音近陷阱：把 recession（經濟衰退）誤聽成 recess（下課休息）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, those glass bowls are far too valuable to leave outside.",
+          "zh": "對，那些玻璃碗太貴重了，不能留在室外。",
+          "audio": "sail-listening/audio/G2-L09/r03_c.mp3",
+          "trap": "音近陷阱：把 vulnerable（脆弱的）誤聽成 valuable（貴重的）。"
+        },
+        {
+          "key": "D",
+          "text": "I'm quite content with the seat near the classroom window.",
+          "zh": "我對教室靠窗的座位相當滿意。",
+          "audio": "sail-listening/audio/G2-L09/r03_d.mp3",
+          "trap": "音近陷阱：把 contend（主張）誤聽成 content（滿意的）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "less vulnerable during a recession ↔ still need care no matter how the economy performs",
+      "explanation": "Why 問句詢問照護工作抗不景氣的原因，(A) 清楚點出醫療與長照屬於剛性需求，不受景氣起落影響。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Do you think a more flexible schedule would help retain experienced nurses?",
+      "stemZh": "你覺得更彈性的班表有助於留住經驗豐富的護理師嗎？",
+      "stemAudio": "sail-listening/audio/G2-L09/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, I can check the train schedule on my phone right now.",
+          "zh": "當然，我現在就能用手機查火車時刻表。",
+          "audio": "sail-listening/audio/G2-L09/r04_a.mp3",
+          "trap": "同字陷阱：看到 schedule 就想到火車時刻表，忽略職場排班語境。"
+        },
+        {
+          "key": "B",
+          "text": "No, my cousin hasn't returned the nursing textbook yet.",
+          "zh": "還沒，我表姊還沒歸還那本護理課本。",
+          "audio": "sail-listening/audio/G2-L09/r04_b.mp3",
+          "trap": "音近陷阱：把 retain（留住）誤聽成 return（歸還）。"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—many of them only leave because rigid hours clash with family duties.",
+          "zh": "絕對會——他們當中許多人離職，純粹是因為僵化班表與家庭責任衝突。",
+          "audio": "sail-listening/audio/G2-L09/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer exercising at the park before breakfast.",
+          "zh": "其實我比較喜歡在早餐前去公園運動。",
+          "audio": "sail-listening/audio/G2-L09/r04_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "flexible schedule help retain nurses ↔ rigid hours clash with family duties",
+      "explanation": "問句探討彈性排班是否能留住資深護理師，(C) 明確肯定並說明僵化時數與家庭照顧衝突的痛點，最合邏輯。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Isn't it encouraging that male enrollment in nursing school has been on the rise lately?",
+      "stemZh": "護理系男性入學人數最近持續上升，這不是很令人鼓舞嗎？",
+      "stemAudio": "sail-listening/audio/G2-L09/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I usually rise before six to catch the school bus.",
+          "zh": "對啊，我平常六點前就起床趕校車了。",
+          "audio": "sail-listening/audio/G2-L09/r05_a.mp3",
+          "trap": "同字陷阱：把 on the rise（上升中）誤解成字面的「起床」。"
+        },
+        {
+          "key": "B",
+          "text": "No, I didn't check my email before leaving home.",
+          "zh": "沒有，我出門前沒有檢查電子郵件。",
+          "audio": "sail-listening/audio/G2-L09/r05_b.mp3",
+          "trap": "音近陷阱：把 male（男性的）誤聽成 mail（郵件）！"
+        },
+        {
+          "key": "C",
+          "text": "I hope the rice in the cafeteria isn't too dry today.",
+          "zh": "我希望今天餐廳的米飯不會太乾。",
+          "audio": "sail-listening/audio/G2-L09/r05_c.mp3",
+          "trap": "音近陷阱：把 rise（上升）與 rice（米飯）混淆。"
+        },
+        {
+          "key": "D",
+          "text": "It really is—more students are finally looking past outdated gender stereotypes.",
+          "zh": "真的很棒——越來越多學生終於不再受限於過時的性別刻板印象。",
+          "audio": "sail-listening/audio/G2-L09/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "male enrollment on the rise ↔ looking past outdated gender stereotypes",
+      "explanation": "對方稱讚護理系男性人數攀升令人鼓舞，(D) 認同並補充「學生終於跨越過時的性別刻板印象」，銜接最自然。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "What kind of hands-on experience do vocational health students get before graduation?",
+      "stemZh": "技職醫護科系的學生在畢業前會獲得什麼樣的親身實作經驗？",
+      "stemAudio": "sail-listening/audio/G2-L09/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They spend a whole semester assisting therapists at community rehab centers.",
+          "zh": "他們會花整個學期在社區復健中心協助治療師。",
+          "audio": "sail-listening/audio/G2-L09/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Please keep both hands on the steering wheel while driving.",
+          "zh": "開車時請把雙手放在方向盤上。",
+          "audio": "sail-listening/audio/G2-L09/r06_b.mp3",
+          "trap": "同字陷阱：將 hands-on（實作的）誤解成字面上的「手放上去」。"
+        },
+        {
+          "key": "C",
+          "text": "Our graduation ceremony will be held in the main auditorium.",
+          "zh": "我們的畢業典禮將在主禮堂舉行。",
+          "audio": "sail-listening/audio/G2-L09/r06_c.mp3",
+          "trap": "答非所問：只提到畢業典禮地點，未回答實作內容。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the summer vacation starts right after final exams.",
+          "zh": "對，暑假就在期末考結束後立刻開始。",
+          "audio": "sail-listening/audio/G2-L09/r06_d.mp3",
+          "trap": "音近陷阱：把 vocational（技職的）誤聽成 vacation（假期）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "hands-on experience before graduation ↔ spend a semester assisting therapists at rehab centers",
+      "explanation": "What 問句詢問醫護技職生的實作訓練內容，(A) 具體說明在社區復健中心協助治療師整學期，切中問題。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Why did the hospital decide to offer signing bonuses for weekend caregivers?",
+      "stemZh": "醫院為什麼決定為假日照護人員提供簽約獎金？",
+      "stemAudio": "sail-listening/audio/G2-L09/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the basketball team won a bonus point at the buzzer.",
+          "zh": "因為籃球隊在壓哨時獲得了額外加分。",
+          "audio": "sail-listening/audio/G2-L09/r07_a.mp3",
+          "trap": "同字陷阱：看到 bonus 就聯想到球賽加分。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already signed the permission slip for Friday's trip.",
+          "zh": "不用，我已經簽好星期五校外教學的家長同意書了。",
+          "audio": "sail-listening/audio/G2-L09/r07_b.mp3",
+          "trap": "同字陷阱：聽到 signing 就誤以為在講簽同意書。"
+        },
+        {
+          "key": "C",
+          "text": "They're facing a severe staff shortage and needed a faster way to recruit.",
+          "zh": "他們正面臨嚴重的人力短缺，需要更快的方式招募人手。",
+          "audio": "sail-listening/audio/G2-L09/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, my weekends are mostly spent studying for math.",
+          "zh": "其實我週末大多都在念數學。",
+          "audio": "sail-listening/audio/G2-L09/r07_d.mp3",
+          "trap": "文意離題：只談自己的週末安排，未回答醫院決策原因。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "offer signing bonuses ↔ facing a severe staff shortage and needed a faster way to recruit",
+      "explanation": "Why 問句探詢醫院發放假日簽約獎金的動機，(C) 直接點出人力嚴重短缺、急需招募的背景，最為合理。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How can managers reduce hidden gender bias during job interviews?",
+      "stemZh": "主管在求職面試過程中可以如何減少隱性性別偏見？",
+      "stemAudio": "sail-listening/audio/G2-L09/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The department store usually attracts more buyers during holiday sales.",
+          "zh": "百貨公司在節慶特賣期間通常會吸引更多買家。",
+          "audio": "sail-listening/audio/G2-L09/r08_a.mp3",
+          "trap": "音近陷阱：把 bias（偏見）誤聽成 buyers（買家）！"
+        },
+        {
+          "key": "B",
+          "text": "Using structured questions and mixed interview panels really helps keep things fair.",
+          "zh": "採用結構化提問與多元組成的面試小組，真的能維持公平性。",
+          "audio": "sail-listening/audio/G2-L09/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the interview room is on the third floor near the elevator.",
+          "zh": "不是，面試室在三樓電梯旁邊。",
+          "audio": "sail-listening/audio/G2-L09/r08_c.mp3",
+          "trap": "答非所問：題幹問「如何做（How）」，選項卻回答地點。"
+        },
+        {
+          "key": "D",
+          "text": "I think they hid the spare keys behind the front desk.",
+          "zh": "我想他們把備用鑰匙藏在櫃檯後面了。",
+          "audio": "sail-listening/audio/G2-L09/r08_d.mp3",
+          "trap": "同字陷阱：抓到 hidden（隱藏的）就錯聯想到藏鑰匙。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "reduce hidden gender bias ↔ structured questions and mixed panels keep things fair",
+      "explanation": "How 問句尋求降低面試偏見的具體作法，(B) 提出結構化問題與多元面試小組，直接且專業。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Your dad used to work at a traditional factory, didn't he? What is he doing now?",
+      "stemZh": "你爸爸以前在傳統工廠上班，對吧？他現在在做什麼工作？",
+      "stemAudio": "sail-listening/audio/G2-L09/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, our town holds a traditional lantern parade every February.",
+          "zh": "對，我們鎮上每年二月都會舉辦傳統提燈遊行。",
+          "audio": "sail-listening/audio/G2-L09/r09_a.mp3",
+          "trap": "同字陷阱：只抓到 traditional 就跑題談慶典。"
+        },
+        {
+          "key": "B",
+          "text": "No, he hasn't checked the factory warranty on our fridge yet.",
+          "zh": "還沒，他還沒確認我們冰箱的原廠保固。",
+          "audio": "sail-listening/audio/G2-L09/r09_b.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "C",
+          "text": "He's planning to paint the living room wall this Saturday.",
+          "zh": "他打算這個星期六粉刷客廳牆壁。",
+          "audio": "sail-listening/audio/G2-L09/r09_c.mp3",
+          "trap": "答非所問：只說週末家務，未回答目前職業。"
+        },
+        {
+          "key": "D",
+          "text": "He retrained last year and now works as a medical equipment technician.",
+          "zh": "他去年接受了再培訓，現在擔任醫療設備技術員。",
+          "audio": "sail-listening/audio/G2-L09/r09_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "used to work at factory; what doing now ↔ retrained and works as medical equipment technician",
+      "explanation": "對方詢問父親離開傳統工廠後的現職，(D) 說明經過再培訓轉任醫療設備技術員，呼應本回職場轉型主題。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "What makes interpersonal communication so vital when caring for elderly patients?",
+      "stemZh": "在照顧年長病患時，為什麼人際溝通如此關鍵？",
+      "stemAudio": "sail-listening/audio/G2-L09/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warm conversation eases their anxiety and helps caregivers spot small health changes.",
+          "zh": "溫暖的對話能緩解他們的焦慮，也能幫助照護者察覺細微的健康變化。",
+          "audio": "sail-listening/audio/G2-L09/r10_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, international flights usually arrive at Terminal Two.",
+          "zh": "沒錯，國際航班通常會抵達第二航廈。",
+          "audio": "sail-listening/audio/G2-L09/r10_b.mp3",
+          "trap": "音近陷阱：把 interpersonal（人際的）誤聽成 international（國際的）！"
+        },
+        {
+          "key": "C",
+          "text": "You need a lot of patience when waiting in line for concert tickets.",
+          "zh": "排隊買演唱會門票時需要很大的耐心。",
+          "audio": "sail-listening/audio/G2-L09/r10_c.mp3",
+          "trap": "音近陷阱：把 patients（病患）誤聽成 patience（耐心）！"
+        },
+        {
+          "key": "D",
+          "text": "No, my grandfather already turned off the television.",
+          "zh": "沒有，我爺爺已經把電視關掉了。",
+          "audio": "sail-listening/audio/G2-L09/r10_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "interpersonal communication vital for elderly patients ↔ warm conversation eases anxiety and spots health changes",
+      "explanation": "問句詢問人際溝通對長輩照護的重要性，(A) 具體點出安撫焦慮與及早察覺健康異狀兩大功能，最精準。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Do you think higher wages alone can reverse the shortage of home caregivers?",
+      "stemZh": "你覺得光靠提高薪資就能扭轉居家照護人力的短缺嗎？",
+      "stemAudio": "sail-listening/audio/G2-L09/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, let me reverse the car carefully out of the driveway.",
+          "zh": "當然，讓我小心把車倒出車道。",
+          "audio": "sail-listening/audio/G2-L09/r11_a.mp3",
+          "trap": "同字陷阱：把 reverse（扭轉趨勢）誤解成開車倒車。"
+        },
+        {
+          "key": "B",
+          "text": "No, we still have plenty of storage space in the basement.",
+          "zh": "不用，我們地下室還有很多儲藏空間。",
+          "audio": "sail-listening/audio/G2-L09/r11_b.mp3",
+          "trap": "音近陷阱：把 shortage（短缺）誤聽成 storage（儲藏）！"
+        },
+        {
+          "key": "C",
+          "text": "Better pay helps, of course, yet safer workloads and respect matter just as much.",
+          "zh": "較好的薪資當然有幫助，但更安全的工作量與尊重也同樣重要。",
+          "audio": "sail-listening/audio/G2-L09/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, I reserved two seats at the restaurant for seven o'clock.",
+          "zh": "對，我已經在餐廳訂了七點的兩個位子。",
+          "audio": "sail-listening/audio/G2-L09/r11_d.mp3",
+          "trap": "音近陷阱：把 reverse（反轉）誤聽成 reserve（預訂）！"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "higher wages alone reverse shortage ↔ better pay helps, yet workloads and respect matter just as much",
+      "explanation": "問句探討「單靠加薪」是否足夠，(C) 先肯定加薪再補充工作量與尊重同樣重要，展現成熟的思辨回應。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why does the clinic stress clarity so much during nurse shift handovers?",
+      "stemZh": "這家診所為什麼在護理師交班時如此強調清晰明確？",
+      "stemAudio": "sail-listening/audio/G2-L09/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because our school charity club raised funds for local shelters.",
+          "zh": "因為我們學校的慈善社為當地收容所募款。",
+          "audio": "sail-listening/audio/G2-L09/r12_a.mp3",
+          "trap": "音近陷阱：把 clarity（清晰度）誤聽成 charity（慈善）！"
+        },
+        {
+          "key": "B",
+          "text": "Even one unclear note about medicine dosage could put a patient at risk.",
+          "zh": "哪怕是一筆模糊的用藥劑量紀錄，都可能讓病患陷入風險。",
+          "audio": "sail-listening/audio/G2-L09/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, I felt less stressed after finishing my history essay.",
+          "zh": "其實我寫完歷史報告後覺得壓力小多了。",
+          "audio": "sail-listening/audio/G2-L09/r12_c.mp3",
+          "trap": "同字陷阱：把動詞 stress（強調）誤解成名詞「壓力」。"
+        },
+        {
+          "key": "D",
+          "text": "No, the morning shift starts thirty minutes earlier on Mondays.",
+          "zh": "不是，星期一的早班提早三十分鐘開始。",
+          "audio": "sail-listening/audio/G2-L09/r12_d.mp3",
+          "trap": "答非所問：未解釋為何重視交班清晰度。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "stress clarity during handovers ↔ unclear note about medicine dosage puts patient at risk",
+      "explanation": "Why 問句詢問交班時強調明確性的理由，(B) 具體指出用藥紀錄模糊可能危及病患安全，完全命中要害。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "What did the career counselor point to as the fastest-growing field for our generation?",
+      "stemZh": "職涯輔導老師指出哪個領域是我們這一代成長最快的產業？",
+      "stemAudio": "sail-listening/audio/G2-L09/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She highlighted healthcare, rehabilitation, and senior support services.",
+          "zh": "她特別強調醫療照護、復健與高齡支持服務。",
+          "audio": "sail-listening/audio/G2-L09/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "She pointed to the green exit sign near the back door.",
+          "zh": "她指向後門附近的綠色出口標誌。",
+          "audio": "sail-listening/audio/G2-L09/r13_b.mp3",
+          "trap": "同字陷阱：把 point to（指出某趨勢）誤解成實際用手指著某物。"
+        },
+        {
+          "key": "C",
+          "text": "No, the soccer field is still too muddy after yesterday's storm.",
+          "zh": "不行，昨天暴風雨過後足球場還是太泥濘了。",
+          "audio": "sail-listening/audio/G2-L09/r13_c.mp3",
+          "trap": "同字陷阱：把 field（專業領域）誤解成草地／球場。"
+        },
+        {
+          "key": "D",
+          "text": "I scored five more points on this week's English quiz.",
+          "zh": "我這週的英文小考多拿了五分。",
+          "audio": "sail-listening/audio/G2-L09/r13_d.mp3",
+          "trap": "同字陷阱：聽到 point 就聯想到考試分數。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "point to fastest-growing field ↔ highlighted healthcare, rehabilitation, and senior support",
+      "explanation": "問句詢問輔導老師點出的高成長領域，(A) 用 highlighted 呼應 point to，並列出醫療照護與復健等領域，最為精準。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Has your aunt's small clinic made any workplace accommodations for new parents?",
+      "stemZh": "你阿姨的小診所有為新手父母提供任何職場彈性配合措施嗎？",
+      "stemAudio": "sail-listening/audio/G2-L09/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the hotel accommodations near the station were super clean.",
+          "zh": "有啊，車站附近的旅館住宿超級乾淨。",
+          "audio": "sail-listening/audio/G2-L09/r14_a.mp3",
+          "trap": "同字陷阱：把職場 accommodation（彈性調整）誤解成飯店住宿！"
+        },
+        {
+          "key": "B",
+          "text": "No, my parents didn't attend the clinic's opening ceremony.",
+          "zh": "沒有，我爸媽沒有參加診所的開幕典禮。",
+          "audio": "sail-listening/audio/G2-L09/r14_b.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "C",
+          "text": "She recommended taking vitamin C during cold season.",
+          "zh": "她建議在感冒季節多補充維他命 C。",
+          "audio": "sail-listening/audio/G2-L09/r14_c.mp3",
+          "trap": "音近陷阱：把 accommodation 誤聯想成 recommend（建議）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, she lets them swap morning shifts and take paid family leave.",
+          "zh": "有喔，她允許他們調換早班，也能申請有薪家庭照顧假。",
+          "audio": "sail-listening/audio/G2-L09/r14_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "workplace accommodations for new parents ↔ swap morning shifts and take paid family leave",
+      "explanation": "workplace accommodations 在職場指彈性配合措施，(D) 具體舉出換班與有薪家庭假兩個實例，精準回應。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How did your older sister build such a coherent career plan so early in college?",
+      "stemZh": "你姊姊怎麼會在大學這麼早的階段就建立出如此條理分明的職涯規劃？",
+      "stemAudio": "sail-listening/audio/G2-L09/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Actually, she prefers wearing casual clothes to campus.",
+          "zh": "其實她比較喜歡穿休閒服裝去校園。",
+          "audio": "sail-listening/audio/G2-L09/r15_a.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "B",
+          "text": "No, the architect hasn't finished drawing the floor plan yet.",
+          "zh": "還沒，建築師還沒畫完平面設計圖。",
+          "audio": "sail-listening/audio/G2-L09/r15_b.mp3",
+          "trap": "同字陷阱：把 career plan（職涯規劃）誤解成建築平面圖。"
+        },
+        {
+          "key": "C",
+          "text": "She shadowed two therapists during summer breaks and mapped out every license step.",
+          "zh": "她在暑假期間見習了兩位治療師，並把每個考照步驟都規劃清楚。",
+          "audio": "sail-listening/audio/G2-L09/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "She said the new campus cafe makes really great coffee.",
+          "zh": "她說校園裡的新咖啡廳煮的咖啡非常棒。",
+          "audio": "sail-listening/audio/G2-L09/r15_d.mp3",
+          "trap": "文意離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "build a coherent career plan ↔ shadowed therapists and mapped out every license step",
+      "explanation": "How 問句探詢姊姊如何規劃出條理分明的職涯藍圖，(C) 描述見習與逐步規劃考照的實際行動，自然貼切。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Don't you think modern companies should do more to bridge the gender wage gap?",
+      "stemZh": "你不覺得現代企業應該更積極縮小性別薪資差距嗎？",
+      "stemAudio": "sail-listening/audio/G2-L09/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the city is building a wide steel bridge over the river.",
+          "zh": "對啊，市府正在河上建造一座寬闊的鋼鐵大橋。",
+          "audio": "sail-listening/audio/G2-L09/r16_a.mp3",
+          "trap": "同字陷阱：把 bridge the gap（縮小差距）誤聽成字面上的造橋！"
+        },
+        {
+          "key": "B",
+          "text": "Absolutely—publishing transparent pay ranges would be a great first step.",
+          "zh": "完全同意——公開透明的薪資區間會是很棒的第一步。",
+          "audio": "sail-listening/audio/G2-L09/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the bookstore next door is having a clearance sale today.",
+          "zh": "不是，隔壁書店今天正在舉行出清特賣。",
+          "audio": "sail-listening/audio/G2-L09/r16_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "I usually read at least twenty pages before going to sleep.",
+          "zh": "我睡前通常至少會讀二十頁書。",
+          "audio": "sail-listening/audio/G2-L09/r16_d.mp3",
+          "trap": "音近陷阱：把 wage（薪資）誤聽成 page（頁數）！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "bridge the gender wage gap ↔ publishing transparent pay ranges",
+      "explanation": "對方徵詢對縮小性別薪資差距的意見，(B) 強烈贊同並提出公開透明薪資區間的具體第一步，非常自然。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why do some people still cling to the idea that caregiving is mostly women's work?",
+      "stemZh": "為什麼有些人至今仍固守「照護主要是女性工作」的觀念？",
+      "stemAudio": "sail-listening/audio/G2-L09/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Old cultural habits fade slowly, even after the job market has already shifted.",
+          "zh": "舊有的文化習慣消退得很慢，即使勞動市場早已發生轉變。",
+          "audio": "sail-listening/audio/G2-L09/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the cleaning staff comes in after six every evening.",
+          "zh": "因為清潔人員每天晚上六點過後才會進來。",
+          "audio": "sail-listening/audio/G2-L09/r17_b.mp3",
+          "trap": "音近陷阱：把 cling（固守）誤聽成 cleaning（清潔）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I already finished my share of the group poster.",
+          "zh": "不用了，我已經完成我負責的那部分小組海報。",
+          "audio": "sail-listening/audio/G2-L09/r17_c.mp3",
+          "trap": "文意離題。"
+        },
+        {
+          "key": "D",
+          "text": "I'm glad the wet towel dried quickly in the warm breeze.",
+          "zh": "我很高興濕毛巾在暖風中很快就乾了。",
+          "audio": "sail-listening/audio/G2-L09/r17_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "cling to old idea ↔ old cultural habits fade slowly even after market shifted",
+      "explanation": "Why 問句詢問性別刻板印象殘留的原因，(A) 指出文化慣性改變慢於勞動市場變遷，切合題旨。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "What struck you most about the town's economic transformation over the past decade?",
+      "stemZh": "過去十年間這座城鎮的經濟轉型，最讓你印象深刻的是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L09/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the public transportation pass costs less for students.",
+          "zh": "不是，學生買大眾運輸月票比較便宜。",
+          "audio": "sail-listening/audio/G2-L09/r18_a.mp3",
+          "trap": "音近陷阱：把 transformation（轉型）誤聽成 transportation（運輸）！"
+        },
+        {
+          "key": "B",
+          "text": "Thankfully, lightning never struck the old clock tower.",
+          "zh": "幸好閃電從未擊中那座古老的鐘樓。",
+          "audio": "sail-listening/audio/G2-L09/r18_b.mp3",
+          "trap": "同字陷阱：把 struck you most（最令你印象深刻）誤解成被雷擊中。"
+        },
+        {
+          "key": "C",
+          "text": "Seeing an empty textile factory rebuilt into a busy eldercare training center.",
+          "zh": "看到一座空蕩蕩的紡織廠改建成熱鬧的長照培訓中心。",
+          "audio": "sail-listening/audio/G2-L09/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, our class visited the science museum last decade.",
+          "zh": "對，我們班十年前參觀過科學博物館。",
+          "audio": "sail-listening/audio/G2-L09/r18_d.mp3",
+          "trap": "邏輯矛盾且答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "town's economic transformation ↔ empty textile factory rebuilt into eldercare training center",
+      "explanation": "What struck you most 詢問最令人震撼的轉型畫面，(C) 以舊紡織廠化身忙碌長照培訓中心為例，生動貼題。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How does close collaboration between doctors and nurses improve patient outcomes?",
+      "stemZh": "醫師與護理師之間的緊密合作，是如何改善病患的治療成果的？",
+      "stemAudio": "sail-listening/audio/G2-L09/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We're planning a small celebration after the final concert.",
+          "zh": "我們打算在期末音樂會後辦一場小型慶祝會。",
+          "audio": "sail-listening/audio/G2-L09/r19_a.mp3",
+          "trap": "音近陷阱：把 collaboration（合作）誤聽成 celebration（慶祝）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the nurse's station is right across from the waiting room.",
+          "zh": "不是，護理站就在候診室正對面。",
+          "audio": "sail-listening/audio/G2-L09/r19_b.mp3",
+          "trap": "答非所問：題幹問「如何改善」，選項卻回答位置。"
+        },
+        {
+          "key": "C",
+          "text": "I think the doctor forgot to close the examination door.",
+          "zh": "我想醫生忘了關上診間的門。",
+          "audio": "sail-listening/audio/G2-L09/r19_c.mp3",
+          "trap": "同字陷阱：把 close（緊密的，/kloʊs/）誤解成動詞關門（/kloʊz/）。"
+        },
+        {
+          "key": "D",
+          "text": "When they share observations openly, treatment plans get adjusted much faster.",
+          "zh": "當他們坦誠分享觀察紀錄時，治療計畫就能更快獲得調整。",
+          "audio": "sail-listening/audio/G2-L09/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "close collaboration improve outcomes ↔ share observations openly, adjust treatment plans faster",
+      "explanation": "問句詢問醫護合作帶來的好處，(D) 說明共享臨床觀察可加速調整治療計畫，邏輯清晰合理。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Are you worried that stepping into a nursing career might feel less prestigious than finance?",
+      "stemZh": "你會不會擔心踏入護理職涯看起來不如金融業體面風光？",
+      "stemAudio": "sail-listening/audio/G2-L09/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Watch your step—the hallway floor was just mopped.",
+          "zh": "小心腳下——走廊地板剛拖過。",
+          "audio": "sail-listening/audio/G2-L09/r20_a.mp3",
+          "trap": "同字陷阱：看到 stepping into 就聯想到小心腳步。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all; I'd take genuine pride in work that directly heals people.",
+          "zh": "一點也不會；我會對能直接療癒他人的工作感到由衷自豪。",
+          "audio": "sail-listening/audio/G2-L09/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I finally finished paying off my bicycle last month.",
+          "zh": "對啊，我上個月終於把腳踏車的款項付清了。",
+          "audio": "sail-listening/audio/G2-L09/r20_c.mp3",
+          "trap": "音近陷阱：把 finance（金融業）誤聽成 finally（終於）或聯想付款。"
+        },
+        {
+          "key": "D",
+          "text": "No, the bank branch closes at three thirty on Fridays.",
+          "zh": "沒有，銀行分行星期五三點半就打烊了。",
+          "audio": "sail-listening/audio/G2-L09/r20_d.mp3",
+          "trap": "答非所問。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "worried less prestigious ↔ Not at all; take genuine pride in work that directly heals",
+      "explanation": "對方詢問是否擔心護理工作不如金融業風光，(B) 乾脆否認並強調助人療癒帶來的由衷自豪，回應有力。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "As of last spring, women outnumbered men in city clinics.",
+      "zh": "截至去年春天，市立診所中的女性人數已超過男性。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd01.mp3",
+      "hint": "句首是表示「截至某時間點」的兩字片語，動詞用過去式。",
+      "phraseNote": "as of（截至……）；outnumber（在數量上超過）",
+      "tip": "As of 連讀自然，outnumbered 結尾的 /d/ 音在 men 之前會略微弱化。"
+    },
+    {
+      "id": "fd02",
+      "text": "Demand for skilled caregivers shows no sign of slowing down.",
+      "zh": "市場對專業照護人員的需求毫無減緩的跡象。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd02.mp3",
+      "hint": "先抓出主詞「需求」與修飾「照護人員」的形容詞，再聽四字否定片語。",
+      "phraseNote": "show no sign of（毫無……的跡象）",
+      "tip": "sign of 連讀滑順，注意 shows 配合單數主詞 Demand 要加 -s。"
+    },
+    {
+      "id": "fd03",
+      "text": "Traditional factory jobs often prove vulnerable during a severe recession.",
+      "zh": "傳統工廠工作在嚴重經濟衰退期間往往顯得脆弱。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd03.mp3",
+      "hint": "注意連綴動詞 prove 搭配形容詞，以及句尾的「嚴重經濟衰退」。",
+      "phraseNote": "prove vulnerable（顯得脆弱）；severe recession（嚴重衰退）",
+      "tip": "vulnerable 音節較多，別和 valuable 混淆；severe 重音在第二音節。"
+    },
+    {
+      "id": "fd04",
+      "text": "Warm interpersonal skills help nurses converse calmly with anxious patients.",
+      "zh": "溫暖的人際技巧能幫助護理師冷靜地與焦慮的病患交談。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd04.mp3",
+      "hint": "留意句首兩個形容詞組與動詞「交談」，以及句尾的複數名詞。",
+      "phraseNote": "interpersonal skills（人際技巧）；converse with（與……交談）",
+      "tip": "nurses 複數音 /ɪz/ 要聽清楚，patients（病患）與 patience（耐心）同音須靠語境辨別。"
+    },
+    {
+      "id": "fd05",
+      "text": "Labor analysts point to aging populations as the main shift.",
+      "zh": "勞動分析師指出，高齡化人口是這波主要轉變的原因。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd05.mp3",
+      "hint": "句中包含表示「指出」的兩字動詞片語，以及「高齡化人口」。",
+      "phraseNote": "point to（指出、指向）",
+      "tip": "analysts 結尾 -sts 子音群快唸時容易模糊，寫的時候別漏掉複數 s。"
+    },
+    {
+      "id": "fd06",
+      "text": "Flexible schedules make room for parents balancing work and caregiving.",
+      "zh": "彈性班表為兼顧工作與照護的父母騰出了空間。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd06.mp3",
+      "hint": "注意表示「騰出空間」的三字片語，以及後方分詞片語修飾父母。",
+      "phraseNote": "flexible schedule（彈性班表）；make room for（為……騰出空間）",
+      "tip": "schedules 複數尾音輕柔，balancing 與 caregiving 都是動名詞／分詞尾音 -ing。"
+    },
+    {
+      "id": "fd07",
+      "text": "Many young graduates are choosing to step into caregiving careers.",
+      "zh": "許多年輕畢業生正選擇踏入照護相關的職涯。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd07.mp3",
+      "hint": "留意現在進行式與表示「踏入某領域」的片語動詞。",
+      "phraseNote": "step into（踏入、進入某角色）",
+      "tip": "step into 連讀時 /p/ 與母音 /ɪ/ 相接非常自然，注意 graduates 的複數尾音。"
+    },
+    {
+      "id": "fd08",
+      "text": "Hidden gender bias can discourage talented men from nursing school.",
+      "zh": "隱性的性別偏見可能會讓有才華的男性對護校卻步。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd08.mp3",
+      "hint": "注意動詞「使卻步」的搭配介系詞 from，以及句首三字主詞。",
+      "phraseNote": "gender bias（性別偏見）；discourage sb. from（使某人對……卻步）",
+      "tip": "bias 唸 /ˈbaɪəs/ 兩個音節，別和 buyers 混淆；talented 的 -ed 尾音清晰。"
+    },
+    {
+      "id": "fd09",
+      "text": "Close team collaboration brings clarity during busy hospital shift handovers.",
+      "zh": "緊密的團隊合作能在繁忙的醫院交班期間帶來清晰度。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd09.mp3",
+      "hint": "注意單數主詞配第三人稱單數動詞，以及「清晰度」的名詞拼法。",
+      "phraseNote": "team collaboration（團隊合作）；shift handovers（輪班交接）",
+      "tip": "collaboration 重音在 -ra-，clarity 避免誤聽成 charity。"
+    },
+    {
+      "id": "fd10",
+      "text": "Our northern town underwent a historic transformation over ten years.",
+      "zh": "我們北部的城鎮在十年間經歷了一場歷史性的轉型。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd10.mp3",
+      "hint": "留意動詞「經歷」的過去式，以及「歷史性的轉型」搭配。",
+      "phraseNote": "undergo a historic transformation（經歷歷史性轉型）",
+      "tip": "underwent 是 undergo 的不規則過去式；historic 前面搭配冠詞 a。"
+    },
+    {
+      "id": "fd11",
+      "text": "Small workplace accommodations can prevent skilled staff from quitting early.",
+      "zh": "微小的職場彈性配合能防止專業員工提早離職。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd11.mp3",
+      "hint": "注意 prevent sb. from V-ing 句型，以及「彈性配合」的複數拼法。",
+      "phraseNote": "workplace accommodations（職場彈性配合措施）",
+      "tip": "accommodations 有雙寫 c 與雙寫 m，拼寫時要特別留意；staff 為集合名詞不加 s。"
+    },
+    {
+      "id": "fd12",
+      "text": "Higher wages and respectful treatment could reverse the nursing shortage.",
+      "zh": "更高的薪資與受尊重的待遇或許能扭轉護理人力短缺。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd12.mp3",
+      "hint": "主詞由兩個名詞片語並列組成，動詞為表示「扭轉」的單字。",
+      "phraseNote": "reverse a shortage（扭轉短缺）",
+      "tip": "注意 reverse（反轉）與 reserve（預訂），以及 shortage（短缺）與 storage（儲藏）的區別。"
+    },
+    {
+      "id": "fd13",
+      "text": "Vocational colleges provide valuable hands-on experience at local health centers.",
+      "zh": "技職院校在當地健康中心提供寶貴的親身實作經驗。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd13.mp3",
+      "hint": "留意開頭的「技職」形容詞與連字號複合形容詞「親身實作的」。",
+      "phraseNote": "hands-on experience（親身實作經驗）",
+      "tip": "vocational 別誤寫成 vacation；experience 在此作不可數名詞不加 s。"
+    },
+    {
+      "id": "fd14",
+      "text": "My brother takes genuine pride in supporting elderly community residents.",
+      "zh": "我哥哥真心以協助社區裡的年長住民為榮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd14.mp3",
+      "hint": "先抓出表示「以……為榮」的三字慣用語，後方接動名詞。",
+      "phraseNote": "take pride in（以……為榮）",
+      "tip": "takes pride in 連讀緊密，pride 結尾 /d/ 與 in 連音聽起來像 /praɪdɪn/。"
+    },
+    {
+      "id": "fd15",
+      "text": "Transparent pay policies help employers bridge the gender wage gap.",
+      "zh": "透明的薪資政策能協助雇主縮小性別薪資差距。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd15.mp3",
+      "hint": "注意 help sb. + 原形動詞，以及句尾表示「縮小差距」的片語。",
+      "phraseNote": "bridge the gap（縮小差距）；transparent（透明的）",
+      "tip": "employers（雇主）重音在第二音節，要跟字尾重音的 employees 區分。"
+    },
+    {
+      "id": "fd16",
+      "text": "Enrollment in physical therapy programs has been steadily on the rise.",
+      "zh": "物理治療課程的入學人數一直呈現穩定上升的趨勢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd16.mp3",
+      "hint": "句尾包含表示「持續上升中」的三字介系詞片語，時態為現在完成式。",
+      "phraseNote": "on the rise（正在上升中）",
+      "tip": "steadily 副詞修飾狀態，rise 結尾為濁音 /z/，別寫成 rice。"
+    },
+    {
+      "id": "fd17",
+      "text": "Companies that cling to outdated rules often lose diverse talent.",
+      "zh": "固守過時規定的企業往往會流失多元化的人才。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd17.mp3",
+      "hint": "句中有關係子句修飾「企業」，包含「固守」的片語動詞。",
+      "phraseNote": "cling to（固守）；diverse talent（多元人才）",
+      "tip": "cling（緊抓）母音短促，diverse 重音在第二音節 -verse。"
+    },
+    {
+      "id": "fd18",
+      "text": "Long double shifts cause severe fatigue and adverse patient outcomes.",
+      "zh": "長時間的雙倍班次會導致嚴重疲勞與不利的病患結果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd18.mp3",
+      "hint": "主詞為複數名詞配原形動詞，句尾有兩個平行的負面結果。",
+      "phraseNote": "adverse outcomes（不利的後果）",
+      "tip": "fatigue 字尾 -gue 不發音唸 /fəˈtiːɡ/；adverse 別聽成 advance。"
+    },
+    {
+      "id": "fd19",
+      "text": "Not every respected professional carries a briefcase to work daily.",
+      "zh": "並非每位受人尊敬的專業人士每天都提著公事包上班。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L09/fd19.mp3",
+      "hint": "句首為部分否定結構「並非每一個」，注意第三人稱單數動詞變化。",
+      "phraseNote": "carry a briefcase（提公事包）",
+      "tip": "respected 與 expected 音近，carries 記得去 y 加 ies。"
+    },
+    {
+      "id": "fd20",
+      "text": "Helping people recover brings a deep reward no bonus replaces.",
+      "zh": "協助人們康復所帶來的深層回報，是任何獎金都無法取代的。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L09/fd20.mp3",
+      "hint": "句首以動名詞片語當單數主詞，句尾省略了受格關係代名詞。",
+      "phraseNote": "deep reward（深層回報）；bonus（獎金）",
+      "tip": "brings 與 replaces 皆須配合單數主詞加 -s，reward 別誤聽成 award。"
+    }
+  ]
+}

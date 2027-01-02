@@ -1,0 +1,3097 @@
+{
+  "id": "G2-L03",
+  "num": 3,
+  "label": "第 03 回：外來入侵種如何改寫城市鳥類生態",
+  "enTitle": "Loud Neighbors: How an Invasive Bird Took Over Urban Parks",
+  "relatedReading": "對應高二閱讀第 3 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "screech",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "刺耳的尖叫聲；發出尖銳聲響",
+      "colloc": "a loud screech at dawn（黎明時刺耳的叫聲）",
+      "ex": "A flock of noisy birds let out a sharp screech outside my window.",
+      "exZh": "一群吵鬧的鳥在我窗外發出了刺耳的尖叫聲。",
+      "audioW": "sail-listening/audio/G2-L03/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "invasive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "外來入侵種的；侵入性的",
+      "colloc": "an invasive bird species（外來入侵鳥種）",
+      "ex": "Biologists warned that invasive birds are reshaping park ecosystems nationwide.",
+      "exZh": "生物學家警告，外來入侵鳥類正在重塑全國的公園生態系。",
+      "audioW": "sail-listening/audio/G2-L03/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "alien",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "外來的；陌生的；外來物種",
+      "colloc": "alien plants and animals（外來動植物）",
+      "ex": "Strict airport inspections help prevent alien insects from entering local farms.",
+      "exZh": "嚴格的機場檢疫有助於防止外來昆蟲進入本地農田。",
+      "audioW": "sail-listening/audio/G2-L03/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "invasion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "入侵；大量湧入",
+      "colloc": "slow down a biological invasion（減緩生物入侵）",
+      "ex": "The rapid invasion of urban parks surprised even experienced wildlife researchers.",
+      "exZh": "城市公園遭到迅速入侵的情況，連經驗豐富的野生動物研究員都感到驚訝。",
+      "audioW": "sail-listening/audio/G2-L03/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "invader",
+      "type": "word",
+      "pos": "n.",
+      "zh": "入侵者；外來侵入物種",
+      "colloc": "a bold feathered invader（大膽的羽翼入侵者）",
+      "ex": "Once a hardy invader settles in a city, removing it becomes costly.",
+      "exZh": "一旦強韌的外來入侵物種在城市定居，清除它就會變得代價高昂。",
+      "audioW": "sail-listening/audio/G2-L03/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "flourish",
+      "type": "word",
+      "pos": "v.",
+      "zh": "繁茂；興盛；蓬勃發展",
+      "colloc": "flourish in urban environments（在城市環境中蓬勃繁衍）",
+      "ex": "Adaptable birds easily flourish near busy markets where leftover food is plentiful.",
+      "exZh": "適應力強的鳥類很容易在廚餘充沛的熱鬧市場附近蓬勃繁衍。",
+      "audioW": "sail-listening/audio/G2-L03/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "struggle",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "掙扎；艱難維生；奮鬥",
+      "colloc": "struggle to find nesting sites（苦於尋找築巢地點）",
+      "ex": "Many native songbirds struggle to survive when louder newcomers take over trees.",
+      "exZh": "當更吵雜的外來新成員占據樹林時，許多本土鳴禽便難以存活。",
+      "audioW": "sail-listening/audio/G2-L03/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "attribute",
+      "type": "word",
+      "pos": "v.",
+      "zh": "歸因於；把……歸功於",
+      "colloc": "attribute success to adaptability（將成功歸因於適應力）",
+      "ex": "Scientists attribute the newcomer's spread to its fearless behavior around people.",
+      "exZh": "科學家將這種新來鳥類的擴散歸因於牠在人群周圍毫無畏懼的行為。",
+      "audioW": "sail-listening/audio/G2-L03/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "rapid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "迅速的；急劇的",
+      "colloc": "a rapid rise in numbers（數量急劇上升）",
+      "ex": "Birdwatchers recorded a rapid decline in native sparrows over just five years.",
+      "exZh": "賞鳥人士在短短五年內就記錄到本土麻雀數量急劇下滑。",
+      "audioW": "sail-listening/audio/G2-L03/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "adaptability",
+      "type": "word",
+      "pos": "n.",
+      "zh": "適應力；適應能力",
+      "colloc": "remarkable adaptability（驚人的適應力）",
+      "ex": "Remarkable adaptability allows certain urban birds to nest on traffic lights.",
+      "exZh": "驚人的適應力讓某些城市鳥類甚至能在紅綠燈上築巢。",
+      "audioW": "sail-listening/audio/G2-L03/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "aggression",
+      "type": "word",
+      "pos": "n.",
+      "zh": "攻擊性；侵略行為",
+      "colloc": "display fierce aggression（展現強烈的攻擊性）",
+      "ex": "The dark birds showed fierce aggression whenever smaller finches approached the feeder.",
+      "exZh": "每當體型較小的雀鳥靠近餵食器時，這些深色鳥類就會展現強烈攻擊性。",
+      "audioW": "sail-listening/audio/G2-L03/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "rare",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "稀有的；罕見的",
+      "colloc": "a rare native songbird（稀有的本土鳴禽）",
+      "ex": "Spotting a rare forest thrush in the downtown park thrilled our biology club.",
+      "exZh": "在市中心公園發現一隻稀有的森林鶇鳥，讓我們的生物社興奮不已。",
+      "audioW": "sail-listening/audio/G2-L03/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "narrow",
+      "type": "word",
+      "pos": "adj./v.",
+      "zh": "狹窄的；有限的；縮小",
+      "colloc": "a narrow diet range（狹窄的食性範圍）",
+      "ex": "Animals with a narrow habitat preference face greater danger during city growth.",
+      "exZh": "棲地偏好狹窄的動物在城市擴張過程中面臨更大的危機。",
+      "audioW": "sail-listening/audio/G2-L03/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "habitat",
+      "type": "word",
+      "pos": "n.",
+      "zh": "棲息地；自然環境",
+      "colloc": "protect natural habitats（保護自然棲息地）",
+      "ex": "Clearing old trees destroyed the primary habitat of several local owl pairs.",
+      "exZh": "砍伐老樹摧毀了好幾對本地貓頭鷹的主要棲息地。",
+      "audioW": "sail-listening/audio/G2-L03/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "exploit",
+      "type": "word",
+      "pos": "v.",
+      "zh": "充分利用；開發；剝削",
+      "colloc": "exploit urban food sources（充分利用城市食物來源）",
+      "ex": "Clever city birds quickly learn to exploit open trash cans and outdoor cafes.",
+      "exZh": "聰明的城市鳥類很快學會充分利用敞開的垃圾桶與戶外咖啡座。",
+      "audioW": "sail-listening/audio/G2-L03/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "array",
+      "type": "word",
+      "pos": "n.",
+      "zh": "大批；各式各樣的集合",
+      "colloc": "a rich array of insects（各式各樣的昆蟲）",
+      "ex": "The wetland park supports a rich array of migratory birds each autumn.",
+      "exZh": "這座濕地公園每年秋天都能養育各式各樣的候鳥。",
+      "audioW": "sail-listening/audio/G2-L03/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "source",
+      "type": "word",
+      "pos": "n.",
+      "zh": "來源；源頭；出處",
+      "colloc": "a steady food source（穩定的食物來源）",
+      "ex": "Outdoor fruit stalls provide a steady source of easy meals for bold flocks.",
+      "exZh": "露天水果攤為大膽的鳥群提供了穩定且唾手可得的食物來源。",
+      "audioW": "sail-listening/audio/G2-L03/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "territorial",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有領域性的；領土的",
+      "colloc": "highly territorial behavior（高度領域性的行為）",
+      "ex": "Territorial birds fiercely chase rivals away from their chosen branches every spring.",
+      "exZh": "具領域性的鳥類每年春天都會兇猛地把競爭者趕離牠們選定的樹枝。",
+      "audioW": "sail-listening/audio/G2-L03/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "alternate",
+      "type": "word",
+      "pos": "v./adj.",
+      "zh": "交替；輪流；交替的",
+      "colloc": "alternate nesting duties（輪流承擔育雛任務）",
+      "ex": "Both parent birds alternate guarding the nest and searching for insects nearby.",
+      "exZh": "親鳥雙方會輪流看守鳥巢以及到附近尋找昆蟲。",
+      "audioW": "sail-listening/audio/G2-L03/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "aggressive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "具攻擊性的；強勢的",
+      "colloc": "an aggressive rival（具攻擊性的競爭者）",
+      "ex": "Aggressive newcomers often steal finished nests instead of building their own.",
+      "exZh": "具攻擊性的外來鳥類常常直接搶奪現成的鳥巢，而不是自己搭建。",
+      "audioW": "sail-listening/audio/G2-L03/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "dominate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "主導；支配；占據優勢",
+      "colloc": "dominate public parks（稱霸公共公園）",
+      "ex": "Within a single decade, one noisy species came to dominate most city squares.",
+      "exZh": "在短短十年間，單一吵雜的物種便逐漸稱霸了大多數城市廣場。",
+      "audioW": "sail-listening/audio/G2-L03/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "intrude",
+      "type": "word",
+      "pos": "v.",
+      "zh": "闖入；侵擾",
+      "colloc": "intrude on a quiet neighborhood（侵擾寧靜的社區）",
+      "ex": "Loud flocks sometimes intrude into school hallways looking for dropped snacks.",
+      "exZh": "吵鬧的鳥群有時會闖進學校走廊尋找掉落的零食。",
+      "audioW": "sail-listening/audio/G2-L03/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "troublesome",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "令人困擾的；棘手的",
+      "colloc": "a troublesome pest（令人困擾的害鳥）",
+      "ex": "Farmers called the fruit-eating flocks the most troublesome visitors of the harvest season.",
+      "exZh": "農民稱這群偷吃水果的鳥群是收成季最令人困擾的不速之客。",
+      "audioW": "sail-listening/audio/G2-L03/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "newcomer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "新來者；外來新成員",
+      "colloc": "an unwelcome newcomer（不受歡迎的新來者）",
+      "ex": "Local birds had no natural defense against the aggressive feathered newcomer.",
+      "exZh": "本土鳥類對這種具攻擊性的羽翼新來者毫無天生的防禦能力。",
+      "audioW": "sail-listening/audio/G2-L03/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "agricultural",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "農業的；農耕的",
+      "colloc": "agricultural losses（農業損失）",
+      "ex": "Large flocks damaged ripening orchards and caused serious agricultural losses last summer.",
+      "exZh": "龐大的鳥群去年夏天啃食成熟果園，造成嚴重的農業損失。",
+      "audioW": "sail-listening/audio/G2-L03/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "protective",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "保護的；防護的",
+      "colloc": "install protective netting（架設防護網）",
+      "ex": "Growers placed protective nets over berry fields to keep hungry birds out.",
+      "exZh": "果農在莓果田上方架設防護網，以阻擋飢餓的鳥群靠近。",
+      "audioW": "sail-listening/audio/G2-L03/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "spot",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "發現；認出；地點",
+      "colloc": "spot a bright yellow bill（認出亮黃色的鳥喙）",
+      "ex": "You can easily spot these birds by the white patches on their wings.",
+      "exZh": "你可以憑翅膀上的白色斑塊輕易認出這些鳥類。",
+      "audioW": "sail-listening/audio/G2-L03/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "blur",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "使模糊；界線變得不清",
+      "colloc": "blur natural borders（模糊自然界線）",
+      "ex": "Global shipping routes have begun to blur ancient boundaries between distant ecosystems.",
+      "exZh": "全球航運路線已開始模糊遙遠生態系之間古老的自然界線。",
+      "audioW": "sail-listening/audio/G2-L03/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "reveal",
+      "type": "word",
+      "pos": "v.",
+      "zh": "揭示；顯示；透露",
+      "colloc": "reveal hidden ecological shifts（揭示潛藏的生態變化）",
+      "ex": "Long-term surveys reveal how quickly urban wildlife balance can shift without notice.",
+      "exZh": "長期調查揭示了城市野生動物的平衡如何在不知不覺中迅速改變。",
+      "audioW": "sail-listening/audio/G2-L03/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "complexity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "複雜性；錯綜複雜",
+      "colloc": "the complexity of wildlife control（野生動物管理的複雜性）",
+      "ex": "Public debates over bird removal highlight the complexity of urban conservation policies.",
+      "exZh": "關於移除鳥類的公開辯論凸顯了城市保育政策的複雜性。",
+      "audioW": "sail-listening/audio/G2-L03/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "acknowledge",
+      "type": "word",
+      "pos": "v.",
+      "zh": "承認；認可；認知到",
+      "colloc": "acknowledge an urgent problem（承認迫切的問題）",
+      "ex": "City officials finally acknowledged that ignoring the booming bird population worsened crop damage.",
+      "exZh": "市府官員終於承認，忽視暴增的鳥群數量讓農作物損害更加惡化。",
+      "audioW": "sail-listening/audio/G2-L03/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "spread",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "擴散；蔓延；分布範圍",
+      "colloc": "curb the rapid spread（遏止迅速擴散）",
+      "ex": "Released pet birds often spread from downtown parks to quiet mountain villages.",
+      "exZh": "被棄養的寵物鳥經常從市中心公園擴散到寧靜的山區村落。",
+      "audioW": "sail-listening/audio/G2-L03/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "reject",
+      "type": "word",
+      "pos": "v.",
+      "zh": "拒絕；否決；排斥",
+      "colloc": "reject harsh chemical methods（否決嚴苛的化學手段）",
+      "ex": "Many residents strongly reject poisoning programs because they could harm harmless wildlife.",
+      "exZh": "許多居民強烈反對投毒計畫，因為這可能傷害無辜的野生動物。",
+      "audioW": "sail-listening/audio/G2-L03/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "species",
+      "type": "word",
+      "pos": "n.",
+      "zh": "物種；種類",
+      "colloc": "endangered native species（瀕危本土物種）",
+      "ex": "Protecting native bird species requires steady cooperation between scientists and ordinary citizens.",
+      "exZh": "保護本土鳥類物種需要科學家與一般民眾持續合作。",
+      "audioW": "sail-listening/audio/G2-L03/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "urge",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "呼籲；強烈建議；督促",
+      "colloc": "urge stricter pet laws（呼籲更嚴格的寵物法規）",
+      "ex": "Conservation groups urge pet owners never to release exotic birds into city parks.",
+      "exZh": "保育團體呼籲飼主千萬不要將外來寵物鳥放生到城市公園。",
+      "audioW": "sail-listening/audio/G2-L03/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "take over",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "占據；接管；取代",
+      "colloc": "take over urban parks（占據城市公園）",
+      "ex": "Within ten years, invasive birds managed to take over almost every park bench.",
+      "exZh": "不到十年間，外來入侵鳥類便幾乎占據了公園裡的每一張長椅。",
+      "audioW": "sail-listening/audio/G2-L03/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "come down to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "歸結於……；說到底就是……",
+      "colloc": "come down to two key traits（歸結於兩項關鍵特質）",
+      "ex": "The newcomer's rapid victory seems to come down to teamwork and fearless adaptability.",
+      "exZh": "這種新來鳥類的迅速勝出，說到底似乎歸結於團隊合作與大膽的適應力。",
+      "audioW": "sail-listening/audio/G2-L03/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "drive away",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "趕走；驅離",
+      "colloc": "drive away native songbirds（驅離本土鳴禽）",
+      "ex": "Noisy flocks frequently dive at smaller birds to drive them away from food.",
+      "exZh": "吵雜的鳥群經常俯衝向較小的鳥類，藉此將牠們從食物旁趕走。",
+      "audioW": "sail-listening/audio/G2-L03/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "a wide array of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "各式各樣的；大量的",
+      "colloc": "feed on a wide array of foods（以各式各樣的食物為食）",
+      "ex": "Urban scavengers survive well because they eat a wide array of leftover foods.",
+      "exZh": "城市食腐鳥類之所以存活良好，是因為牠們能吃各式各樣的剩餘食物。",
+      "audioW": "sail-listening/audio/G2-L03/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "die out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "滅絕；逐漸消失",
+      "colloc": "prevent rare birds from dying out（防止稀有鳥類滅絕）",
+      "ex": "Without safer nesting zones, some fragile native birds could gradually die out locally.",
+      "exZh": "如果沒有更安全的築巢區域，某些脆弱的本土鳥類可能會在當地逐漸消失。",
+      "audioW": "sail-listening/audio/G2-L03/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "at the expense of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "以犧牲……為代價",
+      "colloc": "thrive at the expense of native wildlife（以犧牲本土野生動物為代價而繁盛）",
+      "ex": "One aggressive invader should not flourish at the expense of ten native species.",
+      "exZh": "單一具攻擊性的入侵種不該以犧牲十種本土物種為代價來繁盛。",
+      "audioW": "sail-listening/audio/G2-L03/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "compete for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "爭奪；競爭……",
+      "colloc": "compete for limited tree cavities（爭奪有限的樹洞）",
+      "ex": "Native owls and invasive newcomers constantly compete for the same hollow tree trunks.",
+      "exZh": "本土貓頭鷹與外來入侵鳥種不斷爭奪相同的中空樹幹。",
+      "audioW": "sail-listening/audio/G2-L03/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take turns",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "輪流；交替進行",
+      "colloc": "take turns guarding the eggs（輪流看守鳥蛋）",
+      "ex": "Mated pairs take turns watching for danger while their partner collects twigs nearby.",
+      "exZh": "配對的親鳥會輪流警戒危險，同時讓伴侶到附近蒐集樹枝。",
+      "audioW": "sail-listening/audio/G2-L03/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "blur the line between",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "模糊……之間的界線",
+      "colloc": "blur the line between wild and urban（模糊荒野與城市的界線）",
+      "ex": "International pet trade continues to blur the line between native and distant regions.",
+      "exZh": "國際寵物貿易持續模糊本土與遙遠地區之間的自然界線。",
+      "audioW": "sail-listening/audio/G2-L03/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "pose a threat to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "對……構成威脅",
+      "colloc": "pose a threat to orchard harvests（對果園收成構成威脅）",
+      "ex": "Unchecked invasive flocks can pose a serious threat to small family fruit farms.",
+      "exZh": "未受控的外來鳥群可能對小型家庭果園構成嚴重威脅。",
+      "audioW": "sail-listening/audio/G2-L03/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "rule out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "排除（可能性或方案）",
+      "colloc": "rule out cruel removal plans（排除殘忍的移除方案）",
+      "ex": "After listening to local citizens, officials decided to rule out chemical bait completely.",
+      "exZh": "聽取當地民眾意見後，官員決定完全排除使用化學誘餌的方案。",
+      "audioW": "sail-listening/audio/G2-L03/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "strike a balance",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "取得平衡",
+      "colloc": "strike a balance between compassion and ecology（在同情心與生態之間取得平衡）",
+      "ex": "Wildlife managers must strike a careful balance between humane treatment and ecological protection.",
+      "exZh": "野生動物管理者必須在人道對待與生態保護之間取得謹慎的平衡。",
+      "audioW": "sail-listening/audio/G2-L03/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "crowd out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "排擠掉；使……失去生存空間",
+      "colloc": "crowd out quieter native birds（排擠掉較安靜的本土鳥類）",
+      "ex": "Aggressive flocks quickly crowd out shy native birds from neighborhood green spaces.",
+      "exZh": "強勢的鳥群很快就將害羞的本土鳥類從社區綠地排擠出去。",
+      "audioW": "sail-listening/audio/G2-L03/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "keep an eye on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "密切注意；持續觀察",
+      "colloc": "keep an eye on nesting colonies（密切注意築巢群落）",
+      "ex": "Student volunteers help biologists keep an eye on new nests along the riverfront.",
+      "exZh": "學生志工協助生物學家密切觀察河岸沿線新出現的鳥巢。",
+      "audioW": "sail-listening/audio/G2-L03/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "in the long run",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從長遠來看；長遠而言",
+      "colloc": "protect biodiversity in the long run（長遠而言保護生物多樣性）",
+      "ex": "Banning careless pet imports will save cities millions of dollars in the long run.",
+      "exZh": "禁止草率的寵物進口，從長遠來看將為城市省下數百萬美元。",
+      "audioW": "sail-listening/audio/G2-L03/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L03/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although these invasive birds first arrived as escaped pets, they quickly dominated city parks.",
+      "zh": "雖然這些外來入侵鳥類最初只是逃脫的寵物，牠們卻迅速稱霸了城市公園。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c01.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " these ",
+        {
+          "blank": "invasive"
+        },
+        " birds first arrived as ",
+        {
+          "blank": "escaped"
+        },
+        " pets, they quickly ",
+        {
+          "blank": "dominated"
+        },
+        " city ",
+        {
+          "blank": "parks"
+        },
+        "."
+      ],
+      "choices": [
+        "invasive",
+        "barks",
+        "escorted",
+        "parks",
+        "Although",
+        "invaded",
+        "dominated",
+        "damaged",
+        "escaped"
+      ],
+      "phraseNote": "Although 引導讓步子句，對比「原本只是逃逸寵物」與「迅速稱霸公園」的反差。",
+      "tip": "留意 escaped 的無聲尾音 /t/ 與 dominated 的 /ɪd/ 音節，別把 invasive 和 invaded 混淆。"
+    },
+    {
+      "id": "c02",
+      "text": "Early joggers frequently complain about the sharp screech echoing from crowded banyan trees.",
+      "zh": "晨跑民眾經常抱怨從茂密榕樹間傳來的刺耳尖叫聲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c02.mp3",
+      "tokens": [
+        "Early ",
+        {
+          "blank": "joggers"
+        },
+        " ",
+        {
+          "blank": "frequently"
+        },
+        " complain about the ",
+        {
+          "blank": "sharp"
+        },
+        " ",
+        {
+          "blank": "screech"
+        },
+        " echoing from ",
+        {
+          "blank": "crowded"
+        },
+        " banyan trees."
+      ],
+      "choices": [
+        "screech",
+        "jokers",
+        "joggers",
+        "sharp",
+        "clouded",
+        "fluently",
+        "frequently",
+        "crowded",
+        "speech"
+      ],
+      "phraseNote": "frequently（經常）搭配 complain about（抱怨……）；sharp screech 指尖銳刺耳的叫聲。",
+      "tip": "screech（尖叫）與 speech（演說）尾音相同，注意開頭的 /skr/ 輔音群。"
+    },
+    {
+      "id": "c03",
+      "text": "Biologists attribute the newcomer's rapid success to its bold adaptability around busy streets.",
+      "zh": "生物學家將這種新來鳥類的迅速成功，歸因於牠在繁忙街道旁大膽的適應力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c03.mp3",
+      "tokens": [
+        "Biologists ",
+        {
+          "blank": "attribute"
+        },
+        " the ",
+        {
+          "blank": "newcomer's"
+        },
+        " ",
+        {
+          "blank": "rapid"
+        },
+        " success to its ",
+        {
+          "blank": "bold"
+        },
+        " ",
+        {
+          "blank": "adaptability"
+        },
+        " around busy streets."
+      ],
+      "choices": [
+        "newcomer's",
+        "rapid",
+        "attribute",
+        "contribute",
+        "bold",
+        "bald",
+        "ability",
+        "rabbit",
+        "adaptability"
+      ],
+      "phraseNote": "attribute A to B（把 A 歸因於 B）是高二學術聽力核心結構，務必和 contribute to 區分。",
+      "tip": "rapid（迅速的）和 rabbit（兔子）僅差子音清濁，搭配 success 語意立判。"
+    },
+    {
+      "id": "c04",
+      "text": "While hardy invaders flourish near night markets, fragile native songbirds struggle to find food.",
+      "zh": "當強韌的外來入侵者於夜市附近蓬勃繁衍時，脆弱的本土鳴禽卻苦於覓食。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c04.mp3",
+      "tokens": [
+        "While ",
+        {
+          "blank": "hardy"
+        },
+        " ",
+        {
+          "blank": "invaders"
+        },
+        " ",
+        {
+          "blank": "flourish"
+        },
+        " near night markets, ",
+        {
+          "blank": "fragile"
+        },
+        " ",
+        {
+          "blank": "native"
+        },
+        " songbirds struggle to find food."
+      ],
+      "choices": [
+        "hardy",
+        "flourish",
+        "flour",
+        "native",
+        "fragile",
+        "invaders",
+        "investors",
+        "nature",
+        "hearty"
+      ],
+      "phraseNote": "While 在句首表對比（而……），將外來種的 flourish（興盛）與本土種的 struggle（掙扎）並置。",
+      "tip": "invaders（入侵者）與 investors（投資人）音節節奏接近，注意中間的 /veɪd/ 音。"
+    },
+    {
+      "id": "c05",
+      "text": "Unlike rare forest birds with narrow habitats, urban flocks easily exploit outdoor food stalls.",
+      "zh": "不像棲地狹窄的稀有森林鳥類，城市鳥群能輕易充分利用露天食物攤販。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c05.mp3",
+      "tokens": [
+        "Unlike ",
+        {
+          "blank": "rare"
+        },
+        " forest birds with ",
+        {
+          "blank": "narrow"
+        },
+        " ",
+        {
+          "blank": "habitats"
+        },
+        ", urban ",
+        {
+          "blank": "flocks"
+        },
+        " easily ",
+        {
+          "blank": "exploit"
+        },
+        " outdoor food stalls."
+      ],
+      "choices": [
+        "exploit",
+        "hollow",
+        "rare",
+        "flocks",
+        "narrow",
+        "raw",
+        "habitats",
+        "explore",
+        "habits"
+      ],
+      "phraseNote": "Unlike（不像……）開頭建立對比；exploit 在生態語境中常譯為「充分利用（資源）」。",
+      "tip": "habitats（棲息地）與 habits（習慣）字首相同，聽清楚多出來的 -at- 音節與複數 -s。"
+    },
+    {
+      "id": "c06",
+      "text": "Because these clever birds eat a wide array of scraps, they rarely lack reliable food sources.",
+      "zh": "因為這些聰明的鳥類能吃各式各樣的剩食，牠們很少缺乏可靠的食物來源。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c06.mp3",
+      "tokens": [
+        "Because these ",
+        {
+          "blank": "clever"
+        },
+        " birds eat a wide ",
+        {
+          "blank": "array"
+        },
+        " of ",
+        {
+          "blank": "scraps"
+        },
+        ", they rarely ",
+        {
+          "blank": "lack"
+        },
+        " reliable food ",
+        {
+          "blank": "sources"
+        },
+        "."
+      ],
+      "choices": [
+        "scraps",
+        "sources",
+        "lock",
+        "straps",
+        "sauces",
+        "lack",
+        "delay",
+        "array",
+        "clever"
+      ],
+      "phraseNote": "a wide array of（各式各樣的）是高級學術搭配，比 a lot of 更精準自然。",
+      "tip": "sources（來源）與 sauces（醬汁）在美式發音非常接近，靠前面的 food 與上下文分辨。"
+    },
+    {
+      "id": "c07",
+      "text": "During breeding season, territorial pairs fiercely drive smaller rivals away from tall streetlights.",
+      "zh": "在繁殖季節，具領域性的成對鳥類會兇猛地將體型較小的競爭者趕離高聳的路燈。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c07.mp3",
+      "tokens": [
+        "During ",
+        {
+          "blank": "breeding"
+        },
+        " season, ",
+        {
+          "blank": "territorial"
+        },
+        " pairs ",
+        {
+          "blank": "fiercely"
+        },
+        " ",
+        {
+          "blank": "drive"
+        },
+        " smaller ",
+        {
+          "blank": "rivals"
+        },
+        " away from tall streetlights."
+      ],
+      "choices": [
+        "bleeding",
+        "arrivals",
+        "breeding",
+        "territorial",
+        "fiercely",
+        "freely",
+        "dive",
+        "drive",
+        "rivals"
+      ],
+      "phraseNote": "drive ... away（趕走、驅離）常搭配 territorial（有領域性的）與 rivals（競爭者）。",
+      "tip": "breeding（繁殖）與 bleeding（流血）差在 /r/ 和 /l/，fiercely 重音在首音節。"
+    },
+    {
+      "id": "c08",
+      "text": "To protect their eggs, both parents alternate guarding the nest and hunting nearby insects.",
+      "zh": "為了保護鳥蛋，親鳥雙方會輪流看守鳥巢以及獵捕附近的昆蟲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c08.mp3",
+      "tokens": [
+        "To ",
+        {
+          "blank": "protect"
+        },
+        " their ",
+        {
+          "blank": "eggs"
+        },
+        ", both parents ",
+        {
+          "blank": "alternate"
+        },
+        " ",
+        {
+          "blank": "guarding"
+        },
+        " the nest and ",
+        {
+          "blank": "hunting"
+        },
+        " nearby insects."
+      ],
+      "choices": [
+        "guarding",
+        "protest",
+        "hunting",
+        "alter",
+        "haunting",
+        "eggs",
+        "protect",
+        "guiding",
+        "alternate"
+      ],
+      "phraseNote": "alternate + V-ing（輪流做……）為高二重點動詞用法，等同於 take turns。",
+      "tip": "guarding（看守）與 guiding（引導）母音不同，hunting（獵捕）別聽成 haunting（縈繞）。"
+    },
+    {
+      "id": "c09",
+      "text": "Their aggressive behavior eventually crowds out quieter local birds from neighborhood green spaces.",
+      "zh": "牠們具攻擊性的行為最終將較安靜的本土鳥類排擠出社區綠地。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c09.mp3",
+      "tokens": [
+        "Their ",
+        {
+          "blank": "aggressive"
+        },
+        " ",
+        {
+          "blank": "behavior"
+        },
+        " eventually ",
+        {
+          "blank": "crowds"
+        },
+        " out ",
+        {
+          "blank": "quieter"
+        },
+        " local birds from ",
+        {
+          "blank": "neighborhood"
+        },
+        " green spaces."
+      ],
+      "choices": [
+        "neighborhood",
+        "behavior",
+        "clouds",
+        "crowds",
+        "aggressive",
+        "quieter",
+        "progressive",
+        "impressive",
+        "quitter"
+      ],
+      "phraseNote": "crowd out（排擠掉、搶占生存空間）在生態與經濟新聞聽力中都極常見。",
+      "tip": "crowds（排擠）與 clouds（雲朵）靠 /r/ 與 /l/ 區分，quieter 有三個音節。"
+    },
+    {
+      "id": "c10",
+      "text": "Several troublesome flocks intruded into nearby orchards and ruined ripening fruit overnight.",
+      "zh": "好幾群令人困擾的鳥群闖進附近的果園，一夜之間毀壞了即將成熟的水果。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c10.mp3",
+      "tokens": [
+        "Several ",
+        {
+          "blank": "troublesome"
+        },
+        " flocks ",
+        {
+          "blank": "intruded"
+        },
+        " into ",
+        {
+          "blank": "nearby"
+        },
+        " ",
+        {
+          "blank": "orchards"
+        },
+        " and ruined ",
+        {
+          "blank": "ripening"
+        },
+        " fruit overnight."
+      ],
+      "choices": [
+        "nearby",
+        "included",
+        "ripening",
+        "terrifying",
+        "nearly",
+        "orchards",
+        "orders",
+        "intruded",
+        "troublesome"
+      ],
+      "phraseNote": "intrude into（闖入……）；nearby 作形容詞修飾 orchards（果園）。",
+      "tip": "intruded（闖入）與 included（包含）尾音相同，注意中間的 /truːd/。"
+    },
+    {
+      "id": "c11",
+      "text": "To cut agricultural losses, local growers stretched protective netting over their berry rows.",
+      "zh": "為了減少農業損失，當地果農在莓果田上方拉起防護網。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c11.mp3",
+      "tokens": [
+        "To cut ",
+        {
+          "blank": "agricultural"
+        },
+        " ",
+        {
+          "blank": "losses"
+        },
+        ", local ",
+        {
+          "blank": "growers"
+        },
+        " stretched ",
+        {
+          "blank": "protective"
+        },
+        " ",
+        {
+          "blank": "netting"
+        },
+        " over their berry rows."
+      ],
+      "choices": [
+        "growers",
+        "netting",
+        "productive",
+        "cultural",
+        "losses",
+        "glowers",
+        "protective",
+        "agricultural",
+        "loses"
+      ],
+      "phraseNote": "agricultural losses（農業損失）與 protective netting（防護網）為農林實務高頻詞組。",
+      "tip": "protective（防護的）與 productive（多產的）極易聽混，仔細聽第二音節的 -tec-。"
+    },
+    {
+      "id": "c12",
+      "text": "You can easily spot the alien species by its bright yellow bill and white wing patches.",
+      "zh": "你可以憑亮黃色的鳥喙與白色翼斑輕易認出這種外來物種。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c12.mp3",
+      "tokens": [
+        "You can ",
+        {
+          "blank": "easily"
+        },
+        " ",
+        {
+          "blank": "spot"
+        },
+        " the ",
+        {
+          "blank": "alien"
+        },
+        " ",
+        {
+          "blank": "species"
+        },
+        " by its bright yellow ",
+        {
+          "blank": "bill"
+        },
+        " and white wing patches."
+      ],
+      "choices": [
+        "special",
+        "bill",
+        "spot",
+        "stop",
+        "easily",
+        "species",
+        "allied",
+        "alien",
+        "bell"
+      ],
+      "phraseNote": "spot ... by ...（藉由某特徵認出……）；species 單複數同形。",
+      "tip": "spot（認出）與 stop（停止）母音相同、子音順序相反，bill（鳥喙）別聽成 bell（鈴）。"
+    },
+    {
+      "id": "c13",
+      "text": "Global shipping and exotic pet trade continue to blur the natural boundaries between regions.",
+      "zh": "全球航運與外來寵物貿易持續模糊各地區之間的自然界線。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c13.mp3",
+      "tokens": [
+        "Global ",
+        {
+          "blank": "shipping"
+        },
+        " and exotic pet ",
+        {
+          "blank": "trade"
+        },
+        " continue to ",
+        {
+          "blank": "blur"
+        },
+        " the ",
+        {
+          "blank": "natural"
+        },
+        " ",
+        {
+          "blank": "boundaries"
+        },
+        " between regions."
+      ],
+      "choices": [
+        "burn",
+        "trail",
+        "nation",
+        "shipping",
+        "shopping",
+        "trade",
+        "blur",
+        "boundaries",
+        "natural"
+      ],
+      "phraseNote": "blur the boundaries between（模糊……之間的界線）常與 global trade 搭配出現。",
+      "tip": "shipping（航運）與 shopping（購物）只差短母音 /ɪ/ 與 /ɑ/，留意上下文線索。"
+    },
+    {
+      "id": "c14",
+      "text": "Field surveys reveal that one bold invader can thrive at the expense of native wildlife.",
+      "zh": "田野調查顯示，單一大膽的入侵種可能以犧牲本土野生動物為代價而繁盛。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c14.mp3",
+      "tokens": [
+        "Field ",
+        {
+          "blank": "surveys"
+        },
+        " ",
+        {
+          "blank": "reveal"
+        },
+        " that one ",
+        {
+          "blank": "bold"
+        },
+        " invader can ",
+        {
+          "blank": "thrive"
+        },
+        " at the ",
+        {
+          "blank": "expense"
+        },
+        " of native wildlife."
+      ],
+      "choices": [
+        "surveys",
+        "bold",
+        "thrive",
+        "bald",
+        "expense",
+        "reveal",
+        "services",
+        "expanse",
+        "review"
+      ],
+      "phraseNote": "at the expense of（以犧牲……為代價）是學測與英聽常見的進階介系詞片語。",
+      "tip": "reveal（揭示）與 review（複習）尾音差異在於 /l/ 與 /juː/，expense 別聽成 expanse。"
+    },
+    {
+      "id": "c15",
+      "text": "City officials finally acknowledged the complexity of controlling such a widespread urban bird.",
+      "zh": "市府官員終於承認，要控制如此廣泛分布的城市鳥類相當複雜。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c15.mp3",
+      "tokens": [
+        "City ",
+        {
+          "blank": "officials"
+        },
+        " finally ",
+        {
+          "blank": "acknowledged"
+        },
+        " the ",
+        {
+          "blank": "complexity"
+        },
+        " of ",
+        {
+          "blank": "controlling"
+        },
+        " such a ",
+        {
+          "blank": "widespread"
+        },
+        " urban bird."
+      ],
+      "choices": [
+        "community",
+        "controlling",
+        "complexity",
+        "acknowledged",
+        "offices",
+        "wildest",
+        "officials",
+        "widespread",
+        "announced"
+      ],
+      "phraseNote": "acknowledge the complexity of（承認……的複雜性）屬於正式簡報與新聞常用語。",
+      "tip": "officials（官員）結尾是 /ʃəlz/，complexity（複雜性）與 community（社區）節奏相似要細辨。"
+    },
+    {
+      "id": "c16",
+      "text": "Many citizens strongly rejected chemical poison because it might injure harmless backyard animals.",
+      "zh": "許多市民強烈反對化學毒藥，因為那可能會傷害無辜的後院動物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c16.mp3",
+      "tokens": [
+        "Many ",
+        {
+          "blank": "citizens"
+        },
+        " ",
+        {
+          "blank": "strongly"
+        },
+        " ",
+        {
+          "blank": "rejected"
+        },
+        " chemical ",
+        {
+          "blank": "poison"
+        },
+        " because it might ",
+        {
+          "blank": "injure"
+        },
+        " harmless backyard animals."
+      ],
+      "choices": [
+        "rejected",
+        "prison",
+        "reflected",
+        "strangely",
+        "injure",
+        "insure",
+        "poison",
+        "strongly",
+        "citizens"
+      ],
+      "phraseNote": "reject + 方案（否決、反對某做法）；injure（傷害）區分於 insure（投保）。",
+      "tip": "poison（毒藥）與 prison（監獄）只差雙母音 /ɔɪ/ 和短母音 /ɪ/，切勿聽錯。"
+    },
+    {
+      "id": "c17",
+      "text": "Experts urge lawmakers to abolish careless imports before another invasion begins.",
+      "zh": "專家呼籲立法者廢除草率的進口規定，以免另一波生態入侵開始。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c17.mp3",
+      "tokens": [
+        "Experts ",
+        {
+          "blank": "urge"
+        },
+        " ",
+        {
+          "blank": "lawmakers"
+        },
+        " to ",
+        {
+          "blank": "abolish"
+        },
+        " careless ",
+        {
+          "blank": "imports"
+        },
+        " before another ",
+        {
+          "blank": "invasion"
+        },
+        " begins."
+      ],
+      "choices": [
+        "abolish",
+        "invitation",
+        "imports",
+        "invasion",
+        "reports",
+        "polish",
+        "lawmakers",
+        "urge",
+        "edge"
+      ],
+      "phraseNote": "urge sb. to V（強烈呼籲某人做……）；abolish（廢除）常搭配法規或制度。",
+      "tip": "abolish（廢除）與 polish（拋光）韻腳一致，invasion（入侵）別誤聽為 invitation。"
+    },
+    {
+      "id": "c18",
+      "text": "Rather than blaming the birds, thoughtful planners focus on preventing future releases into parks.",
+      "zh": "深思熟慮的規劃者並未責怪鳥類，而是專注於防止未來再度有棄養放生進入公園。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c18.mp3",
+      "tokens": [
+        "Rather than ",
+        {
+          "blank": "blaming"
+        },
+        " the birds, ",
+        {
+          "blank": "thoughtful"
+        },
+        " ",
+        {
+          "blank": "planners"
+        },
+        " focus on ",
+        {
+          "blank": "preventing"
+        },
+        " future ",
+        {
+          "blank": "releases"
+        },
+        " into parks."
+      ],
+      "choices": [
+        "blaming",
+        "plants",
+        "releases",
+        "thankful",
+        "planners",
+        "preventing",
+        "relieves",
+        "thoughtful",
+        "blooming"
+      ],
+      "phraseNote": "Rather than + V-ing（與其……不如……）凸顯理性解決方案。",
+      "tip": "thoughtful（深思熟慮的）與 thankful（感激的）發音接近，releases 結尾有 /ɪz/ 音節。"
+    },
+    {
+      "id": "c19",
+      "text": "In the long run, strict pet rules will spare cities from costly wildlife management.",
+      "zh": "從長遠來看，嚴格的寵物規範將使城市免於耗資龐大的野生動物管理。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/c19.mp3",
+      "tokens": [
+        "In the ",
+        {
+          "blank": "long"
+        },
+        " run, ",
+        {
+          "blank": "strict"
+        },
+        " pet ",
+        {
+          "blank": "rules"
+        },
+        " will ",
+        {
+          "blank": "spare"
+        },
+        " cities from ",
+        {
+          "blank": "costly"
+        },
+        " wildlife management."
+      ],
+      "choices": [
+        "spare",
+        "wrong",
+        "strict",
+        "street",
+        "rules",
+        "long",
+        "scare",
+        "costly",
+        "roles"
+      ],
+      "phraseNote": "in the long run（長遠來看）；spare A from B（使 A 免於承受 B）。",
+      "tip": "strict（嚴格的）與 street（街道）母音長短不同，rules（規範）別與 roles（角色）混淆。"
+    },
+    {
+      "id": "c20",
+      "text": "Ultimately, protecting urban biodiversity comes down to striking a balance between care and action.",
+      "zh": "歸根究柢，保護城市生物多樣性就在於如何在關懷與行動之間取得平衡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/c20.mp3",
+      "tokens": [
+        "Ultimately, ",
+        {
+          "blank": "protecting"
+        },
+        " urban ",
+        {
+          "blank": "biodiversity"
+        },
+        " comes ",
+        {
+          "blank": "down"
+        },
+        " to ",
+        {
+          "blank": "striking"
+        },
+        " a ",
+        {
+          "blank": "balance"
+        },
+        " between care and action."
+      ],
+      "choices": [
+        "protecting",
+        "dawn",
+        "balance",
+        "balloons",
+        "biodiversity",
+        "striking",
+        "sticking",
+        "projecting",
+        "down"
+      ],
+      "phraseNote": "come down to（歸結於……）與 strike a balance（取得平衡）皆為高二必背片語。",
+      "tip": "striking（取得）與 sticking（黏貼）差在 /r/ 與雙母音 /aɪ/，down 與 dawn 母音完全不同。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "screech / take over",
+      "sentence": "Most commuters barely glance up at the noisy black birds screeching over the station, unaware that this single invader has quietly taken over nearly every downtown park.",
+      "sentenceZh": "多數通勤族幾乎不會抬頭看在車站上空刺耳鳴叫的吵鬧黑鳥，渾然不知這單一外來入侵種早已悄悄占據幾乎每一座市中心公園。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m01.mp3",
+      "prompt": "說話者對通勤族與這種鳥類的現象表達什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "通勤族每天都很享受在車站聽見這種鳥的清脆歌聲"
+        },
+        {
+          "key": "B",
+          "text": "這種外來鳥已廣泛稱霸市區公園，但多數市民仍未察覺"
+        },
+        {
+          "key": "C",
+          "text": "這種鳥只出現在車站附近，尚未擴散到市區其他公園"
+        },
+        {
+          "key": "D",
+          "text": "市府已經成功把這批吵鬧的黑鳥全數移出市中心"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "unaware that...（渾然不知……）點出大眾的忽視，與 taken over nearly every downtown park（幾乎占據每座市中心公園）形成強烈對比。",
+      "phraseNote": "take over（占據、接管）；barely glance up（幾乎不抬頭看）",
+      "tip": "聽到 barely（幾乎不）與 unaware（未察覺）兩個否定語氣詞，就能抓出「大眾沒發現嚴重性」的核心。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "come down to / adaptability",
+      "sentence": "Why did one escaped pet species outlast dozens of others? Ecologists say it doesn't come down to sheer luck, but to fearless adaptability and tight teamwork.",
+      "sentenceZh": "為什麼某一種逃逸的寵物鳥能比其他數十種存活更久？生態學家說這並不歸結於純粹的運氣，而是大膽的適應力與緊密的團隊合作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m02.mp3",
+      "prompt": "根據生態學家的說法，這種鳥能長期存活的真正關鍵是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "牠剛好遇到特別溫暖且沒有天敵的氣候條件"
+        },
+        {
+          "key": "B",
+          "text": "牠的體型比市區所有其他鳥類都來得龐大"
+        },
+        {
+          "key": "C",
+          "text": "牠靠著純粹的好運避開了城市裡的人類活動"
+        },
+        {
+          "key": "D",
+          "text": "牠具備大膽的環境適應力與緊密的群體合作"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "doesn't come down to A, but to B（不歸因於 A，而是歸因於 B）直接排除「運氣」，鎖定「適應力與團隊合作」。",
+      "phraseNote": "come down to（歸結於……）；outlast（比……存活更久）",
+      "tip": "聽到 doesn't ... but ... 轉折結構時，重點必然落在 but 之後的真正原因。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "narrow / habitat",
+      "sentence": "Unlike rare native songbirds that depend on quiet forests and a narrow diet, urban invaders can nest inside broken streetlamps and dine on leftover noodles.",
+      "sentenceZh": "不像仰賴寧靜森林與狹窄食性的稀有本土鳴禽，城市入侵種甚至能在破損的路燈裡築巢，並以吃剩的麵條為食。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m03.mp3",
+      "prompt": "說話者舉路燈與剩麵的例子是為了說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "外來入侵鳥類對棲息環境與食物的適應彈性遠高於本土鳴禽"
+        },
+        {
+          "key": "B",
+          "text": "本土鳴禽其實比外來鳥類更偏好居住在市區的路燈裡"
+        },
+        {
+          "key": "C",
+          "text": "破損的路燈與露天餐飲對所有鳥類都構成致命危險"
+        },
+        {
+          "key": "D",
+          "text": "森林裡的食物來源比城市夜市更加豐富且容易取得"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Unlike 帶出鮮明對比：本土鳥類條件受限（narrow diet），入侵種卻連路燈和剩麵都能利用，凸顯其極高適應彈性。",
+      "phraseNote": "a narrow diet（狹窄的食性）；dine on（以……為食）",
+      "tip": "聽到 Unlike A, B... 時，立刻把兩者特徵分成左右兩欄對照，就能迅速看出說話者想凸顯的差異。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "territorial / alternate",
+      "sentence": "Don't mistake their teamwork for friendliness—during breeding season, mated pairs alternate guarding the nest so fiercely that even much larger birds back off.",
+      "sentenceZh": "別把牠們的團隊合作誤當成友善——在繁殖季節，配對的親鳥會輪流看守鳥巢，兇猛到連體型大上許多的鳥類都退避三舍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m04.mp3",
+      "prompt": "說話者對這類鳥的「團隊合作」持什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這代表牠們性格溫馴，樂於與其他大型鳥類和平共處"
+        },
+        {
+          "key": "B",
+          "text": "這顯示牠們只在冬季食物短缺時才會互相幫忙"
+        },
+        {
+          "key": "C",
+          "text": "這其實是高度防衛與攻擊性的展現，讓其他鳥不敢靠近"
+        },
+        {
+          "key": "D",
+          "text": "這說明牠們無法單獨築巢，必須依靠人類協助保護"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Don't mistake A for B（別把 A 誤認為 B）先打破「友善」的誤解，再用 fiercely 與 back off 凸顯防衛的兇猛。",
+      "phraseNote": "alternate guarding（輪流看守）；back off（退避、退縮）",
+      "tip": "破折號後的具體結果（even much larger birds back off）正是用來證實前句判斷的關鍵線索。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "at the expense of / crowd out",
+      "sentence": "Seeing bustling flocks in a concrete city might feel lively at first glance, yet their booming population is coming at the direct expense of quieter native species.",
+      "sentenceZh": "在水泥叢林裡看見成群熱鬧的鳥群乍看或許很有生氣，但牠們暴增的族群數量卻是以直接犧牲較安靜的本土物種為代價。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m05.mp3",
+      "prompt": "說話者對市區裡熱鬧的外來鳥群抱持何種態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "保持警覺，指出表面熱鬧其實伴隨著本土鳥類受排擠的隱憂"
+        },
+        {
+          "key": "B",
+          "text": "高度讚賞，認為這代表都市綠地復育計畫已經大獲成功"
+        },
+        {
+          "key": "C",
+          "text": "毫不在意，覺得本土鳥類本來就應該遷徙到偏遠山區"
+        },
+        {
+          "key": "D",
+          "text": "感到驚喜，相信外來鳥群會讓所有本土鳥類數量跟著成長"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "at first glance（乍看之下）搭配轉折詞 yet，帶出核心立場：看似生氣勃勃，實則損害本土生態（at the direct expense of）。",
+      "phraseNote": "at first glance（乍看之下）；at the expense of（以犧牲……為代價）",
+      "tip": "聽到 might feel ... at first glance, yet ... 時，真正的立場永遠在 yet 之後。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "agricultural / pose a threat to",
+      "sentence": "What began as an urban noise annoyance has now spilled into surrounding farmlands, where hungry flocks pose a real threat to small family orchards.",
+      "sentenceZh": "最初只是城市裡的噪音煩惱，如今已蔓延到周邊農地，飢餓的鳥群對小型家庭果園構成了實質威脅。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m06.mp3",
+      "prompt": "這段話主要傳達了什麼訊息？",
+      "options": [
+        {
+          "key": "A",
+          "text": "外來鳥群已經徹底離開城市，不再對市區造成任何噪音"
+        },
+        {
+          "key": "B",
+          "text": "家庭果園主動引進這批鳥群，希望能幫忙消滅農田害蟲"
+        },
+        {
+          "key": "C",
+          "text": "農民發現這種鳥類只在都市活動，完全不會靠近農作物"
+        },
+        {
+          "key": "D",
+          "text": "原本侷限於都市的鳥患已經擴散至農村並威脅果園收成"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "What began as A has now spilled into B 呈現問題升級：從城市噪音演變為實質的農業威脅。",
+      "phraseNote": "spill into（蔓延到……）；pose a real threat to（對……構成實質威脅）",
+      "tip": "注意時間演變訊號 What began as ... has now ...，常考「問題範圍擴大或性質轉變」。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "protective / troublesome",
+      "sentence": "Installing protective nets around every fruit tree does cut down crop damage, though growers complain that the upkeep is both exhausting and expensive.",
+      "sentenceZh": "在每棵果樹周圍架設防護網確實能減少農損，不過果農抱怨後續維護既耗費體力又花錢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m07.mp3",
+      "prompt": "關於架設防護網的做法，說話者表達了什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這種做法對減少農作物損失完全沒有任何效果"
+        },
+        {
+          "key": "B",
+          "text": "雖然有助於降低農損，但在人力與金錢成本上相當沉重"
+        },
+        {
+          "key": "C",
+          "text": "這是最省錢也最輕鬆的長期方案，獲得所有果農一致推薦"
+        },
+        {
+          "key": "D",
+          "text": "防護網會阻擋陽光照射，導致果樹完全無法結果"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "does cut down（確實減少）肯定效果，但 though 帶出實際限制：維護既累人又昂貴（exhausting and expensive）。",
+      "phraseNote": "protective nets（防護網）；cut down damage（減少損害）",
+      "tip": "助動詞 does 放在一般動詞前用來加強「確實有效」，後面緊跟 though 時就是典型的「優缺點並陳」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "blur the line between",
+      "sentence": "Global shipping and the exotic pet trade have blurred the line between distant regions so completely that a bird native to one island can reshape a park thousands of miles away.",
+      "sentenceZh": "全球航運與外來寵物貿易已徹底模糊了遙遠地區之間的界線，以至於原產於某座島嶼的鳥類就能改寫數千英里外的公園生態。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m08.mp3",
+      "prompt": "說話者認為是什麼促成了跨區域的鳥類生態改寫？",
+      "options": [
+        {
+          "key": "A",
+          "text": "候鳥因為氣候變遷自行改變了數千英里的遷徙路線"
+        },
+        {
+          "key": "B",
+          "text": "各國公園主動交換原生鳥類以增加城市的觀光特色"
+        },
+        {
+          "key": "C",
+          "text": "全球航運與外來寵物貿易打破了原本的地理生態隔閡"
+        },
+        {
+          "key": "D",
+          "text": "遠洋船隻的噪音迫使所有島嶼鳥類集體飛往內陸都市"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "so ... that ... 因果結構指出：正是全球航運與寵物貿易模糊地理界線，才讓原產他處的鳥類改寫遙遠城市的生態。",
+      "phraseNote": "blur the line between（模糊……之間的界線）；exotic pet trade（外來寵物貿易）",
+      "tip": "抓出句首兩個主詞（Global shipping 與 exotic pet trade），就能精準對應因果選項。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "reject / poison",
+      "sentence": "Even residents who lose sleep over dawn screeches tend to reject chemical poison once they realize it could accidentally injure neighborhood cats or harmless native birds.",
+      "sentenceZh": "就連因黎明刺耳鳥鳴而失眠的居民，一旦意識到化學毒藥可能誤傷社區貓咪或無害的本土鳥類，往往也會反對投毒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m09.mp3",
+      "prompt": "說話者想透過這句話凸顯居民的哪種心理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要能立刻恢復早晨安寧，居民願意接受任何激烈的撲殺手段"
+        },
+        {
+          "key": "B",
+          "text": "居民認為化學毒藥只會影響外來鳥類，對其他動物十分安全"
+        },
+        {
+          "key": "C",
+          "text": "多數居民其實很喜歡清晨的鳥叫聲，不認為需要處理鳥群"
+        },
+        {
+          "key": "D",
+          "text": "即使深受鳥鳴困擾，居民仍因擔心波及無辜動物而反對投毒"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even residents who lose sleep... 做出高度讓步，強調連最受噪音困擾的人也出於生態安全考量而拒絕投毒。",
+      "phraseNote": "lose sleep over（因……而失眠）；accidentally injure（意外傷害）",
+      "tip": "句首的 Even（就連……都）是極強的語氣訊號，用來襯托居民對投毒副作用的強烈顧慮。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "acknowledge / complexity",
+      "sentence": "Instead of promising an overnight fix, the wildlife director openly acknowledged the complexity of managing an urban species that is already deeply rooted across the island.",
+      "sentenceZh": "野生動物主管並未承諾一夕見效的解法，而是坦承管理一種早已在全島深根的城市物種有多麼複雜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m10.mp3",
+      "prompt": "這位野生動物主管展現出什麼樣的態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "務實且坦誠，承認已廣泛扎根的物種無法靠短期手段迅速解決"
+        },
+        {
+          "key": "B",
+          "text": "過度樂觀，向媒體保證能在幾週內將該物種徹底清除乾淨"
+        },
+        {
+          "key": "C",
+          "text": "推卸責任，宣稱這類城市鳥類完全不屬於她的管轄範圍"
+        },
+        {
+          "key": "D",
+          "text": "消極放棄，認為全島生態已經無法挽救而不必採取任何行動"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Instead of promising an overnight fix（不承諾一夕見效）加上 openly acknowledged the complexity，刻畫出務實坦誠的態度。",
+      "phraseNote": "an overnight fix（一夕見效的解方）；deeply rooted（根深蒂固）",
+      "tip": "聽到 Instead of A, B 結構時，重點在確認說話者「排除了 A、選擇了 B」。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "rule out / strike a balance",
+      "sentence": "While city planners have ruled out cruel traps, they are still searching for ways to strike a balance between humane treatment and protecting endangered local birds.",
+      "sentenceZh": "雖然城市規劃者已排除殘忍的誘捕陷阱，他們仍在尋找能在人道對待與保護瀕危本土鳥類之間取得平衡的方法。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m11.mp3",
+      "prompt": "目前城市規劃者在處理外來鳥問題上面臨什麼處境？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他們已決定全面啟用強烈誘捕陷阱以迅速減少鳥群數量"
+        },
+        {
+          "key": "B",
+          "text": "他們認為保護本土鳥類的任務已經完成，不再需要新方案"
+        },
+        {
+          "key": "C",
+          "text": "他們在排除了殘忍手段後，正設法兼顧人道考量與本土保育"
+        },
+        {
+          "key": "D",
+          "text": "他們打算停止保護瀕危本土鳥類，改把預算全數投入市區綠化"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "While 帶出已定案的底線（排除殘忍陷阱），主句說明目前仍在努力兼顧「人道」與「本土保育」。",
+      "phraseNote": "rule out（排除）；strike a balance between A and B（在 A 與 B 之間取得平衡）",
+      "tip": "ruled out 表示「已排除不用」，務必聽清楚與「採用」相反的否定意涵。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "urge / abolish",
+      "sentence": "Waiting until an alien bird fills every city square is far too late; conservationists urge officials to tighten import rules and abolish reckless pet releases right now.",
+      "sentenceZh": "等到外來鳥占滿每座城市廣場才行動就太晚了；保育人士呼籲官員立刻收緊進口法規，並徹底杜絕草率的寵物放生行為。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m12.mp3",
+      "prompt": "保育人士最強調哪一項做法的重要性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "等外來鳥在市區穩定繁殖後，再開始評估是否需要立法管制"
+        },
+        {
+          "key": "B",
+          "text": "及早從源頭收緊進口規範並禁止任意放生，而非事後補救"
+        },
+        {
+          "key": "C",
+          "text": "鼓勵市民將飼養的外來寵物鳥放生到大型公園以回歸自然"
+        },
+        {
+          "key": "D",
+          "text": "放寬外來寵物的進口審查，讓更多民眾認識不同地區的鳥種"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "far too late 否定事後補救，urge ... right now 強調必須立刻從源頭（進口與放生）管制。",
+      "phraseNote": "tighten import rules（收緊進口法規）；reckless pet releases（草率的寵物放生）",
+      "tip": "分號前後常構成「問題診斷；具體呼籲」，後半句的 urge 正是說話者的核心主張。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "reveal / keep an eye on",
+      "sentence": "Thanks to hundreds of student volunteers keeping an eye on local parks, recent maps reveal that native songbirds are slowly returning wherever invasive nests are removed.",
+      "sentenceZh": "多虧數百名學生志工持續觀察各地公園，近期的分布圖顯示，凡是移除了外來入侵鳥巢的地方，本土鳴禽正緩慢回歸。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m13.mp3",
+      "prompt": "近期生態分布圖傳達了什麼樣的訊息？",
+      "options": [
+        {
+          "key": "A",
+          "text": "即使移除了外來鳥巢，本土鳴禽依然拒絕回到城市公園"
+        },
+        {
+          "key": "B",
+          "text": "持續監測與移除外來鳥巢的行動已初見成效，本土鳥類開始回流"
+        },
+        {
+          "key": "C",
+          "text": "學生志工的觀察活動干擾了鳥類棲息，導致所有鳥類離開公園"
+        },
+        {
+          "key": "D",
+          "text": "外來入侵鳥類的築巢數量在移除行動後反而比過去增加一倍"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "reveal that ... slowly returning 明確指出保育措施帶來正向回報，本土鳥類正逐步回流。",
+      "phraseNote": "keep an eye on（密切觀察）；wherever（凡是……的地方）",
+      "tip": "留意 slowly returning（緩慢回歸）這個正向訊號，就能排除過於悲觀或誇大的選項。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "compete for / die out",
+      "sentence": "Without enough hollow old trees left in downtown parks, shy native owls are forced to compete for the few remaining cavities—and they are clearly losing the battle.",
+      "sentenceZh": "由於市中心公園裡剩下的中空老樹不足，害羞的本土貓頭鷹被迫爭奪僅存的幾個樹洞——而且牠們顯然正在這場競爭中落敗。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m14.mp3",
+      "prompt": "關於市中心公園裡的本土貓頭鷹，說話者最擔心什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "牠們因為過於兇猛，把公園裡其他鳥類全都趕出了樹洞"
+        },
+        {
+          "key": "B",
+          "text": "公園裡的老樹過多，導致市府不得不砍除部分樹木以利安全"
+        },
+        {
+          "key": "C",
+          "text": "牠們已經適應了在現代高樓大廈的陽台築巢，不再需要樹洞"
+        },
+        {
+          "key": "D",
+          "text": "棲息樹洞嚴重不足又在競爭中處於劣勢，使本土貓頭鷹處境危急"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Without enough ...（缺乏足夠老樹）加上 losing the battle（正在落敗），清楚表達本土貓頭鷹面臨生存危機。",
+      "phraseNote": "compete for（爭奪）；lose the battle（在競爭中落敗）",
+      "tip": "破折號後的 clearly losing the battle 是最直接的立場摘要，聽懂這句就能秒選答案。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "exploit / source",
+      "sentence": "Simply chasing noisy flocks from one park bench to another achieves very little if uncovered garbage bins still offer them an endless source of effortless meals.",
+      "sentenceZh": "如果沒蓋好的垃圾桶仍然為牠們提供源源不絕且唾手可得的食物來源，單純把吵鬧的鳥群從一張公園長椅趕到另一張幾乎起不了任何作用。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m15.mp3",
+      "prompt": "說話者認為要真正改善公園鳥患，應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "從改善垃圾桶加蓋與斷絕易取得的食物來源著手，而非只是一味驅趕"
+        },
+        {
+          "key": "B",
+          "text": "增加公園巡邏人員的數量，全天候把鳥群從每張長椅旁趕走"
+        },
+        {
+          "key": "C",
+          "text": "在公園裡設置更多露天餵食站，讓鳥群集中到特定區域覓食"
+        },
+        {
+          "key": "D",
+          "text": "完全拆除公園裡的所有長椅，好讓鳥群找不到停歇的地方"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "achieves very little（幾乎沒用）否定單純驅趕，if 條件句點出根本癥結在於「沒加蓋的垃圾桶提供食物來源」。",
+      "phraseNote": "achieve very little（收效甚微）；effortless meals（唾手可得的食物）",
+      "tip": "注意 achieves very little 的否定評估，通常意味著真正解法在後面的 if 條件裡。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "spot / species",
+      "sentence": "At first, many hikers mistake the loud newcomer for a native bird because it has lived beside us for years, yet a quick look at its yellow bill tells a very different story.",
+      "sentenceZh": "起初，許多健行客因為這種吵鬧的新來者已在我們身邊生活多年，便誤以為牠是本土鳥類，但只要看一眼牠黃色的鳥喙就能發現截然不同的真相。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m16.mp3",
+      "prompt": "這句話主要想說明什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這種鳥因為在本地生活多年，生物學上已經正式變成本土原生種"
+        },
+        {
+          "key": "B",
+          "text": "這種鳥的外觀與本土鳥類完全相同，連專家都無法分辨差異"
+        },
+        {
+          "key": "C",
+          "text": "雖然人們對這種鳥習以為常而誤認，但仍可從特徵辨識牠是外來種"
+        },
+        {
+          "key": "D",
+          "text": "健行客只要聽見鳥叫聲，就能立刻準確判斷牠來自哪個國家"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "mistake A for B（把 A 誤認為 B）解釋大眾因常見而誤判，yet 之後點出靠「黃色鳥喙」就能看出牠並非本土種。",
+      "phraseNote": "mistake A for B（誤把 A 當成 B）；tell a different story（呈現截然不同的真相）",
+      "tip": "tell a very different story 是常見的隱喻表達，意思是「事實並非表面看來那樣」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "in the long run / spread",
+      "sentence": "Funding public education about responsible pet ownership may seem slow today, yet preventing careless releases will curb the spread of future invaders far more cheaply in the long run.",
+      "sentenceZh": "資助推廣負責任飼養寵物的公眾教育在今天看來或許見效緩慢，但從長遠來看，防止草率棄養將能以更低廉的成本遏止未來入侵種的擴散。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m17.mp3",
+      "prompt": "說話者對投資「負責任飼養教育」抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "這項政策見效太慢又過於昂貴，應該把經費全數改買驅鳥設備"
+        },
+        {
+          "key": "B",
+          "text": "公眾教育只能改善市區衛生，對防範外來入侵種沒有任何關聯"
+        },
+        {
+          "key": "C",
+          "text": "這項做法在短期內就能讓所有現存的外來鳥類自動離開城市"
+        },
+        {
+          "key": "D",
+          "text": "雖然短期見效不快，但長遠而言是最具成本效益的預防之道"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "may seem slow today（今天看來緩慢）讓步在前，yet ... far more cheaply in the long run（長遠更省錢有效）展現高度肯定。",
+      "phraseNote": "curb the spread（遏止擴散）；in the long run（從長遠來看）",
+      "tip": "may seem A, yet B in the long run 是標準的「先抑後揚」論述，重點肯定落在長期效益。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "troublesome / intrude",
+      "sentence": "Students used to laugh when bold birds intruded into the outdoor cafeteria, until the troublesome flocks started snatching lunches right out of people's hands.",
+      "sentenceZh": "學生們過去看到大膽的鳥類闖進戶外餐廳還會哈哈大笑，直到這些令人困擾的鳥群開始直接從人們手中搶走午餐。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m18.mp3",
+      "prompt": "學生們對這群鳥的態度發生了什麼轉變？",
+      "options": [
+        {
+          "key": "A",
+          "text": "原本覺得有趣好笑，但在鳥群直接搶食午餐後開始感到困擾"
+        },
+        {
+          "key": "B",
+          "text": "從一開始就非常害怕這群鳥，因此拒絕再到戶外餐廳用餐"
+        },
+        {
+          "key": "C",
+          "text": "因為鳥群搶食的模樣很可愛，決定每天多買一份午餐餵牠們"
+        },
+        {
+          "key": "D",
+          "text": "認為鳥群只是誤飛進校園，隔天就會自行飛回原本的森林"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "used to laugh ... until ... 清楚畫出態度轉折線：從起初覺得好笑，到後來因直接搶食（snatching lunches）而覺得困擾。",
+      "phraseNote": "intrude into（闖入）；snatch ... right out of one's hands（直接從手中搶走）",
+      "tip": "聽到 used to ... until ... 的時間轉折結構，就是要考前後態度或情況的變化。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "aggression / dominate",
+      "sentence": "It isn't merely their loud voices that let these newcomers dominate city squares; it's their willingness to gang up and show aggression toward any rival that dares to land nearby.",
+      "sentenceZh": "讓這些新來者稱霸城市廣場的，不僅僅是牠們宏亮的叫聲；而是牠們願意聯手圍攻，並對任何敢在附近降落的競爭者展現攻擊性。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/m19.mp3",
+      "prompt": "說話者認為這種鳥能稱霸城市廣場的更關鍵因素是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "牠們擁有特別鮮豔的羽毛，能吸引路人主動提供大量麵包"
+        },
+        {
+          "key": "B",
+          "text": "除了叫聲響亮外，牠們還會成群結隊地對其他鳥類展現攻擊性"
+        },
+        {
+          "key": "C",
+          "text": "牠們偏好在深夜獨自覓食，因此完全避開了其他鳥類的競爭"
+        },
+        {
+          "key": "D",
+          "text": "城市廣場種植了牠們原生地特有的果樹，其他鳥類無法食用"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "It isn't merely A; it's B（不只是 A，更重要的是 B）點出除了叫聲響亮外，成群結隊展現攻擊性（gang up and show aggression）才是稱霸關鍵。",
+      "phraseNote": "gang up（成群圍攻）；show aggression toward（對……展現攻擊性）",
+      "tip": "注意 isn't merely ...; it's ... 強調的是「還有更核心的原因」，不要誤選只提到聲音的干擾項。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "thoughtful / species",
+      "sentence": "Blaming invasive birds for acting on instinct misses the real lesson: humans brought them here, so humans owe native species a thoughtful, lasting solution.",
+      "sentenceZh": "責怪外來入侵鳥類照著本能行事，其實忽略了真正的教訓：是人類把牠們帶來這裡的，因此人類欠本土物種一個深思熟慮且長久的解決方案。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/m20.mp3",
+      "prompt": "說話者最後想傳達的核心反省是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "外來入侵鳥類是故意破壞城市生態，因此應該負起全部責任"
+        },
+        {
+          "key": "B",
+          "text": "既然這是鳥類的自然本能，人類就不應該介入任何生態管理"
+        },
+        {
+          "key": "C",
+          "text": "生態失衡源於人類引入外來種，人類有責任提出審慎長遠的對策"
+        },
+        {
+          "key": "D",
+          "text": "本土物種如果無法自行擊退外來鳥，就代表自然界已經淘汰了牠們"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "misses the real lesson 指出責怪鳥類劃錯重點，冒號後明確強調「人類既已引入，就該負起責任提供審慎長遠的方案」。",
+      "phraseNote": "act on instinct（憑本能行事）；miss the real lesson（忽略真正的教訓）",
+      "tip": "冒號（:）或口語中的短暫停頓後，往往緊跟著說話者最重要的核心結論。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you hear that sharp screech coming from the banyan tree outside our classroom?",
+      "stemZh": "你有聽到我們教室外面那棵榕樹傳來刺耳的尖叫聲嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, our principal gave a really inspiring speech this morning.",
+          "zh": "有啊，我們校長今天早上的演講真的很激勵人心。",
+          "audio": "sail-listening/audio/G2-L03/r01_a.mp3",
+          "trap": "音近陷阱：把 screech（尖叫聲）誤聽成 speech（演講）！"
+        },
+        {
+          "key": "B",
+          "text": "No thanks, I already returned the books to the library.",
+          "zh": "不用了謝謝，我已經把書還回圖書館了。",
+          "audio": "sail-listening/audio/G2-L03/r01_b.mp3",
+          "trap": "文意無關：回應借還書與題幹無關。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, those loud black birds have been gathering there every morning.",
+          "zh": "有啊，那些吵鬧的黑鳥每天早上都在那裡聚集。",
+          "audio": "sail-listening/audio/G2-L03/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I forgot to bring my umbrella to school today.",
+          "zh": "其實我今天忘了帶雨傘來學校。",
+          "audio": "sail-listening/audio/G2-L03/r01_d.mp3",
+          "trap": "答非所問：沒回應聽到的聲響。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "sharp screech from the banyan tree ↔ loud black birds gathering there every morning",
+      "explanation": "題幹問是否聽到教室外榕樹傳來的刺耳鳥鳴，(C) 直接回應並點出這群吵鬧黑鳥每天早晨聚集的狀況，最自然切題。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "What do biologists attribute the invasive bird's rapid success to?",
+      "stemZh": "生物學家把這種外來入侵鳥類的迅速成功歸因於什麼？",
+      "stemAudio": "sail-listening/audio/G2-L03/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mostly its bold adaptability and willingness to eat almost any leftover food.",
+          "zh": "主要是牠大膽的適應力，以及幾乎什麼剩食都願意吃的習性。",
+          "audio": "sail-listening/audio/G2-L03/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "They asked every club member to contribute ten dollars for snacks.",
+          "zh": "他們請每位社團成員捐十塊錢買點心。",
+          "audio": "sail-listening/audio/G2-L03/r02_b.mp3",
+          "trap": "同源音近陷阱：把 attribute ... to（歸因於）誤聽成 contribute（捐獻）！"
+        },
+        {
+          "key": "C",
+          "text": "Because the white rabbit ran too fast across the grass.",
+          "zh": "因為那隻白兔在草地上跑得太快了。",
+          "audio": "sail-listening/audio/G2-L03/r02_c.mp3",
+          "trap": "音近陷阱：把 rapid（迅速的）誤聽成 rabbit（兔子）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the science fair was held in the gym last Friday.",
+          "zh": "是的，科展上週五在體育館舉行。",
+          "audio": "sail-listening/audio/G2-L03/r02_d.mp3",
+          "trap": "答非所問：What 疑問句卻用 Yes 回答無關活動。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "attribute rapid success to ↔ bold adaptability and eating almost any leftover food",
+      "explanation": "What ... attribute ... to 詢問背後成因，(A) 精準指出「大膽適應力與不挑食」，完整回應問題。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "How can you tell this alien bird apart from our native species in the park?",
+      "stemZh": "你在公園裡要怎麼把這種外來鳥和我們的本土物種區分開來？",
+      "stemAudio": "sail-listening/audio/G2-L03/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I haven't watched that science fiction movie about aliens yet.",
+          "zh": "還沒，我還沒看過那部關於外星人的科幻電影。",
+          "audio": "sail-listening/audio/G2-L03/r03_a.mp3",
+          "trap": "字義誤解陷阱：把 alien（外來種的）誤解成外星人！"
+        },
+        {
+          "key": "B",
+          "text": "I usually walk my dog along the riverside path after dinner.",
+          "zh": "我通常晚飯後會沿著河濱步道遛狗。",
+          "audio": "sail-listening/audio/G2-L03/r03_b.mp3",
+          "trap": "答非所問：只講散步習慣，沒說明辨識方式。"
+        },
+        {
+          "key": "C",
+          "text": "The park gate closes at nine o'clock on weekday nights.",
+          "zh": "公園大門平日晚上九點關閉。",
+          "audio": "sail-listening/audio/G2-L03/r03_c.mp3",
+          "trap": "文意無關：提到關門時間與辨識鳥種無關。"
+        },
+        {
+          "key": "D",
+          "text": "Look for its bright yellow bill and the white patches when it spreads its wings.",
+          "zh": "看牠亮黃色的鳥喙，以及展翅時的白色斑塊就行了。",
+          "audio": "sail-listening/audio/G2-L03/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "tell apart from native species ↔ bright yellow bill and white patches on wings",
+      "explanation": "問句詢問辨識外來鳥與本土鳥的方法，(D) 具體點出「亮黃色鳥喙與白色翼斑」兩項外觀特徵，最符合題意。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Why have native songbirds been struggling to survive near downtown parks lately?",
+      "stemZh": "為什麼本土鳴禽最近在市中心公園附近越來越難存活？",
+      "stemAudio": "sail-listening/audio/G2-L03/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the downtown theater stopped selling concert tickets online.",
+          "zh": "因為市中心劇院停止在網路上販售音樂會門票。",
+          "audio": "sail-listening/audio/G2-L03/r04_a.mp3",
+          "trap": "聯想陷阱：聽到 songbirds 與 downtown 就誤聯想到音樂會。"
+        },
+        {
+          "key": "B",
+          "text": "Aggressive newcomers keep crowding them out and stealing the best nesting spots.",
+          "zh": "具攻擊性的外來鳥不斷排擠牠們，還搶走最好的築巢地點。",
+          "audio": "sail-listening/audio/G2-L03/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "She struggled for an hour to finish that difficult math worksheet.",
+          "zh": "她花了一小時苦戰才寫完那張很難的數學學習單。",
+          "audio": "sail-listening/audio/G2-L03/r04_c.mp3",
+          "trap": "同字挪用陷阱：套用 struggle 到無關的數學作業上。"
+        },
+        {
+          "key": "D",
+          "text": "They sang beautifully during last month's school choir competition.",
+          "zh": "牠們在上個月的學校合唱比賽中唱得很動聽。",
+          "audio": "sail-listening/audio/G2-L03/r04_d.mp3",
+          "trap": "語意荒謬：把鳴禽誤當成合唱團成員。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "native songbirds struggling ↔ aggressive newcomers crowding them out and stealing nesting spots",
+      "explanation": "Why 問句詢問本土鳴禽生存困難的主因，(B) 點出外來鳥的排擠與搶巢行為，直接切中生態因果。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Do both parent birds help care for the nest during breeding season?",
+      "stemZh": "繁殖季節時，親鳥雙方都會幫忙照顧鳥巢嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, they actually take turns guarding the eggs and searching for insects.",
+          "zh": "會喔，牠們其實會輪流看守鳥蛋和外出尋找昆蟲。",
+          "audio": "sail-listening/audio/G2-L03/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, my parents couldn't attend the school concert last weekend.",
+          "zh": "沒有，我爸媽上週末沒辦法參加學校音樂會。",
+          "audio": "sail-listening/audio/G2-L03/r05_b.mp3",
+          "trap": "同字陷阱：把 parent birds（親鳥）誤聽成自己父母！"
+        },
+        {
+          "key": "C",
+          "text": "The next train to the northern coast departs in twenty minutes.",
+          "zh": "下一班往北海岸的火車二十分鐘後發車。",
+          "audio": "sail-listening/audio/G2-L03/r05_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "You should turn left right after passing the bookstore.",
+          "zh": "你經過書店後應該立刻左轉。",
+          "audio": "sail-listening/audio/G2-L03/r05_d.mp3",
+          "trap": "無關指引：誤把焦點扯到問路。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "both parent birds help care ↔ take turns guarding eggs and searching for insects",
+      "explanation": "是非問句確認親鳥雙方是否共同育雛，(A) 肯定回答並以 take turns（輪流）具體補充雙親分工。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Why did the city council decide to rule out using chemical poison against the flocks?",
+      "stemZh": "市議會為什麼決定排除使用化學毒藥來對付這批鳥群？",
+      "stemAudio": "sail-listening/audio/G2-L03/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the chemistry lab ran out of clean glass beakers.",
+          "zh": "因為化學實驗室用完了乾淨的玻璃燒杯。",
+          "audio": "sail-listening/audio/G2-L03/r06_a.mp3",
+          "trap": "同字聯想陷阱：聽到 chemical 就誤聯想到化學實驗室。"
+        },
+        {
+          "key": "B",
+          "text": "You have to follow every safety rule inside the swimming pool.",
+          "zh": "你在游泳池裡必須遵守每一項安全規則。",
+          "audio": "sail-listening/audio/G2-L03/r06_b.mp3",
+          "trap": "同字陷阱：把 rule out（排除）誤解成遵守規則！"
+        },
+        {
+          "key": "C",
+          "text": "Residents worried it would accidentally harm pets and harmless native wildlife.",
+          "zh": "居民擔心那會意外傷害寵物和無害的本土野生動物。",
+          "audio": "sail-listening/audio/G2-L03/r06_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The local prison was moved outside the town twenty years ago.",
+          "zh": "當地監獄二十年前就搬到鎮外了。",
+          "audio": "sail-listening/audio/G2-L03/r06_d.mp3",
+          "trap": "音近陷阱：把 poison（毒藥）誤聽成 prison（監獄）！"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "rule out chemical poison ↔ worried it would accidentally harm pets and native wildlife",
+      "explanation": "rule out 指「排除某方案」，(C) 說明居民擔憂誤傷寵物與無害本土動物，精準解釋否決投毒的原因。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Are farmers outside the city also seeing damage from these troublesome birds?",
+      "stemZh": "城市外圍的農民也面臨這些令人困擾的鳥群造成的損害嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I bought a bag of fresh apples at the farmers' market.",
+          "zh": "對啊，我在農夫市集買了一袋新鮮蘋果。",
+          "audio": "sail-listening/audio/G2-L03/r07_a.mp3",
+          "trap": "聯想陷阱：聽到 farmers 只想到逛農夫市集，沒回答農損。"
+        },
+        {
+          "key": "B",
+          "text": "Unfortunately yes—hungry flocks have been pecking through ripening fruit in nearby orchards.",
+          "zh": "很遺憾是的——飢餓的鳥群一直在啄食附近果園裡即將成熟的水果。",
+          "audio": "sail-listening/audio/G2-L03/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, that tall bridge was repaired right after the typhoon.",
+          "zh": "沒有，那座高橋在颱風過後立刻就修好了。",
+          "audio": "sail-listening/audio/G2-L03/r07_c.mp3",
+          "trap": "答非所問：把鳥群農損誤扯到修橋。"
+        },
+        {
+          "key": "D",
+          "text": "I had trouble logging into the school website last night.",
+          "zh": "我昨晚登入學校網站時遇到麻煩。",
+          "audio": "sail-listening/audio/G2-L03/r07_d.mp3",
+          "trap": "同字陷阱：由 troublesome 聯想到自己登入網站的麻煩。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "farmers seeing damage ↔ hungry flocks pecking through ripening fruit in orchards",
+      "explanation": "題幹詢問郊區農民是否也受害，(B) 給予肯定回覆並具體描述鳥群啄食果園成熟水果的情況。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "How are local growers trying to protect their berry fields from hungry flocks?",
+      "stemZh": "當地果農正設法如何保護他們的莓果田免受飢餓鳥群侵襲？",
+      "stemAudio": "sail-listening/audio/G2-L03/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They plan to build a new soccer field behind the elementary school.",
+          "zh": "他們計畫在小學後面蓋一座新的足球場。",
+          "audio": "sail-listening/audio/G2-L03/r08_a.mp3",
+          "trap": "同字陷阱：把 berry fields（莓果田）聯想到 soccer field（足球場）。"
+        },
+        {
+          "key": "B",
+          "text": "The strawberry ice cream at that corner shop tastes amazing.",
+          "zh": "轉角那家店的草莓冰淇淋吃起來超棒。",
+          "audio": "sail-listening/audio/G2-L03/r08_b.mp3",
+          "trap": "文意無關：提到草莓冰淇淋偏離主題。"
+        },
+        {
+          "key": "C",
+          "text": "Only a few tourists visited the valley during the rainy season.",
+          "zh": "雨季期間只有少數遊客造訪這座山谷。",
+          "audio": "sail-listening/audio/G2-L03/r08_c.mp3",
+          "trap": "答非所問：沒說明果農的防護措施。"
+        },
+        {
+          "key": "D",
+          "text": "Most of them have stretched protective netting over the rows, even though it's costly.",
+          "zh": "他們大多在果樹行間架起了防護網，儘管成本相當高。",
+          "audio": "sail-listening/audio/G2-L03/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "protect berry fields ↔ stretched protective netting over the rows",
+      "explanation": "How 問句詢問果農的防護手段，(D) 直接說明架設防護網（protective netting）並補充成本考量，最為自然。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "What really surprised you when you read the long-term urban bird survey?",
+      "stemZh": "你讀完那份長期城市鳥類調查報告時，最讓你驚訝的是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L03/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "How fast a single newcomer managed to dominate almost every major city park.",
+          "zh": "單一外來鳥種竟然能這麼快就稱霸幾乎每一座大型城市公園。",
+          "audio": "sail-listening/audio/G2-L03/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "The waiter served our soup before we even finished our salad.",
+          "zh": "我們沙拉都還沒吃完，服務生就把湯端上來了。",
+          "audio": "sail-listening/audio/G2-L03/r09_b.mp3",
+          "trap": "音近陷阱：把 survey（調查）誤聽成 served（端上、服務）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I will hand in my book report before Friday afternoon.",
+          "zh": "是的，我會在星期五下午前交出我的讀書報告。",
+          "audio": "sail-listening/audio/G2-L03/r09_c.mp3",
+          "trap": "答非所問：What 問句卻以 Yes 回答交報告。"
+        },
+        {
+          "key": "D",
+          "text": "My cousin plans to study architecture in northern Europe.",
+          "zh": "我表哥計畫去北歐念建築系。",
+          "audio": "sail-listening/audio/G2-L03/r09_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "what surprised you in the survey ↔ how fast a single newcomer dominated major parks",
+      "explanation": "題幹問報告中最令人驚訝的發現，(A) 點出單一外來種以驚人速度稱霸各大公園的事實，最切題。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Why do ecologists say global trade has blurred the line between distant habitats?",
+      "stemZh": "為什麼生態學家說全球貿易模糊了遙遠棲息地之間的界線？",
+      "stemAudio": "sail-listening/audio/G2-L03/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the photo I took in the rain came out completely blurry.",
+          "zh": "因為我在雨中拍的照片完全糊掉了。",
+          "audio": "sail-listening/audio/G2-L03/r10_a.mp3",
+          "trap": "字義誤解陷阱：把 blur the line（模糊界線）誤解成照片失焦糊掉！"
+        },
+        {
+          "key": "B",
+          "text": "I traded my old comic books for two used board games.",
+          "zh": "我用舊漫畫書換了兩盒二手桌遊。",
+          "audio": "sail-listening/audio/G2-L03/r10_b.mp3",
+          "trap": "同字陷阱：將 global trade 扯到個人交換漫畫。"
+        },
+        {
+          "key": "C",
+          "text": "Ships and pet imports constantly carry species across oceans that they could never cross alone.",
+          "zh": "船隻與寵物進口不斷將物種帶過牠們原本無法獨自跨越的海洋。",
+          "audio": "sail-listening/audio/G2-L03/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Please stand behind the yellow line while waiting for the subway.",
+          "zh": "等捷運時請站在黃線後面。",
+          "audio": "sail-listening/audio/G2-L03/r10_d.mp3",
+          "trap": "同字陷阱：把 blurred the line 誤解成捷運黃線。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "global trade blurred the line ↔ ships and pet imports carry species across oceans",
+      "explanation": "問句詢問全球貿易如何打破地理隔閡，(C) 清楚解釋航運與寵物進口讓物種跨越原本無法渡過的海洋。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Should we blame the invasive birds themselves for pushing out native species?",
+      "stemZh": "我們應該責怪外來入侵鳥類本身把本土物種排擠出去嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, let's push the desks together before the group activity starts.",
+          "zh": "好啊，小組活動開始前我們把課桌併在一起吧。",
+          "audio": "sail-listening/audio/G2-L03/r11_a.mp3",
+          "trap": "同字陷阱：把 pushing out（排擠）誤解成推課桌！"
+        },
+        {
+          "key": "B",
+          "text": "No, I didn't leave my jacket in the locker room after PE.",
+          "zh": "沒有，我體育課後沒把外套留在更衣室。",
+          "audio": "sail-listening/audio/G2-L03/r11_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "The train was pushed back twenty minutes due to heavy fog.",
+          "zh": "火車因為濃霧延後了二十分鐘。",
+          "audio": "sail-listening/audio/G2-L03/r11_c.mp3",
+          "trap": "同字陷阱：由 push 扯到火車延誤。"
+        },
+        {
+          "key": "D",
+          "text": "Not really—they're just following instinct, while humans were the ones who brought them here.",
+          "zh": "其實不該——牠們只是順從本能，真正把牠們帶來這裡的是人類。",
+          "audio": "sail-listening/audio/G2-L03/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "blame invasive birds? ↔ not really, following instinct while humans brought them here",
+      "explanation": "問句探討是否該怪罪鳥類，(D) 以 Not really 委婉反駁，指出鳥類僅憑本能，責任在引入外來種的人類。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why doesn't chasing the flocks off park benches solve the problem for good?",
+      "stemZh": "為什麼把鳥群從公園長椅趕走並不能徹底解決問題？",
+      "stemAudio": "sail-listening/audio/G2-L03/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the wooden benches were freshly painted early this morning.",
+          "zh": "因為木頭長椅今天一早才剛漆上新油漆。",
+          "audio": "sail-listening/audio/G2-L03/r12_a.mp3",
+          "trap": "偏題陷阱：只提到長椅剛油漆，沒解釋驅趕為何無效。"
+        },
+        {
+          "key": "B",
+          "text": "They'll just fly right back as long as open trash bins keep providing easy meals.",
+          "zh": "只要沒加蓋的垃圾桶繼續提供唾手可得的食物，牠們馬上就會飛回來。",
+          "audio": "sail-listening/audio/G2-L03/r12_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "She finally solved the last physics problem before the bell rang.",
+          "zh": "她在打鐘前終於解出最後一題物理題。",
+          "audio": "sail-listening/audio/G2-L03/r12_c.mp3",
+          "trap": "同字陷阱：把 solve the problem 套用到物理題。"
+        },
+        {
+          "key": "D",
+          "text": "I really enjoyed chasing butterflies with my younger sister.",
+          "zh": "我真的很喜歡和妹妹一起追蝴蝶。",
+          "audio": "sail-listening/audio/G2-L03/r12_d.mp3",
+          "trap": "同字聯想陷阱：聽到 chasing 就想到追蝴蝶。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "chasing flocks doesn't solve it ↔ they fly right back while open trash bins provide easy meals",
+      "explanation": "問句詢問單純驅趕為何治標不治本，(B) 點出只要垃圾桶未加蓋、食物仍在，鳥群就會立刻飛回。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "How can ordinary students like us help biologists keep an eye on urban bird populations?",
+      "stemZh": "像我們這樣的一般學生要怎麼協助生物學家密切觀察城市鳥類族群？",
+      "stemAudio": "sail-listening/audio/G2-L03/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We can log sightings and nesting spots through the city's citizen-science app.",
+          "zh": "我們可以透過市府的公民科學應用程式記錄目擊與築巢地點。",
+          "audio": "sail-listening/audio/G2-L03/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Make sure you rest your eyes every thirty minutes while reading.",
+          "zh": "閱讀時記得每三十分鐘讓眼睛休息一下。",
+          "audio": "sail-listening/audio/G2-L03/r13_b.mp3",
+          "trap": "字面陷阱：把 keep an eye on（密切注意）誤解成護眼休息！"
+        },
+        {
+          "key": "C",
+          "text": "Our biology teacher postponed the vocabulary quiz until next Tuesday.",
+          "zh": "我們生物老師把單字小考延到下星期二了。",
+          "audio": "sail-listening/audio/G2-L03/r13_c.mp3",
+          "trap": "答非所問：聽到 biology 就聊小考延期。"
+        },
+        {
+          "key": "D",
+          "text": "No thanks, I already signed up for the weekend photography club.",
+          "zh": "不用了謝謝，我已經報名週末攝影社了。",
+          "audio": "sail-listening/audio/G2-L03/r13_d.mp3",
+          "trap": "問答不符：How 問句卻回 No thanks。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "help keep an eye on populations ↔ log sightings and nesting spots through a citizen-science app",
+      "explanation": "keep an eye on 指「持續觀察監測」，(A) 提出用公民科學 App 回報目擊與築巢地點，具體可行。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Did the wildlife agency promise an overnight fix for the invasive bird problem?",
+      "stemZh": "野生動物管理局有承諾一個一夕見效的方法來解決外來鳥問題嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, we stayed overnight at a cozy cabin near the lake.",
+          "zh": "有啊，我們在湖邊一間舒適的小木屋過夜。",
+          "audio": "sail-listening/audio/G2-L03/r14_a.mp3",
+          "trap": "同字陷阱：把 overnight fix（一夕見效的解法）誤解成在木屋過夜！"
+        },
+        {
+          "key": "B",
+          "text": "Could you help me fix the broken zipper on my backpack?",
+          "zh": "你可以幫我修一下背包壞掉的拉鍊嗎？",
+          "audio": "sail-listening/audio/G2-L03/r14_b.mp3",
+          "trap": "同字陷阱：將 fix 誤解成修理拉鍊。"
+        },
+        {
+          "key": "C",
+          "text": "No, the director honestly acknowledged how complex and long-term the work will be.",
+          "zh": "沒有，局長坦承這項工作會有多麼複雜且耗時長久。",
+          "audio": "sail-listening/audio/G2-L03/r14_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The travel agency offered a great discount on summer flights.",
+          "zh": "旅行社推出了很棒的暑假機票折扣。",
+          "audio": "sail-listening/audio/G2-L03/r14_d.mp3",
+          "trap": "同字陷阱：聽到 agency 就誤聯想到旅行社。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "promise an overnight fix? ↔ no, acknowledged how complex and long-term it will be",
+      "explanation": "題幹問官方是否承諾短期速效，(C) 以 No 回應並說明局長坦承這是複雜的長期工程，最合邏輯。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "What steps are conservation groups urging lawmakers to take right now?",
+      "stemZh": "保育團體正呼籲立法者立刻採取哪些措施？",
+      "stemAudio": "sail-listening/audio/G2-L03/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Careful—the stone steps near the fountain get slippery after rain.",
+          "zh": "小心喔——噴水池附近的石階下雨後會很滑。",
+          "audio": "sail-listening/audio/G2-L03/r15_a.mp3",
+          "trap": "同字陷阱：把 take steps（採取措施）誤解成石階樓梯！"
+        },
+        {
+          "key": "B",
+          "text": "She urged her younger brother to finish his dinner before dessert.",
+          "zh": "她催促弟弟在吃甜點前先把晚餐吃完。",
+          "audio": "sail-listening/audio/G2-L03/r15_b.mp3",
+          "trap": "同字挪用陷阱：將 urge 套到無關的家庭場景。"
+        },
+        {
+          "key": "C",
+          "text": "No, the museum doesn't allow visitors to take flash photos.",
+          "zh": "不行，博物館不允許訪客開閃光燈拍照。",
+          "audio": "sail-listening/audio/G2-L03/r15_c.mp3",
+          "trap": "答非所問：What 疑問句卻回 No。"
+        },
+        {
+          "key": "D",
+          "text": "They want stricter pet import laws and heavy fines for careless park releases.",
+          "zh": "他們希望制定更嚴格的寵物進口法規，並對草率放生公園者處以重罰。",
+          "audio": "sail-listening/audio/G2-L03/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "steps urging lawmakers to take ↔ stricter pet import laws and heavy fines for releases",
+      "explanation": "take steps 表「採取行動措施」，(D) 具體列出收緊寵物進口法規與重罰放生行為，精準對應立法呼籲。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Have native songbirds shown any signs of returning to the renovated riverside park?",
+      "stemZh": "本土鳴禽有出現任何回到整修後河濱公園的跡象嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I returned the borrowed binoculars to the biology lab yesterday.",
+          "zh": "有，我昨天把借來的望遠鏡還給生物實驗室了。",
+          "audio": "sail-listening/audio/G2-L03/r16_a.mp3",
+          "trap": "同字陷阱：把 returning（重返）誤聽成歸還望遠鏡！"
+        },
+        {
+          "key": "B",
+          "text": "Actually yes—volunteers spotted several native pairs nesting there again this spring.",
+          "zh": "其實有喔——志工今年春天發現好幾對本土鳥類又回到那裡築巢了。",
+          "audio": "sail-listening/audio/G2-L03/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Please sign your name at the bottom of the permission slip.",
+          "zh": "請在同意書底部簽上你的名字。",
+          "audio": "sail-listening/audio/G2-L03/r16_c.mp3",
+          "trap": "同字陷阱：把 signs（跡象）誤解成簽名！"
+        },
+        {
+          "key": "D",
+          "text": "The parking lot near the river was completely full on Sunday.",
+          "zh": "河邊的停車場星期天完全停滿了。",
+          "audio": "sail-listening/audio/G2-L03/r16_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "signs of returning ↔ volunteers spotted several native pairs nesting there again",
+      "explanation": "題幹問本土鳴禽是否出現回流跡象，(B) 給予正面答覆並以志工親眼目擊築巢作佐證。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Why do wildlife managers say removing invasive birds requires striking a careful balance?",
+      "stemZh": "為什麼野生動物管理者說移除外來入侵鳥類需要取得謹慎的平衡？",
+      "stemAudio": "sail-listening/audio/G2-L03/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because I nearly lost my balance while riding my bike uphill.",
+          "zh": "因為我騎腳踏車上坡時差點失去平衡。",
+          "audio": "sail-listening/audio/G2-L03/r17_a.mp3",
+          "trap": "字面陷阱：把 strike a balance（取得政策平衡）誤解成騎車失去平衡！"
+        },
+        {
+          "key": "B",
+          "text": "You should check your bank balance before ordering new sneakers.",
+          "zh": "訂購新球鞋前你應該先查一下銀行餘額。",
+          "audio": "sail-listening/audio/G2-L03/r17_b.mp3",
+          "trap": "同字陷阱：把 balance 扯到銀行餘額。"
+        },
+        {
+          "key": "C",
+          "text": "They have to protect endangered native birds while still using humane methods.",
+          "zh": "他們必須保護瀕危本土鳥類，同時仍維持人道的處理方式。",
+          "audio": "sail-listening/audio/G2-L03/r17_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "The gym teacher asked us to balance a basketball on one finger.",
+          "zh": "體育老師要我們用一根手指頂住籃球保持平衡。",
+          "audio": "sail-listening/audio/G2-L03/r17_d.mp3",
+          "trap": "同字陷阱：聯想到肢體平衡動作。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "striking a careful balance ↔ protect endangered native birds while using humane methods",
+      "explanation": "strike a balance 指在兩項價值間取得平衡，(C) 點出「保護瀕危本土種」與「維持人道方式」兩者兼顧，最為精準。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Wait—is that bold bird stealing fries right off that outdoor cafe table?",
+      "stemZh": "等等——那隻大膽的鳥正在直接從戶外咖啡桌偷薯條嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I know! That's why urban invaders flourish so easily around busy streets.",
+          "zh": "對啊！這就是為什麼城市入侵鳥類在熱鬧街道旁能這麼輕易繁衍。",
+          "audio": "sail-listening/audio/G2-L03/r18_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I prefer mashed potatoes rather than fried chicken for dinner.",
+          "zh": "不，我晚餐比較喜歡馬鈴薯泥而不是炸雞。",
+          "audio": "sail-listening/audio/G2-L03/r18_b.mp3",
+          "trap": "離題陷阱：只抓到 fries 就聊起晚餐偏好。"
+        },
+        {
+          "key": "C",
+          "text": "The cafe manager just bought six brand-new wooden tables.",
+          "zh": "咖啡廳經理剛買了六張全新的木桌。",
+          "audio": "sail-listening/audio/G2-L03/r18_c.mp3",
+          "trap": "答非所問：沒回應鳥類偷吃食物的行為。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the bald eagle is a famous symbol in North America.",
+          "zh": "其實白頭海雕在北美是非常著名的象徵。",
+          "audio": "sail-listening/audio/G2-L03/r18_d.mp3",
+          "trap": "音近陷阱：把 bold（大膽的）誤聽成 bald（禿頭的／白頭海雕）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "bold bird stealing fries ↔ why urban invaders flourish around busy streets",
+      "explanation": "題幹驚訝於大膽鳥類公然偷薯條，(A) 自然附和並點出這正是外來入侵種在市區迅速繁衍的原因。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Do you think funding pet-education campaigns is worth the money in the long run?",
+      "stemZh": "你覺得從長遠來看，投資寵物教育宣導活動值得花這筆錢嗎？",
+      "stemAudio": "sail-listening/audio/G2-L03/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm way too tired to go for a long run around the track today.",
+          "zh": "我今天太累了，沒辦法去操場長跑。",
+          "audio": "sail-listening/audio/G2-L03/r19_a.mp3",
+          "trap": "字面陷阱：把 in the long run（從長遠來看）誤解成去長跑！"
+        },
+        {
+          "key": "B",
+          "text": "No, the convenience store ran out of bottled water this afternoon.",
+          "zh": "沒有，便利商店今天下午瓶裝水賣完了。",
+          "audio": "sail-listening/audio/G2-L03/r19_b.mp3",
+          "trap": "同字聯想陷阱：把 run 聯想到賣光（ran out of）。"
+        },
+        {
+          "key": "C",
+          "text": "My puppy learned how to sit and shake hands in just two weeks.",
+          "zh": "我的小狗短短兩週就學會坐下和握手了。",
+          "audio": "sail-listening/audio/G2-L03/r19_c.mp3",
+          "trap": "答非所問：沒回應宣導活動的長期價值。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely—preventing careless releases now costs far less than controlling invaders later.",
+          "zh": "絕對值得——現在防止草率放生，比日後控制入侵種省錢多了。",
+          "audio": "sail-listening/audio/G2-L03/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "worth the money in the long run ↔ preventing releases now costs far less than controlling later",
+      "explanation": "in the long run 表「從長遠來看」，(D) 明確肯定並對比「事前預防」與「事後控制」的長期成本效益。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What's the main reason native owls and invasive birds end up fighting in city parks?",
+      "stemZh": "本土貓頭鷹與外來入侵鳥類在城市公園爆發衝突的主要原因是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L03/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The park museum opens an owl photography exhibition next Saturday.",
+          "zh": "公園博物館下星期六會開一場貓頭鷹攝影展。",
+          "audio": "sail-listening/audio/G2-L03/r20_a.mp3",
+          "trap": "文意無關：提到攝影展未回答衝突原因。"
+        },
+        {
+          "key": "B",
+          "text": "They constantly compete for the same limited hollow trees to build their nests.",
+          "zh": "牠們不斷爭奪同樣有限的中空老樹來築巢。",
+          "audio": "sail-listening/audio/G2-L03/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "We stayed up all night like night owls studying for midterms.",
+          "zh": "我們像夜貓子一樣熬夜準備期中考。",
+          "audio": "sail-listening/audio/G2-L03/r20_c.mp3",
+          "trap": "聯想陷阱：聽到 owls 就扯到熬夜的夜貓子。"
+        },
+        {
+          "key": "D",
+          "text": "Because our basketball team won the final game by two points.",
+          "zh": "因為我們籃球隊以兩分之差贏得決賽。",
+          "audio": "sail-listening/audio/G2-L03/r20_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "main reason for fighting ↔ compete for the same limited hollow trees to build nests",
+      "explanation": "問句詢問兩者衝突主因，(B) 具體指出彼此爭奪有限的樹洞築巢空間（compete for limited hollow trees），完全切題。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "A loud flock of invasive birds has quietly taken over downtown parks.",
+      "zh": "一大群吵鬧的外來入侵鳥類已悄悄占據了市中心公園。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd01.mp3",
+      "hint": "注意現在完成式助動詞與表示「占據」的片語動詞過去分詞。",
+      "phraseNote": "take over（占據、接管）",
+      "tip": "flock of 連音順暢，taken over 連讀時 n 與 o 銜接自然。"
+    },
+    {
+      "id": "fd02",
+      "text": "Scientists attribute this rapid spread to fearless adaptability and strong teamwork.",
+      "zh": "科學家將這波迅速擴散歸因於大膽的適應力與強大的團隊合作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd02.mp3",
+      "hint": "留意句中「將……歸因於……」的動詞片語，以及兩個抽象名詞。",
+      "phraseNote": "attribute ... to（把……歸因於）",
+      "tip": "attribute 重音在第二音節，spread 為不可數名詞不加 s。"
+    },
+    {
+      "id": "fd03",
+      "text": "Unlike rare forest songbirds, bold urban invaders flourish near busy night markets.",
+      "zh": "不像稀有的森林鳴禽，大膽的城市入侵者在熱鬧夜市附近蓬勃繁衍。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd03.mp3",
+      "hint": "句首是表示對比的介系詞，主句動詞意為「蓬勃繁衍」。",
+      "phraseNote": "flourish in/near（蓬勃繁衍）",
+      "tip": "Unlike 尾音 k 清晰，invaders 與 markets 兩個複數詞尾 -s 都要聽清楚。"
+    },
+    {
+      "id": "fd04",
+      "text": "Aggressive newcomers often crowd out shy native birds from neighborhood trees.",
+      "zh": "具攻擊性的外來新成員經常將害羞的本土鳥類從社區樹木排擠出去。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd04.mp3",
+      "hint": "先聽出主詞的形容詞加名詞組合，以及表示「排擠掉」的動詞片語。",
+      "phraseNote": "crowd out（排擠掉）",
+      "tip": "crowd out 連讀時 d 音輕化，注意別把 crowd 寫成 cloud。"
+    },
+    {
+      "id": "fd05",
+      "text": "During breeding season, territorial pairs fiercely drive rivals away from streetlamps.",
+      "zh": "在繁殖季節，具領域性的成對鳥類會兇猛地將競爭者趕離路燈。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd05.mp3",
+      "hint": "注意副詞「兇猛地」與「趕走」的分開片語結構。",
+      "phraseNote": "drive ... away（趕走、驅離）",
+      "tip": "territorial 音節較長，fiercely 別忘記中間的 e 字母。"
+    },
+    {
+      "id": "fd06",
+      "text": "Both parent birds alternate guarding the nest while hunting nearby insects.",
+      "zh": "親鳥雙方會輪流看守鳥巢，同時在附近獵捕昆蟲。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd06.mp3",
+      "hint": "注意表示「輪流」的動詞後方接動名詞，以及句尾的複數昆蟲。",
+      "phraseNote": "alternate + V-ing（輪流做……）",
+      "tip": "alternate 當動詞時字尾讀 /-neɪt/，insects 結尾的 /ts/ 複數音別漏掉。"
+    },
+    {
+      "id": "fd07",
+      "text": "Clever city flocks easily exploit open trash bins as steady food sources.",
+      "zh": "聰明的城市鳥群能輕易充分利用敞開的垃圾桶作為穩定的食物來源。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd07.mp3",
+      "hint": "留意動詞「充分利用」以及句尾表示「穩定食物來源」的名詞片語。",
+      "phraseNote": "exploit ... as（充分利用……作為）",
+      "tip": "bins 與 sources 皆為複數，sources 發音接近 sauces，靠語意確認拼法。"
+    },
+    {
+      "id": "fd08",
+      "text": "Noisy birds sometimes intrude into outdoor cafes looking for dropped snacks.",
+      "zh": "吵鬧的鳥類有時會闖進戶外咖啡座尋找掉落的零食。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd08.mp3",
+      "hint": "注意動詞「闖入」配介系詞 into，以及修飾零食的過去分詞。",
+      "phraseNote": "intrude into（闖入……）",
+      "tip": "dropped 尾音發無聲 /t/，與 snacks 連讀時幾乎輕輕帶過。"
+    },
+    {
+      "id": "fd09",
+      "text": "Hungry flocks now pose a serious threat to small family orchards.",
+      "zh": "飢餓的鳥群如今對小型家庭果園構成了嚴重威脅。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd09.mp3",
+      "hint": "重點在表示「對……構成威脅」的四字高頻搭配，句尾為果園複數。",
+      "phraseNote": "pose a threat to（對……構成威脅）",
+      "tip": "threat 結尾的 t 與 to 連讀時會合併，orchards 的 ch 發 /tʃ/ 音。"
+    },
+    {
+      "id": "fd10",
+      "text": "Local growers placed protective netting over berries to cut agricultural losses.",
+      "zh": "當地果農在莓果上方架設防護網以減少農業損失。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd10.mp3",
+      "hint": "留意「防護網」與「農業損失」兩個農業主題核心詞組。",
+      "phraseNote": "protective netting / agricultural losses",
+      "tip": "protective 與 productive 容易混淆，losses 複數結尾讀 /-ɪz/。"
+    },
+    {
+      "id": "fd11",
+      "text": "Global trade continues to blur the natural boundaries between distant regions.",
+      "zh": "全球貿易持續模糊遙遠地區之間的自然界線。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd11.mp3",
+      "hint": "注意動詞「使模糊」與複數名詞「界線」的拼寫變化。",
+      "phraseNote": "blur the boundaries between（模糊……之間的界線）",
+      "tip": "boundaries 由 boundary 去 y 加 ies，regions 尾音 /z/ 要聽準。"
+    },
+    {
+      "id": "fd12",
+      "text": "You can spot this alien species by its bright yellow bill.",
+      "zh": "你可以憑亮黃色的鳥喙認出這種外來物種。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd12.mp3",
+      "hint": "句中「認出」與「鳥喙」都是簡短單音節字，注意單複數同形的物種。",
+      "phraseNote": "spot ... by ...（憑……認出）",
+      "tip": "species 雖以 s 結尾但搭配單數指示詞 this，bill 別拼成 bell。"
+    },
+    {
+      "id": "fd13",
+      "text": "Long-term surveys reveal how rapidly urban wildlife balance can shift.",
+      "zh": "長期調查顯示城市野生動物的平衡可以變化得多麼迅速。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd13.mp3",
+      "hint": "注意複合形容詞「長期的」以及由 how 引導的名詞子句語序。",
+      "phraseNote": "long-term surveys（長期調查）",
+      "tip": "reveal 結尾的 /l/ 音清晰，rapidly 副詞字尾 -ly 不可漏。"
+    },
+    {
+      "id": "fd14",
+      "text": "City officials finally acknowledged the complexity of managing widespread urban birds.",
+      "zh": "市府官員終於承認管理廣泛分布的城市鳥類相當複雜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd14.mp3",
+      "hint": "動詞是過去式的「承認」，受詞為「複雜性」加上 of 動名詞片語。",
+      "phraseNote": "acknowledge the complexity of（承認……的複雜性）",
+      "tip": "acknowledged 中的 ck 與 dg 拼法特殊，尾音讀 /dʒd/。"
+    },
+    {
+      "id": "fd15",
+      "text": "Many residents strongly reject chemical poison because it harms harmless animals.",
+      "zh": "許多居民強烈反對化學毒藥，因為那會傷害無辜的動物。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd15.mp3",
+      "hint": "注意副詞修飾「拒絕」，以及後段「傷害」與「無害的」同源字對照。",
+      "phraseNote": "strongly reject（強烈反對）",
+      "tip": "poison 切勿誤聽為 prison，harms 與 harmless 連續出現要聽清字尾。"
+    },
+    {
+      "id": "fd16",
+      "text": "Wildlife managers must strike a balance between humane care and ecology.",
+      "zh": "野生動物管理者必須在人道關懷與生態之間取得平衡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd16.mp3",
+      "hint": "重點片語是「取得平衡」，後方以 between A and B 連接兩個抽象名詞。",
+      "phraseNote": "strike a balance between（在……之間取得平衡）",
+      "tip": "humane（人道的）重音在第二音節，與 human（人類的）發音不同。"
+    },
+    {
+      "id": "fd17",
+      "text": "Conservation groups urge lawmakers to abolish reckless exotic pet imports soon.",
+      "zh": "保育團體呼籲立法者儘快廢除草率的外來寵物進口規定。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd17.mp3",
+      "hint": "留意 urge sb. to V 句型，以及表示「廢除」的正式動詞。",
+      "phraseNote": "urge ... to abolish（呼籲廢除……）",
+      "tip": "abolish 重音在第二音節，imports 在此作複數名詞使用。"
+    },
+    {
+      "id": "fd18",
+      "text": "Student volunteers help scientists keep an eye on new park nests.",
+      "zh": "學生志工協助科學家密切觀察公園裡新出現的鳥巢。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd18.mp3",
+      "hint": "句中包含表示「密切注意」的四字慣用語，留意複數名詞結尾。",
+      "phraseNote": "keep an eye on（密切注意）",
+      "tip": "keep an eye on 四字連讀非常緊密，nests 結尾的 /sts/ 要拼完整。"
+    },
+    {
+      "id": "fd19",
+      "text": "Preventing careless releases saves cities huge costs in the long run.",
+      "zh": "防止草率放生從長遠來看能為城市省下龐大開支。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L03/fd19.mp3",
+      "hint": "動名詞片語作主詞配第三人稱單數動詞，句尾為「長遠而言」片語。",
+      "phraseNote": "in the long run（從長遠來看）",
+      "tip": "releases 與 cities 皆為複數，costs 尾音的 /sts/ 在口語中較輕。"
+    },
+    {
+      "id": "fd20",
+      "text": "Protecting native biodiversity comes down to thoughtful planning and steady action.",
+      "zh": "保護本土生物多樣性歸結於深思熟慮的規劃與持續的行動。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L03/fd20.mp3",
+      "hint": "句中核心片語為「歸結於」，留意動名詞主詞配單數動詞。",
+      "phraseNote": "come down to（歸結於……）",
+      "tip": "comes down to 連讀流暢，thoughtful（深思熟慮的）別聽成 thankful。"
+    }
+  ]
+}

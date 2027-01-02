@@ -1,0 +1,3096 @@
+{
+  "id": "G2-L10",
+  "num": 10,
+  "label": "第 10 回：平板包裝與迷宮動線：IKEA 如何打造全球居家帝國",
+  "enTitle": "Flat-Pack Genius: How Smart Design Built a Global Retail Empire",
+  "relatedReading": "對應高二閱讀第 10 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "entrepreneur",
+      "type": "word",
+      "pos": "n.",
+      "zh": "企業家；創業者",
+      "colloc": "an ambitious entrepreneur（有抱負的企業家）",
+      "ex": "The young entrepreneur turned a tiny mail-order shop into a global brand.",
+      "exZh": "這位年輕企業家把一間小小的郵購商店打造成全球品牌。",
+      "audioW": "sail-listening/audio/G2-L10/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "stylish",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "時尚的；有型的",
+      "colloc": "stylish yet affordable furniture（時尚卻平價的家具）",
+      "ex": "Students want a stylish desk lamp that does not cost a fortune.",
+      "exZh": "學生想要一盞有型卻不會太貴的檯燈。",
+      "audioW": "sail-listening/audio/G2-L10/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "functional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "實用的；功能性的",
+      "colloc": "functional kitchen storage（實用的廚房收納）",
+      "ex": "Every drawer in this small apartment is clean, simple, and deeply functional.",
+      "exZh": "這間小公寓裡的每個抽屜都簡潔俐落且非常實用。",
+      "audioW": "sail-listening/audio/G2-L10/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "compromise",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "妥協；折衷；危及",
+      "colloc": "compromise on safety（在安全上妥協）",
+      "ex": "Good designers lower production costs without compromising basic comfort or safety.",
+      "exZh": "優秀的設計師在降低生產成本時，不會犧牲基本的舒適度與安全性。",
+      "audioW": "sail-listening/audio/G2-L10/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "quality",
+      "type": "word",
+      "pos": "n.",
+      "zh": "品質；質地；特質",
+      "colloc": "consistent product quality（穩定的產品品質）",
+      "ex": "Shoppers quickly notice when a famous store lets its material quality drop.",
+      "exZh": "一旦知名商店讓材質品質下滑，消費者很快就會察覺。",
+      "audioW": "sail-listening/audio/G2-L10/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "brochure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "宣傳小冊；簡介手冊",
+      "colloc": "a color product brochure（彩色產品簡介手冊）",
+      "ex": "I picked up a free brochure at the showroom entrance to compare sofa sizes.",
+      "exZh": "我在展示間入口拿了一本免費簡介手冊，好比較沙發尺寸。",
+      "audioW": "sail-listening/audio/G2-L10/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "catalogue",
+      "type": "word",
+      "pos": "n.",
+      "zh": "商品目錄；型錄",
+      "colloc": "an annual home catalogue（年度居家商品型錄）",
+      "ex": "My parents used to flip through the thick furniture catalogue every autumn.",
+      "exZh": "我爸媽以前每年秋天都會翻閱那本厚厚的家具型錄。",
+      "audioW": "sail-listening/audio/G2-L10/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "wholesaler",
+      "type": "word",
+      "pos": "n.",
+      "zh": "批發商；盤商",
+      "colloc": "buy directly from a wholesaler（直接向批發商進貨）",
+      "ex": "Small local shops often rely on a regional wholesaler for steady stock.",
+      "exZh": "當地小店通常仰賴區域批發商提供穩定的貨源。",
+      "audioW": "sail-listening/audio/G2-L10/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "distributor",
+      "type": "word",
+      "pos": "n.",
+      "zh": "經銷商；配銷商",
+      "colloc": "an overseas distributor（海外經銷商）",
+      "ex": "Cutting out the middle distributor allowed the company to set fairer retail prices.",
+      "exZh": "省去中間的經銷商讓這家公司得以訂出更合理的零售價。",
+      "audioW": "sail-listening/audio/G2-L10/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "manufacturer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "製造商；廠商",
+      "colloc": "a reliable furniture manufacturer（可靠的家具製造商）",
+      "ex": "The manufacturer redesigned the chair frame so it would use less timber.",
+      "exZh": "這家製造商重新設計了椅架，讓它能減少木材用量。",
+      "audioW": "sail-listening/audio/G2-L10/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "supplier",
+      "type": "word",
+      "pos": "n.",
+      "zh": "供應商；供給者",
+      "colloc": "switch to a local supplier（改用當地供應商）",
+      "ex": "When shipping delays hit, the store searched for a nearby steel supplier.",
+      "exZh": "當海運延誤發生時，這家店便尋找鄰近的鋼材供應商。",
+      "audioW": "sail-listening/audio/G2-L10/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "retailer",
+      "type": "word",
+      "pos": "n.",
+      "zh": "零售商；賣場業者",
+      "colloc": "a global home retailer（全球居家零售商）",
+      "ex": "Every major retailer studies how shoppers move through its aisles.",
+      "exZh": "每家大型零售商都會研究顧客如何在賣場走道間移動。",
+      "audioW": "sail-listening/audio/G2-L10/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "hurdle",
+      "type": "word",
+      "pos": "n.",
+      "zh": "障礙；難關",
+      "colloc": "overcome a logistical hurdle（克服物流難關）",
+      "ex": "High freight fees became the biggest hurdle to expanding into new cities.",
+      "exZh": "高昂的運費成了拓展到新城市的最大障礙。",
+      "audioW": "sail-listening/audio/G2-L10/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "bulky",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "龐大的；笨重的",
+      "colloc": "bulky wooden cabinets（笨重的木製櫃子）",
+      "ex": "Carrying a bulky dining table up three narrow flights of stairs felt impossible.",
+      "exZh": "要把一張笨重的餐桌搬上三層狹窄樓梯，感覺幾乎不可能。",
+      "audioW": "sail-listening/audio/G2-L10/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "accidental",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "意外的；偶然的",
+      "colloc": "an accidental discovery（意外的發現）",
+      "ex": "Removing the table legs began as an accidental solution in a crowded parking lot.",
+      "exZh": "拆下桌腳最初只是在擁擠停車場裡的一次意外解方。",
+      "audioW": "sail-listening/audio/G2-L10/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "breakthrough",
+      "type": "word",
+      "pos": "n.",
+      "zh": "突破；重大進展",
+      "colloc": "a packaging breakthrough（包裝上的重大突破）",
+      "ex": "Flat packaging proved to be a commercial breakthrough for shipping heavy goods.",
+      "exZh": "平板包裝被證明是運送重型商品的一大商業突破。",
+      "audioW": "sail-listening/audio/G2-L10/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "compact",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "小巧的；緊湊的",
+      "colloc": "a compact cardboard box（小巧的紙箱）",
+      "ex": "The folded bookshelf came in a compact box that easily slid into our trunk.",
+      "exZh": "這座折疊書架裝在一個小巧紙箱裡，輕鬆滑進了我們的後車廂。",
+      "audioW": "sail-listening/audio/G2-L10/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "fitting",
+      "type": "word",
+      "pos": "n.",
+      "zh": "配件；五金零件",
+      "colloc": "metal fittings and screws（金屬配件與螺絲）",
+      "ex": "Check that every metal fitting is inside the plastic bag before you start.",
+      "exZh": "開始組裝前，先確認每個金屬配件都在塑膠袋裡。",
+      "audioW": "sail-listening/audio/G2-L10/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "warehouse",
+      "type": "word",
+      "pos": "n.",
+      "zh": "倉庫；貨倉",
+      "colloc": "a self-service warehouse（自助式倉儲區）",
+      "ex": "After writing down the aisle number, shoppers grab boxes from the warehouse below.",
+      "exZh": "抄下走道編號後，顧客便到樓下的倉庫自行取貨。",
+      "audioW": "sail-listening/audio/G2-L10/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "assemble",
+      "type": "word",
+      "pos": "v.",
+      "zh": "組裝；裝配；集合",
+      "colloc": "assemble a bookshelf at home（在家組裝書架）",
+      "ex": "With a clear diagram, even beginners can assemble a study desk in an hour.",
+      "exZh": "只要有清楚的圖解，連新手也能在一小時內組裝好書桌。",
+      "audioW": "sail-listening/audio/G2-L10/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "drastically",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "大幅地；劇烈地",
+      "colloc": "reduce shipping costs drastically（大幅降低運費）",
+      "ex": "Stacking flat cartons tightly reduced warehouse storage expenses drastically.",
+      "exZh": "將扁平紙箱緊密堆疊大幅降低了倉儲存放費用。",
+      "audioW": "sail-listening/audio/G2-L10/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "assembly",
+      "type": "word",
+      "pos": "n.",
+      "zh": "組裝；裝配；集會",
+      "colloc": "simple home assembly（簡易居家組裝）",
+      "ex": "The instructions use wordless drawings to make home assembly easy worldwide.",
+      "exZh": "說明書採用無文字插圖，讓世界各地的居家組裝都變得簡單。",
+      "audioW": "sail-listening/audio/G2-L10/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "principle",
+      "type": "word",
+      "pos": "n.",
+      "zh": "原則；原理",
+      "colloc": "a guiding design principle（核心設計原則）",
+      "ex": "Balancing low prices with clean aesthetics remains the brand's guiding principle.",
+      "exZh": "在低價與簡潔美感之間取得平衡，仍是這個品牌的核心原則。",
+      "audioW": "sail-listening/audio/G2-L10/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "minimalist",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極簡主義的；簡約風格的",
+      "colloc": "a minimalist bedroom look（極簡風格的臥室樣貌）",
+      "ex": "Many young renters prefer minimalist furniture with pale wood and straight lines.",
+      "exZh": "許多年輕租屋族偏愛淺色木質與直線條的極簡家具。",
+      "audioW": "sail-listening/audio/G2-L10/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "deliberate",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "故意的；刻意安排的",
+      "colloc": "a deliberate store strategy（刻意安排的賣場策略）",
+      "ex": "Nothing in a giant showroom is random; every curved walkway is deliberate.",
+      "exZh": "大型展示間裡沒有什麼是隨意的；每條彎曲動線都是刻意安排的。",
+      "audioW": "sail-listening/audio/G2-L10/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "maze",
+      "type": "word",
+      "pos": "n.",
+      "zh": "迷宮；錯綜複雜的通道",
+      "colloc": "a winding showroom maze（蜿蜒的展示間迷宮）",
+      "ex": "First-time visitors often joke that the winding store feels like a cozy maze.",
+      "exZh": "初次造訪的顧客常開玩笑說，這間蜿蜒的賣場像一座溫馨迷宮。",
+      "audioW": "sail-listening/audio/G2-L10/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "layout",
+      "type": "word",
+      "pos": "n.",
+      "zh": "格局；動線規劃；配置",
+      "colloc": "a clever floor layout（巧妙的樓層動線配置）",
+      "ex": "The one-way floor layout guides shoppers past dozens of decorated model rooms.",
+      "exZh": "單向樓層動線會引導顧客走過數十間佈置好的樣品屋。",
+      "audioW": "sail-listening/audio/G2-L10/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "complement",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "互補；相得益彰；補充物",
+      "colloc": "complement warm lighting（與溫暖燈光相得益彰）",
+      "ex": "Soft cotton curtains nicely complement the bright white walls in the model kitchen.",
+      "exZh": "柔軟的棉質窗簾與樣品廚房裡的潔白牆面相得益彰。",
+      "audioW": "sail-listening/audio/G2-L10/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "coziness",
+      "type": "word",
+      "pos": "n.",
+      "zh": "溫馨；舒適愜意",
+      "colloc": "a sense of coziness（溫馨舒適的感覺）",
+      "ex": "Warm floor lamps and knit blankets give the display living room instant coziness.",
+      "exZh": "暖色立燈與針織毛毯讓展示客廳瞬間散發溫馨感。",
+      "audioW": "sail-listening/audio/G2-L10/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "navigate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "穿梭；導航；找到方向",
+      "colloc": "navigate crowded aisles（在擁擠走道間穿梭）",
+      "ex": "Painted arrows on the floor help tired shoppers navigate the huge building.",
+      "exZh": "地板上漆著的箭頭能幫助疲憊的顧客在龐大賣場中找到方向。",
+      "audioW": "sail-listening/audio/G2-L10/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "browse",
+      "type": "word",
+      "pos": "v.",
+      "zh": "瀏覽；隨意逛逛",
+      "colloc": "browse kitchen accessories（瀏覽廚房配件）",
+      "ex": "Even people who need nothing love to browse the colorful mugs and pillows.",
+      "exZh": "就連沒什麼要買的人，也很喜歡逛逛繽紛的馬克杯和抱枕。",
+      "audioW": "sail-listening/audio/G2-L10/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "tempt",
+      "type": "word",
+      "pos": "v.",
+      "zh": "吸引；誘惑",
+      "colloc": "tempt shoppers with bargains（用特價商品吸引顧客）",
+      "ex": "Bins of cheap scented candles near the checkout line easily tempt busy buyers.",
+      "exZh": "結帳動線旁一籃籃平價香氛蠟燭，很容易吸引匆忙的買家。",
+      "audioW": "sail-listening/audio/G2-L10/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "impulse",
+      "type": "word",
+      "pos": "n.",
+      "zh": "衝動；一時興起",
+      "colloc": "buy something on impulse（一時衝動買下某物）",
+      "ex": "I went in for one shelf, yet I grabbed three glasses purely on impulse.",
+      "exZh": "我原本只進去買一個層架，卻純粹一時衝動拿了三個玻璃杯。",
+      "audioW": "sail-listening/audio/G2-L10/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "purchase",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "購買；採購；購得物",
+      "colloc": "make an unplanned purchase（進行計畫外的消費）",
+      "ex": "Reviewing your room measurements carefully prevents a regrettable furniture purchase.",
+      "exZh": "仔細核對房間尺寸能避免令人後悔的家具採購。",
+      "audioW": "sail-listening/audio/G2-L10/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "feedback",
+      "type": "word",
+      "pos": "n.",
+      "zh": "回饋；意見反應",
+      "colloc": "listen to customer feedback（傾聽顧客回饋）",
+      "ex": "Honest online feedback helped the store improve its wobbly drawer handles.",
+      "exZh": "誠實的網路回饋幫助這家商店改良了容易鬆動的抽屜把手。",
+      "audioW": "sail-listening/audio/G2-L10/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "run into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "遭遇；碰到（困難等）",
+      "colloc": "run into shipping problems（碰到運送難題）",
+      "ex": "Early furniture sellers often ran into costly damage while shipping glass mirrors.",
+      "exZh": "早期的家具賣家在運送玻璃鏡子時，常碰到代價高昂的破損問題。",
+      "audioW": "sail-listening/audio/G2-L10/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "fit into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "放進；塞進；融入",
+      "colloc": "fit into a small car（放進小客車裡）",
+      "ex": "Taking the legs off the table let the whole piece fit into a compact sedan.",
+      "exZh": "把桌腳拆下來後，整張桌子就能塞進一台小型房車裡。",
+      "audioW": "sail-listening/audio/G2-L10/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "put together",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "組裝；拼湊起來",
+      "colloc": "put a chair together（把椅子組裝起來）",
+      "ex": "My sister and I spent Sunday afternoon putting our new bookcase together.",
+      "exZh": "我姊姊和我花了一個週日下午把新書櫃組裝起來。",
+      "audioW": "sail-listening/audio/G2-L10/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "flat-pack format",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "平板包裝形式",
+      "colloc": "sell beds in flat-pack format（以平板包裝形式販售床架）",
+      "ex": "Selling wardrobes in a flat-pack format transformed global furniture logistics overnight.",
+      "exZh": "以平板包裝形式販售衣櫃，一夕之間徹底改變了全球家具物流。",
+      "audioW": "sail-listening/audio/G2-L10/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "compromise on",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在……上妥協；犧牲",
+      "colloc": "never compromise on quality（絕不在品質上妥協）",
+      "ex": "Smart buyers look for affordable gear that does not compromise on durability.",
+      "exZh": "聰明的買家會尋找平價卻不在耐用度上妥協的用品。",
+      "audioW": "sail-listening/audio/G2-L10/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "impulse purchase",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "衝動消費；計畫外購買",
+      "colloc": "avoid an impulse purchase（避免衝動消費）",
+      "ex": "Making a strict shopping list is the easiest way to limit impulse purchases.",
+      "exZh": "列一張嚴格的購物清單，是減少衝動消費最簡單的方法。",
+      "audioW": "sail-listening/audio/G2-L10/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "cut costs",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "削減成本；節省開支",
+      "colloc": "cut transportation costs（削減運輸成本）",
+      "ex": "Letting customers assemble shelves at home helped the company cut costs significantly.",
+      "exZh": "讓顧客把層架帶回家自己組裝，幫助公司大幅削減了成本。",
+      "audioW": "sail-listening/audio/G2-L10/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "take up space",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "佔據空間",
+      "colloc": "take up too much space（佔據太多空間）",
+      "ex": "Fully assembled sofas take up far too much space inside delivery trucks.",
+      "exZh": "完全組裝好的沙發在貨車裡佔據了太多空間。",
+      "audioW": "sail-listening/audio/G2-L10/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "core principle",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "核心原則",
+      "colloc": "stick to a core principle（堅持核心原則）",
+      "ex": "Making good design accessible to ordinary families is the retailer's core principle.",
+      "exZh": "讓一般家庭也能享受好設計，是這家零售商的核心原則。",
+      "audioW": "sail-listening/audio/G2-L10/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "stand out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "脫穎而出；顯眼突出",
+      "colloc": "stand out from competitors（從競爭對手中脫穎而出）",
+      "ex": "Clean Scandinavian lines helped the modest brand stand out from traditional stores.",
+      "exZh": "俐落的北歐線條讓這個樸實的品牌在傳統商店中脫穎而出。",
+      "audioW": "sail-listening/audio/G2-L10/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "appeal to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "吸引；迎合……的喜好",
+      "colloc": "appeal to young families（吸引年輕家庭）",
+      "ex": "Affordable tableware and cozy textiles strongly appeal to college students moving out.",
+      "exZh": "平價餐具與溫馨織品深深吸引剛搬出來住的大學生。",
+      "audioW": "sail-listening/audio/G2-L10/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "come up with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "想出（點子、方案）",
+      "colloc": "come up with a clever solution（想出巧妙的解決方案）",
+      "ex": "Engineers came up with a single tiny wrench that tightens almost every bolt.",
+      "exZh": "工程師想出一把小小的扳手，幾乎能鎖緊所有螺絲。",
+      "audioW": "sail-listening/audio/G2-L10/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "pay off",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "獲得回報；奏效",
+      "colloc": "a risky strategy pays off（冒險策略獲得回報）",
+      "ex": "Investing in bright model rooms paid off when shoppers started staying twice as long.",
+      "exZh": "投資打造明亮的樣品屋獲得了回報，顧客停留時間變成了原本的兩倍。",
+      "audioW": "sail-listening/audio/G2-L10/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "by design",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "刻意安排地；有意為之地",
+      "colloc": "arranged like a maze by design（刻意設計成迷宮格局）",
+      "ex": "The café sits halfway through the store by design so hungry shoppers recharge.",
+      "exZh": "餐廳刻意設在賣場中段，好讓肚子餓的顧客補充體力再繼續逛。",
+      "audioW": "sail-listening/audio/G2-L10/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "browse around",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "隨意逛逛；四處瀏覽",
+      "colloc": "browse around the showroom（在展示間四處逛逛）",
+      "ex": "On rainy weekends, entire families come just to browse around and get room ideas.",
+      "exZh": "下雨的週末，許多家庭會全家來四處逛逛，順便找房間佈置靈感。",
+      "audioW": "sail-listening/audio/G2-L10/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L10/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although the young entrepreneur started with a tiny brochure, he soon built a global retailer.",
+      "zh": "雖然這位年輕企業家起初只靠一本小冊子起家，但他很快打造出一家全球零售商。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c01.mp3",
+      "tokens": [
+        {
+          "blank": "Although"
+        },
+        " the young ",
+        {
+          "blank": "entrepreneur"
+        },
+        " started with a tiny ",
+        {
+          "blank": "brochure"
+        },
+        ", he soon built a ",
+        {
+          "blank": "global"
+        },
+        " ",
+        {
+          "blank": "retailer"
+        },
+        "."
+      ],
+      "choices": [
+        "global",
+        "entrepreneur",
+        "detailer",
+        "Through",
+        "brochure",
+        "pressure",
+        "local",
+        "Although",
+        "retailer"
+      ],
+      "phraseNote": "Although 引導讓步子句，對比「小小簡介起家」與「全球零售商」的巨大成長。",
+      "tip": "brochure 重音在第二音節且 ch 發 /ʃ/ 音，別與 pressure 混淆；retailer 與 detailer 僅字首不同。"
+    },
+    {
+      "id": "c02",
+      "text": "Rather than relying on an expensive wholesaler, the store negotiated directly with each furniture manufacturer.",
+      "zh": "這家店與其仰賴昂貴的批發商，不如直接與每家家具製造商洽談。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Rather"
+        },
+        " than relying on an expensive ",
+        {
+          "blank": "wholesaler"
+        },
+        ", the store ",
+        {
+          "blank": "negotiated"
+        },
+        " ",
+        {
+          "blank": "directly"
+        },
+        " with each furniture ",
+        {
+          "blank": "manufacturer"
+        },
+        "."
+      ],
+      "choices": [
+        "manufacturer",
+        "retailer",
+        "Rather",
+        "navigated",
+        "wholesaler",
+        "negotiated",
+        "manufacturing",
+        "Whether",
+        "directly"
+      ],
+      "phraseNote": "Rather than V-ing（與其……不如……）；negotiate directly with（直接與……洽談）。",
+      "tip": "negotiated（洽談）與 navigated（導航）音節節奏相似，靠前後的批發商與製造商語境區分。"
+    },
+    {
+      "id": "c03",
+      "text": "When shipping bulky wooden cabinets, the company repeatedly ran into costly damage and storage hurdles.",
+      "zh": "運送笨重的木製櫃子時，這家公司屢次碰到代價高昂的破損與倉儲障礙。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c03.mp3",
+      "tokens": [
+        "When shipping ",
+        {
+          "blank": "bulky"
+        },
+        " ",
+        {
+          "blank": "wooden"
+        },
+        " cabinets, the company ",
+        {
+          "blank": "repeatedly"
+        },
+        " ran into ",
+        {
+          "blank": "costly"
+        },
+        " damage and storage ",
+        {
+          "blank": "hurdles"
+        },
+        "."
+      ],
+      "choices": [
+        "hurriedly",
+        "woolen",
+        "lucky",
+        "bulky",
+        "repeatedly",
+        "costly",
+        "huddles",
+        "hurdles",
+        "wooden"
+      ],
+      "phraseNote": "run into + 困難（遭遇難題）；storage hurdles（倉儲障礙）。",
+      "tip": "bulky（笨重的）字首為 /b/，別聽成 lucky；hurdles（障礙）和 huddles（擠成一團）母音極近。"
+    },
+    {
+      "id": "c04",
+      "text": "An accidental breakthrough happened when a worker removed four table legs to fit into a car.",
+      "zh": "當一位員工拆下四隻桌腳以便塞進汽車裡時，一場意外的突破就此誕生。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c04.mp3",
+      "tokens": [
+        "An ",
+        {
+          "blank": "accidental"
+        },
+        " ",
+        {
+          "blank": "breakthrough"
+        },
+        " happened when a worker ",
+        {
+          "blank": "removed"
+        },
+        " four ",
+        {
+          "blank": "table"
+        },
+        " legs to ",
+        {
+          "blank": "fit"
+        },
+        " into a car."
+      ],
+      "choices": [
+        "removed",
+        "table",
+        "breakthrough",
+        "moved",
+        "breakdown",
+        "fit",
+        "accidental",
+        "incidental",
+        "fill"
+      ],
+      "phraseNote": "accidental breakthrough（意外突破）；fit into（放進、塞進）。",
+      "tip": "breakthrough（突破）與 breakdown（故障）後半音節完全不同，聽清 -through 的 /θruː/。"
+    },
+    {
+      "id": "c05",
+      "text": "Switching to a compact flat-pack format cut transportation costs drastically while keeping product quality steady.",
+      "zh": "改採小巧的平板包裝形式大幅削減了運費，同時讓產品品質保持穩定。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c05.mp3",
+      "tokens": [
+        "Switching to a ",
+        {
+          "blank": "compact"
+        },
+        " flat-pack ",
+        {
+          "blank": "format"
+        },
+        " cut transportation costs ",
+        {
+          "blank": "drastically"
+        },
+        " while keeping product ",
+        {
+          "blank": "quality"
+        },
+        " ",
+        {
+          "blank": "steady"
+        },
+        "."
+      ],
+      "choices": [
+        "steady",
+        "formal",
+        "compact",
+        "impact",
+        "drastically",
+        "dramatically",
+        "quantity",
+        "format",
+        "quality"
+      ],
+      "phraseNote": "cut costs drastically（大幅削減成本）；keep ... steady（保持穩定）。",
+      "tip": "compact（小巧的）與 impact（衝擊）只差開頭音；quality（品質）和 quantity（數量）是聽力常客。"
+    },
+    {
+      "id": "c06",
+      "text": "Before you put the bookshelf together, check that every metal fitting is inside the warehouse carton.",
+      "zh": "在你把書架組裝起來之前，先確認每個金屬配件都在倉庫紙箱裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c06.mp3",
+      "tokens": [
+        "Before you put the ",
+        {
+          "blank": "bookshelf"
+        },
+        " together, ",
+        {
+          "blank": "check"
+        },
+        " that every ",
+        {
+          "blank": "metal"
+        },
+        " ",
+        {
+          "blank": "fitting"
+        },
+        " is inside the ",
+        {
+          "blank": "warehouse"
+        },
+        " carton."
+      ],
+      "choices": [
+        "check",
+        "warehouse",
+        "sitting",
+        "fitting",
+        "farmhouse",
+        "bookshelf",
+        "medal",
+        "bookshop",
+        "metal"
+      ],
+      "phraseNote": "put ... together（把……組裝起來）；metal fitting（金屬五金配件）。",
+      "tip": "美式發音裡 metal（金屬）與 medal（獎牌）的 t/d 常閃音化，靠後方的 fitting 鎖定語意。"
+    },
+    {
+      "id": "c07",
+      "text": "Simple wordless instructions allow ordinary shoppers to assemble minimalist shelves without hiring professional help.",
+      "zh": "簡潔的無文字說明書讓一般顧客不用請專業人員，就能自己組裝極簡層架。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c07.mp3",
+      "tokens": [
+        "Simple wordless ",
+        {
+          "blank": "instructions"
+        },
+        " allow ",
+        {
+          "blank": "ordinary"
+        },
+        " shoppers to ",
+        {
+          "blank": "assemble"
+        },
+        " ",
+        {
+          "blank": "minimalist"
+        },
+        " shelves without hiring ",
+        {
+          "blank": "professional"
+        },
+        " help."
+      ],
+      "choices": [
+        "orderly",
+        "professional",
+        "professor",
+        "minimalist",
+        "assemble",
+        "instructions",
+        "ordinary",
+        "constructions",
+        "resemble"
+      ],
+      "phraseNote": "allow sb. to V（讓某人能夠……）；assemble（組裝）切勿誤選 resemble（像）。",
+      "tip": "assemble 與 resemble 只差字首的 /r/ 音，前面有 to 與後面的 shelves 幫助判斷。"
+    },
+    {
+      "id": "c08",
+      "text": "Because fully assembled sofas take up space in trucks, flat boxes let suppliers ship far more.",
+      "zh": "因為完全組裝好的沙發在貨車裡很佔空間，扁平紙箱讓供應商能運送多得多的貨量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c08.mp3",
+      "tokens": [
+        "Because fully ",
+        {
+          "blank": "assembled"
+        },
+        " sofas take up ",
+        {
+          "blank": "space"
+        },
+        " in ",
+        {
+          "blank": "trucks"
+        },
+        ", flat boxes let ",
+        {
+          "blank": "suppliers"
+        },
+        " ",
+        {
+          "blank": "ship"
+        },
+        " far more."
+      ],
+      "choices": [
+        "space",
+        "supporters",
+        "spare",
+        "ship",
+        "suppliers",
+        "trucks",
+        "assembled",
+        "resembled",
+        "tracks"
+      ],
+      "phraseNote": "take up space（佔據空間）；suppliers（供應商）與 supporters（支持者）字尾同為 -ers。",
+      "tip": "trucks（貨車）的母音是 /ʌ/，tracks（軌道）是 /æ/，搭配 ship 貨運語境更好辨識。"
+    },
+    {
+      "id": "c09",
+      "text": "One core principle of Scandinavian design is blending stylish looks with genuinely functional everyday comfort.",
+      "zh": "北歐設計的一項核心原則，是將時尚外觀與真正實用的日常舒適感融合在一起。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c09.mp3",
+      "tokens": [
+        "One ",
+        {
+          "blank": "core"
+        },
+        " ",
+        {
+          "blank": "principle"
+        },
+        " of Scandinavian design is blending ",
+        {
+          "blank": "stylish"
+        },
+        " looks with genuinely ",
+        {
+          "blank": "functional"
+        },
+        " everyday ",
+        {
+          "blank": "comfort"
+        },
+        "."
+      ],
+      "choices": [
+        "core",
+        "fictional",
+        "selfish",
+        "stylish",
+        "functional",
+        "principle",
+        "score",
+        "comfort",
+        "principal"
+      ],
+      "phraseNote": "core principle（核心原則）；blend A with B（將 A 與 B 融合）。",
+      "tip": "principle（原則）和 principal（校長／主要的）完全同音，必考拼字辨析；functional 與 fictional 僅差一母音。"
+    },
+    {
+      "id": "c10",
+      "text": "The curving showroom layout is completely deliberate, guiding visitors through a bright maze of model rooms.",
+      "zh": "彎曲的展示間動線配置完全是刻意安排的，引導訪客穿越一座明亮的樣品屋迷宮。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c10.mp3",
+      "tokens": [
+        "The curving showroom ",
+        {
+          "blank": "layout"
+        },
+        " is ",
+        {
+          "blank": "completely"
+        },
+        " ",
+        {
+          "blank": "deliberate"
+        },
+        ", ",
+        {
+          "blank": "guiding"
+        },
+        " visitors through a bright ",
+        {
+          "blank": "maze"
+        },
+        " of model rooms."
+      ],
+      "choices": [
+        "completely",
+        "guarding",
+        "deliberate",
+        "payout",
+        "layout",
+        "guiding",
+        "maze",
+        "decorate",
+        "amaze"
+      ],
+      "phraseNote": "layout（動線格局）；deliberate（刻意為之的）；model rooms（樣品屋）。",
+      "tip": "deliberate 當形容詞時字尾弱讀為 /ət/，不要和動詞 decorate（裝飾）搞混。"
+    },
+    {
+      "id": "c11",
+      "text": "Warm floor lamps and woven rugs complement pale wooden tables to create an instant sense of coziness.",
+      "zh": "暖色立燈與編織地毯和淺色木桌相得益彰，瞬間營造出溫馨舒適的氛圍。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c11.mp3",
+      "tokens": [
+        "Warm floor ",
+        {
+          "blank": "lamps"
+        },
+        " and woven rugs ",
+        {
+          "blank": "complement"
+        },
+        " pale ",
+        {
+          "blank": "wooden"
+        },
+        " tables to create an ",
+        {
+          "blank": "instant"
+        },
+        " sense of ",
+        {
+          "blank": "coziness"
+        },
+        "."
+      ],
+      "choices": [
+        "instant",
+        "coziness",
+        "lumps",
+        "lamps",
+        "laziness",
+        "complement",
+        "compliment",
+        "wooden",
+        "constant"
+      ],
+      "phraseNote": "complement（互補、相得益彰）與 compliment（稱讚）同音異義，是高二必考易混淆字。",
+      "tip": "a sense of coziness（溫馨感）裡 sense of 連讀自然，別把 instant 聽成 constant。"
+    },
+    {
+      "id": "c12",
+      "text": "Painted floor arrows help first-time visitors navigate the giant showroom without feeling trapped or lost.",
+      "zh": "地板上漆著的箭頭能幫助初次造訪的顧客穿梭於龐大展示間，而不會感到受困或迷路。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c12.mp3",
+      "tokens": [
+        "Painted floor ",
+        {
+          "blank": "arrows"
+        },
+        " help first-time ",
+        {
+          "blank": "visitors"
+        },
+        " ",
+        {
+          "blank": "navigate"
+        },
+        " the ",
+        {
+          "blank": "giant"
+        },
+        " showroom without feeling ",
+        {
+          "blank": "trapped"
+        },
+        " or lost."
+      ],
+      "choices": [
+        "trapped",
+        "navigate",
+        "arrows",
+        "negotiate",
+        "wrapped",
+        "visitors",
+        "narrow",
+        "gentle",
+        "giant"
+      ],
+      "phraseNote": "navigate（穿梭、找到方向）；feel trapped（感到受困）。",
+      "tip": "trapped（受困的）與 wrapped（包裹的）韻腳相同，注意字首的 /tr/ 子音群。"
+    },
+    {
+      "id": "c13",
+      "text": "Even shoppers who enter for one pillow often browse around and leave with a bag of mugs.",
+      "zh": "就連只為買一顆枕頭而進場的顧客，常四處逛逛後就提著一袋馬克杯離開。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c13.mp3",
+      "tokens": [
+        "Even ",
+        {
+          "blank": "shoppers"
+        },
+        " who enter for one ",
+        {
+          "blank": "pillow"
+        },
+        " often ",
+        {
+          "blank": "browse"
+        },
+        " around and ",
+        {
+          "blank": "leave"
+        },
+        " with a bag of ",
+        {
+          "blank": "mugs"
+        },
+        "."
+      ],
+      "choices": [
+        "brows",
+        "pillow",
+        "leave",
+        "browse",
+        "willow",
+        "rugs",
+        "shippers",
+        "shoppers",
+        "mugs"
+      ],
+      "phraseNote": "browse around（隨意四處逛逛）；a bag of mugs（一袋馬克杯）。",
+      "tip": "shoppers（顧客）與 shippers（托運商）母音不同，搭配 browse around 就能立刻確定。"
+    },
+    {
+      "id": "c14",
+      "text": "Bins of affordable candles near checkout lanes tempt tired buyers into making an unplanned impulse purchase.",
+      "zh": "結帳通道旁一籃籃平價蠟燭，會誘惑疲憊的買家進行計畫外的衝動消費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c14.mp3",
+      "tokens": [
+        "Bins of ",
+        {
+          "blank": "affordable"
+        },
+        " candles near checkout lanes ",
+        {
+          "blank": "tempt"
+        },
+        " ",
+        {
+          "blank": "tired"
+        },
+        " buyers into making an unplanned ",
+        {
+          "blank": "impulse"
+        },
+        " ",
+        {
+          "blank": "purchase"
+        },
+        "."
+      ],
+      "choices": [
+        "impulse",
+        "purpose",
+        "tired",
+        "attempt",
+        "adorable",
+        "affordable",
+        "impose",
+        "tempt",
+        "purchase"
+      ],
+      "phraseNote": "tempt sb. into V-ing（誘惑某人去做某事）；impulse purchase（衝動消費）。",
+      "tip": "impulse（衝動）重音在第一音節，impose（強加）在第二音節；purchase（購買）別聽成 purpose（目的）。"
+    },
+    {
+      "id": "c15",
+      "text": "The retailer never compromises on basic safety, even when engineers work hard to lower factory prices.",
+      "zh": "這家零售商絕不在基本安全上妥協，即使工程師努力壓低工廠成本也一樣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c15.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "retailer"
+        },
+        " never ",
+        {
+          "blank": "compromises"
+        },
+        " on basic ",
+        {
+          "blank": "safety"
+        },
+        ", even when ",
+        {
+          "blank": "engineers"
+        },
+        " work hard to ",
+        {
+          "blank": "lower"
+        },
+        " factory prices."
+      ],
+      "choices": [
+        "tailor",
+        "compromises",
+        "safety",
+        "lower",
+        "safely",
+        "retailer",
+        "slower",
+        "comprises",
+        "engineers"
+      ],
+      "phraseNote": "compromise on（在……上妥協）；work hard to V（努力做到……）。",
+      "tip": "compromises（妥協）有三音節，comprises（包含）只有兩音節，細聽字中是否有 /prə/。"
+    },
+    {
+      "id": "c16",
+      "text": "Bright sample kitchens appeal to young renters who want smart storage inside a tiny city studio.",
+      "zh": "明亮的樣品廚房吸引著想在狹小城市套房裡擁有聰明收納的年輕租屋族。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c16.mp3",
+      "tokens": [
+        "Bright ",
+        {
+          "blank": "sample"
+        },
+        " kitchens ",
+        {
+          "blank": "appeal"
+        },
+        " to young ",
+        {
+          "blank": "renters"
+        },
+        " who want smart ",
+        {
+          "blank": "storage"
+        },
+        " inside a ",
+        {
+          "blank": "tiny"
+        },
+        " city studio."
+      ],
+      "choices": [
+        "shiny",
+        "appear",
+        "renters",
+        "storage",
+        "appeal",
+        "tiny",
+        "sample",
+        "enters",
+        "simple"
+      ],
+      "phraseNote": "appeal to（吸引、迎合……喜好）；tiny studio（小套房）。",
+      "tip": "appeal（吸引）字尾是 /l/，appear（出現）字尾是 /r/，後方接 to 時可更確定是 appeal to。"
+    },
+    {
+      "id": "c17",
+      "text": "By listening closely to customer feedback, the brand quickly fixed loose fittings on its popular study desk.",
+      "zh": "透過仔細傾聽顧客回饋，這個品牌迅速修正了熱銷書桌容易鬆動的配件問題。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c17.mp3",
+      "tokens": [
+        "By listening ",
+        {
+          "blank": "closely"
+        },
+        " to customer ",
+        {
+          "blank": "feedback"
+        },
+        ", the brand quickly ",
+        {
+          "blank": "fixed"
+        },
+        " ",
+        {
+          "blank": "loose"
+        },
+        " ",
+        {
+          "blank": "fittings"
+        },
+        " on its popular study desk."
+      ],
+      "choices": [
+        "fixed",
+        "setback",
+        "mostly",
+        "feedback",
+        "lose",
+        "loose",
+        "feelings",
+        "fittings",
+        "closely"
+      ],
+      "phraseNote": "listen closely to（仔細傾聽）；feedback（回饋）與 setback（挫折）音節相似但語意相反。",
+      "tip": "loose（鬆動的）發無聲 /s/，lose（遺失）發有聲 /z/，搭配 fittings（零件）語意明確。"
+    },
+    {
+      "id": "c18",
+      "text": "Their bold investment in self-service warehouses paid off when global demand grew faster than anyone expected.",
+      "zh": "當全球需求成長得比任何人預期都快時，他們對自助倉儲的大膽投資獲得了回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c18.mp3",
+      "tokens": [
+        "Their ",
+        {
+          "blank": "bold"
+        },
+        " ",
+        {
+          "blank": "investment"
+        },
+        " in self-service ",
+        {
+          "blank": "warehouses"
+        },
+        " ",
+        {
+          "blank": "paid"
+        },
+        " off when global ",
+        {
+          "blank": "demand"
+        },
+        " grew faster than anyone expected."
+      ],
+      "choices": [
+        "cold",
+        "bold",
+        "paid",
+        "demand",
+        "invention",
+        "investment",
+        "command",
+        "warehouses",
+        "played"
+      ],
+      "phraseNote": "pay off（獲得回報、奏效）；global demand（全球需求）。",
+      "tip": "paid off 連讀時 d 音輕化，注意與 played off 區分；demand（需求）重音在後。"
+    },
+    {
+      "id": "c19",
+      "text": "Engineers came up with a clever modular shelf system that adapts easily as a family grows.",
+      "zh": "工程師想出一套巧妙的模組化層架系統，能隨著家庭成員增加而輕鬆調整。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/c19.mp3",
+      "tokens": [
+        "Engineers came up with a ",
+        {
+          "blank": "clever"
+        },
+        " ",
+        {
+          "blank": "modular"
+        },
+        " ",
+        {
+          "blank": "shelf"
+        },
+        " ",
+        {
+          "blank": "system"
+        },
+        " that ",
+        {
+          "blank": "adapts"
+        },
+        " easily as a family grows."
+      ],
+      "choices": [
+        "shelf",
+        "adapts",
+        "popular",
+        "modular",
+        "clear",
+        "adopts",
+        "clever",
+        "system",
+        "shell"
+      ],
+      "phraseNote": "come up with（想出點子或方案）；adapt（適應調整）與 adopt（採納收養）是高二高頻混淆組。",
+      "tip": "adapts（調整適應）母音為 /æ/，adopts（採納）母音為 /ɑː/，注意中段母音差異。"
+    },
+    {
+      "id": "c20",
+      "text": "Placing affordable cafés halfway through the winding store is by design, helping shoppers relax and keep browsing.",
+      "zh": "在蜿蜒賣場的中途設置平價餐廳是刻意安排的，有助於顧客放鬆並繼續瀏覽商品。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/c20.mp3",
+      "tokens": [
+        "Placing affordable cafés ",
+        {
+          "blank": "halfway"
+        },
+        " through the ",
+        {
+          "blank": "winding"
+        },
+        " store is by ",
+        {
+          "blank": "design"
+        },
+        ", helping shoppers ",
+        {
+          "blank": "relax"
+        },
+        " and keep ",
+        {
+          "blank": "browsing"
+        },
+        "."
+      ],
+      "choices": [
+        "halfway",
+        "highway",
+        "relax",
+        "browsing",
+        "design",
+        "winning",
+        "blousing",
+        "winding",
+        "resign"
+      ],
+      "phraseNote": "by design（刻意安排地、有意地）；keep + V-ing（繼續做某事）。",
+      "tip": "winding（蜿蜒的）這裡發 /ˈwaɪndɪŋ/，別和 winning（獲勝的）或風 wind /wɪnd/ 搞混。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "accidental breakthrough",
+      "sentence": "People assume flat-pack furniture was born in a high-tech design lab, yet it actually started as an accidental breakthrough when a worker unscrewed table legs to squeeze them into his car.",
+      "sentenceZh": "大家以為平板包裝家具誕生於高科技設計實驗室，但它其實始於一場意外突破——當時有位員工拆下桌腳，只為了把桌子塞進車裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m01.mp3",
+      "prompt": "說話者想藉這句話澄清什麼事實？",
+      "options": [
+        {
+          "key": "A",
+          "text": "平板包裝技術最早是由汽車工程師跨界研發出來的"
+        },
+        {
+          "key": "B",
+          "text": "該品牌投入了龐大高科技實驗室預算才開發出拆裝桌腳"
+        },
+        {
+          "key": "C",
+          "text": "平板包裝的靈感其實來自日常運送的巧合，而非刻意實驗"
+        },
+        {
+          "key": "D",
+          "text": "員工因為不小心弄斷桌腳，才被迫改用折疊式設計"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "People assume... yet it actually started as... 是典型的「破除迷思」句型，強調靈感來自偶然解決塞車廂難題。",
+      "phraseNote": "unscrew（旋開螺絲）；squeeze into（硬塞進……）。",
+      "tip": "聽到 People assume 後要立刻警覺，後方 yet actually 引導的才是說話者真正認可的事實。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "compromise on quality",
+      "sentence": "Cutting prices is easy if you use flimsy materials; the real challenge is lowering shipping and assembly costs without compromising on quality.",
+      "sentenceZh": "如果使用劣質材料，壓低售價很簡單；真正的挑戰是在不犧牲品質的前提下，降低運輸與組裝成本。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m02.mp3",
+      "prompt": "說話者認為家具業者真正困難的地方是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "兼顧成本控管與產品本身應有的品質水準"
+        },
+        {
+          "key": "B",
+          "text": "說服工廠全面改用最便宜的替代材料以搶攻市場"
+        },
+        {
+          "key": "C",
+          "text": "找到足夠的卡車司機負責長途運送大型家具"
+        },
+        {
+          "key": "D",
+          "text": "讓消費者接受低價商品必然較不耐用的現實"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "用分號前後對比「容易的做法（偷工減料）」與「真正的挑戰（省運費與組裝費卻不犧牲品質）」。",
+      "phraseNote": "flimsy（單薄易壞的）；without compromising on（在不犧牲……的前提下）。",
+      "tip": "留意 the real challenge is...，這是演講與訪談中點出核心主張的高頻標誌。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "deliberate maze",
+      "sentence": "If you feel like you always walk past twice as many display rooms as you planned, don't blame your sense of direction—that winding maze is entirely by design.",
+      "sentenceZh": "如果你覺得自己每次走過的展示間總是比原訂計畫多一倍，別怪自己方向感不好——那座蜿蜒迷宮完全是刻意設計的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m03.mp3",
+      "prompt": "說話者對賣場蜿蜒動線的看法為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為賣場標示不清導致方向感差的顧客容易迷路"
+        },
+        {
+          "key": "B",
+          "text": "建議顧客應該多練習認路以免浪費太多逛街時間"
+        },
+        {
+          "key": "C",
+          "text": "認為展示間數量過多是建築空間不足造成的無奈結果"
+        },
+        {
+          "key": "D",
+          "text": "指出動線會讓人多看許多展示區其實是業者的刻意安排"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "don't blame your sense of direction 幫顧客平反，破折號後用 entirely by design 點出這是商場精心設計。",
+      "phraseNote": "sense of direction（方向感）；by design（刻意為之地）。",
+      "tip": "破折號後的語氣通常會加重，entirely by design 是這句揭曉原因的關鍵。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "impulse purchase",
+      "sentence": "Hardly anyone walks into a furniture showroom intending to buy scented candles and extra mugs, yet small bargain bins along the walkway turn browsing into impulse purchases.",
+      "sentenceZh": "幾乎沒有人走進家具展示間是打算買香氛蠟燭和多餘的馬克杯，但走道旁一籃籃平價小物卻把隨意逛逛變成了衝動消費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m04.mp3",
+      "prompt": "說話者主要想說明賣場裡的什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "大多數顧客去大型家具行其實主要是為了採購廚房杯盤"
+        },
+        {
+          "key": "B",
+          "text": "沿途擺放的低價小物容易誘使顧客買下原本沒打算買的東西"
+        },
+        {
+          "key": "C",
+          "text": "香氛蠟燭與馬克杯的定價過高，讓許多逛街民眾望之卻步"
+        },
+        {
+          "key": "D",
+          "text": "顧客通常會嚴格遵守事前列好的購物清單，很少多花錢"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Hardly anyone（幾乎沒有人）搭配轉折詞 yet，點出平價小物花車如何改變顧客原本的購買計畫。",
+      "phraseNote": "bargain bin（特價商品籃）；turn A into B（把 A 變成 B）。",
+      "tip": "句首的 Hardly anyone 屬於否定語氣，代表「原本幾乎沒有人想買」。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "bulky / hurdle",
+      "sentence": "Traditional retailers treated bulky sofas as an unavoidable shipping hurdle, whereas flat-pack pioneers asked why anyone should pay to ship empty air inside a box.",
+      "sentenceZh": "傳統零售商把笨重的沙發視為無可避免的運送障礙，而平板包裝先驅卻反問：為什麼要花錢運送箱子裡空蕩蕩的空氣？",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m05.mp3",
+      "prompt": "說話者引用平板包裝先驅的反問，想凸顯什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "運送組裝好的空心家具浪費大量空間與運費，其實可以重新設計"
+        },
+        {
+          "key": "B",
+          "text": "傳統零售商的包裝保護力比平板包裝更好，更能避免碰撞"
+        },
+        {
+          "key": "C",
+          "text": "消費者應該自行負擔較高運費，以換取免組裝的便利性"
+        },
+        {
+          "key": "D",
+          "text": "沙發這類大型家具根本不適合改用拆解包裝的方式配送"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "whereas 對比傳統思維與創新思維，「花錢運空氣」是個生動比喻，批評組裝成品極度浪費貨運空間。",
+      "phraseNote": "whereas（然而，用於強烈對比）；unavoidable（無可避免的）。",
+      "tip": "聽到 whereas 要立刻分成兩陣營比較，後方反問句往往暗含強烈的批評與突破觀點。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "wholesaler / distributor",
+      "sentence": "By cutting out regional wholesalers and middle distributors, the company kept retail prices low enough that even students on tight budgets could furnish a dorm.",
+      "sentenceZh": "透過省去區域批發商與中間經銷商，這家公司把零售價壓得夠低，連預算吃緊的學生都能佈置宿舍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m06.mp3",
+      "prompt": "根據這句話，這家公司能壓低售價的關鍵做法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "大量縮減宿舍家具的尺寸並減少抽屜與配件數量"
+        },
+        {
+          "key": "B",
+          "text": "要求學生在開學季團購以換取批發商的額外折扣"
+        },
+        {
+          "key": "C",
+          "text": "減少中間流通層級，避免批發商與經銷商層層加價"
+        },
+        {
+          "key": "D",
+          "text": "將所有宿舍商品的製造工廠移至校園附近以省運費"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "By cutting out... 點出手段（跳過批發商與經銷商），後半句說明結果（低價到連學生都買得起）。",
+      "phraseNote": "cut out the middleman（省去中間商）；on a tight budget（預算吃緊）。",
+      "tip": "By + V-ing 常說明方法或原因，cut out 在商業語境中指「省去、剔除某個環節」。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "assemble / bittersweet",
+      "sentence": "Putting a wardrobe together can test your patience for two solid hours, yet that bittersweet effort often makes owners value the finished piece even more.",
+      "sentenceZh": "組裝一座衣櫃可能會考驗你整整兩小時的耐心，但那份苦樂參半的付出往往讓主人更加珍惜完成後的家具。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m07.mp3",
+      "prompt": "說話者對「自行組裝家具」抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為自行組裝太浪費時間，應該一律交給專業師傅處理"
+        },
+        {
+          "key": "B",
+          "text": "雖然過程費力又考驗耐心，但完成後反而會增添成就感與情感價值"
+        },
+        {
+          "key": "C",
+          "text": "認為自己組裝的衣櫃通常不夠穩固，很快就需要重新添購"
+        },
+        {
+          "key": "D",
+          "text": "表示只要超過兩小時沒組好，多數顧客就會選擇直接退貨"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "test your patience（考驗耐心）配 yet that bittersweet effort... value even more，道出著名的「動手做反而更珍惜」心理。",
+      "phraseNote": "two solid hours（整整兩小時）；bittersweet（苦樂參半的）。",
+      "tip": "注意 yet 後方轉為正向評價，bittersweet 同時帶有辛苦與甜美兩層含義。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "minimalist / functional",
+      "sentence": "Minimalist rooms aren't meant to feel cold or empty; when every shelf serves a clear purpose, a tiny apartment actually feels calmer and roomier.",
+      "sentenceZh": "極簡風格的房間並不是為了讓人覺得冰冷空蕩；當每個層架都有明確用途時，小公寓反而會顯得更沉靜寬敞。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m08.mp3",
+      "prompt": "說話者想打破大家對極簡風格的哪一種誤解？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為極簡風格只適合預算充裕的大型豪宅空間"
+        },
+        {
+          "key": "B",
+          "text": "認為極簡家具的外觀過於花俏，容易造成視覺疲勞"
+        },
+        {
+          "key": "C",
+          "text": "認為小公寓擺太多層架會讓收納功能完全失效"
+        },
+        {
+          "key": "D",
+          "text": "認為極簡佈置只會讓住家顯得冷清缺乏生活感"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "aren't meant to feel cold or empty 直接反駁常見刻板印象，後面補上實用層架反而讓空間更寬敞。",
+      "phraseNote": "serve a clear purpose（有明確用途）；roomy（寬敞的）。",
+      "tip": "留意 aren't meant to...（本意並非……），常用來先否定誤解再闡述真義。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "model room / coziness",
+      "sentence": "Shoppers rarely picture how a bare wooden shelf will look at home, which is why staging complete model rooms with warm lamps and soft pillows works so well.",
+      "sentenceZh": "顧客很難單憑想像就知道一座光禿禿的木架擺在家裡會是什麼樣子，這正是為何用暖色燈具和柔軟抱枕佈置完整樣品屋會如此有效。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m09.mp3",
+      "prompt": "說話者認為賣場用心佈置完整樣品屋的主要作用是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓顧客可以直接把樣品屋裡的展示品拆下來帶回家"
+        },
+        {
+          "key": "B",
+          "text": "用來掩蓋木質層架本身作工粗糙或顏色不均的缺點"
+        },
+        {
+          "key": "C",
+          "text": "幫助顧客具體想像家具擺進家中後的溫馨效果，提升購買意願"
+        },
+        {
+          "key": "D",
+          "text": "減少賣場需要陳列的商品總數，以節省展示空間租金"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "rarely picture（很難想像）引出 which is why（這正是為何），點出情境式展示能彌補想像落差。",
+      "phraseNote": "bare（光禿禿的、未裝飾的）；stage a room（佈置展示空間）。",
+      "tip": "which is why 後面緊接的就是因果推論的重點，別忽略前面的 rarely 否定詞。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "feedback / reveal",
+      "sentence": "Reading negative online feedback can sting at first, yet honest complaints often reveal weak metal fittings long before a recall becomes necessary.",
+      "sentenceZh": "一開始看網路上的負面回饋或許會讓人不太舒服，但誠實的抱怨往往能在必須召回產品之前，就早早揭露脆弱的金屬配件問題。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m10.mp3",
+      "prompt": "說話者對顧客的負面回饋持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為負評雖然刺耳，卻能協助業者及早發現瑕疵並改善"
+        },
+        {
+          "key": "B",
+          "text": "認為網路抱怨多半過於誇張，對產品改良幫助有限"
+        },
+        {
+          "key": "C",
+          "text": "認為只要出現負面評價，公司就應該立刻全面召回商品"
+        },
+        {
+          "key": "D",
+          "text": "認為金屬配件的損壞通常源於顧客未依照說明書組裝"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "can sting at first（起初刺痛）搭配 yet often reveal...（卻能及早揭露問題），立場明顯偏正向務實。",
+      "phraseNote": "sting（刺痛、令人難受）；product recall（產品召回）。",
+      "tip": "聽到 can ... at first, yet ... 要抓緊後半段，說話者真正肯定的是負評的預警價值。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "catalogue / brochure",
+      "sentence": "Even though digital apps now replace thick printed catalogues, many shoppers still enjoy flipping through a quick room brochure while sipping coffee at the store café.",
+      "sentenceZh": "即使數位應用程式如今取代了厚重的紙本型錄，許多顧客仍喜歡在賣場餐廳喝咖啡時隨手翻閱輕巧的居家簡介手冊。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m11.mp3",
+      "prompt": "說話者透過這句話傳達了什麼觀察？",
+      "options": [
+        {
+          "key": "A",
+          "text": "紙本型錄的印刷成本比開發數位應用程式便宜許多"
+        },
+        {
+          "key": "B",
+          "text": "數位應用程式功能太複雜，多數顧客根本不願下載使用"
+        },
+        {
+          "key": "C",
+          "text": "賣場餐廳的咖啡品質比家具陳列更能吸引回頭客"
+        },
+        {
+          "key": "D",
+          "text": "數位工具雖已普及，但實體手冊在特定情境下仍有獨特魅力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even though（即使）先承認數位化趨勢，後面用 still enjoy（仍然喜歡）保留紙本手冊的體驗價值。",
+      "phraseNote": "flip through（隨手翻閱）；sip coffee（啜飲咖啡）。",
+      "tip": "讓步句 Even though 之後的資訊只是背景，主要子句的 still enjoy 才是重點。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "warehouse / self-service",
+      "sentence": "Asking buyers to pull their own flat cartons from the self-service warehouse may sound inconvenient, yet most people gladly trade a little lifting for noticeably lower prices.",
+      "sentenceZh": "請買家自己去自助倉儲區搬取扁平紙箱聽起來或許不太方便，但多數人很樂意用一點搬運勞力換取明顯更低廉的價格。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m12.mp3",
+      "prompt": "根據說話者的說法，多數顧客對自助取貨模式的反應為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "普遍抱怨賣場人手不足，強迫顧客做搬運工的工作"
+        },
+        {
+          "key": "B",
+          "text": "為了省下明顯的費用，多半願意接受自己動手搬貨"
+        },
+        {
+          "key": "C",
+          "text": "認為自行從倉庫搬貨容易拿錯型號，寧可多付運費"
+        },
+        {
+          "key": "D",
+          "text": "只願意在購買小型配件時使用自助倉儲區"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "may sound inconvenient（聽起來也許不便）配 yet gladly trade A for B（樂意用 A 換取 B），說明顧客高度買單。",
+      "phraseNote": "trade A for B（用 A 換取 B）；noticeably lower（明顯更低）。",
+      "tip": "trade 在這裡不是「貿易」，而是動詞「以……交換……」，搭配 gladly 顯出正向態度。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "supplier / drastically",
+      "sentence": "When a retailer depends on a single overseas supplier, one port strike can delay deliveries for weeks and drive up costs drastically.",
+      "sentenceZh": "當零售商只依賴單一海外供應商時，一場港口罷工就可能讓交貨延誤數週，並使成本大幅飆升。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m13.mp3",
+      "prompt": "說話者這番話暗含了什麼經營建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "零售商應該把倉庫蓋在港口旁邊以加快清關速度"
+        },
+        {
+          "key": "B",
+          "text": "企業應分散供應商來源，避免過度依賴單一海外廠商"
+        },
+        {
+          "key": "C",
+          "text": "海外供應商的品質通常不如本地小型製造商穩定"
+        },
+        {
+          "key": "D",
+          "text": "一旦發生港口罷工，就應該立刻調漲所有商品售價"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "透過點出「依賴單一海外供應商」會帶來的延誤與成本飆升風險，間接呼籲分散供應鏈。",
+      "phraseNote": "port strike（港口罷工）；drive up costs（推升成本）。",
+      "tip": "這類警告因果句常考「言外之意（建議）」，反推造成風險的條件就能找出正確主張。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "navigate / crowded",
+      "sentence": "Visiting a giant home store on a rainy Sunday afternoon is a mistake if you hate crowds—you'll spend more time navigating jammed carts than looking at furniture.",
+      "sentenceZh": "如果你討厭人潮，在下雨的週日下午去逛大型居家賣場簡直是個錯誤——你花在閃避塞車推車上的時間會比看家具還多。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m14.mp3",
+      "prompt": "說話者對下雨的週日下午去逛居家賣場抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "推薦全家在下雨的週日下午去賣場吹冷氣兼避雨"
+        },
+        {
+          "key": "B",
+          "text": "稱讚賣場推車設計靈活，即使人多也非常好推"
+        },
+        {
+          "key": "C",
+          "text": "表示週日下午通常有最多限時折扣，值得忍受人潮"
+        },
+        {
+          "key": "D",
+          "text": "勸討厭擁擠的人別選那個時段，免得光閃避推車就耗盡時間"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "明確用 is a mistake 與 spend more time navigating jammed carts than looking at furniture 勸退怕擠的人。",
+      "phraseNote": "jammed（卡住擁塞的）；more time A than B（花在 A 的時間比 B 還多）。",
+      "tip": "抓住 is a mistake 與破折號後的誇飾對比，即可清楚判斷說話者在勸阻。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "complement / room",
+      "sentence": "Buying the trendiest chair in the showroom won't automatically upgrade your living room unless its size and color actually complement the space you already have.",
+      "sentenceZh": "買下展示間裡最時髦的椅子並不會自動讓你的客廳升級，除非它的尺寸與顏色真的能和家中現有空間相得益彰。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m15.mp3",
+      "prompt": "說話者給家具採購者的核心提醒是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "選購家具應考量是否與家中現有格局和色調搭配，別只追流行"
+        },
+        {
+          "key": "B",
+          "text": "展示間裡最熱銷的新款椅子通常品質較差，不建議購買"
+        },
+        {
+          "key": "C",
+          "text": "客廳想要煥然一新，必須把所有舊家具一次全部換掉"
+        },
+        {
+          "key": "D",
+          "text": "購買椅子時只要確認顏色喜歡即可，尺寸差異影響不大"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "won't automatically upgrade... unless... 強調「搭配現有空間」才是關鍵，盲目追最新款未必好看。",
+      "phraseNote": "trendy（時髦流行的）；upgrade（升級、提升質感）。",
+      "tip": "留意否定句加上 unless（除非），條件子句裡的 complement the space 才是成功關鍵。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "core principle / stand out",
+      "sentence": "Plenty of brands copy pale wooden shelves, yet few manage to stand out because they overlook the core principle of pairing smart packaging with honest pricing.",
+      "sentenceZh": "許多品牌都在模仿淺色木質層架，但很少有品牌能脫穎而出，因為他們忽略了結合聰明包裝與實在定價的核心原則。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m16.mp3",
+      "prompt": "說話者認為多數模仿者難以成功的原因是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他們選用的淺色木材在市場上已經退流行了"
+        },
+        {
+          "key": "B",
+          "text": "他們沒有花足夠預算拍攝精美電視廣告"
+        },
+        {
+          "key": "C",
+          "text": "他們只學了外觀，卻沒掌握包裝效率與誠實定價的本質"
+        },
+        {
+          "key": "D",
+          "text": "他們開的分店數量太少，無法與跨國賣場競爭"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "copy pale wooden shelves（只抄表面）對比 overlook the core principle（忽略核心原則），一針見血點出盲點。",
+      "phraseNote": "overlook（忽略、沒注意到）；pair A with B（將 A 與 B 結合）。",
+      "tip": "聽到 few manage to... because... 要特別專注於 because 後方真正的原因。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "come up with / assembly",
+      "sentence": "Whenever customers struggle with complicated steps, the design team goes back to the drawing board to come up with simpler fittings and clearer wordless diagrams.",
+      "sentenceZh": "每當顧客卡在繁複步驟時，設計團隊就會回到起點重新構思，想出更簡單的配件與更清楚的無文字圖解。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m17.mp3",
+      "prompt": "這句話展現了設計團隊什麼樣的工作態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為顧客組裝失敗主要是因為沒有仔細閱讀英文說明書"
+        },
+        {
+          "key": "B",
+          "text": "一旦家具設計定案出貨，就不會再為顧客修改配件規格"
+        },
+        {
+          "key": "C",
+          "text": "計畫將所有組裝工作改回由工廠完成，不再販售拆裝商品"
+        },
+        {
+          "key": "D",
+          "text": "會根據使用者的組裝痛點持續回頭簡化零件與說明圖解"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "go back to the drawing board（推倒重來、重新構思）展現持續以使用者體驗為本的改進精神。",
+      "phraseNote": "go back to the drawing board（回到起點重新設計）；complicated（繁複的）。",
+      "tip": "drawing board 在此是慣用語，並非字面上的「去買一塊畫板」。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "pay off / café",
+      "sentence": "Serving affordable Swedish meatballs halfway through the showroom might look unrelated to selling furniture, yet keeping shoppers relaxed and well-fed pays off at checkout.",
+      "sentenceZh": "在展示間中段販售平價瑞典肉丸乍看之下似乎和賣家具毫無關係，但讓顧客放鬆吃飽其實會在結帳時帶來回報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m18.mp3",
+      "prompt": "說話者如何看待賣場附設平價餐廳的做法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得賣場不務正業，應該把餐廳空間改回家具展示區"
+        },
+        {
+          "key": "B",
+          "text": "肯定這是聰明策略，吃飽放鬆的顧客往往更願意繼續購物"
+        },
+        {
+          "key": "C",
+          "text": "認為餐廳餐點太便宜反而造成賣場長期嚴重虧損"
+        },
+        {
+          "key": "D",
+          "text": "提醒顧客別在賣場用餐，以免耽誤逛倉庫取貨的時間"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "might look unrelated... yet... pays off at checkout 先拋出表面違和感，再揭露其促進消費的商業效益。",
+      "phraseNote": "well-fed（吃得飽足的）；pay off at checkout（在結帳時獲得回報）。",
+      "tip": "留意 might look... yet... 結構，重點在後半段點出餐廳如何帶動結帳業績。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "appeal to / global",
+      "sentence": "Adapting bed lengths and kitchen counter heights to local habits proves that even a global brand must stay flexible to appeal to households in different countries.",
+      "sentenceZh": "依照各地生活習慣調整床鋪長度與流理台高度，證明了就算是全球品牌也必須保持彈性，才能吸引不同國家的家庭。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/m19.mp3",
+      "prompt": "說話者以調整床鋪與流理台尺寸為例，想證明什麼道理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "跨國品牌不能一套規格打天下，仍須因地制宜才能贏得各地市場"
+        },
+        {
+          "key": "B",
+          "text": "每個國家的家具尺寸差距太大，導致平板包裝在海外完全行不通"
+        },
+        {
+          "key": "C",
+          "text": "全球品牌應該說服所有國家的消費者採用統一的北歐標準尺寸"
+        },
+        {
+          "key": "D",
+          "text": "廚房流理台與床架是居家賣場利潤最高的兩項明星商品"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "proves that even a global brand must stay flexible 直接點破結論：全球化仍須在地調適。",
+      "phraseNote": "adapt A to B（將 A 調整以適應 B）；household（家庭、家戶）。",
+      "tip": "動詞 proves that 後面就是整句的核心論點，務必抓緊 stay flexible。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "tempt / budget",
+      "sentence": "Bringing a tape measure and a firm spending limit won't ruin the fun of browsing, and it will definitely stop tiny impulse items from wrecking your monthly budget.",
+      "sentenceZh": "帶一把捲尺並訂好明確的消費上限並不會破壞逛賣場的樂趣，而且絕對能防止那些小小衝動商品毀了你的月預算。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/m20.mp3",
+      "prompt": "說話者對逛居家賣場提出了什麼實用建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "如果月預算有限，就應該徹底避開大型居家展示間"
+        },
+        {
+          "key": "B",
+          "text": "只買平價的小件衝動商品，大型家具改在網路訂購就好"
+        },
+        {
+          "key": "C",
+          "text": "事前做好丈量準備與預算控管，就能安心享受逛街不超支"
+        },
+        {
+          "key": "D",
+          "text": "不要帶捲尺以免逛得太嚴肅，憑直覺挑選家具會更開心"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "won't ruin the fun... and it will definitely stop... 鼓勵大家兼顧理性準備（捲尺、預算）與逛街樂趣。",
+      "phraseNote": "tape measure（捲尺）；wreck a budget（毀掉預算）。",
+      "tip": "動詞 wreck 帶有「徹底破壞」的口語力道，對比前段的 won't ruin the fun 語氣鮮明。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Do you think this flat-pack bookshelf will actually fit into the trunk of my car?",
+      "stemZh": "你覺得這座平板包裝書架真的塞得進我車子的後車廂嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't think the library lets us check out five books.",
+          "zh": "不，我覺得圖書館不讓我們借五本書。",
+          "audio": "sail-listening/audio/G2-L10/r01_a.mp3",
+          "trap": "同字陷阱：只抓到 book 就聯想到圖書館借書。"
+        },
+        {
+          "key": "B",
+          "text": "Let's fold down the back seats first—it's quite long, even in a flat box.",
+          "zh": "我們先把後座放倒吧——就算裝在扁箱裡它還是滿長的。",
+          "audio": "sail-listening/audio/G2-L10/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Actually, I forgot to pack my swimsuit for the beach trip.",
+          "zh": "其實我忘了打包海邊旅行要穿的泳衣。",
+          "audio": "sail-listening/audio/G2-L10/r01_c.mp3",
+          "trap": "同字陷阱：把 flat-pack 誤聯想到 pack luggage（打包行李）。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the elephant lifted the log easily with its trunk.",
+          "zh": "對啊，大象用象鼻輕鬆舉起了原木。",
+          "audio": "sail-listening/audio/G2-L10/r01_d.mp3",
+          "trap": "一字多義陷阱：把汽車後車廂 trunk 誤解成大象鼻子！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "fit into the trunk ↔ fold down the back seats—it's quite long",
+      "explanation": "對方擔心平板包裝箱是否塞得進後車廂，(B) 建議先放倒後座並提醒紙箱長度，回應最務實自然。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why did the store arrange all the display rooms into one long winding maze?",
+      "stemZh": "這家店為什麼把所有展示間排成一條又長又蜿蜒的迷宮？",
+      "stemAudio": "sail-listening/audio/G2-L10/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the movie really amazed everyone in the theater.",
+          "zh": "因為這部電影真的讓戲院裡每個人都驚豔不已。",
+          "audio": "sail-listening/audio/G2-L10/r02_a.mp3",
+          "trap": "音近陷阱：把 maze（迷宮）誤聽成 amazed（驚豔）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we arranged the flowers on the dining table yesterday.",
+          "zh": "對啊，我們昨天把花插在餐桌上了。",
+          "audio": "sail-listening/audio/G2-L10/r02_b.mp3",
+          "trap": "同字陷阱：把 arrange rooms 誤連結到插花。"
+        },
+        {
+          "key": "C",
+          "text": "No, the weather forecast says it won't be windy tomorrow.",
+          "zh": "不會，氣象預報說今天明天都不會刮大風。",
+          "audio": "sail-listening/audio/G2-L10/r02_c.mp3",
+          "trap": "音近陷阱：把 winding（蜿蜒的）誤聽成 windy（多風的）！"
+        },
+        {
+          "key": "D",
+          "text": "So shoppers pass every section and spot items they hadn't planned to buy.",
+          "zh": "為了讓顧客經過每個區域，並注意到原本沒計畫買的商品。",
+          "audio": "sail-listening/audio/G2-L10/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why arrange into a winding maze ↔ pass every section and spot unplanned items",
+      "explanation": "問句探詢迷宮動線的商業用意，(D) 清楚點出能讓顧客經過所有區域並引發額外消費，切中要點。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Did you run into any trouble while putting that new study desk together?",
+      "stemZh": "你在組裝那張新書桌的時候有遇到什麼麻煩嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only for a minute—I accidentally put one wooden panel on backward.",
+          "zh": "只有卡了一下——我不小心把一片木板裝反了。",
+          "audio": "sail-listening/audio/G2-L10/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yeah, I ran into my math teacher outside the subway station.",
+          "zh": "有啊，我在捷運站外面巧遇了我的數學老師。",
+          "audio": "sail-listening/audio/G2-L10/r03_b.mp3",
+          "trap": "一字多義陷阱：run into sb. 是「巧遇某人」，但題幹問的是 run into trouble（遇到困難）。"
+        },
+        {
+          "key": "C",
+          "text": "No, we haven't studied together since the midterm exam.",
+          "zh": "沒有，期中考之後我們就沒一起唸書了。",
+          "audio": "sail-listening/audio/G2-L10/r03_c.mp3",
+          "trap": "同字陷阱：把 study desk 與 put together 誤解成一起讀書。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer running at the park early in the morning.",
+          "zh": "其實我比較喜歡一大早在公園跑步。",
+          "audio": "sail-listening/audio/G2-L10/r03_d.mp3",
+          "trap": "同字陷阱：聽到 run 就聯想到跑步。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "run into any trouble putting desk together ↔ accidentally put one panel on backward",
+      "explanation": "run into trouble 指「碰到麻煩」，(A) 具體分享不小心把木板裝反的小插曲，最符合對話邏輯。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "I thought we only came here for a desk lamp—how did we end up with three mugs and a pillow?",
+      "stemZh": "我以為我們只是來買一盞檯燈的——怎麼最後多了三個馬克杯和一顆抱枕？",
+      "stemAudio": "sail-listening/audio/G2-L10/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the street lamp outside my window broke last night.",
+          "zh": "因為我窗外的路燈昨晚壞掉了。",
+          "audio": "sail-listening/audio/G2-L10/r04_a.mp3",
+          "trap": "同字陷阱：抓到 lamp 卻離題談路燈。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I usually sleep better with two soft pillows.",
+          "zh": "對啊，我平常睡兩顆軟枕頭比較好睡。",
+          "audio": "sail-listening/audio/G2-L10/r04_b.mp3",
+          "trap": "答非所問：沒回應為何買了計畫外的東西。"
+        },
+        {
+          "key": "C",
+          "text": "Guilty—those cheap bargain bins near the walkway always tempt me.",
+          "zh": "我認罪——走道旁那些平價特賣籃每次都誘惑我。",
+          "audio": "sail-listening/audio/G2-L10/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, the store closes at ten o'clock on Friday nights.",
+          "zh": "不是，這家店星期五晚上十點才打烊。",
+          "audio": "sail-listening/audio/G2-L10/r04_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "how did we end up with extra items ↔ Guilty—bargain bins always tempt me",
+      "explanation": "對方半開玩笑質疑怎麼買了一堆計畫外的東西，(C) 幽默承認被走道旁的特價花車誘惑，口語極為自然。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Would you mind checking if all the metal fittings are inside the box before we start?",
+      "stemZh": "我們開始組裝前，你介意先確認一下所有金屬配件都在箱子裡嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, the jacket fits you much better in a medium size.",
+          "zh": "沒問題，這件外套你穿中號合身多了。",
+          "audio": "sail-listening/audio/G2-L10/r05_a.mp3",
+          "trap": "詞意混淆陷阱：把 metal fittings（金屬配件）誤解成衣服合身 fits！"
+        },
+        {
+          "key": "B",
+          "text": "No, I won a silver medal in the relay race last year.",
+          "zh": "沒有，我去年在接力賽拿到的是銀牌。",
+          "audio": "sail-listening/audio/G2-L10/r05_b.mp3",
+          "trap": "音近陷阱：把 metal（金屬）誤聽成 medal（獎牌）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I'm still sitting in the waiting room downstairs.",
+          "zh": "對，我還坐在樓下的候診室裡。",
+          "audio": "sail-listening/audio/G2-L10/r05_c.mp3",
+          "trap": "音近陷阱：把 fittings 誤聽成 sitting。"
+        },
+        {
+          "key": "D",
+          "text": "Not at all—I'll count the screws against the parts list right now.",
+          "zh": "一點也不介意——我現在就照著零件清單點一下螺絲。",
+          "audio": "sail-listening/audio/G2-L10/r05_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Would you mind checking metal fittings ↔ Not at all—count screws against parts list",
+      "explanation": "Would you mind... 請求協助時，(D) 用 Not at all 爽快答應並立即核對零件清單，禮貌又準確。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "How does this brand keep its furniture so affordable without compromising on quality?",
+      "stemZh": "這個品牌是怎麼在維持平價的同時，又不犧牲品質的？",
+      "stemAudio": "sail-listening/audio/G2-L10/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Flat packaging cuts shipping costs drastically, and customers handle the final assembly.",
+          "zh": "平板包裝大幅削減了運費，而且最後的組裝交由顧客自己完成。",
+          "audio": "sail-listening/audio/G2-L10/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Because the company promised to deliver my package on Friday.",
+          "zh": "因為公司承諾星期五會把我的包裹送到。",
+          "audio": "sail-listening/audio/G2-L10/r06_b.mp3",
+          "trap": "音近陷阱：把 compromise（妥協）誤聽成 promised（承諾）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, we need a larger quantity of paper for the printer.",
+          "zh": "對，我們印表機需要更大數量的紙張。",
+          "audio": "sail-listening/audio/G2-L10/r06_c.mp3",
+          "trap": "音近陷阱：把 quality（品質）誤聽成 quantity（數量）！"
+        },
+        {
+          "key": "D",
+          "text": "I don't think the cafeteria serves affordable noodles anymore.",
+          "zh": "我覺得餐廳現在不再賣平價麵食了。",
+          "audio": "sail-listening/audio/G2-L10/r06_d.mp3",
+          "trap": "同字陷阱：只抓到 affordable 就離題講餐廳。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "keep affordable without compromising quality ↔ flat packaging cuts shipping costs and customers assemble",
+      "explanation": "問句詢問低價不降質的祕訣，(A) 精準指出平板包裝省運費加上顧客自助組裝兩大核心策略。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Excuse me, where can I pick up the flat boxes for the wardrobe I saw upstairs?",
+      "stemZh": "不好意思，我在樓上看到的那座衣櫃，平板包裝箱要去哪裡拿？",
+      "stemAudio": "sail-listening/audio/G2-L10/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't need a ride—my dad is picking me up.",
+          "zh": "不用，我不需要搭便車——我爸會來接我。",
+          "audio": "sail-listening/audio/G2-L10/r07_a.mp3",
+          "trap": "同字陷阱：把 pick up boxes（取貨）誤解成接送人。"
+        },
+        {
+          "key": "B",
+          "text": "Actually, the weather upstairs feels much warmer than down here.",
+          "zh": "其實樓上的氣溫感覺比樓下暖和多了。",
+          "audio": "sail-listening/audio/G2-L10/r07_b.mp3",
+          "trap": "答非所問：只抓到 upstairs 卻聊氣溫。"
+        },
+        {
+          "key": "C",
+          "text": "Take the tag number down to the self-service warehouse right before checkout.",
+          "zh": "把標籤編號帶到樓下結帳前的自助倉儲區自行拿取。",
+          "audio": "sail-listening/audio/G2-L10/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll fold your sweaters and put them in the closet.",
+          "zh": "好啊，我幫你把毛衣折好放進衣櫃裡。",
+          "audio": "sail-listening/audio/G2-L10/r07_d.mp3",
+          "trap": "情境不符：把賣場詢貨誤當成在家收衣服。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "where pick up flat boxes ↔ tag number down to self-service warehouse",
+      "explanation": "顧客詢問去哪裡提領大型家具紙箱，(C) 指引帶著貨號到結帳前的自助倉儲區，完全符合實境。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Don't you think these bright woven cushions really complement the plain gray sofa?",
+      "stemZh": "你不覺得這些亮色編織抱枕跟素面灰色沙發真的很搭嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thank you—that's the nicest compliment I've heard all week!",
+          "zh": "謝謝你——這是我這週聽過最棒的稱讚！",
+          "audio": "sail-listening/audio/G2-L10/r08_a.mp3",
+          "trap": "同音異義陷阱：把 complement（相得益彰）誤當成 compliment（稱讚）！"
+        },
+        {
+          "key": "B",
+          "text": "Totally—they add a splash of warmth without crowding the room.",
+          "zh": "完全同意——它們增添了一抹暖意，又不會讓房間顯得擁擠。",
+          "audio": "sail-listening/audio/G2-L10/r08_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't complain about the noise from the hallway.",
+          "zh": "沒有，我沒抱怨走廊傳來的噪音。",
+          "audio": "sail-listening/audio/G2-L10/r08_c.mp3",
+          "trap": "音近陷阱：把 complement 聽成 complain（抱怨）。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I prefer taking the subway rather than a plane.",
+          "zh": "其實我比較喜歡搭捷運而不是搭飛機。",
+          "audio": "sail-listening/audio/G2-L10/r08_d.mp3",
+          "trap": "音近陷阱：把 plain（素面的）誤聽成 plane（飛機）！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "really complement the gray sofa ↔ Totally—add a splash of warmth",
+      "explanation": "問句用 complement 詢問抱枕與沙發是否相襯，(B) 認同它們為空間增添暖意且不顯擁擠，最自然。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "What happened after the company stopped working with expensive middle distributors?",
+      "stemZh": "這家公司停止與昂貴的中間經銷商合作之後，發生了什麼事？",
+      "stemAudio": "sail-listening/audio/G2-L10/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "They bought directly from factories and passed those savings on to shoppers.",
+          "zh": "他們直接向工廠進貨，並把省下來的錢回饋給消費者。",
+          "audio": "sail-listening/audio/G2-L10/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, please stop disturbing me while I'm finishing my essay.",
+          "zh": "拜託，我在寫作文的時候別一直打擾我。",
+          "audio": "sail-listening/audio/G2-L10/r09_b.mp3",
+          "trap": "音近陷阱：把 distributors（經銷商）誤聽成 disturbing（打擾）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I usually sit in the middle row during biology lectures.",
+          "zh": "不是，我上生物課平常都坐中間那一排。",
+          "audio": "sail-listening/audio/G2-L10/r09_c.mp3",
+          "trap": "同字陷阱：只抓到 middle 就聯想到座位排數。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, our club contributed twenty boxes of books to the drive.",
+          "zh": "其實我們社團捐了二十箱書給募書活動。",
+          "audio": "sail-listening/audio/G2-L10/r09_d.mp3",
+          "trap": "音近陷阱：把 distributor 誤聽成 contributed（捐獻）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "stopped working with distributors ↔ bought directly from factories and passed savings on",
+      "explanation": "問句問省去經銷商後的結果，(A) 說明改向工廠直購並回饋價差給顧客，邏輯連貫。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Did the store's new digital app completely replace the printed home catalogue?",
+      "stemZh": "這家店的新數位應用程式完全取代紙本居家型錄了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, my cat loves sleeping on top of the warm laptop.",
+          "zh": "對啊，我的貓最愛睡在溫熱的筆電上面。",
+          "audio": "sail-listening/audio/G2-L10/r10_a.mp3",
+          "trap": "音近陷阱：把 catalogue（型錄）拆聽成 cat（貓）！"
+        },
+        {
+          "key": "B",
+          "text": "No, the biology professor didn't assign any new lab report.",
+          "zh": "沒有，生物教授沒派任何新的實驗報告。",
+          "audio": "sail-listening/audio/G2-L10/r10_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Pretty much, though they still hand out smaller seasonal brochures in stores.",
+          "zh": "差不多算取代了，不過門市還是會發較輕薄的季節簡介手冊。",
+          "audio": "sail-listening/audio/G2-L10/r10_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, I forgot where I placed my apartment keys.",
+          "zh": "其實我忘了把公寓鑰匙放在哪裡了。",
+          "audio": "sail-listening/audio/G2-L10/r10_d.mp3",
+          "trap": "音近陷阱：把 replace（取代）誤聯想到 placed（放置）。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "completely replace printed catalogue ↔ Pretty much, though smaller brochures in stores",
+      "explanation": "問句詢問數位 App 是否完全取代型錄，(C) 以 Pretty much 回應並補充門市仍有小型季節手冊，準確到位。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Why did so many customers leave negative feedback about that particular shelf?",
+      "stemZh": "為什麼那麼多顧客對那款層架留下負面回饋？",
+      "stemAudio": "sail-listening/audio/G2-L10/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the stray puppy kept coming back for more food.",
+          "zh": "因為那隻流浪小狗一直回來討食物吃。",
+          "audio": "sail-listening/audio/G2-L10/r11_a.mp3",
+          "trap": "字面拆解陷阱：把 feedback（回饋）誤聽成 feed back（回來餵食）！"
+        },
+        {
+          "key": "B",
+          "text": "Several buyers said the thin brackets bent whenever they stacked heavy textbooks.",
+          "zh": "好幾位買家說只要疊放厚重教科書，細支架就會彎曲。",
+          "audio": "sail-listening/audio/G2-L10/r11_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I hurt my back lifting a suitcase onto the train.",
+          "zh": "對啊，我把行李箱搬上火車時閃到背了。",
+          "audio": "sail-listening/audio/G2-L10/r11_c.mp3",
+          "trap": "同字陷阱：把 feedback 裡的 back 誤解成背部受傷。"
+        },
+        {
+          "key": "D",
+          "text": "No, she kept the secret completely to herself.",
+          "zh": "沒有，她把這個祕密完全藏在心裡。",
+          "audio": "sail-listening/audio/G2-L10/r11_d.mp3",
+          "trap": "音近陷阱：把 shelf（層架）誤聽成 herself（她自己）！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why negative feedback about shelf ↔ thin brackets bent under heavy textbooks",
+      "explanation": "問句詢問負評原因，(B) 具體指出買家反映承重不足、支架容易彎曲，是最直接的解答。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Are we going to navigate this entire giant showroom without stopping for a break?",
+      "stemZh": "我們難道要走完這整座龐大展示間都不停下來休息嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't think the mechanic can fix the car brakes today.",
+          "zh": "不，我覺得技師今天沒辦法修好汽車煞車。",
+          "audio": "sail-listening/audio/G2-L10/r12_a.mp3",
+          "trap": "同音異義陷阱：把 break（休息）誤解成汽車煞車 brakes！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the ship's captain navigated safely through the foggy harbor.",
+          "zh": "對，船長安全地駕船通過了起霧的港口。",
+          "audio": "sail-listening/audio/G2-L10/r12_b.mp3",
+          "trap": "情境錯置：把逛賣場的 navigate 誤連結到海上開船。"
+        },
+        {
+          "key": "C",
+          "text": "Actually, I forgot to show my student card at the entrance.",
+          "zh": "其實我忘了在入口出示學生證。",
+          "audio": "sail-listening/audio/G2-L10/r12_c.mp3",
+          "trap": "同字陷阱：聽到 showroom 就只聯想到 show card。"
+        },
+        {
+          "key": "D",
+          "text": "Definitely not—let's grab lunch at the café halfway through.",
+          "zh": "當然不要——我們走到一半時去餐廳吃頓午餐吧。",
+          "audio": "sail-listening/audio/G2-L10/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "without stopping for a break ↔ Definitely not—grab lunch halfway through",
+      "explanation": "對方擔心逛完大賣場不休息太累，(D) 立刻否決並提議走到中段餐廳吃午飯，呼應賣場體驗。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "What makes this minimalist coffee table stand out from all the others in the brochure?",
+      "stemZh": "這張極簡風咖啡桌有什麼特色，讓它比手冊裡其他款更突出？",
+      "stemAudio": "sail-listening/audio/G2-L10/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Please stand outside the classroom until the bell rings.",
+          "zh": "打鐘前請站在教室外面。",
+          "audio": "sail-listening/audio/G2-L10/r13_a.mp3",
+          "trap": "同字陷阱：把 stand out（脫穎而出）誤聽成 stand outside（站在外面）！"
+        },
+        {
+          "key": "B",
+          "text": "No, I prefer drinking green tea rather than black coffee.",
+          "zh": "不，我比較喜歡喝綠茶而不是黑咖啡。",
+          "audio": "sail-listening/audio/G2-L10/r13_b.mp3",
+          "trap": "同字陷阱：抓到 coffee 就聊起飲料喜好。"
+        },
+        {
+          "key": "C",
+          "text": "It hides a clever storage tray underneath without looking bulky at all.",
+          "zh": "它在下方藏了一個巧妙收納盤，外觀卻一點也不顯笨重。",
+          "audio": "sail-listening/audio/G2-L10/r13_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, we booked a corner table for six people tonight.",
+          "zh": "其實我們今晚訂了一張六人角落桌。",
+          "audio": "sail-listening/audio/G2-L10/r13_d.mp3",
+          "trap": "同字陷阱：把 coffee table 誤解成餐廳訂位。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "makes minimalist table stand out ↔ hides storage tray without looking bulky",
+      "explanation": "stand out 指「脫穎而出」，(C) 點出它兼具隱藏收納與俐落外觀的賣點，完全回答問題。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Wasn't opening a self-service warehouse outside the city center a risky move for a new entrepreneur?",
+      "stemZh": "對一位新創企業家來說，在市中心外開自助倉儲賣場不是一步險棋嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "It looked risky at first, but cheap land and huge parking lots really paid off.",
+          "zh": "一開始看起來很冒險，但便宜地價與超大停車場真的獲得了回報。",
+          "audio": "sail-listening/audio/G2-L10/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, we're moving into a brighter apartment next Saturday.",
+          "zh": "對啊，我們下週六要搬進一間更明亮的公寓。",
+          "audio": "sail-listening/audio/G2-L10/r14_b.mp3",
+          "trap": "同字陷阱：把 risky move（冒險之舉）誤解成搬家 move into！"
+        },
+        {
+          "key": "C",
+          "text": "No, I left my umbrella inside the downtown bookstore.",
+          "zh": "沒有，我把雨傘忘在市中心書店裡了。",
+          "audio": "sail-listening/audio/G2-L10/r14_c.mp3",
+          "trap": "文意離題：只抓到 city center。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the movie started twenty minutes later than scheduled.",
+          "zh": "其實電影比原訂時間晚了二十分鐘開場。",
+          "audio": "sail-listening/audio/G2-L10/r14_d.mp3",
+          "trap": "音近陷阱：把 move 聽成 movie（電影）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "wasn't it a risky move ↔ looked risky at first, but cheap land and parking paid off",
+      "explanation": "否定疑問句求證該策略是否冒險，(A) 先承認初期看似冒險，再用便宜地價與大停車場最終奏效來回應。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How could changing a few plastic screws possibly cut factory costs so drastically?",
+      "stemZh": "換掉幾顆塑膠螺絲，怎麼可能把工廠成本削減得這麼大幅？",
+      "stemAudio": "sail-listening/audio/G2-L10/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the scissors weren't sharp enough to cut thick cardboard.",
+          "zh": "因為剪刀不夠鋒利，剪不動厚紙板。",
+          "audio": "sail-listening/audio/G2-L10/r15_a.mp3",
+          "trap": "同字陷阱：把 cut costs（削減成本）誤解成用剪刀剪紙板！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the actors gave a very dramatic performance on stage.",
+          "zh": "對啊，演員在舞台上的演出非常戲劇化。",
+          "audio": "sail-listening/audio/G2-L10/r15_b.mp3",
+          "trap": "音近陷阱：把 drastically（大幅地）誤聽成 dramatic（戲劇化的）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I didn't see any plastic bottles in the recycling bin.",
+          "zh": "沒有，我沒在回收桶裡看到任何塑膠瓶。",
+          "audio": "sail-listening/audio/G2-L10/r15_c.mp3",
+          "trap": "同字陷阱：只抓到 plastic 就聊資源回收。"
+        },
+        {
+          "key": "D",
+          "text": "When you manufacture millions of identical shelves, saving even two cents per unit adds up fast.",
+          "zh": "當你製造數百萬個相同層架時，每件就算只省兩分錢也會迅速累積成巨款。",
+          "audio": "sail-listening/audio/G2-L10/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "how changing screws cut costs drastically ↔ millions of units, two cents adds up fast",
+      "explanation": "對方懷疑小零件如何大幅省錢，(D) 用規模經濟的概念說明大量生產下微幅省錢會迅速累積，說服力十足。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why do college freshmen seem so drawn to this brand's dorm collections?",
+      "stemZh": "為什麼大學新鮮人似乎這麼喜歡這個品牌的宿舍系列？",
+      "stemAudio": "sail-listening/audio/G2-L10/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the art major drew a realistic sketch of our dorm.",
+          "zh": "因為美術系學生幫我們的宿舍畫了一張逼真素描。",
+          "audio": "sail-listening/audio/G2-L10/r16_a.mp3",
+          "trap": "同字陷阱：把 be drawn to（被吸引）誤解成畫素描 drew！"
+        },
+        {
+          "key": "B",
+          "text": "They're stylish, easy to assemble, and gentle on a student budget.",
+          "zh": "它們既時尚又好組裝，對學生預算也很友善。",
+          "audio": "sail-listening/audio/G2-L10/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't collected all the handouts from orientation week.",
+          "zh": "還沒，我還沒把新生週的講義全收齊。",
+          "audio": "sail-listening/audio/G2-L10/r16_c.mp3",
+          "trap": "同字陷阱：把 collections（系列商品）誤解成收集講義。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the fresh fruit at the campus market sells out early.",
+          "zh": "其實校園市集的新鮮水果很早就賣光了。",
+          "audio": "sail-listening/audio/G2-L10/r16_d.mp3",
+          "trap": "音近陷阱：把 freshmen（大一新生）誤聽成 fresh（新鮮的）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "so drawn to dorm collections ↔ stylish, easy to assemble, gentle on budget",
+      "explanation": "be drawn to 指「被……吸引」，(B) 列舉時尚、好組裝與親民價格三大誘因，切中大學生需求。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Should we switch to a local timber supplier now that overseas freight fees are rising?",
+      "stemZh": "既然海外海運費正在上漲，我們該改用當地木材供應商嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, please switch off the kitchen light before heading upstairs.",
+          "zh": "好，上樓前請順手把廚房的燈關掉。",
+          "audio": "sail-listening/audio/G2-L10/r17_a.mp3",
+          "trap": "同字陷阱：把 switch to（改用）誤聽成 switch off（關燈）！"
+        },
+        {
+          "key": "B",
+          "text": "That makes sense—it would cut shipping delays and keep our retail prices steady.",
+          "zh": "很有道理——那能減少運送延誤，並讓我們的零售價保持穩定。",
+          "audio": "sail-listening/audio/G2-L10/r17_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I'm afraid of heights, so I skipped the observation deck.",
+          "zh": "不，我有懼高症，所以我跳過了觀景台。",
+          "audio": "sail-listening/audio/G2-L10/r17_c.mp3",
+          "trap": "音近陷阱：把 freight（貨運）誤聽成 afraid（害怕）！"
+        },
+        {
+          "key": "D",
+          "text": "Actually, the local team won the basketball final by two points.",
+          "zh": "其實當地隊伍在籃球決賽以兩分之差獲勝。",
+          "audio": "sail-listening/audio/G2-L10/r17_d.mp3",
+          "trap": "同字陷阱：只抓到 local 就聊起籃球賽。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "switch to local supplier ↔ makes sense—cut delays and keep prices steady",
+      "explanation": "對方提議改用本地供應商因應運費飆漲，(B) 贊同並指出能降低延誤與穩住售價，專業又自然。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Have you ever noticed how cozy the model bedrooms feel compared to empty showrooms?",
+      "stemZh": "你有沒有注意到，跟空蕩蕩的展示廳比起來，那些樣品臥室感覺多溫馨？",
+      "stemAudio": "sail-listening/audio/G2-L10/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I forgot to notice what time the last bus departs.",
+          "zh": "沒有，我忘了注意末班公車幾點發車。",
+          "audio": "sail-listening/audio/G2-L10/r18_a.mp3",
+          "trap": "答非所問：沒回應臥室氛圍。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, my older sister used to model winter coats for a magazine.",
+          "zh": "對啊，我姊姊以前幫雜誌當過冬衣模特兒。",
+          "audio": "sail-listening/audio/G2-L10/r18_b.mp3",
+          "trap": "一字多義陷阱：把 model bedroom（樣品屋）誤解成當模特兒！"
+        },
+        {
+          "key": "C",
+          "text": "Actually, it gets pretty noisy whenever trucks pass our street.",
+          "zh": "其實每次卡車經過我們這條街都會很吵。",
+          "audio": "sail-listening/audio/G2-L10/r18_c.mp3",
+          "trap": "音近陷阱：把 cozy（溫馨的）誤聽成 noisy（吵雜的）！"
+        },
+        {
+          "key": "D",
+          "text": "Totally—warm lighting, soft rugs, and tidy shelves make you want to move right in.",
+          "zh": "真的——暖色燈光、柔軟地毯加上整齊層架，讓人好想直接搬進去住。",
+          "audio": "sail-listening/audio/G2-L10/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "how cozy model bedrooms feel ↔ warm lighting, soft rugs, make you want to move in",
+      "explanation": "問句感嘆樣品臥室營造出的溫馨感，(D) 具體點出燈光、地毯與層架的魔力，回應生動有共鳴。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Who finally came up with the idea of using wordless cartoons for the assembly manuals?",
+      "stemZh": "最後是誰想出用無文字漫畫來畫組裝說明書這個點子的？",
+      "stemAudio": "sail-listening/audio/G2-L10/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I rarely watch Saturday morning cartoons anymore.",
+          "zh": "不會，我現在很少看週六早上的卡通了。",
+          "audio": "sail-listening/audio/G2-L10/r19_a.mp3",
+          "trap": "同字陷阱：只抓到 cartoons 就聊起看電視。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we have to attend the morning school assembly at eight.",
+          "zh": "對，我們八點要參加學校朝會。",
+          "audio": "sail-listening/audio/G2-L10/r19_b.mp3",
+          "trap": "一字多義陷阱：把家具組裝 assembly 誤解成學校朝會！"
+        },
+        {
+          "key": "C",
+          "text": "The design team—they wanted one universal manual that worked in every country without translation.",
+          "zh": "是設計團隊——他們想要一本全球通用、不必翻譯就能看懂的說明書。",
+          "audio": "sail-listening/audio/G2-L10/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, the elevator came up to the fifth floor very slowly.",
+          "zh": "其實電梯上到五樓的速度非常慢。",
+          "audio": "sail-listening/audio/G2-L10/r19_d.mp3",
+          "trap": "同字陷阱：把 come up with（想出）誤解成電梯上升 came up！"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Who came up with wordless manuals ↔ design team—universal manual without translation",
+      "explanation": "問句問無文字說明書的創意來源，(C) 回答是設計團隊，並補充免翻譯全球通用的巧思，非常精準。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Do you really need to measure the hallway doorway before ordering that new wardrobe?",
+      "stemZh": "訂購那座新衣櫃之前，你真的需要量走廊門框的寬度嗎？",
+      "stemAudio": "sail-listening/audio/G2-L10/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—I learned the hard way when a bulky cabinet got stuck halfway inside.",
+          "zh": "一定要——我吃過苦頭，有次一個笨重櫃子直接卡在門口進退兩難。",
+          "audio": "sail-listening/audio/G2-L10/r20_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the waiter took our order as soon as we sat down.",
+          "zh": "對啊，我們一坐下服務生就立刻幫我們點餐了。",
+          "audio": "sail-listening/audio/G2-L10/r20_b.mp3",
+          "trap": "一字多義陷阱：把 ordering furniture（訂購家具）誤解成餐廳點餐！"
+        },
+        {
+          "key": "C",
+          "text": "No, the final exam only measured basic grammar and vocabulary.",
+          "zh": "沒有，期末考只測驗了基本文法和字彙。",
+          "audio": "sail-listening/audio/G2-L10/r20_c.mp3",
+          "trap": "一字多義陷阱：把 measure（丈量尺寸）誤解成考試評量！"
+        },
+        {
+          "key": "D",
+          "text": "Actually, my locker is at the far end of the second-floor hallway.",
+          "zh": "其實我的置物櫃在二樓走廊最盡頭。",
+          "audio": "sail-listening/audio/G2-L10/r20_d.mp3",
+          "trap": "同字陷阱：只抓到 hallway 卻聊學校置物櫃。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "really need to measure doorway ↔ Definitely—bulky cabinet got stuck halfway",
+      "explanation": "對方好奇是否有必要先量門框，(A) 分享曾有笨重櫃子卡在門口的慘痛經驗，理由充分且幽默。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "An accidental breakthrough transformed how bulky furniture is shipped worldwide.",
+      "zh": "一場意外的突破徹底改變了笨重家具在全球運送的方式。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd01.mp3",
+      "hint": "句首為「意外突破」，注意後面受詞子句的被動語態。",
+      "phraseNote": "accidental breakthrough（意外突破）；bulky furniture（笨重家具）",
+      "tip": "shipped 結尾發無聲 /t/ 音，worldwide 是單一複合副詞，書寫不加空格。"
+    },
+    {
+      "id": "fd02",
+      "text": "Removing four table legs let the flat carton fit into a compact car.",
+      "zh": "拆下四隻桌腳讓這個扁平紙箱得以塞進一輛小客車裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd02.mp3",
+      "hint": "句首用動名詞當主詞，注意表示「放進」的片語動詞。",
+      "phraseNote": "fit into（放進、塞進）；compact car（小客車）",
+      "tip": "fit into 連讀順暢像 /fɪɾɪntu/，compact 重音在此為形容詞第一音節。"
+    },
+    {
+      "id": "fd03",
+      "text": "Smart retailers cut shipping costs drastically without compromising on product quality.",
+      "zh": "聰明的零售商大幅削減運費，同時不在產品品質上妥協。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd03.mp3",
+      "hint": "注意修飾動詞的副詞「大幅地」，以及表示「不在……上妥協」的片語。",
+      "phraseNote": "cut costs drastically / compromise on quality",
+      "tip": "without compromising 連讀流暢，注意 quality 別誤拼成 quantity。"
+    },
+    {
+      "id": "fd04",
+      "text": "Cutting out middle distributors allowed the entrepreneur to offer fairer prices.",
+      "zh": "省去中間經銷商讓這位企業家得以提供更公道的價格。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd04.mp3",
+      "hint": "句首片語表達「省去中間層級」，注意主詞受詞中的兩個商業名詞。",
+      "phraseNote": "cut out（省去、剔除）；middle distributors（中間經銷商）",
+      "tip": "entrepreneur 源自法語，重音在最後音節 -neur，拼字要特別記牢。"
+    },
+    {
+      "id": "fd05",
+      "text": "Every compact box includes clear wordless drawings for simple home assembly.",
+      "zh": "每個小巧紙箱都附有清楚的無文字圖解，方便簡易居家組裝。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd05.mp3",
+      "hint": "留意「無文字的」形容詞，以及句尾「組裝」的名詞形式。",
+      "phraseNote": "wordless drawings（無文字圖解）；home assembly（居家組裝）",
+      "tip": "includes 字尾 /z/ 音清楚，assembly 為名詞，勿與動詞 assemble 混淆。"
+    },
+    {
+      "id": "fd06",
+      "text": "Check every metal fitting before you put the wooden bookshelf together.",
+      "zh": "在你把這座木製書架組裝起來之前，先檢查每個金屬配件。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd06.mp3",
+      "hint": "句首為祈使句，句尾包含可分離的「組裝」片語動詞。",
+      "phraseNote": "metal fitting（金屬配件）；put ... together（把……組裝起來）",
+      "tip": "metal 與 medal 聽感接近，搭配 fitting 辨識；bookshelf 為單一複合名詞。"
+    },
+    {
+      "id": "fd07",
+      "text": "Fully assembled sofas take up far too much space inside delivery trucks.",
+      "zh": "完全組裝好的沙發在貨運卡車裡佔據了實在太多空間。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd07.mp3",
+      "hint": "注意「完全組裝好的」過去分詞修飾語，以及表示「佔空間」的片語。",
+      "phraseNote": "take up space（佔據空間）；delivery trucks（貨運卡車）",
+      "tip": "take up 連讀緊密，trucks 結尾的 /s/ 複數音別漏聽。"
+    },
+    {
+      "id": "fd08",
+      "text": "The winding showroom maze guides shoppers past dozens of cozy model rooms.",
+      "zh": "蜿蜒的展示間迷宮會引導顧客走過數十間溫馨的樣品屋。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd08.mp3",
+      "hint": "留意「蜿蜒的」形容詞，以及表示「數十間」的數量片語。",
+      "phraseNote": "winding maze（蜿蜒迷宮）；dozens of（數十個）",
+      "tip": "dozens of 連讀常弱化成 /ˈdʌzənzəv/，winding 這裡讀作 /ˈwaɪndɪŋ/。"
+    },
+    {
+      "id": "fd09",
+      "text": "Nothing in that clever floor layout happens by chance; everything is deliberate.",
+      "zh": "那套巧妙的樓層動線配置裡沒有任何巧合；一切都是刻意安排的。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd09.mp3",
+      "hint": "前半句含「偶然地」片語，後半句句尾形容詞指「刻意為之」。",
+      "phraseNote": "floor layout（樓層動線配置）；by chance（偶然地）",
+      "tip": "deliberate 當形容詞時字尾讀輕音 /ət/，注意別漏聽句首的 Nothing。"
+    },
+    {
+      "id": "fd10",
+      "text": "Soft cotton curtains nicely complement the bright walls of the minimalist kitchen.",
+      "zh": "柔軟的棉質窗簾與極簡廚房裡的明亮牆面相得益彰。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd10.mp3",
+      "hint": "注意表示「互補、相襯」的動詞拼法，以及句尾「極簡主義的」。",
+      "phraseNote": "complement（互補、相得益彰）；minimalist kitchen（極簡廚房）",
+      "tip": "complement 拼 e 表示互補，切勿拼成 compliment（稱讚）。"
+    },
+    {
+      "id": "fd11",
+      "text": "Painted arrows on the floor help visitors navigate the giant warehouse easily.",
+      "zh": "地板上漆著的箭頭能幫助訪客輕鬆在龐大倉庫中找到方向。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd11.mp3",
+      "hint": "句首用過去分詞修飾箭頭，留意「導航、穿梭」動詞。",
+      "phraseNote": "navigate the warehouse（在倉庫中找方向）",
+      "tip": "painted 的 -ed 發 /ɪd/ 音節，warehouse 重音在第一音節。"
+    },
+    {
+      "id": "fd12",
+      "text": "Bins of cheap mugs near checkout easily tempt tired shoppers into impulse purchases.",
+      "zh": "結帳處附近一籃籃平價馬克杯，很容易誘惑疲憊顧客衝動消費。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd12.mp3",
+      "hint": "注意動詞「誘惑」的用法，以及句尾常見消費名詞片語。",
+      "phraseNote": "tempt sb. into（誘惑某人做……）；impulse purchases（衝動消費）",
+      "tip": "tempt 字尾的 pt 音很輕，purchases 複數尾音發 /ɪz/。"
+    },
+    {
+      "id": "fd13",
+      "text": "Even families who need nothing love to browse around on rainy weekends.",
+      "zh": "就連什麼都不缺的家庭，也喜歡在下雨的週末來四處逛逛。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd13.mp3",
+      "hint": "句中含關係子句，以及表示「隨意四處瀏覽」的片語動詞。",
+      "phraseNote": "browse around（隨意逛逛）",
+      "tip": "browse around 連讀流暢，rainy weekends 記得加上複數 -s。"
+    },
+    {
+      "id": "fd14",
+      "text": "Balancing stylish looks with functional storage remains the brand's core principle.",
+      "zh": "在時尚外觀與實用收納之間取得平衡，仍是這個品牌的核心原則。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd14.mp3",
+      "hint": "句首為動名詞片語當主詞配單數動詞，句尾是「核心原則」。",
+      "phraseNote": "functional storage（實用收納）；core principle（核心原則）",
+      "tip": "principle 拼 -ple 表「原則」，不要誤拼成 principal（校長）。"
+    },
+    {
+      "id": "fd15",
+      "text": "Honest customer feedback helped engineers fix loose handles on that popular desk.",
+      "zh": "誠實的顧客回饋幫助工程師修正了那張熱銷書桌鬆動的把手。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd15.mp3",
+      "hint": "注意不可數名詞「回饋」，以及形容詞「鬆動的」拼寫。",
+      "phraseNote": "customer feedback（顧客回饋）；loose handles（鬆動的把手）",
+      "tip": "feedback 不可數不加 s，loose 尾音為無聲 /s/，與 lose 不同。"
+    },
+    {
+      "id": "fd16",
+      "text": "Early sellers often ran into costly hurdles while shipping fragile glass mirrors.",
+      "zh": "早期賣家在運送易碎的玻璃鏡子時，常碰到代價高昂的障礙。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd16.mp3",
+      "hint": "注意「遭遇」的過去式片語，以及「易碎的」形容詞。",
+      "phraseNote": "run into hurdles（遭遇障礙）；fragile glass（易碎玻璃）",
+      "tip": "ran into 連讀極快像 /rænɪntu/，hurdles 結尾有複數 /z/ 音。"
+    },
+    {
+      "id": "fd17",
+      "text": "Clean Nordic design helped the modest retailer stand out from traditional competitors.",
+      "zh": "簡潔的北歐設計幫助這家樸實的零售商從傳統競爭對手中脫穎而出。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd17.mp3",
+      "hint": "注意表示「脫穎而出」的片語動詞，以及「競爭對手」的複數形。",
+      "phraseNote": "stand out from（從……中脫穎而出）",
+      "tip": "stand out 連讀時 d 音與 out 相連，competitors 重音在第二音節 -pet-。"
+    },
+    {
+      "id": "fd18",
+      "text": "Engineers came up with one tiny wrench that fits nearly every bolt.",
+      "zh": "工程師想出一把小小的扳手，幾乎能套進每一顆螺栓。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd18.mp3",
+      "hint": "句首含表示「想出」的過去式三字片語，留意工具名詞拼法。",
+      "phraseNote": "come up with（想出）；tiny wrench（小扳手）",
+      "tip": "wrench 字首的 w 不發音，bolts 這裡前面有 every 所以 bolt 用單數。"
+    },
+    {
+      "id": "fd19",
+      "text": "Investing in cozy cafés halfway through the showroom paid off at checkout.",
+      "zh": "在展示間中段投資打造溫馨餐廳，最後在結帳時獲得了回報。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L10/fd19.mp3",
+      "hint": "句首動名詞片語較長，主要動詞是表示「獲得回報」的過去式片語。",
+      "phraseNote": "halfway through（在……中途）；pay off（獲得回報）",
+      "tip": "paid off 連讀自然，cafés 的複數 s 不可漏掉。"
+    },
+    {
+      "id": "fd20",
+      "text": "Warm lamps and knit pillows give any tiny apartment instant coziness.",
+      "zh": "暖色燈具與針織抱枕能為任何狹小公寓帶來瞬間的溫馨感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L10/fd20.mp3",
+      "hint": "注意動詞 give 的雙受詞用法，以及句尾「溫馨」的名詞拼法。",
+      "phraseNote": "instant coziness（瞬間的溫馨感）",
+      "tip": "knit 字首的 k 不發音，coziness 由 cozy 去 y 改 i 加 ness 構成。"
+    }
+  ]
+}

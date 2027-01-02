@@ -1,0 +1,3097 @@
+{
+  "id": "G2-L11",
+  "num": 11,
+  "label": "第 11 回：筆墨裡的氣韻：東方書法在數位時代的動態新生",
+  "enTitle": "Calligraphy in Motion: Traditional Ink Art in a Digital Age",
+  "relatedReading": "對應高二閱讀第 11 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "traditional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "傳統的；慣例的",
+      "colloc": "traditional ink art（傳統水墨藝術）",
+      "ex": "Traditional ink art still inspires young designers across East Asia today.",
+      "exZh": "傳統水墨藝術至今仍持續啟發東亞各地的年輕設計師。",
+      "audioW": "sail-listening/audio/G2-L11/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "calligraphy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "書法；書法藝術",
+      "colloc": "Chinese calligraphy（中華書法）",
+      "ex": "She spent every Saturday morning practicing calligraphy with a bamboo brush.",
+      "exZh": "她每週六早上都用竹管毛筆練習書法。",
+      "audioW": "sail-listening/audio/G2-L11/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "calligrapher",
+      "type": "word",
+      "pos": "n.",
+      "zh": "書法家",
+      "colloc": "a master calligrapher（書法大師）",
+      "ex": "The master calligrapher paused briefly before guiding his brush across paper.",
+      "exZh": "這位書法大師在下筆掃過紙面前短暫停頓了一下。",
+      "audioW": "sail-listening/audio/G2-L11/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "skilled",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "熟練的；技藝精湛的",
+      "colloc": "a skilled artist（技藝精湛的藝術家）",
+      "ex": "Only a skilled performer can balance rapid spins with calm breathing.",
+      "exZh": "唯有技藝精湛的舞者能在快速旋轉與平穩呼吸之間取得平衡。",
+      "audioW": "sail-listening/audio/G2-L11/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "fascinating",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "極迷人的；引人入勝的",
+      "colloc": "a fascinating exhibition（引人入勝的展覽）",
+      "ex": "The digital museum offered a fascinating look at ancient writing tools.",
+      "exZh": "這座數位博物館以引人入勝的視角呈現古代書寫工具。",
+      "audioW": "sail-listening/audio/G2-L11/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "motion",
+      "type": "word",
+      "pos": "n.",
+      "zh": "動作；流動；動態",
+      "colloc": "fluid motion（流暢的動態）",
+      "ex": "High-speed cameras captured the fluid motion of ink spreading across silk.",
+      "exZh": "高速攝影機捕捉了墨汁在絲綢上暈開的流暢動態。",
+      "audioW": "sail-listening/audio/G2-L11/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "stroke",
+      "type": "word",
+      "pos": "n.",
+      "zh": "筆畫；一筆",
+      "colloc": "a bold stroke（豪邁的一筆）",
+      "ex": "Every single stroke reflects the writer's breathing, posture, and inner focus.",
+      "exZh": "每一個筆畫都反映出書寫者的呼吸、姿態與內在專注。",
+      "audioW": "sail-listening/audio/G2-L11/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "brushstroke",
+      "type": "word",
+      "pos": "n.",
+      "zh": "筆觸；毛筆筆法",
+      "colloc": "a delicate brushstroke（細膩的筆觸）",
+      "ex": "You can tell the artist's mood from the energy of each brushstroke.",
+      "exZh": "從每一道筆觸的力道中，你就能看出藝術家當時的心境。",
+      "audioW": "sail-listening/audio/G2-L11/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "plain",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "樸素的；單純的；平淡的",
+      "colloc": "plain printed text（平淡的印刷字體）",
+      "ex": "Unlike plain printed letters, handwritten characters carry unmistakable personal warmth.",
+      "exZh": "與平淡的印刷字體不同，手寫文字帶著無可取代的個人溫度。",
+      "audioW": "sail-listening/audio/G2-L11/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "shift",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "轉變；移動；變化",
+      "colloc": "a subtle shift（微妙的轉變）",
+      "ex": "A slight shift in wrist angle changes the thickness of the line.",
+      "exZh": "手腕角度的細微轉變就會改變線條的粗細。",
+      "audioW": "sail-listening/audio/G2-L11/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "zh": "壓力；按壓的力道",
+      "colloc": "brush pressure（下筆力道）",
+      "ex": "Calligraphy students learn to control brush pressure rather than rushing ahead.",
+      "exZh": "書法學生要學會控制下筆力道，而不是急著往前寫。",
+      "audioW": "sail-listening/audio/G2-L11/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "subtle",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "微妙的；細緻的",
+      "colloc": "subtle details（細緻的細節）",
+      "ex": "Dim stage lighting highlighted the subtle shades of gray in the ink.",
+      "exZh": "柔和的舞台燈光凸顯了墨色中微妙的灰階層次。",
+      "audioW": "sail-listening/audio/G2-L11/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "rhythm",
+      "type": "word",
+      "pos": "n.",
+      "zh": "節奏；韻律",
+      "colloc": "natural rhythm（自然的節奏）",
+      "ex": "Even without background music, the dancers moved with a steady rhythm.",
+      "exZh": "即使沒有背景音樂，舞者們依然以沉穩的節奏移動。",
+      "audioW": "sail-listening/audio/G2-L11/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "fascinate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "使著迷；深深吸引",
+      "colloc": "fascinate the audience（深深吸引觀眾）",
+      "ex": "Animated ink projections immediately fascinate teenagers who rarely visit galleries.",
+      "exZh": "動態水墨投影立刻吸引了平常鮮少逛美術館的青少年。",
+      "audioW": "sail-listening/audio/G2-L11/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "exceptional",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "卓越的；非凡的",
+      "colloc": "exceptional talent（卓越的才華）",
+      "ex": "Critics praised the director for her exceptional vision and bold staging.",
+      "exZh": "評論家盛讚這位導演非凡的藝術視野與大膽的舞台編排。",
+      "audioW": "sail-listening/audio/G2-L11/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "cursive",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "草書的；連筆字體",
+      "colloc": "cursive script（草書字體）",
+      "ex": "Wild cursive script flows like wind sweeping through tall mountain grass.",
+      "exZh": "狂放的草書字體宛如狂風吹過高山草叢般奔流不息。",
+      "audioW": "sail-listening/audio/G2-L11/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "trilogy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "三部曲",
+      "colloc": "a dance trilogy（舞蹈三部曲）",
+      "ex": "The choreographer spent five years creating her famous ink-inspired dance trilogy.",
+      "exZh": "這位編舞家花了五年時間創作她著名的水墨靈感舞蹈三部曲。",
+      "audioW": "sail-listening/audio/G2-L11/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "demonstrate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "示範；展現；展示",
+      "colloc": "demonstrate a technique（示範技巧）",
+      "ex": "Our art teacher will demonstrate how to grind solid ink sticks properly.",
+      "exZh": "我們的美術老師將示範如何正確研磨固體墨條。",
+      "audioW": "sail-listening/audio/G2-L11/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "backdrop",
+      "type": "word",
+      "pos": "n.",
+      "zh": "背景布幕；舞台背景",
+      "colloc": "a digital backdrop（數位舞台背景）",
+      "ex": "Giant projected brushstrokes flowed across the dark backdrop behind the dancers.",
+      "exZh": "巨大的投影筆觸在舞者身後的深色舞台背景上流動。",
+      "audioW": "sail-listening/audio/G2-L11/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "whirl",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "旋轉；盤旋",
+      "colloc": "whirl across the stage（在舞台上旋轉）",
+      "ex": "Black silk ribbons seemed to whirl across the stage like living ink.",
+      "exZh": "黑色絲帶彷彿活過來的墨跡般在舞台上盤旋飛舞。",
+      "audioW": "sail-listening/audio/G2-L11/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "curl",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "捲曲；盤繞",
+      "colloc": "curl into the air（捲曲升向空中）",
+      "ex": "Smoke and projected ink lines began to curl gently toward the ceiling.",
+      "exZh": "煙霧與投影墨線開始朝天花板輕柔地捲曲盤繞。",
+      "audioW": "sail-listening/audio/G2-L11/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "twirl",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "輕快旋轉；轉動",
+      "colloc": "twirl gracefully（優雅地旋轉）",
+      "ex": "The lead dancer began to twirl slowly as the flute melody rose.",
+      "exZh": "隨著笛聲旋律揚起，領舞者開始緩緩地輕快旋轉。",
+      "audioW": "sail-listening/audio/G2-L11/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "elegant",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "優雅的；精緻的",
+      "colloc": "an elegant design（優雅的設計）",
+      "ex": "The exhibition poster combined ancient seal stamps with an elegant modern layout.",
+      "exZh": "展覽海報將古老篆刻印章與優雅的現代排版融為一體。",
+      "audioW": "sail-listening/audio/G2-L11/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "visual",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "視覺的；視覺化的",
+      "colloc": "visual storytelling（視覺敘事）",
+      "ex": "Interactive screens turn silent ink paintings into rich visual experiences.",
+      "exZh": "互動螢幕將無聲的水墨畫轉化為豐富的視覺體驗。",
+      "audioW": "sail-listening/audio/G2-L11/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "melody",
+      "type": "word",
+      "pos": "n.",
+      "zh": "旋律；曲調",
+      "colloc": "a gentle melody（輕柔的旋律）",
+      "ex": "A gentle guzheng melody guided the audience into a peaceful state of mind.",
+      "exZh": "輕柔的古箏旋律引領觀眾進入寧靜的心境。",
+      "audioW": "sail-listening/audio/G2-L11/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "harmonious",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "和諧的；協調融洽的",
+      "colloc": "a harmonious blend（和諧的融合）",
+      "ex": "The stage design achieved a harmonious balance between darkness and bright light.",
+      "exZh": "這個舞台設計在深沉暗影與明亮光線間達到和諧的平衡。",
+      "audioW": "sail-listening/audio/G2-L11/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "blend",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "融合；調和",
+      "colloc": "blend tradition with technology（融合傳統與科技）",
+      "ex": "Young creators love to blend classic brushwork with real-time motion sensors.",
+      "exZh": "年輕創作者熱衷於把古典筆法與即時動態感測器相融合。",
+      "audioW": "sail-listening/audio/G2-L11/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "grace",
+      "type": "word",
+      "pos": "n.",
+      "zh": "優雅；風度；韻味",
+      "colloc": "move with grace（舉止優雅）",
+      "ex": "Every dancer moved with quiet grace, echoing the curves of brush lines.",
+      "exZh": "每位舞者都以沉靜的優雅移動，呼應毛筆線條的弧度。",
+      "audioW": "sail-listening/audio/G2-L11/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "atmosphere",
+      "type": "word",
+      "pos": "n.",
+      "zh": "氣氛；氛圍",
+      "colloc": "a serene atmosphere（寧靜的氛圍）",
+      "ex": "Soft lighting and faint ink scent created a serene gallery atmosphere.",
+      "exZh": "柔和的燈光與淡淡的墨香營造出寧靜的藝廊氛圍。",
+      "audioW": "sail-listening/audio/G2-L11/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "impression",
+      "type": "word",
+      "pos": "n.",
+      "zh": "印象；感受",
+      "colloc": "a lasting impression（深刻的印象）",
+      "ex": "The opening solo left a lasting impression on everyone in the theater.",
+      "exZh": "開場獨舞在劇院裡每個人心中都留下了深刻印象。",
+      "audioW": "sail-listening/audio/G2-L11/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "privilege",
+      "type": "word",
+      "pos": "n.",
+      "zh": "榮幸；特權",
+      "colloc": "a rare privilege（難得的榮幸）",
+      "ex": "Watching the master work up close felt like a rare privilege.",
+      "exZh": "能近距離觀摩大師揮毫，讓人覺得是難得的榮幸。",
+      "audioW": "sail-listening/audio/G2-L11/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "core",
+      "type": "word",
+      "pos": "n./adj.",
+      "zh": "核心；核心的",
+      "colloc": "core values（核心價值）",
+      "ex": "Despite digital tools, patience remains the core spirit of traditional calligraphy.",
+      "exZh": "儘管有了數位工具，耐心依然是傳統書法的核心精神。",
+      "audioW": "sail-listening/audio/G2-L11/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "thoughtful",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "深思熟慮的；用心的",
+      "colloc": "a thoughtful composition（深思熟慮的構圖）",
+      "ex": "Blank spaces on the paper reveal the artist's thoughtful sense of balance.",
+      "exZh": "紙上的留白展現出藝術家深思熟慮的平衡感。",
+      "audioW": "sail-listening/audio/G2-L11/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "intention",
+      "type": "word",
+      "pos": "n.",
+      "zh": "意圖；初衷；用意",
+      "colloc": "artistic intention（藝術用意）",
+      "ex": "When you slow down, you begin to sense the writer's quiet intention.",
+      "exZh": "當你放慢腳步，就能開始體會書寫者沉靜的創作意圖。",
+      "audioW": "sail-listening/audio/G2-L11/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "brilliance",
+      "type": "word",
+      "pos": "n.",
+      "zh": "光彩；卓越才華",
+      "colloc": "creative brilliance（非凡的創意光彩）",
+      "ex": "The final scene showcased the creative brilliance of the entire production team.",
+      "exZh": "最後一幕展現了整個製作團隊非凡的創意光彩。",
+      "audioW": "sail-listening/audio/G2-L11/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "set apart",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "使……與眾不同；使脫穎而出",
+      "colloc": "set an artist apart（讓藝術家脫穎而出）",
+      "ex": "Expressive brushwork and fearless pacing set this young calligrapher apart from others.",
+      "exZh": "富表現力的筆法與果敢的節奏，讓這位年輕書法家從眾人中脫穎而出。",
+      "audioW": "sail-listening/audio/G2-L11/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "go the extra mile",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "加倍努力；額外用心付出",
+      "colloc": "go the extra mile for perfection（為追求完美加倍用心）",
+      "ex": "The lighting crew went the extra mile to match every projection with live movement.",
+      "exZh": "燈光團隊額外用心付出，讓每一道投影都與現場動作精準契合。",
+      "audioW": "sail-listening/audio/G2-L11/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "at times",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "有時候；偶爾",
+      "colloc": "appear effortless at times（有時顯得毫不費力）",
+      "ex": "The ink projections moved calmly at times, then burst forward like a storm.",
+      "exZh": "水墨投影有時平靜流轉，隨後又如暴風般奔湧向前。",
+      "audioW": "sail-listening/audio/G2-L11/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "freeze in time",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "定格在時間裡；凝結瞬間",
+      "colloc": "freeze a gesture in time（將姿態定格在時間裡）",
+      "ex": "Traditional scrolls seem to freeze a single breath and gesture in time.",
+      "exZh": "傳統卷軸彷彿將一道呼吸與一個姿態凝結在時間裡。",
+      "audioW": "sail-listening/audio/G2-L11/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "bring to life",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "使……栩栩如生；賦予生命力",
+      "colloc": "bring ancient ink to life（讓古老墨跡栩栩如生）",
+      "ex": "Three-dimensional animation can bring centuries-old ink paintings to life on giant walls.",
+      "exZh": "立體動畫能讓數百年前的水墨畫在巨型牆面上栩栩如生。",
+      "audioW": "sail-listening/audio/G2-L11/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "in motion",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "處於動態中；運轉中",
+      "colloc": "calligraphy in motion（動態中的書法）",
+      "ex": "Seeing calligraphy in motion helped students understand how energy travels through strokes.",
+      "exZh": "看見動態中的書法幫助學生理解氣韻如何在筆畫間流動。",
+      "audioW": "sail-listening/audio/G2-L11/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "leave a lasting impression",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "留下深刻印象",
+      "colloc": "leave a lasting impression on audiences（在觀眾心中留下深刻印象）",
+      "ex": "The silent finale left a lasting impression on everyone watching from the balcony.",
+      "exZh": "無聲的終幕在二樓看台上的每位觀眾心中留下深刻印象。",
+      "audioW": "sail-listening/audio/G2-L11/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "in harmony with",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……和諧共存；與……相協調",
+      "colloc": "move in harmony with music（與音樂和諧共振）",
+      "ex": "Each performer learned to breathe in harmony with the projection's shifting pace.",
+      "exZh": "每位舞者都學會讓呼吸與投影變化的步調和諧共振。",
+      "audioW": "sail-listening/audio/G2-L11/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "blend into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "融入；交融成一體",
+      "colloc": "blend into the backdrop（融入背景布幕）",
+      "ex": "Dressed in ink-black robes, the dancers seemed to blend into the glowing backdrop.",
+      "exZh": "身穿墨黑長袍的舞者彷彿融入了發光的舞台背景之中。",
+      "audioW": "sail-listening/audio/G2-L11/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "draw inspiration from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從……汲取靈感",
+      "colloc": "draw inspiration from nature（從自然汲取靈感）",
+      "ex": "Ancient calligraphers often drew inspiration from drifting clouds and flowing mountain streams.",
+      "exZh": "古代書法家常從飄浮的雲朵與奔流的山泉中汲取靈感。",
+      "audioW": "sail-listening/audio/G2-L11/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "take center stage",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "成為焦點；站上舞台中心",
+      "colloc": "take center stage at the festival（在藝術節成為焦點）",
+      "ex": "Digital ink installations took center stage at this year's Taipei arts festival.",
+      "exZh": "數位水墨裝置藝術在今年的台北藝術節中成為全場焦點。",
+      "audioW": "sail-listening/audio/G2-L11/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "stand out from",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "從……中脫穎而出",
+      "colloc": "stand out from plain text（從平淡文字中脫穎而出）",
+      "ex": "Rich ink textures make hand-brushed titles stand out from ordinary computer fonts.",
+      "exZh": "豐富的墨色肌理讓手寫毛筆標題從普通電腦字型中脫穎而出。",
+      "audioW": "sail-listening/audio/G2-L11/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "beyond the surface",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "超越表象；深入本質",
+      "colloc": "look beyond the surface（超越表面看本質）",
+      "ex": "Appreciating cursive script requires looking beyond the surface to sense its spirit.",
+      "exZh": "欣賞草書需要超越表面字形，去感受其中的精神氣韻。",
+      "audioW": "sail-listening/audio/G2-L11/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "in sharp contrast to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "與……形成強烈對比",
+      "colloc": "in sharp contrast to digital speed（與數位速度形成強烈對比）",
+      "ex": "Grinding ink slowly stands in sharp contrast to our rushed digital routines.",
+      "exZh": "緩緩磨墨的過程與我們匆忙的數位日常形成強烈對比。",
+      "audioW": "sail-listening/audio/G2-L11/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "breathe new life into",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "為……注入新生命",
+      "colloc": "breathe new life into tradition（為傳統注入新生命）",
+      "ex": "Interactive projection mapping has breathed new life into classical East Asian ink art.",
+      "exZh": "互動光雕投影為古典東亞水墨藝術注入了嶄新生命。",
+      "audioW": "sail-listening/audio/G2-L11/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L11/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Although traditional calligraphy appears motionless on paper, each brushstroke actually preserves live energy and rhythm.",
+      "zh": "雖然傳統書法在紙上看似靜止不動，但每一道筆觸其實保留了活生生的能量與節奏。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c01.mp3",
+      "tokens": [
+        "Although ",
+        {
+          "blank": "traditional"
+        },
+        " calligraphy ",
+        {
+          "blank": "appears"
+        },
+        " motionless on paper, each ",
+        {
+          "blank": "brushstroke"
+        },
+        " actually ",
+        {
+          "blank": "preserves"
+        },
+        " live energy and ",
+        {
+          "blank": "rhythm"
+        },
+        "."
+      ],
+      "choices": [
+        "rhymes",
+        "brushstroke",
+        "preserves",
+        "traditional",
+        "deserves",
+        "appeals",
+        "rhythm",
+        "tradition",
+        "appears"
+      ],
+      "phraseNote": "Although 引導讓步子句，點出「紙上看似靜止」與「筆觸保有動態能量」的反差。",
+      "tip": "留意 appears（看似）與 appeals（吸引）、preserves（保留）與 deserves（值得）的尾音差異。"
+    },
+    {
+      "id": "c02",
+      "text": "A skilled calligrapher controls brush pressure carefully so every subtle shift shapes an elegant character.",
+      "zh": "技藝精湛的書法家會細心控制下筆力道，讓每一次微妙的轉變都勾勒出優雅的字形。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c02.mp3",
+      "tokens": [
+        "A ",
+        {
+          "blank": "skilled"
+        },
+        " calligrapher ",
+        {
+          "blank": "controls"
+        },
+        " brush ",
+        {
+          "blank": "pressure"
+        },
+        " carefully so every ",
+        {
+          "blank": "subtle"
+        },
+        " shift shapes an ",
+        {
+          "blank": "elegant"
+        },
+        " character."
+      ],
+      "choices": [
+        "skilled",
+        "subtle",
+        "elephant",
+        "controls",
+        "skills",
+        "elegant",
+        "sudden",
+        "pressure",
+        "pleasure"
+      ],
+      "phraseNote": "control brush pressure（控制下筆力道）與 subtle shift（微妙轉變）是書法評析高頻搭配。",
+      "tip": "subtle 的 b 不發音（讀 /ˈsʌtəl/），別和 sudden 搞混；也要區分 pressure 與 pleasure。"
+    },
+    {
+      "id": "c03",
+      "text": "When digital projectors animate cursive script, black strokes whirl and curl gracefully across the darkened backdrop.",
+      "zh": "當數位投影機讓草書字體動起來時，黑色筆畫在昏暗的背景布幕上優雅地旋轉與捲曲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c03.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "digital"
+        },
+        " projectors animate ",
+        {
+          "blank": "cursive"
+        },
+        " script, black strokes ",
+        {
+          "blank": "whirl"
+        },
+        " and curl ",
+        {
+          "blank": "gracefully"
+        },
+        " across the darkened ",
+        {
+          "blank": "backdrop"
+        },
+        "."
+      ],
+      "choices": [
+        "whirl",
+        "curious",
+        "digital",
+        "backdrop",
+        "world",
+        "gratefully",
+        "cursive",
+        "background",
+        "gracefully"
+      ],
+      "phraseNote": "cursive script（草書字體）搭配動詞 whirl（旋轉）與 curl（捲曲），生動呈現動態視覺。",
+      "tip": "whirl 和 world 音近，gracefully（優雅地）和 gratefully（感激地）僅差一音，務必靠語境辨別。"
+    },
+    {
+      "id": "c04",
+      "text": "The choreographer designed a famous trilogy that blends classical ink aesthetics with fearless contemporary motion.",
+      "zh": "這位編舞家創作了一部著名的三部曲，將古典水墨美學與大膽的當代動態融為一體。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c04.mp3",
+      "tokens": [
+        "The choreographer ",
+        {
+          "blank": "designed"
+        },
+        " a famous ",
+        {
+          "blank": "trilogy"
+        },
+        " that ",
+        {
+          "blank": "blends"
+        },
+        " ",
+        {
+          "blank": "classical"
+        },
+        " ink aesthetics with fearless contemporary ",
+        {
+          "blank": "motion"
+        },
+        "."
+      ],
+      "choices": [
+        "emotion",
+        "classical",
+        "resigned",
+        "motion",
+        "tragedy",
+        "blends",
+        "bends",
+        "trilogy",
+        "designed"
+      ],
+      "phraseNote": "blend A with B（將 A 與 B 融合）是藝術跨界報導的核心動詞片語。",
+      "tip": "留意 blends 有 l 音（別聽成 bends），motion（動態）和 emotion（情緒）開頭母音不同。"
+    },
+    {
+      "id": "c05",
+      "text": "Unlike plain printed fonts, expressive brushwork reveals the writer's breathing speed and quiet inner intention.",
+      "zh": "與平淡的印刷字體不同，富表現力的筆法能展現書寫者的呼吸速度與沉靜的內在意圖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c05.mp3",
+      "tokens": [
+        {
+          "blank": "Unlike"
+        },
+        " ",
+        {
+          "blank": "plain"
+        },
+        " printed fonts, ",
+        {
+          "blank": "expressive"
+        },
+        " brushwork ",
+        {
+          "blank": "reveals"
+        },
+        " the writer's breathing speed and quiet inner ",
+        {
+          "blank": "intention"
+        },
+        "."
+      ],
+      "choices": [
+        "reveals",
+        "expensive",
+        "expressive",
+        "invention",
+        "Unlike",
+        "plane",
+        "intention",
+        "reviews",
+        "plain"
+      ],
+      "phraseNote": "Unlike plain printed fonts 用對比句開頭，凸顯手寫筆法的個人化特質。",
+      "tip": "plain 與 plane 同音，expressive（具表現力的）別誤聽成 expensive（昂貴的），intention 與 invention 也常考混淆。"
+    },
+    {
+      "id": "c06",
+      "text": "During the opening scene, performers twirl slowly in harmony with a gentle flute melody.",
+      "zh": "在開場畫面中，舞者隨著輕柔的長笛旋律和諧地緩緩旋轉。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c06.mp3",
+      "tokens": [
+        "During the ",
+        {
+          "blank": "opening"
+        },
+        " scene, ",
+        {
+          "blank": "performers"
+        },
+        " ",
+        {
+          "blank": "twirl"
+        },
+        " slowly in ",
+        {
+          "blank": "harmony"
+        },
+        " with a gentle flute ",
+        {
+          "blank": "melody"
+        },
+        "."
+      ],
+      "choices": [
+        "harmony",
+        "twilight",
+        "performers",
+        "reformers",
+        "memory",
+        "twirl",
+        "melody",
+        "harmful",
+        "opening"
+      ],
+      "phraseNote": "in harmony with（與……和諧一致）常接音樂、自然或環境。",
+      "tip": "melody（旋律）和 memory（記憶）音節相近；twirl 的母音是 /ɜːr/，搭配動作副詞 slowly。"
+    },
+    {
+      "id": "c07",
+      "text": "Watching a master demonstrate ink grinding up close felt like an unforgettable privilege for our students.",
+      "zh": "近距離觀看大師示範磨墨，對我們的學生來說是一次難忘的榮幸。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c07.mp3",
+      "tokens": [
+        "Watching a ",
+        {
+          "blank": "master"
+        },
+        " ",
+        {
+          "blank": "demonstrate"
+        },
+        " ink ",
+        {
+          "blank": "grinding"
+        },
+        " up close felt like an ",
+        {
+          "blank": "unforgettable"
+        },
+        " ",
+        {
+          "blank": "privilege"
+        },
+        " for our students."
+      ],
+      "choices": [
+        "grinding",
+        "private",
+        "gliding",
+        "privilege",
+        "dominate",
+        "unforgivable",
+        "master",
+        "unforgettable",
+        "demonstrate"
+      ],
+      "phraseNote": "feel like a privilege（覺得是一種榮幸）常用於正式場合或藝文參訪心得。",
+      "tip": "demonstrate（示範）別和 dominate（支配）混淆；privilege 字尾發 /-lɪdʒ/，不是 private。"
+    },
+    {
+      "id": "c08",
+      "text": "Modern visual technology can breathe new life into ancient ink scrolls without losing their core spirit.",
+      "zh": "現代視覺科技能為古老的水墨卷軸注入新生命，同時不失其核心精神。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c08.mp3",
+      "tokens": [
+        "Modern ",
+        {
+          "blank": "visual"
+        },
+        " technology can ",
+        {
+          "blank": "breathe"
+        },
+        " new life into ",
+        {
+          "blank": "ancient"
+        },
+        " ink scrolls without ",
+        {
+          "blank": "losing"
+        },
+        " their ",
+        {
+          "blank": "core"
+        },
+        " spirit."
+      ],
+      "choices": [
+        "losing",
+        "breath",
+        "core",
+        "score",
+        "visual",
+        "choosing",
+        "ancient",
+        "breathe",
+        "virtual"
+      ],
+      "phraseNote": "breathe new life into（為……注入新生命）是文化創新主題極常出現的片語。",
+      "tip": "動詞 breathe 發長音 /iːð/，名詞 breath 發短音 /eθ/；visual（視覺的）別和 virtual（虛擬的）搞混。"
+    },
+    {
+      "id": "c09",
+      "text": "Soft lighting and faint ink fragrance worked together to create a calm, harmonious gallery atmosphere.",
+      "zh": "柔和的燈光與淡淡的墨香共同營造出沉靜而和諧的藝廊氛圍。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c09.mp3",
+      "tokens": [
+        "Soft ",
+        {
+          "blank": "lighting"
+        },
+        " and faint ink ",
+        {
+          "blank": "fragrance"
+        },
+        " worked together to ",
+        {
+          "blank": "create"
+        },
+        " a calm, ",
+        {
+          "blank": "harmonious"
+        },
+        " gallery ",
+        {
+          "blank": "atmosphere"
+        },
+        "."
+      ],
+      "choices": [
+        "create",
+        "atmosphere",
+        "creative",
+        "lightning",
+        "lighting",
+        "harmonious",
+        "fragments",
+        "fragrance",
+        "hemisphere"
+      ],
+      "phraseNote": "create a harmonious atmosphere（營造和諧氛圍）是描述展覽空間的自然搭配。",
+      "tip": "lighting（燈光）沒有中間的 n，別和 lightning（閃電）混淆；atmosphere 重音在第一音節。"
+    },
+    {
+      "id": "c10",
+      "text": "Critics praised the director's exceptional courage to combine silent pauses with dramatic splashes of projected ink.",
+      "zh": "評論家讚揚導演非凡的勇氣，將無聲的停頓與戲劇性的投影墨花結合在一起。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c10.mp3",
+      "tokens": [
+        "Critics ",
+        {
+          "blank": "praised"
+        },
+        " the director's ",
+        {
+          "blank": "exceptional"
+        },
+        " courage to ",
+        {
+          "blank": "combine"
+        },
+        " ",
+        {
+          "blank": "silent"
+        },
+        " pauses with ",
+        {
+          "blank": "dramatic"
+        },
+        " splashes of projected ink."
+      ],
+      "choices": [
+        "exceptional",
+        "science",
+        "compare",
+        "dramatic",
+        "praised",
+        "silent",
+        "combine",
+        "acceptable",
+        "prayed"
+      ],
+      "phraseNote": "combine A with B（把 A 與 B 結合），搭配 exceptional（非凡的）強調高度肯定。",
+      "tip": "praised 結尾有 /zd/（別誤聽成 prayed）；exceptional 重音在第二音節，別與 acceptable 混淆。"
+    },
+    {
+      "id": "c11",
+      "text": "What truly sets this exhibition apart is how visitors can trace floating strokes using motion sensors.",
+      "zh": "真正讓這場展覽與眾不同的是，參觀者能透過動態感測器描繪懸浮的筆畫。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c11.mp3",
+      "tokens": [
+        "What ",
+        {
+          "blank": "truly"
+        },
+        " sets this ",
+        {
+          "blank": "exhibition"
+        },
+        " ",
+        {
+          "blank": "apart"
+        },
+        " is how visitors can trace ",
+        {
+          "blank": "floating"
+        },
+        " strokes using motion ",
+        {
+          "blank": "sensors"
+        },
+        "."
+      ],
+      "choices": [
+        "censors",
+        "sensors",
+        "truly",
+        "floating",
+        "expedition",
+        "folding",
+        "exhibition",
+        "apart",
+        "depart"
+      ],
+      "phraseNote": "What sets ... apart is ...（讓……脫穎而出的是……）是強調獨特賣點的經典句型。",
+      "tip": "sensors（感測器）和 censors（審查員）同音；exhibition（展覽）與 expedition（探險）要注意區分。"
+    },
+    {
+      "id": "c12",
+      "text": "Because the production team went the extra mile, every projected curve matched the soloist's graceful posture.",
+      "zh": "因為製作團隊加倍用心付出，每一道投影曲線都與獨舞者優雅的姿態完美契合。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c12.mp3",
+      "tokens": [
+        "Because the ",
+        {
+          "blank": "production"
+        },
+        " team went the ",
+        {
+          "blank": "extra"
+        },
+        " mile, every ",
+        {
+          "blank": "projected"
+        },
+        " curve ",
+        {
+          "blank": "matched"
+        },
+        " the soloist's ",
+        {
+          "blank": "graceful"
+        },
+        " posture."
+      ],
+      "choices": [
+        "projected",
+        "protected",
+        "exact",
+        "grateful",
+        "graceful",
+        "production",
+        "protection",
+        "extra",
+        "matched"
+      ],
+      "phraseNote": "go the extra mile（加倍用心努力）常以過去式 went the extra mile 出現在敘事句中。",
+      "tip": "production（製作）與 protection（保護）、projected（投影的）與 protected（受保護的）皆為高頻音近陷阱！"
+    },
+    {
+      "id": "c13",
+      "text": "At times, the sweeping black lines seemed to freeze in time before exploding across the wide screen.",
+      "zh": "有時候，氣勢磅礴的黑色線條彷彿定格在時間裡，接著才在寬闊的螢幕上迸發開來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c13.mp3",
+      "tokens": [
+        "At times, the ",
+        {
+          "blank": "sweeping"
+        },
+        " black lines ",
+        {
+          "blank": "seemed"
+        },
+        " to ",
+        {
+          "blank": "freeze"
+        },
+        " in time before ",
+        {
+          "blank": "exploding"
+        },
+        " across the wide ",
+        {
+          "blank": "screen"
+        },
+        "."
+      ],
+      "choices": [
+        "seemed",
+        "screen",
+        "sleeping",
+        "fleece",
+        "exploding",
+        "exploring",
+        "freeze",
+        "scream",
+        "sweeping"
+      ],
+      "phraseNote": "at times（有時）搭配 freeze in time（定格在時間裡），描寫舞台節奏的張力。",
+      "tip": "exploding（爆發）和 exploring（探索）只差一個子音；screen（螢幕）結尾鼻音是 n，不是 scream。"
+    },
+    {
+      "id": "c14",
+      "text": "True appreciation requires looking beyond the surface to sense the thoughtful balance behind each character.",
+      "zh": "真正的鑑賞需要超越表面，去體會每個文字背後深思熟慮的平衡感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c14.mp3",
+      "tokens": [
+        "True ",
+        {
+          "blank": "appreciation"
+        },
+        " ",
+        {
+          "blank": "requires"
+        },
+        " looking beyond the ",
+        {
+          "blank": "surface"
+        },
+        " to sense the ",
+        {
+          "blank": "thoughtful"
+        },
+        " ",
+        {
+          "blank": "balance"
+        },
+        " behind each character."
+      ],
+      "choices": [
+        "application",
+        "appreciation",
+        "requires",
+        "service",
+        "acquires",
+        "doubtful",
+        "balance",
+        "thoughtful",
+        "surface"
+      ],
+      "phraseNote": "look beyond the surface（超越表象深入本質）是藝文評論常見的表達。",
+      "tip": "appreciation（鑑賞）與 application（申請）、surface（表面）與 service（服務）發音相近，務必細聽。"
+    },
+    {
+      "id": "c15",
+      "text": "The sudden stillness stood in sharp contrast to the rapid drumbeats that echoed throughout the hall.",
+      "zh": "突如其來的寂靜與迴盪在整個大廳裡的急促鼓聲形成強烈對比。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c15.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "stillness"
+        },
+        " stood in sharp ",
+        {
+          "blank": "contrast"
+        },
+        " to the ",
+        {
+          "blank": "rapid"
+        },
+        " drumbeats that ",
+        {
+          "blank": "echoed"
+        },
+        " throughout the hall."
+      ],
+      "choices": [
+        "rabbit",
+        "contrast",
+        "echoed",
+        "anchored",
+        "sullen",
+        "stillness",
+        "sudden",
+        "contract",
+        "rapid"
+      ],
+      "phraseNote": "stand in sharp contrast to（與……形成強烈對比）用來強調兩個元素的鮮明反差。",
+      "tip": "contrast（對比）結尾是 /st/，別聽成 contract（合約）；rapid（快速的）和 rabbit（兔子）也常被混聽。"
+    },
+    {
+      "id": "c16",
+      "text": "Ancient masters frequently drew inspiration from drifting river mist and the curved branches of pine trees.",
+      "zh": "古代書法大師經常從飄散的江霧與彎曲的松枝中汲取靈感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c16.mp3",
+      "tokens": [
+        "Ancient masters ",
+        {
+          "blank": "frequently"
+        },
+        " drew ",
+        {
+          "blank": "inspiration"
+        },
+        " from ",
+        {
+          "blank": "drifting"
+        },
+        " river mist and the ",
+        {
+          "blank": "curved"
+        },
+        " ",
+        {
+          "blank": "branches"
+        },
+        " of pine trees."
+      ],
+      "choices": [
+        "curved",
+        "benches",
+        "aspiration",
+        "carved",
+        "lifting",
+        "branches",
+        "frequently",
+        "inspiration",
+        "drifting"
+      ],
+      "phraseNote": "draw inspiration from（從……汲取靈感）過去式為 drew inspiration from。",
+      "tip": "inspiration（靈感）別誤聽成 aspiration（抱負）；curved（彎曲的）與 carved（雕刻的）母音有別。"
+    },
+    {
+      "id": "c17",
+      "text": "Dressed in flowing dark robes, the dancers seemed to blend seamlessly into the glowing ink backdrop.",
+      "zh": "身穿飄逸深色長袍的舞者，彷彿無縫融入了發光的水墨背景之中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c17.mp3",
+      "tokens": [
+        "Dressed in ",
+        {
+          "blank": "flowing"
+        },
+        " dark ",
+        {
+          "blank": "robes"
+        },
+        ", the dancers seemed to ",
+        {
+          "blank": "blend"
+        },
+        " ",
+        {
+          "blank": "seamlessly"
+        },
+        " into the ",
+        {
+          "blank": "glowing"
+        },
+        " ink backdrop."
+      ],
+      "choices": [
+        "seamlessly",
+        "flowing",
+        "robes",
+        "blind",
+        "ropes",
+        "growing",
+        "following",
+        "glowing",
+        "blend"
+      ],
+      "phraseNote": "blend seamlessly into（無縫融入……）形容視覺與肢體的高度融合。",
+      "tip": "robes（長袍）尾音為濁音 /bz/，別聽成 ropes（繩索）；glowing（發光的）與 growing（成長的）要辨別 l/r。"
+    },
+    {
+      "id": "c18",
+      "text": "Even young viewers who rarely attend museums were captivated by the creative brilliance of the show.",
+      "zh": "連平常鮮少逛博物館的年輕觀眾，都被這場演出的創意光彩深深迷住。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c18.mp3",
+      "tokens": [
+        "Even young viewers who ",
+        {
+          "blank": "rarely"
+        },
+        " ",
+        {
+          "blank": "attend"
+        },
+        " museums were ",
+        {
+          "blank": "captivated"
+        },
+        " by the ",
+        {
+          "blank": "creative"
+        },
+        " ",
+        {
+          "blank": "brilliance"
+        },
+        " of the show."
+      ],
+      "choices": [
+        "brilliance",
+        "really",
+        "creative",
+        "captured",
+        "attend",
+        "intend",
+        "captivated",
+        "rarely",
+        "brilliant"
+      ],
+      "phraseNote": "be captivated by（被……深深吸引）與 creative brilliance（創意光彩）是高二進階藝文搭配。",
+      "tip": "rarely（很少）和 really（真的）、attend（參加）和 intend（打算）是聽力常考的雙胞胎干擾項。"
+    },
+    {
+      "id": "c19",
+      "text": "Her final speech left a lasting impression because it highlighted how art nourishes people spiritually.",
+      "zh": "她的壓軸演說留下了深刻印象，因為她點出了藝術如何在精神層面滋養人心。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/c19.mp3",
+      "tokens": [
+        "Her final ",
+        {
+          "blank": "speech"
+        },
+        " left a ",
+        {
+          "blank": "lasting"
+        },
+        " ",
+        {
+          "blank": "impression"
+        },
+        " because it ",
+        {
+          "blank": "highlighted"
+        },
+        " how art nourishes people ",
+        {
+          "blank": "spiritually"
+        },
+        "."
+      ],
+      "choices": [
+        "spiritually",
+        "expression",
+        "speech",
+        "lasting",
+        "highlighted",
+        "especially",
+        "speed",
+        "impression",
+        "listing"
+      ],
+      "phraseNote": "leave a lasting impression（留下深刻印象）搭配 spiritually（在精神層面上）。",
+      "tip": "impression（印象）和 expression（表達）僅開頭音節不同；spiritually（精神上）別聽成 especially（特別地）。"
+    },
+    {
+      "id": "c20",
+      "text": "When calligraphy takes center stage in digital theaters, audiences discover that ancient grace still feels alive.",
+      "zh": "當書法在數位劇場站上舞台中心時，觀眾發現古老的優雅韻味依然鮮活如昔。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/c20.mp3",
+      "tokens": [
+        "When calligraphy takes ",
+        {
+          "blank": "center"
+        },
+        " stage in digital ",
+        {
+          "blank": "theaters"
+        },
+        ", ",
+        {
+          "blank": "audiences"
+        },
+        " discover that ",
+        {
+          "blank": "ancient"
+        },
+        " ",
+        {
+          "blank": "grace"
+        },
+        " still feels alive."
+      ],
+      "choices": [
+        "central",
+        "features",
+        "grace",
+        "ancient",
+        "theaters",
+        "patience",
+        "center",
+        "audiences",
+        "grade"
+      ],
+      "phraseNote": "take center stage（成為焦點；站上舞台中心）用來形容傳統藝術重回大眾視野。",
+      "tip": "grace（優雅）結尾是 /s/，別和 grade（成績）混淆；center（名詞）與 central（形容詞）詞性不同。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "freeze in time / in motion",
+      "sentence": "Many viewers assume ink calligraphy is frozen in time, yet when you follow each stroke closely, you can practically feel the artist's hand still moving across the paper.",
+      "sentenceZh": "許多觀眾以為水墨書法是凝結靜止的，但只要仔細追隨每一道筆畫，你幾乎能感受到藝術家的手仍在紙上流動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m01.mp3",
+      "prompt": "說話者想藉這句話扭轉觀眾的什麼刻板印象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為水墨書法必須搭配動畫放映才能展現筆畫順序"
+        },
+        {
+          "key": "B",
+          "text": "認為現代觀眾已不再具備欣賞靜態書法作品的耐心"
+        },
+        {
+          "key": "C",
+          "text": "認為書法並非死板靜止，其筆畫裡蘊含著鮮活的動態感"
+        },
+        {
+          "key": "D",
+          "text": "認為書法家下筆速度越快，作品的藝術價值就越高"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Many viewers assume... yet... 帶出「表面靜止」與「內在充滿流動感」的對比，強調書法本身就具有動態生命力。",
+      "phraseNote": "freeze in time（凝結在時間裡）；practically（幾乎）加強語氣。",
+      "tip": "聽到 Many viewers assume 後馬上留意轉折詞 yet，說話者的核心立場一定落在 yet 之後。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "plain / brushstroke",
+      "sentence": "Typing a poem on a glowing tablet takes mere seconds, but no digital font can truly capture the subtle tremor of a real brush meeting wet rice paper.",
+      "sentenceZh": "在發亮的平板上打出一首詩只需短短幾秒，但沒有任何數位字型能真正捕捉真實毛筆觸碰宣紙時的細微震顫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m02.mp3",
+      "prompt": "說話者對數位打字與毛筆書寫抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為毛筆書寫所帶來的細膩質感與溫度，是數位字型難以取代的"
+        },
+        {
+          "key": "B",
+          "text": "認為使用平板電腦創作詩作能讓年輕人更快體會書法的精髓"
+        },
+        {
+          "key": "C",
+          "text": "認為宣紙因容易受潮而使書法保存遠比數位檔案困難"
+        },
+        {
+          "key": "D",
+          "text": "認為未來高解析度字型終將完全重現手寫毛筆的筆觸"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "but no digital font can truly capture... 明確否定數位字型能取代手寫毛筆的細微質感，呈現對傳統筆觸的珍視。",
+      "phraseNote": "mere seconds（短短幾秒）；subtle tremor（細微震顫）。",
+      "tip": "聽到 no ... can truly capture 這種強烈否定句，就知道說話者在捍衛某項無可取代的價值。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "blend / breathe new life into",
+      "sentence": "Some purists worried that projecting moving ink onto a theater backdrop would cheapen classical calligraphy, yet the performance actually drew hundreds of teenagers to traditional art for the first time.",
+      "sentenceZh": "有些傳統純粹主義者擔心把動態水墨投影到劇場布幕上會貶低古典書法，但這場演出實際上讓數百名青少年第一次接觸了傳統藝術。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m03.mp3",
+      "prompt": "說話者提及這場投影演出的主要用意為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "批評劇院為了迎合青少年而大幅簡化傳統書法技法"
+        },
+        {
+          "key": "B",
+          "text": "同意傳統派的擔憂，認為數位投影分散了對筆墨的專注"
+        },
+        {
+          "key": "C",
+          "text": "指出現代青少年只對劇場燈光特效有興趣，無心學習書法"
+        },
+        {
+          "key": "D",
+          "text": "說明數位跨界演出非但沒貶低傳統，反而成功吸引年輕族群入門"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Some purists worried... yet... actually... 屬於經典「先述反方憂慮、再以事實反駁」的結構，正面肯定跨界創新。",
+      "phraseNote": "cheapen（貶低價值）；draw ... to ...（吸引……接觸……）。",
+      "tip": "分辨說話者引述他人觀點（Some purists worried）與自身立場（yet ... actually），才不會選到反方選項。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "pressure / subtle",
+      "sentence": "Beginners often think mastering calligraphy means memorizing hundreds of neat shapes, when in truth it starts with sensing how a tiny change in brush pressure alters the ink.",
+      "sentenceZh": "初學者常以為精通書法就是背下數百種工整字形，但事實上它始於感受下筆力道微小變化如何改變墨跡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m04.mp3",
+      "prompt": "關於學習書法的起步關鍵，說話者強調的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "必須先熟背各種字體的結構規範，再開始動筆練習"
+        },
+        {
+          "key": "B",
+          "text": "重點在於體會下筆力道與墨色變化的細微控制，而非死記字形"
+        },
+        {
+          "key": "C",
+          "text": "初學者應盡量保持相同力道，避免線條出現粗細變化"
+        },
+        {
+          "key": "D",
+          "text": "只有經過多年臨摹工整楷書的人，才能體會墨色的差異"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Beginners often think... when in truth... 指出新手迷思，並點明真正的起點是「感受力道微調」。",
+      "phraseNote": "when in truth（但事實上）；alter（改變）。",
+      "tip": "聽到 when in truth 或 in reality 時提高專注度，那是說話者糾正誤解的明確訊號。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "go the extra mile",
+      "sentence": "Our choreography team could have simply played recorded ink videos behind the dancers, but we went the extra mile to install live sensors that respond to every turn.",
+      "sentenceZh": "我們的編舞團隊本來大可直接播放預錄的水墨影片當背景，但我們加倍用心安裝了即時感測器，能隨著每次轉身即時互動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m05.mp3",
+      "prompt": "從這句話可以推斷出製作團隊對這場演出的態度為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不願流於省事做法，願意投入額外心力打造互動舞台效果"
+        },
+        {
+          "key": "B",
+          "text": "後悔安裝即時感測器，因為操作比預錄影片複雜許多"
+        },
+        {
+          "key": "C",
+          "text": "認為舞者的動作應完全配合預先錄製好的水墨影片節奏"
+        },
+        {
+          "key": "D",
+          "text": "因為經費不足，只好改用感測器取代原本的投影設備"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "could have simply... but we went the extra mile... 表達團隊拒絕偷懶的折衷方案，對精益求精感到自豪。",
+      "phraseNote": "could have + p.p.（本來可以……卻沒有）；go the extra mile（加倍用心付出）。",
+      "tip": "could have simply 表示「原本可以隨便應付但沒這麼做」，背後傳達的是職人精神與堅持。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "cursive / beyond the surface",
+      "sentence": "If you try to read wild cursive calligraphy word by word like a textbook, you'll only get frustrated; step back instead and feel its sweeping rhythm.",
+      "sentenceZh": "如果你像讀課本一樣逐字去辨認狂草書法，只會感到挫折；不如退一步，去感受它奔放的節奏韻律。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m06.mp3",
+      "prompt": "說話者建議聽眾如何欣賞狂草書法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應事先查閱字帖與教材，確保每個筆畫都能準確辨認"
+        },
+        {
+          "key": "B",
+          "text": "應近距離觀察每一筆起落，才能避免看錯文字順序"
+        },
+        {
+          "key": "C",
+          "text": "認為狂草過於艱澀，一般民眾不適合用來作為書法入門"
+        },
+        {
+          "key": "D",
+          "text": "不必執著於逐字識讀，應拉開距離感受整體的氣勢與韻律"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "step back instead and feel its sweeping rhythm 是核心建議，呼籲觀眾放下「像讀課本般逐字讀」的執念。",
+      "phraseNote": "word by word（逐字地）；step back（退一步看全局）。",
+      "tip": "祈使句 step back instead 往往直接給出說話者的實用建議，聽力作答時務必抓準動作方向。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "silent / atmosphere",
+      "sentence": "Far from feeling awkward, the ten seconds of complete silence before the ink projection appeared actually pulled the entire audience into a deeply focused state.",
+      "sentenceZh": "在水墨投影出現前長達十秒的完全寂靜非但不令人尷尬，反而把全場觀眾拉入高度專注的狀態。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m07.mp3",
+      "prompt": "說話者如何評價演出開場前的十秒寂靜？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為技術延遲造成的沉默差點破壞了開場氣氛"
+        },
+        {
+          "key": "B",
+          "text": "認為這段留白設計極具張力，成功凝聚了全場注意力"
+        },
+        {
+          "key": "C",
+          "text": "認為觀眾因不知演出何時開始而顯得焦躁不安"
+        },
+        {
+          "key": "D",
+          "text": "建議下次演出應加入輕柔配樂以縮短等待時間"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Far from feeling awkward（絕非令人尷尬）先排除負面聯想，接著肯定這段沉默讓觀眾高度專注。",
+      "phraseNote": "far from + V-ing（遠非……；絕不……）；pull ... into（將……帶入）。",
+      "tip": "聽到 Far from 時立刻反應「不是前面那個形容詞」，以免被 awkward 這個負面字誤導。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "in sharp contrast to",
+      "sentence": "Spending twenty minutes slowly grinding an ink stick stands in sharp contrast to our habit of tapping screens impatiently, and that's precisely why students find it so healing.",
+      "sentenceZh": "花二十分鐘緩緩磨墨，與我們急躁滑手機的習慣形成強烈對比，而這正是學生覺得它如此療癒的原因。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m08.mp3",
+      "prompt": "說話者認為學生為何覺得磨墨的過程很療癒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為磨墨不需要耗費太多體力，比寫字輕鬆許多"
+        },
+        {
+          "key": "B",
+          "text": "因為學校規定磨墨時必須全程使用數位計時器"
+        },
+        {
+          "key": "C",
+          "text": "因為緩慢專注的步調恰好能讓人暫時抽離焦躁的數位生活"
+        },
+        {
+          "key": "D",
+          "text": "因為親手磨出的墨汁比市售墨水更能快速風乾"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "in sharp contrast to 凸顯「慢磨墨」與「急躁滑螢幕」的反差，precisely why 點出療癒的真正原因。",
+      "phraseNote": "stand in sharp contrast to（與……形成強烈對比）；precisely why（正是為什麼）。",
+      "tip": "聽到 and that's precisely why 就要豎起耳朵，後面緊接的往往是題目必問的因果關鍵。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "set apart",
+      "sentence": "Plenty of museums now install flashy digital walls, yet what truly sets this calligraphy show apart is how thoughtfully every animation honors the original brushwork.",
+      "sentenceZh": "如今許多博物館都裝設了華麗的數位牆面，但真正讓這場書法展與眾不同的，是每一段動畫都細膩地致敬原始筆法。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m09.mp3",
+      "prompt": "說話者認為這場書法展勝過其他數位展覽的關鍵是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "它使用了全國面積最大、解析度最高的互動投影牆"
+        },
+        {
+          "key": "B",
+          "text": "它的數位動畫並非只顧華麗特效，而是用心呼應原作筆韻"
+        },
+        {
+          "key": "C",
+          "text": "它完全禁止使用任何數位投影，僅展出珍貴古蹟真跡"
+        },
+        {
+          "key": "D",
+          "text": "它讓參觀者能免費把自己的數位塗鴉列印成紀念海報"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Plenty of... yet what truly sets ... apart is... 用來區分「流於華麗的普通展覽」與「用心致敬原作筆法的展覽」。",
+      "phraseNote": "flashy（華而不實的；炫目的）；honor（致敬；尊重）。",
+      "tip": "留意 flashy 隱含微貶義，而 thoughtfully honors 則是明確的褒獎，由此判斷說話者的評價標準。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "at times",
+      "sentence": "Learning to move like flowing ink can feel exhausting at times, especially when the director asks us to repeat a single turn thirty times until our breathing softens.",
+      "sentenceZh": "學習像流動墨汁般舞動有時確實令人筋疲力盡，尤其是導演要求我們把同一個轉身重複三十次，直到呼吸變得柔和為止。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m10.mp3",
+      "prompt": "從這位舞者的話中可以推知什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "為了呈現看似輕鬆柔美的舞台效果，幕後需要極高強度的反覆訓練"
+        },
+        {
+          "key": "B",
+          "text": "導演的排練方式過於嚴苛，讓舞者決定退出這次的巡演計畫"
+        },
+        {
+          "key": "C",
+          "text": "只要學會放慢呼吸，不需重複練習轉身也能展現水墨韻味"
+        },
+        {
+          "key": "D",
+          "text": "舞者認為反覆排練單一動作會讓演出變得僵硬不自然"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "exhausting at times 加上 repeat a single turn thirty times until our breathing softens，點出「台上舉重若輕、台下反覆苦練」的現實。",
+      "phraseNote": "at times（有時）；until our breathing softens（直到呼吸變得柔和）。",
+      "tip": "別因聽到 exhausting 就誤判為抱怨或放棄；結合後半句的目的，更能看出對專業完美的追求。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "thoughtful / core",
+      "sentence": "Do not mistake the wide white margins on an ink scroll for empty space; to a calligrapher, that blank area is a thoughtful part of the composition that lets the strokes breathe.",
+      "sentenceZh": "別把水墨卷軸上大片白色留白誤當作沒畫完的空地；對書法家而言，留白是經過深思熟慮的構圖，能讓筆畫得以呼吸。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m11.mp3",
+      "prompt": "說話者想讓聽眾明白關於水墨「留白」的什麼觀念？",
+      "options": [
+        {
+          "key": "A",
+          "text": "古代紙張價格昂貴，書法家才會刻意縮小字體留下大片空白"
+        },
+        {
+          "key": "B",
+          "text": "留白主要是為了方便後世收藏家在空白處題字與蓋印章"
+        },
+        {
+          "key": "C",
+          "text": "留白是刻意經營的構圖要素，賦予筆畫舒展與平衡的空間"
+        },
+        {
+          "key": "D",
+          "text": "優秀的書法作品應盡可能填滿紙面，避免出現過多空白"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Do not mistake A for B 先破除誤解，再用 lets the strokes breathe 詮釋留白的藝術機能。",
+      "phraseNote": "mistake A for B（把 A 誤認為 B）；let the strokes breathe（讓筆畫有呼吸空間）。",
+      "tip": "聽到 Do not mistake... for... 是典型破除迷思句型，答案一定強調留白的「積極藝術功能」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "privilege",
+      "sentence": "Most audiences only see the polished final performance, so sitting in on the dress rehearsal and watching the calligrapher collaborate with engineers felt like a genuine privilege.",
+      "sentenceZh": "多數觀眾只看得到完美的正式演出，因此能旁聽彩排、親眼看書法家與工程師合作，讓人覺得真是莫大的榮幸。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m12.mp3",
+      "prompt": "說話者對於參與彩排的感受為何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "覺得正式演出前的技術排練混亂無趣，不如正式公演精彩"
+        },
+        {
+          "key": "B",
+          "text": "擔心工程師的數位技術會干擾書法家的現場創作節奏"
+        },
+        {
+          "key": "C",
+          "text": "認為一般觀眾應該都要被允許免費入場觀看彩排過程"
+        },
+        {
+          "key": "D",
+          "text": "感到非常難得且珍惜，因為能窺見跨界合作的幕後歷程"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "genuine privilege（莫大的榮幸）直接表達說話者對這次難得幕後體驗的珍惜與興奮。",
+      "phraseNote": "polished（打磨完善的）；sit in on（旁聽；列席觀看）；dress rehearsal（總彩排）。",
+      "tip": "記住 privilege 除了「特權」，在口語分享心得時常解作「難得的榮幸」。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "draw inspiration from",
+      "sentence": "Rather than locking himself inside a studio to imitate old masters, the young artist hikes through misty valleys to draw fresh inspiration from wind and water.",
+      "sentenceZh": "這位年輕藝術家沒有把自己關在畫室裡臨摹古人，而是走進雲霧繚繞的山谷健行，從風與水中汲取新鮮靈感。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m13.mp3",
+      "prompt": "說話者如何描述這位年輕藝術家的創作方式？",
+      "options": [
+        {
+          "key": "A",
+          "text": "他不拘泥於閉門仿古，而是走入大自然尋找創作的活水靈感"
+        },
+        {
+          "key": "B",
+          "text": "他認為古人的書法技法已經過時，完全沒有參考價值"
+        },
+        {
+          "key": "C",
+          "text": "他偏好在山谷裡舉辦戶外展覽，好讓觀眾感受自然風光"
+        },
+        {
+          "key": "D",
+          "text": "他因為缺乏畫室空間，才不得不到山區進行日常練習"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "Rather than locking himself inside... to imitate... 呈現鮮明對比，肯定他親近自然以獲得創新靈感的做法。",
+      "phraseNote": "rather than（與其……不如……）；imitate（模仿；臨摹）。",
+      "tip": "聽到 Rather than 先把前面動作劃掉，說話者真正肯定的是後面所做的事（hikes ... to draw fresh inspiration）。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "harmonious / blend",
+      "sentence": "A cross-disciplinary show only succeeds when technology stays humble; the moment digital effects overpower the dancer's quiet grace, the whole piece loses its soul.",
+      "sentenceZh": "跨領域演出唯有在科技保持謙遜時才會成功；一旦數位特效蓋過舞者沉靜的優雅，整部作品便會失去靈魂。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m14.mp3",
+      "prompt": "說話者認為科技在跨界藝術演出中應扮演什麼角色？",
+      "options": [
+        {
+          "key": "A",
+          "text": "應盡量放大視覺特效，讓觀眾忘記舞台上的人類舞者"
+        },
+        {
+          "key": "B",
+          "text": "應完全被排除在傳統表演之外，以維持作品的純粹性"
+        },
+        {
+          "key": "C",
+          "text": "應退居輔助與襯托的位置，不能喧賓奪主掩蓋人的藝術表現"
+        },
+        {
+          "key": "D",
+          "text": "應由舞者親自編寫程式，才能確保燈光與動作同步"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "when technology stays humble 與 overpower ... loses its soul 清楚點明「科技不能喧賓奪主」的核心主張。",
+      "phraseNote": "cross-disciplinary（跨領域的）；overpower（壓倒；蓋過）。",
+      "tip": "聽到 the moment...（一旦……就……）常引出說話者最擔心的反效果，反推即是其主張的原則。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "impression / melody",
+      "sentence": "I barely remember the exact lines of poetry projected on the screen, yet the gentle flute melody paired with swirling ink still gives me goosebumps weeks later.",
+      "sentenceZh": "我幾乎不記得銀幕上投影的詩句原文了，但輕柔的長笛旋律配上盤旋的墨跡，幾週後依然讓我起雞皮疙瘩。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m15.mp3",
+      "prompt": "說話者說這句話最主要是想表達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "抱怨投影字體切換得太快，導致觀眾來不及記住詩句內容"
+        },
+        {
+          "key": "B",
+          "text": "形容這場視聽交織的演出極具感染力，至今仍令人回味無窮"
+        },
+        {
+          "key": "C",
+          "text": "指出自己平時對古典詩詞不感興趣，只喜歡純音樂演奏會"
+        },
+        {
+          "key": "D",
+          "text": "建議主辦單位發放紙本詩集，方便觀眾散場後複習原文"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "barely remember... yet... still gives me goosebumps weeks later 用「忘詞卻仍起雞皮疙瘩」強調深刻的情感餘韻。",
+      "phraseNote": "give someone goosebumps（令人起雞皮疙瘩，表深受感動或震撼）。",
+      "tip": "goosebumps 在藝文心得裡通常是極度感動與震撼的正面說法，別誤以為是害怕或寒冷。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "demonstrate / skilled",
+      "sentence": "Watching the calligrapher complete a sweeping character in four seconds made it look effortless, until she invited volunteers onstage and none of us could even hold the brush steady.",
+      "sentenceZh": "看書法家四秒內寫完一個豪邁大字似乎毫不費力，直到她邀請志願者上台，我們卻連把毛筆拿穩都做不到。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m16.mp3",
+      "prompt": "這段親身經歷讓說話者領悟了什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "書法家使用的特製毛筆太重，不適合一般初學者握持"
+        },
+        {
+          "key": "B",
+          "text": "書法表演主要靠快速揮毫來製造戲劇效果，無需精準控制"
+        },
+        {
+          "key": "C",
+          "text": "現場志願者因上台過於緊張，才無法發揮平日的寫字水準"
+        },
+        {
+          "key": "D",
+          "text": "大師看似輕鬆的表現，背後其實藏著極高難度的深厚功力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "made it look effortless, until... none of us could even hold the brush steady 以幽默反差突顯「台上一分鐘、台下十年功」。",
+      "phraseNote": "make it look effortless（讓它看起來毫不費力）；hold ... steady（拿穩）。",
+      "tip": "注意 made it look... 隱含「只是看起來如此」，until 後的親身挫敗才是說話者要傳達的真相。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "intention / brilliance",
+      "sentence": "What struck me most wasn't the brilliance of the four-story projection screen, but the quiet intention visible in a single ink drop spreading slowly across white silk.",
+      "sentenceZh": "最打動我的不是四層樓高投影螢幕的炫目光彩，而是單單一滴墨汁在白絲上緩慢暈開時所展現的沉靜用意。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m17.mp3",
+      "prompt": "在整場演出中，哪個部分最讓說話者深受觸動？",
+      "options": [
+        {
+          "key": "A",
+          "text": "場館斥資打造的四層樓高超大型立體投影設備"
+        },
+        {
+          "key": "B",
+          "text": "看似極簡卻蘊含深刻意境的單一墨滴暈染畫面"
+        },
+        {
+          "key": "C",
+          "text": "舞者在大銀幕前進行的高難度團體跳躍與旋轉"
+        },
+        {
+          "key": "D",
+          "text": "演出結束後導演親自向觀眾解說創作理念的座談"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "What struck me most wasn't A, but B 是最直接的焦點句型，明確將焦點從宏大銀幕拉回細膩的單一墨滴。",
+      "phraseNote": "strike someone（打動某人；令某人印象深刻）；not A, but B（不是 A，而是 B）。",
+      "tip": "聽到 wasn't ... but ... 一定要直接鎖定 but 後面的內容，前面的大銀幕只是陪襯用的對照項。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "take center stage",
+      "sentence": "After decades of being treated as a quiet hobby for retirees, ink calligraphy is finally taking center stage in fashion, gaming, and interactive theater.",
+      "sentenceZh": "在被視為退休族群靜態嗜好數十年之後，水墨書法終於在時尚、遊戲與互動劇場中躍居焦點。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m18.mp3",
+      "prompt": "說話者對水墨書法目前的發展抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "樂見書法打破過往老派刻板印象，在多元現代領域重煥光彩"
+        },
+        {
+          "key": "B",
+          "text": "擔憂書法與遊戲和時尚過度商業化，會失去原有的寧靜特質"
+        },
+        {
+          "key": "C",
+          "text": "認為退休族群已不再像過去那樣熱衷於參加傳統書法社團"
+        },
+        {
+          "key": "D",
+          "text": "懷疑互動劇場的熱潮無法持久，書法終將退回小眾圈子"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "After decades of being treated as... is finally taking center stage 用 finally 傳達欣慰與振奮，肯定書法的當代轉型。",
+      "phraseNote": "retirees（退休人士）；take center stage（躍居焦點；站上舞台中心）。",
+      "tip": "副詞 finally 帶有「終於迎來好轉」的正面情緒，有助迅速判斷說話者的贊許態度。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "blend into / visual",
+      "sentence": "When the lights dimmed and the performers' dark sleeves began to blend into the ink projections, it became impossible to tell where human motion ended and digital art began.",
+      "sentenceZh": "當燈光暗下、舞者深色衣袖開始融入水墨投影時，已完全分不清人類動作的終點與數位藝術的起點在哪裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/m19.mp3",
+      "prompt": "說話者想藉這句話形容怎樣的舞台效果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因劇場燈光過於昏暗，導致後排觀眾看不清楚舞者的走位"
+        },
+        {
+          "key": "B",
+          "text": "數位投影範圍過大，意外遮擋了舞者在台上的肢體演出"
+        },
+        {
+          "key": "C",
+          "text": "舞者的深色服裝與舞台背景撞色，應更換為亮色系服飾"
+        },
+        {
+          "key": "D",
+          "text": "舞者肢體與數位投影高度契合，呈現渾然一體的視覺魔力"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "impossible to tell where A ended and B began 是英文高度讚美「水乳交融、渾然一體」的修辭用法。",
+      "phraseNote": "blend into（融入）；where A ends and B begins（A 與 B 的界線）。",
+      "tip": "別照字面把 impossible to tell 誤解為「燈太暗看不見」，在藝評語境裡這是讚嘆人機合一的極致美感。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "spiritually / core",
+      "sentence": "Even if students never become professional calligraphers, practicing mindful brushwork once a week still teaches them patience and focus that carry into every part of life.",
+      "sentenceZh": "即使學生將來不會成為職業書法家，每週練習一次專注的毛筆書寫，依然能教會他們受用一生的耐心與專注力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/m20.mp3",
+      "prompt": "說話者為何支持讓學生接觸書法練習？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為書法比賽得獎有助於申請國內外頂尖藝術大學"
+        },
+        {
+          "key": "B",
+          "text": "因為每週只需練習一次就能在短時間內達到職業水準"
+        },
+        {
+          "key": "C",
+          "text": "因為練習書法所培養的定力與專注，對日常各方各面都有長遠益處"
+        },
+        {
+          "key": "D",
+          "text": "因為學校美術課缺乏其他靜態活動來讓學生安靜下來"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Even if... never become professional... still teaches them patience and focus 強調書法的品格與心性陶冶價值，而非職業目的。",
+      "phraseNote": "mindful（專注正念的）；carry into（延伸帶入……之中）。",
+      "tip": "聽到 Even if（即使）先區分「非必要目標（當職業書法家）」與「真正核心價值（培養耐心與專注）」。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you manage to grab tickets for the digital calligraphy dance show this weekend?",
+      "stemZh": "你這週末有順利搶到那場數位書法舞蹈演出的門票嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I already printed out my history notes for the quiz.",
+          "zh": "有啊，我已經把小考的歷史筆記列印出來了。",
+          "audio": "sail-listening/audio/G2-L11/r01_a.mp3",
+          "trap": "答非所問：沒回應演出門票，扯到列印筆記。"
+        },
+        {
+          "key": "B",
+          "text": "Barely—there were only two balcony seats left when I checked online.",
+          "zh": "勉強搶到——我上網看的時候只剩下兩個二樓座位。",
+          "audio": "sail-listening/audio/G2-L11/r01_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I don't think the cafeteria serves dinner on weekends.",
+          "zh": "沒有，我覺得學生餐廳週末晚上沒有供餐。",
+          "audio": "sail-listening/audio/G2-L11/r01_c.mp3",
+          "trap": "文意離題：只抓到 weekend 一字卻完全偏離主題。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my ink brush after art class.",
+          "zh": "沒問題，美術課後你可以借我的毛筆。",
+          "audio": "sail-listening/audio/G2-L11/r01_d.mp3",
+          "trap": "同主題誤導：提到毛筆卻未回答是否買到票。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "grab tickets for the show ↔ Barely—only two balcony seats left",
+      "explanation": "對方問是否搶到週末演出的門票，(B) 回答「勉強搶到，只剩兩個二樓座位」最符合口語自然回應。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Your brushstrokes look so much smoother this week—what's your secret?",
+      "stemZh": "你這週的筆觸看起來流暢多了——你的秘訣是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L11/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Actually, I had a terrible cold last Wednesday.",
+          "zh": "其實我上週三得了重感冒。",
+          "audio": "sail-listening/audio/G2-L11/r02_a.mp3",
+          "trap": "答非所問：談生病而非書法進步原因。"
+        },
+        {
+          "key": "B",
+          "text": "No thanks, I prefer iced tea over smoothies.",
+          "zh": "不用謝了，比起果昔我比較喜歡冰茶。",
+          "audio": "sail-listening/audio/G2-L11/r02_b.mp3",
+          "trap": "音近陷阱：把 smoother（更流暢）誤聽成 smoothies（果昔）！"
+        },
+        {
+          "key": "C",
+          "text": "I left the extra brush in my locker downstairs.",
+          "zh": "我把備用毛筆放在樓下的置物櫃裡了。",
+          "audio": "sail-listening/audio/G2-L11/r02_c.mp3",
+          "trap": "文意離題：回應放毛筆的位置而非進步秘訣。"
+        },
+        {
+          "key": "D",
+          "text": "I finally stopped rushing and paid attention to my breathing and wrist pressure.",
+          "zh": "我終於不再急著寫，開始專注調整呼吸和手腕力道。",
+          "audio": "sail-listening/audio/G2-L11/r02_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "brushstrokes look smoother / what's your secret ↔ stopped rushing and paid attention to breathing and wrist pressure",
+      "explanation": "對方稱讚筆觸變流暢並詢問秘訣，(D) 分享放慢速度、注意呼吸與手腕力道的練習心得，最為貼切。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "How did the audience react when the silent ink projection suddenly filled the backdrop?",
+      "stemZh": "當無聲的水墨投影突然鋪滿整個舞台背景時，觀眾的反應如何？",
+      "stemAudio": "sail-listening/audio/G2-L11/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The whole theater went completely hush—you could tell everyone was mesmerized.",
+          "zh": "整座劇院瞬間鴉雀無聲——感覺得出來大家都看入迷了。",
+          "audio": "sail-listening/audio/G2-L11/r03_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I dropped my backpack near the back door.",
+          "zh": "對啊，我把後背包掉在後門附近了。",
+          "audio": "sail-listening/audio/G2-L11/r03_b.mp3",
+          "trap": "音近陷阱：把 backdrop（背景布幕）聽成 backpack（後背包）！"
+        },
+        {
+          "key": "C",
+          "text": "They plan to build a new subway station behind the museum.",
+          "zh": "他們計畫在博物館後面蓋一座新捷運站。",
+          "audio": "sail-listening/audio/G2-L11/r03_c.mp3",
+          "trap": "文意無關：完全偏離劇場演出反應。"
+        },
+        {
+          "key": "D",
+          "text": "I usually buy popcorn before the movie previews begin.",
+          "zh": "我通常會在電影預告開始前買爆米花。",
+          "audio": "sail-listening/audio/G2-L11/r03_d.mp3",
+          "trap": "情境錯置：把劇場表演反應誤答成看電影習慣。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "How did the audience react ↔ The whole theater went completely hush / mesmerized",
+      "explanation": "對方問觀眾對無聲水墨投影的反應，(A) 描述全場屏息入迷的畫面，直接呼應問句。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Wait—is that cursive calligraphy hanging in the hallway, or an abstract ink painting?",
+      "stemZh": "等等——掛在走廊上那幅是草書書法，還是抽象水墨畫？",
+      "stemAudio": "sail-listening/audio/G2-L11/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I'm pretty sure the hallway lights turn off at nine.",
+          "zh": "我很確定走廊的燈九點會關掉。",
+          "audio": "sail-listening/audio/G2-L11/r04_a.mp3",
+          "trap": "答非所問：只抓到 hallway，沒回答作品類型。"
+        },
+        {
+          "key": "B",
+          "text": "No, she wasn't cursing at anyone during rehearsal.",
+          "zh": "沒有，她在彩排時沒有對任何人罵髒話。",
+          "audio": "sail-listening/audio/G2-L11/r04_b.mp3",
+          "trap": "音近陷阱：把 cursive（草書的）誤聽成 cursing（咒罵）！"
+        },
+        {
+          "key": "C",
+          "text": "It's actually a cursive poem, though the flowing lines really do look like a landscape.",
+          "zh": "那其實是一首草書詩作，不過流暢的線條看起來確實像風景畫。",
+          "audio": "sail-listening/audio/G2-L11/r04_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "We'll probably paint the classroom walls next summer.",
+          "zh": "我們明年夏天大概會重新粉刷教室牆壁。",
+          "audio": "sail-listening/audio/G2-L11/r04_d.mp3",
+          "trap": "同字陷阱：由 painting 聯想到粉刷油漆。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "cursive calligraphy or abstract ink painting ↔ actually a cursive poem, though it looks like a landscape",
+      "explanation": "對方提出選擇疑問句確認作品是草書還是抽象畫，(C) 明確回答是草書詩作並順帶認同它很像畫作，非常自然。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Would you mind demonstrating how to grind the ink stick before our club workshop starts?",
+      "stemZh": "在社團工作坊開始前，你介意示範一下怎麼磨墨條嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sorry, I already signed up for the badminton tournament.",
+          "zh": "抱歉，我已經報名羽球錦標賽了。",
+          "audio": "sail-listening/audio/G2-L11/r05_a.mp3",
+          "trap": "答非所問：未回應示範磨墨的請求。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all—just pass me a little water and the inkstone.",
+          "zh": "一點也不介意——把一點水和硯台遞給我就好。",
+          "audio": "sail-listening/audio/G2-L11/r05_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I mind how crowded the subway gets at noon.",
+          "zh": "對啊，我很介意中午捷運有多擠。",
+          "audio": "sail-listening/audio/G2-L11/r05_c.mp3",
+          "trap": "同字陷阱：誤解 Would you mind... 禮貌請求句型。"
+        },
+        {
+          "key": "D",
+          "text": "The protest demonstration was moved to Sunday afternoon.",
+          "zh": "那場示威遊行改到週日下午舉行了。",
+          "audio": "sail-listening/audio/G2-L11/r05_d.mp3",
+          "trap": "一詞多義陷阱：把 demonstrate（示範）聯想到示威遊行！"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Would you mind demonstrating how to grind ink ↔ Not at all—pass me water and the inkstone",
+      "explanation": "Would you mind...? 表禮貌請求，(B) 用 Not at all（一點也不介意）爽快答應並請對方遞水與硯台，最正確自然。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "I had no idea traditional calligraphy could blend so smoothly with electronic music.",
+      "stemZh": "我完全沒想到傳統書法能和電子音樂融合得這麼流暢。",
+      "stemAudio": "sail-listening/audio/G2-L11/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Me neither—the slow brush rhythms paired with soft beats created an incredible mood.",
+          "zh": "我也沒想到——緩慢的運筆節奏配上輕柔節拍營造出超棒的氛圍。",
+          "audio": "sail-listening/audio/G2-L11/r06_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Actually, I forgot to bring my blender to the cooking club.",
+          "zh": "其實我忘了把果汁機帶去烹飪社。",
+          "audio": "sail-listening/audio/G2-L11/r06_b.mp3",
+          "trap": "音近／同字陷阱：把動詞 blend（融合）聽成 blender（果汁機）！"
+        },
+        {
+          "key": "C",
+          "text": "No, my headphones ran out of battery on the bus.",
+          "zh": "沒有，我的耳機在公車上沒電了。",
+          "audio": "sail-listening/audio/G2-L11/r06_c.mp3",
+          "trap": "文意離題：只抓到 music 聯想耳機沒電。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's meet outside the electronics store at five.",
+          "zh": "好啊，我們五點在電器行外面碰面吧。",
+          "audio": "sail-listening/audio/G2-L11/r06_d.mp3",
+          "trap": "同字陷阱：把 electronic music 聯想到電器行。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "had no idea it could blend so smoothly ↔ Me neither—slow rhythms paired with soft beats created an incredible mood",
+      "explanation": "對方驚嘆書法與電子音樂竟能如此契合，(A) 用 Me neither 表達同感並補充視聽氛圍，最符合對話邏輯。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Don't you think the dim stage lighting makes the dancers' white robes stand out?",
+      "stemZh": "你不覺得昏暗的舞台燈光讓舞者的白袍特別搶眼嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I can't stand waiting outside in the rain.",
+          "zh": "不，我受不了在雨中站在外面等。",
+          "audio": "sail-listening/audio/G2-L11/r07_a.mp3",
+          "trap": "同字陷阱：把 stand out（搶眼）誤解成 can't stand（受不了）。"
+        },
+        {
+          "key": "B",
+          "text": "Watch out—there's lightning flashing over the hills!",
+          "zh": "小心——山丘那邊在打閃電！",
+          "audio": "sail-listening/audio/G2-L11/r07_b.mp3",
+          "trap": "音近陷阱：把 lighting（燈光）聽成 lightning（閃電）！"
+        },
+        {
+          "key": "C",
+          "text": "Definitely—the contrast makes every swirl look like ink on rice paper.",
+          "zh": "絕對有——那種對比讓每次旋轉都像宣紙上的墨跡。",
+          "audio": "sail-listening/audio/G2-L11/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I think we should stand up and stretch during the break.",
+          "zh": "我覺得我們中場休息時應該站起來伸展一下。",
+          "audio": "sail-listening/audio/G2-L11/r07_d.mp3",
+          "trap": "同字陷阱：由 stand out 聯想到 stand up。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "dim lighting makes robes stand out ↔ Definitely—the contrast makes every swirl look like ink on paper",
+      "explanation": "對方以反詰問徵求認同（你不覺得……嗎？），(C) 回答 Definitely 並點出「明暗對比」的視覺效果，完全切題。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why did the choreographer spend three whole years researching ancient calligraphy before creating this trilogy?",
+      "stemZh": "為什麼編舞家在創作這部三部曲之前，花了整整三年研究古代書法？",
+      "stemAudio": "sail-listening/audio/G2-L11/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "She bought all three novels at the second-hand bookstore.",
+          "zh": "她在二手書店買了那三本小說。",
+          "audio": "sail-listening/audio/G2-L11/r08_a.mp3",
+          "trap": "同字聯想：只抓到 trilogy 聯想到買小說。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, our history exam will cover three different dynasties.",
+          "zh": "對啊，我們的歷史考試會涵蓋三個不同朝代。",
+          "audio": "sail-listening/audio/G2-L11/r08_b.mp3",
+          "trap": "文意離題：把 ancient 聯想到歷史考試。"
+        },
+        {
+          "key": "C",
+          "text": "Because the museum ticket office closes at three o'clock.",
+          "zh": "因為博物館售票處三點就關門了。",
+          "audio": "sail-listening/audio/G2-L11/r08_c.mp3",
+          "trap": "數字干擾：被 three 干擾而誤答三點關門。"
+        },
+        {
+          "key": "D",
+          "text": "She wanted every gesture onstage to reflect genuine brush energy, not just surface imitation.",
+          "zh": "她希望舞台上每個姿態都能展現真正的筆墨氣韻，而不只是表面模仿。",
+          "audio": "sail-listening/audio/G2-L11/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why spend three years researching ↔ wanted every gesture to reflect genuine brush energy",
+      "explanation": "問句詢問編舞家花三年深入研究的原因，(D) 說明她追求內在氣韻而非表面模仿，精準回應 Why 問句。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Have you ever watched a master calligrapher create a giant scroll live on stage?",
+      "stemZh": "你有看過書法大師在舞台上現場揮毫巨幅卷軸嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Once at an arts festival in Taipei—it was a real privilege to watch up close.",
+          "zh": "在台北的一場藝術節看過一次——能近距離觀看真是莫大的榮幸。",
+          "audio": "sail-listening/audio/G2-L11/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I scroll through short videos before going to bed.",
+          "zh": "有啊，我睡前都會滑短影片。",
+          "audio": "sail-listening/audio/G2-L11/r09_b.mp3",
+          "trap": "一詞多義陷阱：把名詞 scroll（卷軸）誤聽成動詞滑手機！"
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't finished my master's degree application yet.",
+          "zh": "還沒，我還沒寫完碩士學位申請表。",
+          "audio": "sail-listening/audio/G2-L11/r09_c.mp3",
+          "trap": "一詞多義陷阱：把 master（大師）聯想到碩士學位。"
+        },
+        {
+          "key": "D",
+          "text": "I usually live ten minutes away from the main train station.",
+          "zh": "我通常住在離火車站十分鐘路程的地方。",
+          "audio": "sail-listening/audio/G2-L11/r09_d.mp3",
+          "trap": "音近陷阱：把副詞 live /laɪv/（現場）誤會成動詞 live /lɪv/（居住）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "ever watched a master live on stage ↔ Once at an arts festival—a real privilege to watch up close",
+      "explanation": "問句以 Have you ever...? 詢問經驗，(A) 回答「看過一次」並分享現場觀摩的感動，最自然貼切。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "I'm worried my calligraphy piece looks too plain compared with everyone else's colorful posters.",
+      "stemZh": "我擔心和大家色彩繽紛的海報相比，我的書法作品看起來太樸素了。",
+      "stemAudio": "sail-listening/audio/G2-L11/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Don't worry, the plane won't take off until seven thirty.",
+          "zh": "別擔心，飛機要到七點半才會起飛。",
+          "audio": "sail-listening/audio/G2-L11/r10_a.mp3",
+          "trap": "音近陷阱：把 plain（樸素的）聽成 plane（飛機）！"
+        },
+        {
+          "key": "B",
+          "text": "Not at all—its clean elegance actually makes it stand out from the busy designs.",
+          "zh": "一點也不會——它乾淨的優雅感反而讓它在花俏設計中脫穎而出。",
+          "audio": "sail-listening/audio/G2-L11/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can help you complain to the contest judges.",
+          "zh": "好啊，我可以幫你向比賽評審抗議。",
+          "audio": "sail-listening/audio/G2-L11/r10_c.mp3",
+          "trap": "音近陷阱：把 plain 誤聽成 complain（抱怨）！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, you should definitely buy a bigger suitcase for the trip.",
+          "zh": "對啊，你這趟旅行絕對應該買個更大的行李箱。",
+          "audio": "sail-listening/audio/G2-L11/r10_d.mp3",
+          "trap": "文意完全無關。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "worried it looks too plain ↔ Not at all—clean elegance makes it stand out",
+      "explanation": "對方擔心作品太樸素（plain），(B) 給予溫暖鼓勵，指出乾淨優雅反而在花俏海報中更搶眼，合情合理。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "What set the winning digital ink installation apart from the other student entries?",
+      "stemZh": "是什麼讓這件得獎的數位水墨裝置從其他學生作品中脫穎而出？",
+      "stemAudio": "sail-listening/audio/G2-L11/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "The wooden frame fell apart while we were carrying it upstairs.",
+          "zh": "我們搬上樓的時候，那個木框散架了。",
+          "audio": "sail-listening/audio/G2-L11/r11_a.mp3",
+          "trap": "同字陷阱：把 set apart（使脫穎而出）與 fall apart（散架）混淆！"
+        },
+        {
+          "key": "B",
+          "text": "Students must submit their contest entries before Friday noon.",
+          "zh": "學生必須在週五中午前繳交參賽作品。",
+          "audio": "sail-listening/audio/G2-L11/r11_b.mp3",
+          "trap": "答非所問：回答交件期限而非獲獎亮點。"
+        },
+        {
+          "key": "C",
+          "text": "I'm pretty sure the gallery is only two blocks apart from school.",
+          "zh": "我很確定藝廊離學校只有兩個街區。",
+          "audio": "sail-listening/audio/G2-L11/r11_c.mp3",
+          "trap": "同字誤用：受 apart 干擾而講距離。"
+        },
+        {
+          "key": "D",
+          "text": "Visitors could wave their hands to control the ink's speed and texture in real time.",
+          "zh": "參觀者可以揮手即時控制墨跡的速度與質感。",
+          "audio": "sail-listening/audio/G2-L11/r11_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "What set the winning installation apart ↔ Visitors could wave their hands to control ink in real time",
+      "explanation": "問句詢問得獎作品的脫穎而出之處，(D) 具體點出「揮手即時操控墨跡」的互動亮點，直接解答。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Excuse me, are we allowed to record short clips of the projected calligraphy wall?",
+      "stemZh": "不好意思，請問我們可以錄下投影書法牆的短片嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sorry, I haven't read aloud in front of the class before.",
+          "zh": "抱歉，我以前沒在全班面前朗讀過。",
+          "audio": "sail-listening/audio/G2-L11/r12_a.mp3",
+          "trap": "音近陷阱：把 allowed（允許）聽成 aloud（大聲地）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, my brother broke the school track record last spring.",
+          "zh": "對啊，我哥去年春天打破了學校田徑紀錄。",
+          "audio": "sail-listening/audio/G2-L11/r12_b.mp3",
+          "trap": "一詞多義陷阱：把動詞 record（錄影）聯想到運動紀錄。"
+        },
+        {
+          "key": "C",
+          "text": "Photos without flash are welcome, though video recording isn't permitted in this room.",
+          "zh": "歡迎不開閃光燈拍照，不過這間展廳不開放錄影喔。",
+          "audio": "sail-listening/audio/G2-L11/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "I left my paper clips inside the front pocket of my bag.",
+          "zh": "我把迴紋針留在包包前袋裡了。",
+          "audio": "sail-listening/audio/G2-L11/r12_d.mp3",
+          "trap": "一詞多義陷阱：把 video clips（短片）聯想到迴紋針。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "allowed to record short clips ↔ Photos without flash are welcome, though video recording isn't permitted",
+      "explanation": "對方禮貌詢問展場是否可以錄影，(C) 以工作人員口吻清楚說明「可關閃光拍照、但不可錄影」，完全符合情境。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Didn't you say you were struggling to sense the subtle rhythm of cursive script?",
+      "stemZh": "你之前不是說你很難體會草書那種微妙的節奏感嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I don't think the traffic light turned red suddenly.",
+          "zh": "不，我不覺得紅綠燈是突然變紅的。",
+          "audio": "sail-listening/audio/G2-L11/r13_a.mp3",
+          "trap": "音近陷阱：把 subtle（微妙的）聽成 suddenly（突然地）！"
+        },
+        {
+          "key": "B",
+          "text": "I was, until our teacher played slow drumbeats while we traced the strokes in the air.",
+          "zh": "之前確實是，直到老師在我們凌空臨摹筆畫時播放慢板鼓聲。",
+          "audio": "sail-listening/audio/G2-L11/r13_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, I already bought a new pair of running shoes for PE.",
+          "zh": "對啊，我已經買了體育課要穿的新慢跑鞋。",
+          "audio": "sail-listening/audio/G2-L11/r13_c.mp3",
+          "trap": "文意離題：完全未提及書法學習狀況。"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I forgot to write down the script for my drama audition.",
+          "zh": "其實我忘了把戲劇試鏡的台詞抄下來。",
+          "audio": "sail-listening/audio/G2-L11/r13_d.mp3",
+          "trap": "一詞多義陷阱：把 cursive script（草書字體）聯想到戲劇劇本。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "struggling to sense subtle rhythm ↔ I was, until teacher played slow drumbeats while tracing strokes",
+      "explanation": "對方確認先前是否覺得草書節奏難抓，(B) 回答「之前是，直到老師用慢板鼓聲帶我們凌空描繪才開竅」，自然連貫。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Should we place the digital projection right behind the musicians, or off to the side?",
+      "stemZh": "我們應該把數位投影放在樂手正後方，還是偏旁邊一點？",
+      "stemAudio": "sail-listening/audio/G2-L11/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Right behind them—that way the flowing strokes will frame the live melody naturally.",
+          "zh": "放在正後方——這樣流動的筆畫就能自然襯托現場旋律。",
+          "audio": "sail-listening/audio/G2-L11/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No thanks, I already have a side dish with my noodles.",
+          "zh": "不用謝了，我的麵已經有一盤小菜了。",
+          "audio": "sail-listening/audio/G2-L11/r14_b.mp3",
+          "trap": "同字陷阱：把 off to the side（在旁邊）聯想到小菜 side dish。"
+        },
+        {
+          "key": "C",
+          "text": "The science project is due next Tuesday morning.",
+          "zh": "自然科學專題下週二早上截止。",
+          "audio": "sail-listening/audio/G2-L11/r14_c.mp3",
+          "trap": "音近陷阱：把 projection（投影）聽成 project（專題）！"
+        },
+        {
+          "key": "D",
+          "text": "Yes, my cousin has played the violin for eight years.",
+          "zh": "對啊，我表哥已經拉了八年小提琴。",
+          "audio": "sail-listening/audio/G2-L11/r14_d.mp3",
+          "trap": "答非所問：只抓到 musicians 卻未回答擺放位置。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "right behind musicians or off to the side ↔ Right behind them—flowing strokes will frame the live melody",
+      "explanation": "問句為二選一的舞台配置討論，(A) 明確選擇正後方並說明視覺與音樂相輔相成的理由，最為合適。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "How was the guest lecture on bringing ancient ink paintings to life with animation?",
+      "stemZh": "那場講如何用動畫讓古老水墨畫栩栩如生的客座演講怎麼樣？",
+      "stemAudio": "sail-listening/audio/G2-L11/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I live about fifteen minutes away from the lecture hall.",
+          "zh": "我住的地方離演講廳大概十五分鐘路程。",
+          "audio": "sail-listening/audio/G2-L11/r15_a.mp3",
+          "trap": "答非所問：受 lecture 與 life 影響而答居住距離。"
+        },
+        {
+          "key": "B",
+          "text": "No, I don't think any animals are allowed inside the theater.",
+          "zh": "不，我覺得劇院裡面應該不能帶動物進去。",
+          "audio": "sail-listening/audio/G2-L11/r15_b.mp3",
+          "trap": "音近陷阱：把 animation（動畫）聽成 animals（動物）！"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I guessed the right answer on the final bonus question.",
+          "zh": "對啊，我最後一題加分題猜對了。",
+          "audio": "sail-listening/audio/G2-L11/r15_c.mp3",
+          "trap": "音近陷阱：把 guest（客座的）聽成 guessed（猜測）！"
+        },
+        {
+          "key": "D",
+          "text": "Truly inspiring—the speaker even showed us how a single brush line turns into moving clouds.",
+          "zh": "真的很鼓舞人心——講者甚至展示了一道毛筆線條如何化作飄動的雲霧。",
+          "audio": "sail-listening/audio/G2-L11/r15_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "How was the guest lecture on animation ↔ Truly inspiring—showed how a brush line turns into moving clouds",
+      "explanation": "對方詢問客座演講的心得，(D) 高度讚許並分享最驚豔的現場示範細節，完美回應 How was...? 問句。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "You seem unusually calm after practicing calligraphy for just half an hour.",
+      "stemZh": "你才練了半小時書法，看起來就異常平靜呢。",
+      "stemAudio": "sail-listening/audio/G2-L11/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I usually call my parents after dinner every night.",
+          "zh": "對啊，我每天晚餐後通常會打電話給爸媽。",
+          "audio": "sail-listening/audio/G2-L11/r16_a.mp3",
+          "trap": "音近陷阱：把 calm（平靜的）聽成 call（打電話）！"
+        },
+        {
+          "key": "B",
+          "text": "Sorry, I can't come to the basketball court until four.",
+          "zh": "抱歉，我四點才能去籃球場。",
+          "audio": "sail-listening/audio/G2-L11/r16_b.mp3",
+          "trap": "音近陷阱：把 calm 誤聽成 come，且文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "I know—focusing on slow ink strokes really helps me tune out exam pressure.",
+          "zh": "我知道——專注在緩慢的運筆上真的能幫我暫時隔絕考試壓力。",
+          "audio": "sail-listening/audio/G2-L11/r16_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Actually, my watch stopped working half an hour ago.",
+          "zh": "其實我的手錶半小時前就停了。",
+          "audio": "sail-listening/audio/G2-L11/r16_d.mp3",
+          "trap": "同字干擾：抓到 half an hour 卻離題。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "seem unusually calm after practicing ↔ focusing on slow ink strokes helps tune out exam pressure",
+      "explanation": "對方觀察到練書法後顯得格外平靜，(C) 認同並解釋專注慢寫能舒緩考試壓力，對話自然流暢。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Do you think the gallery's new audio guide actually adds much to the ink exhibition?",
+      "stemZh": "你覺得藝廊新推出的語音導覽對這場水墨展真的很有加分嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—it pointed out subtle brushwork details I would have walked right past.",
+          "zh": "絕對有——它指出了許多我原本會直接走過去忽略的細膩筆觸細節。",
+          "audio": "sail-listening/audio/G2-L11/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, I left my umbrella with the security guard by the entrance.",
+          "zh": "沒有，我把雨傘寄放在入口警衛那裡了。",
+          "audio": "sail-listening/audio/G2-L11/r17_b.mp3",
+          "trap": "音近陷阱：把 guide（導覽）聽成 guard（警衛）！"
+        },
+        {
+          "key": "C",
+          "text": "I think adding two more math problems would take too long.",
+          "zh": "我覺得再多加兩題數學題會花太久時間。",
+          "audio": "sail-listening/audio/G2-L11/r17_c.mp3",
+          "trap": "同字陷阱：把 adds much to 聯想到數學加法。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can turn up the radio volume in the living room.",
+          "zh": "好啊，你可以把客廳收音機的音量調大。",
+          "audio": "sail-listening/audio/G2-L11/r17_d.mp3",
+          "trap": "音近陷阱：把 audio（語音）聯想到 radio（收音機）。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "audio guide adds much to exhibition ↔ Definitely—pointed out subtle brushwork details I would have missed",
+      "explanation": "問句詢問語音導覽是否有幫助，(A) 肯定它點出容易錯過的筆觸細節，精準契合藝廊導覽情境。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Why did the dancers dress in ink-black costumes instead of bright traditional colors?",
+      "stemZh": "為什麼舞者要穿墨黑色的服裝，而不是鮮豔的傳統色彩？",
+      "stemAudio": "sail-listening/audio/G2-L11/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think the dry cleaner lost my black winter coat.",
+          "zh": "我覺得乾洗店弄丟了我的黑色冬衣。",
+          "audio": "sail-listening/audio/G2-L11/r18_a.mp3",
+          "trap": "文意離題：只抓到 black 聯想到冬衣。"
+        },
+        {
+          "key": "B",
+          "text": "No, I'm not accustomed to waking up before six in the morning.",
+          "zh": "不，我不習慣早上六點前起床。",
+          "audio": "sail-listening/audio/G2-L11/r18_b.mp3",
+          "trap": "音近陷阱：把 costumes（戲服）聽成 accustomed（習慣的）！"
+        },
+        {
+          "key": "C",
+          "text": "Because our art teacher asked us to bring bright crayons tomorrow.",
+          "zh": "因為美術老師叫我們明天帶亮色蠟筆。",
+          "audio": "sail-listening/audio/G2-L11/r18_c.mp3",
+          "trap": "答非所問：被 bright 干擾而講帶蠟筆。"
+        },
+        {
+          "key": "D",
+          "text": "The director wanted their bodies to blend into the glowing strokes like living calligraphy.",
+          "zh": "導演希望他們的身軀融入發光的筆畫裡，宛如活生生的書法。",
+          "audio": "sail-listening/audio/G2-L11/r18_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why dress in ink-black costumes ↔ wanted their bodies to blend into glowing strokes like living calligraphy",
+      "explanation": "問句詢問舞台服裝選用墨黑色的用意，(D) 解釋導演想營造「人墨合一」的視覺意象，最合邏輯。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Would you like to visit the interactive calligraphy exhibit after our midterm exams end?",
+      "stemZh": "段考結束後，你想一起去逛那個互動書法展嗎？",
+      "stemAudio": "sail-listening/audio/G2-L11/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I already handed in my midterm essay to Mr. Lin.",
+          "zh": "對啊，我已經把期中報告交給林老師了。",
+          "audio": "sail-listening/audio/G2-L11/r19_a.mp3",
+          "trap": "答非所問：沒回應邀約，只講交報告。"
+        },
+        {
+          "key": "B",
+          "text": "Count me in—I've been dying to try the giant digital brush wall.",
+          "zh": "算我一份——我早就超想試試看那面巨型數位毛筆牆了。",
+          "audio": "sail-listening/audio/G2-L11/r19_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the emergency exit is right next to the elevator.",
+          "zh": "不，緊急出口就在電梯正旁邊。",
+          "audio": "sail-listening/audio/G2-L11/r19_c.mp3",
+          "trap": "音近陷阱：把 exhibit（展覽）誤聽成 exit（出口）！"
+        },
+        {
+          "key": "D",
+          "text": "Actually, I think the concert ended before ten o'clock.",
+          "zh": "其實我覺得演唱會十點前就結束了。",
+          "audio": "sail-listening/audio/G2-L11/r19_d.mp3",
+          "trap": "同字干擾：抓到 end 卻回應別場活動。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Would you like to visit the exhibit ↔ Count me in—dying to try the giant digital brush wall",
+      "explanation": "對方發出段考後看展邀約，(B) 用道地口語 Count me in（算我一份）欣然接受並表達期待，最自然。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What left the strongest impression on you from tonight's calligraphy trilogy?",
+      "stemZh": "今晚這場書法三部曲演出中，什麼地方留給你最深的印象？",
+      "stemAudio": "sail-listening/audio/G2-L11/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I think the waiter forgot to bring our espresso.",
+          "zh": "我覺得服務生忘了送我們的義式濃縮咖啡。",
+          "audio": "sail-listening/audio/G2-L11/r20_a.mp3",
+          "trap": "音近陷阱：把 impression（印象）聽成 espresso（濃縮咖啡）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, I pressed the elevator button twice already.",
+          "zh": "對啊，我已經按過兩次電梯按鈕了。",
+          "audio": "sail-listening/audio/G2-L11/r20_b.mp3",
+          "trap": "字根陷阱：把 impression 聯想到 press（按壓）。"
+        },
+        {
+          "key": "C",
+          "text": "The final solo—seeing the dancer twirl silently as ink faded into white light gave me chills.",
+          "zh": "最後那段獨舞——看舞者無聲旋轉、墨色漸融進白光裡，讓我感動到起雞皮疙瘩。",
+          "audio": "sail-listening/audio/G2-L11/r20_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "We'll probably leave the parking garage before the crowd rushes out.",
+          "zh": "我們大概會在散場人潮湧出前先開離停車場。",
+          "audio": "sail-listening/audio/G2-L11/r20_d.mp3",
+          "trap": "同字陷阱：把 left（留下）誤聯想到離開停車場。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "What left the strongest impression ↔ The final solo—dancer twirling silently as ink faded gave me chills",
+      "explanation": "對方詢問演出中最令人印象深刻的橋段，(C) 具體描繪壓軸獨舞帶來的震撼感動，完全切題。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Traditional calligraphy captures lively motion inside every single brushstroke.",
+      "zh": "傳統書法在每一道筆觸之中都捕捉了生動的氣韻流動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd01.mp3",
+      "hint": "留意開頭形容詞、第三人稱單數動詞字尾，以及句尾的複合名詞。",
+      "phraseNote": "capture motion（捕捉動態）；every single brushstroke（每一道筆觸）",
+      "tip": "brushstroke 中間兩個 s 相鄰，聽起來像單一長 /s/ 音，拼寫時別漏掉。"
+    },
+    {
+      "id": "fd02",
+      "text": "A skilled calligrapher senses subtle shifts in brush pressure effortlessly.",
+      "zh": "技藝精湛的書法家能毫不費力地感受下筆力道的微妙變化。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd02.mp3",
+      "hint": "注意含不發音字母的形容詞，以及句尾表達「毫不費力」的副詞。",
+      "phraseNote": "subtle shifts in pressure（力道的微妙變化）",
+      "tip": "subtle 中的 b 不發音；shifts 結尾的 /fts/ 連讀較輕，記得加上複數 -s。"
+    },
+    {
+      "id": "fd03",
+      "text": "Digital projectors bring ancient cursive script to life across dark backdrops.",
+      "zh": "數位投影機讓古老的草書字體在深色背景布幕上栩栩如生。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd03.mp3",
+      "hint": "留意「使……栩栩如生」的動詞片語，以及兩個複數名詞。",
+      "phraseNote": "bring ... to life（使……栩栩如生）；cursive script（草書字體）",
+      "tip": "projectors 與 backdrops 都是複數，仔細聽字尾的 /z/ 與 /s/ 尾音。"
+    },
+    {
+      "id": "fd04",
+      "text": "Performers whirl and twirl gracefully in harmony with gentle flute melodies.",
+      "zh": "舞者們隨著輕柔的長笛旋律和諧且優雅地旋轉起舞。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd04.mp3",
+      "hint": "注意兩個描述旋轉的並列動詞，以及表達「與……和諧」的片語。",
+      "phraseNote": "in harmony with（與……和諧一致）",
+      "tip": "whirl 與 twirl 押韻且母音相同，melodies 為複數（去 y 加 ies）。"
+    },
+    {
+      "id": "fd05",
+      "text": "Plain printed letters rarely reveal a writer's quiet inner intention.",
+      "zh": "平淡的印刷字體鮮少能展現書寫者沉靜的內在意圖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd05.mp3",
+      "hint": "留意句首同音字辨析，以及句中帶所有格的單數名詞。",
+      "phraseNote": "plain printed letters（平淡的印刷字體）；inner intention（內在意圖）",
+      "tip": "plain 別誤拼成 plane；writer's 的所有格撇號與字尾 s 別漏掉。"
+    },
+    {
+      "id": "fd06",
+      "text": "Her acclaimed trilogy blends classical ink art with fearless modern dance.",
+      "zh": "她備受讚譽的三部曲將古典水墨藝術與大膽的現代舞融為一體。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd06.mp3",
+      "hint": "注意「三部曲」的拼寫，以及「融合 A 與 B」的動詞搭配。",
+      "phraseNote": "blend A with B（將 A 與 B 融合）",
+      "tip": "acclaimed（備受讚譽的）結尾 /d/ 與 trilogy 連讀，blends 記得加第三人稱單數 s。"
+    },
+    {
+      "id": "fd07",
+      "text": "Silent pauses at times create an even stronger visual impression.",
+      "zh": "無聲的停頓有時反而能創造出更強烈的視覺印象。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd07.mp3",
+      "hint": "留意表示「有時」的兩字片語，以及比較級形容詞結構。",
+      "phraseNote": "at times（有時）；create a visual impression（創造視覺印象）",
+      "tip": "pauses 結尾唸 /zɪz/，與 at times 連音時容易含糊，靠複數主詞對應動詞 create 檢查。"
+    },
+    {
+      "id": "fd08",
+      "text": "Grinding ink slowly stands in sharp contrast to our rushed routines.",
+      "zh": "緩緩磨墨與我們匆忙的日常生活形成強烈對比。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd08.mp3",
+      "hint": "注意動名詞作主詞的用法，以及「形成強烈對比」的四字片語。",
+      "phraseNote": "stand in sharp contrast to（與……形成強烈對比）",
+      "tip": "rushed（匆忙的）字尾 -ed 發 /t/ 音，與 routines 連讀時特別容易漏聽。"
+    },
+    {
+      "id": "fd09",
+      "text": "Expressive brushwork and thoughtful pacing set this young artist apart.",
+      "zh": "富表現力的筆法與深思熟慮的節奏讓這位年輕藝術家脫穎而出。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd09.mp3",
+      "hint": "留意兩個形容詞的詞尾變化，以及句尾的片語動詞副詞。",
+      "phraseNote": "set ... apart（使……與眾不同；使脫穎而出）",
+      "tip": "主詞由 and 連接兩件事，因此動詞 set 不加 s；apart 是單字，別拆成 a part。"
+    },
+    {
+      "id": "fd10",
+      "text": "The lighting crew went the extra mile to match every movement.",
+      "zh": "燈光團隊加倍用心付出，只為精準契合每一個舞台動作。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd10.mp3",
+      "hint": "注意表示「加倍努力」的過去式慣用語，以及不定詞表目的。",
+      "phraseNote": "go the extra mile（加倍用心努力）",
+      "tip": "went the extra 連讀時 t 會弱化，熟悉 went the extra mile 整組片語就不易漏字。"
+    },
+    {
+      "id": "fd11",
+      "text": "Watching the master demonstrate his technique felt like a rare privilege.",
+      "zh": "觀看大師示範他的技法讓人覺得是難得的榮幸。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd11.mp3",
+      "hint": "留意感官動詞後的原形動詞，以及句尾表示「榮幸」的名詞。",
+      "phraseNote": "feel like a rare privilege（感覺像是難得的榮幸）",
+      "tip": "demonstrate 重音在第一音節；privilege 拼寫是 p-r-i-v-i-l-e-g-e，別拼成 priviledge。"
+    },
+    {
+      "id": "fd12",
+      "text": "Ancient calligraphers drew fresh inspiration from drifting clouds and flowing streams.",
+      "zh": "古代書法家從飄浮的雲朵與奔流的溪水中汲取新鮮靈感。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd12.mp3",
+      "hint": "注意不規則過去式動詞，以及兩個現在分詞作形容詞的對稱結構。",
+      "phraseNote": "draw inspiration from（從……汲取靈感）",
+      "tip": "drew 是 draw 的過去式，唸 /druː/；clouds 與 streams 均為複數名詞。"
+    },
+    {
+      "id": "fd13",
+      "text": "Dark silk robes helped the soloists blend into the glowing backdrop.",
+      "zh": "深色絲質長袍幫助獨舞者們融入發光的舞台背景之中。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd13.mp3",
+      "hint": "留意「融入」的片語動詞，以及區分「長袍」與「繩索」的拼法。",
+      "phraseNote": "blend into（融入……之中）",
+      "tip": "robes（長袍）尾音為濁音 /z/；soloists（獨舞者）字尾 /sts/ 連發要聽清複數。"
+    },
+    {
+      "id": "fd14",
+      "text": "True appreciation means looking beyond the surface to sense quiet grace.",
+      "zh": "真正的鑑賞意味著超越表面，去感受沉靜的優雅韻味。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd14.mp3",
+      "hint": "注意「超越表象」的三字片語，以及句尾抽象名詞的拼法。",
+      "phraseNote": "look beyond the surface（超越表面深入本質）",
+      "tip": "means 後接動名詞 looking；surface 結尾發 /fɪs/，別與 service 混淆。"
+    },
+    {
+      "id": "fd15",
+      "text": "Interactive projections have breathed new life into traditional East Asian art.",
+      "zh": "互動投影已經為傳統東亞藝術注入了嶄新生命。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd15.mp3",
+      "hint": "留意現在完成式動詞變化，以及專有名詞的大小寫規範。",
+      "phraseNote": "breathe new life into（為……注入新生命）",
+      "tip": "breathed 是動詞 breathe 的過去分詞，結尾加 d 唸 /briːðd/，East Asian 需大寫。"
+    },
+    {
+      "id": "fd16",
+      "text": "Soft lighting and faint ink scent shaped a deeply harmonious atmosphere.",
+      "zh": "柔和的燈光與淡淡的墨香營造出極為和諧的氛圍。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd16.mp3",
+      "hint": "注意同音字 scent 的拼法，以及句尾四音節名詞的拼寫。",
+      "phraseNote": "harmonious atmosphere（和諧的氛圍）",
+      "tip": "scent（氣味）與 sent、cent 同音，在墨香語境下應拼作 s-c-e-n-t。"
+    },
+    {
+      "id": "fd17",
+      "text": "That unforgettable finale left a lasting impression on the silent audience.",
+      "zh": "那場難忘的終幕在屏息的觀眾心中留下了深刻印象。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd17.mp3",
+      "hint": "留意「留下深刻印象」的固定搭配，以及表示「終幕」的詞彙。",
+      "phraseNote": "leave a lasting impression on（在……心中留下深刻印象）",
+      "tip": "finale（壓軸終幕）發音為 /fɪˈnæli/，別和 final 搞混。"
+    },
+    {
+      "id": "fd18",
+      "text": "Calligraphy now takes center stage inside museums and digital theaters worldwide.",
+      "zh": "書法如今在世界各地的博物館與數位劇場中站上舞台中心。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd18.mp3",
+      "hint": "注意表示「成為焦點」的三字片語，以及兩個複數場館名詞。",
+      "phraseNote": "take center stage（成為焦點；站上舞台中心）",
+      "tip": "takes 須配合單數主詞加 s；center stage 之間不加冠詞 the。"
+    },
+    {
+      "id": "fd19",
+      "text": "Despite modern tools, patience remains the core spirit of ink art.",
+      "zh": "儘管擁有現代工具，耐心依然是水墨藝術的核心精神。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L11/fd19.mp3",
+      "hint": "留意句首讓步介系詞，以及表示「仍然是」的連綴動詞。",
+      "phraseNote": "core spirit（核心精神）",
+      "tip": "Despite 後直接接名詞片語，不加 of；remains 配合單數主詞 patience 要加 s。"
+    },
+    {
+      "id": "fd20",
+      "text": "Creative brilliance shines brightest when artists honor tradition with open minds.",
+      "zh": "當藝術家以開放心胸致敬傳統時，創意的鋒芒最為耀眼。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L11/fd20.mp3",
+      "hint": "注意不可數名詞「光彩才華」，以及「致敬」的動詞拼寫。",
+      "phraseNote": "creative brilliance（創意光彩）；honor tradition（致敬傳統）",
+      "tip": "brilliance 結尾為 -ance；honor 的 h 不發音，別聽漏開頭的 h。"
+    }
+  ]
+}

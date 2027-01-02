@@ -1,0 +1,3095 @@
+{
+  "id": "G2-L06",
+  "num": 6,
+  "label": "第 06 回：瓶裝水時代的代價：便利背後的環境與文化帳單",
+  "enTitle": "The Bottled Water Boom and Its Environmental Price",
+  "relatedReading": "對應高二閱讀第 6 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "pilgrim",
+      "type": "word",
+      "pos": "n.",
+      "zh": "朝聖者；香客",
+      "colloc": "ancient pilgrims（古代朝聖者）",
+      "ex": "Centuries ago, tired pilgrims carried spring water home from mountain temples.",
+      "exZh": "數百年前，疲憊的朝聖者會從山中寺廟帶回泉水。",
+      "audioW": "sail-listening/audio/G2-L06/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "sacred",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "神聖的；宗教的；不可侵犯的",
+      "colloc": "a sacred spring（神聖的泉水）",
+      "ex": "Local legends described the clear valley stream as a sacred healing source.",
+      "exZh": "當地傳說將這條清澈的山谷溪流描述為神聖的療癒之源。",
+      "audioW": "sail-listening/audio/G2-L06/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "ceramic",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "陶瓷的；陶瓷器",
+      "colloc": "a ceramic jar（陶瓷罐）",
+      "ex": "Before glass factories expanded, merchants stored mineral water in sealed ceramic jugs.",
+      "exZh": "在玻璃工廠擴張之前，商人將礦泉水儲存在密封的陶瓷壺中。",
+      "audioW": "sail-listening/audio/G2-L06/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "flask",
+      "type": "word",
+      "pos": "n.",
+      "zh": "水壺；細頸瓶；隨身瓶",
+      "colloc": "an insulated metal flask（保溫金屬水壺）",
+      "ex": "Hannah brings a lightweight steel flask to school instead of buying plastic bottles.",
+      "exZh": "漢娜帶輕巧的不鏽鋼水壺上學，而不是購買塑膠瓶裝水。",
+      "audioW": "sail-listening/audio/G2-L06/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "tangible",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有形的；具體可見的；切實的",
+      "colloc": "tangible proof（具體可見的證據）",
+      "ex": "Travelers wanted a tangible reminder of the distant springs they had visited.",
+      "exZh": "旅人想要一件具體可見的紀念品，來記住他們造訪過的遠方泉源。",
+      "audioW": "sail-listening/audio/G2-L06/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "token",
+      "type": "word",
+      "pos": "n.",
+      "zh": "象徵；紀念品；代幣",
+      "colloc": "a token of gratitude（表達感謝的信物）",
+      "ex": "A small sealed bottle served as a cherished token of a spiritual journey.",
+      "exZh": "一小瓶密封的水曾是一趟心靈之旅的珍貴紀念物。",
+      "audioW": "sail-listening/audio/G2-L06/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "spiritual",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "精神的；心靈的；宗教的",
+      "colloc": "spiritual significance（心靈層面的意義）",
+      "ex": "For many early visitors, drinking spring water carried deep spiritual meaning.",
+      "exZh": "對許多早期訪客而言，飲用泉水具有深厚的心靈意義。",
+      "audioW": "sail-listening/audio/G2-L06/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "significance",
+      "type": "word",
+      "pos": "n.",
+      "zh": "重要性；意義；含義",
+      "colloc": "cultural significance（文化意義）",
+      "ex": "Our history teacher explained the cultural significance of ancient public bathhouses.",
+      "exZh": "我們的歷史老師解釋了古代公共浴場的文化意義。",
+      "audioW": "sail-listening/audio/G2-L06/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "spa",
+      "type": "word",
+      "pos": "n.",
+      "zh": "溫泉療養地；礦泉；水療館",
+      "colloc": "a famous European spa（著名的歐洲溫泉療養地）",
+      "ex": "Wealthy guests traveled across Europe to relax at fashionable mineral spa towns.",
+      "exZh": "富裕的賓客橫越歐洲，前往時髦的礦泉療養城鎮放鬆身心。",
+      "audioW": "sail-listening/audio/G2-L06/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "praise",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "讚美；稱讚；讚揚",
+      "colloc": "praise the mineral content（讚揚礦物質含量）",
+      "ex": "Early physicians often praised natural spring water for aiding digestion and recovery.",
+      "exZh": "早期醫師常讚揚天然泉水有助於消化與恢復元氣。",
+      "audioW": "sail-listening/audio/G2-L06/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "beneficial",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "有益的；有利的",
+      "colloc": "beneficial to your health（對你的健康有益）",
+      "ex": "Staying properly hydrated throughout the afternoon is highly beneficial for concentration.",
+      "exZh": "整個下午保持適當水分攝取對專注力極為有益。",
+      "audioW": "sail-listening/audio/G2-L06/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "boom",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "繁榮；急速增長；熱潮",
+      "colloc": "the bottled water boom（瓶裝水熱潮）",
+      "ex": "Clever marketing and cheap plastic fueled a massive bottled water boom worldwide.",
+      "exZh": "巧妙的行銷與廉價塑膠在全球推動了一股龐大的瓶裝水熱潮。",
+      "audioW": "sail-listening/audio/G2-L06/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "venture",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "冒險企業；商業投資；大膽嘗試",
+      "colloc": "a commercial venture（商業投資計畫）",
+      "ex": "Turning a quiet mountain spring into a global venture required steady funding.",
+      "exZh": "將一座寧靜的山泉轉型為全球商業事業需要穩定的資金。",
+      "audioW": "sail-listening/audio/G2-L06/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "backdrop",
+      "type": "word",
+      "pos": "n.",
+      "zh": "背景；時代背景；背景布幕",
+      "colloc": "a historical backdrop（歷史背景）",
+      "ex": "Commercial water sales grew rapidly against a backdrop of crowded industrial cities.",
+      "exZh": "在擁擠工業城市的時代背景下，商業瓶裝水銷量迅速成長。",
+      "audioW": "sail-listening/audio/G2-L06/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "sanitation",
+      "type": "word",
+      "pos": "n.",
+      "zh": "公共衛生；環境衛生設施",
+      "colloc": "poor urban sanitation（惡劣的城市衛生條件）",
+      "ex": "Upgrading urban sanitation systems dramatically reduced waterborne illnesses in modern cities.",
+      "exZh": "升級城市公共衛生系統大幅減少了現代都市的水媒疾病。",
+      "audioW": "sail-listening/audio/G2-L06/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "fatal",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "致命的；災難性的",
+      "colloc": "a fatal illness（致命疾病）",
+      "ex": "Polluted wells once caused fatal infections before cities installed proper filtration plants.",
+      "exZh": "在城市興建妥善的淨水廠之前，受汙染的水井曾引發致命感染。",
+      "audioW": "sail-listening/audio/G2-L06/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "outbreak",
+      "type": "word",
+      "pos": "n.",
+      "zh": "（疾病等）爆發",
+      "colloc": "a cholera outbreak（霍亂疫情爆發）",
+      "ex": "A severe cholera outbreak convinced city leaders to rebuild the water pipes.",
+      "exZh": "一場嚴重的霍亂疫情爆發說服了城市領導者重建輸水管線。",
+      "audioW": "sail-listening/audio/G2-L06/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "proper",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "適當的；正確的；妥善的",
+      "colloc": "proper waste disposal（妥善的廢棄物處理）",
+      "ex": "Without proper recycling facilities, millions of empty bottles end up in landfills.",
+      "exZh": "沒有妥善的回收設施，數百萬個空瓶最終會進入垃圾掩埋場。",
+      "audioW": "sail-listening/audio/G2-L06/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "manufacturing",
+      "type": "word",
+      "pos": "n.",
+      "zh": "製造業；大量生產製造",
+      "colloc": "bottle manufacturing（瓶身製造業）",
+      "ex": "Advances in glass and plastic manufacturing made bottled drinks affordable for everyone.",
+      "exZh": "玻璃與塑膠製造業的進步讓瓶裝飲品變得人人都負擔得起。",
+      "audioW": "sail-listening/audio/G2-L06/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "global",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "全球的；全世界的",
+      "colloc": "a global beverage market（全球飲品市場）",
+      "ex": "Bottled water has grown into a massive global industry worth billions annually.",
+      "exZh": "瓶裝水已成長為年產值數十億美元的龐大全球產業。",
+      "audioW": "sail-listening/audio/G2-L06/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "beverage",
+      "type": "word",
+      "pos": "n.",
+      "zh": "飲料；飲品",
+      "colloc": "a refreshing beverage（清涼的飲品）",
+      "ex": "Supermarket aisles now display dozens of flavored beverages beside plain bottled water.",
+      "exZh": "超市貨架如今在純瓶裝水旁陳列著數十種風味飲品。",
+      "audioW": "sail-listening/audio/G2-L06/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "banner",
+      "type": "word",
+      "pos": "n.",
+      "zh": "旗幟；橫幅；口號標語",
+      "colloc": "under the banner of wellness（打著健康養生的旗號）",
+      "ex": "Many brands advertise plain water under the banner of pure mountain freshness.",
+      "exZh": "許多品牌打著純淨山林清新的旗號來推銷普通飲用水。",
+      "audioW": "sail-listening/audio/G2-L06/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "authenticity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "真實性；道地；可靠度",
+      "colloc": "question the authenticity（質疑其真實性）",
+      "ex": "Critics began to question the authenticity of labels showing snow-covered mountain peaks.",
+      "exZh": "評論者開始質疑印有雪山峰景的瓶身標籤是否名副其實。",
+      "audioW": "sail-listening/audio/G2-L06/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "distinctive",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "獨特的；有特色的",
+      "colloc": "a distinctive bottle shape（獨特的瓶身造型）",
+      "ex": "Companies invest heavily in distinctive packaging so shoppers recognize their brand instantly.",
+      "exZh": "企業重金投入獨特包裝設計，好讓消費者一眼認出自家品牌。",
+      "audioW": "sail-listening/audio/G2-L06/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "container",
+      "type": "word",
+      "pos": "n.",
+      "zh": "容器；貨櫃",
+      "colloc": "a reusable container（可重複使用的容器）",
+      "ex": "Students are encouraged to bring a reusable container to the campus sports day.",
+      "exZh": "學校鼓勵學生在校園運動會當天攜帶可重複使用的水壺容器。",
+      "audioW": "sail-listening/audio/G2-L06/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "vast",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "龐大的；廣大的；巨大的",
+      "colloc": "vast amounts of plastic（龐大數量的塑膠）",
+      "ex": "Shipping bottled water across continents consumes vast quantities of fossil fuel.",
+      "exZh": "將瓶裝水跨洲海運消耗了極為龐大的化石燃料。",
+      "audioW": "sail-listening/audio/G2-L06/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "carbon",
+      "type": "word",
+      "pos": "n.",
+      "zh": "碳；碳元素",
+      "colloc": "cut carbon emissions（減少碳排放）",
+      "ex": "Drinking local filtered water helps households lower their annual carbon emissions.",
+      "exZh": "飲用當地過濾水有助於家庭降低每年的碳排放量。",
+      "audioW": "sail-listening/audio/G2-L06/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "contaminate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "汙染；弄髒；毒化",
+      "colloc": "contaminate local groundwater（汙染當地地下水）",
+      "ex": "Tiny plastic fragments can contaminate coastal waters and enter the marine food chain.",
+      "exZh": "微小的塑膠碎片會汙染沿岸水域並進入海洋食物鏈。",
+      "audioW": "sail-listening/audio/G2-L06/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "soil",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "土壤；土地；弄髒",
+      "colloc": "pollute surrounding soil（汙染周遭土壤）",
+      "ex": "Discarded plastic waste slowly breaks down and releases harmful chemicals into the soil.",
+      "exZh": "被丟棄的塑膠垃圾會緩慢分解，並將有害化學物質釋放到土壤中。",
+      "audioW": "sail-listening/audio/G2-L06/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "secondary",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "次要的；第二的；中等的",
+      "colloc": "become a secondary concern（變成次要考量）",
+      "ex": "When shoppers chase instant convenience, environmental damage often becomes a secondary concern.",
+      "exZh": "當消費者追逐即時便利時，環境損害往往淪為次要考量。",
+      "audioW": "sail-listening/audio/G2-L06/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "pressure",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "壓力；壓迫；施壓",
+      "colloc": "put pressure on cities（對城市造成壓力）",
+      "ex": "Mounting piles of plastic bottles put heavy pressure on local waste systems.",
+      "exZh": "堆積如山的塑膠瓶對當地垃圾處理系統造成沉重壓力。",
+      "audioW": "sail-listening/audio/G2-L06/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "emerge",
+      "type": "word",
+      "pos": "v.",
+      "zh": "出現；浮現；興起",
+      "colloc": "emerge as a major trend（興起成為主流趨勢）",
+      "ex": "Stylish insulated water bottles have emerged as a popular everyday campus accessory.",
+      "exZh": "時尚的保溫水壺已興起成為校園裡受歡迎的日常配件。",
+      "audioW": "sail-listening/audio/G2-L06/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "policy",
+      "type": "word",
+      "pos": "n.",
+      "zh": "政策；方針",
+      "colloc": "a strict campus policy（嚴格的校園政策）",
+      "ex": "Our school adopted a new green policy to cut plastic waste by half.",
+      "exZh": "我們學校採行了一項新的環保政策，目標將塑膠垃圾減半。",
+      "audioW": "sail-listening/audio/G2-L06/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "ban",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "禁止；禁令",
+      "colloc": "ban single-use bottles（禁止一次性瓶裝水）",
+      "ex": "Several national parks decided to ban bottled water sales near major hiking trails.",
+      "exZh": "好幾座國家公園決定在主要登山步道附近禁止販售瓶裝水。",
+      "audioW": "sail-listening/audio/G2-L06/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "principal",
+      "type": "word",
+      "pos": "adj./n.",
+      "zh": "主要的；首要的；校長",
+      "colloc": "the principal reason（主要原因）",
+      "ex": "Convenience remains the principal reason travelers grab bottled drinks at train stations.",
+      "exZh": "便利性仍是旅客在火車站隨手購買瓶裝飲品的主要原因。",
+      "audioW": "sail-listening/audio/G2-L06/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "part and parcel of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "成為……不可或缺的一部分",
+      "colloc": "part and parcel of modern life（現代生活不可或缺的一部分）",
+      "ex": "Grabbing a chilled bottle from a convenience store feels part and parcel of commuting.",
+      "exZh": "在超商隨手拿一瓶冰水，感覺已成為通勤生活不可或缺的一部分。",
+      "audioW": "sail-listening/audio/G2-L06/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "make a splash",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "引起轟動；大受矚目",
+      "colloc": "make a big splash online（在網路上引起轟動）",
+      "ex": "The designer water brand made a splash with its sleek glass bottle.",
+      "exZh": "這個設計師水品牌憑藉俐落的玻璃瓶身引起了轟動。",
+      "audioW": "sail-listening/audio/G2-L06/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "against the backdrop of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在……的時代背景下",
+      "colloc": "against the backdrop of urbanization（在都市化的背景下）",
+      "ex": "Bottled water gained trust against the backdrop of polluted nineteenth-century rivers.",
+      "exZh": "在十九世紀河川受汙染的背景下，瓶裝水贏得了大眾的信任。",
+      "audioW": "sail-listening/audio/G2-L06/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "turn to",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "改用……；轉而求助於……",
+      "colloc": "turn to filtered tap water（改喝過濾自來水）",
+      "ex": "After reading the waste report, many students turned to refillable steel bottles.",
+      "exZh": "讀完廢棄物報告後，許多學生改用可重複裝填的不鏽鋼水壺。",
+      "audioW": "sail-listening/audio/G2-L06/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "guard against",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "防範……；預防……",
+      "colloc": "guard against waterborne illness（防範水媒疾病）",
+      "ex": "Cities test public pipes daily to guard against harmful bacteria and chemical leaks.",
+      "exZh": "城市每天檢測公共水管，以防範有害細菌與化學物質外洩。",
+      "audioW": "sail-listening/audio/G2-L06/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "tap water",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "自來水",
+      "colloc": "safe municipal tap water（安全的市政自來水）",
+      "ex": "Blind taste tests showed most volunteers could not tell bottled water from tap water.",
+      "exZh": "盲測結果顯示，大多數志願者分辨不出瓶裝水與自來水的差別。",
+      "audioW": "sail-listening/audio/G2-L06/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "pave the way for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "為……鋪路；替……創造條件",
+      "colloc": "pave the way for mass production（為大量生產鋪路）",
+      "ex": "Lightweight plastic resin paved the way for cheap bottled drinks on every corner.",
+      "exZh": "輕量塑膠樹脂為街頭巷尾隨處可見的廉價瓶裝飲品鋪了路。",
+      "audioW": "sail-listening/audio/G2-L06/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "spring up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "如雨後春筍般出現；迅速湧現",
+      "colloc": "spring up overnight（一夜之間湧現）",
+      "ex": "Dozens of competing mineral water brands sprang up across Europe during the boom.",
+      "exZh": "在熱潮期間，數十個互相競爭的礦泉水品牌在歐洲如雨後春筍般湧現。",
+      "audioW": "sail-listening/audio/G2-L06/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "play a key role in",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在……中扮演關鍵角色",
+      "colloc": "play a key role in marketing（在行銷中扮演關鍵角色）",
+      "ex": "Clever advertising played a key role in turning plain water into a lifestyle symbol.",
+      "exZh": "巧妙的廣告在將白開水打造成生活品味象徵的過程中扮演了關鍵角色。",
+      "audioW": "sail-listening/audio/G2-L06/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "stand out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "脫穎而出；顯眼突出",
+      "colloc": "stand out on crowded shelves（在擁擠的貨架上脫穎而出）",
+      "ex": "Brands use bright labels and tall bottles to stand out on supermarket shelves.",
+      "exZh": "品牌運用鮮豔標籤與修長瓶身，好在超市貨架上脫穎而出。",
+      "audioW": "sail-listening/audio/G2-L06/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "pop up",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "紛紛出現；突然冒出",
+      "colloc": "pop up across the city（在全城各地紛紛出現）",
+      "ex": "Free water refill kiosks have begun to pop up near subway exits and parks.",
+      "exZh": "免費飲水補給亭已經開始在捷運出口與公園附近紛紛出現。",
+      "audioW": "sail-listening/audio/G2-L06/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "make a comeback",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "再度流行；捲土重來",
+      "colloc": "make a strong comeback（強勢再度流行）",
+      "ex": "Reusable metal canteens are making a comeback among eco-conscious high school students.",
+      "exZh": "可重複使用的金屬水壺正在有環保意識的高中生之間再度流行。",
+      "audioW": "sail-listening/audio/G2-L06/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "single-use plastic",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "一次性塑膠",
+      "colloc": "phase out single-use plastic（逐步淘汰一次性塑膠）",
+      "ex": "Replacing single-use plastic with sturdy flasks keeps thousands of bottles out of landfills.",
+      "exZh": "以堅固的水壺取代一次性塑膠，能讓數千個塑膠瓶免於進入掩埋場。",
+      "audioW": "sail-listening/audio/G2-L06/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "carbon footprint",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "碳足跡",
+      "colloc": "shrink your carbon footprint（縮小你的碳足跡）",
+      "ex": "Importing bottled water from distant islands leaves a surprisingly heavy carbon footprint.",
+      "exZh": "從遙遠島嶼進口瓶裝水會留下驚人沉重的碳足跡。",
+      "audioW": "sail-listening/audio/G2-L06/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "refill station",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "飲水補給站；免費裝水站",
+      "colloc": "a campus refill station（校園裝水站）",
+      "ex": "Installing a chilled refill station in every building encouraged students to bring flasks.",
+      "exZh": "在每棟大樓設置冰水補給站，鼓勵了學生自備水壺。",
+      "audioW": "sail-listening/audio/G2-L06/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L06/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Ancient pilgrims carried sacred spring water in sealed ceramic flasks as a tangible token.",
+      "zh": "古代朝聖者將神聖的泉水裝在密封的陶瓷瓶裡，作為具體可見的紀念物。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c01.mp3",
+      "tokens": [
+        "Ancient ",
+        {
+          "blank": "pilgrims"
+        },
+        " carried ",
+        {
+          "blank": "sacred"
+        },
+        " spring water in sealed ",
+        {
+          "blank": "ceramic"
+        },
+        " ",
+        {
+          "blank": "flasks"
+        },
+        " as a ",
+        {
+          "blank": "tangible"
+        },
+        " token."
+      ],
+      "choices": [
+        "ceramic",
+        "flags",
+        "programs",
+        "scared",
+        "dramatic",
+        "tangible",
+        "pilgrims",
+        "sacred",
+        "flasks"
+      ],
+      "phraseNote": "ceramic flasks（陶瓷瓶）與 tangible token（具體有形的紀念物）呼應瓶裝水最早的文化起源。",
+      "tip": "sacred（神聖的）與 scared（害怕的）只差一個字母順序，聽力中要靠長母音 /eɪ/ 分辨。"
+    },
+    {
+      "id": "c02",
+      "text": "Early visitors traveled to European spa towns because doctors praised mineral water as beneficial.",
+      "zh": "早期訪客前往歐洲溫泉療養鎮，因為醫師讚揚礦泉水對健康有益。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c02.mp3",
+      "tokens": [
+        "Early ",
+        {
+          "blank": "visitors"
+        },
+        " traveled to European ",
+        {
+          "blank": "spa"
+        },
+        " towns because doctors ",
+        {
+          "blank": "praised"
+        },
+        " ",
+        {
+          "blank": "mineral"
+        },
+        " water as ",
+        {
+          "blank": "beneficial"
+        },
+        "."
+      ],
+      "choices": [
+        "raised",
+        "spar",
+        "beneficial",
+        "spa",
+        "visitors",
+        "artificial",
+        "mineral",
+        "praised",
+        "advisors"
+      ],
+      "phraseNote": "praise A as B（稱讚 A 為 B）；beneficial（有益的）是高二環境與健康議題高頻字。",
+      "tip": "praised（讚揚）與 raised（舉起／扶養）只差字首 /p/ 氣音，搭配語意能迅速確認。"
+    },
+    {
+      "id": "c03",
+      "text": "Against the backdrop of poor sanitation, deadly cholera outbreaks pushed cities toward bottled water.",
+      "zh": "在公共衛生惡劣的時代背景下，致命的霍亂疫情迫使城市轉向瓶裝水。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c03.mp3",
+      "tokens": [
+        "Against the ",
+        {
+          "blank": "backdrop"
+        },
+        " of poor ",
+        {
+          "blank": "sanitation"
+        },
+        ", ",
+        {
+          "blank": "deadly"
+        },
+        " cholera ",
+        {
+          "blank": "outbreaks"
+        },
+        " ",
+        {
+          "blank": "pushed"
+        },
+        " cities toward bottled water."
+      ],
+      "choices": [
+        "outbreaks",
+        "station",
+        "pushed",
+        "backdrop",
+        "backup",
+        "daily",
+        "breaks",
+        "deadly",
+        "sanitation"
+      ],
+      "phraseNote": "against the backdrop of（在……的背景下）是進階敘述歷史成因的常用片語。",
+      "tip": "sanitation（公共衛生）有四個音節，重音在 -ta-，別和 station（車站）混淆。"
+    },
+    {
+      "id": "c04",
+      "text": "Without proper filtration plants, polluted city wells could trigger fatal illnesses almost overnight.",
+      "zh": "沒有妥善的淨水廠，受汙染的城市水井幾乎一夜之間就可能引發致命疾病。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c04.mp3",
+      "tokens": [
+        "Without ",
+        {
+          "blank": "proper"
+        },
+        " ",
+        {
+          "blank": "filtration"
+        },
+        " plants, ",
+        {
+          "blank": "polluted"
+        },
+        " city wells could ",
+        {
+          "blank": "trigger"
+        },
+        " ",
+        {
+          "blank": "fatal"
+        },
+        " illnesses almost overnight."
+      ],
+      "choices": [
+        "final",
+        "filtration",
+        "proper",
+        "fatal",
+        "trigger",
+        "diluted",
+        "polluted",
+        "popular",
+        "frustration"
+      ],
+      "phraseNote": "proper（妥善的、適當的）；fatal（致命的）常與 illness、mistake 或 accident 搭配。",
+      "tip": "fatal（致命的）與 final（最終的）母音與子音結構相近，留意第一音節的 /eɪ/ 音。"
+    },
+    {
+      "id": "c05",
+      "text": "Modern manufacturing paved the way for a global beverage boom that changed shopping habits.",
+      "zh": "現代製造業為一場全球飲品熱潮鋪了路，也改變了消費者的購物習慣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c05.mp3",
+      "tokens": [
+        "Modern ",
+        {
+          "blank": "manufacturing"
+        },
+        " ",
+        {
+          "blank": "paved"
+        },
+        " the way for a ",
+        {
+          "blank": "global"
+        },
+        " ",
+        {
+          "blank": "beverage"
+        },
+        " ",
+        {
+          "blank": "boom"
+        },
+        " that changed shopping habits."
+      ],
+      "choices": [
+        "local",
+        "beverage",
+        "paved",
+        "average",
+        "global",
+        "managing",
+        "saved",
+        "boom",
+        "manufacturing"
+      ],
+      "phraseNote": "pave the way for（為……鋪路）；beverage（飲品）是較正式的說法，常出現在新聞與考題。",
+      "tip": "beverage（飲品）與 average（平均）韻腳相似，注意開頭的 /b/ 濁音。"
+    },
+    {
+      "id": "c06",
+      "text": "Clever marketing played a key role in turning ordinary water into a luxury venture.",
+      "zh": "巧妙的行銷在將普通飲用水轉化為精品商業事業的過程中扮演了關鍵角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c06.mp3",
+      "tokens": [
+        "Clever ",
+        {
+          "blank": "marketing"
+        },
+        " played a key ",
+        {
+          "blank": "role"
+        },
+        " in turning ",
+        {
+          "blank": "ordinary"
+        },
+        " water into a ",
+        {
+          "blank": "luxury"
+        },
+        " ",
+        {
+          "blank": "venture"
+        },
+        "."
+      ],
+      "choices": [
+        "luxury",
+        "marketing",
+        "orderly",
+        "ordinary",
+        "rule",
+        "venture",
+        "adventure",
+        "role",
+        "marking"
+      ],
+      "phraseNote": "play a key role in + V-ing（在……中扮演關鍵角色）；venture 在此指「商業投資」。",
+      "tip": "role（角色）發 /roʊl/，rule（規則）發 /ruːl/，在聽力克漏字裡常成對出現考辨音。"
+    },
+    {
+      "id": "c07",
+      "text": "Brands advertise plain water under the banner of mountain purity to claim genuine authenticity.",
+      "zh": "品牌打著山林純淨的旗號推銷普通飲用水，藉以宣稱真正的道地品質。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c07.mp3",
+      "tokens": [
+        "Brands ",
+        {
+          "blank": "advertise"
+        },
+        " plain water under the ",
+        {
+          "blank": "banner"
+        },
+        " of mountain ",
+        {
+          "blank": "purity"
+        },
+        " to ",
+        {
+          "blank": "claim"
+        },
+        " genuine ",
+        {
+          "blank": "authenticity"
+        },
+        "."
+      ],
+      "choices": [
+        "manner",
+        "banner",
+        "authenticity",
+        "priority",
+        "advise",
+        "authority",
+        "advertise",
+        "claim",
+        "purity"
+      ],
+      "phraseNote": "under the banner of（打著……的旗號／口號）；authenticity（真實性、道地）。",
+      "tip": "authenticity（真實性）與 authority（權威）字首與字尾極像，要聽清中間的 /θen/ 音。"
+    },
+    {
+      "id": "c08",
+      "text": "Designer water labels use distinctive shapes to stand out on crowded supermarket shelves.",
+      "zh": "設計師水品牌運用獨特造型，好在擁擠的超市貨架上脫穎而出。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c08.mp3",
+      "tokens": [
+        "Designer water ",
+        {
+          "blank": "labels"
+        },
+        " use ",
+        {
+          "blank": "distinctive"
+        },
+        " shapes to ",
+        {
+          "blank": "stand"
+        },
+        " out on ",
+        {
+          "blank": "crowded"
+        },
+        " supermarket ",
+        {
+          "blank": "shelves"
+        },
+        "."
+      ],
+      "choices": [
+        "stay",
+        "crowded",
+        "instinctive",
+        "labels",
+        "tables",
+        "shelves",
+        "shells",
+        "distinctive",
+        "stand"
+      ],
+      "phraseNote": "stand out（脫穎而出）；distinctive（獨特的、有特色的）常搭配 design、flavor 或 shape。",
+      "tip": "shelves（貨架，複數）尾音有 /vz/，別和 shells（貝殼）聽混。"
+    },
+    {
+      "id": "c09",
+      "text": "The new sparkling brand made a splash online despite tasting almost identical to tap water.",
+      "zh": "這款新的氣泡水品牌在網路上引起轟動，儘管喝起來幾乎和自來水一模一樣。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c09.mp3",
+      "tokens": [
+        "The new ",
+        {
+          "blank": "sparkling"
+        },
+        " brand made a ",
+        {
+          "blank": "splash"
+        },
+        " online ",
+        {
+          "blank": "despite"
+        },
+        " tasting almost ",
+        {
+          "blank": "identical"
+        },
+        " to ",
+        {
+          "blank": "tap"
+        },
+        " water."
+      ],
+      "choices": [
+        "identical",
+        "despite",
+        "medical",
+        "flash",
+        "sparkling",
+        "splash",
+        "beside",
+        "speaking",
+        "tap"
+      ],
+      "phraseNote": "make a splash（引起轟動、大受注目）；identical to（與……完全相同）。",
+      "tip": "despite（儘管）後直接接名詞或動名詞，聽力中常與 beside（在旁邊）形成干擾。"
+    },
+    {
+      "id": "c10",
+      "text": "Shipping heavy plastic containers across vast oceans leaves a surprisingly huge carbon footprint.",
+      "zh": "將沉重的塑膠容器跨過廣大海洋運送，會留下驚人龐大的碳足跡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c10.mp3",
+      "tokens": [
+        "Shipping ",
+        {
+          "blank": "heavy"
+        },
+        " plastic ",
+        {
+          "blank": "containers"
+        },
+        " across ",
+        {
+          "blank": "vast"
+        },
+        " oceans leaves a ",
+        {
+          "blank": "surprisingly"
+        },
+        " huge ",
+        {
+          "blank": "carbon"
+        },
+        " footprint."
+      ],
+      "choices": [
+        "fast",
+        "vast",
+        "carbon",
+        "cartoon",
+        "healthy",
+        "surprisingly",
+        "entertainers",
+        "containers",
+        "heavy"
+      ],
+      "phraseNote": "vast oceans（廣大海洋）；carbon footprint（碳足跡）是高二環境素養必考詞組。",
+      "tip": "vast（廣大的）字首為咬唇濁音 /v/，fast（快速的）為清音 /f/，搭配名詞語意可輔助判斷。"
+    },
+    {
+      "id": "c11",
+      "text": "Discarded single-use bottles break into tiny fragments that contaminate both soil and coastal waters.",
+      "zh": "被丟棄的一次性水瓶會裂解成微小碎片，同時汙染土壤與沿岸水域。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c11.mp3",
+      "tokens": [
+        {
+          "blank": "Discarded"
+        },
+        " single-use bottles break into tiny ",
+        {
+          "blank": "fragments"
+        },
+        " that ",
+        {
+          "blank": "contaminate"
+        },
+        " both ",
+        {
+          "blank": "soil"
+        },
+        " and ",
+        {
+          "blank": "coastal"
+        },
+        " waters."
+      ],
+      "choices": [
+        "oil",
+        "Discarded",
+        "fragments",
+        "contain",
+        "Regarding",
+        "soil",
+        "contaminate",
+        "coastal",
+        "arguments"
+      ],
+      "phraseNote": "contaminate（汙染、毒化）；break into tiny fragments（裂解成微小碎片）。",
+      "tip": "soil（土壤）與 oil（油）只差開頭的 /s/ 音，連讀時要特別留心前一個字的收尾。"
+    },
+    {
+      "id": "c12",
+      "text": "When instant convenience comes first, long-term environmental damage often becomes a secondary concern.",
+      "zh": "當即時便利擺在第一位時，長期的環境損害往往會淪為次要考量。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c12.mp3",
+      "tokens": [
+        "When ",
+        {
+          "blank": "instant"
+        },
+        " ",
+        {
+          "blank": "convenience"
+        },
+        " comes first, long-term environmental ",
+        {
+          "blank": "damage"
+        },
+        " often becomes a ",
+        {
+          "blank": "secondary"
+        },
+        " ",
+        {
+          "blank": "concern"
+        },
+        "."
+      ],
+      "choices": [
+        "damage",
+        "concern",
+        "manage",
+        "convenience",
+        "secretary",
+        "confidence",
+        "instant",
+        "constant",
+        "secondary"
+      ],
+      "phraseNote": "secondary concern（次要考量）；instant convenience（即時便利）點出消費心態。",
+      "tip": "secondary（次要的）與 secretary（秘書）音節數與尾音相似，注意中間的 /kən/ 音。"
+    },
+    {
+      "id": "c13",
+      "text": "Billions of empty plastic bottles put immense pressure on overcrowded municipal recycling systems.",
+      "zh": "數十億個空塑膠瓶對過度擁擠的市政回收系統造成龐大壓力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c13.mp3",
+      "tokens": [
+        "Billions of ",
+        {
+          "blank": "empty"
+        },
+        " plastic bottles put ",
+        {
+          "blank": "immense"
+        },
+        " ",
+        {
+          "blank": "pressure"
+        },
+        " on overcrowded ",
+        {
+          "blank": "municipal"
+        },
+        " recycling ",
+        {
+          "blank": "systems"
+        },
+        "."
+      ],
+      "choices": [
+        "pleasure",
+        "symptoms",
+        "intense",
+        "pressure",
+        "empty",
+        "immense",
+        "systems",
+        "plenty",
+        "municipal"
+      ],
+      "phraseNote": "put pressure on（對……造成壓力）；systems（系統）與 symptoms（症狀）常互為聽力干擾項。",
+      "tip": "pressure（壓力）字首是 /pr/、中間發 /ʃ/，別和 pleasure（樂趣，中間發 /ʒ/）搞混。"
+    },
+    {
+      "id": "c14",
+      "text": "Dozens of competing water ventures sprang up after affordable plastic resins entered the market.",
+      "zh": "在平價塑膠樹脂進入市場後，數十家互相競爭的飲用水企業如雨後春筍般出現。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c14.mp3",
+      "tokens": [
+        "Dozens of ",
+        {
+          "blank": "competing"
+        },
+        " water ",
+        {
+          "blank": "ventures"
+        },
+        " ",
+        {
+          "blank": "sprang"
+        },
+        " up after ",
+        {
+          "blank": "affordable"
+        },
+        " plastic resins ",
+        {
+          "blank": "entered"
+        },
+        " the market."
+      ],
+      "choices": [
+        "affordable",
+        "entered",
+        "features",
+        "completing",
+        "portable",
+        "competing",
+        "spread",
+        "sprang",
+        "ventures"
+      ],
+      "phraseNote": "spring up（如雨後春筍般出現）的過去式為 sprang up，聽力中要能聽出不規則變化。",
+      "tip": "competing（競爭的）與 completing（完成的）只差一個 /l/ 音，配合 ventures 語意更明確。"
+    },
+    {
+      "id": "c15",
+      "text": "Grabbing a cold bottle at the station has become part and parcel of busy commuting.",
+      "zh": "在車站隨手買一瓶冰水，已成為忙碌通勤生活不可或缺的一部分。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c15.mp3",
+      "tokens": [
+        {
+          "blank": "Grabbing"
+        },
+        " a cold bottle at the ",
+        {
+          "blank": "station"
+        },
+        " has become part and ",
+        {
+          "blank": "parcel"
+        },
+        " of ",
+        {
+          "blank": "busy"
+        },
+        " ",
+        {
+          "blank": "commuting"
+        },
+        "."
+      ],
+      "choices": [
+        "busy",
+        "Dropping",
+        "commuting",
+        "nation",
+        "parcel",
+        "computing",
+        "station",
+        "Grabbing",
+        "partial"
+      ],
+      "phraseNote": "part and parcel of（……不可或缺的一部分）；commuting（通勤）常與 computing（運算）混淆。",
+      "tip": "parcel（包裹；部分）發 /ˈpɑːrsəl/，partial（部分的）發 /ˈpɑːrʃəl/，注意中間子音差異。"
+    },
+    {
+      "id": "c16",
+      "text": "After strict audits proved tap water safe, worried residents gradually turned to home filters.",
+      "zh": "在嚴格檢驗證明自來水安全無虞後，憂心的居民逐漸改用家用濾水器。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c16.mp3",
+      "tokens": [
+        "After ",
+        {
+          "blank": "strict"
+        },
+        " ",
+        {
+          "blank": "audits"
+        },
+        " proved tap water safe, worried ",
+        {
+          "blank": "residents"
+        },
+        " ",
+        {
+          "blank": "gradually"
+        },
+        " turned to home ",
+        {
+          "blank": "filters"
+        },
+        "."
+      ],
+      "choices": [
+        "gradually",
+        "fillers",
+        "residents",
+        "filters",
+        "strict",
+        "habits",
+        "direct",
+        "presidents",
+        "audits"
+      ],
+      "phraseNote": "turn to（改用、轉向求助於）；strict audits（嚴格稽核／檢驗）。",
+      "tip": "residents（居民）與 presidents（總統）只差字首 /p/，filters（濾水器）別聽成 fillers。"
+    },
+    {
+      "id": "c17",
+      "text": "Free chilled refill stations have begun to pop up outside libraries and metro exits.",
+      "zh": "免費的冰水補給站已經開始在圖書館與捷運出口外紛紛出現。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c17.mp3",
+      "tokens": [
+        "Free ",
+        {
+          "blank": "chilled"
+        },
+        " ",
+        {
+          "blank": "refill"
+        },
+        " ",
+        {
+          "blank": "stations"
+        },
+        " have begun to ",
+        {
+          "blank": "pop"
+        },
+        " up outside libraries and metro ",
+        {
+          "blank": "exits"
+        },
+        "."
+      ],
+      "choices": [
+        "statues",
+        "reveal",
+        "refill",
+        "pop",
+        "stations",
+        "exists",
+        "chilled",
+        "filled",
+        "exits"
+      ],
+      "phraseNote": "pop up（紛紛出現、突然冒出）；refill station（飲水補給站）是永續城市常見設施。",
+      "tip": "exits（出口，名詞複數）發 /ˈeksɪts/，exists（存在，動詞）重音在第二音節 /ɪɡˈzɪsts/。"
+    },
+    {
+      "id": "c18",
+      "text": "Stylish insulated steel flasks are making a strong comeback among eco-conscious teenagers today.",
+      "zh": "時尚的不鏽鋼保溫水壺如今正在具備環保意識的青少年之間強勢再度流行。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c18.mp3",
+      "tokens": [
+        {
+          "blank": "Stylish"
+        },
+        " ",
+        {
+          "blank": "insulated"
+        },
+        " steel ",
+        {
+          "blank": "flasks"
+        },
+        " are making a strong ",
+        {
+          "blank": "comeback"
+        },
+        " among eco-conscious ",
+        {
+          "blank": "teenagers"
+        },
+        " today."
+      ],
+      "choices": [
+        "teenagers",
+        "isolated",
+        "tasks",
+        "insulated",
+        "Stylish",
+        "flasks",
+        "feedback",
+        "Selfish",
+        "comeback"
+      ],
+      "phraseNote": "make a comeback（再度流行、捲土重來）；insulated（隔熱保溫的）與 isolated（孤立的）易混。",
+      "tip": "insulated（保溫的）重音在首音節 /ˈɪn/，isolated（孤立的）首音節發 /ˈaɪ/。"
+    },
+    {
+      "id": "c19",
+      "text": "Our school principal introduced a bold policy to ban single-use bottles during sports events.",
+      "zh": "我們學校的校長推出一項大膽政策，在運動賽事期間禁止一次性瓶裝水。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/c19.mp3",
+      "tokens": [
+        "Our school ",
+        {
+          "blank": "principal"
+        },
+        " ",
+        {
+          "blank": "introduced"
+        },
+        " a bold ",
+        {
+          "blank": "policy"
+        },
+        " to ",
+        {
+          "blank": "ban"
+        },
+        " single-use bottles during sports ",
+        {
+          "blank": "events"
+        },
+        "."
+      ],
+      "choices": [
+        "introduced",
+        "policy",
+        "plan",
+        "produced",
+        "principle",
+        "principal",
+        "ban",
+        "events",
+        "police"
+      ],
+      "phraseNote": "principal（校長；主要的）與 principle（原則）完全同音，必須靠前後文與詞性辨別。",
+      "tip": "policy（政策）重音在第一音節 /ˈpɑː/，police（警察）重音在第二音節 /pəˈliːs/。"
+    },
+    {
+      "id": "c20",
+      "text": "Testing neighborhood pipes regularly helps city engineers guard against leaks and preserve public trust.",
+      "zh": "定期檢測社區水管有助於城市工程師防範滲漏，並維繫大眾的信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/c20.mp3",
+      "tokens": [
+        "Testing neighborhood pipes ",
+        {
+          "blank": "regularly"
+        },
+        " helps city ",
+        {
+          "blank": "engineers"
+        },
+        " ",
+        {
+          "blank": "guard"
+        },
+        " against ",
+        {
+          "blank": "leaks"
+        },
+        " and ",
+        {
+          "blank": "preserve"
+        },
+        " public trust."
+      ],
+      "choices": [
+        "regularly",
+        "engineers",
+        "leaks",
+        "guard",
+        "volunteers",
+        "preserve",
+        "lakes",
+        "rarely",
+        "guide"
+      ],
+      "phraseNote": "guard against（防範、預防）；leaks（滲漏）長母音 /iː/ 與 lakes（湖泊）/eɪ/ 形成對比。",
+      "tip": "guard（防範）發 /ɡɑːrd/，guide（引導）發 /ɡaɪd/，後接 against 時必為 guard。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "tangible / token",
+      "sentence": "Early pilgrims didn't bottle spring water for convenience; they carried it home as a tangible token of spiritual blessing.",
+      "sentenceZh": "早期的朝聖者裝取泉水並不是為了圖方便，而是為了把它帶回家作為心靈祝福的具體象徵。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m01.mp3",
+      "prompt": "說話者想強調早期朝聖者攜帶泉水的真正動機是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為長途步行時缺乏乾淨飲水，不得不自備水源"
+        },
+        {
+          "key": "B",
+          "text": "為了保存具有宗教與心靈象徵意義的具體紀念物"
+        },
+        {
+          "key": "C",
+          "text": "為了把山區泉水運回城鎮高價轉售以賺取旅費"
+        },
+        {
+          "key": "D",
+          "text": "因為當時政府強制規定香客必須將泉水帶回檢驗"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "didn't ... for convenience; they carried it home as a tangible token 明確否定便利性，指出宗教象徵意義才是初衷。",
+      "phraseNote": "tangible token（有形的信物／象徵）；spiritual blessing（心靈祝福）",
+      "tip": "聽到 didn't A; they B 的對比結構時，重點一定落在分號後面的真正原因。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "spa / beneficial",
+      "sentence": "Although European spa resorts praised mineral water as a miracle cure, modern nutritionists note that ordinary clean water hydrates the body just as well.",
+      "sentenceZh": "雖然歐洲溫泉療養勝地把礦泉水讚譽為神奇療法，但現代營養師指出，普通的乾淨飲用水補水效果一樣好。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m02.mp3",
+      "prompt": "關於礦泉水的功效，說話者透過現代營養師傳達了什麼觀點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "礦泉水確實比普通飲用水更能迅速治癒慢性疾病"
+        },
+        {
+          "key": "B",
+          "text": "只有歐洲天然溫泉區的泉水才符合現代衛生標準"
+        },
+        {
+          "key": "C",
+          "text": "一般自來水缺乏人體必需營養，長期飲用並不健康"
+        },
+        {
+          "key": "D",
+          "text": "就身體補水而言，普通乾淨飲水與礦泉水並無明顯差距"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Although 讓步帶出過往誇張宣傳，後句轉折指出普通乾淨飲水補水效果一樣好（just as well）。",
+      "phraseNote": "miracle cure（神奇療法）；hydrate the body（為身體補水）",
+      "tip": "Although 子句通常只是背景或迷思，真正立場要看逗號後的主要子句。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "against the backdrop of / sanitation",
+      "sentence": "It's easy to criticize bottled water today, yet it originally gained popularity against the backdrop of dirty city pipes and fatal cholera outbreaks.",
+      "sentenceZh": "今天要批評瓶裝水很容易，但它最初會受到歡迎，其實是在城市水管汙穢與致命霍亂爆發的背景下。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m03.mp3",
+      "prompt": "說話者提及過去的霍亂疫情與汙穢水管，主要目的是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "說明瓶裝水在歷史初期興起有其合理的公衛背景"
+        },
+        {
+          "key": "B",
+          "text": "主張現代城市的水管品質仍像十九世紀一樣危險"
+        },
+        {
+          "key": "C",
+          "text": "建議消費者在任何時期都應該優先選擇瓶裝飲料"
+        },
+        {
+          "key": "D",
+          "text": "批評歷史學家過度誇大過去傳染病對城市的衝擊"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "It's easy to criticize..., yet it originally gained popularity against the backdrop of... 展現客觀歷史脈絡，非一味否定。",
+      "phraseNote": "against the backdrop of（在……的背景下）；fatal outbreak（致命疫情爆發）",
+      "tip": "聽到 yet 轉折詞時，代表說話者要補充另一個常被忽略的重要面向。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "manufacturing / pave the way for",
+      "sentence": "Cheap plastic manufacturing didn't just lower retail prices—it paved the way for a throwaway habit that cities are still struggling to clean up.",
+      "sentenceZh": "廉價塑膠製造業不只是壓低了零售價格——它還為一種即用即丟的習慣鋪了路，讓城市至今仍疲於清理。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m04.mp3",
+      "prompt": "說話者對廉價塑膠製造帶來的影響抱持什麼態度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高度讚許，認為低價水瓶大幅提升了都市居民福祉"
+        },
+        {
+          "key": "B",
+          "text": "保持中立，認為清理垃圾本就是市政府的例行工作"
+        },
+        {
+          "key": "C",
+          "text": "帶有批判，認為它助長了難以善後的即用即丟文化"
+        },
+        {
+          "key": "D",
+          "text": "感到樂觀，認為各城市很快就能徹底消化塑膠廢棄物"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "didn't just lower prices—it paved the way for a throwaway habit ... struggling to clean up 強烈點出負面後果。",
+      "phraseNote": "pave the way for（為……鋪路）；throwaway habit（用完即丟的習慣）",
+      "tip": "didn't just A—it B 句型常把真正要批判或強調的深層影響放在破折號後面。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "authenticity / banner",
+      "sentence": "Before you pay triple for a bottle showing snow-capped peaks, check the fine print—many brands simply filter municipal tap water under a nature banner.",
+      "sentenceZh": "在你為了印有雪山峰景的瓶裝水多付三倍價錢之前，先看看小字說明——許多品牌只是把市政自來水過濾後打著天然旗號販售。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m05.mp3",
+      "prompt": "說話者想提醒消費者注意什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "許多高價瓶裝水其實只是過濾後的自來水包裝而成"
+        },
+        {
+          "key": "B",
+          "text": "印有雪山圖案的瓶裝水必定取自高海拔冰川泉源"
+        },
+        {
+          "key": "C",
+          "text": "市政自來水必須經過三道過濾才能達到飲用標準"
+        },
+        {
+          "key": "D",
+          "text": "消費者應該根據瓶身風景設計來判斷水質的優劣"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "check the fine print—many brands simply filter municipal tap water 揭穿高價瓶裝水的行銷話術。",
+      "phraseNote": "fine print（包裝或合約上的小字條款）；under a nature banner（打著天然旗號）",
+      "tip": "聽到 Before you pay... check the fine print，幾乎一定是提醒消費者別掉進行銷陷阱。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "play a key role in / distinctive",
+      "sentence": "Since plain water looks and tastes almost the same across brands, distinctive packaging plays a key role in convincing shoppers to spend extra.",
+      "sentenceZh": "由於各品牌的純水外觀與味道幾乎一樣，獨特的包裝設計便在說服消費者多花錢這件事上扮演了關鍵角色。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m06.mp3",
+      "prompt": "根據說話者的看法，為什麼瓶裝水業者如此重視獨特包裝？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為特殊材質的瓶身能讓純水保存數十年不變質"
+        },
+        {
+          "key": "B",
+          "text": "因為法律規定不同產地的水源必須採用不同瓶型"
+        },
+        {
+          "key": "C",
+          "text": "因為產品本身差異極小，只能靠外型吸引顧客溢價購買"
+        },
+        {
+          "key": "D",
+          "text": "因為獨特造型能減少塑膠用量並大幅降低生產成本"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Since plain water looks and tastes almost the same... distinctive packaging plays a key role 指出包裝是溢價主因。",
+      "phraseNote": "play a key role in（在……中扮演關鍵角色）；spend extra（多花錢）",
+      "tip": "注意因果連接詞 Since（既然、因為），它直接解釋了業者重金做包裝的動機。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "tap water",
+      "sentence": "In blind taste tests on campus, nearly three-quarters of our students couldn't tell expensive imported water from chilled local tap water.",
+      "sentenceZh": "在校園盲測中，將近四分之三的學生分辨不出昂貴進口水與冰涼的當地自來水有什麼差別。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m07.mp3",
+      "prompt": "這項校園盲測結果最能支持哪一項推論？",
+      "options": [
+        {
+          "key": "A",
+          "text": "多數學生偏好進口水遠勝於學校提供的過濾自來水"
+        },
+        {
+          "key": "B",
+          "text": "當地自來水只有在加熱煮沸後才會喝起來像進口水"
+        },
+        {
+          "key": "C",
+          "text": "昂貴進口水因長途海運而失去了原本的礦物質風味"
+        },
+        {
+          "key": "D",
+          "text": "進口瓶裝水在口感上的優勢可能沒有人們想像中明顯"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "nearly three-quarters couldn't tell A from B（近四分之三分辨不出差異），直接削弱進口水較好喝的迷思。",
+      "phraseNote": "blind taste test（盲測）；tell A from B（分辨 A 與 B）",
+      "tip": "tell A from B 是聽力常考片語，意思是「區分、辨別」，別誤聽成「告訴」。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "vast / carbon footprint",
+      "sentence": "What troubles environmental scientists most isn't just the empty bottle left behind, but the vast carbon footprint created by making and shipping it.",
+      "sentenceZh": "最令環境科學家憂心的不只是留下的空瓶本身，更是製造與運送它所產生的龐大碳足跡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m08.mp3",
+      "prompt": "環境科學家對瓶裝水最核心的擔憂是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "回收場空間不足，導致空瓶無法在當地妥善分類"
+        },
+        {
+          "key": "B",
+          "text": "瓶裝水從製造到運輸全程累積了極為龐大的碳排放"
+        },
+        {
+          "key": "C",
+          "text": "塑膠瓶在低溫運輸過程中容易破裂並造成水資源浪費"
+        },
+        {
+          "key": "D",
+          "text": "科學家之間對如何計算單一水瓶的重量仍缺乏共識"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "isn't just A, but B（不只是 A，更是 B）將焦點從可見的垃圾延伸至看不見的製造與運輸碳足跡。",
+      "phraseNote": "vast carbon footprint（龐大的碳足跡）；leave behind（留下）",
+      "tip": "聽到 isn't just ... but ... 時，答案一定涵蓋 but 後方更深一層的重點。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "contaminate / soil",
+      "sentence": "Even when plastic bottles disappear from street corners, they never truly vanish—instead, they crumble into microplastics that contaminate soil and oceans.",
+      "sentenceZh": "即使塑膠瓶從街頭巷尾消失，它們也從未真正不見——相反地，它們會碎裂成微塑膠，汙染土壤與海洋。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m09.mp3",
+      "prompt": "說話者想藉這句話打破什麼誤解？",
+      "options": [
+        {
+          "key": "A",
+          "text": "誤以為塑膠瓶只要埋進土裡就能轉化為植物養分"
+        },
+        {
+          "key": "B",
+          "text": "誤以為街頭垃圾桶的數量足以解決所有環境汙染"
+        },
+        {
+          "key": "C",
+          "text": "誤以為塑膠瓶從視線中消失就代表對環境不再有害"
+        },
+        {
+          "key": "D",
+          "text": "誤以為只有海洋生物會受到微塑膠碎片的長期影響"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "disappear from street corners ... never truly vanish—instead, they crumble into microplastics 點出「眼不見不等於消失」。",
+      "phraseNote": "truly vanish（真正消失）；contaminate soil and oceans（汙染土壤與海洋）",
+      "tip": "instead（相反地）帶出真實後果，和前半句「看似消失」形成強烈反差。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "secondary",
+      "sentence": "Whenever we grab a bottled drink purely for five minutes of convenience, the planet's long-term health quietly drops to a secondary priority.",
+      "sentenceZh": "每當我們單純為了五分鐘的便利而隨手買一瓶飲料時，地球的長期健康便悄悄退居次要順位。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m10.mp3",
+      "prompt": "說話者對日常隨手買瓶裝飲料的習慣有何評論？",
+      "options": [
+        {
+          "key": "A",
+          "text": "人們為了短暫便利往往無意間犧牲了長期環境考量"
+        },
+        {
+          "key": "B",
+          "text": "只要在五分鐘內喝完並回收就不會對地球造成負擔"
+        },
+        {
+          "key": "C",
+          "text": "重視地球健康的人絕對不該在外出時購買任何飲品"
+        },
+        {
+          "key": "D",
+          "text": "環保議題向來比個人生活便利更容易受到大眾重視"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "purely for five minutes of convenience vs. planet's long-term health drops to a secondary priority 凸顯短視代價。",
+      "phraseNote": "secondary priority（次要優先事項）；purely for（單純為了）",
+      "tip": "留意時間對比：five minutes（五分鐘）與 long-term（長期），說話者的批判立場非常鮮明。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "pressure",
+      "sentence": "City officials warn that recycling alone can't relieve the pressure on waste facilities unless residents actually cut down on single-use containers.",
+      "sentenceZh": "市府官員警告，除非居民真正減少使用一次性容器，否則單靠回收無法減輕廢棄物處理設施的壓力。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m11.mp3",
+      "prompt": "市府官員的核心主張是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "市政府應該立刻停止資源回收，改採全面焚化處理"
+        },
+        {
+          "key": "B",
+          "text": "只要擴大回收廠規模，就能完全消除一次性塑膠汙染"
+        },
+        {
+          "key": "C",
+          "text": "居民目前的回收分類方式過於複雜，導致效率偏低"
+        },
+        {
+          "key": "D",
+          "text": "唯有從源頭減量，才能真正紓解垃圾處理系統的負擔"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "recycling alone can't ... unless residents actually cut down 強調「源頭減量」比單靠回收更關鍵。",
+      "phraseNote": "relieve the pressure on（紓解對……的壓力）；cut down on（減少使用）",
+      "tip": "unless（除非）引導必要條件，在聽力題中常直接改寫成正確答案的「唯有……才……」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "part and parcel of",
+      "sentence": "Because bottled drinks became part and parcel of modern commuting, asking people to carry a flask felt awkward at first—until refill stations appeared everywhere.",
+      "sentenceZh": "因為瓶裝飲料成了現代通勤不可或缺的一部分，起初要大家自帶水壺感覺很彆扭——直到飲水補給站隨處可見。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m12.mp3",
+      "prompt": "說話者指出什麼因素改變了大眾對自帶水壺的接受度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "超商大幅調漲瓶裝水售價，迫使通勤族放棄購買"
+        },
+        {
+          "key": "B",
+          "text": "隨處可見的飲水補給站讓自帶水壺變得更方便自然"
+        },
+        {
+          "key": "C",
+          "text": "政府針對攜帶瓶裝水搭乘大眾運輸的乘客開罰"
+        },
+        {
+          "key": "D",
+          "text": "通勤時間縮短，讓多數人外出時不再需要補充水分"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "felt awkward at first—until refill stations appeared everywhere 明確點出補給站普及是習慣轉變的關鍵。",
+      "phraseNote": "part and parcel of（……不可或缺的一部分）；feel awkward（感覺彆扭不習慣）",
+      "tip": "破折號後面的 until（直到……）標示了轉捩點，是解題關鍵線索。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "make a comeback",
+      "sentence": "Reusable metal bottles aren't just an old hiking trend making a comeback; for many teenagers, they've turned into a visible statement about sustainability.",
+      "sentenceZh": "可重複使用的金屬水壺不只是舊式登山潮流再度流行；對許多青少年來說，它們已變成展現永續理念的具體表態。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m13.mp3",
+      "prompt": "說話者如何看待金屬水壺在青少年之間重新流行的現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為這只是一時跟風的復古登山造型，很快就會退燒"
+        },
+        {
+          "key": "B",
+          "text": "認為這反映了年輕世代透過日常用品表達環保價值觀"
+        },
+        {
+          "key": "C",
+          "text": "認為金屬水壺過於笨重，並不適合帶進高中校園使用"
+        },
+        {
+          "key": "D",
+          "text": "認為商家刻意炒作永續口號，讓青少年花費過多金錢"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "aren't just an old trend making a comeback; they've turned into a visible statement about sustainability 賦予正面文化意義。",
+      "phraseNote": "make a comeback（再度流行）；visible statement（鮮明表態）",
+      "tip": "aren't just A; they've turned into B 表示「不僅止於表面流行，還有更深一層的意義」。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "policy / ban",
+      "sentence": "When our principal proposed a campus ban on plastic water bottles, some students grumbled—yet within a month, almost everyone praised the cleaner hallways.",
+      "sentenceZh": "當校長提議校園禁用塑膠瓶裝水時，有些學生發牢騷——但不到一個月，幾乎每個人都稱讚走廊變乾淨了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m14.mp3",
+      "prompt": "關於校園禁塑政策的推動過程，說話者描述了什麼變化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為學生強烈反對，校長最後只好撤回這項禁令"
+        },
+        {
+          "key": "B",
+          "text": "禁令上路後，學生轉而改買更多鋁箔包與罐裝飲料"
+        },
+        {
+          "key": "C",
+          "text": "走廊雖然變乾淨，但學校飲水機卻經常大排長龍"
+        },
+        {
+          "key": "D",
+          "text": "政策初期雖有抱怨，但短期內就以明顯成效贏得肯定"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "some students grumbled—yet within a month, almost everyone praised the cleaner hallways 呈現先質疑後肯定的轉折。",
+      "phraseNote": "campus ban on（校園禁用……）；grumble（發牢騷、抱怨）",
+      "tip": "grumbled（抱怨）與 praised（稱讚）形成前後對比，快速掌握態度轉變。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "pop up / refill station",
+      "sentence": "Banning plastic bottles works far better when cities pair the rule with free refill stations popping up across parks, schools, and transit hubs.",
+      "sentenceZh": "當城市在頒布禁令的同時，讓免費裝水站在公園、學校與轉運站紛紛出現，禁止塑膠瓶的效果會好上許多。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m15.mp3",
+      "prompt": "說話者對推行塑膠瓶禁令提出什麼建議？",
+      "options": [
+        {
+          "key": "A",
+          "text": "禁令應搭配廣設免費裝水站等便利配套，成效才會顯著"
+        },
+        {
+          "key": "B",
+          "text": "只要在公園與轉運站嚴格取締，就不需要花錢設裝水站"
+        },
+        {
+          "key": "C",
+          "text": "應先在學校全面實施禁令，數年後再考慮擴大到公共場所"
+        },
+        {
+          "key": "D",
+          "text": "免費裝水站維護成本過高，反而不利於推動減塑政策"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "works far better when cities pair the rule with free refill stations 強調「禁令＋配套」相輔相成。",
+      "phraseNote": "pair A with B（將 A 與 B 搭配實施）；pop up（紛紛出現）",
+      "tip": "聽到 works far better when... 時，後方條件就是說話者推薦的最佳做法。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "make a splash",
+      "sentence": "That celebrity-backed bottled water made a huge splash on social media, yet independent lab tests found nothing unusual about its mineral content.",
+      "sentenceZh": "那款由名人背書的瓶裝水在社群媒體上引起極大轟動，但獨立實驗室檢測卻發現它的礦物質含量毫無特別之處。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m16.mp3",
+      "prompt": "說話者對這款爆紅瓶裝水的評價偏向如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "欽佩，認為名人推薦確實發掘了珍貴的天然礦泉"
+        },
+        {
+          "key": "B",
+          "text": "困惑，認為實驗室的檢測儀器可能出現嚴重誤差"
+        },
+        {
+          "key": "C",
+          "text": "保留質疑，認為它徒有網路聲量卻缺乏實質差異"
+        },
+        {
+          "key": "D",
+          "text": "支持，認為只要社群討論度高就值得消費者搶購"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "made a huge splash..., yet independent lab tests found nothing unusual 揭露名不副實。",
+      "phraseNote": "celebrity-backed（名人背書的）；nothing unusual（毫無特別之處）",
+      "tip": "yet 後面出現 nothing unusual（沒什麼特別），是典型的「雷聲大雨點小」諷刺語氣。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "guard against",
+      "sentence": "Investing in modern filtration plants does more than guard against waterborne disease—it also rebuilds public confidence in everyday tap water.",
+      "sentenceZh": "投資現代淨水廠不只是為了防範水媒疾病——它同時能重建大眾對日常自來水的信心。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m17.mp3",
+      "prompt": "說話者認為興建現代淨水廠帶來哪一項額外價值？",
+      "options": [
+        {
+          "key": "A",
+          "text": "讓當地瓶裝水業者得以降低採購原水的成本"
+        },
+        {
+          "key": "B",
+          "text": "取代所有家庭自費購買任何濾水設備的需求"
+        },
+        {
+          "key": "C",
+          "text": "讓城市在乾旱季節完全不必擔心水庫蓄水不足"
+        },
+        {
+          "key": "D",
+          "text": "提升民眾對日常自來水安全性的信賴感"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "does more than A—it also rebuilds public confidence in everyday tap water 明確指出附加效益。",
+      "phraseNote": "guard against（防範）；rebuild public confidence（重建大眾信心）",
+      "tip": "聽到 does more than ... it also ... 時，題目常問的是 also 後面的延伸好處。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "principal",
+      "sentence": "Cost isn't the principal reason our student council supports tap water; we're far more worried about the mountains of plastic piled behind the gym after every game.",
+      "sentenceZh": "省錢並不是學生會支持飲用自來水的主要原因；我們更擔心的是每場比賽後堆在體育館後頭堆積如山的塑膠瓶。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m18.mp3",
+      "prompt": "學生會推動飲用自來水最主要的出發點是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "替學校省下採購比賽飲用水的龐大經費開支"
+        },
+        {
+          "key": "B",
+          "text": "減少校園賽事過後大量堆積的塑膠瓶廢棄物"
+        },
+        {
+          "key": "C",
+          "text": "改善體育館後方長期缺乏乾淨水源的設備問題"
+        },
+        {
+          "key": "D",
+          "text": "配合廠商贊助活動來推廣新款的運動保溫瓶"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Cost isn't the principal reason...; we're far more worried about the mountains of plastic 清楚區分次因與主因。",
+      "phraseNote": "principal reason（主要原因）；mountains of（堆積如山的）",
+      "tip": "先排除否定句中的 Cost，再鎖定 far more worried about 後面的核心關切。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "spring up / boom",
+      "sentence": "Hundreds of bottled water labels sprang up during the nineties boom, proving that clever branding can turn even a free public resource into big business.",
+      "sentenceZh": "九零年代熱潮期間湧現了數百個瓶裝水品牌，證明巧妙的品牌操作甚至能把免費的公共資源變成大生意。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/m19.mp3",
+      "prompt": "說話者透過九零年代的瓶裝水熱潮想說明什麼現象？",
+      "options": [
+        {
+          "key": "A",
+          "text": "強大的品牌行銷足以將原本廉價普及的資源商業化"
+        },
+        {
+          "key": "B",
+          "text": "九零年代全球爆發嚴重缺水，才促使新品牌大量成立"
+        },
+        {
+          "key": "C",
+          "text": "市場上品牌數量越多，瓶裝水的環境汙染就越容易控制"
+        },
+        {
+          "key": "D",
+          "text": "免費的公共水資源最終都會因過度開發而完全枯竭"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "proving that clever branding can turn even a free public resource into big business 直接點明主旨。",
+      "phraseNote": "spring up（迅速湧現）；big business（大生意、暴利產業）",
+      "tip": "proving that...（證明了……）後面的子句通常就是說話者的核心結論。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "emerge / turn to",
+      "sentence": "Rather than waiting for strict national bans, many schools and cafés have emerged as early leaders by encouraging guests to turn to reusable cups.",
+      "sentenceZh": "許多學校與咖啡館並未坐等嚴格的全國禁令，而是率先成為表率，鼓勵訪客改用可重複使用的杯具。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/m20.mp3",
+      "prompt": "說話者對這些學校與咖啡館的作法抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "批評他們未經政府授權就擅自限制顧客選擇"
+        },
+        {
+          "key": "B",
+          "text": "擔憂缺乏全國統一禁令會讓咖啡館流失大量客源"
+        },
+        {
+          "key": "C",
+          "text": "肯定他們主動帶頭推動減塑，不必被動等待法規強制"
+        },
+        {
+          "key": "D",
+          "text": "認為學校與咖啡館的影響力過小，無法改變大眾習慣"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "Rather than waiting for strict bans, ... have emerged as early leaders 正面肯定主動帶頭的示範作用。",
+      "phraseNote": "emerge as leaders（脫穎而出成為領導者）；turn to（改用）",
+      "tip": "Rather than waiting（與其坐等）對比 emerged as early leaders（率先成為表率），褒獎態度明確。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Did you forget your reusable flask again before soccer practice?",
+      "stemZh": "你足球練習前又忘記帶可重複使用的水壺了嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the practice field was covered in ceramic tiles.",
+          "zh": "對啊，練習場地上鋪滿了陶瓷磁磚。",
+          "audio": "sail-listening/audio/G2-L06/r01_a.mp3",
+          "trap": "文意離題：只抓到練習場地，沒回應是否忘帶水壺。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already turned in my science flash cards.",
+          "zh": "沒有，我已經交出科學閃卡了。",
+          "audio": "sail-listening/audio/G2-L06/r01_b.mp3",
+          "trap": "音近陷阱：把 flask（水壺）誤聽成 flash cards（閃卡）！"
+        },
+        {
+          "key": "C",
+          "text": "Afraid so—luckily there's a chilled refill station right outside the gym.",
+          "zh": "恐怕是的——幸好體育館外面就有一台冰水補給站。",
+          "audio": "sail-listening/audio/G2-L06/r01_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can borrow my extra pair of running shoes.",
+          "zh": "沒問題，你可以借我多帶的那雙慢跑鞋。",
+          "audio": "sail-listening/audio/G2-L06/r01_d.mp3",
+          "trap": "答非所問：對方問水壺，不是借球鞋。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "forget your reusable flask ↔ Afraid so—luckily there's a chilled refill station",
+      "explanation": "問句詢問是否又忘帶水壺，(C) 用 Afraid so 坦承忘了，並順勢提到幸好體育館外有補給站，最自然連貫。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Why are you paying ninety dollars for that imported bottle of water?",
+      "stemZh": "你幹嘛花九十塊買那瓶進口瓶裝水啊？",
+      "stemAudio": "sail-listening/audio/G2-L06/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Honestly, the distinctive glass bottle caught my eye on the shelf.",
+          "zh": "老實說，它那獨特的玻璃瓶身在貨架上吸引了我的目光。",
+          "audio": "sail-listening/audio/G2-L06/r02_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I prefer pouring cold milk into my morning cereal.",
+          "zh": "我比較喜歡在早餐麥片裡倒冰牛奶。",
+          "audio": "sail-listening/audio/G2-L06/r02_b.mp3",
+          "trap": "文意離題：未解釋為何花高價買進口水。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, the supermarket stays open until eleven tonight.",
+          "zh": "對，超市今晚營業到十一點。",
+          "audio": "sail-listening/audio/G2-L06/r02_c.mp3",
+          "trap": "答非所問：Why 問句不能用 Yes 回答營業時間。"
+        },
+        {
+          "key": "D",
+          "text": "Because the airport border opens for travelers at noon.",
+          "zh": "因為機場邊境中午才對旅客開放。",
+          "audio": "sail-listening/audio/G2-L06/r02_d.mp3",
+          "trap": "音近／聯想陷阱：聽到 imported（進口的）就誤聯想到 airport border。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Why pay ninety dollars for imported water ↔ distinctive glass bottle caught my eye",
+      "explanation": "對方詢問花高價買進口水的原因，(A) 坦承是被貨架上獨特的玻璃瓶身吸引，直接回答 Why 問句。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Do you think our school's new ban on plastic water bottles will actually work?",
+      "stemZh": "你覺得我們學校新的塑膠瓶裝水禁令真的會有效嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the marching band practiced outside all afternoon.",
+          "zh": "對啊，行進樂隊整個下午都在外面練習。",
+          "audio": "sail-listening/audio/G2-L06/r03_a.mp3",
+          "trap": "音近陷阱：把 ban（禁令）誤聽成 band（樂隊）！"
+        },
+        {
+          "key": "B",
+          "text": "No, I haven't finished reading the chemistry textbook yet.",
+          "zh": "不，我還沒讀完化學課本。",
+          "audio": "sail-listening/audio/G2-L06/r03_b.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "C",
+          "text": "Thanks, I really appreciate your help with the poster.",
+          "zh": "謝了，我真的很感謝你幫忙做海報。",
+          "audio": "sail-listening/audio/G2-L06/r03_c.mp3",
+          "trap": "情境不符：對方是在問意見，不是在幫忙。"
+        },
+        {
+          "key": "D",
+          "text": "It should, as long as they keep every floor's refill station clean and working.",
+          "zh": "應該會，只要學校把每層樓的裝水站都維持乾淨且運作正常。",
+          "audio": "sail-listening/audio/G2-L06/r03_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Will the ban actually work ↔ It should, as long as they keep refill stations working",
+      "explanation": "對方詢問校園禁令是否奏效，(D) 給出有條件的肯定預測（It should, as long as...），回應最貼切。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Could you tell any difference between the luxury mineral water and our tap water?",
+      "stemZh": "你喝得出昂貴礦泉水和我們自來水之間有什麼差別嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the library taps your student card at the front desk.",
+          "zh": "對，圖書館會在櫃檯感應你的學生證。",
+          "audio": "sail-listening/audio/G2-L06/r04_a.mp3",
+          "trap": "同字陷阱：把 tap water（自來水）誤當成動詞 tap（輕拍／感應）。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all—if nobody had told me, I would've guessed they were identical.",
+          "zh": "完全喝不出來——如果沒人告訴我，我會猜它們一模一樣。",
+          "audio": "sail-listening/audio/G2-L06/r04_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the minerals exhibit on the second floor closes early.",
+          "zh": "不，二樓的礦物展區會提早關閉。",
+          "audio": "sail-listening/audio/G2-L06/r04_c.mp3",
+          "trap": "同字陷阱：抓到 mineral 就扯到礦物展覽。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I'll turn off the kitchen light before leaving.",
+          "zh": "好的，我離開前會關掉廚房電燈。",
+          "audio": "sail-listening/audio/G2-L06/r04_d.mp3",
+          "trap": "答非所問：沒回應試喝差異的問題。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "tell any difference between mineral water and tap water ↔ Not at all—guessed they were identical",
+      "explanation": "問句詢問是否分辨得出兩種水的差別，(B) 回答「完全喝不出來，以為一模一樣」，最自然準確。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "What gave the history club the idea to research ancient pilgrimage flasks?",
+      "stemZh": "是什麼讓歷史社想到要研究古代朝聖者水壺的？",
+      "stemAudio": "sail-listening/audio/G2-L06/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Our teacher mentioned how bottled water actually began with sacred spring tokens.",
+          "zh": "我們老師提到瓶裝水其實起源於神聖泉水的紀念物。",
+          "audio": "sail-listening/audio/G2-L06/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "We usually meet in Room 204 every Friday after lunch.",
+          "zh": "我們通常每週五午餐後在 204 教室集合。",
+          "audio": "sail-listening/audio/G2-L06/r05_b.mp3",
+          "trap": "答非所問：What gave... the idea 問動機，不是問社團時間地點。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I bought a brand-new backpack for the weekend hike.",
+          "zh": "對，我為了週末健行買了一個全新的背包。",
+          "audio": "sail-listening/audio/G2-L06/r05_c.mp3",
+          "trap": "文意離題：只聯想到遠行裝備，未回答靈感來源。"
+        },
+        {
+          "key": "D",
+          "text": "No, the ceramic museum doesn't allow flash photography inside.",
+          "zh": "不，陶瓷博物館裡面禁止使用閃光燈拍照。",
+          "audio": "sail-listening/audio/G2-L06/r05_d.mp3",
+          "trap": "答非所問：把話題岔開到博物館規定。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What gave the club the idea ↔ teacher mentioned how bottled water began with sacred tokens",
+      "explanation": "問句詢問研究靈感來源，(A) 說明是受到老師課堂提及瓶裝水起源的啟發，完整對應。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "Wait—isn't shipping bottled water halfway around the world terrible for the climate?",
+      "stemZh": "等等——把瓶裝水海運半個地球，對氣候不是很糟糕嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I didn't buy any shipping boxes at the post office.",
+          "zh": "沒有，我沒在郵局買任何寄件紙箱。",
+          "audio": "sail-listening/audio/G2-L06/r06_a.mp3",
+          "trap": "同字陷阱：把 shipping（海運）誤聽成寄包裹紙箱。"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the classroom heater works much better this winter.",
+          "zh": "對啊，今年冬天教室暖氣好用多了。",
+          "audio": "sail-listening/audio/G2-L06/r06_b.mp3",
+          "trap": "文意離題：看到 climate（氣候）就誤扯到教室暖氣。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can check the world map behind the desk.",
+          "zh": "好啊，你可以看講台後面的世界地圖。",
+          "audio": "sail-listening/audio/G2-L06/r06_c.mp3",
+          "trap": "答非所問：只抓到 world 一字。"
+        },
+        {
+          "key": "D",
+          "text": "Exactly, which is why our environmental club recommends local filtered water.",
+          "zh": "沒錯，這就是為什麼我們環保社推薦喝當地過濾水。",
+          "audio": "sail-listening/audio/G2-L06/r06_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "isn't shipping water terrible for the climate ↔ Exactly, which is why we recommend local filtered water",
+      "explanation": "否定疑問句徵詢認同，(D) 用 Exactly 表達高度贊同並延伸環保社的建議，語氣最連貫。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Have you noticed how many insulated metal bottles have popped up in our class lately?",
+      "stemZh": "你有沒有注意到最近班上冒出好多保溫金屬水壺？",
+      "stemAudio": "sail-listening/audio/G2-L06/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the popcorn stand outside the theater smelled wonderful.",
+          "zh": "對啊，戲院外面的爆米花攤聞起來香極了。",
+          "audio": "sail-listening/audio/G2-L06/r07_a.mp3",
+          "trap": "音近陷阱：把 popped up（紛紛出現）誤聽成 popcorn（爆米花）！"
+        },
+        {
+          "key": "B",
+          "text": "Totally—it feels like reusable flasks are making a huge comeback this semester.",
+          "zh": "完全有感——感覺這學期可重複使用的水壺正強勢回流。",
+          "audio": "sail-listening/audio/G2-L06/r07_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I don't listen to heavy metal music while studying.",
+          "zh": "沒有，我讀書的時候不聽重金屬音樂。",
+          "audio": "sail-listening/audio/G2-L06/r07_c.mp3",
+          "trap": "同字陷阱：把 metal bottles 誤聯想到 heavy metal music。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can help you carry those glass jars upstairs.",
+          "zh": "沒問題，我可以幫你把那些玻璃罐搬上樓。",
+          "audio": "sail-listening/audio/G2-L06/r07_d.mp3",
+          "trap": "答非所問：沒回應對班上流行現象的觀察。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "noticed how many metal bottles popped up ↔ Totally—reusable flasks are making a huge comeback",
+      "explanation": "對方分享班上到處都是金屬水壺的觀察，(B) 用 Totally 呼應並指出環保水壺再度流行，最自然。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Didn't nineteenth-century cities turn to bottled water mainly to guard against disease?",
+      "stemZh": "十九世紀的城市改喝瓶裝水，主要不是為了防範疾病嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the security guard checks every visitor's badge at the gate.",
+          "zh": "對，警衛會在門口檢查每位訪客的證件。",
+          "audio": "sail-listening/audio/G2-L06/r08_a.mp3",
+          "trap": "同字陷阱：把 guard against（防範）誤聽成名詞 security guard（警衛）！"
+        },
+        {
+          "key": "B",
+          "text": "No, I forgot to turn off the faucet in the lab.",
+          "zh": "沒有，我忘記關實驗室的水龍頭了。",
+          "audio": "sail-listening/audio/G2-L06/r08_b.mp3",
+          "trap": "同字陷阱：把 turn to（改用）誤聽成 turn off（關掉）。"
+        },
+        {
+          "key": "C",
+          "text": "Right—poor sanitation made city tap water genuinely dangerous back then.",
+          "zh": "沒錯——當時惡劣的公共衛生讓城市自來水真的很危險。",
+          "audio": "sail-listening/audio/G2-L06/r08_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Thanks, I'll return your history notes before homeroom tomorrow.",
+          "zh": "謝了，我明天早自習前會把歷史筆記還你。",
+          "audio": "sail-listening/audio/G2-L06/r08_d.mp3",
+          "trap": "文意無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "turn to bottled water to guard against disease ↔ Right—poor sanitation made tap water dangerous",
+      "explanation": "問句確認十九世紀改用瓶裝水的公衛原因，(C) 用 Right 肯定並以「衛生條件惡劣」加以補充，最貼切。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Is there any proof that this fancy spring water is more beneficial than regular water?",
+      "stemZh": "有任何證據顯示這款高級泉水比一般飲水更有益健康嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the spring break trip to Tainan starts next Thursday.",
+          "zh": "對，春假去台南的旅行下週四開始。",
+          "audio": "sail-listening/audio/G2-L06/r09_a.mp3",
+          "trap": "同字陷阱：把 spring water（泉水）誤聯想到 spring break（春假）！"
+        },
+        {
+          "key": "B",
+          "text": "Not really—most dietitians say the extra cost pays for branding, not health.",
+          "zh": "其實沒有——多數營養師說多花的錢買的是品牌形象，不是健康。",
+          "audio": "sail-listening/audio/G2-L06/r09_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't finished writing the proof for that geometry problem.",
+          "zh": "沒有，我還沒寫完那題幾何題的證明。",
+          "audio": "sail-listening/audio/G2-L06/r09_c.mp3",
+          "trap": "同字陷阱：把 proof（證據）誤聽成數學證明。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the office benefits plan covers annual dental checkups.",
+          "zh": "當然，公司的福利方案包含年度牙齒檢查。",
+          "audio": "sail-listening/audio/G2-L06/r09_d.mp3",
+          "trap": "音近陷阱：把 beneficial（有益的）誤聯想到公司 benefits（福利）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "any proof it is more beneficial ↔ Not really—extra cost pays for branding, not health",
+      "explanation": "對方質疑高價泉水是否真有科學證據證明更有益，(B) 回答「其實沒有」並點出多數營養師的看法，切中要點。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Where can I fill my water flask before we board the express train?",
+      "stemZh": "我們搭上自強號前，我在哪裡可以把水壺裝滿？",
+      "stemAudio": "sail-listening/audio/G2-L06/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the train arrives on platform three in five minutes.",
+          "zh": "對，火車五分鐘後會抵達第三月台。",
+          "audio": "sail-listening/audio/G2-L06/r10_a.mp3",
+          "trap": "答非所問：Where 問句不能用 Yes 回答抵站時間。"
+        },
+        {
+          "key": "B",
+          "text": "No, I already filled out the online travel survey.",
+          "zh": "沒有，我已經填完線上旅遊問卷了。",
+          "audio": "sail-listening/audio/G2-L06/r10_b.mp3",
+          "trap": "同字陷阱：把 fill my flask（裝滿水壺）誤聽成 fill out（填寫表格）！"
+        },
+        {
+          "key": "C",
+          "text": "Because plastic bottles are banned inside the national park.",
+          "zh": "因為國家公園裡面禁止攜帶塑膠瓶。",
+          "audio": "sail-listening/audio/G2-L06/r10_c.mp3",
+          "trap": "答非所問：問地點卻回答原因。"
+        },
+        {
+          "key": "D",
+          "text": "There's a free refill station right beside the ticket counter.",
+          "zh": "售票櫃檯旁邊就有一台免費飲水補給站。",
+          "audio": "sail-listening/audio/G2-L06/r10_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Where can I fill my flask ↔ free refill station right beside the ticket counter",
+      "explanation": "問句詢問哪裡能裝水，(D) 直接指引售票櫃檯旁的免費飲水補給站，回應明確實用。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "Don't you think that new eco-flask ad made a pretty big splash online?",
+      "stemZh": "你不覺得那支新環保水壺廣告在網路上引起很大轟動嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Definitely—everyone in our group chat was sharing the clip last night.",
+          "zh": "絕對有——昨晚我們群組裡每個人都在轉傳那支影片。",
+          "audio": "sail-listening/audio/G2-L06/r11_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Careful, don't splash cold water on your lab notebook.",
+          "zh": "小心，別把冷水濺到你的實驗筆記本上。",
+          "audio": "sail-listening/audio/G2-L06/r11_b.mp3",
+          "trap": "同字陷阱：把慣用語 make a splash（引起轟動）誤當成字面「潑水」！"
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't updated my computer's online antivirus software.",
+          "zh": "沒有，我還沒更新電腦的線上防毒軟體。",
+          "audio": "sail-listening/audio/G2-L06/r11_c.mp3",
+          "trap": "文意離題：只抓到 online 一字。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the swimming pool opens for morning laps at six.",
+          "zh": "對，游泳池早上六點開放晨泳。",
+          "audio": "sail-listening/audio/G2-L06/r11_d.mp3",
+          "trap": "聯想陷阱：聽到 splash 就聯想到游泳池。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "ad made a big splash online ↔ Definitely—everyone in our group chat was sharing the clip",
+      "explanation": "對方稱讚廣告在網路上引起轟動，(A) 回答「絕對有」並以群組瘋傳佐證，完全理解 make a splash 的引申義。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Why did the city decide to install refill kiosks across every public park?",
+      "stemZh": "市政府為什麼決定在每座公園都裝設飲水補給亭？",
+      "stemAudio": "sail-listening/audio/G2-L06/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the parking lot behind city hall is completely full.",
+          "zh": "對，市政廳後面的停車場已經全滿了。",
+          "audio": "sail-listening/audio/G2-L06/r12_a.mp3",
+          "trap": "音近陷阱：把 public park（公園）誤聯想到 parking lot（停車場）！"
+        },
+        {
+          "key": "B",
+          "text": "They're usually bright blue with a stainless steel fountain.",
+          "zh": "它們通常是亮藍色的，還附不鏽鋼飲水台。",
+          "audio": "sail-listening/audio/G2-L06/r12_b.mp3",
+          "trap": "答非所問：問設置原因，卻描述外觀。"
+        },
+        {
+          "key": "C",
+          "text": "They want to ease the pressure on recycling trucks by cutting plastic waste.",
+          "zh": "他們想藉由減少塑膠垃圾來減輕回收車的負擔。",
+          "audio": "sail-listening/audio/G2-L06/r12_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't install any new apps on my phone today.",
+          "zh": "沒有，我今天沒在手機上安裝任何新應用程式。",
+          "audio": "sail-listening/audio/G2-L06/r12_d.mp3",
+          "trap": "同字陷阱：把 install（裝設設備）誤聽成安裝手機軟體。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why install refill kiosks ↔ ease the pressure on recycling trucks by cutting plastic waste",
+      "explanation": "Why 問句詢問市府設裝水亭的動機，(C) 說明是為了減塑並減輕回收壓力，因果清晰。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Wait, how can tiny pieces of plastic bottles end up contaminating farmland soil?",
+      "stemZh": "等等，微小的塑膠瓶碎片怎麼會最後汙染到農地土壤呢？",
+      "stemAudio": "sail-listening/audio/G2-L06/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the cooking oil is kept on the top kitchen shelf.",
+          "zh": "沒有，食用油放在廚房最上層的架子上。",
+          "audio": "sail-listening/audio/G2-L06/r13_a.mp3",
+          "trap": "音近陷阱：把 soil（土壤）誤聽成 oil（食用油）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, the farmer's market sells fresh organic tomatoes on Sundays.",
+          "zh": "對，農夫市集週日會賣新鮮有機番茄。",
+          "audio": "sail-listening/audio/G2-L06/r13_b.mp3",
+          "trap": "文意離題：只聯想到 farmland，未回答汙染途徑。"
+        },
+        {
+          "key": "C",
+          "text": "Sorry, I didn't mean to stain your white uniform shirt.",
+          "zh": "抱歉，我不是故意弄髒你的白色制服襯衫。",
+          "audio": "sail-listening/audio/G2-L06/r13_c.mp3",
+          "trap": "字義誤解：把 soil（名詞：土壤）誤聽成動詞「弄髒衣服」。"
+        },
+        {
+          "key": "D",
+          "text": "Sunlight breaks discarded plastic down into dust that rainwater washes into the ground.",
+          "zh": "陽光會把廢棄塑膠分解成微粒，再經由雨水沖刷滲入地表。",
+          "audio": "sail-listening/audio/G2-L06/r13_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "how can tiny plastic pieces contaminate soil ↔ Sunlight breaks plastic down and rainwater washes it into ground",
+      "explanation": "問句詢問微塑膠如何汙染農地土壤，(D) 清楚解釋陽光分解與雨水沖刷滲入地表的過程，答得專業又自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Should we offer boxed water or refillable pitchers at our student council meeting?",
+      "stemZh": "我們學生會開會時應該提供紙盒水，還是可重複裝填的水壺？",
+      "stemAudio": "sail-listening/audio/G2-L06/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let's go with glass pitchers—they match our green campus policy much better.",
+          "zh": "我們用玻璃水壺吧——這更符合我們的綠色校園政策。",
+          "audio": "sail-listening/audio/G2-L06/r14_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the baseball pitcher threw an amazing fastball yesterday.",
+          "zh": "對啊，那位棒球投手昨天投出一記超棒的快速球。",
+          "audio": "sail-listening/audio/G2-L06/r14_b.mp3",
+          "trap": "同字陷阱：把 pitcher（有柄水壺）誤聽成棒球「投手」！"
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't packed my moving boxes for the dorm yet.",
+          "zh": "沒有，我還沒打包宿舍的搬家紙箱。",
+          "audio": "sail-listening/audio/G2-L06/r14_c.mp3",
+          "trap": "同字陷阱：抓到 boxed 就聯想到搬家紙箱。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, the meeting room is right across from the principal's office.",
+          "zh": "好的，會議室就在校長室對面。",
+          "audio": "sail-listening/audio/G2-L06/r14_d.mp3",
+          "trap": "答非所問：選擇問句未做出選擇，反而報地點。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "offer boxed water or refillable pitchers ↔ Let's go with glass pitchers—match our green policy",
+      "explanation": "A or B 選擇問句不可用 Yes/No 回答，(A) 直接選定玻璃水壺並附上符合環保政策的理由，最合宜。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Did our principal really announce a new policy for the annual sports day?",
+      "stemZh": "我們校長真的宣布了一項年度運動會的新政策嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, the police officer directed traffic outside the main gate.",
+          "zh": "沒有，警察在大門外指揮交通。",
+          "audio": "sail-listening/audio/G2-L06/r15_a.mp3",
+          "trap": "音近陷阱：把 policy（政策）誤聽成 police（警察）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, honesty is always an important moral principle.",
+          "zh": "對，誠實永遠是重要的道德原則。",
+          "audio": "sail-listening/audio/G2-L06/r15_b.mp3",
+          "trap": "同音陷阱：把 principal（校長）誤當成 principle（原則）！"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, every class will get a large water cooler instead of cases of plastic bottles.",
+          "zh": "對啊，每個班都會配一個大冰桶飲水機，不再發一箱箱塑膠瓶裝水。",
+          "audio": "sail-listening/audio/G2-L06/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I can sign up for the four-hundred-meter relay tomorrow.",
+          "zh": "好啊，我明天再報名四百公尺接力賽。",
+          "audio": "sail-listening/audio/G2-L06/r15_d.mp3",
+          "trap": "答非所問：沒回應校長是否宣布新政策。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "announce a new policy for sports day ↔ every class will get a water cooler instead of plastic bottles",
+      "explanation": "問句確認校長是否宣布運動會新政策，(C) 肯定回覆並具體說明以桶裝水取代瓶裝水的內容，最完整。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Why do convenience stores keep bottled water right near the front entrance?",
+      "stemZh": "便利商店為什麼總把瓶裝水擺在大門入口附近？",
+      "stemAudio": "sail-listening/audio/G2-L06/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, I'm not entering the speech contest this semester.",
+          "zh": "不，我這學期不參加演講比賽。",
+          "audio": "sail-listening/audio/G2-L06/r16_a.mp3",
+          "trap": "詞形干擾：聽到 entrance（入口）就誤聯想到 enter a contest。"
+        },
+        {
+          "key": "B",
+          "text": "So hurried commuters grab one on impulse—it's part and parcel of quick retail.",
+          "zh": "好讓趕時間的通勤族一時衝動隨手拿一瓶——這是快速零售的標準手法。",
+          "audio": "sail-listening/audio/G2-L06/r16_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, it's very convenient to take the subway to the night market.",
+          "zh": "對，搭捷運去夜市真的很方便。",
+          "audio": "sail-listening/audio/G2-L06/r16_c.mp3",
+          "trap": "詞形干擾：抓到 convenience 就扯到搭捷運很方便。"
+        },
+        {
+          "key": "D",
+          "text": "Because the store manager rearranged the magazine rack yesterday.",
+          "zh": "因為店長昨天重新整理了雜誌架。",
+          "audio": "sail-listening/audio/G2-L06/r16_d.mp3",
+          "trap": "文意不符：沒解釋把水放門口的商業考量。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "Why keep bottled water near front entrance ↔ So hurried commuters grab one on impulse",
+      "explanation": "問句探討超商陳列動線的原因，(B) 用 So 引出目的「讓趕時間的通勤族順手購買」，切中核心。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "Could you recommend a sturdy flask that won't leak inside my school backpack?",
+      "stemZh": "你能推薦一款堅固、不會在我書包裡漏水的水壺嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Try the stainless steel one with a twist-lock cap—mine has stayed bone dry all year.",
+          "zh": "試試那款旋鎖瓶蓋的不鏽鋼水壺——我的一整年都完全沒漏過一滴。",
+          "audio": "sail-listening/audio/G2-L06/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, the lake behind the mountain looks peaceful at sunrise.",
+          "zh": "對啊，山後面的湖泊在日出時看起來好寧靜。",
+          "audio": "sail-listening/audio/G2-L06/r17_b.mp3",
+          "trap": "音近陷阱：把 leak（漏水）誤聽成 lake（湖泊）！"
+        },
+        {
+          "key": "C",
+          "text": "No, I left my math workbook on the classroom desk.",
+          "zh": "沒有，我把數學作業本留在教室桌上了。",
+          "audio": "sail-listening/audio/G2-L06/r17_c.mp3",
+          "trap": "文意無關。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can study with our group at the library tonight.",
+          "zh": "好啊，你今晚可以和我們小組一起在圖書館讀書。",
+          "audio": "sail-listening/audio/G2-L06/r17_d.mp3",
+          "trap": "音近陷阱：把 sturdy（堅固的）誤聽成 study（讀書）！"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "recommend a sturdy flask that won't leak ↔ Try the stainless steel one with a twist-lock cap",
+      "explanation": "對方請求推薦防漏耐用的水壺，(A) 具體推薦旋鎖瓶蓋不鏽鋼款並分享親身經驗，最實用貼切。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "How did that tiny mountain spring turn into such a massive global beverage brand?",
+      "stemZh": "那座小小的山泉怎麼會變成這麼龐大的全球飲品品牌？",
+      "stemAudio": "sail-listening/audio/G2-L06/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, my average score on the listening quiz improved a lot.",
+          "zh": "沒有，我聽力小考的平均分數進步很多。",
+          "audio": "sail-listening/audio/G2-L06/r18_a.mp3",
+          "trap": "音近陷阱：把 beverage（飲品）誤聽成 average（平均）！"
+        },
+        {
+          "key": "B",
+          "text": "Yes, we climbed that mountain trail during autumn break.",
+          "zh": "對，我們秋假時爬過那條山林步道。",
+          "audio": "sail-listening/audio/G2-L06/r18_b.mp3",
+          "trap": "答非所問：How 問句不可用 Yes 回答爬山經驗。"
+        },
+        {
+          "key": "C",
+          "text": "Heavy advertising played a key role in linking its name to luxury wellness.",
+          "zh": "鋪天蓋地的廣告在將它的品牌名與頂級養生畫上等號時扮演了關鍵角色。",
+          "audio": "sail-listening/audio/G2-L06/r18_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Because the globe on the teacher's desk spins very smoothly.",
+          "zh": "因為老師桌上的地球儀轉起來非常順暢。",
+          "audio": "sail-listening/audio/G2-L06/r18_d.mp3",
+          "trap": "字根聯想陷阱：聽到 global（全球的）就誤聯想到地球儀。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did a tiny spring become a global brand ↔ Heavy advertising played a key role",
+      "explanation": "How 問句詢問品牌壯大的原因，(C) 指出大量廣告與頂級養生定位扮演關鍵角色，回答精準。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "Wait—aren't you worried that banning single-use bottles might upset thirsty visitors?",
+      "stemZh": "等等——你不擔心禁止一次性瓶裝水會惹惱口渴的訪客嗎？",
+      "stemAudio": "sail-listening/audio/G2-L06/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I felt upset when our team lost the final match.",
+          "zh": "對啊，我們隊輸掉決賽時我覺得好沮喪。",
+          "audio": "sail-listening/audio/G2-L06/r19_a.mp3",
+          "trap": "同字陷阱：只抓到 upset，講起無關的球賽。"
+        },
+        {
+          "key": "B",
+          "text": "No, I'm still single and haven't thought about marriage yet.",
+          "zh": "沒有，我目前還是單身，還沒想過結婚的事。",
+          "audio": "sail-listening/audio/G2-L06/r19_b.mp3",
+          "trap": "同字陷阱：把 single-use（一次性的）誤聽成「單身」！"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can visit the botanical garden on Sunday morning.",
+          "zh": "好啊，你可以週日早上參觀植物園。",
+          "audio": "sail-listening/audio/G2-L06/r19_c.mp3",
+          "trap": "答非所問：抓到 visitors 就提參觀行程。"
+        },
+        {
+          "key": "D",
+          "text": "Not if we post clear signs pointing to free chilled water right by every entrance.",
+          "zh": "只要我們在每個入口旁設清楚指標引導到免費冰水站，就不用擔心。",
+          "audio": "sail-listening/audio/G2-L06/r19_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "worried banning bottles might upset visitors ↔ Not if we post clear signs to free chilled water",
+      "explanation": "對方擔心禁令引起訪客不滿，(D) 用 Not if... 提出配套解方（入口設指標引導免費裝水），邏輯清晰。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "What surprised you most while preparing your presentation on the bottled water boom?",
+      "stemZh": "你在準備瓶裝水熱潮簡報時，最讓你驚訝的是什麼？",
+      "stemAudio": "sail-listening/audio/G2-L06/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the loud boom of thunder woke up the whole neighborhood.",
+          "zh": "對啊，那聲響亮的雷鳴把整個社區都吵醒了。",
+          "audio": "sail-listening/audio/G2-L06/r20_a.mp3",
+          "trap": "同字陷阱：把 boom（繁榮熱潮）誤當成「轟鳴雷聲」！"
+        },
+        {
+          "key": "B",
+          "text": "Learning that making a single plastic bottle actually uses more water than it holds.",
+          "zh": "發現製造一個塑膠瓶實際上消耗的水，居然比它能裝的水還多。",
+          "audio": "sail-listening/audio/G2-L06/r20_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I'm presenting my slides right after lunch in the auditorium.",
+          "zh": "我午餐後緊接著就會在禮堂報告我的簡報。",
+          "audio": "sail-listening/audio/G2-L06/r20_c.mp3",
+          "trap": "答非所問：問「最驚訝的發現」，不是問報告時間地點。"
+        },
+        {
+          "key": "D",
+          "text": "No, I didn't buy a birthday present for Kevin yet.",
+          "zh": "沒有，我還沒幫凱文買生日禮物。",
+          "audio": "sail-listening/audio/G2-L06/r20_d.mp3",
+          "trap": "詞形干擾：把 presentation（簡報）誤聽成 present（禮物）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "What surprised you most ↔ Learning that making a bottle uses more water than it holds",
+      "explanation": "問句詢問做簡報時最令人意外的發現，(B) 分享「製瓶耗水量大於裝水量」的驚人事實，完全切題。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Medieval pilgrims treasured sealed ceramic jars filled at sacred mountain springs.",
+      "zh": "中世紀的朝聖者珍藏著裝滿神聖山泉的密封陶瓷罐。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd01.mp3",
+      "hint": "注意「中世紀」與「朝聖者」的拼寫，以及兩個過去分詞的連用。",
+      "phraseNote": "sacred mountain springs（神聖山泉）；ceramic jars（陶瓷罐）",
+      "tip": "treasured 與 sealed 結尾都發 /d/，sacred 長母音 /eɪ/ 別誤聽成 scared。"
+    },
+    {
+      "id": "fd02",
+      "text": "Travelers brought home small water bottles as tangible tokens of devotion.",
+      "zh": "旅人帶回小水瓶，作為虔誠信仰的具體信物。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd02.mp3",
+      "hint": "留意動詞不規則過去式「帶回」，以及片語「有形的象徵」。",
+      "phraseNote": "tangible tokens（有形的信物）；devotion（虔誠）",
+      "tip": "tangible token 兩個 t 音清晰，devotion 重音在第二音節 -vo-。"
+    },
+    {
+      "id": "fd03",
+      "text": "Wealthy tourists gathered at spa resorts to enjoy beneficial mineral baths.",
+      "zh": "富裕的遊客聚集在溫泉療養勝地，享受有益健康的礦泉浴。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd03.mp3",
+      "hint": "注意「聚集」的過去式拼寫，以及形容詞「有益的」。",
+      "phraseNote": "spa resorts（溫泉療養勝地）；beneficial mineral baths（有益的礦泉浴）",
+      "tip": "gathered 結尾發 /d/，beneficial 重音在第三音節 -fi-，字尾為 -cial。"
+    },
+    {
+      "id": "fd04",
+      "text": "Severe cholera outbreaks forced growing cities to modernize public sanitation systems.",
+      "zh": "嚴重的霍亂疫情爆發迫使擴張中的城市全面更新公共衛生系統。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd04.mp3",
+      "hint": "聽出「疫情爆發」與「公共衛生」兩個名詞，留意動詞「使現代化」。",
+      "phraseNote": "cholera outbreaks（霍亂爆發）；public sanitation（公共衛生）",
+      "tip": "forced 結尾發 /t/ 音，sanitation（公共衛生）四音節重音在 -ta-。"
+    },
+    {
+      "id": "fd05",
+      "text": "Affordable plastic production paved the way for booming global beverage sales.",
+      "zh": "平價的塑膠量產為蓬勃發展的全球飲品銷售鋪了路。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd05.mp3",
+      "hint": "句中包含表示「為……鋪路」的過去式片語，句尾是「飲品銷售」。",
+      "phraseNote": "pave the way for（為……鋪路）；beverage sales（飲品銷售）",
+      "tip": "paved the 連讀時 d 音輕化，beverage（飲品）重音在第一音節 /ˈbev/。"
+    },
+    {
+      "id": "fd06",
+      "text": "Against the backdrop of dirty canals, bottled drinks gained rapid popularity.",
+      "zh": "在運河汙濁的時代背景下，瓶裝飲品迅速獲得大眾青睞。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd06.mp3",
+      "hint": "句首為四字片語「在……的背景下」，句尾名詞為「受歡迎程度」。",
+      "phraseNote": "against the backdrop of（在……的背景下）；gain popularity（獲得歡迎）",
+      "tip": "backdrop of 連音自然，popularity 重音在第三音節 -lar-。"
+    },
+    {
+      "id": "fd07",
+      "text": "Smart branding played a key role in making plain water fashionable.",
+      "zh": "精明的品牌塑造在讓白開水變得時尚的過程中扮演了關鍵角色。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd07.mp3",
+      "hint": "注意片語「扮演關鍵角色」的過去式，後方介系詞接動名詞。",
+      "phraseNote": "play a key role in（在……中扮演關鍵角色）",
+      "tip": "role（角色）發 /roʊl/，plain（平淡無奇的）別和 plane（飛機）混拼。"
+    },
+    {
+      "id": "fd08",
+      "text": "Critics questioned the authenticity of bottled water sold under nature banners.",
+      "zh": "評論者質疑打著天然旗號販售的瓶裝水究竟有多真實。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd08.mp3",
+      "hint": "留意抽象名詞「真實性」的拼法，以及句尾的「天然旗號」。",
+      "phraseNote": "question the authenticity（質疑真實性）；under banners（打著旗號）",
+      "tip": "authenticity（真實性）重音在 -tic-，別和 authority（權威）聽混。"
+    },
+    {
+      "id": "fd09",
+      "text": "Tall cobalt bottles help luxury brands stand out along grocery aisles.",
+      "zh": "修長的鈷藍色瓶身幫助高檔品牌在雜貨走道上脫穎而出。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd09.mp3",
+      "hint": "注意片語動詞「脫穎而出」，以及名詞「走道」的靜音字母拼法。",
+      "phraseNote": "stand out（脫穎而出）；grocery aisles（雜貨走道）",
+      "tip": "stand out 連讀順暢，aisles 中的 s 不發音，讀起來與 isles 同音。"
+    },
+    {
+      "id": "fd10",
+      "text": "During campus blind tests, students rarely distinguished bottled water from tap.",
+      "zh": "在校園盲測期間，學生很少能分辨出瓶裝水與自來水的差別。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd10.mp3",
+      "hint": "聽出頻率副詞「很少」與動詞「分辨」的過去式。",
+      "phraseNote": "distinguish A from B（分辨 A 與 B）",
+      "tip": "rarely（很少）別聽成 really，distinguished 結尾發無聲的 /t/ 音。"
+    },
+    {
+      "id": "fd11",
+      "text": "Hauling bottled water across vast oceans leaves a steep carbon footprint.",
+      "zh": "將瓶裝水跨過廣大海洋長途運送會留下高昂的碳足跡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd11.mp3",
+      "hint": "動名詞片語當主詞配第三人稱單數動詞，句尾為複合名詞「碳足跡」。",
+      "phraseNote": "vast oceans（廣大海洋）；carbon footprint（碳足跡）",
+      "tip": "vast（廣大的）咬唇音 /v/ 要辨清，steep（高昂的）長母音 /iː/ 清晰。"
+    },
+    {
+      "id": "fd12",
+      "text": "Sunlit plastic litter slowly breaks down and contaminates nearby farmland soil.",
+      "zh": "受日曬的塑膠垃圾會緩慢分解，並汙染鄰近的農地土壤。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd12.mp3",
+      "hint": "注意片語動詞「分解」與動詞「汙染」皆用第三人稱單數。",
+      "phraseNote": "break down（分解）；contaminate soil（汙染土壤）",
+      "tip": "contaminates 結尾有 /s/ 音，soil（土壤）開頭的 /s/ 別被前字吞掉。"
+    },
+    {
+      "id": "fd13",
+      "text": "Chasing instant comfort often pushes long-term ecological safety into secondary place.",
+      "zh": "追逐即時舒適往往會將長期的生態安全推到次要位置。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd13.mp3",
+      "hint": "留意動名詞當主詞的單數動詞，以及形容詞「次要的」拼寫。",
+      "phraseNote": "secondary place（次要位置）；ecological safety（生態安全）",
+      "tip": "secondary（次要的）別聽成 secretary（秘書），pushes 尾音讀 /ɪz/。"
+    },
+    {
+      "id": "fd14",
+      "text": "Overflowing plastic bins place constant pressure on neighborhood recycling trucks.",
+      "zh": "滿溢的塑膠回收桶對社區資源回收車造成持續不斷的壓力。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd14.mp3",
+      "hint": "注意現在分詞「滿溢的」修飾垃圾桶，以及搭配片語「施加壓力於……」。",
+      "phraseNote": "place pressure on（對……施加壓力）",
+      "tip": "pressure（壓力）中間發 /ʃ/，trucks（卡車）別和 tracks（軌道）混淆。"
+    },
+    {
+      "id": "fd15",
+      "text": "Countless competing spring water ventures sprang up after cheap plastic arrived.",
+      "zh": "在廉價塑膠問世後，無數互相競爭的泉水企業如雨後春筍般湧現。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd15.mp3",
+      "hint": "注意「湧現」的不規則過去式，以及「無數的」字尾拼寫。",
+      "phraseNote": "spring up（迅速湧現）；competing ventures（互相競爭的企業）",
+      "tip": "sprang up 連音緊密，competing（競爭的）與 completing 差一個 /l/ 音。"
+    },
+    {
+      "id": "fd16",
+      "text": "Buying cold drinks at transit kiosks became part and parcel of commuting.",
+      "zh": "在轉運站商店買冷飲成了通勤日常不可或缺的一部分。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd16.mp3",
+      "hint": "句中使用四字慣用語「不可或缺的一部分」，後接動名詞「通勤」。",
+      "phraseNote": "part and parcel of（……不可或缺的一部分）",
+      "tip": "part and parcel 中 and 常弱讀成 /ən/，commuting（通勤）別拼成 computing。"
+    },
+    {
+      "id": "fd17",
+      "text": "Clear safety reports finally persuaded cautious families to turn to filters.",
+      "zh": "明確的安全報告終於說服謹慎的家庭改用家用濾水器。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd17.mp3",
+      "hint": "留意動詞 persuade sb. to V 句型，以及表示「改用」的片語動詞。",
+      "phraseNote": "turn to（改用、轉向）；cautious families（謹慎的家庭）",
+      "tip": "persuaded 結尾發 /ɪd/ 音節，filters（濾水器）注意別漏掉字母 t。"
+    },
+    {
+      "id": "fd18",
+      "text": "Bright blue refill stations keep popping up beside public parks downtown.",
+      "zh": "亮藍色的飲水補給站不斷在市中心公共公園旁紛紛出現。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd18.mp3",
+      "hint": "聽出「補給站」與「持續紛紛出現」的動名詞片語結構。",
+      "phraseNote": "refill station（裝水補給站）；pop up（紛紛出現）",
+      "tip": "popping up 連讀流暢，popping 記得雙寫 p 再加 ing。"
+    },
+    {
+      "id": "fd19",
+      "text": "Colorful metal flasks have made a lively comeback among green-minded teenagers.",
+      "zh": "色彩繽紛的金屬水壺在具環保意識的青少年之間熱烈捲土重來。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L06/fd19.mp3",
+      "hint": "注意現在完成式搭配「再度流行」片語，以及連字號複合形容詞。",
+      "phraseNote": "make a comeback（再度流行）；green-minded（有環保意識的）",
+      "tip": "flasks 結尾有 /sks/ 子音群，發音較輕但複數 s 不可省略。"
+    },
+    {
+      "id": "fd20",
+      "text": "Our principal signed a campus policy banning single-use bottles at games.",
+      "zh": "我們校長簽署了一項校園政策，禁止在球賽現場使用一次性瓶裝水。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L06/fd20.mp3",
+      "hint": "區分「校長」與「原則」的拼法，句尾用現在分詞修飾政策內容。",
+      "phraseNote": "campus policy（校園政策）；single-use bottles（一次性瓶裝水）",
+      "tip": "principal（校長）字尾是 -pal，banning 雙寫 n，policy 重音在首音節。"
+    }
+  ]
+}

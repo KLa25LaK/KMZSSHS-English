@@ -1,0 +1,3094 @@
+{
+  "id": "G2-L07",
+  "num": 7,
+  "label": "第 07 回：行動電源危機與 AI 假圖：數位生活的安全警訊",
+  "enTitle": "Synthetic Realities and Tech Safety in a Hyper-Connected Age",
+  "relatedReading": "對應高二閱讀第 7 篇",
+  "estimatedMin": 15,
+  "vocabBank": [
+    {
+      "id": "vb01",
+      "w": "society",
+      "type": "word",
+      "pos": "n.",
+      "zh": "社會；社群",
+      "colloc": "modern digital society（現代數位社會）",
+      "ex": "Smartphones have reshaped how people communicate across modern society.",
+      "exZh": "智慧型手機徹底改變了現代社會中人們溝通的方式。",
+      "audioW": "sail-listening/audio/G2-L07/vb01-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb01-ex.mp3"
+    },
+    {
+      "id": "vb02",
+      "w": "commodity",
+      "type": "word",
+      "pos": "n.",
+      "zh": "商品；日用品",
+      "colloc": "an everyday commodity（日常必需商品）",
+      "ex": "Clean drinking water should never be treated as a luxury commodity.",
+      "exZh": "乾淨的飲用水絕不該被當成奢侈商品對待。",
+      "audioW": "sail-listening/audio/G2-L07/vb02-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb02-ex.mp3"
+    },
+    {
+      "id": "vb03",
+      "w": "tuck",
+      "type": "word",
+      "pos": "v.",
+      "zh": "塞進；把……藏放妥當",
+      "colloc": "tuck a charger into a bag（把充電器塞進袋子裡）",
+      "ex": "She tucked her portable charger into the side pocket before boarding.",
+      "exZh": "她在登機前把行動電源塞進了側邊口袋。",
+      "audioW": "sail-listening/audio/G2-L07/vb03-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb03-ex.mp3"
+    },
+    {
+      "id": "vb04",
+      "w": "frequent",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "頻繁的；時常發生的",
+      "colloc": "frequent safety warnings（頻繁的安全警告）",
+      "ex": "Frequent overheating is a clear sign that a battery needs replacement.",
+      "exZh": "頻繁過熱是電池需要更換的明確徵兆。",
+      "audioW": "sail-listening/audio/G2-L07/vb04-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb04-ex.mp3"
+    },
+    {
+      "id": "vb05",
+      "w": "concern",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "擔憂；關切",
+      "colloc": "raise serious concern（引發嚴重擔憂）",
+      "ex": "Recent battery fires on planes have raised serious concern among travelers.",
+      "exZh": "近期飛機上的電池起火事件引發了旅客的高度擔憂。",
+      "audioW": "sail-listening/audio/G2-L07/vb05-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb05-ex.mp3"
+    },
+    {
+      "id": "vb06",
+      "w": "sudden",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "突然的；驟然的",
+      "colloc": "a sudden surge of heat（突然的熱度飆升）",
+      "ex": "A sudden burst of smoke forced passengers to leave the train car.",
+      "exZh": "一陣突然冒出的濃煙迫使乘客立刻離開車廂。",
+      "audioW": "sail-listening/audio/G2-L07/vb06-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb06-ex.mp3"
+    },
+    {
+      "id": "vb07",
+      "w": "blast",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "爆炸；強勁氣浪",
+      "colloc": "a loud blast（一聲巨響爆炸）",
+      "ex": "Witnesses heard a sharp blast right before the damaged device smoked.",
+      "exZh": "目擊者在受損裝置冒煙前聽到了一聲尖銳的爆裂聲。",
+      "audioW": "sail-listening/audio/G2-L07/vb07-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb07-ex.mp3"
+    },
+    {
+      "id": "vb08",
+      "w": "compound",
+      "type": "word",
+      "pos": "n.",
+      "zh": "化合物；複合物",
+      "colloc": "a chemical compound（化學物質）",
+      "ex": "Lithium batteries contain reactive chemical compounds that burn very intensely.",
+      "exZh": "鋰電池含有具反應性的化合物，燃燒起來非常猛烈。",
+      "audioW": "sail-listening/audio/G2-L07/vb08-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb08-ex.mp3"
+    },
+    {
+      "id": "vb09",
+      "w": "surface",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "表面；浮現",
+      "colloc": "a cool metal surface（冰涼的金屬表面）",
+      "ex": "Place your charging phone on a hard surface rather than soft pillows.",
+      "exZh": "手機充電時應放在堅硬表面上，不要放在柔軟枕頭上。",
+      "audioW": "sail-listening/audio/G2-L07/vb09-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb09-ex.mp3"
+    },
+    {
+      "id": "vb10",
+      "w": "extinguish",
+      "type": "word",
+      "pos": "v.",
+      "zh": "撲滅；熄滅",
+      "colloc": "extinguish a battery fire（撲滅電池火勢）",
+      "ex": "Flight attendants trained for hours on how to extinguish lithium fires.",
+      "exZh": "空服員花了數小時演練如何撲滅鋰電池火勢。",
+      "audioW": "sail-listening/audio/G2-L07/vb10-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb10-ex.mp3"
+    },
+    {
+      "id": "vb11",
+      "w": "therefore",
+      "type": "word",
+      "pos": "adv.",
+      "zh": "因此；所以",
+      "colloc": "and therefore require care（因此需要小心）",
+      "ex": "Damaged cells overheat rapidly; therefore, airlines inspect carry-on batteries strictly.",
+      "exZh": "受損電芯會迅速過熱，因此航空公司嚴格檢查隨身電池。",
+      "audioW": "sail-listening/audio/G2-L07/vb11-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb11-ex.mp3"
+    },
+    {
+      "id": "vb12",
+      "w": "device",
+      "type": "word",
+      "pos": "n.",
+      "zh": "裝置；設備",
+      "colloc": "an electronic device（電子裝置）",
+      "ex": "Unplug any electronic device immediately if its casing starts to swell.",
+      "exZh": "如果任何電子裝置的外殼開始膨脹，請立刻拔掉插頭。",
+      "audioW": "sail-listening/audio/G2-L07/vb12-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb12-ex.mp3"
+    },
+    {
+      "id": "vb13",
+      "w": "immerse",
+      "type": "word",
+      "pos": "v.",
+      "zh": "將……浸入；使沉浸於",
+      "colloc": "immerse a battery in water（將電池浸入水中）",
+      "ex": "Firefighters often immerse an overheated battery in cold water to cool it.",
+      "exZh": "消防人員常將過熱的電池浸入冷水中以幫助降溫。",
+      "audioW": "sail-listening/audio/G2-L07/vb13-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb13-ex.mp3"
+    },
+    {
+      "id": "vb14",
+      "w": "safety",
+      "type": "word",
+      "pos": "n.",
+      "zh": "安全；安全性",
+      "colloc": "certified safety standards（認證安全標準）",
+      "ex": "Always check for official safety labels before buying an inexpensive charger.",
+      "exZh": "購買平價充電器前，務必確認是否有官方安全標章。",
+      "audioW": "sail-listening/audio/G2-L07/vb14-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb14-ex.mp3"
+    },
+    {
+      "id": "vb15",
+      "w": "incident",
+      "type": "word",
+      "pos": "n.",
+      "zh": "事件；事故",
+      "colloc": "a minor cabin incident（一起輕微機艙事故）",
+      "ex": "The airline reviewed the cabin incident to tighten its boarding rules.",
+      "exZh": "航空公司檢討了這起機艙事故，以收緊登機規定。",
+      "audioW": "sail-listening/audio/G2-L07/vb15-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb15-ex.mp3"
+    },
+    {
+      "id": "vb16",
+      "w": "occur",
+      "type": "word",
+      "pos": "v.",
+      "zh": "發生；出現",
+      "colloc": "occur without warning（毫無預警地發生）",
+      "ex": "Thermal runaway can occur when a dropped battery suffers internal damage.",
+      "exZh": "摔落的電池若內部受損，就可能發生熱失控現象。",
+      "audioW": "sail-listening/audio/G2-L07/vb16-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb16-ex.mp3"
+    },
+    {
+      "id": "vb17",
+      "w": "minor",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "輕微的；次要的",
+      "colloc": "a minor scare（一場小虛驚）",
+      "ex": "Fortunately, the smoke caused only minor delays and zero injuries.",
+      "exZh": "幸好這場濃煙只造成輕微延誤，沒有任何人受傷。",
+      "audioW": "sail-listening/audio/G2-L07/vb17-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb17-ex.mp3"
+    },
+    {
+      "id": "vb18",
+      "w": "scare",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "驚嚇；虛驚一場",
+      "colloc": "give passengers a scare（嚇壞乘客）",
+      "ex": "That fake disaster photo gave millions of online readers a real scare.",
+      "exZh": "那張偽造的災難照片讓數百萬名網路讀者飽受驚嚇。",
+      "audioW": "sail-listening/audio/G2-L07/vb18-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb18-ex.mp3"
+    },
+    {
+      "id": "vb19",
+      "w": "generate",
+      "type": "word",
+      "pos": "v.",
+      "zh": "產生；生成",
+      "colloc": "generate realistic images（生成逼真圖像）",
+      "ex": "New software can generate convincing street photos in just three seconds.",
+      "exZh": "新款軟體只要三秒就能生成幾可亂真的街景照片。",
+      "audioW": "sail-listening/audio/G2-L07/vb19-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb19-ex.mp3"
+    },
+    {
+      "id": "vb20",
+      "w": "content",
+      "type": "word",
+      "pos": "n.",
+      "zh": "內容；資訊內容",
+      "colloc": "synthetic online content（網路合成內容）",
+      "ex": "Platforms now add digital labels to mark artificially created content.",
+      "exZh": "各大平台現在會加上數位標籤來標示人工生成的內容。",
+      "audioW": "sail-listening/audio/G2-L07/vb20-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb20-ex.mp3"
+    },
+    {
+      "id": "vb21",
+      "w": "platform",
+      "type": "word",
+      "pos": "n.",
+      "zh": "平台；月台",
+      "colloc": "a social media platform（社群媒體平台）",
+      "ex": "Every major video platform struggles to remove deceptive clips fast enough.",
+      "exZh": "每個大型影音平台都在苦撐著設法迅速下架誤導影片。",
+      "audioW": "sail-listening/audio/G2-L07/vb21-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb21-ex.mp3"
+    },
+    {
+      "id": "vb22",
+      "w": "unsuspecting",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "毫無戒心的；不疑有他的",
+      "colloc": "unsuspecting viewers（毫無戒心的觀眾）",
+      "ex": "Scammers design emotional posts to trick unsuspecting users into clicking links.",
+      "exZh": "詐騙集團會設計煽情貼文，誘騙毫無戒心的用戶點開連結。",
+      "audioW": "sail-listening/audio/G2-L07/vb22-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb22-ex.mp3"
+    },
+    {
+      "id": "vb23",
+      "w": "follower",
+      "type": "word",
+      "pos": "n.",
+      "zh": "追蹤者；追隨者",
+      "colloc": "thousands of followers（數千名追蹤者）",
+      "ex": "The creator apologized to her followers after sharing an unverified rumor.",
+      "exZh": "這位創作者在分享未經查證的謠言後，向追蹤者公開致歉。",
+      "audioW": "sail-listening/audio/G2-L07/vb23-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb23-ex.mp3"
+    },
+    {
+      "id": "vb24",
+      "w": "conduct",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "進行；實施；行為",
+      "colloc": "conduct an experiment（進行實驗）",
+      "ex": "Researchers conducted a survey to test whether teens spotted fake photos.",
+      "exZh": "研究人員進行了一項調查，測試青少年能否識破假照片。",
+      "audioW": "sail-listening/audio/G2-L07/vb24-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb24-ex.mp3"
+    },
+    {
+      "id": "vb25",
+      "w": "mislead",
+      "type": "word",
+      "pos": "v.",
+      "zh": "誤導；欺騙",
+      "colloc": "mislead the public（誤導大眾）",
+      "ex": "Cropped screenshots can easily mislead readers when context is missing.",
+      "exZh": "缺乏脈絡的裁切截圖很容易誤導讀者。",
+      "audioW": "sail-listening/audio/G2-L07/vb25-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb25-ex.mp3"
+    },
+    {
+      "id": "vb26",
+      "w": "network",
+      "type": "word",
+      "pos": "n.",
+      "zh": "網路；人際網",
+      "colloc": "a vast online network（龐大的網路體系）",
+      "ex": "Rumors spread across a global network faster than official corrections can.",
+      "exZh": "謠言在全球網路上擴散的速度往往比官方澄清還要快。",
+      "audioW": "sail-listening/audio/G2-L07/vb26-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb26-ex.mp3"
+    },
+    {
+      "id": "vb27",
+      "w": "absurd",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "荒謬的；可笑的",
+      "colloc": "an absurd claim（荒謬的說法）",
+      "ex": "At first the claim sounded absurd, yet thousands still shared it.",
+      "exZh": "這個說法起初聽起來很荒謬，卻仍有數千人轉發分享。",
+      "audioW": "sail-listening/audio/G2-L07/vb27-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb27-ex.mp3"
+    },
+    {
+      "id": "vb28",
+      "w": "ban",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "禁止；禁令",
+      "colloc": "ban unsafe devices（禁止不安全的裝置）",
+      "ex": "Several airlines now ban passengers from storing chargers in overhead bins.",
+      "exZh": "多家航空公司現在禁止旅客將行動電源放進上方置物櫃。",
+      "audioW": "sail-listening/audio/G2-L07/vb28-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb28-ex.mp3"
+    },
+    {
+      "id": "vb29",
+      "w": "rapid",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "迅速的；急劇的",
+      "colloc": "rapid technological change（迅速的科技變革）",
+      "ex": "Rapid progress in image tools has made visual fact-checking much harder.",
+      "exZh": "圖像工具的迅速進步讓視覺事實查核變得困難許多。",
+      "audioW": "sail-listening/audio/G2-L07/vb29-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb29-ex.mp3"
+    },
+    {
+      "id": "vb30",
+      "w": "commentary",
+      "type": "word",
+      "pos": "n.",
+      "zh": "評論；解說",
+      "colloc": "expert commentary（專家評論）",
+      "ex": "Her clear commentary helped viewers understand how the fake image worked.",
+      "exZh": "她清楚的解說幫助觀眾了解這張假圖是如何製作出來的。",
+      "audioW": "sail-listening/audio/G2-L07/vb30-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb30-ex.mp3"
+    },
+    {
+      "id": "vb31",
+      "w": "expose",
+      "type": "word",
+      "pos": "v.",
+      "zh": "揭露；使暴露於",
+      "colloc": "expose a digital hoax（揭露數位騙局）",
+      "ex": "Careful journalists checked the shadows and exposed the viral photo as fake.",
+      "exZh": "細心的記者檢查了光影細節，揭露這張爆紅照片其實是假的。",
+      "audioW": "sail-listening/audio/G2-L07/vb31-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb31-ex.mp3"
+    },
+    {
+      "id": "vb32",
+      "w": "caution",
+      "type": "word",
+      "pos": "n./v.",
+      "zh": "謹慎；小心；警告",
+      "colloc": "exercise extreme caution（格外小心謹慎）",
+      "ex": "Experts urge consumers to exercise caution when buying cheap unbranded batteries.",
+      "exZh": "專家呼籲消費者購買便宜的無牌電池時務必格外謹慎。",
+      "audioW": "sail-listening/audio/G2-L07/vb32-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb32-ex.mp3"
+    },
+    {
+      "id": "vb33",
+      "w": "wreck",
+      "type": "word",
+      "pos": "v./n.",
+      "zh": "毀壞；殘骸",
+      "colloc": "wreck a person's reputation（毀掉某人的名聲）",
+      "ex": "One convincing fake video can wreck an ordinary citizen's reputation overnight.",
+      "exZh": "一段逼真的假影片可能在一夕之間毀掉普通民眾的名譽。",
+      "audioW": "sail-listening/audio/G2-L07/vb33-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb33-ex.mp3"
+    },
+    {
+      "id": "vb34",
+      "w": "distinguish",
+      "type": "word",
+      "pos": "v.",
+      "zh": "區分；辨別",
+      "colloc": "distinguish fact from fiction（區分事實與虛構）",
+      "ex": "Media literacy classes train students to distinguish genuine photos from fakes.",
+      "exZh": "媒體素養課訓練學生區分真實照片與合成假圖。",
+      "audioW": "sail-listening/audio/G2-L07/vb34-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb34-ex.mp3"
+    },
+    {
+      "id": "vb35",
+      "w": "strict",
+      "type": "word",
+      "pos": "adj.",
+      "zh": "嚴格的；嚴密的",
+      "colloc": "strict inspection rules（嚴格的檢查規定）",
+      "ex": "Airports enforce strict rules on battery capacity for every departing flight.",
+      "exZh": "機場針對每個起飛航班都嚴格執行電池容量限制。",
+      "audioW": "sail-listening/audio/G2-L07/vb35-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb35-ex.mp3"
+    },
+    {
+      "id": "vb36",
+      "w": "power bank",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "行動電源",
+      "colloc": "carry a power bank（攜帶行動電源）",
+      "ex": "Remember to pack your power bank in your cabin bag before security.",
+      "exZh": "過安檢前記得把行動電源放進隨身登機包裡。",
+      "audioW": "sail-listening/audio/G2-L07/vb36-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb36-ex.mp3"
+    },
+    {
+      "id": "vb37",
+      "w": "burst into flames",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "突然起火燃燒",
+      "colloc": "suddenly burst into flames（突然起火燃燒）",
+      "ex": "The crushed battery hissed loudly and suddenly burst into flames.",
+      "exZh": "這顆遭擠壓的電池發出嘶嘶聲，接著突然起火燃燒。",
+      "audioW": "sail-listening/audio/G2-L07/vb37-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb37-ex.mp3"
+    },
+    {
+      "id": "vb38",
+      "w": "catch fire",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "著火；起火",
+      "colloc": "risk catching fire（有起火風險）",
+      "ex": "Overcharged lithium cells may catch fire if left under heavy blankets.",
+      "exZh": "過度充電的鋰電芯若壓在厚棉被下，可能會起火。",
+      "audioW": "sail-listening/audio/G2-L07/vb38-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb38-ex.mp3"
+    },
+    {
+      "id": "vb39",
+      "w": "take advantage of",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "利用；趁機佔便宜",
+      "colloc": "take advantage of panic（利用恐慌心理）",
+      "ex": "Dishonest accounts take advantage of breaking news to farm cheap clicks.",
+      "exZh": "不肖帳號會利用突發新聞趁機騙取廉價點擊率。",
+      "audioW": "sail-listening/audio/G2-L07/vb39-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb39-ex.mp3"
+    },
+    {
+      "id": "vb40",
+      "w": "as a result",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "因此；結果",
+      "colloc": "as a result of the blast（由於這場爆炸）",
+      "ex": "The cabin filled with smoke, and as a result, the flight returned.",
+      "exZh": "機艙內充滿濃煙，結果班機只好折返降落。",
+      "audioW": "sail-listening/audio/G2-L07/vb40-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb40-ex.mp3"
+    },
+    {
+      "id": "vb41",
+      "w": "rather than",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "而不是；與其……不如……",
+      "colloc": "verify rather than share（查證而非急著轉傳）",
+      "ex": "Check reliable news outlets rather than trusting anonymous screenshots online.",
+      "exZh": "要查閱可靠的新聞媒體，而不是輕信網路匿名截圖。",
+      "audioW": "sail-listening/audio/G2-L07/vb41-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb41-ex.mp3"
+    },
+    {
+      "id": "vb42",
+      "w": "tell apart",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "區分；辨別兩者",
+      "colloc": "hard to tell apart（難以區分）",
+      "ex": "Real portraits and synthetic faces are becoming almost impossible to tell apart.",
+      "exZh": "真實人像與合成臉孔正變得幾乎無法分辨。",
+      "audioW": "sail-listening/audio/G2-L07/vb42-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb42-ex.mp3"
+    },
+    {
+      "id": "vb43",
+      "w": "fall for",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "上當受騙；輕信",
+      "colloc": "fall for a hoax（落入騙局）",
+      "ex": "Even experienced editors sometimes fall for a cleverly edited news clip.",
+      "exZh": "連經驗豐富的編輯有時也會輕信剪輯巧妙的假新聞片段。",
+      "audioW": "sail-listening/audio/G2-L07/vb43-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb43-ex.mp3"
+    },
+    {
+      "id": "vb44",
+      "w": "go viral",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "在網路上爆紅；瘋傳",
+      "colloc": "go viral within minutes（幾分鐘內瘋傳）",
+      "ex": "The dramatic fake image went viral long before fact-checkers responded.",
+      "exZh": "這張戲劇化的假圖在事實查核人員回應前早就瘋傳開來。",
+      "audioW": "sail-listening/audio/G2-L07/vb44-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb44-ex.mp3"
+    },
+    {
+      "id": "vb45",
+      "w": "verify the source",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "查證消息來源",
+      "colloc": "always verify the source（務必查證來源）",
+      "ex": "Pause for ten seconds to verify the source before forwarding any warning.",
+      "exZh": "轉傳任何警訊前，請先停下十秒查證消息來源。",
+      "audioW": "sail-listening/audio/G2-L07/vb45-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb45-ex.mp3"
+    },
+    {
+      "id": "vb46",
+      "w": "pose a threat",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "構成威脅",
+      "colloc": "pose a serious threat（構成嚴重威脅）",
+      "ex": "Swollen batteries pose a real threat to passengers inside enclosed cabins.",
+      "exZh": "膨脹的電池對密閉機艙內的乘客構成實質威脅。",
+      "audioW": "sail-listening/audio/G2-L07/vb46-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb46-ex.mp3"
+    },
+    {
+      "id": "vb47",
+      "w": "on alert",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "保持警戒；提高警覺",
+      "colloc": "stay on alert（保持警戒）",
+      "ex": "Teachers remind students to stay on alert for edited disaster photos.",
+      "exZh": "老師提醒學生對經過修圖的災難照片保持高度警覺。",
+      "audioW": "sail-listening/audio/G2-L07/vb47-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb47-ex.mp3"
+    },
+    {
+      "id": "vb48",
+      "w": "pale in comparison",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "相形見絀；遠遠比不上",
+      "colloc": "pale in comparison to（與……相比相形見絀）",
+      "ex": "Older editing tricks pale in comparison to today's instant image generators.",
+      "exZh": "舊式修圖技巧與今日的即時圖像生成工具相比簡直相形見絀。",
+      "audioW": "sail-listening/audio/G2-L07/vb48-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb48-ex.mp3"
+    },
+    {
+      "id": "vb49",
+      "w": "put out",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "撲滅（火勢）",
+      "colloc": "put out the flames（撲滅火焰）",
+      "ex": "Crew members used special cooling bags to put out the battery fire.",
+      "exZh": "機組人員使用專用降溫袋成功撲滅了電池火勢。",
+      "audioW": "sail-listening/audio/G2-L07/vb49-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb49-ex.mp3"
+    },
+    {
+      "id": "vb50",
+      "w": "think twice",
+      "type": "phrase",
+      "pos": "phr.",
+      "zh": "三思；仔細考慮",
+      "colloc": "think twice before sharing（分享前三思）",
+      "ex": "Think twice before sharing shocking clips that lack any credible source.",
+      "exZh": "分享缺乏可靠來源的驚悚片段之前，務必三思。",
+      "audioW": "sail-listening/audio/G2-L07/vb50-w.mp3",
+      "audioEx": "sail-listening/audio/G2-L07/vb50-ex.mp3"
+    }
+  ],
+  "step1_cloze": [
+    {
+      "id": "c01",
+      "text": "Airlines now require passengers to keep every power bank visible rather than tucked inside luggage.",
+      "zh": "航空公司現在要求乘客讓所有行動電源保持在視線內，而不是塞進行李箱裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c01.mp3",
+      "tokens": [
+        "Airlines now ",
+        {
+          "blank": "require"
+        },
+        " passengers to keep every ",
+        {
+          "blank": "power"
+        },
+        " bank ",
+        {
+          "blank": "visible"
+        },
+        " ",
+        {
+          "blank": "rather"
+        },
+        " than ",
+        {
+          "blank": "tucked"
+        },
+        " inside luggage."
+      ],
+      "choices": [
+        "require",
+        "tracked",
+        "power",
+        "powder",
+        "rather",
+        "visual",
+        "acquire",
+        "tucked",
+        "visible"
+      ],
+      "phraseNote": "rather than（而不是）；tuck sth. inside（把某物塞進……裡），航空飛安常見句型。",
+      "tip": "require 與 acquire 只差開頭音，tucked 結尾的 -ed 發清音 /t/，注意別聽成 tracked。"
+    },
+    {
+      "id": "c02",
+      "text": "Frequent battery fires on crowded flights have raised serious concern among safety officials.",
+      "zh": "擁擠班機上頻繁發生的電池起火事件，已引發安全官員的高度關切。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c02.mp3",
+      "tokens": [
+        {
+          "blank": "Frequent"
+        },
+        " battery fires on ",
+        {
+          "blank": "crowded"
+        },
+        " flights have ",
+        {
+          "blank": "raised"
+        },
+        " serious ",
+        {
+          "blank": "concern"
+        },
+        " among safety ",
+        {
+          "blank": "officials"
+        },
+        "."
+      ],
+      "choices": [
+        "officials",
+        "crowded",
+        "Fragment",
+        "concern",
+        "Frequent",
+        "praised",
+        "clouded",
+        "raised",
+        "confirm"
+      ],
+      "phraseNote": "raise concern（引發擔憂／關切）是高二閱讀與新聞聽力的高頻搭配。",
+      "tip": "concern（擔憂）與 confirm（確認）字首相同但字尾不同，crowded 也要小心別聽成 clouded。"
+    },
+    {
+      "id": "c03",
+      "text": "When a damaged lithium compound overheats, a sudden blast can occur without any warning.",
+      "zh": "當受損的鋰化合物過熱時，突然的爆炸可能在毫無預警的情況下發生。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c03.mp3",
+      "tokens": [
+        "When a ",
+        {
+          "blank": "damaged"
+        },
+        " lithium ",
+        {
+          "blank": "compound"
+        },
+        " overheats, a ",
+        {
+          "blank": "sudden"
+        },
+        " ",
+        {
+          "blank": "blast"
+        },
+        " can ",
+        {
+          "blank": "occur"
+        },
+        " without any warning."
+      ],
+      "choices": [
+        "compared",
+        "damaged",
+        "managed",
+        "occur",
+        "blast",
+        "compound",
+        "sudden",
+        "cure",
+        "blessed"
+      ],
+      "phraseNote": "occur without warning（毫無預警地發生）；chemical compound（化合物）。",
+      "tip": "occur 重音在第二音節 /əˈkɝ/，blast 聽起來很像 blessed，須靠上下文判斷詞性與文意。"
+    },
+    {
+      "id": "c04",
+      "text": "Crew members immersed the smoking device in cold water to extinguish the remaining heat.",
+      "zh": "機組人員將冒煙的裝置浸入冷水中，以徹底熄滅殘留的高溫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c04.mp3",
+      "tokens": [
+        "Crew members ",
+        {
+          "blank": "immersed"
+        },
+        " the ",
+        {
+          "blank": "smoking"
+        },
+        " ",
+        {
+          "blank": "device"
+        },
+        " in cold water to ",
+        {
+          "blank": "extinguish"
+        },
+        " the ",
+        {
+          "blank": "remaining"
+        },
+        " heat."
+      ],
+      "choices": [
+        "distinguish",
+        "extinguish",
+        "smoking",
+        "device",
+        "immersed",
+        "reminding",
+        "advice",
+        "emerged",
+        "remaining"
+      ],
+      "phraseNote": "immerse ... in water（將……浸入水中）；extinguish（撲滅），常和 distinguish 混淆。",
+      "tip": "immerse（浸入）與 emerge（浮現）發音接近；extinguish 和 distinguish 只差字首音節。"
+    },
+    {
+      "id": "c05",
+      "text": "Ordinary users should never leave a charging device on a soft surface overnight.",
+      "zh": "一般使用者絕不該在夜間把正在充電的裝置放在柔軟的表面上。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c05.mp3",
+      "tokens": [
+        {
+          "blank": "Ordinary"
+        },
+        " users should never leave a ",
+        {
+          "blank": "charging"
+        },
+        " ",
+        {
+          "blank": "device"
+        },
+        " on a soft ",
+        {
+          "blank": "surface"
+        },
+        " ",
+        {
+          "blank": "overnight"
+        },
+        "."
+      ],
+      "choices": [
+        "Orderly",
+        "device",
+        "changing",
+        "surface",
+        "Ordinary",
+        "overnight",
+        "charging",
+        "overweight",
+        "service"
+      ],
+      "phraseNote": "charging device（充電中的裝置）；soft surface（柔軟表面，如床墊或沙發）。",
+      "tip": "surface（表面）與 service（服務）發音相近，charging（充電）和 changing（改變）也只差 r 音。"
+    },
+    {
+      "id": "c06",
+      "text": "Although the cabin incident caused only minor delays, it gave travelers a lasting scare.",
+      "zh": "雖然這起機艙事故只造成輕微延誤，卻讓旅客留下揮之不去的驚嚇。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c06.mp3",
+      "tokens": [
+        "Although the cabin ",
+        {
+          "blank": "incident"
+        },
+        " ",
+        {
+          "blank": "caused"
+        },
+        " only ",
+        {
+          "blank": "minor"
+        },
+        " ",
+        {
+          "blank": "delays"
+        },
+        ", it gave travelers a lasting ",
+        {
+          "blank": "scare"
+        },
+        "."
+      ],
+      "choices": [
+        "caused",
+        "paused",
+        "major",
+        "minor",
+        "scarce",
+        "incident",
+        "accident",
+        "delays",
+        "scare"
+      ],
+      "phraseNote": "minor delays（輕微延誤）；give sb. a scare（嚇了某人一跳）。",
+      "tip": "minor（輕微的）與 major（重大的）意思相反，scare（驚嚇）注意別聽成 scarce（稀缺的）。"
+    },
+    {
+      "id": "c07",
+      "text": "The crushed charger hissed loudly and suddenly burst into flames beside the window seat.",
+      "zh": "那顆遭擠壓的充電器發出嘶嘶聲，接著在靠窗座位旁突然起火燃燒。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c07.mp3",
+      "tokens": [
+        "The ",
+        {
+          "blank": "crushed"
+        },
+        " charger hissed ",
+        {
+          "blank": "loudly"
+        },
+        " and ",
+        {
+          "blank": "suddenly"
+        },
+        " ",
+        {
+          "blank": "burst"
+        },
+        " into ",
+        {
+          "blank": "flames"
+        },
+        " beside the window seat."
+      ],
+      "choices": [
+        "burned",
+        "suddenly",
+        "frames",
+        "bushed",
+        "crashed",
+        "crushed",
+        "burst",
+        "flames",
+        "loudly"
+      ],
+      "phraseNote": "burst into flames（突然起火燃燒）是描寫意外事故的經典片語。",
+      "tip": "crushed（壓碎）與 crashed（撞毀）母音不同，flames（火焰）和 frames（相框）差在 l/r 音。"
+    },
+    {
+      "id": "c08",
+      "text": "Portable chargers have become an essential commodity in our hyper-connected digital society.",
+      "zh": "行動電源已成為我們高度連線的數位社會中不可或缺的商品。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c08.mp3",
+      "tokens": [
+        {
+          "blank": "Portable"
+        },
+        " chargers have become an ",
+        {
+          "blank": "essential"
+        },
+        " ",
+        {
+          "blank": "commodity"
+        },
+        " in our hyper-connected ",
+        {
+          "blank": "digital"
+        },
+        " ",
+        {
+          "blank": "society"
+        },
+        "."
+      ],
+      "choices": [
+        "essential",
+        "Portable",
+        "potential",
+        "digital",
+        "commodity",
+        "society",
+        "anxiety",
+        "community",
+        "Probable"
+      ],
+      "phraseNote": "essential commodity（必需商品）；digital society（數位社會）。",
+      "tip": "commodity（商品）和 community（社區）長得像、唸法也接近，要聽清 -mod- 與 -mun- 音節。"
+    },
+    {
+      "id": "c09",
+      "text": "Modern artificial intelligence can generate realistic content within seconds on any public platform.",
+      "zh": "現代人工智慧能在任何公開平台上於幾秒內生成逼真的內容。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c09.mp3",
+      "tokens": [
+        "Modern ",
+        {
+          "blank": "artificial"
+        },
+        " intelligence can ",
+        {
+          "blank": "generate"
+        },
+        " ",
+        {
+          "blank": "realistic"
+        },
+        " ",
+        {
+          "blank": "content"
+        },
+        " within seconds on any public ",
+        {
+          "blank": "platform"
+        },
+        "."
+      ],
+      "choices": [
+        "content",
+        "generate",
+        "artificial",
+        "general",
+        "realistic",
+        "official",
+        "contest",
+        "plastic",
+        "platform"
+      ],
+      "phraseNote": "generate realistic content（生成逼真內容）；public platform（公開平台）。",
+      "tip": "content 作名詞「內容」時重音在前 /ˈkɑntɛnt/，與 contest（比賽）僅差字尾子音。"
+    },
+    {
+      "id": "c10",
+      "text": "Clever scammers often take advantage of unsuspecting followers to spread false disaster alerts.",
+      "zh": "狡猾的詐騙者常利用毫無戒心的追蹤者來散播虛假的災難警報。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c10.mp3",
+      "tokens": [
+        "Clever ",
+        {
+          "blank": "scammers"
+        },
+        " often take ",
+        {
+          "blank": "advantage"
+        },
+        " of ",
+        {
+          "blank": "unsuspecting"
+        },
+        " ",
+        {
+          "blank": "followers"
+        },
+        " to spread false disaster ",
+        {
+          "blank": "alerts"
+        },
+        "."
+      ],
+      "choices": [
+        "followers",
+        "scanners",
+        "scammers",
+        "unexpecting",
+        "advance",
+        "unsuspecting",
+        "advantage",
+        "alerts",
+        "flowers"
+      ],
+      "phraseNote": "take advantage of（利用）；unsuspecting followers（毫無戒心的追蹤者）。",
+      "tip": "scammers（詐騙者）與 scanners（掃描器）差在 m/n，followers 聽快了容易誤以為是 flowers。"
+    },
+    {
+      "id": "c11",
+      "text": "Scientists conducted a national study to measure how easily synthetic clips mislead teenagers.",
+      "zh": "科學家進行了一項全國性研究，以衡量合成短片有多容易誤導青少年。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c11.mp3",
+      "tokens": [
+        "Scientists ",
+        {
+          "blank": "conducted"
+        },
+        " a ",
+        {
+          "blank": "national"
+        },
+        " study to ",
+        {
+          "blank": "measure"
+        },
+        " how easily ",
+        {
+          "blank": "synthetic"
+        },
+        " clips ",
+        {
+          "blank": "mislead"
+        },
+        " teenagers."
+      ],
+      "choices": [
+        "synthetic",
+        "measure",
+        "connected",
+        "national",
+        "mislead",
+        "treasure",
+        "natural",
+        "conducted",
+        "misread"
+      ],
+      "phraseNote": "conduct a study（進行研究）；mislead sb.（誤導某人）。",
+      "tip": "conducted（進行）常與 connected（連接）混淆；mislead（誤導）和 misread（誤讀）差在 l/r。"
+    },
+    {
+      "id": "c12",
+      "text": "Even an absurd rumor can go viral across a social network before experts respond.",
+      "zh": "就連荒謬的謠言也可能在專家回應前就在社群網路上瘋傳開來。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c12.mp3",
+      "tokens": [
+        "Even an ",
+        {
+          "blank": "absurd"
+        },
+        " ",
+        {
+          "blank": "rumor"
+        },
+        " can go ",
+        {
+          "blank": "viral"
+        },
+        " across a social ",
+        {
+          "blank": "network"
+        },
+        " before experts ",
+        {
+          "blank": "respond"
+        },
+        "."
+      ],
+      "choices": [
+        "absurd",
+        "rumor",
+        "respond",
+        "respect",
+        "vital",
+        "network",
+        "observed",
+        "viral",
+        "humor"
+      ],
+      "phraseNote": "go viral（在網路瘋傳）；social network（社群網路）。",
+      "tip": "absurd（荒謬的）與 observed（觀察到的）字尾相似，viral（病毒式傳播）別聽成 vital（重要的）。"
+    },
+    {
+      "id": "c13",
+      "text": "Strict airport regulations now ban damaged batteries from checked bags for passenger safety.",
+      "zh": "嚴格的機場法規現已禁止託運行李放置受損電池，以維護乘客安全。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c13.mp3",
+      "tokens": [
+        {
+          "blank": "Strict"
+        },
+        " airport ",
+        {
+          "blank": "regulations"
+        },
+        " now ",
+        {
+          "blank": "ban"
+        },
+        " damaged batteries from ",
+        {
+          "blank": "checked"
+        },
+        " bags for passenger ",
+        {
+          "blank": "safety"
+        },
+        "."
+      ],
+      "choices": [
+        "safety",
+        "regulations",
+        "Strike",
+        "safely",
+        "registrations",
+        "checked",
+        "Strict",
+        "plan",
+        "ban"
+      ],
+      "phraseNote": "ban A from B（禁止 A 進入 B）；checked bags（託運行李）。",
+      "tip": "regulations（法規）與 registrations（註冊）只差中間音節，safety 是名詞、safely 是副詞。"
+    },
+    {
+      "id": "c14",
+      "text": "Because editing tools improve at a rapid pace, visual hoaxes are harder to expose.",
+      "zh": "由於修圖工具以驚人速度進步，視覺騙局變得更難以揭露。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c14.mp3",
+      "tokens": [
+        "Because ",
+        {
+          "blank": "editing"
+        },
+        " tools ",
+        {
+          "blank": "improve"
+        },
+        " at a ",
+        {
+          "blank": "rapid"
+        },
+        " pace, ",
+        {
+          "blank": "visual"
+        },
+        " hoaxes are harder to ",
+        {
+          "blank": "expose"
+        },
+        "."
+      ],
+      "choices": [
+        "visual",
+        "approve",
+        "explore",
+        "adding",
+        "rapid",
+        "expose",
+        "improve",
+        "editing",
+        "rabbit"
+      ],
+      "phraseNote": "at a rapid pace（以迅速的步調）；expose a hoax（揭露騙局）。",
+      "tip": "expose（揭露）與 explore（探索）音近字似，improve（進步）和 approve（核准）也常混淆。"
+    },
+    {
+      "id": "c15",
+      "text": "Her sharp commentary urged viewers to exercise caution whenever shocking footage surfaces online.",
+      "zh": "她犀利的評論敦促觀眾每當網路上出現驚悚畫面時務必保持謹慎。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c15.mp3",
+      "tokens": [
+        "Her sharp ",
+        {
+          "blank": "commentary"
+        },
+        " ",
+        {
+          "blank": "urged"
+        },
+        " viewers to exercise ",
+        {
+          "blank": "caution"
+        },
+        " whenever shocking ",
+        {
+          "blank": "footage"
+        },
+        " ",
+        {
+          "blank": "surfaces"
+        },
+        " online."
+      ],
+      "choices": [
+        "services",
+        "argued",
+        "commentary",
+        "surfaces",
+        "footage",
+        "community",
+        "urged",
+        "caution",
+        "cushion"
+      ],
+      "phraseNote": "exercise caution（保持謹慎）；surface 作動詞指「浮現、曝光」。",
+      "tip": "caution（謹慎）和 cushion（坐墊）母音不同；urged（敦促）別和 argued（爭辯）弄混。"
+    },
+    {
+      "id": "c16",
+      "text": "One manipulated video can wreck an innocent student's reputation and destroy personal trust.",
+      "zh": "一段經過竄改的影片就可能毀掉無辜學生的名聲並摧毀人際信任。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c16.mp3",
+      "tokens": [
+        "One ",
+        {
+          "blank": "manipulated"
+        },
+        " video can ",
+        {
+          "blank": "wreck"
+        },
+        " an ",
+        {
+          "blank": "innocent"
+        },
+        " student's ",
+        {
+          "blank": "reputation"
+        },
+        " and destroy ",
+        {
+          "blank": "personal"
+        },
+        " trust."
+      ],
+      "choices": [
+        "manipulated",
+        "wreck",
+        "personnel",
+        "innocent",
+        "rack",
+        "reputation",
+        "personal",
+        "manufactured",
+        "incident"
+      ],
+      "phraseNote": "wreck one's reputation（毀掉某人的名聲）；manipulated video（遭竄改的影片）。",
+      "tip": "wreck（毀壞）的 w 不發音，讀音同 rack；personal（個人的）重音在前，personnel（人員）重音在後。"
+    },
+    {
+      "id": "c17",
+      "text": "Media literacy courses teach students how to distinguish genuine photographs from computer fakes.",
+      "zh": "媒體素養課程教導學生如何區分真實照片與電腦合成假圖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c17.mp3",
+      "tokens": [
+        "Media ",
+        {
+          "blank": "literacy"
+        },
+        " courses teach students how to ",
+        {
+          "blank": "distinguish"
+        },
+        " ",
+        {
+          "blank": "genuine"
+        },
+        " ",
+        {
+          "blank": "photographs"
+        },
+        " from ",
+        {
+          "blank": "computer"
+        },
+        " fakes."
+      ],
+      "choices": [
+        "computer",
+        "extinguish",
+        "general",
+        "distinguish",
+        "photographs",
+        "genuine",
+        "literature",
+        "literacy",
+        "commuter"
+      ],
+      "phraseNote": "distinguish A from B（區分 A 與 B）；media literacy（媒體素養）。",
+      "tip": "literacy（素養）與 literature（文學）字尾不同，genuine（真實的）重音在第一音節。"
+    },
+    {
+      "id": "c18",
+      "text": "Older photo tricks pale in comparison to modern programs that fool even trained eyes.",
+      "zh": "舊式修圖伎倆與能騙過受訓專業雙眼的現代程式相比簡直相形見絀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c18.mp3",
+      "tokens": [
+        "Older photo ",
+        {
+          "blank": "tricks"
+        },
+        " ",
+        {
+          "blank": "pale"
+        },
+        " in ",
+        {
+          "blank": "comparison"
+        },
+        " to modern ",
+        {
+          "blank": "programs"
+        },
+        " that fool even ",
+        {
+          "blank": "trained"
+        },
+        " eyes."
+      ],
+      "choices": [
+        "tracks",
+        "pale",
+        "pile",
+        "comparison",
+        "tricks",
+        "trained",
+        "drained",
+        "companion",
+        "programs"
+      ],
+      "phraseNote": "pale in comparison to（與……相比相形見絀）是高二高分慣用語。",
+      "tip": "pale（蒼白、失色）別聽成 pile（堆積）；comparison（比較）與 companion（同伴）注意區辨。"
+    },
+    {
+      "id": "c19",
+      "text": "The battery caught fire inside the overhead bin; therefore, the crew acted immediately.",
+      "zh": "電池在上方置物櫃裡起火了，因此機組人員立刻採取行動。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/c19.mp3",
+      "tokens": [
+        "The battery ",
+        {
+          "blank": "caught"
+        },
+        " fire inside the ",
+        {
+          "blank": "overhead"
+        },
+        " bin; ",
+        {
+          "blank": "therefore"
+        },
+        ", the ",
+        {
+          "blank": "crew"
+        },
+        " acted ",
+        {
+          "blank": "immediately"
+        },
+        "."
+      ],
+      "choices": [
+        "clue",
+        "overhead",
+        "thereafter",
+        "overheard",
+        "therefore",
+        "crew",
+        "caught",
+        "bought",
+        "immediately"
+      ],
+      "phraseNote": "catch fire（起火）；overhead bin（機艙上方置物櫃）；therefore（因此）。",
+      "tip": "overhead（頭頂上方的）與 overheard（無意中聽到）差一個 r 音，crew 與 clue 也常混淆。"
+    },
+    {
+      "id": "c20",
+      "text": "Always verify the original source and think twice before forwarding any frightening message.",
+      "zh": "轉發任何令人恐慌的訊息前，務必查證原始來源並三思而後行。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/c20.mp3",
+      "tokens": [
+        "Always ",
+        {
+          "blank": "verify"
+        },
+        " the ",
+        {
+          "blank": "original"
+        },
+        " ",
+        {
+          "blank": "source"
+        },
+        " and think ",
+        {
+          "blank": "twice"
+        },
+        " before forwarding any ",
+        {
+          "blank": "frightening"
+        },
+        " message."
+      ],
+      "choices": [
+        "terrify",
+        "frightening",
+        "brightening",
+        "twice",
+        "verify",
+        "source",
+        "original",
+        "regional",
+        "course"
+      ],
+      "phraseNote": "verify the source（查證消息來源）；think twice（三思）。",
+      "tip": "verify（查證）和 terrify（使恐懼）押韻但意思天差地遠；source（來源）別聽成 course（課程）。"
+    }
+  ],
+  "step2_stance": [
+    {
+      "id": "m01",
+      "targetWord": "tuck",
+      "sentence": "Sure, tucking your spare power bank into checked luggage saves backpack space, but if it overheats mid-flight, nobody in the cargo hold can reach it in time.",
+      "sentenceZh": "把備用行動電源塞進託運行李確實能省下背包空間，但如果它在飛行途中過熱，貨艙裡根本沒有人能及時處理。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m01.mp3",
+      "prompt": "關於把行動電源放進託運行李這件事，說話者的立場是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "支持，認為這樣可以讓隨身背包更輕便好背"
+        },
+        {
+          "key": "B",
+          "text": "反對，因為貨艙內一旦過熱將無法即時處置"
+        },
+        {
+          "key": "C",
+          "text": "中立，認為只要電池電力放光就可以安全託運"
+        },
+        {
+          "key": "D",
+          "text": "贊成，因為機組人員隨時都能進入貨艙檢查"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "先用 Sure 讓步承認省空間，再用 but 轉折點出貨艙無法即時處理的致命風險，表達明確反對。",
+      "phraseNote": "tuck ... into（把……塞進……）；in time（及時）",
+      "tip": "聽到 Sure ..., but ... 的讓步轉折結構時，說話者的真正立場一定落在 but 之後。"
+    },
+    {
+      "id": "m02",
+      "targetWord": "extinguish",
+      "sentence": "Spraying a lithium battery fire with a tiny mist bottle barely helps—the chemical reaction inside keeps generating heat unless you cool it down thoroughly.",
+      "sentenceZh": "用小小一瓶噴霧去噴鋰電池火勢幾乎沒用——除非徹底降溫，否則內部的化學反應會持續產生高溫。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m02.mp3",
+      "prompt": "針對鋰電池起火的處置方式，說話者強調什麼重點？",
+      "options": [
+        {
+          "key": "A",
+          "text": "徹底降溫才是阻止內部持續放熱的關鍵"
+        },
+        {
+          "key": "B",
+          "text": "使用小型噴霧瓶就能迅速撲滅所有火勢"
+        },
+        {
+          "key": "C",
+          "text": "鋰電池起火後只要靜置幾分鐘便會自然熄滅"
+        },
+        {
+          "key": "D",
+          "text": "化學反應只在外部火焰熄滅後才會開始發生"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "barely helps（幾乎沒用）否定錯誤做法，並用 unless you cool it down thoroughly 強調徹底降溫的必要性。",
+      "phraseNote": "barely helps（幾乎無濟於事）；cool down（降溫）",
+      "tip": "注意否定意味副詞 barely（幾乎不），它往往直接推翻句首提到的做法。"
+    },
+    {
+      "id": "m03",
+      "targetWord": "commodity",
+      "sentence": "Just because portable chargers are sold like cheap everyday commodities at night markets doesn't mean you should ignore safety certification labels.",
+      "sentenceZh": "不能因為行動電源在夜市賣得像廉價日用品，你就忽略安全認證標章。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m03.mp3",
+      "prompt": "說話者在這句話中主要想提醒消費者什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "夜市販售的所有電子商品都應該全面禁止購買"
+        },
+        {
+          "key": "B",
+          "text": "行動電源的價格越昂貴就一定代表蓄電量越大"
+        },
+        {
+          "key": "C",
+          "text": "安全認證標章只是廠商為了提高售價的噱頭"
+        },
+        {
+          "key": "D",
+          "text": "即使行動電源隨手可得且平價，仍須確認安全認證"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Just because A doesn't mean B（不能只因為 A 就代表 B）是高二高頻反駁與提醒句型。",
+      "phraseNote": "everyday commodity（日常商品）；safety certification（安全認證）",
+      "tip": "聽到 Just because ... doesn't mean ... 時，要特別抓出後面反對或提醒的行為。"
+    },
+    {
+      "id": "m04",
+      "targetWord": "minor",
+      "sentence": "Some travelers brushed off last month's cabin smoke as a minor scare, yet it forced an emergency landing and left two hundred people stranded overnight.",
+      "sentenceZh": "有些旅客把上個月的機艙濃煙輕描淡寫成一場小虛驚，但那起事件卻迫使班機緊急迫降，還讓兩百名乘客滯留過夜。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m04.mp3",
+      "prompt": "說話者對部分旅客「輕描淡寫」的態度有何看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認同，覺得那場濃煙確實沒有造成任何實質影響"
+        },
+        {
+          "key": "B",
+          "text": "懷疑，認為班機迫降其實與機艙濃煙毫無關聯"
+        },
+        {
+          "key": "C",
+          "text": "不以為然，指出該事件已造成迫降與大量旅客滯留"
+        },
+        {
+          "key": "D",
+          "text": "佩服，讚賞旅客在面臨緊急狀況時能夠保持冷靜"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "brush off（輕描淡寫、不當回事）搭配轉折詞 yet，凸顯說話者認為該事故後果不容小覷。",
+      "phraseNote": "brush off ... as（將……輕描淡寫成）；minor scare（小虛驚）",
+      "tip": "brush off 帶有「輕忽、不放在心上」的語氣，後面常接 yet 或 but 提出反證。"
+    },
+    {
+      "id": "m05",
+      "targetWord": "generate",
+      "sentence": "The fact that anyone can generate a lifelike disaster photo on a phone in seconds shouldn't make us cynical about all news, only far more careful.",
+      "sentenceZh": "任何人都可以在幾秒內用手機生成逼真災難照片的事實，不該讓我們對所有新聞都抱持懷疑敵意，而是應該更加謹慎。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m05.mp3",
+      "prompt": "面對假圖盛行的現象，說話者建議大眾採取什麼心態？",
+      "options": [
+        {
+          "key": "A",
+          "text": "全面拒看所有新聞媒體，以免再次受到假照片欺騙"
+        },
+        {
+          "key": "B",
+          "text": "不必對所有新聞憤世嫉俗，但查證時應格外謹慎"
+        },
+        {
+          "key": "C",
+          "text": "完全相信手機拍攝的現場災難照片，因為多數仍是真實的"
+        },
+        {
+          "key": "D",
+          "text": "應該立法禁止一般民眾在手機上安裝任何修圖程式"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "shouldn't make us A, only B（不該讓我們變成 A，而是應該 B）呈現理性平衡的媒體素養立場。",
+      "phraseNote": "lifelike（栩栩如生的）；cynical（憤世嫉俗的、一味懷疑的）",
+      "tip": "注意 shouldn't ... only ... 的修正結構，說話者同時避開「盲信」與「全盤否定」兩個極端。"
+    },
+    {
+      "id": "m06",
+      "targetWord": "unsuspecting",
+      "sentence": "What worries me most isn't the technology itself, but how easily scammers exploit unsuspecting seniors with heartwarming fake charity photos.",
+      "sentenceZh": "最讓我擔心的不是這項科技本身，而是詐騙者多麼輕易就能用溫馨的偽造公益照片利用毫無戒心的長輩。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m06.mp3",
+      "prompt": "說話者最憂慮的核心問題是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不肖人士利用偽造的感人圖像來欺騙缺乏戒心的長者"
+        },
+        {
+          "key": "B",
+          "text": "最新圖像生成技術在運算速度與畫質上仍然不夠成熟"
+        },
+        {
+          "key": "C",
+          "text": "多數長輩因為不熟悉智慧型手機而無法瀏覽公益資訊"
+        },
+        {
+          "key": "D",
+          "text": "合法公益團體過度依賴網路照片導致募款成本大幅上升"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "What worries me most isn't A, but B 直接聚焦於科技遭到濫用、鎖定弱勢族群的社會風險。",
+      "phraseNote": "exploit（利用、剝削）；unsuspecting seniors（毫無戒心的長輩）",
+      "tip": "isn't A, but B 結構中，重點永遠放在 but 後面的子句。"
+    },
+    {
+      "id": "m07",
+      "targetWord": "absurd",
+      "sentence": "I used to laugh at absurd rumors online, until a convincingly edited photo of our own school nearly convinced half my class that classes were canceled.",
+      "sentenceZh": "我以前總是嘲笑網路上荒謬的謠言，直到一張修得幾可亂真的本校照片差點說服班上一半的同學以為停課了。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m07.mp3",
+      "prompt": "說話者分享這段親身經歷主要想傳達什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "網路謠言大多過於荒謬，高中生根本不可能會上當"
+        },
+        {
+          "key": "B",
+          "text": "學校應該改用社群貼文發布停課通知以加快傳播速度"
+        },
+        {
+          "key": "C",
+          "text": "連平時不信謠言的人，面對逼真假圖時也可能差點受騙"
+        },
+        {
+          "key": "D",
+          "text": "班上同學因為太想放假，故意散播偽造的學校公告照片"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "used to laugh ..., until ... 以自身心態轉折說明「逼真假圖的迷惑力遠超想像」。",
+      "phraseNote": "used to V（過去常常）；convincingly edited（修得令人信服的）",
+      "tip": "聽到 I used to ..., until ... 表示說話者的看法因為某次事件而徹底改變。"
+    },
+    {
+      "id": "m08",
+      "targetWord": "ban",
+      "sentence": "Even though some commuters grumbled when airlines banned power banks in overhead bins, keeping devices within arm's reach could literally save lives.",
+      "sentenceZh": "儘管航空公司禁止將行動電源放進上方置物櫃時有些通勤族頗有微詞，但讓裝置保持在伸手可及之處真的可能救人一命。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m08.mp3",
+      "prompt": "對於航空公司禁止把行動電源放進上方置物櫃的新規定，說話者態度如何？",
+      "options": [
+        {
+          "key": "A",
+          "text": "反對，認為這項規定讓經常搭機的通勤族感到極度不便"
+        },
+        {
+          "key": "B",
+          "text": "疑惑，不確定上方置物櫃的溫度是否真的比座位底下高"
+        },
+        {
+          "key": "C",
+          "text": "無奈，認為就算立了規定也無法阻止乘客私下違規放置"
+        },
+        {
+          "key": "D",
+          "text": "支持，認為將裝置放在伸手可及處在緊急時能挽救性命"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "Even though 帶出反對者的抱怨，主句用 could literally save lives 強力背書這項飛安禁令。",
+      "phraseNote": "within arm's reach（在伸手可及之處）；grumble（抱怨）",
+      "tip": "Even though 引導讓步子句，說話者的真實評價藏在逗號後的主句裡。"
+    },
+    {
+      "id": "m09",
+      "targetWord": "conduct",
+      "sentence": "Before jumping to conclusions about a shocking video, take thirty seconds to conduct a quick reverse image search—you'll be surprised how often it's recycled from years ago.",
+      "sentenceZh": "在對一段驚悚影片妄下結論前，花三十秒做個快速的以圖搜圖——你會驚訝它有多常是好幾年前的舊畫面回收再利用。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m09.mp3",
+      "prompt": "說話者建議觀眾在看到驚悚影片時應該怎麼做？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先進行快速的以圖搜圖查證，避免被舊畫面誤導"
+        },
+        {
+          "key": "B",
+          "text": "立刻轉傳給親友討論，靠大家一起判斷影片真偽"
+        },
+        {
+          "key": "C",
+          "text": "在影片下方留言質問發布者是否使用最新拍攝設備"
+        },
+        {
+          "key": "D",
+          "text": "跳過所有超過三十秒的長影片以節省查核時間"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "祈使句 take thirty seconds to conduct ... 搭配破折號後的經驗分享，提供具體可行的查證建議。",
+      "phraseNote": "jump to conclusions（妄下結論）；reverse image search（以圖搜圖）",
+      "tip": "jump to conclusions 是高二聽力必考片語，意思是「草率下定論」。"
+    },
+    {
+      "id": "m10",
+      "targetWord": "expose",
+      "sentence": "Fact-checkers did an impressive job exposing the fake flood photo, yet by the time their correction appeared, the hoax had already been shared half a million times.",
+      "sentenceZh": "事實查核人員出色地揭露了那張假淹水照片，但等到他們的澄清文出現時，這場騙局早已被轉發了五十萬次。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m10.mp3",
+      "prompt": "說話者在這句話中流露出什麼感受？",
+      "options": [
+        {
+          "key": "A",
+          "text": "認為事實查核人員的專業能力不足，未能及早發現破綻"
+        },
+        {
+          "key": "B",
+          "text": "遺憾，指出澄清的速度遠遠趕不上假訊息擴散的規模"
+        },
+        {
+          "key": "C",
+          "text": "樂觀，相信五十萬名網友看到澄清後就會立刻刪除貼文"
+        },
+        {
+          "key": "D",
+          "text": "憤怒，批評新聞媒體根本不願意報導淹水災情的真相"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "先稱讚 did an impressive job，再用 yet by the time ... 帶出「澄清永遠追不上瘋傳」的無力與遺憾。",
+      "phraseNote": "by the time（等到……的時候）；correction（更正、澄清）",
+      "tip": "注意時態線索 had already been shared（早已被轉發），強調澄清來得太晚。"
+    },
+    {
+      "id": "m11",
+      "targetWord": "surface",
+      "sentence": "You can't judge battery health by its smooth outer surface alone; an internal dent from one careless drop can quietly turn it into a fire hazard.",
+      "sentenceZh": "你不能光憑平滑的外表就判斷電池健不健康；一次不小心摔落造成的內部損傷，就可能悄悄讓它變成起火隱患。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m11.mp3",
+      "prompt": "關於如何判斷行動電源是否安全，說話者的觀點是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只要外殼表面保持光滑無刮痕，就代表電池完全沒有風險"
+        },
+        {
+          "key": "B",
+          "text": "行動電源摔落後只要還能正常充電，就不必擔心內部問題"
+        },
+        {
+          "key": "C",
+          "text": "不能只看外觀判斷，看似完好的電池內部仍可能有起火風險"
+        },
+        {
+          "key": "D",
+          "text": "應該定期拆開電池外殼檢查內部零件是否出現凹陷變形"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "can't judge ... by ... alone 否定「以貌取物」，並指出內部損傷才是隱形風險。",
+      "phraseNote": "outer surface（外表面）；fire hazard（火災隱患）",
+      "tip": "聽到 can't judge ... by ... alone 時，通常是在提醒「表面看不出真正的問題」。"
+    },
+    {
+      "id": "m12",
+      "targetWord": "platform",
+      "sentence": "Blaming only individual users for sharing fake images lets huge social platforms off the hook when their algorithms actively reward sensational posts.",
+      "sentenceZh": "只怪罪個別使用者轉傳假圖，等於讓大型社群平台輕鬆脫身，畢竟它們的演算法正主動獎勵聳動的貼文。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m12.mp3",
+      "prompt": "說話者對於「假圖氾濫的責任歸屬」持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "全部責任都在個別使用者，因為沒有人強迫他們按下分享鍵"
+        },
+        {
+          "key": "B",
+          "text": "社群平台的演算法本來就是中立的，不會影響貼文的曝光率"
+        },
+        {
+          "key": "C",
+          "text": "應該把所有聳動貼文一律交由政府機關在發布前逐一審查"
+        },
+        {
+          "key": "D",
+          "text": "不能只歸咎於一般用戶，大型社群平台的演算法也難辭其咎"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "let ... off the hook（讓……逃脫責任）強烈批評只怪用戶、卻放過演算法推波助瀾的雙重標準。",
+      "phraseNote": "let sb. off the hook（讓某人逃避責任）；sensational（聳動的）",
+      "tip": "off the hook 原意是「脫鉤」，引申為「逃脫責任、免受究責」，是高二常見進階慣用語。"
+    },
+    {
+      "id": "m13",
+      "targetWord": "wreck",
+      "sentence": "It may look like a harmless prank to swap a classmate's face onto an embarrassing clip, but once it circulates online, it can wreck someone's confidence for years.",
+      "sentenceZh": "把同學的臉換到尷尬短片上看似只是無傷大雅的惡作劇，但一旦在網路上流傳開來，就可能摧毀一個人好幾年的自信。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m13.mp3",
+      "prompt": "對於用換臉技術捉弄同學的行為，說話者的看法是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "嚴肅反對，認為這絕非無害玩笑，可能對受害者造成長遠傷害"
+        },
+        {
+          "key": "B",
+          "text": "可以接受，只要事後把影片從原本的群組中刪除就不會有問題"
+        },
+        {
+          "key": "C",
+          "text": "認為這類惡作劇能讓班上氣氛更活絡，同學不必太過認真看待"
+        },
+        {
+          "key": "D",
+          "text": "建議只針對認識多年的好朋友使用換臉工具，避免引起誤會"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "It may look like a harmless prank ..., but ... 先破除「只是開玩笑」的藉口，點出深遠心理傷害。",
+      "phraseNote": "harmless prank（無傷大雅的惡作劇）；circulate online（在網路流傳）",
+      "tip": "注意 may look like ..., but ... 的結構，說話者正在揭穿表象底下的嚴重後果。"
+    },
+    {
+      "id": "m14",
+      "targetWord": "distinguish",
+      "sentence": "Even with sharp eyes, ordinary viewers can hardly distinguish real street footage from synthetic clips anymore, which is why reliable news labels matter so much.",
+      "sentenceZh": "就算眼力再好，一般觀眾如今也幾乎無法區分真實街景與合成片段，這正是為什麼可靠的來源標示如此重要。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m14.mp3",
+      "prompt": "說話者為何強調「可靠的來源標示」非常重要？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為大多數觀眾不願意花時間觀看完整的街景新聞影片"
+        },
+        {
+          "key": "B",
+          "text": "因為單靠肉眼已經幾乎無法辨別真實畫面與合成假片"
+        },
+        {
+          "key": "C",
+          "text": "因為沒有標示的影片在社群平台上無法獲得廣告分潤"
+        },
+        {
+          "key": "D",
+          "text": "因為專業記者也只靠貼文標籤來決定要不要撰寫報導"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "can hardly distinguish ... anymore, which is why ... 以「肉眼辨識已達極限」推導出制度標示的必要性。",
+      "phraseNote": "hardly ... anymore（幾乎不再……）；which is why（這正是為什麼）",
+      "tip": "聽到 which is why 時，前面講的是原因，後面就是說話者力推的解方或結論。"
+    },
+    {
+      "id": "m15",
+      "targetWord": "strict",
+      "sentence": "I know the extra battery check at the boarding gate slows down the line, yet I'd much rather wait five minutes than smell smoke thirty thousand feet in the air.",
+      "sentenceZh": "我知道登機門多一道電池檢查會拖慢排隊速度，但我寧願多等五分鐘，也不想在三萬英尺高空聞到煙味。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m15.mp3",
+      "prompt": "說話者對登機門加嚴電池檢查的態度是什麼？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不耐煩，覺得多出來的檢查流程嚴重浪費旅客寶貴時間"
+        },
+        {
+          "key": "B",
+          "text": "懷疑，認為在登機門檢查電池根本無法降低起火的機率"
+        },
+        {
+          "key": "C",
+          "text": "完全接受，認為為了高空飛安多等幾分鐘非常值得"
+        },
+        {
+          "key": "D",
+          "text": "抗議，主張航空公司應該改由旅客自行填寫切結書即可"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "I'd much rather A than B（我寧可 A 也不要 B）明確表達願意為安全犧牲一點便利。",
+      "phraseNote": "would rather A than B（寧願 A 也不願 B）；slow down（拖慢）",
+      "tip": "would rather A than B 是表達偏好與權衡取捨的核心句型，A 才是說話者選擇的方案。"
+    },
+    {
+      "id": "m16",
+      "targetWord": "pale in comparison",
+      "sentence": "Honestly, the clumsy photo edits we laughed at five years ago pale in comparison to today's synthetic portraits, which even get the reflections in people's eyes right.",
+      "sentenceZh": "老實說，我們五年前嘲笑過的拙劣修圖，跟今日連眼神反光都畫得精準的合成人像相比，簡直相形見絀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m16.mp3",
+      "prompt": "說話者比較五年前與今日的假圖技術時，傳達出什麼觀察？",
+      "options": [
+        {
+          "key": "A",
+          "text": "今日的合成人像依然經常在人物眼神的細節上露出破綻"
+        },
+        {
+          "key": "B",
+          "text": "五年前的修圖軟體其實比現代的圖像生成工具更受歡迎"
+        },
+        {
+          "key": "C",
+          "text": "一般大眾因為看膩了假圖，對修圖技術已經不再感到好奇"
+        },
+        {
+          "key": "D",
+          "text": "現代圖像生成技術進步神速，細節逼真程度遠勝以往"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "pale in comparison to 加上具體細節（even get the reflections in people's eyes right），強調今非昔比的逼真度。",
+      "phraseNote": "clumsy（拙劣的）；pale in comparison to（與……相比相形見絀）",
+      "tip": "pale in comparison 字面是「相較之下失色」，意思是「遠遠比不上」。"
+    },
+    {
+      "id": "m17",
+      "targetWord": "take advantage of",
+      "sentence": "Whenever a major earthquake hits, fake donation pages pop up within an hour to take advantage of people's kindness, so always give only through verified groups.",
+      "sentenceZh": "每當大地震發生，假募款網頁總會在一小時內冒出來利用人們的善心，因此務必只透過經過認證的機構捐款。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m17.mp3",
+      "prompt": "說話者在地震災後捐款這件事上給了什麼提醒？",
+      "options": [
+        {
+          "key": "A",
+          "text": "務必透過查證合格的機構捐款，提防趁機冒出的假募款網頁"
+        },
+        {
+          "key": "B",
+          "text": "地震發生後一小時內不要上網，以免看到令人難過的災情畫面"
+        },
+        {
+          "key": "C",
+          "text": "既然網路上詐騙太多，大家最好改用現金交給路邊的志工即可"
+        },
+        {
+          "key": "D",
+          "text": "如果網頁設計看起來很誠懇，就代表背後的募款團體值得信賴"
+        }
+      ],
+      "answer": "A",
+      "stanceNote": "pop up ... to take advantage of 揭示詐騙套路，再用 so always ... 給出具體防護建議。",
+      "phraseNote": "pop up（突然冒出來）；verified groups（經查證的機構）",
+      "tip": "聽到 so always ... 時，後方就是說話者最明確的行動建議。"
+    },
+    {
+      "id": "m18",
+      "targetWord": "immerse",
+      "sentence": "Wait—don't throw a burning lithium battery straight into a plastic trash bin! You need to cool it with plenty of water or immerse it in a metal container once the flames drop.",
+      "sentenceZh": "等等——別把燃燒中的鋰電池直接丟進塑膠垃圾桶！你得用大量清水降溫，或在火勢減弱後將它浸入金屬容器裡。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m18.mp3",
+      "prompt": "說話者語氣急促地想阻止什麼危險動作？",
+      "options": [
+        {
+          "key": "A",
+          "text": "阻止對方用大量清水幫過熱的行動電源降溫"
+        },
+        {
+          "key": "B",
+          "text": "阻止對方把正在燃燒的鋰電池直接丟進塑膠垃圾桶"
+        },
+        {
+          "key": "C",
+          "text": "阻止對方在火勢減弱後把電池放進金屬容器裡"
+        },
+        {
+          "key": "D",
+          "text": "阻止對方在室內使用任何廠牌的行動電源充電"
+        }
+      ],
+      "answer": "B",
+      "stanceNote": "Wait—don't ...! 立刻制止危險直覺反應，接著說明正確降溫與隔離步驟。",
+      "phraseNote": "straight into（直接丟進）；immerse ... in（將……浸入）",
+      "tip": "開頭的 Wait—don't ... 是強烈的即時警告信號，要立刻聽清被禁止的動作。"
+    },
+    {
+      "id": "m19",
+      "targetWord": "commentary",
+      "sentence": "What I appreciate about Professor Lin's tech commentary is that she explains digital risks in plain everyday language instead of scaring audiences with dramatic headlines.",
+      "sentenceZh": "我欣賞林教授科技評論的地方，在於她用淺白日常的語言解釋數位風險，而不是用誇張的標題嚇唬觀眾。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/m19.mp3",
+      "prompt": "說話者為什麼特別肯定林教授的科技評論？",
+      "options": [
+        {
+          "key": "A",
+          "text": "因為她擅長設計聳動標題，讓更多年輕觀眾願意點閱節目"
+        },
+        {
+          "key": "B",
+          "text": "因為她總是用深奧的專業術語展現學術權威，令人信服"
+        },
+        {
+          "key": "C",
+          "text": "因為她能以平實易懂的方式說明數位風險，不靠危言聳聽"
+        },
+        {
+          "key": "D",
+          "text": "因為她只報導正面科技新聞，從來不談論任何安全隱患"
+        }
+      ],
+      "answer": "C",
+      "stanceNote": "appreciate ... in plain everyday language instead of scaring ... 正面肯定理性清楚的科普溝通風格。",
+      "phraseNote": "in plain language（用淺白的語言）；dramatic headlines（誇張標題）",
+      "tip": "instead of（而不是）前後形成強烈對比，前面是欣賞的優點，後面是不喜歡的作法。"
+    },
+    {
+      "id": "m20",
+      "targetWord": "think twice",
+      "sentence": "Digital safety doesn't require memorizing complex engineering manuals; half the battle is simply remembering to inspect your gear and think twice before clicking share.",
+      "sentenceZh": "數位安全並不需要背誦複雜的工程手冊；只要記得檢查自己的設備，並在按下分享前三思，就已經成功一半了。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/m20.mp3",
+      "prompt": "說話者對於落實「數位安全」抱持什麼看法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一般人必須熟讀專業工程手冊才能避免電池起火與假訊息"
+        },
+        {
+          "key": "B",
+          "text": "檢查設備固然重要，但在網路上轉傳訊息時其實不必太過拘謹"
+        },
+        {
+          "key": "C",
+          "text": "數位安全涉及過多高深技術，高中生目前很難在日常生活中實踐"
+        },
+        {
+          "key": "D",
+          "text": "其實並不遙不可及，只要養成檢查設備與分享前三思的習慣就能做到大半"
+        }
+      ],
+      "answer": "D",
+      "stanceNote": "doesn't require ...; half the battle is simply ... 把抽象的數位安全拉回人人做得到的日常習慣。",
+      "phraseNote": "half the battle（成功的一半）；think twice（三思）",
+      "tip": "half the battle 是實用慣用語，意思是「做到這一步就已經解決一半的難題了」。"
+    }
+  ],
+  "step3_response": [
+    {
+      "id": "r01",
+      "voice": "female",
+      "stem": "Wait—is your power bank supposed to feel this warm while charging?",
+      "stemZh": "等等——你的行動電源充電時應該這麼燙嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r01_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, let me unplug it right away and check for swelling.",
+          "zh": "不應該，我立刻拔掉插頭檢查一下有沒有膨脹。",
+          "audio": "sail-listening/audio/G2-L07/r01_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I opened a savings account at that bank last week.",
+          "zh": "對啊，我上週才在那家銀行開了儲蓄帳戶。",
+          "audio": "sail-listening/audio/G2-L07/r01_b.mp3",
+          "trap": "同字陷阱：把 power bank（行動電源）裡的 bank 誤解成「銀行」。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, the weather forecast says it will stay warm all afternoon.",
+          "zh": "當然，氣象預報說整個下午都會很溫暖。",
+          "audio": "sail-listening/audio/G2-L07/r01_c.mp3",
+          "trap": "重複字陷阱：抓到 warm（溫暖的）就聊起天氣，完全離題。"
+        },
+        {
+          "key": "D",
+          "text": "Thanks, I already charged my classmates for the pizza.",
+          "zh": "謝了，我已經跟同學收完披薩錢了。",
+          "audio": "sail-listening/audio/G2-L07/r01_d.mp3",
+          "trap": "一字多義陷阱：把 charging（充電）誤當成「收費」。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "feel this warm while charging ↔ unplug it right away and check for swelling",
+      "explanation": "對方發現行動電源充電時異常發燙，(A) 回答不正常並立刻拔掉插頭檢查膨脹，是最安全自然的回應。"
+    },
+    {
+      "id": "r02",
+      "voice": "male",
+      "stem": "Did the airline let you put your spare battery in your checked suitcase?",
+      "stemZh": "航空公司有讓你把備用電池放進託運行李箱裡嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r02_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the flight attendant checked my homework before boarding.",
+          "zh": "有啊，空服員登機前還檢查了我的作業。",
+          "audio": "sail-listening/audio/G2-L07/r02_a.mp3",
+          "trap": "一字多義陷阱：把 checked（託運的）誤聽成檢查作業。"
+        },
+        {
+          "key": "B",
+          "text": "Not at all—they asked me to carry it in my backpack instead.",
+          "zh": "完全不行——他們請我改放在隨身背包裡帶著。",
+          "audio": "sail-listening/audio/G2-L07/r02_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, the bakery near the gate already ran out of bread.",
+          "zh": "沒有，登機門附近的麵包店已經賣完麵包了。",
+          "audio": "sail-listening/audio/G2-L07/r02_c.mp3",
+          "trap": "音近陷阱：把 battery（電池）誤聽成 bakery（麵包店）。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, you can spare me a few minutes after we land.",
+          "zh": "沒問題，我們降落後你可以撥出幾分鐘給我。",
+          "audio": "sail-listening/audio/G2-L07/r02_d.mp3",
+          "trap": "一字多義陷阱：把 spare（備用的）誤接成「撥出時間」。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "put spare battery in checked suitcase ↔ Not at all—carry it in my backpack instead",
+      "explanation": "問句詢問是否允許把備用電池放進託運行李，(B) 回答不行並改放隨身背包，最合乎航空規定與語意。"
+    },
+    {
+      "id": "r03",
+      "voice": "female",
+      "stem": "Have you seen that shocking photo of a giant whale swimming down Main Street?",
+      "stemZh": "你有看到那張大鯨魚在主街上游動的驚悚照片嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r03_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I usually go swimming at the school pool on Fridays.",
+          "zh": "有啊，我週五通常都會去學校泳池游泳。",
+          "audio": "sail-listening/audio/G2-L07/r03_a.mp3",
+          "trap": "關鍵字陷阱：只抓到 swimming 就談自己去游泳，未回應照片真偽。"
+        },
+        {
+          "key": "B",
+          "text": "No, the main gate closes right after six o'clock.",
+          "zh": "沒有，大門六點一過就會關起來。",
+          "audio": "sail-listening/audio/G2-L07/r03_b.mp3",
+          "trap": "重複字陷阱：把 Main Street 的 main 誤聯想到學校大門。"
+        },
+        {
+          "key": "C",
+          "text": "Yeah, my cousin sent it, but a quick check showed it's totally fake.",
+          "zh": "有啊，我表哥傳給我的，但稍微一查就發現那完全是假的。",
+          "audio": "sail-listening/audio/G2-L07/r03_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, let's take a group photo before the concert begins.",
+          "zh": "好啊，演唱會開始前我們來拍張大合照吧。",
+          "audio": "sail-listening/audio/G2-L07/r03_d.mp3",
+          "trap": "關鍵字陷阱：聽到 photo 就提議拍合照，答非所問。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "shocking photo of a giant whale on Main Street ↔ quick check showed it's totally fake",
+      "explanation": "對方提到一張看似荒謬的爆紅照片，(C) 表示看過且已查證是假圖，回應自然且切題。"
+    },
+    {
+      "id": "r04",
+      "voice": "male",
+      "stem": "Why did the flight crew immerse that smoking phone in a bucket of water?",
+      "stemZh": "為什麼機組人員要把那支冒煙的手機浸進一桶水裡？",
+      "stemAudio": "sail-listening/audio/G2-L07/r04_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because they wanted to test whether the screen was waterproof.",
+          "zh": "因為他們想測試螢幕到底防不防水。",
+          "audio": "sail-listening/audio/G2-L07/r04_a.mp3",
+          "trap": "推論荒謬：機上冒煙屬緊急狀況，絕非為了測試防水功能。"
+        },
+        {
+          "key": "B",
+          "text": "Because the captain announced a twenty-minute weather delay.",
+          "zh": "因為機長廣播說因為天氣因素延誤二十分鐘。",
+          "audio": "sail-listening/audio/G2-L07/r04_b.mp3",
+          "trap": "答非所問：沒解釋把冒煙手機浸水的原因。"
+        },
+        {
+          "key": "C",
+          "text": "Because the passenger forgot to buy a bottle of mineral water.",
+          "zh": "因為那位乘客忘記買一瓶礦泉水。",
+          "audio": "sail-listening/audio/G2-L07/r04_c.mp3",
+          "trap": "重複字陷阱：抓到 water 卻講出毫無關聯的理由。"
+        },
+        {
+          "key": "D",
+          "text": "To cool the lithium battery down and keep it from catching fire again.",
+          "zh": "為了幫鋰電池降溫，防止它再次起火燃燒。",
+          "audio": "sail-listening/audio/G2-L07/r04_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why immerse smoking phone in water? ↔ To cool the lithium battery down and prevent re-ignition",
+      "explanation": "問句詢問機組員將冒煙手機浸水的原因，(D) 清楚說明是為了幫鋰電池降溫、避免復燃，正確無誤。"
+    },
+    {
+      "id": "r05",
+      "voice": "female",
+      "stem": "Should I forward this urgent warning about a school shutdown to our class chat?",
+      "stemZh": "我該把這則關於學校停課的緊急警訊轉傳到班群嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r05_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hold on—let's verify it on the school's official website first.",
+          "zh": "先等一下——我們先上學校官網查證再說。",
+          "audio": "sail-listening/audio/G2-L07/r05_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "Yes, I always sit forward in the front row during math class.",
+          "zh": "對啊，上數學課時我都坐在前排比較前面。",
+          "audio": "sail-listening/audio/G2-L07/r05_b.mp3",
+          "trap": "一字多義陷阱：把 forward（轉發）當成空間上的「往前」。"
+        },
+        {
+          "key": "C",
+          "text": "No, my laptop shut down automatically after the software update.",
+          "zh": "沒有，我的筆電更新軟體後自動關機了。",
+          "audio": "sail-listening/audio/G2-L07/r05_c.mp3",
+          "trap": "同字陷阱：把 school shutdown（停課關閉）混為電腦關機。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, I enjoy chatting with classmates during the lunch break.",
+          "zh": "當然，我喜歡午休時和同學聊天。",
+          "audio": "sail-listening/audio/G2-L07/r05_d.mp3",
+          "trap": "關鍵字陷阱：只抓住 chat 一字，未回應是否要轉傳警訊。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Should I forward this urgent warning? ↔ Hold on—verify it on the official website first",
+      "explanation": "對方問該不該把停課警訊轉到班群，(A) 提醒先上官網查證，展現正確的媒體素養與自然應對。"
+    },
+    {
+      "id": "r06",
+      "voice": "male",
+      "stem": "How could you tell that dramatic street photo was generated by a computer?",
+      "stemZh": "你怎麼看出那張戲劇化的街頭照片是電腦生成的？",
+      "stemAudio": "sail-listening/audio/G2-L07/r06_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because I've never visited that street market in person.",
+          "zh": "因為我從來沒有親自去過那個街頭市集。",
+          "audio": "sail-listening/audio/G2-L07/r06_a.mp3",
+          "trap": "邏輯不合：沒去過某地並不能當作辨識假圖的依據。"
+        },
+        {
+          "key": "B",
+          "text": "Look closely at the store signs—the letters are completely scrambled.",
+          "zh": "仔細看商店招牌——裡面的字全部都扭曲亂碼了。",
+          "audio": "sail-listening/audio/G2-L07/r06_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "I bought a brand-new desktop computer during the summer sale.",
+          "zh": "我在夏季特賣時買了一台全新桌上型電腦。",
+          "audio": "sail-listening/audio/G2-L07/r06_c.mp3",
+          "trap": "關鍵字陷阱：聽到 computer 就談買電腦，完全離題。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, the drama club puts on a wonderful show every winter.",
+          "zh": "對啊，戲劇社每年冬天都會推出精彩的演出。",
+          "audio": "sail-listening/audio/G2-L07/r06_d.mp3",
+          "trap": "音近／詞族陷阱：把 dramatic（戲劇化的）聯想到戲劇社。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "How could you tell it was computer-generated? ↔ Look closely at the store signs—letters are scrambled",
+      "explanation": "問句問「怎麼辨識出那是電腦生成的假圖」，(B) 具體指出招牌文字亂碼的破綻，是最精準的答案。"
+    },
+    {
+      "id": "r07",
+      "voice": "female",
+      "stem": "Didn't your teacher warn us not to buy cheap, uncertified power banks?",
+      "stemZh": "老師不是警告過我們別買便宜又沒認證的行動電源嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r07_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bookstore ran out of cheap notebooks yesterday.",
+          "zh": "對啊，書店昨天把便宜的筆記本都賣光了。",
+          "audio": "sail-listening/audio/G2-L07/r07_a.mp3",
+          "trap": "重複字陷阱：只抓住 cheap 一字卻改談筆記本。"
+        },
+        {
+          "key": "B",
+          "text": "No, my teacher wore a bright green jacket to class today.",
+          "zh": "沒有，我老師今天穿了一件亮綠色外套來上課。",
+          "audio": "sail-listening/audio/G2-L07/r07_b.mp3",
+          "trap": "音近陷阱：把 warn（警告）聽成 worn（穿過）。"
+        },
+        {
+          "key": "C",
+          "text": "She did—she showed us a video of one bursting into flames.",
+          "zh": "她真的有說——她還放了一段行動電源起火的影片給我們看。",
+          "audio": "sail-listening/audio/G2-L07/r07_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Sure, I got my volunteer certificate at the end of last term.",
+          "zh": "當然，我上學期末拿到志工證書了。",
+          "audio": "sail-listening/audio/G2-L07/r07_d.mp3",
+          "trap": "詞族陷阱：把 uncertified（未認證的）聯想到志工證書。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Didn't your teacher warn us about uncertified power banks? ↔ She did—showed a video of one bursting into flames",
+      "explanation": "否定疑問句確認老師是否曾警告過，(C) 用 She did 肯定回應並補充老師放過起火影片，最自然貼切。"
+    },
+    {
+      "id": "r08",
+      "voice": "male",
+      "stem": "Why did that obviously absurd rumor go viral so quickly last night?",
+      "stemZh": "昨晚那個明顯荒謬的謠言怎麼會這麼快就瘋傳開來？",
+      "stemAudio": "sail-listening/audio/G2-L07/r08_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the clinic ran out of flu shots earlier this week.",
+          "zh": "因為診所這週稍早把流感疫苗打完了。",
+          "audio": "sail-listening/audio/G2-L07/r08_a.mp3",
+          "trap": "聯想陷阱：把 viral（網路瘋傳的）誤以為是病毒與流感疫苗。"
+        },
+        {
+          "key": "B",
+          "text": "Because I went to bed before ten o'clock last night.",
+          "zh": "因為我昨晚十點前就上床睡覺了。",
+          "audio": "sail-listening/audio/G2-L07/r08_b.mp3",
+          "trap": "答非所問：沒解釋謠言瘋傳的原因。"
+        },
+        {
+          "key": "C",
+          "text": "Because our classroom projector stopped working during sixth period.",
+          "zh": "因為我們班的投影機第六節課突然故障了。",
+          "audio": "sail-listening/audio/G2-L07/r08_c.mp3",
+          "trap": "文意離題：與網路謠言擴散毫無關聯。"
+        },
+        {
+          "key": "D",
+          "text": "People reacted emotionally and shared it without reading past the headline.",
+          "zh": "大家反應太情緒化，連標題底下的內容都沒看就急著轉發了。",
+          "audio": "sail-listening/audio/G2-L07/r08_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Why did the absurd rumor go viral so quickly? ↔ People reacted emotionally and shared without reading",
+      "explanation": "問句探討荒謬謠言瘋傳的原因，(D) 點出網友情緒化反應與未細讀就轉傳的現象，最切合題意。"
+    },
+    {
+      "id": "r09",
+      "voice": "female",
+      "stem": "Where should I place my phone while it charges overnight?",
+      "stemZh": "我晚上替手機充整夜的電時，應該把手機放在哪裡？",
+      "stemAudio": "sail-listening/audio/G2-L07/r09_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Put it on a hard desk surface, well away from your bed and pillows.",
+          "zh": "把它放在堅硬的書桌表面上，遠離你的床鋪與枕頭。",
+          "audio": "sail-listening/audio/G2-L07/r09_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "I misplaced my library card somewhere near the main counter.",
+          "zh": "我把借書證亂丟在主櫃台附近了。",
+          "audio": "sail-listening/audio/G2-L07/r09_b.mp3",
+          "trap": "詞形陷阱：把 place（放置）聽成 misplaced（弄丟）。"
+        },
+        {
+          "key": "C",
+          "text": "You should buy a longer coat for the cold winter nights.",
+          "zh": "你應該買一件長一點的大衣來應付寒冷冬夜。",
+          "audio": "sail-listening/audio/G2-L07/r09_c.mp3",
+          "trap": "重複字陷阱：只抓到 night 就聊起冬天夜晚穿大衣。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, my phone plan includes unlimited data this month.",
+          "zh": "對啊，我的手機方案這個月有吃到飽流量。",
+          "audio": "sail-listening/audio/G2-L07/r09_d.mp3",
+          "trap": "關鍵字陷阱：聽到 phone 就改談電信方案，答非所問。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "Where should I place my phone while charging overnight? ↔ On a hard desk surface, away from bed and pillows",
+      "explanation": "問句問夜間充電手機該放哪裡，(A) 建議放在堅硬書桌表面並遠離床鋪枕頭，直接回答 Where 且符合安全常識。"
+    },
+    {
+      "id": "r10",
+      "voice": "male",
+      "stem": "Have you noticed how hard it is to tell real portraits and synthetic faces apart now?",
+      "stemZh": "你有沒有注意到現在要區分真實人像和合成臉孔有多難？",
+      "stemAudio": "sail-listening/audio/G2-L07/r10_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I have to stay apart from my teammates during warm-up.",
+          "zh": "有啊，我暖身時得和隊友分開站。",
+          "audio": "sail-listening/audio/G2-L07/r10_a.mp3",
+          "trap": "重複字陷阱：誤用 apart，與分辨真假人像無關。"
+        },
+        {
+          "key": "B",
+          "text": "Definitely—even my photography teacher got fooled twice in class yesterday.",
+          "zh": "真的超難——連我的攝影老師昨天在課堂上都被騙了兩次。",
+          "audio": "sail-listening/audio/G2-L07/r10_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "No, I haven't painted a portrait since junior high school.",
+          "zh": "沒有，我從國中之後就沒畫過肖像畫了。",
+          "audio": "sail-listening/audio/G2-L07/r10_c.mp3",
+          "trap": "關鍵字陷阱：抓到 portrait 就談自己畫畫經驗，偏離主旨。"
+        },
+        {
+          "key": "D",
+          "text": "Sure, tell me the real reason you missed band practice.",
+          "zh": "當然，告訴我你缺席樂團練習的真正理由吧。",
+          "audio": "sail-listening/audio/G2-L07/r10_d.mp3",
+          "trap": "關鍵字陷阱：把 tell ... apart（區分）誤接成 tell me the reason。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "hard to tell real portraits and synthetic faces apart ↔ Definitely—even my photography teacher got fooled",
+      "explanation": "對方感嘆真假人像愈來愈難分辨，(B) 強烈附和並舉攝影老師也被騙的例子佐證，最為自然。"
+    },
+    {
+      "id": "r11",
+      "voice": "female",
+      "stem": "What should we do if we spot a tiny crack or swelling on an old power bank?",
+      "stemZh": "如果我們在舊行動電源上發現小裂縫或膨脹，該怎麼辦？",
+      "stemAudio": "sail-listening/audio/G2-L07/r11_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Let's crack open a fresh bottle of cold iced tea first.",
+          "zh": "我們先開一瓶冰涼的紅茶來喝吧。",
+          "audio": "sail-listening/audio/G2-L07/r11_a.mp3",
+          "trap": "同字陷阱：把 crack（裂縫）誤接成 crack open（打開飲料）。"
+        },
+        {
+          "key": "B",
+          "text": "I spotted your umbrella behind the classroom door this morning.",
+          "zh": "我今天早上在教室門後看到你的雨傘。",
+          "audio": "sail-listening/audio/G2-L07/r11_b.mp3",
+          "trap": "重複字陷阱：抓到 spot（發現）卻講起找雨傘。"
+        },
+        {
+          "key": "C",
+          "text": "Stop using it immediately and drop it off at a proper battery recycling point.",
+          "zh": "立刻停止使用，並把它送到合格的電池回收點處理。",
+          "audio": "sail-listening/audio/G2-L07/r11_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the bank downtown offers really convenient weekend hours.",
+          "zh": "對啊，市中心那家銀行週末營業時間真的很方便。",
+          "audio": "sail-listening/audio/G2-L07/r11_d.mp3",
+          "trap": "同字陷阱：把 power bank 誤聽成金融機構的「銀行」。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "spot a crack or swelling on an old power bank ↔ Stop using it and take it to battery recycling",
+      "explanation": "問句詢問發現行動電源裂開或膨脹該如何處理，(C) 建議立刻停用並送合格回收點，是最正確的回答。"
+    },
+    {
+      "id": "r12",
+      "voice": "male",
+      "stem": "Did the news commentator explain why the viral disaster clip was misleading?",
+      "stemZh": "新聞評論員有解釋為什麼那段瘋傳的災難短片會誤導觀眾嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r12_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the weather was surprisingly calm throughout the weekend.",
+          "zh": "有啊，整個週末的天氣都出乎意料地平靜。",
+          "audio": "sail-listening/audio/G2-L07/r12_a.mp3",
+          "trap": "答非所問：沒回應評論員對假災難片做的說明。"
+        },
+        {
+          "key": "B",
+          "text": "No, I forgot to leave a comment on your vacation photos.",
+          "zh": "沒有，我忘了在你的度假照片底下留言。",
+          "audio": "sail-listening/audio/G2-L07/r12_b.mp3",
+          "trap": "詞族陷阱：把 commentator（評論員）聯想到社群留言 comment。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you can borrow my paper clips from the top drawer.",
+          "zh": "沒問題，你可以從最上面的抽屜借我的迴紋針。",
+          "audio": "sail-listening/audio/G2-L07/r12_c.mp3",
+          "trap": "一字多義陷阱：把 clip（影片片段）誤當成「迴紋針」。"
+        },
+        {
+          "key": "D",
+          "text": "Yes, she pointed out that it was actually filmed during a movie shoot.",
+          "zh": "有，她指出那其實是在拍電影時錄下來的畫面。",
+          "audio": "sail-listening/audio/G2-L07/r12_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "explain why the viral disaster clip was misleading ↔ pointed out it was filmed during a movie shoot",
+      "explanation": "問句問評論員是否解釋了災難短片誤導人的原因，(D) 回答她揭露那其實是電影拍攝現場，精準切題。"
+    },
+    {
+      "id": "r13",
+      "voice": "female",
+      "stem": "Aren't you worried that online scammers might take advantage of your grandparents?",
+      "stemZh": "你難道不擔心網路詐騙者可能會利用你的祖父母嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r13_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "I am, so I taught them to call me before clicking any urgent links.",
+          "zh": "我很擔心，所以我教他們點任何緊急連結前都先打給我確認。",
+          "audio": "sail-listening/audio/G2-L07/r13_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "No, my grandparents have a huge advantage in playing chess.",
+          "zh": "不會，我祖父母下西洋棋有很大的優勢。",
+          "audio": "sail-listening/audio/G2-L07/r13_b.mp3",
+          "trap": "同字陷阱：把 take advantage of（利用）錯解為比賽優勢。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, I scanned all the history handouts before the midterm.",
+          "zh": "對啊，期中考前我把所有歷史講義都掃描好了。",
+          "audio": "sail-listening/audio/G2-L07/r13_c.mp3",
+          "trap": "音近陷阱：把 scammers（詐騙者）聽成 scanned（掃描）。"
+        },
+        {
+          "key": "D",
+          "text": "Thanks, they just celebrated their fiftieth wedding anniversary.",
+          "zh": "謝謝，他們剛慶祝完結婚五十週年紀念日。",
+          "audio": "sail-listening/audio/G2-L07/r13_d.mp3",
+          "trap": "文意離題：只接上 grandparents 卻未回應防詐擔憂。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "worried scammers might take advantage of grandparents ↔ I am, so I taught them to call me first",
+      "explanation": "問句關心是否擔心長輩遭網路詐騙，(A) 承認很擔心並說明已教他們先打電話確認，應對非常自然。"
+    },
+    {
+      "id": "r14",
+      "voice": "male",
+      "stem": "Could you help me check whether this charity link is from a genuine source?",
+      "stemZh": "你能幫我確認這個公益連結是不是來自真實可靠的來源嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r14_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sure, I prefer tomato sauce on my pasta rather than cream.",
+          "zh": "好啊，我的義大利麵比較喜歡淋番茄醬而不是白醬。",
+          "audio": "sail-listening/audio/G2-L07/r14_a.mp3",
+          "trap": "音近陷阱：把 source（來源）聽成 sauce（醬汁）！"
+        },
+        {
+          "key": "B",
+          "text": "Of course—let's look up the organization's official registration number together.",
+          "zh": "當然可以——我們一起來查這家機構的官方登記字號。",
+          "audio": "sail-listening/audio/G2-L07/r14_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Yes, my uncle is generally pretty generous with holiday gifts.",
+          "zh": "對啊，我叔叔平常過節送禮都滿大方的。",
+          "audio": "sail-listening/audio/G2-L07/r14_c.mp3",
+          "trap": "音近陷阱：把 genuine（真實的）誤聽成 generous（慷慨的）。"
+        },
+        {
+          "key": "D",
+          "text": "No, I already checked out three novels from the city library.",
+          "zh": "沒有，我已經從市立圖書館借了三本小說。",
+          "audio": "sail-listening/audio/G2-L07/r14_d.mp3",
+          "trap": "同字陷阱：把 check（確認）接成 check out（借書）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "check whether this charity link is genuine ↔ look up the official registration number together",
+      "explanation": "對方請求幫忙查證公益連結是否可靠，(B) 爽快答應並提議一起查官方登記字號，最切合情境。"
+    },
+    {
+      "id": "r15",
+      "voice": "female",
+      "stem": "Why did the airline adopt much stricter rules for portable batteries this year?",
+      "stemZh": "航空公司今年為什麼要對行動電源採取嚴格許多的規定？",
+      "stemAudio": "sail-listening/audio/G2-L07/r15_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because our coach is strict about arriving ten minutes before practice.",
+          "zh": "因為我們教練對練習前十分鐘抵達規定得很嚴格。",
+          "audio": "sail-listening/audio/G2-L07/r15_a.mp3",
+          "trap": "重複字陷阱：抓到 strict 卻改談球隊教練。"
+        },
+        {
+          "key": "B",
+          "text": "Because they decided to adopt a cute puppy from the local shelter.",
+          "zh": "因為他們決定從當地收容所領養一隻可愛的小狗。",
+          "audio": "sail-listening/audio/G2-L07/r15_b.mp3",
+          "trap": "一字多義陷阱：把 adopt（採取規定）誤聽成「領養寵物」。"
+        },
+        {
+          "key": "C",
+          "text": "Because several mid-flight overheating incidents happened over the past few months.",
+          "zh": "因為過去幾個月發生了好幾起飛行途中的過熱事故。",
+          "audio": "sail-listening/audio/G2-L07/r15_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Because the ticket prices usually drop during the winter season.",
+          "zh": "因為機票價格在冬季通常會下降。",
+          "audio": "sail-listening/audio/G2-L07/r15_d.mp3",
+          "trap": "文意離題：與收緊行動電源飛安規定無關。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "Why adopt stricter rules for portable batteries? ↔ several mid-flight overheating incidents happened",
+      "explanation": "問句詢問航空公司加嚴行動電源規定的原因，(C) 指出近月發生多起機上過熱事故，邏輯完整。"
+    },
+    {
+      "id": "r16",
+      "voice": "male",
+      "stem": "Did the sudden cabin smoke cause any serious injuries among the passengers?",
+      "stemZh": "機艙內突然冒出的濃煙有造成任何乘客受重傷嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r16_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the bus suddenly stopped right in front of the crosswalk.",
+          "zh": "有啊，公車突然在斑馬線前面急煞車。",
+          "audio": "sail-listening/audio/G2-L07/r16_a.mp3",
+          "trap": "重複字陷阱：抓到 sudden 卻改說公車煞車，偏離主題。"
+        },
+        {
+          "key": "B",
+          "text": "No, smoking is strictly prohibited inside the entire airport terminal.",
+          "zh": "沒有，整個機場航廈內都嚴格禁止吸菸。",
+          "audio": "sail-listening/audio/G2-L07/r16_b.mp3",
+          "trap": "一字多義陷阱：把 cabin smoke（機艙濃煙）誤當成吸菸規定。"
+        },
+        {
+          "key": "C",
+          "text": "Sure, you should take your final exams much more seriously.",
+          "zh": "當然，你應該更認真看待你的期末考。",
+          "audio": "sail-listening/audio/G2-L07/r16_c.mp3",
+          "trap": "詞族陷阱：把 serious injuries 誤接成 seriously。"
+        },
+        {
+          "key": "D",
+          "text": "Thankfully no—the crew put out the fire fast, so it was only a minor scare.",
+          "zh": "幸好沒有——機組人員很快撲滅火勢，所以只是虛驚一場。",
+          "audio": "sail-listening/audio/G2-L07/r16_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "cause any serious injuries? ↔ Thankfully no—crew put out the fire fast, only a minor scare",
+      "explanation": "問句關心機艙冒煙有無造成重傷，(D) 慶幸表示沒有並說明火勢迅速撲滅，是最得體的回應。"
+    },
+    {
+      "id": "r17",
+      "voice": "female",
+      "stem": "What made you realize that celebrity endorsement video was completely fake?",
+      "stemZh": "是什麼讓你察覺那段名人代言影片完全是假的？",
+      "stemAudio": "sail-listening/audio/G2-L07/r17_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Her voice sounded flat, and her lips didn't quite match the words.",
+          "zh": "她的聲音聽起來很平淡，而且嘴型跟說出來的字有點對不上。",
+          "audio": "sail-listening/audio/G2-L07/r17_a.mp3",
+          "trap": ""
+        },
+        {
+          "key": "B",
+          "text": "We realized we had forgotten our concert tickets on the kitchen table.",
+          "zh": "我們發現自己把演唱會門票忘在餐桌上了。",
+          "audio": "sail-listening/audio/G2-L07/r17_b.mp3",
+          "trap": "重複字陷阱：抓到 realize 卻談忘記帶門票，答非所問。"
+        },
+        {
+          "key": "C",
+          "text": "Yes, our class is planning to celebrate the teacher's birthday tomorrow.",
+          "zh": "對啊，我們班明天打算幫老師慶祝生日。",
+          "audio": "sail-listening/audio/G2-L07/r17_c.mp3",
+          "trap": "音近陷阱：把 celebrity（名人）誤聽成 celebrate（慶祝）。"
+        },
+        {
+          "key": "D",
+          "text": "No, I haven't watched that documentary about wildlife yet.",
+          "zh": "沒有，我還沒看過那部關於野生動物的紀錄片。",
+          "audio": "sail-listening/audio/G2-L07/r17_d.mp3",
+          "trap": "答非所問：沒回答如何識破偽造代言影片。"
+        }
+      ],
+      "answer": "A",
+      "paraphrase": "What made you realize the video was fake? ↔ voice sounded flat, lips didn't match the words",
+      "explanation": "問句詢問察覺名人假影片的關鍵線索，(A) 具體點出聲音呆板與嘴型對不上的破綻，最為貼切。"
+    },
+    {
+      "id": "r18",
+      "voice": "male",
+      "stem": "Would you recommend buying this no-name charger just because it's half price?",
+      "stemZh": "你會只因為它半價就推薦買這顆無牌充電器嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r18_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, half of the students already signed up for the science fair.",
+          "zh": "對啊，一半的學生已經報名參加科展了。",
+          "audio": "sail-listening/audio/G2-L07/r18_a.mp3",
+          "trap": "重複字陷阱：只抓到 half 卻講起科展報名。"
+        },
+        {
+          "key": "B",
+          "text": "Honestly no—saving a few dollars isn't worth risking a battery fire.",
+          "zh": "老實說不會——省那幾塊錢不值得拿電池起火去冒險。",
+          "audio": "sail-listening/audio/G2-L07/r18_b.mp3",
+          "trap": ""
+        },
+        {
+          "key": "C",
+          "text": "Sure, I can write down the names of everyone in our study group.",
+          "zh": "好啊，我可以寫下我們讀書會每個人的名字。",
+          "audio": "sail-listening/audio/G2-L07/r18_c.mp3",
+          "trap": "關鍵字陷阱：聽到 name 就說要寫下組員名字。"
+        },
+        {
+          "key": "D",
+          "text": "No, the store manager didn't recognize me with my new haircut.",
+          "zh": "沒有，我剪了新髮型後店長沒認出我來。",
+          "audio": "sail-listening/audio/G2-L07/r18_d.mp3",
+          "trap": "音近陷阱：把 recommend（推薦）誤聽成 recognize（認出）。"
+        }
+      ],
+      "answer": "B",
+      "paraphrase": "recommend buying no-name charger at half price? ↔ Honestly no—saving a few dollars isn't worth risking fire",
+      "explanation": "對方詢問是否該因半價而買無牌充電器，(B) 明確勸阻並點出安全比省小錢更重要，最符合語境。"
+    },
+    {
+      "id": "r19",
+      "voice": "female",
+      "stem": "How did the tech class help students stay on alert for edited news photos?",
+      "stemZh": "那堂科技課是怎麼幫助學生對修圖假新聞照片保持警覺的？",
+      "stemAudio": "sail-listening/audio/G2-L07/r19_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "We learned how to design colorful posters for the school club fair.",
+          "zh": "我們學了怎麼幫學校社團博覽會設計繽紛的海報。",
+          "audio": "sail-listening/audio/G2-L07/r19_a.mp3",
+          "trap": "推論偏差：談美編海報，未回應辨識假新聞照片的訓練。"
+        },
+        {
+          "key": "B",
+          "text": "The teacher stayed late to finish grading our midterm essays.",
+          "zh": "老師留到很晚把我們的期中作文批改完。",
+          "audio": "sail-listening/audio/G2-L07/r19_b.mp3",
+          "trap": "重複字陷阱：抓到 stay 卻講老師留校改作文。"
+        },
+        {
+          "key": "C",
+          "text": "We practiced checking lighting, shadows, and original news sources together.",
+          "zh": "我們一起練習檢查光線、陰影與原始新聞出處。",
+          "audio": "sail-listening/audio/G2-L07/r19_c.mp3",
+          "trap": ""
+        },
+        {
+          "key": "D",
+          "text": "Yes, the fire alert drill only lasted about ten minutes yesterday.",
+          "zh": "對啊，昨天的火災警報演練大概只進行了十分鐘。",
+          "audio": "sail-listening/audio/G2-L07/r19_d.mp3",
+          "trap": "同字陷阱：把 on alert（保持警覺）誤接成火災警報演練。"
+        }
+      ],
+      "answer": "C",
+      "paraphrase": "How did the class help students stay on alert? ↔ practiced checking lighting, shadows, and sources",
+      "explanation": "問句詢問科技課如何培養辨識假圖的警覺心，(C) 具體列出檢查光影與原始來源的練習，最切合題意。"
+    },
+    {
+      "id": "r20",
+      "voice": "male",
+      "stem": "Do you think strict platform rules alone can wipe out synthetic misinformation?",
+      "stemZh": "你覺得光靠嚴格的平台規範就能徹底消滅合成假訊息嗎？",
+      "stemAudio": "sail-listening/audio/G2-L07/r20_stem.mp3",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, the train arrives at platform four every twenty minutes.",
+          "zh": "對啊，火車每二十分鐘就會停靠第四月台。",
+          "audio": "sail-listening/audio/G2-L07/r20_a.mp3",
+          "trap": "一字多義陷阱：把 platform（網路平台）誤解成火車「月台」。"
+        },
+        {
+          "key": "B",
+          "text": "Sure, please wipe down the lab counter before leaving the room.",
+          "zh": "好啊，離開教室前請把實驗台擦乾淨。",
+          "audio": "sail-listening/audio/G2-L07/r20_b.mp3",
+          "trap": "同字陷阱：把 wipe out（徹底消滅）誤聽成擦拭桌子。"
+        },
+        {
+          "key": "C",
+          "text": "No, I missed the information session about overseas exchange programs.",
+          "zh": "沒有，我錯過了海外交換計畫的說明會。",
+          "audio": "sail-listening/audio/G2-L07/r20_c.mp3",
+          "trap": "詞形陷阱：把 misinformation（假訊息）誤接成說明會資訊。"
+        },
+        {
+          "key": "D",
+          "text": "Probably not—we also need media literacy so everyday users think twice before sharing.",
+          "zh": "恐怕不夠——我們還需要媒體素養，讓一般使用者分享前懂得三思。",
+          "audio": "sail-listening/audio/G2-L07/r20_d.mp3",
+          "trap": ""
+        }
+      ],
+      "answer": "D",
+      "paraphrase": "Can strict platform rules alone wipe out misinformation? ↔ Probably not—also need media literacy so users think twice",
+      "explanation": "問句問單靠平台規定是否足夠打擊假訊息，(D) 理性回答恐怕不夠，還需搭配媒體素養教育，最有深度且自然。"
+    }
+  ],
+  "step4_fullDict": [
+    {
+      "id": "fd01",
+      "text": "Always carry your power bank inside your cabin bag during flights.",
+      "zh": "搭機時務必把你的行動電源放在隨身登機包裡。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd01.mp3",
+      "hint": "注意祈使句開頭，以及「行動電源」和「隨身登機包」兩個名詞片語。",
+      "phraseNote": "power bank（行動電源）；cabin bag（隨身登機包）",
+      "tip": "power bank 連讀自然，during flights 字尾的 -ts 複數氣音要聽仔細。"
+    },
+    {
+      "id": "fd02",
+      "text": "Damaged lithium batteries can overheat and suddenly burst into flames.",
+      "zh": "受損的鋰電池可能會過熱並突然起火燃燒。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd02.mp3",
+      "hint": "留意開頭過去分詞作形容詞，以及句尾表示「突然起火」的三字片語。",
+      "phraseNote": "burst into flames（突然起火燃燒）",
+      "tip": "Damaged 尾音 /dʒd/ 容易弱化，burst into 連音緊密，flames 記得加複數 s。"
+    },
+    {
+      "id": "fd03",
+      "text": "Flight crews immerse smoking devices in water to cool them down.",
+      "zh": "機組人員會將冒煙的裝置浸入水中以幫助降溫。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd03.mp3",
+      "hint": "注意動詞「浸入」的拼法，以及句尾表示「降溫」的片語動詞。",
+      "phraseNote": "immerse ... in water（將……浸入水中）；cool down（降溫）",
+      "tip": "immerse 裡有雙寫 m，devices 為複數，cool them down 連讀時 them 常弱讀成 /əm/。"
+    },
+    {
+      "id": "fd04",
+      "text": "Frequent overheating is a clear sign of serious internal battery damage.",
+      "zh": "頻繁過熱是電池內部嚴重受損的明確徵兆。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd04.mp3",
+      "hint": "先抓出主詞「頻繁過熱」，再留意後半段三個修飾名詞的形容詞。",
+      "phraseNote": "frequent overheating（頻繁過熱）；internal damage（內部損傷）",
+      "tip": "overheating 是一個完整複合字不拆開，damage 為不可數名詞不可加 s。"
+    },
+    {
+      "id": "fd05",
+      "text": "Never leave a charging phone tucked beneath soft pillows overnight.",
+      "zh": "絕不要在夜間把正在充電的手機塞在柔軟的枕頭底下。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd05.mp3",
+      "hint": "注意否定祈使句與受詞補語過去分詞，以及表示「整夜」的副詞。",
+      "phraseNote": "tucked beneath（被塞在……底下）",
+      "tip": "tucked 結尾 -ed 發清音 /t/，beneath 的 th 咬舌音與 overnight 的拼寫要留意。"
+    },
+    {
+      "id": "fd06",
+      "text": "Strict airport rules now ban swollen batteries from checked luggage.",
+      "zh": "嚴格的機場規定現已禁止膨脹的電池放入託運行李。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd06.mp3",
+      "hint": "留意動詞「禁止」配介系詞 from，以及「膨脹的」形容詞形態。",
+      "phraseNote": "ban A from B（禁止 A 進入 B）；checked luggage（託運行李）",
+      "tip": "swollen 是 swell 的過去分詞作形容詞，luggage 為不可數名詞不加 s。"
+    },
+    {
+      "id": "fd07",
+      "text": "Modern software can generate realistic street photos within a few seconds.",
+      "zh": "現代軟體能在短短幾秒內生成逼真的街頭照片。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd07.mp3",
+      "hint": "注意動詞「生成」與形容詞「逼真的」，以及句尾的時間介系詞片語。",
+      "phraseNote": "generate realistic photos（生成逼真照片）",
+      "tip": "software 為不可數名詞，within a few seconds 連讀極快，別漏聽 a。"
+    },
+    {
+      "id": "fd08",
+      "text": "Online scammers often take advantage of unsuspecting users during crises.",
+      "zh": "網路詐騙者常在危機期間利用毫無戒心的使用者。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd08.mp3",
+      "hint": "先辨識三字慣用語「利用」，再注意「毫無戒心的」與複數名詞「危機」。",
+      "phraseNote": "take advantage of（利用）；unsuspecting users（毫無戒心的用戶）",
+      "tip": "take advantage of 三字連讀流暢，crises 是 crisis 的不規則複數，字尾讀 /siːz/。"
+    },
+    {
+      "id": "fd09",
+      "text": "Media literacy helps students distinguish genuine photographs from computer fakes.",
+      "zh": "媒體素養能幫助學生區分真實照片與電腦合成假圖。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd09.mp3",
+      "hint": "注意主詞「媒體素養」為單數，以及 distinguish A from B 句型。",
+      "phraseNote": "distinguish A from B（區分 A 與 B）",
+      "tip": "helps 的第三人稱單數 s 不可漏，genuine 注意拼法是 g-e-n-u-i-n-e。"
+    },
+    {
+      "id": "fd10",
+      "text": "Pause and verify the original source before forwarding shocking warnings.",
+      "zh": "轉發驚悚警訊之前，請先停下來查證原始來源。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd10.mp3",
+      "hint": "留意兩個並列的原形動詞祈使句，以及 before 後接動名詞的用法。",
+      "phraseNote": "verify the source（查證消息來源）",
+      "tip": "verify 重音在第一音節，before forwarding 兩個 f/v 唇齒音相連要聽清楚。"
+    },
+    {
+      "id": "fd11",
+      "text": "Even an absurd rumor can go viral across social networks overnight.",
+      "zh": "就連荒謬的謠言也可能在一夕之間於社群網路上瘋傳。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd11.mp3",
+      "hint": "注意「荒謬的」拼法與表示「在網路爆紅」的二字片語。",
+      "phraseNote": "go viral（爆紅、瘋傳）；social networks（社群網路）",
+      "tip": "absurd 中的 s 發 /s/ 或 /z/，go viral 唸起來俐落，別和 vital 混淆。"
+    },
+    {
+      "id": "fd12",
+      "text": "Older editing tricks pale in comparison to modern image generators.",
+      "zh": "舊式修圖伎倆與現代圖像生成工具相比簡直相形見絀。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd12.mp3",
+      "hint": "先聽出表示「相形見絀」的四字慣用語，再拼出句尾複數名詞。",
+      "phraseNote": "pale in comparison to（與……相比相形見絀）",
+      "tip": "pale in 連讀緊密，comparison 重音在第二音節 -par-，generators 記得加 s。"
+    },
+    {
+      "id": "fd13",
+      "text": "One manipulated clip can wreck an ordinary citizen's reputation overnight.",
+      "zh": "一段遭竄改的短片就可能在一夕之間毀掉普通民眾的名聲。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd13.mp3",
+      "hint": "注意「遭竄改的」與不發音 w 的動詞「毀壞」，以及所有格撇號。",
+      "phraseNote": "wreck one's reputation（毀掉某人的名聲）",
+      "tip": "wreck 的 w 不發音，citizen's 的所有格 's 要依語意補上。"
+    },
+    {
+      "id": "fd14",
+      "text": "Researchers conducted a survey to measure how fakes mislead teenagers.",
+      "zh": "研究人員進行了一項調查，以衡量假圖如何誤導青少年。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd14.mp3",
+      "hint": "留意過去式動詞「進行」與「誤導」，以及不定詞表目的結構。",
+      "phraseNote": "conduct a survey（進行調查）；mislead（誤導）",
+      "tip": "conducted 結尾讀 /ɪd/，fakes 與 teenagers 皆為複數，字尾 s 音要聽清。"
+    },
+    {
+      "id": "fd15",
+      "text": "Crew members used cooling bags to extinguish the cabin battery fire.",
+      "zh": "機組人員使用降溫袋撲滅了機艙內的電池火勢。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd15.mp3",
+      "hint": "注意不定詞後的正式動詞「撲滅」，以及句尾的複合名詞組。",
+      "phraseNote": "extinguish a fire（撲滅火勢）",
+      "tip": "used cooling 連音時 d 音輕化，extinguish 拼寫較長要分段記住 ex-tin-guish。"
+    },
+    {
+      "id": "fd16",
+      "text": "Reliable news commentary urges viewers to exercise caution online.",
+      "zh": "可靠的新聞評論敦促觀眾在網路上保持謹慎。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd16.mp3",
+      "hint": "注意不可數主詞「評論」配單數動詞，以及「保持謹慎」的固定搭配。",
+      "phraseNote": "exercise caution（保持謹慎）",
+      "tip": "commentary 重音在第一音節，urges 字尾讀 /ɪz/，caution 別拼成 cushion。"
+    },
+    {
+      "id": "fd17",
+      "text": "The battery swelled during charging; therefore, she unplugged the device immediately.",
+      "zh": "這顆電池在充電時膨脹了，因此她立刻拔掉了裝置插頭。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd17.mp3",
+      "hint": "注意過去式動詞「膨脹」與連接副詞「因此」，以及「拔掉插頭」的動詞。",
+      "phraseNote": "unplug the device（拔掉裝置插頭）；therefore（因此）",
+      "tip": "swelled 與 unplugged 的字尾 -ed 皆發濁音 /d/，therefore 前後有明顯語氣停頓。"
+    },
+    {
+      "id": "fd18",
+      "text": "Careful reporters examined the shadows and exposed the viral photo.",
+      "zh": "細心的記者檢視了陰影細節，揭露了這張爆紅照片的真相。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd18.mp3",
+      "hint": "留意兩個並列的過去式動詞（檢視、揭露），以及複數名詞「陰影」。",
+      "phraseNote": "expose a photo（揭露照片真相）",
+      "tip": "examined 與 exposed 字尾 -ed 皆發濁音 /d/，連讀時要靠上下文辨認過去式。"
+    },
+    {
+      "id": "fd19",
+      "text": "Swollen portable chargers pose a real threat inside enclosed cabins.",
+      "zh": "膨脹的行動電源在密閉機艙內會構成實質威脅。",
+      "voice": "female",
+      "audio": "sail-listening/audio/G2-L07/fd19.mp3",
+      "hint": "注意表示「構成威脅」的三字搭配，以及「密閉的」過去分詞形容詞。",
+      "phraseNote": "pose a threat（構成威脅）；enclosed cabins（密閉機艙）",
+      "tip": "pose a 連讀起來像 /poʊzə/，threat 字尾 t 音輕收，cabins 為複數。"
+    },
+    {
+      "id": "fd20",
+      "text": "Stay on alert and think twice before sharing unverified digital content.",
+      "zh": "分享未經查證的數位內容之前，請保持警覺並三思而後行。",
+      "voice": "male",
+      "audio": "sail-listening/audio/G2-L07/fd20.mp3",
+      "hint": "開頭包含兩個並列慣用語（保持警覺、三思），句尾為不可數名詞「內容」。",
+      "phraseNote": "stay on alert（保持警戒）；think twice（三思）",
+      "tip": "on alert 連讀像 /ɑnəˈlɝt/，unverified 注意否定字首 un-，content 不可數不加 s。"
+    }
+  ]
+}
